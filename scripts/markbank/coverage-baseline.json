@@ -497,6 +497,21 @@
     },
     "refsHash": "999ffad1ef9e4b50"
   },
+  "jc-english": {
+    "cards": 45,
+    "contentHash": "dfb33627744d8dd4",
+    "coveragePct": 87.8,
+    "covered": 43,
+    "excluded": 0,
+    "leaves": 49,
+    "open": 6,
+    "orphans": 1,
+    "papers": {
+      "count": 2,
+      "hash": "f8c43052b83fee49"
+    },
+    "refsHash": "601f926bb1f50117"
+  },
   "latin": {
     "cards": 231,
     "contentHash": "1824b58aa2fa3d6a",

@@ -1,0 +1,369 @@
+#!/usr/bin/env python3
+"""
+Junior Cycle English: read a marking scheme into what it prints for each ask.
+
+    python3 scripts/markbank/authoring/jc_english_scheme.py 2026 higher [--json]
+
+The scheme reprints each question in bold, then marks it one of four ways, all
+read from the page, none inferred:
+  1. tick-box answers: the correct option carries a Wingdings tick (U+F0FC).
+     The tick is matched to the option printed on ITS line (same baseline, the
+     nearest option text to its left), never by text order: the flat text layer
+     puts every tick at the end of the page's run.
+     "Award 2 marks for each correct answer." / "Each correct answer marks x 2"
+     prices each tick.
+  2. named items: "Name of novel or short story x 1 mark" - a criterion the
+     student claims, with the scheme's own words and marks.
+  3. a small table under "Mark Ex 5 marks in line with the table below.":
+     a row of band names over a row of marks (Ordinary 2026: 5, 3, 2, 0 -
+     the table prints no 4 and no 1, and the card offers exactly those).
+  4. "Mark by impression Ex N marks." over a Quality of Response grid: a band
+     name (High / Medium or Middle / Low), its printed range, and its bullets.
+Around them: the expectation paragraphs ("Expect candidates to ..."), the
+scheme's own answer where it prints one ("According to the poster, a red fox
+eats ..."), and indicative material ("Indicative material:" bullets to "Etc.").
+
+The join to the paper is on question number and letter, and it is then CHECKED
+on wording: the scheme's bold reprint of the ask must read as the paper's ask.
+A difference is reported, never repaired: the card keeps the paper's words.
+
+Stops at "Appendix" (the modified scheme for candidates with a spelling and
+written punctuation waiver, Higher pages 22 to 29), which is reported, not read.
+"""
+import json
+import os
+import re
+import sys
+
+import fitz
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import jc_english_paper as P  # noqa: E402
+
+QHEAD = re.compile(r'^Question\s+(\d+)(?:\s+\((\d+)\s*marks?\))?$')
+AWARD_EACH = re.compile(r'(?:Award (\d+) marks? for each correct answer|Each correct answer marks? x (\d+))')
+NAME_ROW = re.compile(r'^(Name of .+?)\s+x\s*(\d+)\s*marks?\b\s*(.*)$')
+IMPRESSION = re.compile(r'^Mark\b.*?\bEx\s*(\d+)\s*marks?\b.*$')
+TABLE_CUE = re.compile(r'^(Award in accordance with following table:|Mark .*in line with the table below\.?)$')
+INDICATIVE = re.compile(r'^Indicative (material|responses):$')
+RANGE = re.compile(r'^(\d+)\s*[-–]\s*(\d+)$')
+LEVEL = re.compile(r'^(High|Medium|Middle|Low)$')
+DIGITS = re.compile(r'^\d+$')
+
+
+def norm(text):
+    text = text.replace('’', "'").replace('‘', "'").replace('“', '"').replace('”', '"')
+    text = text.replace('…', '...').replace('–', '-')
+    return re.sub(r'[\s.]+', ' ', text).strip().lower()
+
+
+def ticks_on(page):
+    out = []
+    for block in P.rawdict(page)['blocks']:
+        for line in block.get('lines', []):
+            for span in line['spans']:
+                if 'Wingdings' not in span['font']:
+                    continue
+                for ch in span['chars']:
+                    if ord(ch['c']) == 0xF0FC:
+                        out.append(fitz.Rect(ch['bbox']))
+    return out
+
+
+def scheme_lines(year, level):
+    doc = P.open_pdf(P.paper_path(year, level, 'markingschemes'))
+    pages, appendix = [], None
+    for pno in range(1, doc.page_count + 1):
+        page = doc[pno - 1]
+        lines = [l for l in P.page_lines(page, pno)
+                 if not (l.y0 > 760 and (P.FURNITURE.match(l.text) or l.text.startswith('Junior Cycle')))]
+        for l in lines:
+            if l.text.startswith('Appendix') and appendix is None:
+                appendix = pno
+        pages.append({'no': pno, 'lines': lines, 'ticks': ticks_on(page), 'shapes': P.page_shapes(page)})
+    return doc, pages, appendix
+
+
+def blocks(year, level):
+    """{(question, letter or None): [lines]} plus the question-level lines."""
+    doc, pages, appendix = scheme_lines(year, level)
+    out, qlevel, heads = {}, {}, {}
+    q, key = None, None
+    for pg in pages:
+        if appendix and pg['no'] >= appendix:
+            break
+        if pg['no'] < 5 and not any(QHEAD.match(l.text) for l in pg['lines']):
+            continue  # cover, note to teachers, general indicators, the general levels grid
+        for l in pg['lines']:
+            if P.inside(l, pg['shapes']['banners']):
+                continue
+            m = QHEAD.match(l.text)
+            if m and l.bold and l.x0 < 80:
+                q, key = int(m.group(1)), None
+                heads[q] = {'page': pg['no'], 'marks': int(m.group(2)) if m.group(2) else None}
+                qlevel[q] = []
+                continue
+            if q is None:
+                continue
+            mk = P.MARKS.match(l.text)
+            if mk and heads[q]['marks'] is None and key is None:
+                heads[q]['marks'] = int(mk.group(1))
+                continue
+            lab = P.LABEL.match(l.text)
+            if lab and l.lead_bold and l.x0 < 80:
+                key = (q, lab.group(1))
+                out[key] = []
+                if lab.group(2):
+                    out[key].append(P.Line(l.page, (l.x0 + 18, l.y0, l.x1, l.y1), lab.group(2), True))
+                continue
+            (out[key] if key else qlevel[q]).append(l)
+    return doc, pages, appendix, heads, qlevel, out
+
+
+def paragraphs(lines):
+    paras, cur, last = [], [], None
+    for l in lines:
+        if last is not None and (l.page != last.page or l.y0 - last.y1 > 8):
+            paras.append(cur)
+            cur = []
+        cur.append(l)
+        last = l
+    if cur:
+        paras.append(cur)
+    return [' '.join(x.text for x in p) for p in paras]
+
+
+JOINED = {}  # a joined bullet -> the printed lines it was joined from (for the lift check)
+
+
+def bullets(lines):
+    """Bullet lines with their wrapped continuations joined; other lines kept as they are."""
+    out = []
+    for l in lines:
+        if l.text.startswith('•') or not out or not out[-1][1].startswith('•') or l.x0 <= out[-1][0].x0 + 2:
+            out.append([l, l.text, [l.text]])
+        else:
+            out[-1][1] += ' ' + l.text
+            out[-1][2].append(l.text)
+    for _, text, parts in out:
+        JOINED[text] = parts
+    return [t for _, t, _ in out]
+
+
+def small_table(lines, start):
+    """A row of band names over a row of marks, printed after `start`."""
+    after = [l for l in lines if (l.page, l.y0) > (start.page, start.y0)]
+    rows = {}
+    for l in after:
+        if DIGITS.match(l.text):
+            rows.setdefault((l.page, round(l.y0)), []).append(l)
+    digit_rows = [v for v in rows.values() if len(v) >= 3]
+    if not digit_rows:
+        return None, []
+    cells = sorted(min(digit_rows, key=lambda v: (v[0].page, v[0].y0)), key=lambda l: l.x0)
+    top = start.y1
+    labels = [l for l in after if l.page == cells[0].page and top - 1 <= l.y0 < cells[0].y0 - 1 and not DIGITS.match(l.text)]
+    cols = [[] for _ in cells]
+    for l in labels:
+        cx = (l.x0 + l.x1) / 2
+        i = min(range(len(cells)), key=lambda k: abs((cells[k].x0 + cells[k].x1) / 2 - cx))
+        cols[i].append(l)
+    bands = []
+    for cell, col in zip(cells, cols):
+        name = ' '.join(x.text for x in sorted(col, key=lambda x: x.y0))
+        JOINED[name] = [x.text for x in sorted(col, key=lambda x: x.y0)]
+        bands.append({'label': name, 'printed': cell.text, 'marks': [int(cell.text)]})
+    used = set(id(x) for x in labels) | set(id(x) for x in cells)
+    return bands, used
+
+
+def quality_grid(lines):
+    """The Quality of Response grid: band name, printed range, and bullets."""
+    head = next((l for l in lines if l.text.startswith('Quality of')), None)
+    if head is None:
+        return None, None, set()
+    grid = [l for l in lines if (l.page, l.y0) >= (head.page, head.y0 - 1)]
+    levels = [l for l in grid if LEVEL.match(l.text) and l.x0 < 130]
+    ranges = [l for l in grid if RANGE.match(l.text) and l.x0 > 400]
+    ex = next((l for l in grid if re.match(r'^Ex \d+$', l.text) and l.x0 > 400), None)
+    if not levels or len(levels) != len(ranges):
+        raise SystemExit(f'grid at p{head.page}: {len(levels)} band names, {len(ranges)} ranges')
+    bands, used = [], set()
+    for i, lev in enumerate(levels):
+        lo = lev.y0 - 4
+        hi = levels[i + 1].y0 - 4 if i + 1 < len(levels) and levels[i + 1].page == lev.page else 10_000
+        desc = [l for l in grid if l.page == lev.page and lo <= l.y0 < hi and 140 < l.x0 < 400]
+        rng = min(ranges, key=lambda r: abs(r.y0 - lev.y0))
+        a, b = (int(x) for x in RANGE.match(rng.text).groups())
+        bands.append({'label': lev.text, 'printed': rng.text, 'marks': list(range(min(a, b), max(a, b) + 1)),
+                      'descriptor': bullets(desc)})
+        used |= {id(lev), id(rng)} | {id(l) for l in desc}
+    header = [l for l in grid if l.page == head.page and head.y0 - 1 <= l.y0 < levels[0].y0 - 4]
+    used |= {id(l) for l in header}
+    return bands, (ex.text if ex else None), used
+
+
+def read_block(lines, paper_leaf, page_ticks):
+    """Everything the scheme prints for one ask, by kind."""
+    res = {'echo': [], 'tick': None, 'awardEach': None, 'nameRows': [], 'impression': None, 'bands': None,
+           'gridHead': None, 'prose': [], 'indicative': [], 'notes': [], 'pages': sorted({l.page for l in lines})}
+    used = set()
+    # 1. ticks: the paper's options, found on their own lines in the scheme
+    opts = paper_leaf.get('options') or []
+    if opts:
+        found = []
+        for l in lines:
+            for o in opts:
+                if norm(l.text) == norm(o) or norm(l.text).startswith(norm(o) + ' ') or norm(o) in ('true', 'false') and norm(o) in norm(l.text).split():
+                    found.append((o, l))
+        hits = []
+        for t in page_ticks:
+            cands = [(o, l) for o, l in found if l.page == t[0] and abs((l.y0 + l.y1) / 2 - (t[1].y0 + t[1].y1) / 2) < 8]
+            if not cands:
+                continue
+            if set(o for o, _ in cands) >= {'True', 'False'}:
+                # one line prints "True [box] False [box]": the word nearest the tick on its left
+                words = [w for w in t[2] if abs((w[1] + w[3]) / 2 - (t[1].y0 + t[1].y1) / 2) < 8 and w[2] <= t[1].x0 + 1
+                         and w[4] in ('True', 'False')]
+                o = max(words, key=lambda w: w[2])[4]
+                hits.append(o)
+            else:
+                hits.append(cands[0][0])
+        if len(hits) != 1:
+            raise SystemExit(f'expected one tick for options {opts}, found {hits}')
+        res['tick'] = hits[0]
+        used |= {id(l) for _, l in found}
+    # 2. tables and grids
+    cue = next((l for l in lines if TABLE_CUE.match(l.text)), None)
+    if cue is not None:
+        bands, u = small_table(lines, cue)
+        if bands:
+            res['bands'] = bands
+            used |= u
+    if res['bands'] is None:
+        bands, gh, u = quality_grid(lines)
+        if bands:
+            res['bands'], res['gridHead'] = bands, gh
+            used |= u
+    # 3. line by line
+    mode = 'prose'
+    prose, ind = [], []
+    res['prose_started'] = False
+    grid_at = min(((l.page, l.y0) for l in lines if id(l) in used and res['bands'] and not res['tick']), default=None)
+    for l in lines:
+        if id(l) in used:
+            continue
+        if grid_at and (l.page, l.y0) > grid_at and mode == 'indicative':
+            mode = 'after-grid'  # the indicative list ends where the band grid or table begins
+        if l.text.strip() == '\u2713':
+            continue  # a tick whose option sits on the line beside it (already read)
+        bare = lambda t: re.sub(r"[ '\"]", '', norm(t))  # noqa: E731  quotes may differ: reported by echoMatches
+        asked = bare(paper_leaf['text'] + ' ' + ' '.join(paper_leaf.get('stem') or []))
+        if len(bare(l.text)) > 3 and bare(l.text) in asked and mode == 'prose':
+            res['echo'].append(l.text)  # the scheme's reprint of the ask, bold or not
+            continue
+        if l.bold and mode == 'indicative':
+            ind.append(l)  # a sub-heading inside the indicative list ("The Good", "Poster A")
+            continue
+        if l.bold:
+            if mode == 'prose' and not res['prose_started']:
+                res['echo'].append(l.text)  # a reprint that differs from the paper: reported below
+            else:
+                res['notes'].append(l.text)  # a bold examiner note
+            continue
+        m = AWARD_EACH.search(l.text)
+        if m:
+            res['awardEach'] = int(m.group(1) or m.group(2))
+            mode = 'prose'
+            continue
+        m = NAME_ROW.match(l.text)
+        if m:
+            res['nameRows'].append({'verbatim': m.group(1).strip(), 'marks': int(m.group(2)), 'note': m.group(3).strip(),
+                                    'line': l.text})
+            continue
+        if IMPRESSION.match(l.text) or TABLE_CUE.match(l.text):
+            if IMPRESSION.match(l.text):
+                res['impression'] = {'text': l.text, 'ex': int(IMPRESSION.match(l.text).group(1))}
+            mode = 'after-mark'
+            continue
+        if INDICATIVE.match(l.text):
+            mode = 'indicative'
+            res['indicativeHead'] = l.text
+            continue
+        if mode == 'indicative':
+            ind.append(l)
+        elif l.text.startswith('•') and mode != 'indicative':
+            # bullets outside an indicative list: the paper's own task bullets reprinted
+            res['echo'].append(l.text)
+        else:
+            prose.append(l)
+            res['prose_started'] = True
+    res.pop('prose_started')
+    res['prose'] = paragraphs(prose)
+    res['indicative'] = bullets(ind)
+    return res
+
+
+def read(year, level, census=None):
+    census = census or P.summary(year, level)
+    doc, pages, appendix, heads, qlevel, out = blocks(year, level)
+    words = {pg['no']: doc[pg['no'] - 1].get_text('words') for pg in pages}
+    ticks = [(pg['no'], t, words[pg['no']]) for pg in pages for t in pg['ticks']]
+    asks = []
+    for leaf in census['leaves']:
+        key = (leaf['q'], leaf['label'])
+        qs = next(q for q in census['questions'] if q['n'] == leaf['q'])
+        leaf = dict(leaf, stem=[qs['stem']] if qs.get('stem') else [])
+        own = out.get(key) if leaf['label'] else qlevel.get(leaf['q'])
+        if own is None:
+            raise SystemExit(f'scheme prints no block for Q{leaf["q"]}({leaf["label"]})')
+        res = read_block(own, leaf, ticks)
+        if leaf['label']:
+            # what the question level prints applies to every part that lacks its own
+            ql = read_block(qlevel.get(leaf['q'], []), dict(leaf, options=[]), [])
+            for k in ('awardEach', 'impression', 'bands', 'gridHead'):
+                if res[k] in (None, []) and ql[k] not in (None, []):
+                    res[k] = ql[k]
+                    res.setdefault('inherited', []).append(k)
+            res['questionProse'] = ql['prose']
+            res['pages'] = sorted(set(res['pages']) | ({heads[leaf['q']]['page']} if res.get('inherited') else set()))
+        res['q'], res['label'] = leaf['q'], leaf['label']
+        res['schemeQuestionMarks'] = heads[leaf['q']]['marks']
+        res['paperQuestionMarks'] = qs['marks']
+        res['echoMatches'] = bool(res['echo']) and norm(' '.join(res['echo'])).replace(' ', '') in norm(
+            ' '.join(leaf['stem']) + ' ' + leaf['text']).replace(' ', '')
+        asks.append(res)
+    return {'year': year, 'level': level, 'appendixPage': appendix, 'asks': asks}
+
+
+def kind(a):
+    if a['tick']:
+        return 'tick'
+    if a['nameRows'] and not a['bands']:
+        return 'named'
+    if a['bands']:
+        return 'band'
+    return 'UNREAD'
+
+
+def main():
+    year, level = int(sys.argv[1]), sys.argv[2]
+    s = read(year, level)
+    if '--json' in sys.argv:
+        print(json.dumps(s, ensure_ascii=False, indent=1))
+        return
+    print(f"{year} {level}: {len(s['asks'])} asks; appendix from page {s['appendixPage']} (not read)")
+    for a in s['asks']:
+        k = kind(a)
+        lab = f"Q{a['q']}" + (f"({a['label']})" if a['label'] else '')
+        detail = (f"tick={a['tick']!r} each={a['awardEach']}" if k == 'tick' else
+                  f"rows={[(r['verbatim'], r['marks']) for r in a['nameRows']]}" if k == 'named' else
+                  f"ex={a['impression'] and a['impression']['ex']} bands={[(b['label'], b['printed']) for b in a['bands']]}"
+                  + (f" rows={[(r['verbatim'], r['marks']) for r in a['nameRows']]}" if a['nameRows'] else '')
+                  if k == 'band' else 'NOTHING READ')
+        print(f"  {lab:8} {k:6} p{a['pages']} echo={'ok' if a['echoMatches'] else 'DIFF'} prose={len(a['prose'])} "
+              f"ind={len(a['indicative'])} notes={len(a['notes'])} {detail}")
+
+
+if __name__ == '__main__':
+    main()

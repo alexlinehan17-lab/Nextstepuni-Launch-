@@ -1,0 +1,4705 @@
+[
+ {
+  "id": "jc-english-2026-hl-q1-a",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q1(a)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-reviewer-suggest-presentation-characters-planet-arrakis",
+  "questionText": "Why does the reviewer suggest that the presentation of characters on the planet of Arrakis is strange?",
+  "stem": "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "Dune Part 2 - Film Review: Gorgeous, Awe-Inspiring and Hollow",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1414,
+      0.9257,
+      0.872
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.0678,
+      0.9257,
+      0.1612
+     ]
+    }
+   ],
+   "attribution": "Adapted review by Erik Kain, Forbes, March 2024. As printed in the SEC Junior Cycle English 2026 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "it does not feel like the characters belong there",
+   "the characters show no physical signs of the heat",
+   "characters seem lost in the desert location"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "point",
+    "verbatim": "the characters show no physical signs of the heat",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-hl-q1-b",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q1(b)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-word-describes-reviewer-opinion-chani-actions",
+  "questionText": "Which word describes the reviewer’s opinion on Chani’s actions best?",
+  "stem": "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "Dune Part 2 - Film Review: Gorgeous, Awe-Inspiring and Hollow",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1414,
+      0.9257,
+      0.872
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.0678,
+      0.9257,
+      0.1612
+     ]
+    }
+   ],
+   "attribution": "Adapted review by Erik Kain, Forbes, March 2024. As printed in the SEC Junior Cycle English 2026 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "spiteful",
+   "loving",
+   "confusing"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-b-1",
+    "kind": "point",
+    "verbatim": "confusing",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-hl-q1-c",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q1(c)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-reviewer-mixed-opinions-film",
+  "questionText": "Why does the reviewer have ‘mixed’ opinions on the film?",
+  "stem": "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "Dune Part 2 - Film Review: Gorgeous, Awe-Inspiring and Hollow",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1414,
+      0.9257,
+      0.872
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.0678,
+      0.9257,
+      0.1612
+     ]
+    }
+   ],
+   "attribution": "Adapted review by Erik Kain, Forbes, March 2024. As printed in the SEC Junior Cycle English 2026 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "the director used poor visual effects",
+   "the dialogue was not engaging",
+   "the plot was too different compared to the book version"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-c-1",
+    "kind": "point",
+    "verbatim": "the plot was too different compared to the book version",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-hl-q1-d",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q1(d)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-reviewer-harshest-criticism-film",
+  "questionText": "What is the reviewer’s harshest criticism of the film?",
+  "stem": "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "Dune Part 2 - Film Review: Gorgeous, Awe-Inspiring and Hollow",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1414,
+      0.9257,
+      0.872
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.0678,
+      0.9257,
+      0.1612
+     ]
+    }
+   ],
+   "attribution": "Adapted review by Erik Kain, Forbes, March 2024. As printed in the SEC Junior Cycle English 2026 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "the Harkonnen spice vessels had poor visual effects",
+   "the film needed better editing to condense the story",
+   "the character of Paul was not on screen for enough time"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-d-1",
+    "kind": "point",
+    "verbatim": "the film needed better editing to condense the story",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-hl-q1-e",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q1(e)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-word-describes-reviewer-overall-tone-verdict",
+  "questionText": "Which word describes the reviewer’s overall tone in the verdict of the film best?",
+  "stem": "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "Dune Part 2 - Film Review: Gorgeous, Awe-Inspiring and Hollow",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1414,
+      0.9257,
+      0.872
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.0678,
+      0.9257,
+      0.1612
+     ]
+    }
+   ],
+   "attribution": "Adapted review by Erik Kain, Forbes, March 2024. As printed in the SEC Junior Cycle English 2026 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "complimentary",
+   "disappointed",
+   "underwhelmed"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-e-1",
+    "kind": "point",
+    "verbatim": "complimentary",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-hl-q2",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2026 HL Q2",
+  "topicId": "jc-english-1-4",
+  "conceptId": "jc-english-write-review-film-studied-format-used",
+  "questionText": "Write a review of a film that you have studied, following the format used in the review for the film in Question 1. Support your views with reference to the film using the prompts below:\n• The Good\n• The Mixed\n• The Bad\n• The Verdict.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "Dune Part 2 - Film Review: Gorgeous, Awe-Inspiring and Hollow",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1414,
+      0.9257,
+      0.872
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.0678,
+      0.9257,
+      0.1612
+     ]
+    }
+   ],
+   "attribution": "Adapted review by Erik Kain, Forbes, March 2024. As printed in the SEC Junior Cycle English 2026 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 25,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 25 marks.",
+     "maxMarks": 25,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ],
+     "guidance": [
+      "Candidates should frame their answer in the form of a review using the prompts provided. Awareness of the language of film should be rewarded. Reward students who give an insightful analysis of the film that they have studied. Reward a sense of register and audience. Reward consistent focus on the task, development and support of ideas, fluency of expression and accuracy of language use. Candidates must use a film on the list prescribed for study.",
+      "Indicative material:",
+      "The Good",
+      "• Effective use of film techniques, e.g. camera angles, lighting, colour, sound, or music to enhance key moments",
+      "• Technical excellence – including, but not limited to, cinematography, set design, musical score",
+      "• Strong themes/messages (identity, power, friendship, prejudice, freedom, etc.)",
+      "• Themes developed well through characters and events",
+      "• Explores themes that are relevant to a modern audience",
+      "• Compelling storyline",
+      "• Evokes a strong emotional response",
+      "• Relatable characters",
+      "• Features believable character arcs",
+      "• Impressive performances from actors",
+      "• Etc.",
+      "The Mixed",
+      "• Some scenes are slow, while others are well paced",
+      "• Some characters are underdeveloped",
+      "• Certain plot points feel predictable",
+      "• Slow start to film but pace picks up later",
+      "• What director(s) intended is only partly successful",
+      "• Certain actors’ performances are impressive, others are not",
+      "• Etc.",
+      "The Bad",
+      "• Uneven pacing",
+      "• Unrealistic dialogue",
+      "• Confusing editing",
+      "• Reliance on stereotypes",
+      "• Ending lacks resolution",
+      "• Themes explored are not relevant to a modern audience",
+      "• Characters not credible",
+      "• Boring storyline",
+      "• Poor acting",
+      "• Etc.",
+      "The Verdict",
+      "• Concludes by evaluating whether the strengths outweigh the weaknesses",
+      "• Comments on the film's emotional impact, relevance, or memorable moments",
+      "• Makes a recommendation and explains what audiences can gain from watching it",
+      "• Ends with a clear, confident assessment rather than simply summarising",
+      "• References the type of viewer the film may appeal to",
+      "• Assessment of the filmmaker(s) success – whether they achieved what they set out to do",
+      "• Star rating or score",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        23,
+        24,
+        25
+       ],
+       "guidance": [
+        "• Candidate writes a well-developed review of the film that they have studied using the prompts provided",
+        "• Ideas well developed",
+        "• Ideas well supported",
+        "• Clear and proficient expression",
+        "• Writing is structured and coherent",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+       ],
+       "guidance": [
+        "• Candidate writes a somewhat developed review of the film that they have studied using some or all of the prompts provided",
+        "• Some development of thought",
+        "• Some supporting evidence",
+        "• Has reasonably good expression, with some lapses",
+        "• Writes in an organised manner – at times loses some structure",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task, relies on summary",
+        "• Few, if any, insights",
+        "• Little or no reference to film",
+        "• Has poor expression, with many lapses",
+        "• Writes with little structure or coherence",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   6,
+   7
+  ]
+ },
+ {
+  "id": "jc-english-2026-hl-q3",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "B",
+  "questionRef": "2026 HL Q3",
+  "topicId": "jc-english-1-5",
+  "conceptId": "jc-english-analyse-three-aspects-above-extract-wizard",
+  "questionText": "Analyse three aspects of the above extract from, The Wizard of Oz, that you think make the text an appealing one for younger readers. Explain your suggestions with reference to the extract.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Wizard of Oz",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.0739,
+      0.1343,
+      0.9257,
+      0.8844
+     ]
+    }
+   ],
+   "attribution": "Baum, L, Frank, The Wizard of Oz. As printed in the SEC Junior Cycle English 2026 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 15,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 15 marks.",
+     "maxMarks": 15,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "guidance": [
+      "Expect candidates to analyse three aspects of the extract that they think make it appealing for younger readers. Candidates may refer to the content of the extract and/or to aspects of its style. Candidates should analyse three aspects, though not necessarily equally. Reward consistent focus on the task, development and support of ideas, fluency of expression and accuracy of language use. Expect candidates to support their views with reference to the extract.",
+      "Indicative material:",
+      "• Fantastical creatures – talking lions, scarecrows, tin men – appeal to the imagination of the child",
+      "• Witches commonly feature in children’s stories",
+      "• Sense of polarity of moral – good vs evil",
+      "• Sense of Dorothy’s ‘good’ character – helping others",
+      "• Happy ever after sense to the story – moral reward",
+      "• Sense of adventure",
+      "• Use of repetition",
+      "• Use of simple clear language",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        13,
+        14,
+        15
+       ],
+       "guidance": [
+        "• Candidate analyses clearly three aspects of the extract that the candidate thinks make the story appealing to younger readers",
+        "• Analyses each aspect fully though not necessarily equally",
+        "• Ideas well developed",
+        "• Ideas well supported",
+        "• Clear and proficient expression",
+        "• Writing is structured and coherent",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "guidance": [
+        "• Candidate analyses two or more aspects of the extract that candidate thinks make the story appealing to younger readers",
+        "• Provides some analysis of each aspect put forward",
+        "• Some development of thought",
+        "• Some supporting evidence",
+        "• Has reasonably good expression, with some lapses",
+        "• Writes in an organised manner – at times loses some structure",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task, relies on summary",
+        "• Few, if any, insights",
+        "• Little or no reference to text",
+        "• Has poor expression, with many lapses",
+        "• Writes with little structure or coherence",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   8,
+   9
+  ]
+ },
+ {
+  "id": "jc-english-2026-hl-q4",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "B",
+  "questionRef": "2026 HL Q4",
+  "topicId": "jc-english-1-1",
+  "conceptId": "jc-english-describe-key-moment-novel-studied-was",
+  "questionText": "Describe a key moment from a novel you have studied, that was vital to a character’s personal growth. Explain how this moment helped your chosen character to develop. Support your response with reference to your chosen novel.",
+  "kind": "rubric",
+  "totalMarks": 25,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 25 marks.",
+     "maxMarks": 25,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ],
+     "guidance": [
+      "Candidates should describe a key moment from a novel they have studied that was vital to a character’s personal growth. Candidates should explain how this moment helped their chosen character to develop. Candidates may refer to other parts of the novel to support their explanation. High level responses will show an understanding of the importance of this moment in revealing the authentic nature of this character. Reward consistent focus on the task, development and support of ideas, fluency of expression and accuracy of language use. Expect candidates to support their views with reference to their chosen novel. Candidates must use a novel on the list prescribed for study.",
+      "Indicative material:",
+      "• The character acts against the values of the time",
+      "• The moment brings about a change of viewpoint or thinking",
+      "• The character has to face strong forces in their world",
+      "• The moment initiates important action by the character that leads to reflection and consideration",
+      "• The moment fundamentally changes a character",
+      "• The character has another key rival to defeat",
+      "• The character has wanted to act this way for a long time but only in this moment do they find the strength",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        23,
+        24,
+        25
+       ],
+       "guidance": [
+        "• Candidate clearly describes a key moment from their chosen novel that was vital to a character’s personal growth",
+        "• Fully explains how this moment helped chosen character to develop",
+        "• Ideas well developed",
+        "• Ideas well supported",
+        "• Clear and proficient expression",
+        "• Writing is structured and coherent",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+       ],
+       "guidance": [
+        "• Candidate provides some description of a key moment from their chosen novel that was vital to a character’s personal growth",
+        "• Explains somewhat how this moment helped chosen character to develop",
+        "• Some development of thought",
+        "• Some supporting evidence",
+        "• Has reasonably good expression, with some lapses",
+        "• Writes in an organised manner – at times loses some structure",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task, relies on summary",
+        "• Few, if any, insights",
+        "• Little or no reference to novel",
+        "• Has poor expression, with many lapses",
+        "• Writes with little structure or coherence",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   10,
+   11
+  ]
+ },
+ {
+  "id": "jc-english-2026-hl-q5-a",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "C",
+  "questionRef": "2026 HL Q5(a)",
+  "topicId": "jc-english-1-2",
+  "conceptId": "jc-english-know-but-know-not-may-ophelia",
+  "questionText": "‘We know what we are but know not what we may be.’\n(Ophelia, Act 4 Scene 5, Hamlet.)",
+  "stem": "The following lines are from a selection of plays written by William Shakespeare. Explain what advice or reflection on life you think Shakespeare is sharing in these lines.",
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark response to each quotation by impression Ex 5 marks.",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": [
+      "Expect candidates to explain what advice or reflection on life they think Shakespeare is sharing in each quotation. Candidates should make good use of the quotation provided and extend their responses through their own personal reflection. Reward suggestions or interpretations within reason. Reward candidates who identify the figurative meaning behind each quotation. Reward fluency of expression and accuracy of language use.",
+      "Indicative responses:",
+      "• We are always learning and evolving as humans",
+      "• Unpredictable events in life can change us",
+      "• We don’t know what our full potential could be",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Very good response",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Good response",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable response",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Fair response",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor response",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of no merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   12
+  ]
+ },
+ {
+  "id": "jc-english-2026-hl-q5-b",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "C",
+  "questionRef": "2026 HL Q5(b)",
+  "topicId": "jc-english-1-2",
+  "conceptId": "jc-english-things-won-done-joy-soul-lies",
+  "questionText": "‘Things won are done; joy’s soul lies in the doing.’\n(Cressida, Act 1 Scene 2, Troilus and Cressida.)",
+  "stem": "The following lines are from a selection of plays written by William Shakespeare. Explain what advice or reflection on life you think Shakespeare is sharing in these lines.",
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark response to each quotation by impression Ex 5 marks.",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": [
+      "Expect candidates to explain what advice or reflection on life they think Shakespeare is sharing in each quotation. Candidates should make good use of the quotation provided and extend their responses through their own personal reflection. Reward suggestions or interpretations within reason. Reward candidates who identify the figurative meaning behind each quotation. Reward fluency of expression and accuracy of language use.",
+      "Indicative responses:",
+      "• Once the goal is achieved, it is finished; it is the process of achieving the goal that is enjoyable",
+      "• Joy comes not from external reward but from the act of doing",
+      "• We get more pleasure from the journey to get somewhere than from the arrival",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Very good response",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Good response",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable response",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Fair response",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor response",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of no merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   12
+  ]
+ },
+ {
+  "id": "jc-english-2026-hl-q5-c",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "C",
+  "questionRef": "2026 HL Q5(c)",
+  "topicId": "jc-english-1-2",
+  "conceptId": "jc-english-name-call-rose-any-other-name",
+  "questionText": "‘What’s in a name?\nThat which we call a rose\nBy any other name would smell as sweet.’\n(Juliet, Act 2 Scene 2, Romeo and Juliet.)",
+  "stem": "The following lines are from a selection of plays written by William Shakespeare. Explain what advice or reflection on life you think Shakespeare is sharing in these lines.",
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark response to each quotation by impression Ex 5 marks.",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": [
+      "Expect candidates to explain what advice or reflection on life they think Shakespeare is sharing in each quotation. Candidates should make good use of the quotation provided and extend their responses through their own personal reflection. Reward suggestions or interpretations within reason. Reward candidates who identify the figurative meaning behind each quotation. Reward fluency of expression and accuracy of language use.",
+      "Indicative responses:",
+      "• Real meaning comes through connection",
+      "• Names are arbitrary, a name does not indicate essence",
+      "• A name is just a label – it does not change the intrinsic nature of a thing/person",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Very good response",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Good response",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable response",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Fair response",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor response",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of no merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   12,
+   13
+  ]
+ },
+ {
+  "id": "jc-english-2026-hl-q5-d",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "C",
+  "questionRef": "2026 HL Q5(d)",
+  "topicId": "jc-english-1-2",
+  "conceptId": "jc-english-above-all-thine-own-self-true",
+  "questionText": "‘This above all: to thine own self be true,\nAnd it must follow, as night the day,\nThou canst not be false to any man.\n(Polonius, Act 1 Scene 3, Hamlet.)",
+  "stem": "The following lines are from a selection of plays written by William Shakespeare. Explain what advice or reflection on life you think Shakespeare is sharing in these lines.",
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark response to each quotation by impression Ex 5 marks.",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": [
+      "Expect candidates to explain what advice or reflection on life they think Shakespeare is sharing in each quotation. Candidates should make good use of the quotation provided and extend their responses through their own personal reflection. Reward suggestions or interpretations within reason. Reward candidates who identify the figurative meaning behind each quotation. Reward fluency of expression and accuracy of language use.",
+      "Indicative responses:",
+      "• What is most important is that you are true to your own self/beliefs/values",
+      "• One should be honest in one’s dealings with others",
+      "• Humans should be honest – straight dealing",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Very good response",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Good response",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable response",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Fair response",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor response",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of no merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   12,
+   13
+  ]
+ },
+ {
+  "id": "jc-english-2026-hl-q5-e",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "C",
+  "questionRef": "2026 HL Q5(e)",
+  "topicId": "jc-english-1-2",
+  "conceptId": "jc-english-web-our-life-mingled-yarn-good",
+  "questionText": "‘The web of our life is of a mingled yarn, good and ill together.’\n(French Lord, Act 4 Scene 3, All’s Well That Ends Well.)",
+  "stem": "The following lines are from a selection of plays written by William Shakespeare. Explain what advice or reflection on life you think Shakespeare is sharing in these lines.",
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark response to each quotation by impression Ex 5 marks.",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": [
+      "Expect candidates to explain what advice or reflection on life they think Shakespeare is sharing in each quotation. Candidates should make good use of the quotation provided and extend their responses through their own personal reflection. Reward suggestions or interpretations within reason. Reward candidates who identify the figurative meaning behind each quotation. Reward fluency of expression and accuracy of language use.",
+      "Indicative responses:",
+      "• Nothing in life is either all good or all bad",
+      "• Life is complex – the combination of good and bad",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Very good response",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Good response",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable response",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Fair response",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor response",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of no merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   12,
+   13
+  ]
+ },
+ {
+  "id": "jc-english-2026-hl-q6",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "C",
+  "questionRef": "2026 HL Q6",
+  "topicId": "jc-english-1-2",
+  "conceptId": "jc-english-shakespearean-drama-remains-important-people-today",
+  "questionText": "‘Shakespearean drama remains important for people today, as the characters deal with issues that continue to be relevant.’\nDescribe a key moment when a character, in a Shakespearean play you have studied, dealt with an issue that you think is still relevant today. Outline the issue and explain whether the character dealt with it effectively. Support your response with reference to your chosen play.",
+  "kind": "rubric",
+  "totalMarks": 25,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 25 marks.",
+     "maxMarks": 25,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ],
+     "guidance": [
+      "Expect candidates to describe a key moment when a character, in a Shakespearean play they have studied, dealt with an issue that they think is still relevant today. Allow for a broad interpretation of ‘relevant’. Candidates should explain whether the character in the key moment dealt with the issue effectively. Candidates may refer to other parts of the play to support their explanation. Reward consistent focus on the task, development and support of ideas, fluency of expression and accuracy of language use. Expect candidates to support their views with reference to the text. Candidates must use a Shakespearean play on the list prescribed for study.",
+      "Indicative material:",
+      "• Issue that was important in the play is still important now",
+      "• A theme in their play is more relevant than ever",
+      "• The actions of a character reflect similar actions taking place today",
+      "• Aspects of human behaviour and motivation can be relevant",
+      "• Aspects of human relationships can be relevant",
+      "• Character may/may not deal with the issue effectively",
+      "• Character could inflame problem",
+      "• Character could create additional problems as opposed to solutions",
+      "• Character’s manner of dealing with the issue could have unforeseen consequences",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        23,
+        24,
+        25
+       ],
+       "guidance": [
+        "• Candidate clearly describes a key moment when a character, in their chosen play, dealt with an issue that they think is still relevant today",
+        "• Fully explains whether the character in the key moment dealt with the issue effectively",
+        "• Ideas well developed",
+        "• Ideas well supported",
+        "• Clear and proficient expression",
+        "• Writing is structured and coherent",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+       ],
+       "guidance": [
+        "• Candidate provides some description of a key moment when a character, in their chosen play, dealt with an issue that they think is still relevant today",
+        "• Explains somewhat whether the character in the key moment dealt with the issue effectively",
+        "• Some development of thought",
+        "• Some supporting evidence",
+        "• Has reasonably good expression, with some lapses",
+        "• Writes in an organised manner – at times loses some structure",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task, relies on summary",
+        "• Few, if any, insights",
+        "• Little or no reference to play",
+        "• Has poor expression, with many lapses",
+        "• Writes with little structure or coherence",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   14,
+   15
+  ]
+ },
+ {
+  "id": "jc-english-2026-hl-q7",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "D",
+  "questionRef": "2026 HL Q7",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-world-great-explain-these-words-had",
+  "questionText": "‘The world is great’\nExplain why these words had such an impact on the speaker in this poem. Support your response with reference to the poem.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section D",
+   "title": "Envoi* in Chalk",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.0739,
+      0.1518,
+      0.9257,
+      0.512
+     ]
+    }
+   ],
+   "attribution": "Cullen, Emily. ‘Envoi in Chalk’. Conditional Perfect. Inverin, County Galway: Doire Press, 2019.. As printed in the SEC Junior Cycle English 2026 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 15,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 15 marks.",
+     "maxMarks": 15,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "guidance": [
+      "Candidates should explain why the phrase had such an impact on the speaker in the poem. Expect candidates to focus their discussion on the impact of this line throughout the poem. Candidates should demonstrate a good understanding of the poem. Reward consistent focus on the task, development and support of ideas, fluency of expression and accuracy of language use.",
+      "Indicative material:",
+      "• The speaker was experiencing hardship and the optimism of the message in chalk stopped them in their tracks",
+      "• The words lead the speaker to see the world in a different light",
+      "• The speaker uses the verb ‘snags’ to describe the way the phrase gives her a sudden awakening from her current state of mind",
+      "• The speaker uses personification to describe the world as ‘eyeballing Armageddon’. The phrase is a reminder that the world is also great",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        13,
+        14,
+        15
+       ],
+       "guidance": [
+        "• Candidate fully explains why the phrase had such an impact on the speaker in the poem",
+        "• Ideas well developed",
+        "• Ideas well supported",
+        "• Clear and proficient expression",
+        "• Writing is structured and coherent",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "guidance": [
+        "• Candidate gives some explanation of why the phrase had such an impact on the speaker of the poem",
+        "• Some development of thought",
+        "• Some supporting evidence",
+        "• Has reasonably good expression, with some lapses",
+        "• Writes in an organised manner – at times loses some structure",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task, relies on summary",
+        "• Few, if any, insights",
+        "• Little or no reference to the poem",
+        "• Has poor expression, with many lapses",
+        "• Writes with little structure or coherence",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   16,
+   17
+  ]
+ },
+ {
+  "id": "jc-english-2026-hl-q8",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "D",
+  "questionRef": "2026 HL Q8",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-imagine-been-asked-deliver-speech-fellow",
+  "questionText": "Imagine you have been asked to deliver a speech to fellow students about a poem that made you think more about how you view the world. Write the text of this speech below. Support your response with reference to the poem that you have chosen. You may not use the poem printed on this examination paper.",
+  "kind": "rubric",
+  "totalMarks": 20,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 20 marks.",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": [
+      "Expect candidates to frame their answer as a speech to be delivered to fellow students. Reward candidates who demonstrate how different aspects of their chosen poem helped them to think more about how they view the world. Allow for a broad interpretation of the phrase “how you view the world.” Reward consistent focus on the task, development and support of ideas, fluency of expression and accuracy of language use.",
+      "Indicative material:",
+      "• The poem challenged a belief or assumption – the poet presented a different perspective and made the candidate question own views",
+      "• The poem helped the candidate to see life from another person's perspective – the poem explores experiences, emotions, or struggles that may be different – the candidate explains how this increased empathy or understanding of others",
+      "• The poem highlighted an important issue in society – injustice, inequality, war, identity, nature, human relationships, etc. – candidate explains how the poet made this issue feel relevant and meaningful",
+      "• The imagery or language made the candidate perceive things differently – the candidate references a striking image, metaphor, symbol, etc. from the poem and explains how it changed the way the candidate thinks about a particular aspect of life or the world",
+      "• The poem made the candidate reflect on own life and values – describes what questions or ideas stayed with the candidate after reading the poem – the candidate explains whether the poem influenced attitudes, priorities, or understanding of what matters in life",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        18,
+        19,
+        20
+       ],
+       "guidance": [
+        "• Candidate writes a speech to be delivered to fellow students",
+        "• Discusses in detail a poem that made the candidate think more about how the candidate views the world",
+        "• Ideas well developed",
+        "• Ideas well supported",
+        "• Clear and proficient expression",
+        "• Writing is structured and coherent",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ],
+       "guidance": [
+        "• Features of a speech to be delivered to fellow students may be lacking or absent",
+        "• Discusses a poem that made the candidate think more about how the candidate views the world, though discussion may lack detail",
+        "• Some development of thought",
+        "• Some supporting evidence",
+        "• Has reasonably good expression, with some lapses",
+        "• Writes in an organised manner – at times loses some structure",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task, relies on summary",
+        "• Few, if any, insights",
+        "• Little or no reference to poem",
+        "• Has poor expression, with many lapses",
+        "• Writes with little structure or coherence",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   18,
+   19
+  ]
+ },
+ {
+  "id": "jc-english-2026-hl-q9",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "higher",
+  "section": "D",
+  "questionRef": "2026 HL Q9",
+  "topicId": "jc-english-1-6",
+  "conceptId": "jc-english-imagine-youth-group-been-invited-local",
+  "questionText": "Imagine your youth group has been invited by the local county council to select one of the posters below as part of a campaign to promote the participation of women, particularly girls, in sport. Write an email to your county council in which you:\n• identify your chosen poster\n• outline why you think your chosen poster is the better option. In your response you should refer to both the content and the visual aspects of the poster\n• suggest a slogan for your campaign to accompany your chosen poster\n• explain why you think that this slogan would be effective.",
+  "additionalTopicIds": [
+   "jc-english-2-0"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Poster A and Poster B",
+   "title": "Poster A and Poster B",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.0739,
+      0.276,
+      0.9257,
+      0.6513
+     ]
+    }
+   ],
+   "attribution": "HerSport.ie. As printed in the SEC Junior Cycle English 2026 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "rubric",
+  "totalMarks": 20,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 20 marks.",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": [
+      "Expect candidates to frame their answer as an email on behalf of their youth group to their county council. Expect candidates to select one of the posters as part of a campaign to promote the participation of women, particularly girls, in sport. Candidates should outline why they think that their chosen poster is the better option. Candidates are expected to refer to both the content and the visual aspects of the poster(s). Candidates may compare the posters. Candidates should suggest a slogan for their campaign to accompany their chosen poster. Reward creativity in suggested slogan. Candidates should explain why they think their slogan would be effective. Reward consistent focus on the task, development and support of ideas, fluency of expression and accuracy of language use.",
+      "Indicative material:",
+      "Poster A",
+      "• The tricolour Eiffel Tower is a strong clear visual that audiences will relate to",
+      "• The increase of just 1 woman to 66 is stark and will get attention - stark fact",
+      "• This visual is much clearer and will get more attention on social media",
+      "• The dark visual of the Paris sky allows the shining light on top of the Eiffel Tower to stand out as a symbol of the progress of female athletes",
+      "• Etc.",
+      "Poster B",
+      "• The contrast of black and white versus colour is attention grabbing",
+      "• The difference in colour reflects the difference in attitudes over time",
+      "• There is more statistical evidence that readers will find engaging",
+      "• Poster B has modern and recognisable athletes that will be relatable for an audience",
+      "• Etc.",
+      "Slogan",
+      "• Concise",
+      "• Catchy",
+      "• Clearly links the slogan to the chosen poster",
+      "• Use of alliteration, rhyme, etc.",
+      "• Clearly links the slogan to the campaign",
+      "• Etc.",
+      "Why candidate thinks that this slogan would be effective",
+      "• Explains how the slogan reinforces the main idea of the poster",
+      "• Shows that it makes the purpose of the campaign clear and memorable",
+      "• Explains that effective slogans are usually brief and easy to remember",
+      "• Explains how the wording would stay in the audience's mind after seeing the poster",
+      "• Slogan inspires concern, hope, pride, responsibility, empathy, etc.",
+      "• Explains how this emotional response encourages people to pay attention or take action",
+      "• The language, tone, style, etc. appeals to the specific audience",
+      "• The slogan uses simple language, direct address, a catchy phrase, etc.",
+      "• The slogan would motivate people to do something rather than simply inform them",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        18,
+        19,
+        20
+       ],
+       "guidance": [
+        "• Candidate writes a well-developed email on behalf of their youth group to their county council, paying close attention to conventions of formal email writing",
+        "• Effectively addresses all prompts provided",
+        "• Ideas well developed",
+        "• Ideas well supported",
+        "• Clear and proficient expression",
+        "• Writing is structured and coherent",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ],
+       "guidance": [
+        "• Evidence of a formal email on behalf of their youth group to their county council may be lacking or absent",
+        "• Addresses, to some extent, some or all the prompts provided",
+        "• Some development of thought",
+        "• Some supporting evidence",
+        "• Has reasonably good expression, with some lapses",
+        "• Writes in an organised manner – at times loses some structure",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task",
+        "• Few, if any, insights",
+        "• Little or no reference to poster",
+        "• Has poor expression, with many lapses",
+        "• Writes with little structure or coherence",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   20,
+   21
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q1-a",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q1(a)",
+  "topicId": "jc-english-1-6",
+  "conceptId": "jc-english-according-poster-food-red-fox-eat",
+  "questionText": "According to the poster, what food does a red fox eat?",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Section A",
+   "title": "Red Fox Facts",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1518,
+      0.9257,
+      0.8773
+     ]
+    }
+   ],
+   "attribution": "https://i.pinimg.com/736x/d3/0e/f3/d30ef3de0b95519ec71c70724d9a1782.jpg. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark Ex 5 marks in line with the table below.",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "guidance": [
+      "According to the poster, a red fox eats ‘mice, birds, voles, berries, acorns and plants.’",
+      "Candidates are expected to respond with the full range of foodstuffs, ‘mice, birds, voles, berries, acorns and plants’ for full marks."
+     ],
+     "bands": [
+      {
+       "label": "Good attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable attempt",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of no merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   5
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q1-b",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q1(b)",
+  "topicId": "jc-english-1-6",
+  "conceptId": "jc-english-according-poster-where-red-fox-live",
+  "questionText": "According to the poster, where does a red fox live?",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Section A",
+   "title": "Red Fox Facts",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1518,
+      0.9257,
+      0.8773
+     ]
+    }
+   ],
+   "attribution": "https://i.pinimg.com/736x/d3/0e/f3/d30ef3de0b95519ec71c70724d9a1782.jpg. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark Ex 5 marks in line with the table below.",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "guidance": [
+      "According to the poster, a red fox can ‘live in dens underground or in a cosy hollow above ground.’ The red fox also ‘can live in the countryside and in urban areas near houses.’",
+      "Candidates may reference either ‘the countryside and in urban areas near houses,’ or ‘dens underground or in a cosy hollow above ground’ or both for full marks."
+     ],
+     "bands": [
+      {
+       "label": "Good attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable attempt",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of no merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   5
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q1-c",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q1(c)",
+  "topicId": "jc-english-1-6",
+  "conceptId": "jc-english-opinion-makes-red-fox-good-survivor",
+  "questionText": "In your opinion, what makes the red fox a good survivor? Explain your answer with reference to the poster.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Section A",
+   "title": "Red Fox Facts",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1518,
+      0.9257,
+      0.8773
+     ]
+    }
+   ],
+   "attribution": "https://i.pinimg.com/736x/d3/0e/f3/d30ef3de0b95519ec71c70724d9a1782.jpg. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark Ex 5 marks in line with the table below.",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "guidance": [
+      "Expect candidates to express their opinion on what makes the red fox a good survivor. Expect candidates to focus their response on the information provided in the poster. A basic survival advantage and explanation is sufficient. Reward clear focus, development of ideas and clear expression.",
+      "Indicative material:",
+      "• They can eat a variety of food so they are not limited in the foods on which they can survive.",
+      "• They can live in a variety of places so they will be able to find shelter more easily.",
+      "• They can run very fast which means that they can evade predators and catch prey.",
+      "• They have lots of cubs which increases their chance of survival.",
+      "• They grow more fur in the autumn and winter allowing them to survive better in colder conditions.",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Good attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable attempt",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of no merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   5,
+   6
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q2-1",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q2 — name",
+  "topicId": "jc-english-2-1",
+  "conceptId": "jc-english-look-carefully-poster-red-fox-facts-name",
+  "questionText": "Look carefully at the poster “Red Fox Facts”, on page 3. You have been asked to make a short film about the life of a red fox.\n• Give your film a name.\n• Describe two scenes from your film. You should refer to storyline and sound for each scene.",
+  "additionalTopicIds": [
+   "jc-english-1-4"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Section A",
+   "title": "Red Fox Facts",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1518,
+      0.9257,
+      0.8773
+     ]
+    }
+   ],
+   "attribution": "https://i.pinimg.com/736x/d3/0e/f3/d30ef3de0b95519ec71c70724d9a1782.jpg. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-1-1",
+    "kind": "criterion",
+    "verbatim": "Name of film",
+    "marks": 2
+   }
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q2-2",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2026 OL Q2 — scenes",
+  "topicId": "jc-english-2-1",
+  "conceptId": "jc-english-look-carefully-poster-red-fox-facts-scenes",
+  "questionText": "Look carefully at the poster “Red Fox Facts”, on page 3. You have been asked to make a short film about the life of a red fox.\n• Give your film a name.\n• Describe two scenes from your film. You should refer to storyline and sound for each scene.",
+  "additionalTopicIds": [
+   "jc-english-1-4"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Section A",
+   "title": "Red Fox Facts",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1518,
+      0.9257,
+      0.8773
+     ]
+    }
+   ],
+   "attribution": "https://i.pinimg.com/736x/d3/0e/f3/d30ef3de0b95519ec71c70724d9a1782.jpg. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 18,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "scene-1",
+     "label": "Mark each scene by impression Ex 9 marks.",
+     "maxMarks": 9,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "guidance": [
+      "Expect candidates to describe two scenes from their film in detail. They should refer to storyline and sound for each scene, though not necessarily equally. Candidates may make use of the information from the poster “Red Fox Facts” on page 3 but are not limited to this. Reward clear focus, development of ideas and clear expression."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        8,
+        9
+       ],
+       "guidance": [
+        "• Candidate provides a clear description of a scene from their film",
+        "• Candidate makes clear reference to storyline and sound, though not necessarily equally",
+        "• Writing well structured",
+        "• Clear expression"
+       ]
+      },
+      {
+       "label": "Middle",
+       "marks": [
+        5,
+        6,
+        7
+       ],
+       "guidance": [
+        "• Provides a reasonable description of a scene from their film",
+        "• Makes some reference to storyline and/or sound",
+        "• Reasonably well structured",
+        "• Lapses in expression"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "• Doesn’t appear to understand task – drifts away from focus",
+        "• Poorly structured",
+        "• Poor expression"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "scene-2",
+     "label": "Mark each scene by impression Ex 9 marks.",
+     "maxMarks": 9,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        8,
+        9
+       ],
+       "guidance": [
+        "• Candidate provides a clear description of a scene from their film",
+        "• Candidate makes clear reference to storyline and sound, though not necessarily equally",
+        "• Writing well structured",
+        "• Clear expression"
+       ]
+      },
+      {
+       "label": "Middle",
+       "marks": [
+        5,
+        6,
+        7
+       ],
+       "guidance": [
+        "• Provides a reasonable description of a scene from their film",
+        "• Makes some reference to storyline and/or sound",
+        "• Reasonably well structured",
+        "• Lapses in expression"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "• Doesn’t appear to understand task – drifts away from focus",
+        "• Poorly structured",
+        "• Poor expression"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks each scene by impression on the grid it prints: the first grid is your scene 1, the second your scene 2. Place each in one band."
+   ]
+  },
+  "schemePages": [
+   6,
+   7
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q3-a",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2026 OL Q3(a)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-words-appear-bold-extract-printed-page",
+  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nAlmost",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Diary of Master Abraham Stoker",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.0739,
+      0.1565,
+      0.9257,
+      0.8652
+     ]
+    }
+   ],
+   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "never",
+   "nearly",
+   "over"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "point",
+    "verbatim": "nearly",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q3-b",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2026 OL Q3(b)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-words-appear-bold-extract-printed-page-q3-b",
+  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nEmbark",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Diary of Master Abraham Stoker",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.0739,
+      0.1565,
+      0.9257,
+      0.8652
+     ]
+    }
+   ],
+   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "stare",
+   "start",
+   "stop"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "point",
+    "verbatim": "start",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q3-c",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2026 OL Q3(c)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-words-appear-bold-extract-printed-page-q3-c",
+  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nMission",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Diary of Master Abraham Stoker",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.0739,
+      0.1565,
+      0.9257,
+      0.8652
+     ]
+    }
+   ],
+   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "chance",
+   "time",
+   "purpose"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "point",
+    "verbatim": "purpose",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q3-d",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2026 OL Q3(d)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-words-appear-bold-extract-printed-page-q3-d",
+  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nSelected",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Diary of Master Abraham Stoker",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.0739,
+      0.1565,
+      0.9257,
+      0.8652
+     ]
+    }
+   ],
+   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "chosen",
+   "forgotten",
+   "ignored"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "point",
+    "verbatim": "chosen",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q3-e",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2026 OL Q3(e)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-words-appear-bold-extract-printed-page-q3-e",
+  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nDesired",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Diary of Master Abraham Stoker",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.0739,
+      0.1565,
+      0.9257,
+      0.8652
+     ]
+    }
+   ],
+   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "regretted",
+   "wanted",
+   "hated"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-e-1",
+    "kind": "point",
+    "verbatim": "wanted",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q4-a",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2026 OL Q4(a)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-bram-going-travel-holyhead",
+  "questionText": "How is Bram going to travel to Holyhead?",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Diary of Master Abraham Stoker",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.0739,
+      0.1565,
+      0.9257,
+      0.8652
+     ]
+    }
+   ],
+   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark Ex 5 marks in line with the table below.",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "guidance": [
+      "Expect candidates to clearly state how Bram will travel to Holyhead. Candidates must make reference to travelling by carriage and by steamboat to Holyhead for full marks."
+     ],
+     "bands": [
+      {
+       "label": "Good attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable attempt",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of no merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   9
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q4-b",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2026 OL Q4(b)",
+  "topicId": "jc-english-1-5",
+  "conceptId": "jc-english-reading-bram-diary-entry-describe-bram",
+  "questionText": "From your reading of Bram’s diary entry, how would you describe Bram’s character? Give reasons for your answer.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Diary of Master Abraham Stoker",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.0739,
+      0.1565,
+      0.9257,
+      0.8652
+     ]
+    }
+   ],
+   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 10 marks.",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Expect candidates to clearly describe Bram’s character. Expect candidates to give two or more reasons for their description and to support their reasons using evidence from the extract. Reward clear focus, development of ideas and clear expression.",
+      "Indicative material:",
+      "• Bram is an adventurous person: he speaks about ‘embark(ing) on a brand-new adventure’.",
+      "• He is excited about the prospect of travel, ‘Isn’t it simply thrilling?’",
+      "• Bram is easily bored: he describes his school as ‘famously boring’ and is glad to be leaving it for a while, ‘goodbye and good riddance for a few days.’",
+      "• He is a good friend: he welcomes the idea of bringing Molly Malone with him to London, ‘I have selected who else but my best friend and fellow adventurer…Miss Molly Malone!’",
+      "• He likes writing: ‘I have long desired to become a writer’.",
+      "• Bram is intelligent, as shown by his well-written diary entry and its use of rhetorical questions, exclamation marks, and humour.",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "• Candidate describes Bram’s character well and gives two or more clear reasons for their description",
+        "• Good use of supporting evidence from the text",
+        "• Writing well structured",
+        "• Clear expression",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Middle",
+       "marks": [
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Describes Bram’s character and gives one or more reasons for their description",
+        "• Some use of supporting evidence from the text",
+        "• Reasonably well structured",
+        "• Lapses in expression",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Doesn’t appear to understand task – drifts away from focus",
+        "• Little or no supporting evidence from the text",
+        "• Poorly structured",
+        "• Poor expression",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   9,
+   10
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q5",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2026 OL Q5",
+  "topicId": "jc-english-2-1",
+  "conceptId": "jc-english-imagine-been-exciting-journey-write-diary",
+  "questionText": "Imagine you have been on an exciting journey. Write a diary entry describing your thoughts and feelings about this journey.",
+  "kind": "rubric",
+  "totalMarks": 15,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 15 marks.",
+     "maxMarks": 15,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "guidance": [
+      "Expect candidates to write a diary entry about an exciting journey which they imagine having been on. Candidates should describe their thoughts and feelings about this journey. Reward engagement with the features of a diary entry: personal point of view, reflective tone throughout and appropriate register. Absence of diary conventions should not be overly penalised."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        14,
+        15
+       ],
+       "guidance": [
+        "• Candidate writes a diary entry, clearly referencing an exciting journey which they imagine having been on",
+        "• Candidate effectively describes their thoughts and feelings about this journey",
+        "• Writing well structured",
+        "• Clear/lively/convincing expression",
+        "• Good sense of appropriate register",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Middle",
+       "marks": [
+        9,
+        10,
+        11,
+        12,
+        13
+       ],
+       "guidance": [
+        "• Some reference made to an exciting journey which they imagine having been on, though diary conventions may be absent",
+        "• Some description of thoughts and feelings about this journey",
+        "• Reasonably well structured",
+        "• Lapses in expression",
+        "• Some sense of appropriate register",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Doesn’t appear to understand task – drifts away from focus",
+        "• Poorly structured",
+        "• Poor expression",
+        "• No sense of appropriate register",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   11
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q6-a",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2026 OL Q6(a)",
+  "topicId": "jc-english-1-1",
+  "conceptId": "jc-english-name-novel-short-story-studied-takes",
+  "questionText": "Name a novel or short story you have studied that takes place in an interesting time and place.",
+  "stem": "Read parts (a), (b) and (c) before starting your answer.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-a-1",
+    "kind": "criterion",
+    "verbatim": "Name of novel or short story",
+    "marks": 1
+   },
+   {
+    "id": "q6-a-2",
+    "kind": "criterion",
+    "verbatim": "Name of author",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q6-b",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2026 OL Q6(b)",
+  "topicId": "jc-english-1-1",
+  "conceptId": "jc-english-describe-interesting-about-time-place-novel",
+  "questionText": "Describe what is interesting about the time and place in which this novel or short story takes place.",
+  "stem": "Read parts (a), (b) and (c) before starting your answer.",
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 8 marks.",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Expect candidates to clearly describe what was interesting about the time and place of the chosen novel or short story. Expect candidates to refer to the chosen novel or short story to support their response. Time and place need not be addressed equally. Reference to the general setting may be accepted. Reward clear focus, development of ideas and clear expression."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "• Candidate provides a clear description of what was interesting about the time and place of the novel or short story",
+        "• Good use of supporting material from the novel or short story",
+        "• Writing well structured",
+        "• Clear expression"
+       ]
+      },
+      {
+       "label": "Middle",
+       "marks": [
+        5,
+        6
+       ],
+       "guidance": [
+        "• Provides a reasonable description of what was interesting about the time and place of the novel or short story",
+        "• Some use of supporting material from the novel or short story",
+        "• Reasonably well structured",
+        "• Lapses in expression"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "• Doesn’t appear to understand task – drifts away from focus",
+        "• Little or no supporting material from the novel or short story",
+        "• Poorly structured",
+        "• Poor expression"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   12
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q6-c",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2026 OL Q6(c)",
+  "topicId": "jc-english-1-1",
+  "conceptId": "jc-english-imagine-had-live-world-chosen-novel",
+  "questionText": "Imagine you had to live in the world of your chosen novel or short story. Explain why you would or would not like living in this world. Give reasons for your answer.",
+  "stem": "Read parts (a), (b) and (c) before starting your answer.",
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 10 marks.",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Expect candidates to express whether or not they would like to live in the world of the novel or short story. They may express an opinion that is somewhere between the two. Candidates should explain their answer, giving two or more reasons to support their response. Reward clear focus, development of ideas and clear expression."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "• Candidate states their opinion as to whether or not they would like to live in the world of the novel or short story and clearly explains two or more reasons for their opinion",
+        "• Good use of supporting material from the novel or short story",
+        "• Writing well structured",
+        "• Clear expression",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Middle",
+       "marks": [
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• States whether they would or would not like to live in the world of the novel or short story, giving one well- developed reason or two or more less well-developed reasons",
+        "• Some use of supporting material from the novel or short story",
+        "• Reasonably well structured",
+        "• Lapses in expression",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Doesn’t appear to understand task – drifts away from focus",
+        "• Little or no supporting material from the novel or short story",
+        "• Poorly structured",
+        "• Poor expression",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   13
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q7-a",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2026 OL Q7(a)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-lay-carpet-rich-rare-beneath-trees",
+  "questionText": "‘To lay a carpet, rich and rare,\nBeneath the trees without a care’",
+  "stem": "In each case below, tick ✓ the box that identifies the correct poetic technique as used in the poem. Tick one box only in each case.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Leaves",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.0739,
+      0.1713,
+      0.9257,
+      0.695
+     ]
+    }
+   ],
+   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "simile",
+   "end rhyme",
+   "sibilance"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-a-1",
+    "kind": "point",
+    "verbatim": "end rhyme",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q7-b",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2026 OL Q7(b)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-content-sleep-work-well-done",
+  "questionText": "‘Content to sleep, their work well done’",
+  "stem": "In each case below, tick ✓ the box that identifies the correct poetic technique as used in the poem. Tick one box only in each case.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Leaves",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.0739,
+      0.1713,
+      0.9257,
+      0.695
+     ]
+    }
+   ],
+   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "personification",
+   "end rhyme",
+   "sibilance"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-b-1",
+    "kind": "point",
+    "verbatim": "personification",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q7-c",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2026 OL Q7(c)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-twisting-turning",
+  "questionText": "‘Twisting, turning…’",
+  "stem": "In each case below, tick ✓ the box that identifies the correct poetic technique as used in the poem. Tick one box only in each case.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Leaves",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.0739,
+      0.1713,
+      0.9257,
+      0.695
+     ]
+    }
+   ],
+   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "onomatopoeia",
+   "assonance",
+   "alliteration"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-c-1",
+    "kind": "point",
+    "verbatim": "alliteration",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q7-d",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2026 OL Q7(d)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-trees-stand-stark",
+  "questionText": "‘… trees stand stark…’",
+  "stem": "In each case below, tick ✓ the box that identifies the correct poetic technique as used in the poem. Tick one box only in each case.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Leaves",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.0739,
+      0.1713,
+      0.9257,
+      0.695
+     ]
+    }
+   ],
+   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "enjambment",
+   "simile",
+   "sibilance"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-d-1",
+    "kind": "point",
+    "verbatim": "sibilance",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q7-e",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2026 OL Q7(e)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-wait-like-children-snow",
+  "questionText": "‘To wait, like children, for the snow’",
+  "stem": "In each case below, tick ✓ the box that identifies the correct poetic technique as used in the poem. Tick one box only in each case.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Leaves",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.0739,
+      0.1713,
+      0.9257,
+      0.695
+     ]
+    }
+   ],
+   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "simile",
+   "repetition",
+   "onomatopoeia"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-e-1",
+    "kind": "point",
+    "verbatim": "simile",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q8-a",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2026 OL Q8(a)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-picture-poet-give-leaves-stanza",
+  "questionText": "What picture does the poet give us of the leaves in stanza 1?",
+  "stem": "Look carefully again at the poem, “Leaves”, on page 15. Answer the questions below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Leaves",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.0739,
+      0.1713,
+      0.9257,
+      0.695
+     ]
+    }
+   ],
+   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark Ex 5 marks in line with the table below.",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "guidance": [
+      "Expect candidates to focus their description on the leaves in stanza 1: falling quietly to the ground, resting there like a luxurious carpet, carefree, sleeping peacefully, colourful, sun-drenched, etc."
+     ],
+     "bands": [
+      {
+       "label": "Good attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable attempt",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of no merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   15
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q8-b",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2026 OL Q8(b)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-journey-leaves-stanza",
+  "questionText": "What journey do the leaves go on in stanza 2?",
+  "stem": "Look carefully again at the poem, “Leaves”, on page 15. Answer the questions below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Leaves",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.0739,
+      0.1713,
+      0.9257,
+      0.695
+     ]
+    }
+   ],
+   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark Ex 5 marks in line with the table below.",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "guidance": [
+      "Expect candidates to focus their description on the journey the leaves make in stanza 2: flying wildly in the air, twisting, turning, dropping exhausted to the earth, waiting for snow/winter, etc."
+     ],
+     "bands": [
+      {
+       "label": "Good attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable attempt",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of no merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   15
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q9-a",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2026 OL Q9(a)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-name-poem-poet",
+  "questionText": "Name the poem and the poet.",
+  "stem": "Choose a memorable poem that you have studied. You may not use the poem printed on this paper.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q9-a-1",
+    "kind": "criterion",
+    "verbatim": "Name of poem",
+    "marks": 1
+   },
+   {
+    "id": "q9-a-2",
+    "kind": "criterion",
+    "verbatim": "Name of poet",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q9-b",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2026 OL Q9(b)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-explain-poet-made-poem-memorable-answer",
+  "questionText": "Explain how the poet made this poem memorable. In your answer, you should refer to the theme and imagery in your chosen poem.",
+  "stem": "Choose a memorable poem that you have studied. You may not use the poem printed on this paper.",
+  "kind": "rubric",
+  "totalMarks": 18,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 18 marks.",
+     "maxMarks": 18,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ],
+     "guidance": [
+      "Expect candidates to clearly explain how the poet made the poem memorable. The candidates should make clear reference to the theme and imagery in the chosen poem in the course of their answer. Reward clear focus, development of ideas and clear expression."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        16,
+        17,
+        18
+       ],
+       "guidance": [
+        "• Candidate clearly explains how the poet made the chosen poem memorable",
+        "• Candidate makes clear reference to the theme and imagery of the chosen poem",
+        "• Good use of supporting material from the chosen poem",
+        "• Writing well structured",
+        "• Clear expression",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Middle",
+       "marks": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "guidance": [
+        "• Gives a reasonable explanation of how the poet made the chosen poem memorable",
+        "• Makes some reference to the theme and imagery of their chosen poem",
+        "• Some use of supporting material from the chosen poem",
+        "• Reasonably well structured",
+        "• Lapses in expression",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "guidance": [
+        "• Doesn’t appear to understand task – drifts away from focus",
+        "• Little or no supporting material from chosen poem",
+        "• Poorly structured",
+        "• Poor expression",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   15,
+   16
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q10-a",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "D",
+  "questionRef": "2026 OL Q10(a)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-jesse-sometimes-comes-swimming-pool-looks",
+  "questionText": "Jesse sometimes comes to the swimming pool and looks at the moon.",
+  "stem": "Based on your reading of the drama extract, on pages 20 and 21, decide if each of the five statements below are true or false. Choose the correct answer by placing a tick ✓ in the appropriate box.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section D",
+   "title": "When We Imagine",
+   "pages": [
+    20,
+    21
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.0739,
+      0.1556,
+      0.9257,
+      0.8709
+     ]
+    },
+    {
+     "p": 21,
+     "r": [
+      0.0739,
+      0.0679,
+      0.9257,
+      0.3051
+     ]
+    }
+   ],
+   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-a-1",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q10-b",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "D",
+  "questionRef": "2026 OL Q10(b)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-before-particular-night-felix-regularly-let",
+  "questionText": "Before this particular night, Felix regularly let his mind wander and imagine things.",
+  "stem": "Based on your reading of the drama extract, on pages 20 and 21, decide if each of the five statements below are true or false. Choose the correct answer by placing a tick ✓ in the appropriate box.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section D",
+   "title": "When We Imagine",
+   "pages": [
+    20,
+    21
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.0739,
+      0.1556,
+      0.9257,
+      0.8709
+     ]
+    },
+    {
+     "p": 21,
+     "r": [
+      0.0739,
+      0.0679,
+      0.9257,
+      0.3051
+     ]
+    }
+   ],
+   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-b-1",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q10-c",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "D",
+  "questionRef": "2026 OL Q10(c)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-first-felix-very-excited-get-float",
+  "questionText": "At first, Felix is very excited to get on the float.",
+  "stem": "Based on your reading of the drama extract, on pages 20 and 21, decide if each of the five statements below are true or false. Choose the correct answer by placing a tick ✓ in the appropriate box.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section D",
+   "title": "When We Imagine",
+   "pages": [
+    20,
+    21
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.0739,
+      0.1556,
+      0.9257,
+      0.8709
+     ]
+    },
+    {
+     "p": 21,
+     "r": [
+      0.0739,
+      0.0679,
+      0.9257,
+      0.3051
+     ]
+    }
+   ],
+   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-c-1",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q10-d",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "D",
+  "questionRef": "2026 OL Q10(d)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-jesse-asks-felix-imagine-own-beach",
+  "questionText": "Jesse asks Felix to imagine his own beach.",
+  "stem": "Based on your reading of the drama extract, on pages 20 and 21, decide if each of the five statements below are true or false. Choose the correct answer by placing a tick ✓ in the appropriate box.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section D",
+   "title": "When We Imagine",
+   "pages": [
+    20,
+    21
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.0739,
+      0.1556,
+      0.9257,
+      0.8709
+     ]
+    },
+    {
+     "p": 21,
+     "r": [
+      0.0739,
+      0.0679,
+      0.9257,
+      0.3051
+     ]
+    }
+   ],
+   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-d-1",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q10-e",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "D",
+  "questionRef": "2026 OL Q10(e)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-jesse-felix-enjoy-time-together-evening",
+  "questionText": "Jesse and Felix enjoy their time together that evening.",
+  "stem": "Based on your reading of the drama extract, on pages 20 and 21, decide if each of the five statements below are true or false. Choose the correct answer by placing a tick ✓ in the appropriate box.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section D",
+   "title": "When We Imagine",
+   "pages": [
+    20,
+    21
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.0739,
+      0.1556,
+      0.9257,
+      0.8709
+     ]
+    },
+    {
+     "p": 21,
+     "r": [
+      0.0739,
+      0.0679,
+      0.9257,
+      0.3051
+     ]
+    }
+   ],
+   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-e-1",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q11-a",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "D",
+  "questionRef": "2026 OL Q11(a)",
+  "topicId": "jc-english-1-5",
+  "conceptId": "jc-english-describe-relationship-between-felix-jesse-refer",
+  "questionText": "Describe the relationship between Felix and Jesse. Refer to the extract to support your answer.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section D",
+   "title": "When We Imagine",
+   "pages": [
+    20,
+    21
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.0739,
+      0.1556,
+      0.9257,
+      0.8709
+     ]
+    },
+    {
+     "p": 21,
+     "r": [
+      0.0739,
+      0.0679,
+      0.9257,
+      0.3051
+     ]
+    }
+   ],
+   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 10 marks.",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Expect candidates to clearly describe the relationship between Felix and Jesse. They should base their description on the information provided in the extract. Reward clear focus, development of ideas and clear expression.",
+      "Indicative material:",
+      "• Felix and Jesse are good friends: they are spending the evening together.",
+      "• They confide in each other: ‘I come here to the swimming pool by myself sometimes, stare up at the moon from my float and imagine things.’",
+      "• They have a supportive relationship: ‘In your imagination you can go there! You can do anything! Go for it.’",
+      "• They have a fun-loving relationship: ‘Felix laughs. Jesse is laughing as well.’",
+      "• They have a trusting relationship: ‘ “Get on my float and close your eyes.” Felix goes into the pool, climbs on top of the float and closes his eyes.’",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "• Candidate fully describes the relationship between Felix and Jesse",
+        "• Good use of supporting evidence from the text",
+        "• Writing well structured",
+        "• Clear expression",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Middle",
+       "marks": [
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Gives a limited description of the relationship between Felix and Jesse",
+        "• Some use of supporting evidence from the text",
+        "• Reasonably well structured",
+        "• Lapses in expression",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Doesn’t appear to understand task – drifts away from focus",
+        "• Little or no supporting evidence from the text",
+        "• Poorly structured",
+        "• Poor expression",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   17,
+   18
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q11-b",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "D",
+  "questionRef": "2026 OL Q11(b)",
+  "topicId": "jc-english-2-1",
+  "conceptId": "jc-english-imagine-felix-like-thank-jesse-encouragement",
+  "questionText": "Imagine you are Felix. You would like to thank Jesse for her encouragement at the swimming pool. Write the content of a voice message you would send to Jesse’s phone to thank her.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section D",
+   "title": "When We Imagine",
+   "pages": [
+    20,
+    21
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.0739,
+      0.1556,
+      0.9257,
+      0.8709
+     ]
+    },
+    {
+     "p": 21,
+     "r": [
+      0.0739,
+      0.0679,
+      0.9257,
+      0.3051
+     ]
+    }
+   ],
+   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 10 marks.",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Candidates are required to write the content of a voice message of thanks from Felix to Jesse. Candidates should adopt the persona of Felix. Expect an informal tone. Candidates may present a variety of thoughts and feelings in this message. Reward relevant responses where the candidate expresses his gratitude.",
+      "Indicative material:",
+      "• Felix thanks Jesse for inviting him to spend the evening at the swimming pool.",
+      "• Felix thanks Jesse for encouraging him to use his imagination.",
+      "• He expresses his new-found openness to possibility following the evening.",
+      "• Felix gives another example of how he has used his imagination since the swimming pool visit.",
+      "• He suggests meeting up again soon.",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "• Candidate writes the content of a relevant voice message in the persona of Felix, expressing his thanks for Jesse’s encouragement",
+        "• Writing well structured",
+        "• Clear expression",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Middle",
+       "marks": [
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Candidate writes a message, showing some expression of Felix’s gratitude for Jesse’s encouragement",
+        "• Reasonably well structured",
+        "• Lapses in expression",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Doesn’t appear to understand task – drifts away from focus",
+        "• Poorly structured",
+        "• Poor expression",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   19
+  ]
+ },
+ {
+  "id": "jc-english-2026-ol-q12-a",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "D",
+  "questionRef": "2026 OL Q12(a)",
+  "topicId": "jc-english-1-2",
+  "conceptId": "jc-english-name-film-play-name-two-characters",
+  "questionText": "Name the film or play. Name two characters who have an important relationship in your chosen film or play.",
+  "stem": "Read both parts of the question carefully before starting your answer. Choose a film or play you have studied and answer parts (a) and (b) below. You may not use the extract printed on pages 20 and 21.",
+  "additionalTopicIds": [
+   "jc-english-1-4"
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q12-a-1",
+    "kind": "criterion",
+    "verbatim": "Name of film or play",
+    "marks": 1
+   },
+   {
+    "id": "q12-a-2",
+    "kind": "criterion",
+    "verbatim": "Name of characters",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "(1 mark for each character)"
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2026-ol-q12-b",
+  "subjectId": "jc-english",
+  "year": 2026,
+  "level": "ordinary",
+  "section": "D",
+  "questionRef": "2026 OL Q12(b)",
+  "topicId": "jc-english-1-2",
+  "conceptId": "jc-english-describe-was-important-relationship-chosen-film",
+  "questionText": "Describe why this was an important relationship in your chosen film or play. Refer to the film or play to support your answer.",
+  "stem": "Read both parts of the question carefully before starting your answer. Choose a film or play you have studied and answer parts (a) and (b) below. You may not use the extract printed on pages 20 and 21.",
+  "additionalTopicIds": [
+   "jc-english-1-4"
+  ],
+  "kind": "rubric",
+  "totalMarks": 17,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 17 marks.",
+     "maxMarks": 17,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ],
+     "guidance": [
+      "Expect candidates to describe why the relationship between the two characters was important in the film or play. Candidates should refer to their chosen film or play to support their answer. Reward clear focus, development of ideas and clear expression.",
+      "Indicative material:",
+      "• The relationship leads to conflict in the film or play making it more exciting.",
+      "• The relationship between the two characters is heart-warming and memorable making the film or play pleasant to watch and/or creating an emotional impact.",
+      "• The relationship reveals a lot about the individual characters making the film or play more interesting.",
+      "• The relationship brings about comedic moments in the film or play making it more entertaining.",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        15,
+        16,
+        17
+       ],
+       "guidance": [
+        "• Candidate clearly describes why their chosen relationship was an important relationship in the film or play",
+        "• Good use of supporting material from the chosen film or play",
+        "• Writing well structured",
+        "• Clear expression",
+        "• Proficient spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Middle",
+       "marks": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "guidance": [
+        "• Gives a reasonable description of why their chosen relationship was an important relationship in the film or play",
+        "• Some use of supporting material from the chosen film or play",
+        "• Reasonably well structured",
+        "• Lapses in expression",
+        "• Reasonable spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Doesn’t appear to understand task – drifts away from focus",
+        "• Little or no supporting material from the chosen film or play",
+        "• Poorly structured",
+        "• Poor expression",
+        "• Poor spelling and written punctuation"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   20,
+   21
+  ]
+ }
+]
