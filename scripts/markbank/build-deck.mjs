@@ -924,6 +924,19 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
       }
       continue;
     }
+    // Junior Cycle English marks some short answers "in line with the table below", a table of single printed
+    // marks ("Good attempt 5 | Reasonable attempt 3 | Poor attempt 2 | Attempt of no merit 0"): there is no 4
+    // or 1 to place an answer on. Such a criterion is placed on exactly its printed marks, 0 and the top
+    // included, one band per mark. Junior Cycle English only (jc/groundwork/REQUESTS.md, 15 Dec 2026).
+    if (SUBJECT_ID === 'jc-english' && k.bands?.length && k.bands.every(b => b.marks?.length === 1)) {
+      const printed = k.bands.map(b => b.marks[0]).sort((a, b) => a - b);
+      const placed = [...allowed].sort((a, b) => a - b);
+      if (new Set(printed).size !== printed.length || printed[0] !== 0 || printed[printed.length - 1] !== k.maxMarks
+        || placed.length !== printed.length || placed.some((m, i) => m !== printed[i])) {
+        return `${k.label} is not placed on exactly its printed marks, 0 to ${k.maxMarks}`;
+      }
+      continue;
+    }
     if (allowed.length !== k.maxMarks + 1 || allowed.some((m, i) => m !== i)) return `${k.label} is not placed on every mark from 0 to ${k.maxMarks}`;
     if (k.bands) {
       const marks = k.bands.flatMap(b => b.marks).sort((a, b) => a - b);
@@ -2061,7 +2074,7 @@ for (const c of cards) {
     year: ${c.year}, level: ${q(c.level)},
     paperFileid: ${fileid ? q(fileid) : 'null'},
     schemeCitation: ${q(`Marking grid quoted from the SEC marking scheme, ${SUBJECT.title} ${c.year} ${LEVEL_WORD[c.level] ?? 'Higher'} Level${deferredCard(SUBJECT_ID, c) ? ', deferred examination' : ''}, ${pages} — © State Examinations Commission.`)},
-    id: ${q(c.id)}, topicId: ${q(c.topicId)}, conceptId: ${q(c.conceptId)},
+    id: ${q(c.id)}, topicId: ${q(c.topicId)},${isJuniorDeck(SUBJECT_ID) && c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
     questionText: ${q(c.questionText)},
     totalMarks: ${c.totalMarks},
