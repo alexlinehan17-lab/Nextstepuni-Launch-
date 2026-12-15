@@ -555,6 +555,31 @@ class Author:
                           f'The paper prints it on page {ask.page} of the '
                           f'question booklet.'),
             })
+            # Keep each explicitly priced vowel/justification component independently claimable.
+            # Labels are literal words from the source note; the full Arabic answer stays intact.
+            component_sources = [
+                (('2 marks for the correct vowel, and 1 mark for the justification',),
+                 ('correct vowel', 'justification')),
+                (('2 marks allocated for each ending accent and 1 mark for the justification',),
+                 ('ending accent', 'justification')),
+                (('2 marks for the vowel, and 1 mark for the justification',),
+                 ('vowel', 'justification')),
+                (('2 marks for the correct vowel ending.', '1 mark for grammatical justification'),
+                 ('correct vowel ending', 'grammatical justification')),
+            ]
+            source_note = re.sub(r'\s+', ' ', notes)
+            component_matches = [labels for phrases, labels in component_sources
+                                 if all(phrase in source_note for phrase in phrases)]
+            assert len(component_matches) <= 1, (ref, notes)
+            if component_matches:
+                criterion = self.cards[-1]['rows'][0]
+                assert marks == 3 and criterion['kind'] == 'point', (ref, criterion)
+                ending_label, reason_label = component_matches[0]
+                criterion.update(kind='criterion', permittedMarks=[0, 1, 2, 3],
+                                 parts=[{'id': 'vowel', 'verbatim': ending_label,
+                                         'marks': 2, 'permittedMarks': [0, 2]},
+                                        {'id': 'justification', 'verbatim': reason_label,
+                                         'marks': 1, 'permittedMarks': [0, 1]}])
             self.covered.add(ref)
 
     def parsing(self, P, S, year, level, ask, topic):

@@ -989,7 +989,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(أ) يا منير، أين الدراجة؟",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "منيرُ: منادى مبني على الضم (علم)", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"" },
+    { id: "r-1", kind: "criterion", verbatim: "منيرُ: منادى مبني على الضم (علم)", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"correct vowel","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2016-hl-q11-a-line",
@@ -1011,7 +1011,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ب) لن تنصرف الطالبات قبل الفرصة.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "تنصرفَ: فعل مضارع منصوب بلن وعلامة نصبه الفتحة الظاهرة على آخره", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"" },
+    { id: "r-1", kind: "criterion", verbatim: "تنصرفَ: فعل مضارع منصوب بلن وعلامة نصبه الفتحة الظاهرة على آخره", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"correct vowel","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2016-hl-q11-b-line",
@@ -1033,7 +1033,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ج) يتعلم الأساتذة أساليب جديدة في التدريس كل سنة.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "جديدةً: صفة منصوبة وعلامة نصبها الفتحة الظاهرة على آخرها", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"" },
+    { id: "r-1", kind: "criterion", verbatim: "جديدةً: صفة منصوبة وعلامة نصبها الفتحة الظاهرة على آخرها", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"correct vowel","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2016-hl-q11-c-line",
@@ -1055,7 +1055,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(د) عد إلى منزلك قبل صلاة الظهر.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "عدْ: فعل أمر مبنى على السكون", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"" },
+    { id: "r-1", kind: "criterion", verbatim: "عدْ: فعل أمر مبنى على السكون", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"correct vowel","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2016-hl-q11-d-line",
@@ -1077,7 +1077,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ه) عالج الطبيب المريضات.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "المريضاتِ: جمع مؤنث سالم منصوب وعلامة نصبه الكسرة الظاهرة على آخره", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"" },
+    { id: "r-1", kind: "criterion", verbatim: "المريضاتِ: جمع مؤنث سالم منصوب وعلامة نصبه الكسرة الظاهرة على آخره", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"(2 marks for the correct vowel, and 1 mark for the justification.)\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"correct vowel","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2016-hl-q11-e-line",
@@ -4393,7 +4393,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(أ) لن نذهب إلى السوق في الصباح.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "نذهبَ: فعل مضارع منصوب وعلامة نصبه الفتحة الظاهرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "نذهبَ: فعل مضارع منصوب وعلامة نصبه الفتحة الظاهرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2019-hl-q11-a-line",
@@ -4415,7 +4415,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ب) من يظلم الناس يظلم.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "يظلمُ: فعل مضارع مبني للمجهول مرفوع وعلامة رفعه الضمة الظاهرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "يظلمُ: فعل مضارع مبني للمجهول مرفوع وعلامة رفعه الضمة الظاهرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2019-hl-q11-b-line",
@@ -4437,7 +4437,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ج) أعتقد أن الشباك مكسور.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "مكسورٌ: خبر أنّ مرفوع بتنوين الضم", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "مكسورٌ: خبر أنّ مرفوع بتنوين الضم", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2019-hl-q11-c-line",
@@ -4459,7 +4459,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(د) لم يحضر الاجتماع إلا موظفة.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "موظفةً: مستثنى منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "موظفةً: مستثنى منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2019-hl-q11-d-line",
@@ -4481,7 +4481,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ه) جَلَستُ وضوء القمر.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "ضوءَ : مَفعول معه منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "ضوءَ : مَفعول معه منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2019-hl-q11-e-line",
@@ -5542,7 +5542,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(أ) لم يحضر إلّا موظف واحد.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "موظفاً: مستثنى منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "موظفاً: مستثنى منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2020-hl-q11-a-line",
@@ -5564,7 +5564,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ب) هل عادت سميرة سعيدة بعد رحلتها إلى لندن؟",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "سعيدةً: حال منصوب وعلامة نصبه الفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "سعيدةً: حال منصوب وعلامة نصبه الفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2020-hl-q11-b-line",
@@ -5586,7 +5586,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ج) كان الطباخ فقير.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "فقيراً: خبر كان منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "فقيراً: خبر كان منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2020-hl-q11-c-line",
@@ -5608,7 +5608,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(د) يا ولد اسمع كلام أمك.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "ولداً: منادى منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "ولداً: منادى منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2020-hl-q11-d-line",
@@ -5630,7 +5630,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ه) التلميذات يكتبن الواجب.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "يكتبنَ: فعل مضارع متصل بنون النسوة مبني على السكون", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "يكتبنَ: فعل مضارع متصل بنون النسوة مبني على السكون", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2020-hl-q11-e-line",
@@ -6754,7 +6754,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(أ) قابل المدير المدرّسات.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "المدرساتِ: مفعول به منصوب وعلامة نصبه الكسرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "المدرساتِ: مفعول به منصوب وعلامة نصبه الكسرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2021-hl-q11-a-line",
@@ -6776,7 +6776,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ب) لن تقرأ الطالبة هذا الكتاب.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "تقرأَ: فعل مضارع منصوب وعلامة نصبه الفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "تقرأَ: فعل مضارع منصوب وعلامة نصبه الفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2021-hl-q11-b-line",
@@ -6798,7 +6798,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ج) أصبح الوضع سيئ.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "سيئاً: خبر أصبح منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "سيئاً: خبر أصبح منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2021-hl-q11-c-line",
@@ -6820,7 +6820,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(د) اشترت المدرّسة كتباً جديدة لتلاميذها.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "جديدةً: صفة منصوبة بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "جديدةً: صفة منصوبة بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2021-hl-q11-d-line",
@@ -6842,7 +6842,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية، ثم اذكر السبب:\n(ه) كان في مدينتنا قلعة من العهد الروماني.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "العهدِ: اسم مجرور وعلامة جره الكسرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "العهدِ: اسم مجرور وعلامة جره الكسرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2021-hl-q11-e-line",
@@ -7990,7 +7990,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(أ) عملتُ جميع أيام الأسبوع.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "الأسبوع: مضاف اليه مجرور وعلامة جره الكسرة الظاهرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "الأسبوع: مضاف اليه مجرور وعلامة جره الكسرة الظاهرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2022-hl-q11-a-line",
@@ -8012,7 +8012,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ب) إن ثابرتَ في العمل تحصل على راتب عال.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "تحصلْ: فعل مضارع جواب الشرط مجزوم وعلامة جزمه السكون", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "تحصلْ: فعل مضارع جواب الشرط مجزوم وعلامة جزمه السكون", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2022-hl-q11-b-line",
@@ -8034,7 +8034,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ج) كم رواية قرأتِ في العطلة؟",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "روايةً: تمييز منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "روايةً: تمييز منصوب بتنوين الفتح", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2022-hl-q11-c-line",
@@ -8056,7 +8056,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(د) خذ المفتاح من صاحب البيت.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "البيتِ: مضاف اليه مجرور بالكسرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "البيتِ: مضاف اليه مجرور بالكسرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2022-hl-q11-d-line",
@@ -8078,7 +8078,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) الطبيبات يعالجن المرضى.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "يعالجْنَ: فعل مضارع مبني على السكون لاتصاله بنون النسوة. نون النسوة ضمير مبني في محل رفع فاعل", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "يعالجْنَ: فعل مضارع مبني على السكون لاتصاله بنون النسوة. نون النسوة ضمير مبني في محل رفع فاعل", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2022-hl-q11-e-line",
@@ -9144,7 +9144,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(أ) يا نادر أين كتابك؟",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "نادرُ: منادى مرفوع بالضمة الظاهرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "نادرُ: منادى مرفوع بالضمة الظاهرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2023-hl-q11-a-line",
@@ -9166,7 +9166,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ب) لن يأكل اللاعبون قبل التدريب.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "يأكلَ: فعل مضارع منصوب بلن", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "يأكلَ: فعل مضارع منصوب بلن", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2023-hl-q11-b-line",
@@ -9188,7 +9188,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ج) ارجع إلى البيت قبل غروب الشمس.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "ارجعْ: فعل أمر", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "ارجعْ: فعل أمر", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2023-hl-q11-c-line",
@@ -9210,7 +9210,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(د) لم يأت إلا تلميذ واحد.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "تلميذاً: منصوب مستثنى", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "تلميذاً: منصوب مستثنى", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2023-hl-q11-d-line",
@@ -9232,7 +9232,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) رحب رؤساء الشركات بالموظفين الجدد.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "الشركاتِ: مضاف إليه مجرور", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "الشركاتِ: مضاف إليه مجرور", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2023-hl-q11-e-line",
@@ -10541,7 +10541,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(أ) هل عادت البنت سعيدة بعد زيارة جدتها؟",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "سعيدةً: حال منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "سعيدةً: حال منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2024-hl-q11-a-line",
@@ -10563,7 +10563,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ب) لم يأتِ إلّا زائر واحد.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "زائرٌ: مستثنى مرفوع/ بدل مرفوع من الفاعل", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "زائرٌ: مستثنى مرفوع/ بدل مرفوع من الفاعل", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2024-hl-q11-b-line",
@@ -10585,7 +10585,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ج) سعر الفستان الواحد أربعة عشر درهمًا.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "الواحدِ: صفة مجرورة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "الواحدِ: صفة مجرورة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2024-hl-q11-c-line",
@@ -10607,7 +10607,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(د) الممرضات يتكلمن مع المريض.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "الممرضاتُ: مبتدأ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "الممرضاتُ: مبتدأ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2024-hl-q11-d-line",
@@ -10629,7 +10629,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) ليس كلّ ما يُكتَب صحيح.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "كلُ: اسم ليس مرفوع", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "كلُ: اسم ليس مرفوع", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2024-hl-q11-e-line",
@@ -11933,7 +11933,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبيّن السبب:\n(أ) لن تسافر المدرسات قبل العطلة الصيفية.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "تسافرَ: مضارع منصوب بأن", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "تسافرَ: مضارع منصوب بأن", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2025-hl-q11-a-line",
@@ -11955,7 +11955,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبيّن السبب:\n(ب) قل الحقيقة.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "قلْ: فعل أمر", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "قلْ: فعل أمر", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2025-hl-q11-b-line",
@@ -11977,7 +11977,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبيّن السبب:\n(ج) أتذوق كل يوم مأكولات جديدة.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "جديدةً: صفة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "جديدةً: صفة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2025-hl-q11-c-line",
@@ -11999,7 +11999,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبيّن السبب:\n(د) قابل الأستاذ الطالبات.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "الطالباتِ: جمع مؤنث سالم", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "الطالباتِ: جمع مؤنث سالم", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2025-hl-q11-d-line",
@@ -12021,7 +12021,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبيّن السبب:\n(ه) يا أحمد٬ ماذا تفعل هنا؟",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "أحمدُ: منادى مرفوع", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "أحمدُ: منادى مرفوع", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2025-hl-q11-e-line",
@@ -13420,7 +13420,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(أ) لم يأت إلا زائر واحد.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "زائرٌ: بعد إلا مستثنى مرفوع", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "زائرٌ: بعد إلا مستثنى مرفوع", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2026-hl-q11-a-line",
@@ -13442,7 +13442,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ب) من يعمل خيرًا يؤجر عليه.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "يؤجَر: فعل مضارع مجزوم", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "يؤجَر: فعل مضارع مجزوم", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2026-hl-q11-b-line",
@@ -13464,7 +13464,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ج) درّب مدير المحلّات الموظفين الجدد.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "المحلاتِ: مضاف إليه مجرور", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "المحلاتِ: مضاف إليه مجرور", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2026-hl-q11-c-line",
@@ -13486,7 +13486,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(د) هل رجعت سامية تعبانة بعد زيارة صديقاتها؟",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "تعبانةً: حال منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "تعبانةً: حال منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2026-hl-q11-d-line",
@@ -13508,7 +13508,7 @@ export const CARDS: SecCard[] = [
     questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية ثم اذكر السبب:\n(ه) سعر الفنجان الواحد ١٥ دينارًا.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "الواحدِ: صفة مجرورة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"" },
+    { id: "r-1", kind: "criterion", verbatim: "الواحدِ: صفة مجرورة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"", permittedMarks: [0,1,2,3], parts: [{"id":"vowel","verbatim":"ending accent","marks":2,"permittedMarks":[0,2]},{"id":"justification","verbatim":"justification","marks":1,"permittedMarks":[0,1]}] },
     ],
     questionFigure: {
           "candId": "ara-2026-hl-q11-e-line",

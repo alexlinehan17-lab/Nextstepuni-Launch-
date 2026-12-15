@@ -6422,10 +6422,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "نذهبَ: فعل مضارع منصوب وعلامة نصبه الفتحة الظاهرة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
@@ -6478,10 +6504,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "يظلمُ: فعل مضارع مبني للمجهول مرفوع وعلامة رفعه الضمة الظاهرة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
@@ -6534,10 +6586,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "مكسورٌ: خبر أنّ مرفوع بتنوين الضم",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
@@ -6590,10 +6668,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "موظفةً: مستثنى منصوب بتنوين الفتح",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
@@ -6646,10 +6750,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "ضوءَ : مَفعول معه منصوب",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 8 of the question booklet."
@@ -7834,10 +7964,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "موظفاً: مستثنى منصوب بتنوين الفتح",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -7890,10 +8046,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "سعيدةً: حال منصوب وعلامة نصبه الفتحة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -7946,10 +8128,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "فقيراً: خبر كان منصوب بتنوين الفتح",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -8002,10 +8210,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "ولداً: منادى منصوب بتنوين الفتح",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -8058,10 +8292,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "يكتبنَ: فعل مضارع متصل بنون النسوة مبني على السكون",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -8114,10 +8374,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "المدرساتِ: مفعول به منصوب وعلامة نصبه الكسرة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -8170,10 +8456,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "تقرأَ: فعل مضارع منصوب وعلامة نصبه الفتحة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -8226,10 +8538,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "سيئاً: خبر أصبح منصوب بتنوين الفتح",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -8282,10 +8620,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "جديدةً: صفة منصوبة بتنوين الفتح",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -8338,10 +8702,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "العهدِ: اسم مجرور وعلامة جره الكسرة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -8602,10 +8992,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "الأسبوع: مضاف اليه مجرور وعلامة جره الكسرة الظاهرة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -8658,10 +9074,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "تحصلْ: فعل مضارع جواب الشرط مجزوم وعلامة جزمه السكون",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -8714,10 +9156,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "روايةً: تمييز منصوب بتنوين الفتح",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -8770,10 +9238,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "البيتِ: مضاف اليه مجرور بالكسرة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -8826,10 +9320,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "يعالجْنَ: فعل مضارع مبني على السكون لاتصاله بنون النسوة. نون النسوة ضمير مبني في محل رفع فاعل",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -9241,10 +9761,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "تنجحْ: فعل مضارع جواب الشرط مجزوم وعلامة جزمه السكون",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -9297,10 +9843,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "قبلَ: ظرف زمان منصوب وعلامة نصبه الفتحة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -9353,10 +9925,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "نطيعَ: فعل مضارع منصوب وعلامة نصبه الفتحة الظاهرة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -9409,10 +10007,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "ذئب: اسم معطوف مرفوع بالضمة الظاهرة على اخره",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -9465,10 +10089,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "جميع: مفعول به منصوب بالفتحة الظاهرة على آخره",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -9756,10 +10406,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "نادرُ: منادى مرفوع بالضمة الظاهرة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -9812,10 +10488,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "يأكلَ: فعل مضارع منصوب بلن",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -9868,10 +10570,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "ارجعْ: فعل أمر",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -9924,10 +10652,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "تلميذاً: منصوب مستثنى",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -9980,10 +10734,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "الشركاتِ: مضاف إليه مجرور",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -10511,10 +11291,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "عيوب الناس",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -10563,10 +11369,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "نَظَرَ",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -10615,10 +11447,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "ف_ ثم",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -10667,10 +11525,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "ذاك",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -10719,10 +11603,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "انكرَ",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -10775,10 +11685,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "سعيدةً: حال منصوب",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -10831,10 +11767,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "زائرٌ: مستثنى مرفوع/ بدل مرفوع من الفاعل",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -10887,10 +11849,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "الواحدِ: صفة مجرورة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -10943,10 +11931,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "الممرضاتُ: مبتدأ",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -10999,10 +12013,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "كلُ: اسم ليس مرفوع",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -11055,10 +12095,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "مفتوحًا: خبر ليس منصوب بالفتحة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 11 of the question booklet."
@@ -11111,10 +12177,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "الإنسانُ: فاعل مرفوع",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 11 of the question booklet."
@@ -11167,10 +12259,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "باحثِ: اسم مجرور",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 11 of the question booklet."
@@ -11223,10 +12341,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "تقدمِ: مضاف اليه مجرور",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 11 of the question booklet."
@@ -11279,10 +12423,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "عادلٌ: صفة مرفوعة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 11 of the question booklet."
@@ -11689,10 +12859,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "تسافرَ: مضارع منصوب بأن",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -11745,10 +12941,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "قلْ: فعل أمر",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -11801,10 +13023,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "جديدةً: صفة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -11857,10 +13105,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "الطالباتِ: جمع مؤنث سالم",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -11913,10 +13187,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "أحمدُ: منادى مرفوع",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 10 of the question booklet."
@@ -12021,10 +13321,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "لطيفٌ- صفة مرفوعة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -12077,10 +13403,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "المدارسِ- مضاف إليه",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -12133,10 +13485,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "ينجحَ- مضارع منصوب",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -12189,10 +13567,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "ذبابةٌ- معطوف",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -12245,10 +13649,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "محمدُ- منادى",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -12811,10 +14241,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "زائرٌ: بعد إلا مستثنى مرفوع",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -12867,10 +14323,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "يؤجَر: فعل مضارع مجزوم",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -12923,10 +14405,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "المحلاتِ: مضاف إليه مجرور",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -12979,10 +14487,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "تعبانةً: حال منصوب",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."
@@ -13035,10 +14569,36 @@
         "rows": [
           {
             "id": "r-1",
-            "kind": "point",
+            "kind": "criterion",
             "verbatim": "الواحدِ: صفة مجرورة",
             "marks": 3,
-            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\""
+            "contextNote": "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"2 marks allocated for each ending accent and 1 mark for the justification\"",
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "parts": [
+              {
+                "id": "vowel",
+                "verbatim": "ending accent",
+                "marks": 2,
+                "permittedMarks": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "id": "justification",
+                "verbatim": "justification",
+                "marks": 1,
+                "permittedMarks": [
+                  0,
+                  1
+                ]
+              }
+            ]
           }
         ],
         "notes": "The scheme prices this part at 3 marks, one of the 5 the question is split into. The paper prints it on page 9 of the question booklet."

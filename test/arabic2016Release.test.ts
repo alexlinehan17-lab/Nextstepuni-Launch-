@@ -3,14 +3,37 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { CARDS as HIGHER } from '../components/MarkBank/cards/arabic/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/arabic/ordinary';
+import { partsMarksClaimed } from '../components/MarkBank/SessionScreen';
 import { isPointCard, isRubricCard } from '../types/markBank';
 
 const proof = JSON.parse(readFileSync('scripts/markbank/serving-audit/arabic-2016-20261214/preservation.json', 'utf8'));
 const authored = JSON.parse(readFileSync('scripts/markbank/authored/arabic.json', 'utf8'));
+const vowelAllocations = JSON.parse(readFileSync('scripts/markbank/serving-audit/arabic-2016-20261214/vowel-allocations.json', 'utf8'));
 const canonical = (value: unknown): unknown => Array.isArray(value) ? value.map(canonical)
   : value && typeof value === 'object' ? Object.fromEntries(Object.entries(value).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0).map(([key, val]) => [key, canonical(val)])) : value;
 
 describe('Arabic 2016 source-reviewed release', () => {
+  it('lets the student claim the printed two-mark ending and one-mark explanation independently', () => {
+    expect(vowelAllocations.sourceCases).toHaveLength(70);
+    const cards = new Map([...HIGHER, ...ORDINARY].map(card => [card.id, card]));
+    for (const source of vowelAllocations.sourceCases) {
+      const card = cards.get(source.id);
+      if (!card || !isPointCard(card)) throw new Error(`Missing priced vowel card: ${source.id}`);
+      expect(card.totalMarks, source.id).toBe(3);
+      const row = card.rows[0];
+      expect(row.kind, source.id).toBe('criterion');
+      expect(row.contextNote, source.id).toBe(source.printedNote);
+      expect(row.parts?.map(part => part.verbatim), source.id).toEqual(source.labels);
+      expect(row.parts?.map(part => part.marks), source.id).toEqual([2, 1]);
+      for (const vowel of [0, 2]) for (const justification of [0, 1]) {
+        expect(partsMarksClaimed(row, row.id, {
+          [`${row.id}:vowel`]: vowel,
+          [`${row.id}:justification`]: justification,
+        }), `${source.id}: ending ${vowel}, explanation ${justification}`).toBe(vowel + justification);
+      }
+    }
+  });
+
   it('serves every one of the 68 printed parts and preserves the 682 previously released cards', () => {
     expect(proof.newIds).toHaveLength(68);
     expect(authored).toHaveLength(750);

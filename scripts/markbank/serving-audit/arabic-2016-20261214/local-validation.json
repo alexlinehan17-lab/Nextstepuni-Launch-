@@ -503,7 +503,26 @@
     "eslint.log": "fa6cc69eddbd16b02848af2d48de85f7b5ee9a2e5caccf1ce681c2f9675a64e2",
     "parity.log": "f6f9bc0c00df3e09eaaa18947f0cdd5130e9f1aed14aee006d9c930f204b382d"
   },
-  "visualReview": "pending; first six card views inspected, capture top-scroll correction and remaining review still required",
+  "visualReview": "Partial: card chunks0/12 and reader chunks000/004/008 accepted. Five corrected chunk6 captures and selected-state checks queued; remaining175-card/42-binding plan still owed.",
   "remoteChecks": "not started",
-  "releaseReady": false
+  "releaseReady": false,
+  "scoringComponentsRevision": {
+    "status": "affected build, tests, deck checks, typechecks and lint passed; visual acceptance pending",
+    "changedRows": 70,
+    "unchangedRecords": 680,
+    "initialSuccessfulChecksApplyToCommit": "7214713a9092ca0e0570129e1025e72b80b018f2",
+    "validatedAt": "2026-12-15T06:32:37.954187+00:00",
+    "phaseLogs": {
+      "build.log": "36c32044ed9befdd8248b515913be38f16254732945c8ab4054bc3d29b70ba3d",
+      "pins.log": "f70702c7c8803e22926f07b7318174c1721ed98c6f86815f441cecce83495c0c",
+      "parity.log": "faf0fef6c5bb32c864d5781c7999b3b6a8599718cadd5d4f6cab5ec05d8a1446",
+      "tests.log": "96eeacfe7ff557821813bc46c75257727a64a0cacba9b3b67b9e75edf0f59bf9",
+      "deck-tests.log": "fdf138a4f6b2ed80d8927e3e7486f30ff1cade9d04bc9c7b7d507c46b465ea42",
+      "typecheck.log": "accb2dfc2f7b1d5c7883f1ce245dc6f5c11f61b058a11200e1b70aadb6d0630e",
+      "typecheck-test.log": "7a4b79fffec7694895e64922755540f926316a07e1aec9ed8642c75bf0a5e6aa",
+      "eslint.log": "51bf2af91e849d138bd8305592a96ecbfbc7f910e2a359e0fe99c50da15bdd91"
+    },
+    "affectedTestsPassed": 171,
+    "applicableDeckTestsPassed": 109
+  }
 }
