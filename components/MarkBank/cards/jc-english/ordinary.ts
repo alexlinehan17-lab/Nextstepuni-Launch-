@@ -32,7 +32,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, p.5 — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q1-a", topicId: "jc-english-1-6", conceptId: "jc-english-according-poster-food-red-fox-eat",
+    id: "jc-english-2026-ol-q1-a", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-according-poster-food-red-fox-eat",
     section: "A", questionRef: "2026 OL Q1(a)",
     questionText: "According to the poster, what food does a red fox eat?",
     totalMarks: 5,
@@ -105,7 +105,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, p.5 — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q1-b", topicId: "jc-english-1-6", conceptId: "jc-english-according-poster-where-red-fox-live",
+    id: "jc-english-2026-ol-q1-b", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-according-poster-where-red-fox-live",
     section: "A", questionRef: "2026 OL Q1(b)",
     questionText: "According to the poster, where does a red fox live?",
     totalMarks: 5,
@@ -178,7 +178,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, pp.5-6 — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q1-c", topicId: "jc-english-1-6", conceptId: "jc-english-opinion-makes-red-fox-good-survivor",
+    id: "jc-english-2026-ol-q1-c", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-opinion-makes-red-fox-good-survivor",
     section: "A", questionRef: "2026 OL Q1(c)",
     questionText: "In your opinion, what makes the red fox a good survivor? Explain your answer with reference to the poster.",
     totalMarks: 5,
@@ -253,54 +253,27 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
-    ...base, kind: "question",
-    year: 2026, level: "ordinary",
-    paperFileid: "JC002GLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q2-1", topicId: "jc-english-2-1", additionalTopicIds: ["jc-english-1-4"], conceptId: "jc-english-look-carefully-poster-red-fox-facts-name",
-    section: "A", questionRef: "2026 OL Q2 — name",
-    questionText: "Look carefully at the poster “Red Fox Facts”, on page 3. You have been asked to make a short film about the life of a red fox.\n• Give your film a name.\n• Describe two scenes from your film. You should refer to storyline and sound for each scene.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 2,
-    rows: [
-    { id: "q2-1-1", kind: "criterion", verbatim: "Name of film", marks: 2 },
-    ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "Section A",
-          "title": "Red Fox Facts",
-          "pages": [
-                3
-          ],
-          "regions": [
-                {
-                      "p": 3,
-                      "r": [
-                            0.0739,
-                            0.1518,
-                            0.9257,
-                            0.8773
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
-          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
-    },
-  } as SecCard,
-  {
     ...base, kind: "rubric",
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, pp.6-7 — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q2-2", topicId: "jc-english-2-1", additionalTopicIds: ["jc-english-1-4"], conceptId: "jc-english-look-carefully-poster-red-fox-facts-scenes",
-    section: "A", questionRef: "2026 OL Q2 — scenes",
+    id: "jc-english-2026-ol-q2", topicId: "jc-english-2-1", additionalTopicIds: ["jc-english-1-4"], conceptId: "jc-english-look-carefully-poster-red-fox-facts-name",
+    section: "A", questionRef: "2026 OL Q2",
     questionText: "Look carefully at the poster “Red Fox Facts”, on page 3. You have been asked to make a short film about the life of a red fox.\n• Give your film a name.\n• Describe two scenes from your film. You should refer to storyline and sound for each scene.",
-    totalMarks: 18,
+    totalMarks: 20,
     rubric: {
           "system": "french",
           "taskRequirements": [],
           "criteria": [
                 {
-                      "id": "scene-1",
+                      "id": "name-1",
+                      "label": "Name of film",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "scenes-scene-1",
                       "label": "Mark each scene by impression Ex 9 marks.",
                       "maxMarks": 9,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9],
@@ -340,7 +313,7 @@ export const CARDS: SecCard[] = [
                       ]
                 },
                 {
-                      "id": "scene-2",
+                      "id": "scenes-scene-2",
                       "label": "Mark each scene by impression Ex 9 marks.",
                       "maxMarks": 9,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9],
@@ -380,6 +353,7 @@ export const CARDS: SecCard[] = [
           ],
           "markingGuideNote": "",
           "practiceNotes": [
+                "One card for the whole question, as the paper prints it. Mark each line on its own: the name earns its own marks, and the scenes each go in one band of their own grid.",
                 "The scheme marks each scene by impression on the grid it prints: the first grid is your scene 1, the second your scene 2. Place each in one band."
           ]
     },
@@ -410,7 +384,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q3-a", topicId: "jc-english-2-3", conceptId: "jc-english-words-appear-bold-extract-printed-page",
+    id: "jc-english-2026-ol-q3-a", topicId: "jc-english-1-0", conceptId: "jc-english-words-appear-bold-extract-printed-page",
     section: "B", questionRef: "2026 OL Q3(a)",
     questionText: "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nAlmost\nnever\nnearly\nover",
     questionChoices: ["never","nearly","over"],
@@ -445,7 +419,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q3-b", topicId: "jc-english-2-3", conceptId: "jc-english-words-appear-bold-extract-printed-page-q3-b",
+    id: "jc-english-2026-ol-q3-b", topicId: "jc-english-1-0", conceptId: "jc-english-words-appear-bold-extract-printed-page-q3-b",
     section: "B", questionRef: "2026 OL Q3(b)",
     questionText: "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nEmbark\nstare\nstart\nstop",
     questionChoices: ["stare","start","stop"],
@@ -480,7 +454,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q3-c", topicId: "jc-english-2-3", conceptId: "jc-english-words-appear-bold-extract-printed-page-q3-c",
+    id: "jc-english-2026-ol-q3-c", topicId: "jc-english-1-0", conceptId: "jc-english-words-appear-bold-extract-printed-page-q3-c",
     section: "B", questionRef: "2026 OL Q3(c)",
     questionText: "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nMission\nchance\ntime\npurpose",
     questionChoices: ["chance","time","purpose"],
@@ -515,7 +489,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q3-d", topicId: "jc-english-2-3", conceptId: "jc-english-words-appear-bold-extract-printed-page-q3-d",
+    id: "jc-english-2026-ol-q3-d", topicId: "jc-english-1-0", conceptId: "jc-english-words-appear-bold-extract-printed-page-q3-d",
     section: "B", questionRef: "2026 OL Q3(d)",
     questionText: "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nSelected\nchosen\nforgotten\nignored",
     questionChoices: ["chosen","forgotten","ignored"],
@@ -550,7 +524,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q3-e", topicId: "jc-english-2-3", conceptId: "jc-english-words-appear-bold-extract-printed-page-q3-e",
+    id: "jc-english-2026-ol-q3-e", topicId: "jc-english-1-0", conceptId: "jc-english-words-appear-bold-extract-printed-page-q3-e",
     section: "B", questionRef: "2026 OL Q3(e)",
     questionText: "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nDesired\nregretted\nwanted\nhated",
     questionChoices: ["regretted","wanted","hated"],
@@ -657,7 +631,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, pp.9-10 — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q4-b", topicId: "jc-english-1-5", conceptId: "jc-english-reading-bram-diary-entry-describe-bram",
+    id: "jc-english-2026-ol-q4-b", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-5"], conceptId: "jc-english-reading-bram-diary-entry-describe-bram",
     section: "B", questionRef: "2026 OL Q4(b)",
     questionText: "From your reading of Bram’s diary entry, how would you describe Bram’s character? Give reasons for your answer.",
     totalMarks: 10,
@@ -1582,7 +1556,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, pp.17-18 — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q11-a", topicId: "jc-english-1-5", conceptId: "jc-english-describe-relationship-between-felix-jesse-refer",
+    id: "jc-english-2026-ol-q11-a", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-5"], conceptId: "jc-english-describe-relationship-between-felix-jesse-refer",
     section: "D", questionRef: "2026 OL Q11(a)",
     questionText: "Describe the relationship between Felix and Jesse. Refer to the extract to support your answer.",
     totalMarks: 10,
@@ -1684,7 +1658,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, p.19 — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q11-b", topicId: "jc-english-2-1", conceptId: "jc-english-imagine-felix-like-thank-jesse-encouragement",
+    id: "jc-english-2026-ol-q11-b", topicId: "jc-english-2-0", additionalTopicIds: ["jc-english-2-1"], conceptId: "jc-english-imagine-felix-like-thank-jesse-encouragement",
     section: "D", questionRef: "2026 OL Q11(b)",
     questionText: "Imagine you are Felix. You would like to thank Jesse for her encouragement at the swimming pool. Write the content of a voice message you would send to Jesse’s phone to thank her.",
     totalMarks: 10,

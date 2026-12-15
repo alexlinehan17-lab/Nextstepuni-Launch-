@@ -363,6 +363,10 @@ JOIN_NOTE = ('One card for the whole question: {later} {verb} about what you nam
              'the names in (a) earn their own marks, and {grids} {go} in one band of {its} own grid.')
 
 
+WHOLE_NOTE = ('One card for the whole question, as the paper prints it. Mark each line on its own: the {first} earns '
+              'its own marks, and the {rest} each go in one band of their own grid.')
+
+
 def join_parts(cards, leaves_out, n, year, tok, refusals):
     """Put every part of printed question n (this level) on one card: the parts that name the student's own text
     in (a) and the parts that then write about it. Named rows become mark lines of the grid card; each graded part
@@ -377,20 +381,29 @@ def join_parts(cards, leaves_out, n, year, tok, refusals):
     if len(stems) != 1:
         refusals.append(f'{prefix}*: the parts print different instructions')
         return
+    # An unlettered question carded as named asks ("2026 OL Q2 — name", "— scenes"): each card already prints
+    # the whole question, so the joined card prints it once and each line opens with nothing added.
+    foci = [c['questionRef'].split(' — ', 1)[1] if ' — ' in c['questionRef'] else None for c in parts]
+    whole = all(foci)
+    if whole and len({c['questionText'] for c in parts}) != 1:
+        refusals.append(f'{prefix}*: the named asks print different question text')
+        return
+    if whole:
+        labels = foci
     criteria, pages, notes, gates = [], [], [], []
     for label, c in zip(labels, parts):
         gates += [g for g in c.get('qa', {}).get('gates', []) if g not in gates]
         # Each part's lines open with the part as the scheme reprints it ("(b) Describe what is interesting ..."),
         # so the student sees which part a line or grid marks; the labels stay the scheme's own lines.
-        heading = f"({label}) {c['questionText']}"
+        heading = [] if whole else [f"({label}) {c['questionText']}"]
         if c['kind'] == 'question':
             for i, r in enumerate(c['rows'], 1):
                 criteria.append({'id': f'{label}-{i}', 'label': r['verbatim'], 'maxMarks': r['marks'],
                                  'permittedMarks': r.get('permittedMarks') or list(range(r['marks'] + 1)),
-                                 'guidance': ([heading] if i == 1 else []) + ([r['contextNote']] if r.get('contextNote') else [])})
+                                 'guidance': (heading if i == 1 else []) + ([r['contextNote']] if r.get('contextNote') else [])})
         else:
             for k in c['rubric']['criteria']:
-                criteria.append(dict(k, id=f"{label}-{k['id']}", guidance=[heading] + k['guidance']))
+                criteria.append(dict(k, id=f"{label}-{k['id']}", guidance=heading + k['guidance']))
             notes += [x for x in c['rubric']['practiceNotes'] if x not in notes]
             pages += [x for x in c.get('schemePages', []) if x not in pages]
     graded = [l for l, c in zip(labels, parts) if c['kind'] == 'rubric']
@@ -398,13 +411,16 @@ def join_parts(cards, leaves_out, n, year, tok, refusals):
     note = JOIN_NOTE.format(later=later, verb='ask' if len(labels) > 2 else 'asks',
                             grids=' and '.join(f'({l})' for l in graded),
                             go='goes' if len(graded) == 1 else 'each go', its='its' if len(graded) == 1 else 'their')
+    if whole:
+        note = WHOLE_NOTE.format(first=labels[0], rest=' and '.join(labels[1:]))
     topics = [c['topicId'] for c in parts] + [t for c in parts for t in c.get('additionalTopicIds', [])]
     topics = list(dict.fromkeys(topics))
     first = parts[0]
     joined = {k: v for k, v in first.items() if k not in ('rows', 'tariffModel', 'questionChoices', 'additionalTopicIds')}
     joined.update({
-        'id': prefix[:-1], 'questionRef': f"{year} {tok.upper()} Q{n}({labels[0]})\u2013({labels[-1]})",
-        'questionText': '\n'.join(f"({l}) {c['questionText']}" for l, c in zip(labels, parts)),
+        'id': prefix[:-1],
+        'questionRef': f"{year} {tok.upper()} Q{n}" if whole else f"{year} {tok.upper()} Q{n}({labels[0]})\u2013({labels[-1]})",
+        'questionText': first['questionText'] if whole else '\n'.join(f"({l}) {c['questionText']}" for l, c in zip(labels, parts)),
         'kind': 'rubric', 'totalMarks': sum(c['totalMarks'] for c in parts),
         'rubric': {'system': 'french', 'taskRequirements': [], 'criteria': criteria, 'markingGuideNote': '',
                    'practiceNotes': [note] + notes},

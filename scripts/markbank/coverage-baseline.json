@@ -498,8 +498,8 @@
     "refsHash": "999ffad1ef9e4b50"
   },
   "jc-english": {
-    "cards": 47,
-    "contentHash": "ff74e22dbd5dd913",
+    "cards": 46,
+    "contentHash": "204161645c168ca8",
     "coveragePct": 100.0,
     "covered": 50,
     "excluded": 0,
@@ -510,7 +510,7 @@
       "count": 2,
       "hash": "f8c43052b83fee49"
     },
-    "refsHash": "c63ce042052f58f2"
+    "refsHash": "449ac330c4d8fa64"
   },
   "latin": {
     "cards": 231,

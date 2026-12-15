@@ -34,6 +34,11 @@ import { bandMarksLabel } from './bandMarks';
 const MARKER = /^[•\-–−‑*∗➢]\s*/;
 /** Up to this many permitted marks are buttons; longer ladders take a slider. */
 const STRIP_MAX = 16;
+/** Some labels are the scheme's whole sentence ("Mark Ex 5 marks in line with the table
+ *  below."). Those read "Your mark" on the row, and their accessible name is the sentence
+ *  alone, without a trailing " mark". */
+const isSentence = (label: string) => label.trim().endsWith('.');
+const markName = (label: string) => isSentence(label) ? label : `${label} mark`;
 
 const answerCaption = (allocation: FrenchAllocation): string => {
   if (allocation.ladder) {
@@ -119,7 +124,7 @@ const CriterionMarks: React.FC<{
   onSelect: (mark: number) => void;
 }> = ({ criterion, selected, disabled, onSelect }) => {
   if (criterion.permittedMarks.length <= STRIP_MAX) {
-    return <MarkStrip label={criterion.label} marks={criterion.permittedMarks} selected={selected} disabled={disabled} onSelect={onSelect} />;
+    return <MarkStrip label={criterion.label} name={markName(criterion.label)} marks={criterion.permittedMarks} selected={selected} disabled={disabled} onSelect={onSelect} />;
   }
   return (
     <div className="mb-french-slider">
@@ -134,12 +139,12 @@ const CriterionMarks: React.FC<{
         step={1}
         value={selected ?? 0}
         disabled={disabled}
-        aria-label={`${criterion.label} mark`}
+        aria-label={markName(criterion.label)}
         aria-valuetext={selected === undefined ? 'No mark selected' : `${selected} marks`}
         onChange={event => onSelect(Number(event.currentTarget.value))}
       />
       <div className="mb-french-slider-ends"><span>0</span><span>{criterion.maxMarks}</span></div>
-      <MarkStrip label={criterion.label} marks={[0]} selected={selected} disabled={disabled} onSelect={onSelect} />
+      <MarkStrip label={criterion.label} name={markName(criterion.label)} marks={[0]} selected={selected} disabled={disabled} onSelect={onSelect} />
     </div>
   );
 };
@@ -181,7 +186,7 @@ const CountedMarks: React.FC<{
         <button type="button" disabled={disabled || count >= items} aria-label="One more item right" onClick={() => set(count + 1)}>+</button>
       </div>
       <div className="mb-french-slider-ends"><span>0</span><span>{items}</span></div>
-      <MarkStrip label={criterion.label} marks={[0]} selected={selected} disabled={disabled} onSelect={onSelect} />
+      <MarkStrip label={criterion.label} name={markName(criterion.label)} marks={[0]} selected={selected} disabled={disabled} onSelect={onSelect} />
     </div>
   );
 };
@@ -277,7 +282,7 @@ export default function FrenchRubricPanel({ card, scores, onScore }: {
           <ul>{band.guidance.map((text, index) => <li key={index} dir="auto">{text}</li>)}</ul>
         </div>)}
         <div className="mb-french-score">
-          <span>{criterion.counted ? 'Count the items you got right' : `${criterion.label} mark`}</span>
+          <span>{criterion.counted ? 'Count the items you got right' : isSentence(criterion.label) ? 'Your mark' : `${criterion.label} mark`}</span>
           {criterion.counted
             ? <CountedMarks criterion={scale} selected={selected} disabled={disabled} onSelect={mark => onScore(id, mark)} />
             : <CriterionMarks criterion={scale} selected={selected} disabled={disabled} onSelect={mark => onScore(id, mark)} />}

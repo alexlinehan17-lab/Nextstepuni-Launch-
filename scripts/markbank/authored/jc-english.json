@@ -369,6 +369,9 @@
   "topicId": "jc-english-1-4",
   "conceptId": "jc-english-write-review-film-studied-format-used",
   "questionText": "Write a review of a film that you have studied, following the format used in the review for the film in Question 1. Support your views with reference to the film using the prompts below:\n• The Good\n• The Mixed\n• The Bad\n• The Verdict.",
+  "additionalTopicIds": [
+   "jc-english-2-0"
+  ],
   "sourceMaterial": {
    "kind": "source-text",
    "label": "Section A",
@@ -568,9 +571,12 @@
   "level": "higher",
   "section": "B",
   "questionRef": "2026 HL Q3",
-  "topicId": "jc-english-1-5",
+  "topicId": "jc-english-1-0",
   "conceptId": "jc-english-analyse-three-aspects-above-extract-wizard",
   "questionText": "Analyse three aspects of the above extract from, The Wizard of Oz, that you think make the text an appealing one for younger readers. Explain your suggestions with reference to the extract.",
+  "additionalTopicIds": [
+   "jc-english-1-5"
+  ],
   "sourceMaterial": {
    "kind": "source-text",
    "label": "Section B",
@@ -1597,6 +1603,9 @@
   "topicId": "jc-english-1-3",
   "conceptId": "jc-english-imagine-been-asked-deliver-speech-fellow",
   "questionText": "Imagine you have been asked to deliver a speech to fellow students about a poem that made you think more about how you view the world. Write the text of this speech below. Support your response with reference to the poem that you have chosen. You may not use the poem printed on this examination paper.",
+  "additionalTopicIds": [
+   "jc-english-2-0"
+  ],
   "kind": "rubric",
   "totalMarks": 20,
   "rubric": {
@@ -1900,9 +1909,12 @@
   "level": "ordinary",
   "section": "A",
   "questionRef": "2026 OL Q1(a)",
-  "topicId": "jc-english-1-6",
+  "topicId": "jc-english-1-0",
   "conceptId": "jc-english-according-poster-food-red-fox-eat",
   "questionText": "According to the poster, what food does a red fox eat?",
+  "additionalTopicIds": [
+   "jc-english-1-6"
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Section A",
@@ -1992,9 +2004,12 @@
   "level": "ordinary",
   "section": "A",
   "questionRef": "2026 OL Q1(b)",
-  "topicId": "jc-english-1-6",
+  "topicId": "jc-english-1-0",
   "conceptId": "jc-english-according-poster-where-red-fox-live",
   "questionText": "According to the poster, where does a red fox live?",
+  "additionalTopicIds": [
+   "jc-english-1-6"
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Section A",
@@ -2084,9 +2099,12 @@
   "level": "ordinary",
   "section": "A",
   "questionRef": "2026 OL Q1(c)",
-  "topicId": "jc-english-1-6",
+  "topicId": "jc-english-1-0",
   "conceptId": "jc-english-opinion-makes-red-fox-good-survivor",
   "questionText": "In your opinion, what makes the red fox a good survivor? Explain your answer with reference to the poster.",
+  "additionalTopicIds": [
+   "jc-english-1-6"
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Section A",
@@ -2177,66 +2195,15 @@
   ]
  },
  {
-  "id": "jc-english-2026-ol-q2-1",
+  "id": "jc-english-2026-ol-q2",
   "subjectId": "jc-english",
   "year": 2026,
   "level": "ordinary",
   "section": "A",
-  "questionRef": "2026 OL Q2 — name",
+  "questionRef": "2026 OL Q2",
   "topicId": "jc-english-2-1",
   "conceptId": "jc-english-look-carefully-poster-red-fox-facts-name",
   "questionText": "Look carefully at the poster “Red Fox Facts”, on page 3. You have been asked to make a short film about the life of a red fox.\n• Give your film a name.\n• Describe two scenes from your film. You should refer to storyline and sound for each scene.",
-  "additionalTopicIds": [
-   "jc-english-1-4"
-  ],
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "Section A",
-   "title": "Red Fox Facts",
-   "pages": [
-    3
-   ],
-   "regions": [
-    {
-     "p": 3,
-     "r": [
-      0.0739,
-      0.1518,
-      0.9257,
-      0.8773
-     ]
-    }
-   ],
-   "attribution": "As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
-   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
-  },
-  "kind": "question",
-  "totalMarks": 2,
-  "tariffModel": {
-   "kind": "fixed"
-  },
-  "rows": [
-   {
-    "id": "q2-1-1",
-    "kind": "criterion",
-    "verbatim": "Name of film",
-    "marks": 2
-   }
-  ]
- },
- {
-  "id": "jc-english-2026-ol-q2-2",
-  "subjectId": "jc-english",
-  "year": 2026,
-  "level": "ordinary",
-  "section": "A",
-  "questionRef": "2026 OL Q2 — scenes",
-  "topicId": "jc-english-2-1",
-  "conceptId": "jc-english-look-carefully-poster-red-fox-facts-scenes",
-  "questionText": "Look carefully at the poster “Red Fox Facts”, on page 3. You have been asked to make a short film about the life of a red fox.\n• Give your film a name.\n• Describe two scenes from your film. You should refer to storyline and sound for each scene.",
-  "additionalTopicIds": [
-   "jc-english-1-4"
-  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Section A",
@@ -2259,13 +2226,24 @@
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "rubric",
-  "totalMarks": 18,
+  "totalMarks": 20,
   "rubric": {
    "system": "french",
    "taskRequirements": [],
    "criteria": [
     {
-     "id": "scene-1",
+     "id": "name-1",
+     "label": "Name of film",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": []
+    },
+    {
+     "id": "scenes-scene-1",
      "label": "Mark each scene by impression Ex 9 marks.",
      "maxMarks": 9,
      "permittedMarks": [
@@ -2329,7 +2307,7 @@
      ]
     },
     {
-     "id": "scene-2",
+     "id": "scenes-scene-2",
      "label": "Mark each scene by impression Ex 9 marks.",
      "maxMarks": 9,
      "permittedMarks": [
@@ -2393,12 +2371,21 @@
    ],
    "markingGuideNote": "",
    "practiceNotes": [
+    "One card for the whole question, as the paper prints it. Mark each line on its own: the name earns its own marks, and the scenes each go in one band of their own grid.",
     "The scheme marks each scene by impression on the grid it prints: the first grid is your scene 1, the second your scene 2. Place each in one band."
    ]
   },
   "schemePages": [
    6,
    7
+  ],
+  "qa": {
+   "gates": [
+    "parts-joined"
+   ]
+  },
+  "additionalTopicIds": [
+   "jc-english-1-4"
   ]
  },
  {
@@ -2408,7 +2395,7 @@
   "level": "ordinary",
   "section": "B",
   "questionRef": "2026 OL Q3(a)",
-  "topicId": "jc-english-2-3",
+  "topicId": "jc-english-1-0",
   "conceptId": "jc-english-words-appear-bold-extract-printed-page",
   "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nAlmost\nnever\nnearly\nover",
   "sourceMaterial": {
@@ -2469,7 +2456,7 @@
   "level": "ordinary",
   "section": "B",
   "questionRef": "2026 OL Q3(b)",
-  "topicId": "jc-english-2-3",
+  "topicId": "jc-english-1-0",
   "conceptId": "jc-english-words-appear-bold-extract-printed-page-q3-b",
   "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nEmbark\nstare\nstart\nstop",
   "sourceMaterial": {
@@ -2530,7 +2517,7 @@
   "level": "ordinary",
   "section": "B",
   "questionRef": "2026 OL Q3(c)",
-  "topicId": "jc-english-2-3",
+  "topicId": "jc-english-1-0",
   "conceptId": "jc-english-words-appear-bold-extract-printed-page-q3-c",
   "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nMission\nchance\ntime\npurpose",
   "sourceMaterial": {
@@ -2591,7 +2578,7 @@
   "level": "ordinary",
   "section": "B",
   "questionRef": "2026 OL Q3(d)",
-  "topicId": "jc-english-2-3",
+  "topicId": "jc-english-1-0",
   "conceptId": "jc-english-words-appear-bold-extract-printed-page-q3-d",
   "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nSelected\nchosen\nforgotten\nignored",
   "sourceMaterial": {
@@ -2652,7 +2639,7 @@
   "level": "ordinary",
   "section": "B",
   "questionRef": "2026 OL Q3(e)",
-  "topicId": "jc-english-2-3",
+  "topicId": "jc-english-1-0",
   "conceptId": "jc-english-words-appear-bold-extract-printed-page-q3-e",
   "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nDesired\nregretted\nwanted\nhated",
   "sourceMaterial": {
@@ -2804,9 +2791,12 @@
   "level": "ordinary",
   "section": "B",
   "questionRef": "2026 OL Q4(b)",
-  "topicId": "jc-english-1-5",
+  "topicId": "jc-english-1-0",
   "conceptId": "jc-english-reading-bram-diary-entry-describe-bram",
   "questionText": "From your reading of Bram’s diary entry, how would you describe Bram’s character? Give reasons for your answer.",
+  "additionalTopicIds": [
+   "jc-english-1-5"
+  ],
   "sourceMaterial": {
    "kind": "source-text",
    "label": "Section B",
@@ -4235,9 +4225,12 @@
   "level": "ordinary",
   "section": "D",
   "questionRef": "2026 OL Q11(a)",
-  "topicId": "jc-english-1-5",
+  "topicId": "jc-english-1-0",
   "conceptId": "jc-english-describe-relationship-between-felix-jesse-refer",
   "questionText": "Describe the relationship between Felix and Jesse. Refer to the extract to support your answer.",
+  "additionalTopicIds": [
+   "jc-english-1-5"
+  ],
   "sourceMaterial": {
    "kind": "source-text",
    "label": "Section D",
@@ -4370,9 +4363,12 @@
   "level": "ordinary",
   "section": "D",
   "questionRef": "2026 OL Q11(b)",
-  "topicId": "jc-english-2-1",
+  "topicId": "jc-english-2-0",
   "conceptId": "jc-english-imagine-felix-like-thank-jesse-encouragement",
   "questionText": "Imagine you are Felix. You would like to thank Jesse for her encouragement at the swimming pool. Write the content of a voice message you would send to Jesse’s phone to thank her.",
+  "additionalTopicIds": [
+   "jc-english-2-1"
+  ],
   "sourceMaterial": {
    "kind": "source-text",
    "label": "Section D",
