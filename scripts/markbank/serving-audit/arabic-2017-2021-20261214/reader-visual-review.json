@@ -1,0 +1,830 @@
+{
+  "reviewedAt": "2026-12-15T00:25:28.972127+00:00",
+  "sourceHead": "5b38c62bf61f050eb90c80e6bb2966b7355c4f36",
+  "integratedMain": "2625af090bc487c26e2624623e14916e8d90bdaa",
+  "status": "accepted",
+  "cards": 17,
+  "states": 68,
+  "pageCaptures": 112,
+  "bottomCaptures": 32,
+  "contactSheets": 44,
+  "basis": "Viewed every contact sheet in this session. Full required passages, own questions, verses, photographs and credits are present. Phone/laptop light/dark controls, RTL source, page indicators and lower content are readable. Later-page captures await scroll settlement. No shared UI/style change.",
+  "contacts": [
+    {
+      "file": "01-ara-2017-ol-q15-p10-top.png",
+      "id": "ara-2017-ol-q15",
+      "page": 10,
+      "position": "top",
+      "inputs": [
+        "ara-2017-ol-q15-phone-light-p10.png",
+        "ara-2017-ol-q15-phone-dark-p10.png",
+        "ara-2017-ol-q15-laptop-light-p10.png",
+        "ara-2017-ol-q15-laptop-dark-p10.png"
+      ],
+      "sha256": "d72f14e757d53a5cb996d4cd9856481aa0cb6de5e3665a6f7e69a04db860ddd9",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2017-ol-q15-phone-light-p10.png": "5a2cf632cea73abf0a60e4d35cb690d5c6ca09720abdd50969908312db909d3e",
+        "ara-2017-ol-q15-phone-dark-p10.png": "ff9e7fa189a6edac8c1c4df4d677010c0ea159f9834950a9534d1568d8a08243",
+        "ara-2017-ol-q15-laptop-light-p10.png": "f65314bb358bf596e4e6e20c4d6abaf5d4370cffbe7ea74e87088870214eaa05",
+        "ara-2017-ol-q15-laptop-dark-p10.png": "3e2d2464e5fde78efd5330f3bf87a0c2c9117d75708e97783c6802039d27426a"
+      }
+    },
+    {
+      "file": "02-ara-2017-ol-q15-p11-top.png",
+      "id": "ara-2017-ol-q15",
+      "page": 11,
+      "position": "top",
+      "inputs": [
+        "ara-2017-ol-q15-phone-light-p11.png",
+        "ara-2017-ol-q15-phone-dark-p11.png",
+        "ara-2017-ol-q15-laptop-light-p11.png",
+        "ara-2017-ol-q15-laptop-dark-p11.png"
+      ],
+      "sha256": "2b1105b2c4250e44cca0b44be5968f68e656926d31980c22c4901eb4d9d9d6f5",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2017-ol-q15-phone-light-p11.png": "166c7a7e7c4b4e22bb2589cea84e49cb58bb4ad80b344b5c8a93b69df61c090f",
+        "ara-2017-ol-q15-phone-dark-p11.png": "87da03a4b92789e72244dff880baab8a4e2dccf6c17d4bf2ed49184715f39592",
+        "ara-2017-ol-q15-laptop-light-p11.png": "b2c4e8ed5a79a0d908be9226b9e0ad41488f9143a65ece100f878dfd377c909d",
+        "ara-2017-ol-q15-laptop-dark-p11.png": "8b2d87c2413c306ba45cffc78926264ca1147068be144d73de35367b471ece8e"
+      }
+    },
+    {
+      "file": "03-ara-2017-ol-q15-p10-bottom.png",
+      "id": "ara-2017-ol-q15",
+      "page": 10,
+      "position": "bottom",
+      "inputs": [
+        "ara-2017-ol-q15-laptop-light-p10-bottom.png",
+        "ara-2017-ol-q15-laptop-dark-p10-bottom.png"
+      ],
+      "sha256": "1a1ed15a6ebc90056a528ef5b83c942b2683d0b6da58fe565c13b53cc761df42",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2017-ol-q15-laptop-light-p10-bottom.png": "cb415dd25d3de7e528dac839f47f5548bd2b7c0f4e9e7c16f1a0a95077984f7c",
+        "ara-2017-ol-q15-laptop-dark-p10-bottom.png": "f246ecefc51bb14ea4e0037a823987f3ec62848aa86ad3d41b108c6dd4652528"
+      }
+    },
+    {
+      "file": "04-ara-2018-ol-q15-p10-top.png",
+      "id": "ara-2018-ol-q15",
+      "page": 10,
+      "position": "top",
+      "inputs": [
+        "ara-2018-ol-q15-phone-light-p10.png",
+        "ara-2018-ol-q15-phone-dark-p10.png",
+        "ara-2018-ol-q15-laptop-light-p10.png",
+        "ara-2018-ol-q15-laptop-dark-p10.png"
+      ],
+      "sha256": "2b607a7a59428f6bb7d23286efb3951f99c7c12da0acf559b7652de00eee61b5",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2018-ol-q15-phone-light-p10.png": "6dc1e7d95bdb35203a2737e70b97621854e471d2f3074e3595311fdc6fda94d8",
+        "ara-2018-ol-q15-phone-dark-p10.png": "ea536b9ed60b2ea104d9092436332bbd1cfb703d14149927b631dddc180a27a6",
+        "ara-2018-ol-q15-laptop-light-p10.png": "145b8a6057093224d93444367c7fc333e5a8581fe41fc75da2c0ccb7a0c976d9",
+        "ara-2018-ol-q15-laptop-dark-p10.png": "778e7aaecc525e046eb36789676ea641556de3be0bb90bede5d2ff141ec9ad75"
+      }
+    },
+    {
+      "file": "05-ara-2018-ol-q15-p11-top.png",
+      "id": "ara-2018-ol-q15",
+      "page": 11,
+      "position": "top",
+      "inputs": [
+        "ara-2018-ol-q15-phone-light-p11.png",
+        "ara-2018-ol-q15-phone-dark-p11.png",
+        "ara-2018-ol-q15-laptop-light-p11.png",
+        "ara-2018-ol-q15-laptop-dark-p11.png"
+      ],
+      "sha256": "844d37c2d9dbb34c6a1e5d2cbbb6ef5f84b5bff6ac34364beabcdb23e1bbb74f",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2018-ol-q15-phone-light-p11.png": "40e05a7818e019681fb5fb25aba1aff38ce5bdcc14cc128836187b3de1961161",
+        "ara-2018-ol-q15-phone-dark-p11.png": "374c6331cada14e187eaba341cb193ea6d8e62efc27bcacec790e794559c0188",
+        "ara-2018-ol-q15-laptop-light-p11.png": "0979a3c1eddbb49a1fe0a2de9d05f0ae7d65280039d49c192b81fbbc313339c4",
+        "ara-2018-ol-q15-laptop-dark-p11.png": "794f2512079964cf45694bc4aab542e121f67720b7e9e441639328f231b00847"
+      }
+    },
+    {
+      "file": "06-ara-2018-ol-q15-p10-bottom.png",
+      "id": "ara-2018-ol-q15",
+      "page": 10,
+      "position": "bottom",
+      "inputs": [
+        "ara-2018-ol-q15-laptop-light-p10-bottom.png",
+        "ara-2018-ol-q15-laptop-dark-p10-bottom.png"
+      ],
+      "sha256": "5b82377db8e8fd0263ac4052104b156ef443edb27d7f8f08270ee68a22dfa8c2",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2018-ol-q15-laptop-light-p10-bottom.png": "1b96a4ea91a266c6698717ef71122151e010aa05f84395bba0a592ade29aae44",
+        "ara-2018-ol-q15-laptop-dark-p10-bottom.png": "46e043936426ac3e5ed2824fb10441c2d091bd884a21d55852bd1c94545ea419"
+      }
+    },
+    {
+      "file": "07-ara-2021-hl-q9-c-p9-top.png",
+      "id": "ara-2021-hl-q9-c",
+      "page": 9,
+      "position": "top",
+      "inputs": [
+        "ara-2021-hl-q9-c-phone-light-p9.png",
+        "ara-2021-hl-q9-c-phone-dark-p9.png",
+        "ara-2021-hl-q9-c-laptop-light-p9.png",
+        "ara-2021-hl-q9-c-laptop-dark-p9.png"
+      ],
+      "sha256": "1425fc778ea531bff24518dbf631889e02c7cdfe76e233a6fa5b3f02cc9755ca",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2021-hl-q9-c-phone-light-p9.png": "5b7f4c1ff9244b4a5f5087f638dc0ba391cb3447af0edb6b8d1644d1c4d47dcd",
+        "ara-2021-hl-q9-c-phone-dark-p9.png": "d05d8e2703150088d6b4838b1eb9c1e3114cb9b8cc1ea599cf0f28e957dcd22a",
+        "ara-2021-hl-q9-c-laptop-light-p9.png": "8291a36b542c1c3ff23ff6a80926f6eb1dfb540625da7ebaa6214f9227f5e474",
+        "ara-2021-hl-q9-c-laptop-dark-p9.png": "5e781832e185f86a121d96d598170ceb8af481354b12deea50cf71df73e8c7a6"
+      }
+    },
+    {
+      "file": "08-ara-2021-hl-q9-c-p9-bottom.png",
+      "id": "ara-2021-hl-q9-c",
+      "page": 9,
+      "position": "bottom",
+      "inputs": [
+        "ara-2021-hl-q9-c-laptop-light-p9-bottom.png",
+        "ara-2021-hl-q9-c-laptop-dark-p9-bottom.png"
+      ],
+      "sha256": "6f3f7ee091e6775db890eccb8eea1b6d789e69d2d5d41aeffa903fe5148e369d",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2021-hl-q9-c-laptop-light-p9-bottom.png": "599548dd7f5d0e20fe1b3e59f4fa8f3ee4be04ac45140c881c84e6929a2a8776",
+        "ara-2021-hl-q9-c-laptop-dark-p9-bottom.png": "8f02688807af8f04704c5ac2a69537e494a5603bd1d026a5aa69010864c74da5"
+      }
+    },
+    {
+      "file": "09-ara-2017-hl-q8-p5-top.png",
+      "id": "ara-2017-hl-q8",
+      "page": 5,
+      "position": "top",
+      "inputs": [
+        "ara-2017-hl-q8-phone-light-p5.png",
+        "ara-2017-hl-q8-phone-dark-p5.png",
+        "ara-2017-hl-q8-laptop-light-p5.png",
+        "ara-2017-hl-q8-laptop-dark-p5.png"
+      ],
+      "sha256": "f87309dc28b313bd6a75ee53397f85a704b1573af57e57b121967645d873a704",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2017-hl-q8-phone-light-p5.png": "480f173a7966da06b6333ae861ce63d58e63002386f88dc1f5185caca69ff526",
+        "ara-2017-hl-q8-phone-dark-p5.png": "5fb0ce29a6b9892d86b823849d7f8a0068ec208cc8905e6c334de1a8fde14ad7",
+        "ara-2017-hl-q8-laptop-light-p5.png": "19db1336386aeb9b31766c623dc9098344062d98ee5a2aa453bd3d308bb103db",
+        "ara-2017-hl-q8-laptop-dark-p5.png": "2e1378fdfe27d5ef0f2dd2a5cc7769ce134f17550bb708cb80780ff9eb236e33"
+      }
+    },
+    {
+      "file": "10-ara-2017-hl-q8-p5-bottom.png",
+      "id": "ara-2017-hl-q8",
+      "page": 5,
+      "position": "bottom",
+      "inputs": [
+        "ara-2017-hl-q8-laptop-light-p5-bottom.png",
+        "ara-2017-hl-q8-laptop-dark-p5-bottom.png"
+      ],
+      "sha256": "8b93b38ec45fa030d945b08c6cab745ddab54971433f3d2927cfb22615285f5a",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2017-hl-q8-laptop-light-p5-bottom.png": "a46e52bf9e0bda04de194c80ff425ca4ff6caac8fcb801e1a91da0943f5ef30b",
+        "ara-2017-hl-q8-laptop-dark-p5-bottom.png": "6099592553e2b29da0d17682316502654cfcbe2b4d8bf36b69377b1895c353df"
+      }
+    },
+    {
+      "file": "11-ara-2017-hl-q9-b-p6-top.png",
+      "id": "ara-2017-hl-q9-b",
+      "page": 6,
+      "position": "top",
+      "inputs": [
+        "ara-2017-hl-q9-b-phone-light-p6.png",
+        "ara-2017-hl-q9-b-phone-dark-p6.png",
+        "ara-2017-hl-q9-b-laptop-light-p6.png",
+        "ara-2017-hl-q9-b-laptop-dark-p6.png"
+      ],
+      "sha256": "2a2cce2f4523bf5de238a4dd932a05a74b6f0b6390b06db8962f486ba6765808",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2017-hl-q9-b-phone-light-p6.png": "a32fc6d47297264f7356d4aa05023581d9388ac51f8a20f3f21962527d58cb1a",
+        "ara-2017-hl-q9-b-phone-dark-p6.png": "0ac8c5147803c8b4ba133d70da9fabd74c169d7004f9d4cfd2f5422a8085473e",
+        "ara-2017-hl-q9-b-laptop-light-p6.png": "c788df8cae2393d87b99944198b1392c810e8826adb13af945a0bc1df92b95af",
+        "ara-2017-hl-q9-b-laptop-dark-p6.png": "f82d016758ef83f8059bda498453ec077d6f1a044cfbb3054dbd27f8c967baa8"
+      }
+    },
+    {
+      "file": "12-ara-2017-hl-q9-b-p6-bottom.png",
+      "id": "ara-2017-hl-q9-b",
+      "page": 6,
+      "position": "bottom",
+      "inputs": [
+        "ara-2017-hl-q9-b-laptop-light-p6-bottom.png",
+        "ara-2017-hl-q9-b-laptop-dark-p6-bottom.png"
+      ],
+      "sha256": "b70eb84fb7ef776ad941cb8c84343a70924a30dac07bdc510dfaef82d4267433",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2017-hl-q9-b-laptop-light-p6-bottom.png": "a1d8f76e98c19cd62250d901693c3a9258fb1feca5e5632d109ba89187c6ab2b",
+        "ara-2017-hl-q9-b-laptop-dark-p6-bottom.png": "4eef849b0b57136221a092077af97d5aa15b34ce049d8065f9632f5aee64fbba"
+      }
+    },
+    {
+      "file": "13-ara-2018-hl-q6-p2-top.png",
+      "id": "ara-2018-hl-q6",
+      "page": 2,
+      "position": "top",
+      "inputs": [
+        "ara-2018-hl-q6-phone-light-p2.png",
+        "ara-2018-hl-q6-phone-dark-p2.png",
+        "ara-2018-hl-q6-laptop-light-p2.png",
+        "ara-2018-hl-q6-laptop-dark-p2.png"
+      ],
+      "sha256": "213ce5a69bb8df0c4253f352da420712a912e1fef7aa1736d2eb41dc10e33df0",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2018-hl-q6-phone-light-p2.png": "872504e2488d9f4f9e33e19709ff3732e8c80fc23df81937d53ae110dac8e979",
+        "ara-2018-hl-q6-phone-dark-p2.png": "f584b73820a2b0e2e8210298b339e6312530119f04e6294edc0f793133b43206",
+        "ara-2018-hl-q6-laptop-light-p2.png": "cccdc36c701ab3a9f86dd6efaa116e4eb90d301c89060993903a14e37c2e1b7c",
+        "ara-2018-hl-q6-laptop-dark-p2.png": "1c2f9947523a40dea8037c68a65f76855f18735983316b690f008d65d406201c"
+      }
+    },
+    {
+      "file": "14-ara-2018-hl-q6-p3-top.png",
+      "id": "ara-2018-hl-q6",
+      "page": 3,
+      "position": "top",
+      "inputs": [
+        "ara-2018-hl-q6-phone-light-p3.png",
+        "ara-2018-hl-q6-phone-dark-p3.png",
+        "ara-2018-hl-q6-laptop-light-p3.png",
+        "ara-2018-hl-q6-laptop-dark-p3.png"
+      ],
+      "sha256": "d9bc92b310b70e7bfdfba5eebf70f34672667d4c714e71729608bb261b0493c1",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2018-hl-q6-phone-light-p3.png": "67eb7c7a5c32ff3768800b19bc6f5b929af1aee748eda6344a7f6e44a021d090",
+        "ara-2018-hl-q6-phone-dark-p3.png": "49437adb3c527f8b8fa43234048e6db4e9f2998ae3bbb28a059a2e411b4a0176",
+        "ara-2018-hl-q6-laptop-light-p3.png": "2ff8d5cad8218e3d558354f068946d4387df2c917c148d07e3a919fdd223ca83",
+        "ara-2018-hl-q6-laptop-dark-p3.png": "867ffa9c484ea0e624f40a1e735a7ae7516b9045a9842179d700cfb74d0d8c32"
+      }
+    },
+    {
+      "file": "15-ara-2018-hl-q6-p4-top.png",
+      "id": "ara-2018-hl-q6",
+      "page": 4,
+      "position": "top",
+      "inputs": [
+        "ara-2018-hl-q6-phone-light-p4.png",
+        "ara-2018-hl-q6-phone-dark-p4.png",
+        "ara-2018-hl-q6-laptop-light-p4.png",
+        "ara-2018-hl-q6-laptop-dark-p4.png"
+      ],
+      "sha256": "1cc36a68e3fc54e842f7ce6723d794140956888b718fc5f0f2aa07b4b549e069",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2018-hl-q6-phone-light-p4.png": "7f5a82f5a7699aef35c5dede7ad3597f06ab275578b5c2e7ba99c16d2613908b",
+        "ara-2018-hl-q6-phone-dark-p4.png": "f20c4b380d54132f4e875c96cb669509cc69e4c18f99b6ab071e5e16e7d9e3f9",
+        "ara-2018-hl-q6-laptop-light-p4.png": "2957b0bac47c9f03626788d77e825a393e57fd2d772f8df8a6165018c5d61c10",
+        "ara-2018-hl-q6-laptop-dark-p4.png": "492d7d9d98352f4a433106e9f1897488a0d901fb8ef12eeabaec4eb5b22dba09"
+      }
+    },
+    {
+      "file": "16-ara-2018-hl-q6-p2-bottom.png",
+      "id": "ara-2018-hl-q6",
+      "page": 2,
+      "position": "bottom",
+      "inputs": [
+        "ara-2018-hl-q6-laptop-light-p2-bottom.png",
+        "ara-2018-hl-q6-laptop-dark-p2-bottom.png"
+      ],
+      "sha256": "c03b57e74c06e07295cdcfcb75a90179f0f87a620e0722b419a155641c06d96b",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2018-hl-q6-laptop-light-p2-bottom.png": "0ef7e1da03e6201b0682b2fba1c16e06bcf10290e535ace2a97603a9c8001df8",
+        "ara-2018-hl-q6-laptop-dark-p2-bottom.png": "52da74017636ef701590feb0ff7ff4f758ac0ef0fe86d128e6226b1e3becccec"
+      }
+    },
+    {
+      "file": "17-ara-2018-hl-q7-p5-top.png",
+      "id": "ara-2018-hl-q7",
+      "page": 5,
+      "position": "top",
+      "inputs": [
+        "ara-2018-hl-q7-phone-light-p5.png",
+        "ara-2018-hl-q7-phone-dark-p5.png",
+        "ara-2018-hl-q7-laptop-light-p5.png",
+        "ara-2018-hl-q7-laptop-dark-p5.png"
+      ],
+      "sha256": "60bcd64a361adce149c78c48de5084396edb5461049bc628c8a67c96478c31b9",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2018-hl-q7-phone-light-p5.png": "cc7786cb086a57e9f1cf02b9c0c7f390a3d867b3b4af21ab6bc0e1e65c86be93",
+        "ara-2018-hl-q7-phone-dark-p5.png": "b242172f4bd5af0079e8b5c91d52572825a483e1b748c374b366af47640c1658",
+        "ara-2018-hl-q7-laptop-light-p5.png": "d098f101637f871f41c67a39fb35c522b2ba9033939b7c01c868fb3c271bf083",
+        "ara-2018-hl-q7-laptop-dark-p5.png": "148c74695a5cdb79efde17060ea7308f889c404315344a46bf1dad2637b09a79"
+      }
+    },
+    {
+      "file": "18-ara-2018-hl-q7-p6-top.png",
+      "id": "ara-2018-hl-q7",
+      "page": 6,
+      "position": "top",
+      "inputs": [
+        "ara-2018-hl-q7-phone-light-p6.png",
+        "ara-2018-hl-q7-phone-dark-p6.png",
+        "ara-2018-hl-q7-laptop-light-p6.png",
+        "ara-2018-hl-q7-laptop-dark-p6.png"
+      ],
+      "sha256": "60ce7231fac4a559674b59bfa2308038f6f48e5165a8b85c5c5df991f74ed162",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2018-hl-q7-phone-light-p6.png": "8941d738c69fb3a62130192d7b4906042a18016aba147dcb7eafad098ac0d2dd",
+        "ara-2018-hl-q7-phone-dark-p6.png": "f016b1a51df264a0909e6e287b0e0e98a4c8971725d442ad10e62ee5b4c72187",
+        "ara-2018-hl-q7-laptop-light-p6.png": "add28dc7cfdacc58df9f8fa2429a08bf903a19b1aa705487075a9b3a68e0295b",
+        "ara-2018-hl-q7-laptop-dark-p6.png": "933d05d8aa84bc8cdd2c16ac4c515c0501fa716328cd7a47b04d5519d4b434fb"
+      }
+    },
+    {
+      "file": "19-ara-2018-hl-q7-p5-bottom.png",
+      "id": "ara-2018-hl-q7",
+      "page": 5,
+      "position": "bottom",
+      "inputs": [
+        "ara-2018-hl-q7-laptop-light-p5-bottom.png",
+        "ara-2018-hl-q7-laptop-dark-p5-bottom.png"
+      ],
+      "sha256": "9e8c595af8eb9561b0e4e5b0840e21598edfb265e680b93b72806955afce68bd",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2018-hl-q7-laptop-light-p5-bottom.png": "1ec69de36c6a263071c8fb2defbb84301149ca3c57a302102051f49f70a6dff7",
+        "ara-2018-hl-q7-laptop-dark-p5-bottom.png": "938bad7d15dc86f51960b13e61f0463428a346003f9f0e26ceefac8738815769"
+      }
+    },
+    {
+      "file": "20-ara-2019-hl-q2-p2-top.png",
+      "id": "ara-2019-hl-q2",
+      "page": 2,
+      "position": "top",
+      "inputs": [
+        "ara-2019-hl-q2-phone-light-p2.png",
+        "ara-2019-hl-q2-phone-dark-p2.png",
+        "ara-2019-hl-q2-laptop-light-p2.png",
+        "ara-2019-hl-q2-laptop-dark-p2.png"
+      ],
+      "sha256": "d06a9eeeb78c10f8785b9181d38a5130af808a19144b59a5252b61ea3460ce66",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2019-hl-q2-phone-light-p2.png": "e39ff73ae393712b0f01d5955732b13cf3a4d7b0dfefb36266f3d0aa11ef2437",
+        "ara-2019-hl-q2-phone-dark-p2.png": "db63746b0272ff0d6d6a66b5f09da25cdba500b9abdcad2225c2f4462d77a3df",
+        "ara-2019-hl-q2-laptop-light-p2.png": "edbdb64b465b2ae039770dbe6986815fa7903c036e0142e341196e4b98e79e75",
+        "ara-2019-hl-q2-laptop-dark-p2.png": "6cec2da91c5f892771287dd5d5c22fa7dc9763efc6895b7fe24dd33ccb6cac1f"
+      }
+    },
+    {
+      "file": "21-ara-2019-hl-q2-p3-top.png",
+      "id": "ara-2019-hl-q2",
+      "page": 3,
+      "position": "top",
+      "inputs": [
+        "ara-2019-hl-q2-phone-light-p3.png",
+        "ara-2019-hl-q2-phone-dark-p3.png",
+        "ara-2019-hl-q2-laptop-light-p3.png",
+        "ara-2019-hl-q2-laptop-dark-p3.png"
+      ],
+      "sha256": "cbd2978bdf0b254c90a16cf3ecb3810ac3feacea391c1d941cb26235a7f07589",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2019-hl-q2-phone-light-p3.png": "51f18ec11df16f09d8e16c1c643e417d578844797cf1b89e35757a44971ba934",
+        "ara-2019-hl-q2-phone-dark-p3.png": "1a0e8ce25daf37595917f8df5072d0634d6792ee87ab247e61fef847b947e10a",
+        "ara-2019-hl-q2-laptop-light-p3.png": "0006166e543e5b693245c641d97ceb3012ffa9101563e90da741350219e5aa46",
+        "ara-2019-hl-q2-laptop-dark-p3.png": "764b0f24460770956aca0b664acb03eddfa53a4524f653cc2bdf5f08b6f473bf"
+      }
+    },
+    {
+      "file": "22-ara-2019-hl-q2-p2-bottom.png",
+      "id": "ara-2019-hl-q2",
+      "page": 2,
+      "position": "bottom",
+      "inputs": [
+        "ara-2019-hl-q2-laptop-light-p2-bottom.png",
+        "ara-2019-hl-q2-laptop-dark-p2-bottom.png"
+      ],
+      "sha256": "005ee1e083cc9198583426289abfc0d4b1d464c538bd875217d59a05b7579cf8",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2019-hl-q2-laptop-light-p2-bottom.png": "262a3614d9cf52d1095818a3803003d38502a833524318d84d5ce0dd71d49f1f",
+        "ara-2019-hl-q2-laptop-dark-p2-bottom.png": "3d24d7d8dede1033e0093da7e61dad483d4645199ede9ba4a36b949842411f22"
+      }
+    },
+    {
+      "file": "23-ara-2019-ol-q9-d-p8-top.png",
+      "id": "ara-2019-ol-q9-d",
+      "page": 8,
+      "position": "top",
+      "inputs": [
+        "ara-2019-ol-q9-d-phone-light-p8.png",
+        "ara-2019-ol-q9-d-phone-dark-p8.png",
+        "ara-2019-ol-q9-d-laptop-light-p8.png",
+        "ara-2019-ol-q9-d-laptop-dark-p8.png"
+      ],
+      "sha256": "81de1abe227c03210197f62d1ff029c9df1a00e919ae32dd6dba2ac401cd0b54",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2019-ol-q9-d-phone-light-p8.png": "511a12c8abc1b2be3996961b958b873856ebe6570f2bc0e8a02806d1ae5fc2b2",
+        "ara-2019-ol-q9-d-phone-dark-p8.png": "6a1236ce03da8dfe932ee35509d84ba9a908e1748d3c06c920ac71d0839a45cb",
+        "ara-2019-ol-q9-d-laptop-light-p8.png": "7a62c3f3cc3ed4c3b28dcecc99eae3982808cec9cc765bd986c440f14bdd8b64",
+        "ara-2019-ol-q9-d-laptop-dark-p8.png": "c8abac9eec4ea7f625c61e74ecb9c44b8da59aef518b365984619f77ab01634d"
+      }
+    },
+    {
+      "file": "24-ara-2019-ol-q9-d-p8-bottom.png",
+      "id": "ara-2019-ol-q9-d",
+      "page": 8,
+      "position": "bottom",
+      "inputs": [
+        "ara-2019-ol-q9-d-laptop-light-p8-bottom.png",
+        "ara-2019-ol-q9-d-laptop-dark-p8-bottom.png"
+      ],
+      "sha256": "9fd05ed26ea3d63f6474f40dc7c872099a095e0d145f352e1634da655a965b93",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2019-ol-q9-d-laptop-light-p8-bottom.png": "99d946d69e5ef0b92e77d44d993d1241f4e465575a4a5ef6ba931fadea13d66c",
+        "ara-2019-ol-q9-d-laptop-dark-p8-bottom.png": "ab9eaadb992782bb7ec2d8073dbac48410a2be95c53e1e1c5ce5bb0c0e449313"
+      }
+    },
+    {
+      "file": "25-ara-2020-hl-q8-a-p7-top.png",
+      "id": "ara-2020-hl-q8-a",
+      "page": 7,
+      "position": "top",
+      "inputs": [
+        "ara-2020-hl-q8-a-phone-light-p7.png",
+        "ara-2020-hl-q8-a-phone-dark-p7.png",
+        "ara-2020-hl-q8-a-laptop-light-p7.png",
+        "ara-2020-hl-q8-a-laptop-dark-p7.png"
+      ],
+      "sha256": "72f1c24f61482a8742765df67b0c5fd1edf4976937f8d8a174bba6bc4e63d291",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2020-hl-q8-a-phone-light-p7.png": "810689d68e87401277c3e4faf57bd85363660abaf357d776618ad4ea49bc7bf9",
+        "ara-2020-hl-q8-a-phone-dark-p7.png": "0a3424aeb0267857940c8b1e7a87789a5550c58f3579f7cec44972dfc40f0705",
+        "ara-2020-hl-q8-a-laptop-light-p7.png": "8cd284af5de7bd571a5070cf1d01511465215ba36c9ddf55ba76a24ae4eb40a4",
+        "ara-2020-hl-q8-a-laptop-dark-p7.png": "26b0973ee3a185dc8409db0fd099cb99205b82e9e743f369da691bef17fd4eba"
+      }
+    },
+    {
+      "file": "26-ara-2021-ol-q7-b-p6-top.png",
+      "id": "ara-2021-ol-q7-b",
+      "page": 6,
+      "position": "top",
+      "inputs": [
+        "ara-2021-ol-q7-b-phone-light-p6.png",
+        "ara-2021-ol-q7-b-phone-dark-p6.png",
+        "ara-2021-ol-q7-b-laptop-light-p6.png",
+        "ara-2021-ol-q7-b-laptop-dark-p6.png"
+      ],
+      "sha256": "5949f97264344369483c2f5a18b1d1af82c17db8262da27412e15229e5d6ebf9",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2021-ol-q7-b-phone-light-p6.png": "679358101c6e897b3bff1887a1ab71b38690d8f9f2061773ce965db37bffa62c",
+        "ara-2021-ol-q7-b-phone-dark-p6.png": "d8e0419813e9d5a60116607fcd422af4b6ad6f2cc81b3c0919e5a390d3950098",
+        "ara-2021-ol-q7-b-laptop-light-p6.png": "e2df360437802551bdd634d9e60e16c949f96145dcdfe2f3bb09347047a3de50",
+        "ara-2021-ol-q7-b-laptop-dark-p6.png": "c99cae13de59e32d41a2c8655f6c548bab7d70d1fd14fd77c90b983cb067ee02"
+      }
+    },
+    {
+      "file": "27-ara-2021-ol-q7-b-p7-top.png",
+      "id": "ara-2021-ol-q7-b",
+      "page": 7,
+      "position": "top",
+      "inputs": [
+        "ara-2021-ol-q7-b-phone-light-p7.png",
+        "ara-2021-ol-q7-b-phone-dark-p7.png",
+        "ara-2021-ol-q7-b-laptop-light-p7.png",
+        "ara-2021-ol-q7-b-laptop-dark-p7.png"
+      ],
+      "sha256": "5241c5b21f6857c30a51fe8880d26d94522307f4e2c0d50d1d31c31b79a9cc20",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2021-ol-q7-b-phone-light-p7.png": "8c58c521c5d773c2d94ef4503202f79df5cf0ad916af2bf0ba30dfb2b7212c5e",
+        "ara-2021-ol-q7-b-phone-dark-p7.png": "53fbc53288489382140fec7f258842307c5c1c8e5197dac0a13b46650be76559",
+        "ara-2021-ol-q7-b-laptop-light-p7.png": "e3709468da102f9242b24dbad0481a58cdb8b023599d7e8449f3f8d8f4b251f6",
+        "ara-2021-ol-q7-b-laptop-dark-p7.png": "2f3409de0e34f275ab0137a2684ecf7580ed0047229975b3f64916ec2b724bcb"
+      }
+    },
+    {
+      "file": "28-ara-2021-ol-q7-b-p6-bottom.png",
+      "id": "ara-2021-ol-q7-b",
+      "page": 6,
+      "position": "bottom",
+      "inputs": [
+        "ara-2021-ol-q7-b-laptop-light-p6-bottom.png",
+        "ara-2021-ol-q7-b-laptop-dark-p6-bottom.png"
+      ],
+      "sha256": "340c244f86a7e83878bdd9336ce36f3af138e99bc9d9c9e407738bf2165d5c33",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2021-ol-q7-b-laptop-light-p6-bottom.png": "5a8821761d3502f421a971384f9eac204fa1a560c04f356e68db220c1ede10b6",
+        "ara-2021-ol-q7-b-laptop-dark-p6-bottom.png": "6e7fd2b87520a5b3701f8b41ca4370b3034b0685d2aee5f116050171c1b8c444"
+      }
+    },
+    {
+      "file": "29-ara-2021-ol-q8-c-p8-top.png",
+      "id": "ara-2021-ol-q8-c",
+      "page": 8,
+      "position": "top",
+      "inputs": [
+        "ara-2021-ol-q8-c-phone-light-p8.png",
+        "ara-2021-ol-q8-c-phone-dark-p8.png",
+        "ara-2021-ol-q8-c-laptop-light-p8.png",
+        "ara-2021-ol-q8-c-laptop-dark-p8.png"
+      ],
+      "sha256": "d9723d385a6599a6b12ea4e8a06f484f47c793e23d9f14e009291c505f856a65",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2021-ol-q8-c-phone-light-p8.png": "276e309b1fd9de83592e69d41c4c438fce4265f0a8c6f8c1937248987cb0a0e7",
+        "ara-2021-ol-q8-c-phone-dark-p8.png": "b5089f70f24c95c77f17bd25f1a353137e2fffbf73aa876c0fdd65b7e897f263",
+        "ara-2021-ol-q8-c-laptop-light-p8.png": "43ddde2d8b6dfc9c90e0b586f1a3964fa76e202a693e14ee6757a52d24106853",
+        "ara-2021-ol-q8-c-laptop-dark-p8.png": "98a58ad0bdca97ebe2d482bb438c6df22ba274da18f7d7b49652b8c1f4e1f643"
+      }
+    },
+    {
+      "file": "30-ara-2021-ol-q15-p12-top.png",
+      "id": "ara-2021-ol-q15",
+      "page": 12,
+      "position": "top",
+      "inputs": [
+        "ara-2021-ol-q15-phone-light-p12.png",
+        "ara-2021-ol-q15-phone-dark-p12.png",
+        "ara-2021-ol-q15-laptop-light-p12.png",
+        "ara-2021-ol-q15-laptop-dark-p12.png"
+      ],
+      "sha256": "855f052bd113e00c253173534397b2131f52a9509b1e381565d1908d63bcc40f",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2021-ol-q15-phone-light-p12.png": "1d4f43398348189f57aabc8cde62759c333960509b5bf1b432688e85952d111c",
+        "ara-2021-ol-q15-phone-dark-p12.png": "c09bf175a885e61d0d06bb20dcb9f352d17e95dd8796e0d2efa40e7d421eab83",
+        "ara-2021-ol-q15-laptop-light-p12.png": "42cb8e52b5c601f9b2fe14064ee92a1eb752331acf80b30190dc62c71b205d84",
+        "ara-2021-ol-q15-laptop-dark-p12.png": "d3a8f13ce6bd2b5f62bf57bf8ca3470cebc7d643bf29737f5cf8e55c6dbb6b56"
+      }
+    },
+    {
+      "file": "31-ara-2021-ol-q15-p13-top.png",
+      "id": "ara-2021-ol-q15",
+      "page": 13,
+      "position": "top",
+      "inputs": [
+        "ara-2021-ol-q15-phone-light-p13.png",
+        "ara-2021-ol-q15-phone-dark-p13.png",
+        "ara-2021-ol-q15-laptop-light-p13.png",
+        "ara-2021-ol-q15-laptop-dark-p13.png"
+      ],
+      "sha256": "e8f75cf0d41ae4b90380fa7b7f797f2dbb027ad17436db00ba52fed3530387cf",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2021-ol-q15-phone-light-p13.png": "332e965359f69f7797f2e0694ba1414b7441da89843e6a9fe20289cc8c89382e",
+        "ara-2021-ol-q15-phone-dark-p13.png": "3915001366309a7b7e94716121b15ac1344855b39e509d1d465f1097e264a6e0",
+        "ara-2021-ol-q15-laptop-light-p13.png": "354b49f731079643e00ee44e24c5ec33be93cc0d57badbace51fc8cc6bc8b90a",
+        "ara-2021-ol-q15-laptop-dark-p13.png": "542f980ac96cd1b31fe7f665d88e141be0160c468d7e48bdffbd3e557766becd"
+      }
+    },
+    {
+      "file": "32-ara-2021-ol-q15-p12-bottom.png",
+      "id": "ara-2021-ol-q15",
+      "page": 12,
+      "position": "bottom",
+      "inputs": [
+        "ara-2021-ol-q15-laptop-light-p12-bottom.png",
+        "ara-2021-ol-q15-laptop-dark-p12-bottom.png"
+      ],
+      "sha256": "a600ab88267b49910e76045e43ac76a705918a43fcaaa1b6a5ef127a42dc56b2",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2021-ol-q15-laptop-light-p12-bottom.png": "ba2706805b40a5e28a5fc8b6adebbd9bc42b3b1618ac98d3659aeea700e6334a",
+        "ara-2021-ol-q15-laptop-dark-p12-bottom.png": "a9de67e0e9b7261496ebfc5e0f5b7913169bc214e4cf8f7f1f1a374021322ec0"
+      }
+    },
+    {
+      "file": "33-ara-2021-ol-q15-p13-bottom.png",
+      "id": "ara-2021-ol-q15",
+      "page": 13,
+      "position": "bottom",
+      "inputs": [
+        "ara-2021-ol-q15-laptop-light-p13-bottom.png",
+        "ara-2021-ol-q15-laptop-dark-p13-bottom.png"
+      ],
+      "sha256": "b097924a65327755187127d65375a3eaeb347a48e62705ece64060f25af238f3",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2021-ol-q15-laptop-light-p13-bottom.png": "05b690a051c01386b39f851b63090fdfbd19746c3a66c489c3bc9b003373ee59",
+        "ara-2021-ol-q15-laptop-dark-p13-bottom.png": "03abbabed89701e77a5258dd5ba27cfa96b6cdf27bce88e3da8dc10a7ab68de3"
+      }
+    },
+    {
+      "file": "34-ara-2022-hl-q9-c-p9-top.png",
+      "id": "ara-2022-hl-q9-c",
+      "page": 9,
+      "position": "top",
+      "inputs": [
+        "ara-2022-hl-q9-c-phone-light-p9.png",
+        "ara-2022-hl-q9-c-phone-dark-p9.png",
+        "ara-2022-hl-q9-c-laptop-light-p9.png",
+        "ara-2022-hl-q9-c-laptop-dark-p9.png"
+      ],
+      "sha256": "6c40539e09ecc43ec8a0998aa089421441bf061d5defa092218304108870c916",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2022-hl-q9-c-phone-light-p9.png": "f9fb63b81998f82a2152365ccbec649e0b7c78e2f62f359c2354901bf6874e48",
+        "ara-2022-hl-q9-c-phone-dark-p9.png": "a33d4fa350943750ab224eb670493f122ba8e4a2d359c6fa9a85f73af3302cac",
+        "ara-2022-hl-q9-c-laptop-light-p9.png": "dd64c8944d61b5ae95aa67585cbcdac3ecf788078330592ce10aafdd189923d8",
+        "ara-2022-hl-q9-c-laptop-dark-p9.png": "cda129480767b81de1613af4a7fece6ccc8afcefd8e29dc27b0aa494b0c14de2"
+      }
+    },
+    {
+      "file": "35-ara-2022-hl-q9-c-p9-bottom.png",
+      "id": "ara-2022-hl-q9-c",
+      "page": 9,
+      "position": "bottom",
+      "inputs": [
+        "ara-2022-hl-q9-c-laptop-light-p9-bottom.png",
+        "ara-2022-hl-q9-c-laptop-dark-p9-bottom.png"
+      ],
+      "sha256": "a6bd112e266532952e57e450a647724c9069817da7d94439dc3ad051197906f4",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2022-hl-q9-c-laptop-light-p9-bottom.png": "239c258cc91a6b040b0b8ecf8ed2185dc2c05477cddcbfd5f5c342fd7d31e3a7",
+        "ara-2022-hl-q9-c-laptop-dark-p9-bottom.png": "917cd0b3e8fe05033489ddd6396db3d5e344a744a82a3893d71a0a04618dc3ac"
+      }
+    },
+    {
+      "file": "36-ara-2022-ol-q8-c-p8-top.png",
+      "id": "ara-2022-ol-q8-c",
+      "page": 8,
+      "position": "top",
+      "inputs": [
+        "ara-2022-ol-q8-c-phone-light-p8.png",
+        "ara-2022-ol-q8-c-phone-dark-p8.png",
+        "ara-2022-ol-q8-c-laptop-light-p8.png",
+        "ara-2022-ol-q8-c-laptop-dark-p8.png"
+      ],
+      "sha256": "b348c6bbe4664c64abddad057dce74fab400d7d4f1107623a8212655df833c01",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2022-ol-q8-c-phone-light-p8.png": "522040e215a03dbb78d7bde85f90f8c0a80d37ae6d8ad80b08d6753910e12fca",
+        "ara-2022-ol-q8-c-phone-dark-p8.png": "874416282c7e0c17dc61b3ac5c4988b89001210dc0d83bcead527bc0d4947e9a",
+        "ara-2022-ol-q8-c-laptop-light-p8.png": "30dbd5e30be4ff712d0c5222085c80e87f4d0987070a559ffe05978194a95969",
+        "ara-2022-ol-q8-c-laptop-dark-p8.png": "5c53d2c34cb272a59a40cb65faa532247a7f571060f9c3390c52b18010bd8186"
+      }
+    },
+    {
+      "file": "37-ara-2022-ol-q8-c-p8-bottom.png",
+      "id": "ara-2022-ol-q8-c",
+      "page": 8,
+      "position": "bottom",
+      "inputs": [
+        "ara-2022-ol-q8-c-laptop-light-p8-bottom.png",
+        "ara-2022-ol-q8-c-laptop-dark-p8-bottom.png"
+      ],
+      "sha256": "03314a2f85b647601fa88ebd8678fe3b17529aa6374a14a0b4cc9f53b15a095d",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2022-ol-q8-c-laptop-light-p8-bottom.png": "a7bff872392d0a5725d8259ee3e1ea8535e2cf564d70003da87ee5962a615245",
+        "ara-2022-ol-q8-c-laptop-dark-p8-bottom.png": "591444f194a85ee6bc2896e3f6e1dc7a17ae68e9cf3e9a15b55320044654301f"
+      }
+    },
+    {
+      "file": "38-ara-2023-ol-q15-p11-top.png",
+      "id": "ara-2023-ol-q15",
+      "page": 11,
+      "position": "top",
+      "inputs": [
+        "ara-2023-ol-q15-phone-light-p11.png",
+        "ara-2023-ol-q15-phone-dark-p11.png",
+        "ara-2023-ol-q15-laptop-light-p11.png",
+        "ara-2023-ol-q15-laptop-dark-p11.png"
+      ],
+      "sha256": "c406f1fe2b1a3fe9d3bef58128fc4ece71708831e421f20173cca46585aa4e50",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2023-ol-q15-phone-light-p11.png": "88a8d7d87cceb514fae625d1feb7c3b1dea67bcbe33d1cfd2bf1945567466ca5",
+        "ara-2023-ol-q15-phone-dark-p11.png": "e6a22e0c6c8b6353d571204ee5f230d1e10671dce876bfbf843e2e57fe7f21eb",
+        "ara-2023-ol-q15-laptop-light-p11.png": "8c759a94e89be20bebe1effcacc5043ae1203ac15101f33faad865a62ecf221c",
+        "ara-2023-ol-q15-laptop-dark-p11.png": "a34c50bbccc6b116cd50667c6a8dcdf2339b3ed89eed02f4201559fc2a03a74f"
+      }
+    },
+    {
+      "file": "39-ara-2023-ol-q15-p12-top.png",
+      "id": "ara-2023-ol-q15",
+      "page": 12,
+      "position": "top",
+      "inputs": [
+        "ara-2023-ol-q15-phone-light-p12.png",
+        "ara-2023-ol-q15-phone-dark-p12.png",
+        "ara-2023-ol-q15-laptop-light-p12.png",
+        "ara-2023-ol-q15-laptop-dark-p12.png"
+      ],
+      "sha256": "bb596c895ae09d40523e77312efa0f23370a02da57b257d1d4fc6fb398305181",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2023-ol-q15-phone-light-p12.png": "9ec5180be5bdb8763ad475d597a8fdabd81aa98409dac528df5777e26b3ac299",
+        "ara-2023-ol-q15-phone-dark-p12.png": "831011ec3ee6e392853468fa5927d6af793f3f957f9cc58613d463b4c025157f",
+        "ara-2023-ol-q15-laptop-light-p12.png": "93491798660a0c5dcab545373f7a242a4fd11b2661f9e59d245426692f87949d",
+        "ara-2023-ol-q15-laptop-dark-p12.png": "3eb172ae61f3b1be0098bdfbf7b1c9f896d495c414b18184281ddbe0ef7cb5e0"
+      }
+    },
+    {
+      "file": "40-ara-2023-ol-q15-p12-bottom.png",
+      "id": "ara-2023-ol-q15",
+      "page": 12,
+      "position": "bottom",
+      "inputs": [
+        "ara-2023-ol-q15-laptop-light-p12-bottom.png",
+        "ara-2023-ol-q15-laptop-dark-p12-bottom.png"
+      ],
+      "sha256": "b886242a764dd2658aa49f79850a6f011631bacf2b939b12b34c1512147bf710",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2023-ol-q15-laptop-light-p12-bottom.png": "5d9f4a349e2458ce14aef6a643db7eb7f4431c37afda069dc97b952b7eea761d",
+        "ara-2023-ol-q15-laptop-dark-p12-bottom.png": "832051135d29c18baa982643cf6882a791a23aa6196d5fb41c7735ce8b7106da"
+      }
+    },
+    {
+      "file": "41-ara-2025-ol-q4-p3-top.png",
+      "id": "ara-2025-ol-q4",
+      "page": 3,
+      "position": "top",
+      "inputs": [
+        "ara-2025-ol-q4-phone-light-p3.png",
+        "ara-2025-ol-q4-phone-dark-p3.png",
+        "ara-2025-ol-q4-laptop-light-p3.png",
+        "ara-2025-ol-q4-laptop-dark-p3.png"
+      ],
+      "sha256": "7635eda8a7045280d71b895b171f6e8ad4ef5a2549ae84b7b7494c42812fe652",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2025-ol-q4-phone-light-p3.png": "a61c8da35b35171283ce41ca8a01c2ce3ec6dc97b385afdadeb5e01505cd79b9",
+        "ara-2025-ol-q4-phone-dark-p3.png": "2b11c2c2950c40b9d6e9a1eb8203d55630e2f7b427283c4c85ce05e461be19c1",
+        "ara-2025-ol-q4-laptop-light-p3.png": "1520e615c832133e38f3f8481d34a4349cce13a0edd34447c7c934d380834a1d",
+        "ara-2025-ol-q4-laptop-dark-p3.png": "0b94d1d554178f721bdc7e5fb0ec88630568cb7d6f3da122f8c38925ce64e1a7"
+      }
+    },
+    {
+      "file": "42-ara-2025-ol-q4-p4-top.png",
+      "id": "ara-2025-ol-q4",
+      "page": 4,
+      "position": "top",
+      "inputs": [
+        "ara-2025-ol-q4-phone-light-p4.png",
+        "ara-2025-ol-q4-phone-dark-p4.png",
+        "ara-2025-ol-q4-laptop-light-p4.png",
+        "ara-2025-ol-q4-laptop-dark-p4.png"
+      ],
+      "sha256": "44cab4aae107137aa5e3d24bdee98be304bd26fa902531f40859b9d003153063",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2025-ol-q4-phone-light-p4.png": "5af45ceadb4c5ab816b48eb0ff8f633d9532c322beafbc71adf16b73d3400725",
+        "ara-2025-ol-q4-phone-dark-p4.png": "f4a0fc9c53663d37b40298e696d436396dc74fa2fcd558416ead34accb8b7810",
+        "ara-2025-ol-q4-laptop-light-p4.png": "11ae3248f61485c6985035fd8183a4038fdc31dbc1c70342e44e88f47de83892",
+        "ara-2025-ol-q4-laptop-dark-p4.png": "528feeb587d0662c84029c79a8d053d7feff1e2f423e0923dfd337b300dd9094"
+      }
+    },
+    {
+      "file": "43-ara-2025-ol-q4-p5-top.png",
+      "id": "ara-2025-ol-q4",
+      "page": 5,
+      "position": "top",
+      "inputs": [
+        "ara-2025-ol-q4-phone-light-p5.png",
+        "ara-2025-ol-q4-phone-dark-p5.png",
+        "ara-2025-ol-q4-laptop-light-p5.png",
+        "ara-2025-ol-q4-laptop-dark-p5.png"
+      ],
+      "sha256": "0f8b82f59a342a16e66e6039a9c7a4fe28b3e5a36ee23e1258c4ac0f4022b458",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2025-ol-q4-phone-light-p5.png": "de5f231fadc7b98be69229e49ba93438c2a1170f30cb2d5f5a3bf7ca60fb7c09",
+        "ara-2025-ol-q4-phone-dark-p5.png": "54ee300e74f4d3d7221da1effb530a0afdfaac0b92f02df256e43d99b9972b56",
+        "ara-2025-ol-q4-laptop-light-p5.png": "fa13f7f67cc9bac671e665724fd5162abdecacc823c590cbe40344f506d5efaf",
+        "ara-2025-ol-q4-laptop-dark-p5.png": "bdc32d30f2cd8ed5ed14b1e2f157fc45cd20cd4deb3406229996a075e8c9db9d"
+      }
+    },
+    {
+      "file": "44-ara-2025-ol-q4-p3-bottom.png",
+      "id": "ara-2025-ol-q4",
+      "page": 3,
+      "position": "bottom",
+      "inputs": [
+        "ara-2025-ol-q4-laptop-light-p3-bottom.png",
+        "ara-2025-ol-q4-laptop-dark-p3-bottom.png"
+      ],
+      "sha256": "4c9903c88343e0500d3c579833862d3b796e2b35d845c0a79bb6cf15b9e2056e",
+      "verdict": "accept",
+      "inputSha256": {
+        "ara-2025-ol-q4-laptop-light-p3-bottom.png": "82bf459b296fd9975f2172f5458d3585bbd210e8f89be719a91d2026202ea727",
+        "ara-2025-ol-q4-laptop-dark-p3-bottom.png": "2330b95593ca31cee09aca486db0f71a765767cfdf7c5f19ebc98b967b725736"
+      }
+    }
+  ]
+}
