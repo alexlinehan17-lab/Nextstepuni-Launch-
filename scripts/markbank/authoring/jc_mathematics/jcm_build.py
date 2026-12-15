@@ -296,10 +296,27 @@ def build(year, lv, out_dir=FIG_DIR):
     return cards, figures, review, scheme_markdown(year, lv, S)
 
 
+def _margin(page, r):
+    """The 1pt kept round a row takes its ruled border whole, unless the row above prints a line
+    whose foot reaches into that point (2022 HL scheme p16: Q9(b)'s last bullet sits on the rule
+    over Q9(c)); then the crop starts at the rule, so no sliver of the neighbour shows."""
+    top = bottom = 1
+    for x0, y0, x1, y1, *_ in page.get_text('words'):
+        if x1 <= r.x0 or x0 >= r.x1:
+            continue
+        mid = (y0 + y1) / 2     # a word is the neighbour's when most of it lies past the rule (Cambria Math's
+        if mid < r.y0 and y1 > r.y0 - 1:            # tall boxes reach over a row's own rules)
+            top = 0
+        if mid > r.y1 and y0 < r.y1 + 1:
+            bottom = 0
+    return top, bottom
+
+
 def _render_rows(doc, regions, out_png, zoom=2.0):
     pix = []
     for p, r in regions:
-        clip = fitz.Rect(r.x0 - 1, r.y0 - 1, r.x1 + 1, r.y1 + 1)
+        top, bottom = _margin(doc[p - 1], r)
+        clip = fitz.Rect(r.x0 - 1, r.y0 - top, r.x1 + 1, r.y1 + bottom)
         pix.append(doc[p - 1].get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=clip, alpha=False))
     width = max(px.width for px in pix)
     height = sum(px.height for px in pix)

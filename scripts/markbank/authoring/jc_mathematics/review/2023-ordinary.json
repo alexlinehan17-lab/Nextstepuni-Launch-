@@ -1089,7 +1089,7 @@
     ],
     [
      15,
-     51.6,
+     53.6,
      87.9
     ],
     [
@@ -1151,6 +1151,11 @@
     ],
     [
      15,
+     53.6,
+     87.9
+    ],
+    [
+     15,
      243.0,
      269.1
     ]
@@ -1203,6 +1208,11 @@
     ],
     [
      15,
+     53.6,
+     87.9
+    ],
+    [
+     15,
      380.5,
      471.1
     ]
@@ -1210,7 +1220,7 @@
    "topicId": "jc-mathematics-3-6",
    "additionalTopicIds": [],
    "reason": "Uses the equation of a line to estimate a later weight.",
-   "notesQuoted": 5,
+   "notesQuoted": 4,
    "notesInCropOnly": 0
   },
   {
@@ -1466,7 +1476,7 @@
    "topicId": "jc-mathematics-2-4",
    "additionalTopicIds": [],
    "reason": "Uses the theorem of Pythagoras to find the hypotenuse.",
-   "notesQuoted": 5,
+   "notesQuoted": 6,
    "notesInCropOnly": 0
   },
   {

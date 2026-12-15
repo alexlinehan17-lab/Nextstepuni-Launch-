@@ -55,6 +55,11 @@ def derive(paths):
                         if c and (first or c != prev):
                             seen[gid][c] += 1
                         prev, first = c, False
+                # Plain Cambria shares the ids. A plain glyph the text layer cannot name (2022 HL paper p13 prints
+                # the exponents of "a^p × a^q × a^r" as 3043-3045, all U+FFFD) is printed too, so a run places it.
+                for tr in page.get_texttrace():
+                    if 'Cambria' in tr['font'] and FONT not in tr['font']:
+                        printed.update(gid for uc, gid, *_ in tr['chars'] if gid >= 0 and uc == 0xFFFD)
     out, doubtful = {}, {}
     for gid, cnt in sorted(seen.items()):
         (c, n), total = cnt.most_common(1)[0], sum(cnt.values())
@@ -96,11 +101,35 @@ def derive(paths):
                             out[str(g)] = {'c': c, 'inferred': f'{fam} run from {start}', 'sightings': doubtful.pop(str(g))}
                     elif str(g) not in out and g in printed:
                         # printed only inside a run that repeats its first letter (OL 2023 p11 "Ava", "Jakub":
-                        # 1874 and 1873 between 1872 = t and 1875 = w), so never sighted cleanly
+                        # 1874 and 1873 between 1872 = t and 1875 = w), or only in plain Cambria, so never sighted cleanly
                         c = _char(fam, g - start)
                         if c:
                             out[str(g)] = {'c': c, 'inferred': f'{fam} run from {start}', 'sightings': {}}
+    # An id the text layer names nowhere in the corpus (every sighting U+FFFD) and no run places is
+    # read off the print, only with the evidence recorded beside it.
+    for g, (c, why) in READ_OFF_PRINT.items():
+        if g in printed and str(g) not in out:
+            out[str(g)] = {'c': c, 'readOffPrint': why}
     return out, doubtful
+
+
+# Leaving Cert Mathematics derived the same pair from their neighbours (derive_glyphs.py, NEIGHBOUR: "in the
+# 4672='(' 4673=')' bracket run"). The desk rendered both ids in the print (2025 HL scheme p11, 2025 OL
+# scheme p19): a tall round bracket each side of a fraction (desk notes, 15 Dec 2026).
+READ_OFF_PRINT = {
+    4672: ('(', "the 4672='(' 4673=')' bracket run (Leaving Cert derive_glyphs.py NEIGHBOUR); printed as the "
+                "opening bracket before a fraction, 2025 HL scheme p11 and 2025 OL scheme p19"),
+    4673: (')', "same run; printed as the closing bracket after the fraction on the same lines"),
+    # Leaving Cert names the next pair the same way (derive_glyphs.py: 4674 '[' "follows 4673=')'", 4675 ']'
+    # "in the same run, closes it"). 2022 OL scheme p13 prints them as tall square brackets around 14/21 + 15/21.
+    4674: ('[', "follows 4673=')' in the bracket run (Leaving Cert derive_glyphs.py); printed as the opening square "
+                "bracket before 14/21 + 15/21, 2022 OL scheme p13 Q10(a)"),
+    4675: (']', "same run; printed as the closing square bracket after 15/21 on the same line"),
+    3120: ('4', "the small-digit run 3117..3122 derives as 1, 2, 3, ?, 5, 6; printed as the 4 of 14/21 in the High "
+                "Partial Credit row of 2022 OL scheme p13 Q10(a)"),
+    # Plain Cambria, unnamed by the text layer; the shared Leaving Cert table (glyphmap.json) also reads it '7'.
+    3123: ('7', "next in the small-digit run 3117..3122 (1..6); printed as the 7 of 5^7 x 25^3, 2023 HL paper p17 Q9(c)"),
+}
 
 
 _DIGITS = ['ZERO', 'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE', 'SIX', 'SEVEN', 'EIGHT', 'NINE']
@@ -161,13 +190,14 @@ def fix_table(page, table):
             trace.setdefault(key, []).append(table.get(gid, '\ufffd'))
     # Plain Cambria shares Cambria Math's font collection and glyph ids. A plain Cambria glyph the text
     # layer cannot name (U+FFFD in the trace; HL 2023 p18 prints the decimal point of "1·5%" as id 3401,
-    # read "\u0d49") takes the derived character for its id; every other plain Cambria character stays.
+    # read "\u0d49") takes the derived character for its id, or U+FFFD where the map has none (2022 HL p13's
+    # exponent 3044 reached a card as "\u0be4"); every other plain Cambria character stays.
     plain = {}
     for tr in page.get_texttrace():
         if 'Cambria' in tr['font'] and FONT not in tr['font']:
             for uc, gid, origin, *_ in tr['chars']:
-                if uc == 0xFFFD and gid in table:
-                    plain[(round(origin[0], 1), round(origin[1], 1))] = table[gid]
+                if uc == 0xFFFD and gid >= 0:      # unnamed by the map too: U+FFFD, which the gates refuse (rawdict
+                    plain[(round(origin[0], 1), round(origin[1], 1))] = table.get(gid, '\ufffd')   # gives chr(id))
     fix, used = {}, set()
     raw = page.get_text('rawdict')
     for bi, b in enumerate(raw['blocks']):

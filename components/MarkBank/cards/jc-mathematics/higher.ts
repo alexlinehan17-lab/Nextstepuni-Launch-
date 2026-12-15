@@ -1201,7 +1201,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2026-HL-scheme-q10-a",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-scheme-q10-a.png",
-          "srcHash": "45dcac869caad8d3530ce09f36481353",
+          "srcHash": "fd3a0075d8a04b3c85abf16dddfec464",
           "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q10(a)(i), Q10(a)(ii), typeset as the State Examinations Commission set it. Scale 10C (0, 3, 6, 10). Low Partial Credit: Work of merit in one part, for example, one correct side drawn; some relevant multiplication or division High Partial Credit: One part correct",
           "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -2011,8 +2011,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2025 Higher Level — © State Examinations Commission.",
     id: "jc-mathematics-2025-hl-q5-a-b-c-d", topicId: "jc-mathematics-2-5", conceptId: "q5-a-b-c-d",
     section: "A", questionRef: "2025 HL Q5(a), Q5(b), Q5(c), Q5(d)",
-    stem: "The points A and C are shown on the co-ordinate diagram below.",
-    questionText: "(a) Write the co-ordinates of the points A and C in the spaces below. B, D, and E are three more points. (b) Plot and label the point B (4,3) on the diagram on the previous page. (c) ABCD is a parallelogram. Use this information to plot and label the point D on the diagram on the previous page. (d) The point C is the midpoint of the line segment [AE]. Write down the co-ordinates of the point E.",
+    stem: "The points A and C are shown on the co-ordinate diagram below. B, D, and E are three more points.",
+    questionText: "(a) Write the co-ordinates of the points A and C in the spaces below. (b) Plot and label the point B (4,3) on the diagram on the previous page. (c) ABCD is a parallelogram. Use this information to plot and label the point D on the diagram on the previous page. (d) The point C is the midpoint of the line segment [AE]. Write down the co-ordinates of the point E.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
     { id: "jc-mathematics-2025-hl-q5-a-b-c-d-scheme-1", kind: "point", verbatim: "Low Partial Credit — Work of merit in one part, for example, x- or y-co-ordinate correct; x and y swapped but otherwise correct", marks: null, contextNote: "From the scheme for Q5(a)(b). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
@@ -2041,8 +2041,8 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "jc-mathematics-2025-HL-ask-q5-a-b-c-d",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2025-HL-ask-q5-a-b-c-d.png",
-          "srcHash": "43e593905dc80b985fa0d14761678b46",
-          "alt": "The question as printed on the paper — The points A and C are shown on the co-ordinate diagram below. (a) Write the co-ordinates of the points A and C in the spaces below. B, D, and E are three more points. (b) Plot and label the point B (4,3) on the diagram on the previous page. (c) ABCD is a parallelogram. Use this information to plot and label the point D on the diagram on the previous page. (d) The point C is the midpoint of the line segment [AE]. Write down the co-ordinates of the point E.",
+          "srcHash": "21e44827e53a88bf7056d0ddd34735b9",
+          "alt": "The question as printed on the paper — The points A and C are shown on the co-ordinate diagram below. B, D, and E are three more points. (a) Write the co-ordinates of the points A and C in the spaces below. (b) Plot and label the point B (4,3) on the diagram on the previous page. (c) ABCD is a parallelogram. Use this information to plot and label the point D on the diagram on the previous page. (d) The point C is the midpoint of the line segment [AE]. Write down the co-ordinates of the point E.",
           "lettersVisible": [],
           "attribution": "SEC Junior Cycle Mathematics 2025 Higher Level — © State Examinations Commission"
     },
@@ -2358,7 +2358,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "jc-mathematics-2025-hl-q7-c-scheme-1", kind: "point", verbatim: "Accept correct answer without unit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
     { id: "jc-mathematics-2025-hl-q7-c-scheme-2", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, correct conversion of litres to ml; in Method 1, indicates or evaluates 1 + 3/2 + 5/3 or 1000 × 3/2; in Method 2, finds 6 (common denominator)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
-    { id: "jc-mathematics-2025-hl-q7-c-scheme-3", kind: "point", verbatim: "High Partial Credit — In Method 1, finds 25/6 and does further relevant work, for example, indicates or evaluates 1000 ÷ � 25/6 � or 1000 × 3/2", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2025-hl-q7-c-scheme-3", kind: "point", verbatim: "High Partial Credit — In Method 1, finds 25/6 and does further relevant work, for example, indicates or evaluates 1000 ÷ ( 25/6 ) or 1000 × 3/2", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
     { id: "jc-mathematics-2025-hl-q7-c-scheme-4", kind: "point", verbatim: "High Partial Credit — In Method 2, finds 6:9:10 and finds 25", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
     { id: "jc-mathematics-2025-hl-q7-c-scheme-5", kind: "point", verbatim: "High Partial Credit — Uses 100 or 10 000 ml in a litre, otherwise fully correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
     { id: "jc-mathematics-2025-hl-q7-c-scheme-6", kind: "point", verbatim: "Full Credit −1 — Finds answer in litres instead of ml (0∙36)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
@@ -2389,7 +2389,7 @@ export const CARDS: SecCard[] = [
           "candId": "jc-mathematics-2025-HL-scheme-q7-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2025-HL-scheme-q7-c.png",
           "srcHash": "372ff1e5789ea4962e68bf276efadf39",
-          "alt": "The marking scheme's printed worked solution and marking notes for 2025 HL Q7(c), typeset as the State Examinations Commission set it. Scale 15C (0, 4, 6, 15). Accept correct answer without unit Low Partial Credit: Work of merit, for example, correct conversion of litres to ml; in Method 1, indicates or evaluates 1 + 3/2 + 5/3 or 1000 × 3/2; in Method 2, finds 6 (common denominator) High Partial Credit: In Method 1, finds 25/6 and does further relevant work, for example, indicates or evaluates 1000 ÷ � 25/6 � or 1000 × 3/2 High Partial Credit: In Method 2, finds 6:9:10 and finds 25 High Partia",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2025 HL Q7(c), typeset as the State Examinations Commission set it. Scale 15C (0, 4, 6, 15). Accept correct answer without unit Low Partial Credit: Work of merit, for example, correct conversion of litres to ml; in Method 1, indicates or evaluates 1 + 3/2 + 5/3 or 1000 × 3/2; in Method 2, finds 6 (common denominator) High Partial Credit: In Method 1, finds 25/6 and does further relevant work, for example, indicates or evaluates 1000 ÷ ( 25/6 ) or 1000 × 3/2 High Partial Credit: In Method 2, finds 6:9:10 and finds 25 High Partia",
           "attribution": "SEC Junior Cycle Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3118,7 +3118,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q1-a",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q1-a.png",
-          "srcHash": "eb089e734b52722cbc2f916162a6803f",
+          "srcHash": "1ca49df98799ea80fc612928facd08bf",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q1(a), typeset as the State Examinations Commission set it. Scale 5D (0, 2, 3, 4, 5). There are 15 entries required. Note: Brackets not required. Note: Reverse order in couple is FC Low Partial Credit: 1 correct entry Low Partial Credit: Adds all the entries, for example: (1,7) given as 8 Mid Partial Credit: 7 correct entries High Partial Credit: 11 correct entries Full Credit −1: 14 correct entries",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -3165,7 +3165,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q1-b-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q1-b-c.png",
-          "srcHash": "f2ce055d4cbd5cab39ca4beb0e5080f1",
+          "srcHash": "d62c7d3e9f12c365cfef1a2fa836e7ef",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q1(b), Q1(c), typeset as the State Examinations Commission set it. Scale 10C (0, 5, 7, 10). Note: Accept (1, 7) for work of merit in (c) Low Partial Credit: Work of merit in (b) or (c), for example: correct numerator 4 or denominator 16 in (b); one couple correct in (c) High Partial Credit: One part correct High Partial Credit: Work of merit in both parts Full Credit −1: 1 ∶4 or 4 ∶16",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -3214,7 +3214,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q2-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q2-a-b.png",
-          "srcHash": "03aee943abeeefc69fbb9279efef2cb6",
+          "srcHash": "af3a77a1f00632129d491152c1ad7b8f",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q2(a), Q2(b), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Note: Accept 9 without work in (a) Low Partial Credit: Part (a) correct Low Partial Credit: Work of merit in (a) or (b),for example: any two correct number of students in (a); one correct bar drawn in (b) High Partial Credit: Part (a) correct and one error in the histogram, for example all bars of correct height but with gaps between them High Partial Credit: Histogram fully correct but (a) incorrect Full Credit −1: One height inco",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -3264,7 +3264,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q2-c-e",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q2-c-e.png",
-          "srcHash": "42499e04f8743a3b38659c48db2c414d",
+          "srcHash": "2eb61ec408a52eb7f92d3c2c097ce3ad",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q2(c), Q2(e), typeset as the State Examinations Commission set it. Scale 10D (0, 4, 6, 8, 10). Accept correct answer without units In (e), accept any value in the interval 240 – 319 inclusive, with work Low Partial Credit: Work of merit in either part, for example: any 2 relevant values given in (c); shows some understanding of median - 25/2 or indicates12th/13thperson or some work on diagram in (e) Low Partial Credit: Any value in the interval 240 – 319 given in (e) without work relevant to the median Mid Partial Credi",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -3313,7 +3313,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q2-d",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q2-d.png",
-          "srcHash": "d27bb2af5357e1ac97e496d11bd7d70c",
+          "srcHash": "f15aa3a21e17528481e34281a90258dc",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q2(d), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Accept correct answer without units Accept correct answer without work Low Partial Credit: Work of merit, for example: indicates division by 24; one correct mid-interval value; numerator with consistent incorrect mid-interval values High Partial Credit: Consistent incorrect mid- interval values and finishes correctly High Partial Credit: First line in solution Full Credit −1: No rounding or incorrect rounding",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -3512,7 +3512,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q4-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q4-a-b.png",
-          "srcHash": "076cb0f0b331614f59946dd4cae3093e",
+          "srcHash": "cf0723d9c9b3e048478c5c9d17728a37",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q4(a), Q4(b), typeset as the State Examinations Commission set it. Scale 10D (0, 4, 6, 8, 10). Accept correct answers without units In (a) accept correct answer without supporting work. Low Partial Credit: Work of merit in (a) or (b), for example: 5 in (a); 10000/250 ; shows some knowledge of percentages in (b) Mid Partial Credit: Work of merit in (a) and (b) Mid Partial Credit: (a) correct and work of merit in (b) Mid Partial Credit: Significant work on (b) for example: finds €2·50 or correct answer without supporting ",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -3606,7 +3606,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q5-a",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q5-a.png",
-          "srcHash": "8136b89ae75fefb8888044d4434a6c28",
+          "srcHash": "1d25ccd1c767e3598b7a1744d8f83909",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q5(a), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Low Partial Credit: Work of merit in one set, for example: A∪B shaded forA∩B; (A∪B)\\(A∩B); U\\(A∩B) Low Partial Credit: B\\A shaded for A\\B High Partial Credit: One set correct High Partial Credit: Work of merit in both sets",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -3656,7 +3656,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q5-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q5-b.png",
-          "srcHash": "8b7a412b0535284f461009333285e238",
+          "srcHash": "6cf0cb60d11f0a18b44f526bed4ee461",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q5(b)(i), Q5(b)(ii), typeset as the State Examinations Commission set it. Scale 10C (0, 5, 7, 10). Note: Accept lists of elements without set brackets in (i) and (ii) Note: Answers to (i) and (ii) may be based on the given sets or on the candidate’s Venn diagram Low Partial Credit: Work of merit in Venn diagram, for example: 1 correct entry in the Venn diagram or some correct factors or natural numbers written where the sets are defined Low Partial Credit: Work of merit in (i) or (ii) High Partial Credit: Work of merit ",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -3704,7 +3704,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q6",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q6.png",
-          "srcHash": "32d3ca0a6d0c1661271735388391412e",
+          "srcHash": "a4ca82482c2c32f91ef61219e8bc0da5",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q6, typeset as the State Examinations Commission set it. Scale 10C (0, 5, 7, 10). 4 faces drawn are required Note: Accept correct construction without construction lines. Tolerance: The apex of the triangle is within the relevant 1 cm² square Low Partial Credit: Work of merit, for example: rough sketch drawn Low Partial Credit: 1 face correctly drawn High Partial Credit: 3 faces correctly drawn High Partial Credit: All faces drawn but scale incorrect. High Partial Credit: All faces to scale but triangles on wrong face",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -3724,8 +3724,6 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "jc-mathematics-2024-hl-q7-a-scheme-1", kind: "point", verbatim: "Accept correct answer without supporting work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
     { id: "jc-mathematics-2024-hl-q7-a-scheme-2", kind: "point", verbatim: "Accept correct answer without units", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
-    { id: "jc-mathematics-2024-hl-q7-a-scheme-3", kind: "point", verbatim: "Partial Credit — Work of merit, for example: the volume of a cuboid - l × b × h", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
-    { id: "jc-mathematics-2024-hl-q7-a-scheme-4", kind: "point", verbatim: "Partial Credit — written; x = 3 x³/√216 written", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
     ],
     mathematicsScale: {"code":"5B","marks":[0,2,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[17],"schemeRegions":[{"p":17,"r":[0.0958,0.0856,0.9291,0.3023]}],"generalNotesPages":[3,4]},
     sourceMaterial: {
@@ -3750,8 +3748,8 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q7-a",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q7-a.png",
-          "srcHash": "b574caa218e214de570a72d5146862f7",
-          "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q7(a), typeset as the State Examinations Commission set it. Scale 5B (0, 2, 5). Accept correct answer without supporting work Accept correct answer without units Partial Credit: Work of merit, for example: the volume of a cuboid - l × b × h Partial Credit: written; x = 3 x³/√216 written",
+          "srcHash": "5ed6ee8b10eefbe12c7e343d122e40c1",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q7(a), typeset as the State Examinations Commission set it. Scale 5B (0, 2, 5). Accept correct answer without supporting work Accept correct answer without units",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3850,7 +3848,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q7-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q7-c.png",
-          "srcHash": "efc9088d701cbc175c887c57db8a755b",
+          "srcHash": "630ca5a83124261cf5caace2d185a2fd",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q7(c), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Accept correct answer without units Accept correct answer without work Low Partial Credit: Work of merit, for example: p = 4 or m = 12 or l = 8; area of a rectangle or volume of a cuboid written Low Partial Credit: One pair of factors of 32 or 48 or 96 Low Partial Credit: 96 × 48 × 32 High Partial Credit: Works out p = 4,m = 12 and l = 8 High Partial Credit: Works out 2 values correctly makes error in 3rd and finishes correctly High Parti",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -3896,7 +3894,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q8-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q8-a-b.png",
-          "srcHash": "b2f8f795ce61b63e6b0a38c35965359b",
+          "srcHash": "d32521224336b094626f2af53ffb85a3",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q8(a), Q8(b), typeset as the State Examinations Commission set it. Scale 10D (0, 4, 6, 8, 10). Low Partial Credit: Work of merit in either (a) or (b), for example: relevant work on diagram Mid Partial Credit: One part correct Mid Partial Credit: Work of merit in both parts High Partial Credit: One part correct and work of merit in the other part",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4003,7 +4001,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q9-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q9-a-b.png",
-          "srcHash": "5a560774d72211865d4bdcbc5913504d",
+          "srcHash": "104ccf4e4a577c49cc3a34c0e32a37a0",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q9(a), Q9(b)(i), Q9(b)(ii), typeset as the State Examinations Commission set it. Scale 10C (0, 5, 7, 10). Scale 15C (0, 5, 10, 15). Low Partial Credit: Work of merit, for example: one point correct or co-ordinates reversed in (a); B and P connected with a line segment in (b)(i) Low Partial Credit: Random point D plotted and quadrilateral ABCD drawn in (b)(i) High Partial Credit: (a) or (b)(i) correct High Partial Credit: Work of merit in both (a) and (b)(i) Full Credit −1: Points A and C in the wrong boxes Full Credit −",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4052,7 +4050,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q10-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q10-a-b.png",
-          "srcHash": "ae69b9dcbf89e4bc4938d2c2fadd9a38",
+          "srcHash": "490f58c5c69e1a42709bfc7670e1facf",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q10(a), Q10(b), typeset as the State Examinations Commission set it. Scale 15D (0, 4, 8, 12, 15). Accept correct answer in (a) without work Low Partial Credit: Work of merit, for example: y = 0 in (a); identifies m_k = 2 or reference to flip and change sign in (b); some correct substitution into equation of line formula in (b) Mid Partial Credit: Work of merit in (a) and (b) Mid Partial Credit: (a) or (b) correct High Partial Credit: One part correct and work of merit in the other part Full Credit −1: Answer in (b) not ",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4098,7 +4096,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q11-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q11-a-b.png",
-          "srcHash": "9c0847f869318180a6262435b5c1067f",
+          "srcHash": "35d2eaee8c84af82400918e6932062c7",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q11(a), Q11(b), typeset as the State Examinations Commission set it. Scale 10D (0, 4, 6, 8, 10). Accept correct answer in (a) without work Low Partial Credit: Work of merit in (a) or (b) for example: −2² in (a), p(m + 3) in (b) Mid Partial Credit: (a) or (b) correct Mid Partial Credit: Work of merit in (a) and (b), for example: 12−3(−2)² in (a); p(m + 3) in (b) High Partial Credit: One part correct and work of merit in the other part",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4147,7 +4145,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q11-c-d",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q11-c-d.png",
-          "srcHash": "6aa468b6cf699628d32d9a812a78487d",
+          "srcHash": "f6531c080f617f18ce4d3594f7fcad77",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q11(c), Q11(d), typeset as the State Examinations Commission set it. Scale 15D (0, 4, 8, 12, 15). Note: Accept 0 graphed for second inequality Low Partial Credit: Work of merit in (c) or (d), for example: work of merit on one graph; one or two graphs correct in (c); (3)(5x + 2); numerator indicated in (d) Mid Partial Credit: (c) correct and no work of merit in (d) High Partial Credit: (c) correct and work of merit in (d) High Partial Credit: (d) correct Full Credit −1: Strictness not treated correctly in (c), once only ",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4206,7 +4204,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q12-a-b-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q12-a-b-c.png",
-          "srcHash": "eef07af926912f5dd83a3c5d900e9a4b",
+          "srcHash": "d81d88cb6050046f9c971a46b06cc4ac",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q12(a), Q12(b), Q12(c)(i), Q12(c)(ii), typeset as the State Examinations Commission set it. Scale 5D (0, 2, 3, 4, 5). Scale 20D (0, 5, 10, 15, 20). Low Partial Credit: Any relevant attempt at (a), for example a 6 by 6 square drawn Low Partial Credit: 1 correct entry in the table in (b) Mid Partial Credit: (a) correct Mid Partial Credit: 8 correct entries in table in (b) Mid Partial Credit: Work of merit in (a) and (b) High Partial Credit: (a) correct and work of merit in the table in (b) High Partial Credit: (b) correct",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4256,7 +4254,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q13-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q13-a-b.png",
-          "srcHash": "f513f030ef22c6676f23dfc84b0af05e",
+          "srcHash": "526f1a5c5e8a419929c83f04bf635a79",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q13(a), Q13(b), typeset as the State Examinations Commission set it. Scale 10D (0, 4, 6, 8, 10). Accept correct answers without units Accept correct answers without work Low Partial Credit: Work of merit in (a) or (b), for example: some correct substitution into a² + b² = c²; hypotenuse identified on diagram; finds one of the other two angles, with work in (a); tan 𝜃 = opp/adj ; both opposite and adjacent identified on diagram; finds 6·85 with work in (b) Mid Partial Credit: (a) or (b) correct Mid Partial Credit: Work o",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4304,7 +4302,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2024-HL-scheme-q13-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2024-HL-scheme-q13-c.png",
-          "srcHash": "b7f056bdb405b570762698278d2d1f2e",
+          "srcHash": "3883f500be1de63b728f3daea5226853",
           "alt": "The marking scheme's printed worked solution and marking notes for 2024 HL Q13(c)(i), Q13(c)(ii), typeset as the State Examinations Commission set it. Scale 20D (0, 5, 10, 15, 20). Mid Partial Credit: work of merit in (i) and (ii) Mid Partial Credit: (i) correct Mid Partial Credit: Significant work in (ii), for example, gets an equation in y High Partial Credit: (i) correct and work of merit in (ii) High Partial Credit: (ii) correct",
           "attribution": "SEC Junior Cycle Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4352,7 +4350,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q1-a-b-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q1-a-b-c.png",
-          "srcHash": "a86ab56df693e30c53cf72fa1970a6ff",
+          "srcHash": "1885e31314efd43e1ddb1c862b6eefe3",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q1(a), Q1(b), Q1(c), typeset as the State Examinations Commission set it. Scale 15D (0, 4, 8, 12, 15). Low Partial Credit: Some work of merit, for example: one correct value in (a); one correct endpoint of the required interval in (b). Low Partial Credit: Correct box ticked in (c) and no further work. Low Partial Credit: Correct reason based on incorrect tick in (c). Mid Partial Credit: Work of merit in (a) and (b) and (c). High Partial Credit: Two values correct in (a). High Partial Credit: (b) or (c) fully correct.",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4397,7 +4395,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q2-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q2-a-b.png",
-          "srcHash": "b485947798de18a2e0bb937e28c64fa2",
+          "srcHash": "a48ca5bf5bbe27e80748cdfc0129db14",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q2(a)(i), Q2(a)(ii), Q2(b), typeset as the State Examinations Commission set it. Scale 15C (0, 5, 10, 15). Low Partial Credit: One correct answer. High Partial Credit: Two correct answers.",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4446,7 +4444,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q2-c-d",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q2-c-d.png",
-          "srcHash": "82cddb254a15f4c8cef6a3b823866919",
+          "srcHash": "7914efed43a21fddd79b8fa6e8fffda0",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q2(c), Q2(d), typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 8, 10). Low Partial Credit: Any 1 item correct. Mid Partial Credit: Any 7 items correct. High Partial Credit: Any 10 items correct. Full Credit −1: All items correct but points not joined or joined inappropriately. Full Credit −1: All items but 1 correct and points appropriately joined. Full Credit −1: Axes not scaled or incorrectly scaled, if graph is drawn in the box below the question.",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4548,7 +4546,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q3-a-b-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q3-a-b-c.png",
-          "srcHash": "0ddb31234a5807e64f8e7fc519d89a01",
+          "srcHash": "cd77362e38030556ed2c26e5c0c7f370",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q3(a), Q3(b), Q3(c), typeset as the State Examinations Commission set it. Scale 10B (0, 5, 10). Scale 15D (0, 4, 8, 12, 15). Accept correct answer without work. Partial Credit: Some correct substitution into a relevant formula. Full Credit −1: No units or incorrect units Note: Surface Area formula used in (b) merits MP at most. Accept answer from (a). Consider solution as requiring 5 steps: 1. Finds volume of cylinder in (b) 2. Finds the volume of wax used 3. Sets up equation correctly. 4. Finds r² 5. Finds r Low Partia",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4600,7 +4598,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q4-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q4-a-b.png",
-          "srcHash": "2b35c329e6ae10df69d6d8e525ebe02b",
+          "srcHash": "d6e405f0312990a8bee0f5b28d2bf90b",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q4(a), Q4(b), typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 8, 10). Accept area defined by area key or by scale on frequency axis. Accept correct answer for percentage without work. Low Partial Credit: Work of merit, for example: one axis correctly graduated; one correct bar drawn; number of children identified in (b). Mid Partial Credit: Three correct bars in histogram. Mid Partial Credit: All bars of correct height, but with gaps between them. Mid Partial Credit: Work of merit in both parts.",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4650,7 +4648,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q4-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q4-c.png",
-          "srcHash": "3351db3fa803ab85948e5880247129f5",
+          "srcHash": "23d069ba960ecd198ca8260822616578",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q4(c), typeset as the State Examinations Commission set it. Scale 10C (0, 3, 7, 10). Accept correct answer without work. Accept correct answer without units. Low Partial Credit: Work of merit, for example: indicates division by 43; one correct mid-interval value; numerator with consistent incorrect mid-interval values. High Partial Credit: Consistent incorrect mid-interval values and finishes correctly. High Partial Credit: First line of the solution. High Partial Credit: One error and finishes correctly. Full Credit −1",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4697,7 +4695,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q4-d",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q4-d.png",
-          "srcHash": "4f0529c694ad7e855bd27443ac3861a7",
+          "srcHash": "ffe4cbb48413be2b5b36f975e2210ecf",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q4(d), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 4, 5). Accept correct answer without work. Low Partial Credit: Some work of merit, for example: the correct number of staff for any one of the age groups. High Partial Credit: Correct number of staff for any three of the age groups. Full Credit −1: Correct number of staff for each of the age groups but the least number of staff for all the groups not given.",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4746,7 +4744,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q5-a-b-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q5-a-b-c.png",
-          "srcHash": "6c4ddd580b81fca7f87600ad2c5695f6",
+          "srcHash": "a1705a5e02054ce9979982536350a099",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q5(a), Q5(b), Q5(c), typeset as the State Examinations Commission set it. Scale 15D (0, 4, 8, 12, 15). 9 items required: 8 entries in tables and probability Low Partial Credit: 1 item correct. Low Partial Credit: Work of merit, for example: correct numerator or denominator in (c). Mid Partial Credit: 5 items correct. Mid Partial Credit: Two parts correct. High Partial Credit: Two parts correct and work of merit in the third part. Full Credit −1: 7 in 8 or 7:8 in (c).",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4789,7 +4787,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q6-a",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q6-a.png",
-          "srcHash": "c579b3e405877884264c0a7bb5074f81",
+          "srcHash": "17c7efbb81e155a568da77239e5b258d",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q6(a), typeset as the State Examinations Commission set it. Scale 5A (0, 5). ",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4890,7 +4888,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q7-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q7-a-b.png",
-          "srcHash": "19f7d00ad92f95e4e6efc2e197845795",
+          "srcHash": "a634960eaabcdb8501490d1f375ddb0b",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q7(a)(i), Q7(a)(ii), Q7(b)(i), Q7(b)(ii), typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 8, 10). Scale 10D (0, 3, 5, 8, 10). Low Partial Credit: Some work of merit, for example: one point plotted correctly; co-ordinates reversed in (ii). Mid Partial Credit: Work of merit in both parts. High Partial Credit: (i) or (ii) correct. Full Credit −1: Answers in (ii) in incorrect boxes. Full Credit −1: Both points not labelled in (i). Low Partial Credit: Some work of merit, for example: some correct sub",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4986,7 +4984,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q8-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q8-a-b.png",
-          "srcHash": "495598e02de36c21bc06e618cde3f8de",
+          "srcHash": "aa92e6f7e3b4415deed048d4c3b47be0",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q8(a), Q8(b), typeset as the State Examinations Commission set it. Scale 5B (0, 2, 5). Scale 5C (0, 2, 4, 5). Accept correct answer without work. Partial Credit: Work of merit, for example: indication that 1 km = 1000 m. Accept answer from (a). Low Partial Credit: Incorrect trigonometric ratio and finishes correctly. High Partial Credit: sinE = 200/7500. High Partial Credit: Correct answer without work. High Partial Credit: One error and finishes correctly. Full Credit −1: No rounding or incorrect rounding. Full Credit ",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -5086,7 +5084,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q8-d",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q8-d.png",
-          "srcHash": "76b23e8d95fd4a8b709e6d4534e9c10d",
+          "srcHash": "7ba292dc5e380f6e6f87d6b165deb015",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q8(d), typeset as the State Examinations Commission set it. Scale 5D (0, 2, 3, 4, 5). Mid Partial Credit: Either |AD| or |DC| calculated correctly. Mid Partial Credit: Work of merit in both parts. High Partial Credit: |AD| calculated correctly with work of merit in calculating |DC|. High Partial Credit: |DC| calculated correctly with work of merit in calculating |AD|. High Partial Credit: |AD| and |DC| not added. Full Credit −1: No rounding, incorrect rounding or early rounding.",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -5134,7 +5132,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q9-a-b-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q9-a-b-c.png",
-          "srcHash": "3579784e26339b1a78937bb15e1ebb1d",
+          "srcHash": "a27d88ec33a30c52a7a5f27c33107066",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q9(a), Q9(b), Q9(c), typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 8, 10). Low Partial Credit: One term correctly multiplied in (a). Low Partial Credit: Indicates or shows understanding of difference of two squares in (b). Low Partial Credit: 3 or 5y appear in (b). Low Partial Credit: Some correct work with indices in (c). Mid Partial Credit: One part correct and work of merit in one of the other two parts. Mid Partial Credit: Work of merit in (a) and (b) and (c). High Partial Credit: Two part",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -5189,7 +5187,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q10-a-b-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q10-a-b-c.png",
-          "srcHash": "9e934d230c336c3b80450a6f7573d778",
+          "srcHash": "8af897aff5ed259d761f3568832e3fb1",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q10(a), Q10(b), Q10(c), typeset as the State Examinations Commission set it. Scale 15D (0, 4, 8, 12, 15). Scale 5C (0, 2, 4, 5). Accept correct answers without work. Accept correct answers without unit. Low Partial Credit: Some work of merit, for example: 12 012 × 1∙5; 1∙5% = 3/200 , x × 5%; 5% = 1/20 . Mid Partial Credit: Work of merit in both parts. High Partial Credit: (a) correct High Partial Credit: (b) correct with work of merit in (a) Accept answers from parts (a) and (b). Accept correct answer without unit. Low ",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -5238,7 +5236,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q11-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q11-a-b.png",
-          "srcHash": "9983b91fac036f51d1ea816bcce312f0",
+          "srcHash": "d2b3c34d1302e3f65fc6c71093e9eb5a",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q11(a), Q11(b), typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 8, 10). Low Partial Credit: Some work of merit, for example: 6 refers to time or 21 000 refers to the number of people. Low Partial Credit: One correct coordinate, for example (x,0) or (20,y), where x ≠ 20 and y ≠ 0. Low Partial Credit: (b) correct and no work in (a). Mid Partial Credit: Work of merit in both parts. Mid Partial Credit: (a) correct and no work in (b). High Partial Credit: (a) correct and work of merit in (b). High Pa",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -5333,7 +5331,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q12-a",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q12-a.png",
-          "srcHash": "fee6134744c13c68deeb148357ec0159",
+          "srcHash": "900eb69e4b532181744962c33197254d",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q12(a), typeset as the State Examinations Commission set it. Scale 5B (0, 2, 5). Partial Credit: Work of merit, for example: a relevant construction arc drawn. Partial Credit: No construction lines. Full Credit −1: Axis of symmetry not fully drawn.",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -5435,7 +5433,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q13-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q13-a-b.png",
-          "srcHash": "f56eb8d4669c7315bec6f501a21d02a0",
+          "srcHash": "e95722c0a1b4ba1fa035808e72077bb4",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q13(a), Q13(b), typeset as the State Examinations Commission set it. Scale 5D (0, 2, 3, 4, 5). Low Partial Credit: Some work of merit, for example: indicates that the height of the square image is x. Low Partial Credit: Incorrect operation, for example: x × 0·5 in (a). Low Partial Credit: Some work of merit in (b), for example: an area expression in x set equal to 50; indication that area = length × width. Low Partial Credit: (a) correct. Mid Partial Credit: Work of merit in both parts. High Partial Credit: (a) correct ",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -5540,6 +5538,1455 @@ export const CARDS: SecCard[] = [
           "srcHash": "b580b209985b110dc302facc6426ec52",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q14(a), Q14(b), typeset as the State Examinations Commission set it. Scale 15D (0, 4, 8, 12, 15). Accept correct answer in (a) without work. Low Partial Credit: Some reference made to the theorem of Pythagoras. Low Partial Credit: Some correct substitution in the formula a² + b² = c². Low Partial Credit: Triangles redrawn separately or identified, or understanding of similar triangles in (b). Mid Partial Credit: Work of merit in both parts, for example: some correct substitution in the formula a² + b² = c² and triangles",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q1-a", topicId: "jc-mathematics-1-6", conceptId: "q1-a",
+    section: "A", questionRef: "2022 HL Q1(a)",
+    questionText: "Jane buys a laptop online for $699, plus a shipping cost of $30. The exchange rate is $1 = €0·90. Work out in euro the total cost to Jane of buying the laptop online.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q1-a-scheme-1", kind: "point", verbatim: "Accept correct solution without € symbol", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q1-a-scheme-2", kind: "point", verbatim: "Accept correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q1-a-scheme-3", kind: "point", verbatim: "Partial Credit — Work of merit, for example, 699 × 0∙9, or 699 + 30", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q1-a-scheme-4", kind: "point", verbatim: "Full Credit −1 — $656∙10", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"10B","marks":[0,4,10],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[5],"schemeRegions":[{"p":5,"r":[0.0958,0.2333,0.9223,0.407]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                3
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q1-a",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q1-a.png",
+          "srcHash": "2b63baa48d9071855d1dbd1aa30492be",
+          "alt": "The question as printed on the paper — Jane buys a laptop online for $699, plus a shipping cost of $30. The exchange rate is $1 = €0·90. Work out in euro the total cost to Jane of buying the laptop online.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q1-a",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q1-a.png",
+          "srcHash": "6644a098c271b788221423e392870537",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q1(a), typeset as the State Examinations Commission set it. Scale 10B (0, 4, 10). Accept correct solution without € symbol Accept correct answer without work Partial Credit: Work of merit, for example, 699 × 0∙9, or 699 + 30 Full Credit −1: $656∙10",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q1-b-i-ii", topicId: "jc-mathematics-1-6", conceptId: "q1-b-i-ii",
+    section: "A", questionRef: "2022 HL Q1(b)(i), Q1(b)(ii)",
+    stem: "Jane has a gross annual income of €56 000. Jane pays income tax on her gross income at a rate of 20% on the first €44 300, and 40% on the balance.",
+    questionText: "(i) Work out Jane’s annual income tax at each of these two rates (20% and 40%). (ii) Jane has annual tax credits of €3300. Work out Jane’s annual take-home pay.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q1-b-i-ii-scheme-1", kind: "point", verbatim: "Accept correct answers without work", marks: null, contextNote: "From the scheme for Q1(b)(i). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q1-b-i-ii-scheme-2", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, 0∙2, or 56000−44300", marks: null, contextNote: "From the scheme for Q1(b)(i). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q1-b-i-ii-scheme-3", kind: "point", verbatim: "High Partial Credit — Tax at 20% correct, and work of merit towards tax at 40%", marks: null, contextNote: "From the scheme for Q1(b)(i). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q1-b-i-ii-scheme-4", kind: "point", verbatim: "High Partial Credit — Tax at 40% correct", marks: null, contextNote: "From the scheme for Q1(b)(i). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q1-b-i-ii-scheme-5", kind: "point", verbatim: "Accept correct answer without work", marks: null, contextNote: "From the scheme for Q1(b)(ii). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q1-b-i-ii-scheme-6", kind: "point", verbatim: "Accept correct solution without € symbol", marks: null, contextNote: "From the scheme for Q1(b)(ii). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q1-b-i-ii-scheme-7", kind: "point", verbatim: "Low Partial Credit — One correct operation, for example, 56000−4680, or 8860−3300, 8860 + 4680", marks: null, contextNote: "From the scheme for Q1(b)(ii). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q1-b-i-ii-scheme-8", kind: "point", verbatim: "High Partial Credit — Two correct operations, for example, 56000−8860−4680, or 8860 + 4680−3300", marks: null, contextNote: "From the scheme for Q1(b)(ii). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"components":[{"id":"q1-b-i","label":"Q1(b)(i)","code":"10C","marks":[0,4,7,10],"fullCreditMinusOne":true},{"id":"q1-b-ii","label":"Q1(b)(ii)","code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true}],"fullCreditMinusOne":false,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[5],"schemeRegions":[{"p":5,"r":[0.0958,0.407,0.9223,0.5916]},{"p":5,"r":[0.0958,0.5916,0.9223,0.8132]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                3
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q1-b-i-ii",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q1-b-i-ii.png",
+          "srcHash": "9a04515736a9f0a7138d2ecd0a5dd822",
+          "alt": "The question as printed on the paper — Jane has a gross annual income of €56 000. Jane pays income tax on her gross income at a rate of 20% on the first €44 300, and 40% on the balance. (i) Work out Jane’s annual income tax at each of these two rates (20% and 40%). (ii) Jane has annual tax credits of €3300. Work out Jane’s annual take-home pay.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q1-b-i-ii",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q1-b-i-ii.png",
+          "srcHash": "ea2aa17b473578f19dfd2e0f2724f2e3",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q1(b)(i), Q1(b)(ii), typeset as the State Examinations Commission set it. Scale 10C (0, 4, 7, 10). Scale 5C (0, 2, 3, 5). Accept correct answers without work Low Partial Credit: Work of merit, for example, 0∙2, or 56000−44300 High Partial Credit: Tax at 20% correct, and work of merit towards tax at 40% High Partial Credit: Tax at 40% correct Accept correct answer without work Accept correct solution without € symbol Low Partial Credit: One correct operation, for example, 56000−4680, or 8860−3300, 8860 + 4680 High Partia",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q2-a-b", topicId: "jc-mathematics-4-0", additionalTopicIds: ["jc-mathematics-4-1"], conceptId: "q2-a-b",
+    section: "A", questionRef: "2022 HL Q2(a), Q2(b)",
+    stem: "When Maeve’s team play a match, they can win (W), draw (D), or lose (L).",
+    questionText: "(a) Fill in the table below to show the 9 possible outcomes when Maeve’s team play two matches. One is already done. W D means they win Match 1 and draw Match 2. (b) Maeve thinks that each outcome in the table is equally likely. Based on this, find the probability that, when Maeve’s team play two matches, they win at least one match. Give your answer as a fraction.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q2-a-b-scheme-1", kind: "point", verbatim: "There are 8 entries required in the table", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-a-b-scheme-2", kind: "point", verbatim: "Accept answer in (b) without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-a-b-scheme-3", kind: "point", verbatim: "Low Partial Credit — One correct entry, including with letters reversed in (a)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-a-b-scheme-4", kind: "point", verbatim: "Low Partial Credit — Numerator or denominator correct in (b)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-a-b-scheme-5", kind: "point", verbatim: "Mid Partial Credit — Five correct entries in parts (a) or (b) correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-a-b-scheme-6", kind: "point", verbatim: "High Partial Credit — Table in (a) correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-a-b-scheme-7", kind: "point", verbatim: "High Partial Credit — Five correct entries in part (a) and (b) correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"15D","marks":[0,4,8,12,15],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[6],"schemeRegions":[{"p":6,"r":[0.0958,0.0928,0.9223,0.4185]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                4
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q2-a-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q2-a-b.png",
+          "srcHash": "6801eedbb3699f3a2721c4ce049dbd67",
+          "alt": "The question as printed on the paper — When Maeve’s team play a match, they can win (W), draw (D), or lose (L). (a) Fill in the table below to show the 9 possible outcomes when Maeve’s team play two matches. One is already done. W D means they win Match 1 and draw Match 2. (b) Maeve thinks that each outcome in the table is equally likely. Based on this, find the probability that, when Maeve’s team play two matches, they win at least one match. Give your answer as a fraction.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q2-a-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q2-a-b.png",
+          "srcHash": "24b7e0b65d87ed3198b32738d678a58b",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q2(a), Q2(b), typeset as the State Examinations Commission set it. Scale 15D (0, 4, 8, 12, 15). There are 8 entries required in the table Accept answer in (b) without work Low Partial Credit: One correct entry, including with letters reversed in (a) Low Partial Credit: Numerator or denominator correct in (b) Mid Partial Credit: Five correct entries in parts (a) or (b) correct High Partial Credit: Table in (a) correct High Partial Credit: Five correct entries in part (a) and (b) correct",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q2-c", topicId: "jc-mathematics-4-0", conceptId: "q2-c",
+    section: "A", questionRef: "2022 HL Q2(c)",
+    stem: "When Maeve’s team play a match, they can win (W), draw (D), or lose (L).",
+    questionText: "Maeve’s team play 5 matches in a competition. Work out the total number of different possible outcomes for Maeve’s team for these 5 matches. For example, one possible outcome would be W W L D W.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q2-c-scheme-1", kind: "point", verbatim: "Accept correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-c-scheme-2", kind: "point", verbatim: "Low Partial Credit — Some indication of powers of 3", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-c-scheme-3", kind: "point", verbatim: "Low Partial Credit — at least one other possible outcome listed", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-c-scheme-4", kind: "point", verbatim: "High Partial Credit — 3⁵", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"10C","marks":[0,4,7,10],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[6],"schemeRegions":[{"p":6,"r":[0.0958,0.4185,0.9223,0.5852]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                4
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q2-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q2-c.png",
+          "srcHash": "e600f3798401b708d1df733698ddd158",
+          "alt": "The question as printed on the paper — When Maeve’s team play a match, they can win (W), draw (D), or lose (L). Maeve’s team play 5 matches in a competition. Work out the total number of different possible outcomes for Maeve’s team for these 5 matches. For example, one possible outcome would be W W L D W.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q2-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q2-c.png",
+          "srcHash": "c6b5c1ecb9e9c445178d26eda8bfc0c6",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q2(c), typeset as the State Examinations Commission set it. Scale 10C (0, 4, 7, 10). Accept correct answer without work Low Partial Credit: Some indication of powers of 3 Low Partial Credit: at least one other possible outcome listed High Partial Credit: 3⁵",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q2-d", topicId: "jc-mathematics-4-4", conceptId: "q2-d",
+    section: "A", questionRef: "2022 HL Q2(d)",
+    stem: "When Maeve’s team play a match, they can win (W), draw (D), or lose (L). Maeve’s team plays 11 matches in a league. The table below shows the number of goals that Maeve’s team score in each of these 11 matches.",
+    questionText: "Work out the mean number of goals that Maeve’s team score per match. Give your answer correct to 1 decimal place.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q2-d-scheme-1", kind: "point", verbatim: "Accept correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-d-scheme-2", kind: "point", verbatim: "Partial Credit — Work of merit for example, indicates sum of goals scored, or division by 11", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-d-scheme-3", kind: "point", verbatim: "Full Credit −1 — Indicates sum of top line, incorrect sum, and finishes correctly.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-d-scheme-4", kind: "point", verbatim: "Full Credit −1 — No rounding or incorrect rounding.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"10B","marks":[0,4,10],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[6],"schemeRegions":[{"p":6,"r":[0.0958,0.5852,0.9223,0.7907]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                4,
+                5
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q2-d",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q2-d.png",
+          "srcHash": "b83df43b2bc07dd5991bc28867eeda99",
+          "alt": "The question as printed on the paper — When Maeve’s team play a match, they can win (W), draw (D), or lose (L). Maeve’s team plays 11 matches in a league. The table below shows the number of goals that Maeve’s team score in each of these 11 matches. Work out the mean number of goals that Maeve’s team score per match. Give your answer correct to 1 decimal place.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q2-d",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q2-d.png",
+          "srcHash": "45e64e1bad656c1993c779c62fd85618",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q2(d), typeset as the State Examinations Commission set it. Scale 10B (0, 4, 10). Accept correct answer without work Partial Credit: Work of merit for example, indicates sum of goals scored, or division by 11 Full Credit −1: Indicates sum of top line, incorrect sum, and finishes correctly. Full Credit −1: No rounding or incorrect rounding.",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q2-e", topicId: "jc-mathematics-4-3", conceptId: "q2-e",
+    section: "A", questionRef: "2022 HL Q2(e)",
+    stem: "When Maeve’s team play a match, they can win (W), draw (D), or lose (L). Maeve’s team plays 11 matches in a league. The table below shows the number of goals that Maeve’s team score in each of these 11 matches.",
+    questionText: "Complete the pie chart below, to summarise the data above, showing the proportion of their games in which Maeve’s team scored 0 goals, 1 goal, and so on. Label each sector and the size of the angle clearly. Show any working out and construction",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q2-e-scheme-1", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, 2/11 or 4/11 or 1/11 , use of 360, one angle correctly calculated or drawn", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-e-scheme-2", kind: "point", verbatim: "High Partial Credit — Angles correct and two angles correct in pie chart", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-e-scheme-3", kind: "point", verbatim: "High Partial Credit — Fully correct pie chart but work not shown", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q2-e-scheme-4", kind: "point", verbatim: "Full Credit −1 — Sectors not labelled and/or angles not marked", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[7],"schemeRegions":[{"p":7,"r":[0.0958,0.0928,0.9223,0.4803]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                4,
+                5
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q2-e",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q2-e.png",
+          "srcHash": "aa168ff874977bfc6f5535255a146c9b",
+          "alt": "The question as printed on the paper — When Maeve’s team play a match, they can win (W), draw (D), or lose (L). Maeve’s team plays 11 matches in a league. The table below shows the number of goals that Maeve’s team score in each of these 11 matches. Complete the pie chart below, to summarise the data above, showing the proportion of their games in which Maeve’s team scored 0 goals, 1 goal, and so on. Label each sector and the size of the angle clearly. Show any working out and construction",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q2-e",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q2-e.png",
+          "srcHash": "058ee6dd2f657518b54b56e4609f92f5",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q2(e), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Low Partial Credit: Work of merit, for example, 2/11 or 4/11 or 1/11 , use of 360, one angle correctly calculated or drawn High Partial Credit: Angles correct and two angles correct in pie chart High Partial Credit: Fully correct pie chart but work not shown Full Credit −1: Sectors not labelled and/or angles not marked",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q3-a-b", topicId: "jc-mathematics-2-5", conceptId: "q3-a-b",
+    section: "A", questionRef: "2022 HL Q3(a), Q3(b)",
+    stem: "The co-ordinate diagram below shows part of the N22 road in County Cork. Two points on the road, P and Q, are marked on the diagram.",
+    questionText: "(a) The point Q has co-ordinates (6, 2). Write down the co-ordinates of the point P. (b) The equation of the line PQ is: x + 7y = 20 Using this, or otherwise, find the co-ordinates of the point where the line PQ crosses the y-axis.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q3-a-b-scheme-1", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, in (a), one co-ordinate correct, or correct co- ordinates reversed, in (b) indicates x = 0, point read from diagram", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q3-a-b-scheme-2", kind: "point", verbatim: "High Partial Credit — (a) correct and work of merit in (b)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q3-a-b-scheme-3", kind: "point", verbatim: "High Partial Credit — Finds 20/7", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"10C","marks":[0,4,7,10],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[8],"schemeRegions":[{"p":8,"r":[0.0958,0.0928,0.9223,0.4483]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                6
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q3-a-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q3-a-b.png",
+          "srcHash": "796f1c97f04b195666d19a64c9d1f8a1",
+          "alt": "The question as printed on the paper — The co-ordinate diagram below shows part of the N22 road in County Cork. Two points on the road, P and Q, are marked on the diagram. (a) The point Q has co-ordinates (6, 2). Write down the co-ordinates of the point P. (b) The equation of the line PQ is: x + 7y = 20 Using this, or otherwise, find the co-ordinates of the point where the line PQ crosses the y-axis.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q3-a-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q3-a-b.png",
+          "srcHash": "64f9676febd59588bb13954eb8f4a6fe",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q3(a), Q3(b), typeset as the State Examinations Commission set it. Scale 10C (0, 4, 7, 10). Low Partial Credit: Work of merit, for example, in (a), one co-ordinate correct, or correct co- ordinates reversed, in (b) indicates x = 0, point read from diagram High Partial Credit: (a) correct and work of merit in (b) High Partial Credit: Finds 20/7",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q3-c", topicId: "jc-mathematics-2-5", conceptId: "q3-c",
+    section: "A", questionRef: "2022 HL Q3(c)",
+    stem: "The co-ordinate diagram below shows part of the N22 road in County Cork. Two points on the road, P and Q, are marked on the diagram.",
+    questionText: "A new road is being built through the point Q (6, 2). On the co-ordinate diagram, it will be a straight line segment which is perpendicular to PQ. Work out the equation of this new road. Give your answer in the form ax + by + c = 0, where a, b, c∈ℝ.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q3-c-scheme-1", kind: "point", verbatim: "Consider solution as involving 4 steps: Step 1: find slope of PQ Step 2: find perpendicular slope Step 3: Full substitution into ‘Equation of line’ formula Step 4: Rewrite equation of the line in the form ax + by + c = 0", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q3-c-scheme-2", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, some correct substitution into relevant formula", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q3-c-scheme-3", kind: "point", verbatim: "Mid Partial Credit — 2 steps correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q3-c-scheme-4", kind: "point", verbatim: "High Partial Credit — 3 steps correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q3-c-scheme-5", kind: "point", verbatim: "Full Credit −1 — Answer given as −7x + y + 40 or 7x−y−40", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5D","marks":[0,2,3,4,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[8],"schemeRegions":[{"p":8,"r":[0.0958,0.4483,0.9223,0.8175]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                6,
+                7
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q3-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q3-c.png",
+          "srcHash": "65d9873caf0a4f9534d4a61f2b36e56e",
+          "alt": "The question as printed on the paper — The co-ordinate diagram below shows part of the N22 road in County Cork. Two points on the road, P and Q, are marked on the diagram. A new road is being built through the point Q (6, 2). On the co-ordinate diagram, it will be a straight line segment which is perpendicular to PQ. Work out the equation of this new road. Give your answer in the form ax + by + c = 0, where a, b, c∈ℝ.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q3-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q3-c.png",
+          "srcHash": "86a39572997ec70dccdf1f185acfa927",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q3(c), typeset as the State Examinations Commission set it. Scale 5D (0, 2, 3, 4, 5). Consider solution as involving 4 steps: Step 1: find slope of PQ Step 2: find perpendicular slope Step 3: Full substitution into ‘Equation of line’ formula Step 4: Rewrite equation of the line in the form ax + by + c = 0 Low Partial Credit: Work of merit, for example, some correct substitution into relevant formula Mid Partial Credit: 2 steps correct High Partial Credit: 3 steps correct Full Credit −1: Answer given as −7x + y + 40 or 7",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q3-d", topicId: "jc-mathematics-1-5", additionalTopicIds: ["jc-mathematics-2-0"], conceptId: "q3-d",
+    section: "A", questionRef: "2022 HL Q3(d)",
+    stem: "The co-ordinate diagram below shows part of the N22 road in County Cork. Two points on the road, P and Q, are marked on the diagram.",
+    questionText: "The distance |PQ| on the diagram is 7·1 cm, correct to 1 decimal place. 5 mm on the diagram represents 100 m. Use this to work out the actual distance from P to Q. Give your answer in km.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q3-d-scheme-1", kind: "point", verbatim: "Treat solution as requiring 3 steps (which may be presented implicitly, and not in this order): 1. Use 5 mm to find what 1 cm represents, in m 2. Use 1 cm to find what 7∙1 cm represents, in m 3. Convert m to km.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q3-d-scheme-2", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, one relevant conversion (5 mm = 1/2 cm, etc.)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q3-d-scheme-3", kind: "point", verbatim: "High Partial Credit — 2 of the steps above correct, for example, finds 0∙2 (the number of km represented by 1 cm)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q3-d-scheme-4", kind: "point", verbatim: "High Partial Credit — Correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[9],"schemeRegions":[{"p":9,"r":[0.0958,0.0928,0.9223,0.4654]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                6,
+                7
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q3-d",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q3-d.png",
+          "srcHash": "f73bda3127ad073be956438289949eff",
+          "alt": "The question as printed on the paper — The co-ordinate diagram below shows part of the N22 road in County Cork. Two points on the road, P and Q, are marked on the diagram. The distance |PQ| on the diagram is 7·1 cm, correct to 1 decimal place. 5 mm on the diagram represents 100 m. Use this to work out the actual distance from P to Q. Give your answer in km.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q3-d",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q3-d.png",
+          "srcHash": "10d213324411cc7bf296ffb1ce55e08e",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q3(d), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Treat solution as requiring 3 steps (which may be presented implicitly, and not in this order): 1. Use 5 mm to find what 1 cm represents, in m 2. Use 1 cm to find what 7∙1 cm represents, in m 3. Convert m to km. Low Partial Credit: Work of merit, for example, one relevant conversion (5 mm = 1/2 cm, etc.) High Partial Credit: 2 of the steps above correct, for example, finds 0∙2 (the number of km represented by 1 cm) High Partial Credit: Co",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q4-a", topicId: "jc-mathematics-2-1", conceptId: "q4-a",
+    section: "A", questionRef: "2022 HL Q4(a)",
+    stem: "The three triangles A, B, and C are shown below. The given lengths of the sides of each triangle are in centimetres, where x, y∈ℕ. In this question, take “the perimeter” to mean “the length of the perimeter”.",
+    questionText: "The perimeter of Triangle A is 8 cm. Two of the sides have length 2 cm and 3·5 cm, respectively, as shown. Work out the length of the third side of Triangle A.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q4-a-scheme-1", kind: "point", verbatim: "Accept correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q4-a-scheme-2", kind: "point", verbatim: "Partial Credit — One correct operation, for example, 8−2, or 2 + 3∙5", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q4-a-scheme-3", kind: "point", verbatim: "Partial Credit — Correct formula with some substitution", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5B","marks":[0,2,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[10],"schemeRegions":[{"p":10,"r":[0.0958,0.0928,0.9223,0.2173]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                8
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q4-a",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q4-a.png",
+          "srcHash": "7da7d0f68ba313f6f43a7a45e1e3ca10",
+          "alt": "The question as printed on the paper — The three triangles A, B, and C are shown below. The given lengths of the sides of each triangle are in centimetres, where x, y∈ℕ. In this question, take “the perimeter” to mean “the length of the perimeter”. The perimeter of Triangle A is 8 cm. Two of the sides have length 2 cm and 3·5 cm, respectively, as shown. Work out the length of the third side of Triangle A.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q4-a",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q4-a.png",
+          "srcHash": "089acc1f2397093428622f6ada01fc0f",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q4(a), typeset as the State Examinations Commission set it. Scale 5B (0, 2, 5). Accept correct answer without work Partial Credit: One correct operation, for example, 8−2, or 2 + 3∙5 Partial Credit: Correct formula with some substitution",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q4-b", topicId: "jc-mathematics-3-1", additionalTopicIds: ["jc-mathematics-3-3"], conceptId: "q4-b",
+    section: "A", questionRef: "2022 HL Q4(b)(i), Q4(b)(ii)",
+    stem: "The three triangles A, B, and C are shown below. The given lengths of the sides of each triangle are in centimetres, where x, y∈ℕ. In this question, take “the perimeter” to mean “the length of the perimeter”.",
+    questionText: "(i) Write down the perimeter of Triangle B, in terms of x. (ii) The perimeter of Triangle B is 24 cm. Use this to work out the value of x.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q4-b-scheme-1", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, in (i), correct formula with some substitution, or one correct operation, in (ii), sets expression from (i) equal to 24", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q4-b-scheme-2", kind: "point", verbatim: "Mid Partial Credit — One part correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q4-b-scheme-3", kind: "point", verbatim: "Mid Partial Credit — Work of merit in both parts", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q4-b-scheme-4", kind: "point", verbatim: "High Partial Credit — One part correct and work of merit in the other part", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"10D","marks":[0,3,5,8,10],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[10],"schemeRegions":[{"p":10,"r":[0.0958,0.2173,0.9223,0.4586]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                8
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q4-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q4-b.png",
+          "srcHash": "6ca48c5c57b4f7ec9661a7cb44777b54",
+          "alt": "The question as printed on the paper — The three triangles A, B, and C are shown below. The given lengths of the sides of each triangle are in centimetres, where x, y∈ℕ. In this question, take “the perimeter” to mean “the length of the perimeter”. (i) Write down the perimeter of Triangle B, in terms of x. (ii) The perimeter of Triangle B is 24 cm. Use this to work out the value of x.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q4-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q4-b.png",
+          "srcHash": "219ed96176ae95aa9207f996db1bc12f",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q4(b)(i), Q4(b)(ii), typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 8, 10). Low Partial Credit: Work of merit, for example, in (i), correct formula with some substitution, or one correct operation, in (ii), sets expression from (i) equal to 24 Mid Partial Credit: One part correct Mid Partial Credit: Work of merit in both parts High Partial Credit: One part correct and work of merit in the other part",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q4-c", topicId: "jc-mathematics-3-0", additionalTopicIds: ["jc-mathematics-3-3"], conceptId: "q4-c",
+    section: "A", questionRef: "2022 HL Q4(c)(i), Q4(c)(ii)",
+    stem: "The three triangles A, B, and C are shown below. The given lengths of the sides of each triangle are in centimetres, where x, y∈ℕ. In this question, take “the perimeter” to mean “the length of the perimeter”. The perimeters of the three triangles A, B, and C form a linear sequence. Triangle C has the largest perimeter.",
+    questionText: "(i) The perimeter of Triangle C is k cm, where k∈ℕ. Find the value of k. (ii) Hence work out the value of y, where y∈ℕ.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q4-c-scheme-1", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, in (i), correct formula with some substitution, or 16 found, T₂−T₁ is a constant in (ii), correct formula with some substitution, or sets expression involving values from Triangle C equal to answer from (i)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q4-c-scheme-2", kind: "point", verbatim: "Mid Partial Credit — One part correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q4-c-scheme-3", kind: "point", verbatim: "Mid Partial Credit — Work of merit in both parts", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q4-c-scheme-4", kind: "point", verbatim: "High Partial Credit — One part correct and work of merit in the other part", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q4-c-scheme-5", kind: "point", verbatim: "Full Credit −1 — y = ±4", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5D","marks":[0,2,3,4,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[10],"schemeRegions":[{"p":10,"r":[0.0958,0.4586,0.9223,0.7765]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                8,
+                9
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q4-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q4-c.png",
+          "srcHash": "62a985f0491058d6fc6a13b6cb26562d",
+          "alt": "The question as printed on the paper — The three triangles A, B, and C are shown below. The given lengths of the sides of each triangle are in centimetres, where x, y∈ℕ. In this question, take “the perimeter” to mean “the length of the perimeter”. The perimeters of the three triangles A, B, and C form a linear sequence. Triangle C has the largest perimeter. (i) The perimeter of Triangle C is k cm, where k∈ℕ. Find the value of k. (ii) Hence work out the value of y, where y∈ℕ.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q4-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q4-c.png",
+          "srcHash": "a4a7cd1cd98d56fe1cea5e19ab83b4a6",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q4(c)(i), Q4(c)(ii), typeset as the State Examinations Commission set it. Scale 5D (0, 2, 3, 4, 5). Low Partial Credit: Work of merit, for example, in (i), correct formula with some substitution, or 16 found, T₂−T₁ is a constant in (ii), correct formula with some substitution, or sets expression involving values from Triangle C equal to answer from (i) Mid Partial Credit: One part correct Mid Partial Credit: Work of merit in both parts High Partial Credit: One part correct and work of merit in the other part Full Credit",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q5-a", topicId: "jc-mathematics-2-2", conceptId: "q5-a",
+    section: "A", questionRef: "2022 HL Q5(a)",
+    stem: "A balloon pump is made from a cylinder with an internal diameter of 6 cm and a height of 20 cm, as shown. Each time the pump is pumped, it passes one full cylinder of air into a balloon.",
+    questionText: "Show that the volume of one full cylinder of air is 180𝜋 cm³.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q5-a-scheme-1", kind: "point", verbatim: "Partial Credit — Correct formula with some correct substitution", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q5-a-scheme-2", kind: "point", verbatim: "Partial Credit — Finds radius", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q5-a-scheme-3", kind: "point", verbatim: "Partial Credit — 𝜋 ( 6/2) 2 (20) or similar, but no conclusion (that is, does not indicate that this is the correct answer).", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5B","marks":[0,2,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[11],"schemeRegions":[{"p":11,"r":[0.0958,0.0928,0.9223,0.26]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                10
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q5-a",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q5-a.png",
+          "srcHash": "ba41c5678b53bf77f3ddf802b522e7ac",
+          "alt": "The question as printed on the paper — A balloon pump is made from a cylinder with an internal diameter of 6 cm and a height of 20 cm, as shown. Each time the pump is pumped, it passes one full cylinder of air into a balloon. Show that the volume of one full cylinder of air is 180𝜋 cm³.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q5-a",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q5-a.png",
+          "srcHash": "c1be199fb9b8a85f54370598aedffdc3",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q5(a), typeset as the State Examinations Commission set it. Scale 5B (0, 2, 5). Partial Credit: Correct formula with some correct substitution Partial Credit: Finds radius Partial Credit: 𝜋 ( 6/2) 2 (20) or similar, but no conclusion (that is, does not indicate that this is the correct answer).",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q5-b", topicId: "jc-mathematics-2-2", conceptId: "q5-b",
+    section: "A", questionRef: "2022 HL Q5(b)(i), Q5(b)(ii)",
+    stem: "A balloon pump is made from a cylinder with an internal diameter of 6 cm and a height of 20 cm, as shown. Each time the pump is pumped, it passes one full cylinder of air into a balloon. Darragh is inflating a balloon in the shape of a sphere. When fully inflated, the balloon has a radius of 15 cm.",
+    questionText: "(i) Find the volume of Darragh’s balloon when it is fully inflated. Give your answer in cm³, in terms of 𝜋. Darragh pumps the pump once every second. (ii) How many seconds will it take Darragh to fully inflate his balloon?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q5-b-scheme-1", kind: "point", verbatim: "Low Partial Credit — Work of merit in one part, for example, in (i), correct formula with some substitution, in (ii), some attempt to count up in increments of 180𝜋, or similar", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q5-b-scheme-2", kind: "point", verbatim: "Mid Partial Credit — One part correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q5-b-scheme-3", kind: "point", verbatim: "Mid Partial Credit — Work of merit in both parts", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q5-b-scheme-4", kind: "point", verbatim: "High Partial Credit — Part (i) correct and work of merit in part (ii)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q5-b-scheme-5", kind: "point", verbatim: "High Partial Credit — Incorrect formula - k𝜋r³ and finishes correctly", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"10D","marks":[0,3,5,8,10],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[11],"schemeRegions":[{"p":11,"r":[0.0958,0.26,0.9223,0.5367]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                10,
+                11
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q5-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q5-b.png",
+          "srcHash": "80469122739383e28a9321b75c7f7fa2",
+          "alt": "The question as printed on the paper — A balloon pump is made from a cylinder with an internal diameter of 6 cm and a height of 20 cm, as shown. Each time the pump is pumped, it passes one full cylinder of air into a balloon. Darragh is inflating a balloon in the shape of a sphere. When fully inflated, the balloon has a radius of 15 cm. (i) Find the volume of Darragh’s balloon when it is fully inflated. Give your answer in cm³, in terms of 𝜋. Darragh pumps the pump once every second. (ii) How many seconds will it take Darragh to fully inflate his balloon?",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q5-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q5-b.png",
+          "srcHash": "ac11a6f708126620c957d96208fed8f3",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q5(b)(i), Q5(b)(ii), typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 8, 10). Low Partial Credit: Work of merit in one part, for example, in (i), correct formula with some substitution, in (ii), some attempt to count up in increments of 180𝜋, or similar Mid Partial Credit: One part correct Mid Partial Credit: Work of merit in both parts High Partial Credit: Part (i) correct and work of merit in part (ii) High Partial Credit: Incorrect formula - k𝜋r³ and finishes correctly",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q5-c", topicId: "jc-mathematics-2-2", conceptId: "q5-c",
+    section: "A", questionRef: "2022 HL Q5(c)",
+    stem: "A balloon pump is made from a cylinder with an internal diameter of 6 cm and a height of 20 cm, as shown. Each time the pump is pumped, it passes one full cylinder of air into a balloon.",
+    questionText: "Gustav is inflating a bigger balloon in the shape of a sphere. He also pumps the pump once every second. His balloon is fully inflated after 50 seconds. Find the radius of Gustav’s balloon when it is fully inflated. Give your answer correct to 1 decimal place.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q5-c-scheme-1", kind: "point", verbatim: "Consider solution as requiring 4 steps: 1. Finds volume of balloon 2. Sets up equation 3. Finds r³ = 6750 4. Finds r", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q5-c-scheme-2", kind: "point", verbatim: "Accept candidate’s volume formula from part(b) as long as it involves a power of r which is greater than 1", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q5-c-scheme-3", kind: "point", verbatim: "If the power of r is 1, award High Partial Credit, at most", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q5-c-scheme-4", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, 50/25", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q5-c-scheme-5", kind: "point", verbatim: "Mid Partial Credit — Two steps correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q5-c-scheme-6", kind: "point", verbatim: "High Partial Credit — Three steps correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q5-c-scheme-7", kind: "point", verbatim: "Full Credit −1 — No rounding or incorrect rounding", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q5-c-scheme-8", kind: "point", verbatim: "Full Credit −1 — No units or incorrect units", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5D","marks":[0,2,3,4,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[12],"schemeRegions":[{"p":12,"r":[0.0958,0.0928,0.9223,0.5413]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                10,
+                11
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q5-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q5-c.png",
+          "srcHash": "eb1ad1b820dbb17034c2a18345267c61",
+          "alt": "The question as printed on the paper — A balloon pump is made from a cylinder with an internal diameter of 6 cm and a height of 20 cm, as shown. Each time the pump is pumped, it passes one full cylinder of air into a balloon. Gustav is inflating a bigger balloon in the shape of a sphere. He also pumps the pump once every second. His balloon is fully inflated after 50 seconds. Find the radius of Gustav’s balloon when it is fully inflated. Give your answer correct to 1 decimal place.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q5-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q5-c.png",
+          "srcHash": "61a58084173e101b69f9f13d3a6f6eed",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q5(c), typeset as the State Examinations Commission set it. Scale 5D (0, 2, 3, 4, 5). Consider solution as requiring 4 steps: 1. Finds volume of balloon 2. Sets up equation 3. Finds r³ = 6750 4. Finds r Accept candidate’s volume formula from part(b) as long as it involves a power of r which is greater than 1 If the power of r is 1, award High Partial Credit, at most Low Partial Credit: Work of merit, for example, 50/25 Mid Partial Credit: Two steps correct High Partial Credit: Three steps correct Full Credit −1: No roun",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q6", topicId: "jc-mathematics-1-7", additionalTopicIds: ["jc-mathematics-1-4"], conceptId: "q6",
+    section: "A", questionRef: "2022 HL Q6",
+    questionText: "80 students in a group were asked what they had done during their summer holidays. Some of the students got a job ( J), some went on holidays (H), some did both, and some did neither. 1/5 of the students in the group did neither. 25% of the students got a job. Of those students who got a job, half also went on holidays. Work out the total number of students in the group who went on holidays. You may use the Venn diagram below to help answer the question. Answer =",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q6-scheme-1", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, one relevant number of students found, or one additional relevant fraction found", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q6-scheme-2", kind: "point", verbatim: "High Partial Credit — Finds number of students (or fraction of students) in two regions of Venn diagram (that is, 2 of J\\H, J∩H, H\\J, and (J∪H)′)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q6-scheme-3", kind: "point", verbatim: "High Partial Credit — Correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"20C","marks":[0,7,12,20],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[12],"schemeRegions":[{"p":12,"r":[0.0958,0.5943,0.9223,0.8268]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                12
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q6",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q6.png",
+          "srcHash": "2c1b0cc68b90a24c8b20fae21ec09594",
+          "alt": "The question as printed on the paper — 80 students in a group were asked what they had done during their summer holidays. Some of the students got a job ( J), some went on holidays (H), some did both, and some did neither. 1/5 of the students in the group did neither. 25% of the students got a job. Of those students who got a job, half also went on holidays. Work out the total number of students in the group who went on holidays. You may use the Venn diagram below to help answer the question. Answer =",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q6",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q6.png",
+          "srcHash": "8a85bdd8592a9661fda7d61332e684e7",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q6, typeset as the State Examinations Commission set it. Scale 20C (0, 7, 12, 20). Low Partial Credit: Work of merit, for example, one relevant number of students found, or one additional relevant fraction found High Partial Credit: Finds number of students (or fraction of students) in two regions of Venn diagram (that is, 2 of J\\H, J∩H, H\\J, and (J∪H)′) High Partial Credit: Correct answer without work",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q7-a", topicId: "jc-mathematics-1-1", conceptId: "q7-a",
+    section: "A", questionRef: "2022 HL Q7(a)(i), Q7(a)(ii)",
+    stem: "Amie and Joe are asked to pick values for the numbers p, q, and r so that the following is true for all a∈ℝ : a^p × a^q × a^r = a¹²",
+    questionText: "(i) Amie picked three values that were all the same, so p = q = r. Write down the values of p, q, and r that Amie picked. (ii) Joe picked three values that were all different. Write down possible values of p, q, and r that Joe might have picked.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q7-a-scheme-1", kind: "point", verbatim: "Accept correct answers without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q7-a-scheme-2", kind: "point", verbatim: "Low Partial Credit — Work of merit in one part, for example, p + q + r = 12", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q7-a-scheme-3", kind: "point", verbatim: "High Partial Credit — One part correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q7-a-scheme-4", kind: "point", verbatim: "High Partial Credit — Work of merit in both parts", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"10C","marks":[0,4,7,10],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[13],"schemeRegions":[{"p":13,"r":[0.0958,0.0928,0.9223,0.2594]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                13
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q7-a",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q7-a.png",
+          "srcHash": "2de8366eaac76978ccb7c2fdbea59a3a",
+          "alt": "The question as printed on the paper — Amie and Joe are asked to pick values for the numbers p, q, and r so that the following is true for all a∈ℝ : a^p × a^q × a^r = a¹² (i) Amie picked three values that were all the same, so p = q = r. Write down the values of p, q, and r that Amie picked. (ii) Joe picked three values that were all different. Write down possible values of p, q, and r that Joe might have picked.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q7-a",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q7-a.png",
+          "srcHash": "82c6632800eb7dc13d7eeddfe7661d91",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q7(a)(i), Q7(a)(ii), typeset as the State Examinations Commission set it. Scale 10C (0, 4, 7, 10). Accept correct answers without work Low Partial Credit: Work of merit in one part, for example, p + q + r = 12 High Partial Credit: One part correct High Partial Credit: Work of merit in both parts",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q7-b", topicId: "jc-mathematics-1-1", conceptId: "q7-b",
+    section: "A", questionRef: "2022 HL Q7(b)",
+    questionText: "Find the value of m so that the following is true for all b∈ℝ : (b^m × b^−²)/b = b¹⁰",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q7-b-scheme-1", kind: "point", verbatim: "High Partial Credit — bm−2 = b11", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q7-b-scheme-2", kind: "point", verbatim: "High Partial Credit — One error in handling powers and finishes correctly", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q7-b-scheme-3", kind: "point", verbatim: "High Partial Credit — Correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[13],"schemeRegions":[{"p":13,"r":[0.0958,0.2594,0.9223,0.6618]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                13
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q7-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q7-b.png",
+          "srcHash": "0fe9300d53cbded03c34c6f7a0816b07",
+          "alt": "The question as printed on the paper — Find the value of m so that the following is true for all b∈ℝ : (b^m × b^−²)/b = b¹⁰",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q7-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q7-b.png",
+          "srcHash": "2453624001c92ee6514b3296dae7eddf",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q7(b), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). High Partial Credit: bm−2 = b11 High Partial Credit: One error in handling powers and finishes correctly High Partial Credit: Correct answer without work",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q8-a", topicId: "jc-mathematics-2-3", conceptId: "q8-a",
+    section: "A", questionRef: "2022 HL Q8(a)",
+    stem: "The diagram below shows two vertical buildings, A and B (diagram not to scale). Mary stands at the top of Building A. She is 220 m above the ground. She wants to work out the distances marked y and z in the diagram – that is, the distance from the top of Building A to the bottom of Building B, and the height of Building B, respectively. Mary measures the two angles that are marked 35° and 20° in the diagram, to the bottom of Building B and the top of Building B, respectively. The broken line is horizontal.",
+    questionText: "Work out the size of the angle C.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q8-a-scheme-1", kind: "point", verbatim: "Accept correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-a-scheme-2", kind: "point", verbatim: "Full Credit −1 — Calculator in incorrect mode", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"10B","marks":[0,4,10],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[14],"schemeRegions":[{"p":14,"r":[0.0958,0.0928,0.9223,0.2924]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                14
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q8-a",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q8-a.png",
+          "srcHash": "ed138a33b268ba7142cb21d8fcfe0e0e",
+          "alt": "The question as printed on the paper — The diagram below shows two vertical buildings, A and B (diagram not to scale). Mary stands at the top of Building A. She is 220 m above the ground. She wants to work out the distances marked y and z in the diagram – that is, the distance from the top of Building A to the bottom of Building B, and the height of Building B, respectively. Mary measures the two angles that are marked 35° and 20° in the diagram, to the bottom of Building B and the top of Building B, respectively. The broken line is horizontal. Work out the size of the angle C.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q8-a",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q8-a.png",
+          "srcHash": "7f512f50237c9a5c446dbbc7d01b0011",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q8(a), typeset as the State Examinations Commission set it. Scale 10B (0, 4, 10). Accept correct answer without work Full Credit −1: Calculator in incorrect mode",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q8-b", topicId: "jc-mathematics-2-4", conceptId: "q8-b",
+    section: "A", questionRef: "2022 HL Q8(b)",
+    stem: "The diagram below shows two vertical buildings, A and B (diagram not to scale). Mary stands at the top of Building A. She is 220 m above the ground. She wants to work out the distances marked y and z in the diagram – that is, the distance from the top of Building A to the bottom of Building B, and the height of Building B, respectively. Mary measures the two angles that are marked 35° and 20° in the diagram, to the bottom of Building B and the top of Building B, respectively. The broken line is horizontal.",
+    questionText: "Mary works out that the horizontal distance between the two buildings is 154 m, correct to the nearest metre, as shown. Use the Theorem of Pythagoras to work out the distance marked y on the diagram. Give your answer correct to the nearest metre.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q8-b-scheme-1", kind: "point", verbatim: "Accept correct answer without units", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-b-scheme-2", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, some substitution into relevant formula, or indicates squaring of a side", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-b-scheme-3", kind: "point", verbatim: "Low Partial Credit — Correct trigonometric equation fully set up", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-b-scheme-4", kind: "point", verbatim: "High Partial Credit — Fully substituted formula and some other relevant work (for example, correctly squares a term, or squares incorrectly but correct square root found)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-b-scheme-5", kind: "point", verbatim: "High Partial Credit — Finds 23716 and 48400", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-b-scheme-6", kind: "point", verbatim: "High Partial Credit — Correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-b-scheme-7", kind: "point", verbatim: "High Partial Credit — Uses trigonometry to find y correctly", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-b-scheme-8", kind: "point", verbatim: "Full Credit −1 — No rounding or incorrect rounding", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"10C","marks":[0,4,7,10],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[14],"schemeRegions":[{"p":14,"r":[0.0958,0.2924,0.9223,0.6264]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                14,
+                15
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q8-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q8-b.png",
+          "srcHash": "af61d5d72efcf35fccb8aae0b72a9ed5",
+          "alt": "The question as printed on the paper — The diagram below shows two vertical buildings, A and B (diagram not to scale). Mary stands at the top of Building A. She is 220 m above the ground. She wants to work out the distances marked y and z in the diagram – that is, the distance from the top of Building A to the bottom of Building B, and the height of Building B, respectively. Mary measures the two angles that are marked 35° and 20° in the diagram, to the bottom of Building B and the top of Building B, respectively. The broken line is horizontal. Mary works out that the horizontal distance betwe",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q8-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q8-b.png",
+          "srcHash": "ed2458248d3596da3828b9bb9b00924f",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q8(b), typeset as the State Examinations Commission set it. Scale 10C (0, 4, 7, 10). Accept correct answer without units Low Partial Credit: Work of merit, for example, some substitution into relevant formula, or indicates squaring of a side Low Partial Credit: Correct trigonometric equation fully set up High Partial Credit: Fully substituted formula and some other relevant work (for example, correctly squares a term, or squares incorrectly but correct square root found) High Partial Credit: Finds 23716 and 48400 High P",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q8-c", topicId: "jc-mathematics-2-4", conceptId: "q8-c",
+    section: "A", questionRef: "2022 HL Q8(c)",
+    stem: "The diagram below shows two vertical buildings, A and B (diagram not to scale). Mary stands at the top of Building A. She is 220 m above the ground. She wants to work out the distances marked y and z in the diagram – that is, the distance from the top of Building A to the bottom of Building B, and the height of Building B, respectively. Mary measures the two angles that are marked 35° and 20° in the diagram, to the bottom of Building B and the top of Building B, respectively. The broken line is horizontal.",
+    questionText: "Use trigonometry to work out the value of z, the height of Building B. Give your answer correct to the nearest metre.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q8-c-scheme-1", kind: "point", verbatim: "Consider solution as requiring 3 steps: 1. Set up equation correctly 2. Evaluate h 3. Evaluate z", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-c-scheme-2", kind: "point", verbatim: "If incorrect trig equation is set up, Step 1 is not correct, but other 2 steps can be", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-c-scheme-3", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, some substitution into relevant formula", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-c-scheme-4", kind: "point", verbatim: "Mid Partial Credit — One step correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-c-scheme-5", kind: "point", verbatim: "High Partial Credit — Two steps correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-c-scheme-6", kind: "point", verbatim: "Full Credit −1 — No rounding or incorrect rounding", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q8-c-scheme-7", kind: "point", verbatim: "Full Credit −1 — Calculator in incorrect mode", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5D","marks":[0,2,3,4,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[15],"schemeRegions":[{"p":15,"r":[0.0958,0.0928,0.9223,0.4501]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                14,
+                15
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q8-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q8-c.png",
+          "srcHash": "800481a0f5a7945a57cd8a44bfed53e8",
+          "alt": "The question as printed on the paper — The diagram below shows two vertical buildings, A and B (diagram not to scale). Mary stands at the top of Building A. She is 220 m above the ground. She wants to work out the distances marked y and z in the diagram – that is, the distance from the top of Building A to the bottom of Building B, and the height of Building B, respectively. Mary measures the two angles that are marked 35° and 20° in the diagram, to the bottom of Building B and the top of Building B, respectively. The broken line is horizontal. Use trigonometry to work out the value of z, the",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q8-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q8-c.png",
+          "srcHash": "6c1f6a4f754bbe34128c701bb1c074a6",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q8(c), typeset as the State Examinations Commission set it. Scale 5D (0, 2, 3, 4, 5). Consider solution as requiring 3 steps: 1. Set up equation correctly 2. Evaluate h 3. Evaluate z If incorrect trig equation is set up, Step 1 is not correct, but other 2 steps can be Low Partial Credit: Work of merit, for example, some substitution into relevant formula Mid Partial Credit: One step correct High Partial Credit: Two steps correct Full Credit −1: No rounding or incorrect rounding Full Credit −1: Calculator in incorrect mo",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q9-a", topicId: "jc-mathematics-3-1", conceptId: "q9-a",
+    section: "A", questionRef: "2022 HL Q9(a)",
+    questionText: "k = 7 and m−k = 4. Work out the value of 9k−6m.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q9-a-scheme-1", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, m – 7 = 4", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-a-scheme-2", kind: "point", verbatim: "High Partial Credit — Values of m and k subbed into 9k−6m", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-a-scheme-3", kind: "point", verbatim: "High Partial Credit — Transposition error when finding m, but continues correctly", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-a-scheme-4", kind: "point", verbatim: "High Partial Credit — Correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[16],"schemeRegions":[{"p":16,"r":[0.0958,0.0928,0.9223,0.2537]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                16
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q9-a",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q9-a.png",
+          "srcHash": "8922831a700788b85d2e23df4d09f260",
+          "alt": "The question as printed on the paper — k = 7 and m−k = 4. Work out the value of 9k−6m.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q9-a",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q9-a.png",
+          "srcHash": "9ea089f120720d88068ed6e9d47c0dd2",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q9(a), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Low Partial Credit: Work of merit, for example, m – 7 = 4 High Partial Credit: Values of m and k subbed into 9k−6m High Partial Credit: Transposition error when finding m, but continues correctly High Partial Credit: Correct answer without work",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q9-b", topicId: "jc-mathematics-3-2", conceptId: "q9-b",
+    section: "A", questionRef: "2022 HL Q9(b)",
+    questionText: "Factorise fully 8ax−14bx + 4ay−7by.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q9-b-scheme-1", kind: "point", verbatim: "Accept correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-b-scheme-2", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, one highest common factor factorised out of one pair", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-b-scheme-3", kind: "point", verbatim: "High Partial Credit — 2x(4a−7b) + y(4a−7b)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-b-scheme-4", kind: "point", verbatim: "High Partial Credit — 4a(2x + y)−7b(2x + y)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[16],"schemeRegions":[{"p":16,"r":[0.0958,0.2537,0.9223,0.4125]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                16
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q9-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q9-b.png",
+          "srcHash": "4c593605f2f157c94f250eb9e65347c8",
+          "alt": "The question as printed on the paper — Factorise fully 8ax−14bx + 4ay−7by.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q9-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q9-b.png",
+          "srcHash": "2efd0d9ad9d627232871adcdcba5ed99",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q9(b), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Accept correct answer without work Low Partial Credit: Work of merit, for example, one highest common factor factorised out of one pair High Partial Credit: 2x(4a−7b) + y(4a−7b) High Partial Credit: 4a(2x + y)−7b(2x + y)",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q9-c", topicId: "jc-mathematics-3-2", conceptId: "q9-c",
+    section: "A", questionRef: "2022 HL Q9(c)",
+    questionText: "Write the following as a single fraction in its simplest form: 2/(2x + 1) − 3/(3x + 5)",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q9-c-scheme-1", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, correct common denominator, 2(3x + 5)−3(2x + 1) and no denominator −6x−10 + 6x + 3 and no denominator", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-c-scheme-2", kind: "point", verbatim: "Low Partial Credit — (2(2x + 1)−3(3x + 5))/(2x + 1)(3x + 5) and continues", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-c-scheme-3", kind: "point", verbatim: "Mid Partial Credit — Two terms correct out of 6x + 10−6x−3 in numerator and finishes correctly, assuming that the first line in the solution is not shown", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-c-scheme-4", kind: "point", verbatim: "Mid Partial Credit — No or incorrect denominator but numerator correct as per solution", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-c-scheme-5", kind: "point", verbatim: "High Partial Credit — (2(3x + 5)−3(2x + 1))/(2x + 1)(3x + 5)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-c-scheme-6", kind: "point", verbatim: "High Partial Credit — 3 terms correct in numerator and finishes correctly, assuming that the first line in the solution is not shown", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-c-scheme-7", kind: "point", verbatim: "Full Credit −1 — Shows correct common denominator in calculations but drops it subsequently", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"10D","marks":[0,3,5,8,10],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[16],"schemeRegions":[{"p":16,"r":[0.0958,0.4125,0.9223,0.8447]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                16,
+                17
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q9-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q9-c.png",
+          "srcHash": "8ad88c521dc0568d963060a74bee1da8",
+          "alt": "The question as printed on the paper — Write the following as a single fraction in its simplest form: 2/(2x + 1) − 3/(3x + 5)",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q9-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q9-c.png",
+          "srcHash": "d6d42bd83cd53c9a27e07fcf080e92a5",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q9(c), typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 8, 10). Low Partial Credit: Work of merit, for example, correct common denominator, 2(3x + 5)−3(2x + 1) and no denominator −6x−10 + 6x + 3 and no denominator Low Partial Credit: (2(2x + 1)−3(3x + 5))/(2x + 1)(3x + 5) and continues Mid Partial Credit: Two terms correct out of 6x + 10−6x−3 in numerator and finishes correctly, assuming that the first line in the solution is not shown Mid Partial Credit: No or incorrect denominator but numerator",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q9-d", topicId: "jc-mathematics-3-3", conceptId: "q9-d",
+    section: "A", questionRef: "2022 HL Q9(d)",
+    questionText: "Solve the equation 2x² −7x−3 = 0. Give each answer correct to 2 decimal places.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q9-d-scheme-1", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, some substitution into correct formula", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-d-scheme-2", kind: "point", verbatim: "Low Partial Credit — Identifies a or b or c", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-d-scheme-3", kind: "point", verbatim: "Low Partial Credit — One correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-d-scheme-4", kind: "point", verbatim: "High Partial Credit — Formula fully substituted correctly", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-d-scheme-5", kind: "point", verbatim: "High Partial Credit — One error in filling in formula, but evaluates correctly", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-d-scheme-6", kind: "point", verbatim: "High Partial Credit — Correct answers without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q9-d-scheme-7", kind: "point", verbatim: "Full Credit −1 — No rounding or incorrect rounding", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[17],"schemeRegions":[{"p":17,"r":[0.0958,0.0928,0.9223,0.3805]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                17
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q9-d",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q9-d.png",
+          "srcHash": "88cd601483565fe3dfe597c0970db3fa",
+          "alt": "The question as printed on the paper — Solve the equation 2x² −7x−3 = 0. Give each answer correct to 2 decimal places.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q9-d",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q9-d.png",
+          "srcHash": "a638b1103be1988dd94fec52f2162c50",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q9(d), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Low Partial Credit: Work of merit, for example, some substitution into correct formula Low Partial Credit: Identifies a or b or c Low Partial Credit: One correct answer without work High Partial Credit: Formula fully substituted correctly High Partial Credit: One error in filling in formula, but evaluates correctly High Partial Credit: Correct answers without work Full Credit −1: No rounding or incorrect rounding",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q10-a-b", topicId: "jc-mathematics-1-8", additionalTopicIds: ["jc-mathematics-3-6"], conceptId: "q10-a-b",
+    section: "A", questionRef: "2022 HL Q10(a), Q10(b)",
+    stem: "Ali and Jon took part in a triathlon. In the triathlon they had to complete a 5 km kayak, then a 25 km cycle, and then a 10 km run. The diagram below was drawn after both of them had finished the race. It shows how many minutes more than Jon (or less than Jon) it took Ali to travel d km in the triathlon, for 0 ≤ d ≤ 40. For example, the point A shows that it took Ali 1 minute more than Jon to travel the first 10 km. In total, it took Ali 1 minute less than Jon to finish the triathlon. Distance Travelled in the Triathlon, d (km)",
+    questionText: "(a) Did Ali finish the kayak section ahead of Jon, behind Jon, or at the same time as Jon? (Tick one (✓) box only.) Ali finished the kayak section: ahead of Jon behind Jon at the same time as Jon (b) Ali had to stop briefly during the triathlon. Jon did not stop. State what distance Ali had travelled when he stopped, and for how long he was stopped. Distance Ali had travelled (in km): Length of time Ali was stopped (in minutes):",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q10-a-b-scheme-1", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, mentions “two minutes” in (a)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q10-a-b-scheme-2", kind: "point", verbatim: "Low Partial Credit — (a) correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q10-a-b-scheme-3", kind: "point", verbatim: "High Partial Credit — (a) correct and work of merit in (b)", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q10-a-b-scheme-4", kind: "point", verbatim: "High Partial Credit — (b) correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"10C","marks":[0,4,7,10],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[18],"schemeRegions":[{"p":18,"r":[0.0958,0.0928,0.9223,0.2572]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                18
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q10-a-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q10-a-b.png",
+          "srcHash": "9ad6fbe0f02dbe42ca4e44af28f047d9",
+          "alt": "The question as printed on the paper — Ali and Jon took part in a triathlon. In the triathlon they had to complete a 5 km kayak, then a 25 km cycle, and then a 10 km run. The diagram below was drawn after both of them had finished the race. It shows how many minutes more than Jon (or less than Jon) it took Ali to travel d km in the triathlon, for 0 ≤ d ≤ 40. For example, the point A shows that it took Ali 1 minute more than Jon to travel the first 10 km. In total, it took Ali 1 minute less than Jon to finish the triathlon. Distance Travelled in the Triathlon, d (km) (a) Did Ali finish the kaya",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q10-a-b",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q10-a-b.png",
+          "srcHash": "69c5ecb0cfe9f8c53c2ef6fae7c0d7bd",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q10(a), Q10(b), typeset as the State Examinations Commission set it. Scale 10C (0, 4, 7, 10). Low Partial Credit: Work of merit, for example, mentions “two minutes” in (a) Low Partial Credit: (a) correct High Partial Credit: (a) correct and work of merit in (b) High Partial Credit: (b) correct",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q10-c", topicId: "jc-mathematics-1-8", additionalTopicIds: ["jc-mathematics-3-6"], conceptId: "q10-c",
+    section: "A", questionRef: "2022 HL Q10(c)",
+    stem: "Ali and Jon took part in a triathlon. In the triathlon they had to complete a 5 km kayak, then a 25 km cycle, and then a 10 km run. The diagram below was drawn after both of them had finished the race. It shows how many minutes more than Jon (or less than Jon) it took Ali to travel d km in the triathlon, for 0 ≤ d ≤ 40. For example, the point A shows that it took Ali 1 minute more than Jon to travel the first 10 km. In total, it took Ali 1 minute less than Jon to finish the triathlon. Distance Travelled in the Triathlon, d (km)",
+    questionText: "What was happening Jon and Ali at the point marked B on the diagram?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q10-c-scheme-1", kind: "point", verbatim: "Partial Credit — Work of merit, for example, mention of “same”, “equal, “together”", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"10B","marks":[0,4,10],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[18],"schemeRegions":[{"p":18,"r":[0.0958,0.2572,0.9223,0.3428]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                18,
+                19
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q10-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q10-c.png",
+          "srcHash": "3410f82068762a0cded1efb11a5ed751",
+          "alt": "The question as printed on the paper — Ali and Jon took part in a triathlon. In the triathlon they had to complete a 5 km kayak, then a 25 km cycle, and then a 10 km run. The diagram below was drawn after both of them had finished the race. It shows how many minutes more than Jon (or less than Jon) it took Ali to travel d km in the triathlon, for 0 ≤ d ≤ 40. For example, the point A shows that it took Ali 1 minute more than Jon to travel the first 10 km. In total, it took Ali 1 minute less than Jon to finish the triathlon. Distance Travelled in the Triathlon, d (km) What was happening Jon and",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q10-c",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q10-c.png",
+          "srcHash": "58a3e1269915045c3cc20091f39ab1e6",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q10(c), typeset as the State Examinations Commission set it. Scale 10B (0, 4, 10). Partial Credit: Work of merit, for example, mention of “same”, “equal, “together”",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q10-d", topicId: "jc-mathematics-1-8", conceptId: "q10-d",
+    section: "A", questionRef: "2022 HL Q10(d)",
+    stem: "Ali and Jon took part in a triathlon. In the triathlon they had to complete a 5 km kayak, then a 25 km cycle, and then a 10 km run. The diagram below was drawn after both of them had finished the race. It shows how many minutes more than Jon (or less than Jon) it took Ali to travel d km in the triathlon, for 0 ≤ d ≤ 40. For example, the point A shows that it took Ali 1 minute more than Jon to travel the first 10 km. In total, it took Ali 1 minute less than Jon to finish the triathlon. Distance Travelled in the Triathlon, d (km)",
+    questionText: "The table below shows the time it took Jon to complete each of the three sections in the triathlon, as well as his total time for the triathlon. Using the diagram, fill in the four missing times for Ali.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q10-d-scheme-1", kind: "point", verbatim: "Note: the total time is considered correct if it is the sum of the 3 constituent times, or if it is 105", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q10-d-scheme-2", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, one correct entry, “it takes Ali 2 minutes more than Jon to do the kayaking”", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q10-d-scheme-3", kind: "point", verbatim: "High Partial Credit — Three correct entries", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"20C","marks":[0,7,12,20],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[18],"schemeRegions":[{"p":18,"r":[0.0958,0.3428,0.9223,0.5267]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                18,
+                19
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q10-d",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q10-d.png",
+          "srcHash": "30652872271287afeeda539af6f36948",
+          "alt": "The question as printed on the paper — Ali and Jon took part in a triathlon. In the triathlon they had to complete a 5 km kayak, then a 25 km cycle, and then a 10 km run. The diagram below was drawn after both of them had finished the race. It shows how many minutes more than Jon (or less than Jon) it took Ali to travel d km in the triathlon, for 0 ≤ d ≤ 40. For example, the point A shows that it took Ali 1 minute more than Jon to travel the first 10 km. In total, it took Ali 1 minute less than Jon to finish the triathlon. Distance Travelled in the Triathlon, d (km) The table below shows the t",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q10-d",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q10-d.png",
+          "srcHash": "159de0d3dc97e5a7ca338aa8a7a1bd4b",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q10(d), typeset as the State Examinations Commission set it. Scale 20C (0, 7, 12, 20). Note: the total time is considered correct if it is the sum of the 3 constituent times, or if it is 105 Low Partial Credit: Work of merit, for example, one correct entry, “it takes Ali 2 minutes more than Jon to do the kayaking” High Partial Credit: Three correct entries",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q10-e", topicId: "jc-mathematics-1-8", conceptId: "q10-e",
+    section: "A", questionRef: "2022 HL Q10(e)",
+    stem: "Ali and Jon took part in a triathlon. In the triathlon they had to complete a 5 km kayak, then a 25 km cycle, and then a 10 km run. The diagram below was drawn after both of them had finished the race. It shows how many minutes more than Jon (or less than Jon) it took Ali to travel d km in the triathlon, for 0 ≤ d ≤ 40. For example, the point A shows that it took Ali 1 minute more than Jon to travel the first 10 km. In total, it took Ali 1 minute less than Jon to finish the triathlon. Distance Travelled in the Triathlon, d (km)",
+    questionText: "Jon and Ali also ran a 400 m race. Jon’s average speed for the 400 m was 7·8 metres per second. It took Ali 2 seconds more than Jon to run the 400 m. Work out Ali’s average speed for the 400 m race. Give your answer in metres per second, correct to 1 decimal place.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q10-e-scheme-1", kind: "point", verbatim: "Consider solution requiring 3 steps: 1. Find Jon’s time 2. Find Ali’s time 3. Find Ali’s speed", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q10-e-scheme-2", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, one correct operation", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q10-e-scheme-3", kind: "point", verbatim: "High Partial Credit — 2 steps correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q10-e-scheme-4", kind: "point", verbatim: "High Partial Credit — Correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q10-e-scheme-5", kind: "point", verbatim: "Full Credit −1 — No rounding or incorrect rounding", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[18],"schemeRegions":[{"p":18,"r":[0.0958,0.5267,0.9223,0.803]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                18,
+                19
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q10-e",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q10-e.png",
+          "srcHash": "77e41b5d5333a4b43adda09a758d8020",
+          "alt": "The question as printed on the paper — Ali and Jon took part in a triathlon. In the triathlon they had to complete a 5 km kayak, then a 25 km cycle, and then a 10 km run. The diagram below was drawn after both of them had finished the race. It shows how many minutes more than Jon (or less than Jon) it took Ali to travel d km in the triathlon, for 0 ≤ d ≤ 40. For example, the point A shows that it took Ali 1 minute more than Jon to travel the first 10 km. In total, it took Ali 1 minute less than Jon to finish the triathlon. Distance Travelled in the Triathlon, d (km) Jon and Ali also ran a 400",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q10-e",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q10-e.png",
+          "srcHash": "556f7d4f5d54c9e0853567187719d7c7",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q10(e), typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Consider solution requiring 3 steps: 1. Find Jon’s time 2. Find Ali’s time 3. Find Ali’s speed Low Partial Credit: Work of merit, for example, one correct operation High Partial Credit: 2 steps correct High Partial Credit: Correct answer without work Full Credit −1: No rounding or incorrect rounding",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q11", topicId: "jc-mathematics-2-5", conceptId: "q11",
+    section: "A", questionRef: "2022 HL Q11",
+    questionText: "The line h has a slope of 4 and passes through the point (20, 12). Find the co-ordinates of another point on the line h, other than the point (20, 12). Show your working out.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q11-scheme-1", kind: "point", verbatim: "Some indication of understanding of slope is required", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q11-scheme-2", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, slope = rise/run, some indication of understanding of slope, finds the equation of h", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q11-scheme-3", kind: "point", verbatim: "High Partial Credit — Substitution of x or y into equation of h", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q11-scheme-4", kind: "point", verbatim: "High Partial Credit — Correct answer without work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"5C","marks":[0,2,3,5],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[19],"schemeRegions":[{"p":19,"r":[0.0958,0.0928,0.9223,0.5664]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                20
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q11",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q11.png",
+          "srcHash": "e432a6a519083f32a9e39dc4571014cc",
+          "alt": "The question as printed on the paper — The line h has a slope of 4 and passes through the point (20, 12). Find the co-ordinates of another point on the line h, other than the point (20, 12). Show your working out.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q11",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q11.png",
+          "srcHash": "a7458f88ea50b93df97561c484353425",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q11, typeset as the State Examinations Commission set it. Scale 5C (0, 2, 3, 5). Some indication of understanding of slope is required Low Partial Credit: Work of merit, for example, slope = rise/run, some indication of understanding of slope, finds the equation of h High Partial Credit: Substitution of x or y into equation of h High Partial Credit: Correct answer without work",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "JC003ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission.",
+    id: "jc-mathematics-2022-hl-q12", topicId: "jc-mathematics-2-3", additionalTopicIds: ["jc-mathematics-2-4"], conceptId: "q12",
+    section: "A", questionRef: "2022 HL Q12",
+    questionText: "The diagram below shows the circle k (not to scale). The points A, B, and C lie on the circle. [AB] is a diameter of the circle, and |AC| = 8 cm. The area of the circle k is 25𝜋 cm². Work out the size of the smallest angle in the triangle ABC.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "jc-mathematics-2022-hl-q12-scheme-1", kind: "point", verbatim: "Low Partial Credit — Work of merit, for example, identifies the right angle, identifies the required angle", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q12-scheme-2", kind: "point", verbatim: "Mid Partial Credit — Finds d = 10", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q12-scheme-3", kind: "point", verbatim: "Mid Partial Credit — Finds incorrect d ( > 8) and finishes correctly", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q12-scheme-4", kind: "point", verbatim: "High Partial Credit — Correct trigonometric ratio set up", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q12-scheme-5", kind: "point", verbatim: "Full Credit −1 — No degree symbol", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    { id: "jc-mathematics-2022-hl-q12-scheme-6", kind: "point", verbatim: "Full Credit −1 — Calculator in incorrect mode", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages." },
+    ],
+    mathematicsScale: {"code":"10D","marks":[0,3,5,8,10],"fullCreditMinusOne":true,"schemeFileid":"JC003ALP000EV.pdf","schemePages":[19],"schemeRegions":[{"p":19,"r":[0.0958,0.6195,0.9223,0.8874]}],"generalNotesPages":[3,4]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "OFFICIAL QUESTION PAGES",
+          "title": "Question, diagrams and working space",
+          "pages": [
+                21
+          ],
+          "sourceFileid": "JC003ALP000EV.pdf",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "jc-mathematics-2022-HL-ask-q12",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-ask-q12.png",
+          "srcHash": "698a7aca5f9ccacfa7822c3f9eddd4be",
+          "alt": "The question as printed on the paper — The diagram below shows the circle k (not to scale). The points A, B, and C lie on the circle. [AB] is a diameter of the circle, and |AC| = 8 cm. The area of the circle k is 25𝜋 cm². Work out the size of the smallest angle in the triangle ABC.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission"
+    },
+    figure: {
+          "candId": "jc-mathematics-2022-HL-scheme-q12",
+          "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q12.png",
+          "srcHash": "b6eb4ae8d4b314af15bddecfd131cdcf",
+          "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q12, typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 8, 10). Low Partial Credit: Work of merit, for example, identifies the right angle, identifies the required angle Mid Partial Credit: Finds d = 10 Mid Partial Credit: Finds incorrect d ( > 8) and finishes correctly High Partial Credit: Correct trigonometric ratio set up Full Credit −1: No degree symbol Full Credit −1: Calculator in incorrect mode",
+          "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
     },
