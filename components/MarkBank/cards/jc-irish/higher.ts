@@ -2043,8 +2043,8 @@ export const CARDS: SecCard[] = [
     questionText: "Tabhair pointe amháin eolais faoi Gerry Mór Creighton agus pointe amháin eolais faoi Gerry Óg Creighton. (Alt 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "q4-b-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Gerry Mór:", group: {"claimMax":1,"perOption":7,"options":["Bhí grá agus gean ag Gerry Mór Creighton, do na hainmhithe fiáine","spreag sé a bheirt mhac, Gerry Óg agus James, lena saol a chaitheamh sa zú","tá beirt mhac aige","is athair é"]} },
-    { id: "q4-b-2", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Gerry Óg:", group: {"claimMax":1,"perOption":7,"options":["Scríobh sé an leabhar Raised by the Zoo","chaith sé 36 bliain ag obair leis na hainmhithe sa zú","bhíodh Gerry Óg le feiceáil go minic ag caint faoi chaomhnú na n-ainmhithe ar an sraithchlár teilifíse The Zoo ar RTÉ"]} },
+    { id: "q4-b-1", kind: "anyN", verbatim: "Gerry Mór:", marks: null, group: {"claimMax":1,"perOption":7,"options":["Bhí grá agus gean ag Gerry Mór Creighton, do na hainmhithe fiáine","spreag sé a bheirt mhac, Gerry Óg agus James, lena saol a chaitheamh sa zú","tá beirt mhac aige","is athair é"]} },
+    { id: "q4-b-2", kind: "anyN", verbatim: "Gerry Óg:", marks: null, group: {"claimMax":1,"perOption":7,"options":["Scríobh sé an leabhar Raised by the Zoo","chaith sé 36 bliain ag obair leis na hainmhithe sa zú","bhíodh Gerry Óg le feiceáil go minic ag caint faoi chaomhnú na n-ainmhithe ar an sraithchlár teilifíse The Zoo ar RTÉ"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2149,8 +2149,8 @@ export const CARDS: SecCard[] = [
     questionText: "Tabhair dhá phointe eolais a thaispeánann go raibh an-ghrá ag Gerry Mór Creighton do na hainmhithe. (Alt 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "q4-e-1", kind: "point", verbatim: "D’fhan an goraille Grace, sa teach le Gerry Mór Creighton ar feadh bliana.", marks: 7, contextNote: "1:" },
-    { id: "q4-e-2", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "2:", group: {"claimMax":1,"perOption":7,"options":["Bhí cliabhán ag an goraille Grace i seomra luí Gerry Mhóir","ba mhinic a chodail an goraille Grace ar a ucht san oíche","bhí liopard sneachta sa teach aige uair amháin freisin","bhíodh an liopard ag súgradh le peata madra an tí","bhí órang-útan sa teach ar feadh tamaill","chodail an Órang-Útan sa chófra te"]} },
+    { id: "q4-e-1", kind: "point", verbatim: "D’fhan an goraille Grace, sa teach le Gerry Mór Creighton ar feadh bliana.", marks: 7 },
+    { id: "q4-e-2", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":7,"options":["Bhí cliabhán ag an goraille Grace i seomra luí Gerry Mhóir","ba mhinic a chodail an goraille Grace ar a ucht san oíche","bhí liopard sneachta sa teach aige uair amháin freisin","bhíodh an liopard ag súgradh le peata madra an tí","bhí órang-útan sa teach ar feadh tamaill","chodail an Órang-Útan sa chófra te"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
