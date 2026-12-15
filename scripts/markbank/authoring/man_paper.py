@@ -11,7 +11,7 @@ Mandarin Chinese is SEC subject 566, first examined in 2022, and it is a
 CURRICULAR modern language sat in two booklets on one afternoon:
 
     component 000   the written paper   Section A Reading, Section B Writing
-    component A00   the Listening Comprehension Test, Sections A to E
+    component A00   the Listening Comprehension Test, Sections A to F
 
 Unlike French, German, Spanish, Italian, Russian and Japanese it is NOT printed
 bilingually — the SEC publishes separate English ('E') and Irish ('I') editions
@@ -106,7 +106,7 @@ TARIFF = re.compile(r'(\d{1,3})\s*marks?\b', re.I)
 # sitting's Section F was read as more of Section E and its four asks
 # collided with E's own, which is what the census's question-gap flag said.
 AURAL_TAB = re.compile(r'^Section\s+([A-F])\b(?!.*\bmarks?\b.*Reading)')
-LETTER = re.compile(r'^\(\s*([a-l])\s*\)\s*(.*)$')
+LETTER = re.compile(r'^[（(]\s*([a-l])\s*[）)]\s*(.*)$')
 ROMAN = re.compile(r'^\(\s*(i{1,3}|iv|vi{0,3}|ix|x)\s*\)\s*(.*)$')
 # A bare number opening a row. On these papers that is ALWAYS an answer-box
 # label ("1.", "2." beneath a "name any two" ask) and never a question — the
@@ -443,9 +443,9 @@ class ManPaper:
     def _walk_aural(self):
         """The Listening Comprehension booklet, walked only to be COUNTED.
 
-        Not one of these asks is carded — the recording IS the ask, which is
-        the refusal every carded language in this bank makes — but the census
-        denominator is the paper, so the booklet is read rather than assumed.
+        Count the printed parts independently of their release. man_more.py
+        builds their reviewed cards when the official recording is hosted;
+        until then the listening draft stays on its held branch.
         """
         rows = self._rows(self.aural_path, 'A00')
         section, q, letter, buf, open_at = None, None, None, [], None
@@ -470,6 +470,10 @@ class ManPaper:
                 flush()
                 section, q, letter, buf, open_at = 'L' + m.group(1), None, \
                     None, [], None
+                # Both 2022 booklets print Section D as one unnumbered table.
+                # The section itself is its address; do not invent Question 1.
+                if self.year == 2022 and section == 'LD':
+                    open_at = (section, None, None, None)
                 tar = TARIFF.search(text)
                 if tar:
                     self.section_marks[section] = int(tar.group(1))
@@ -496,7 +500,7 @@ class ManPaper:
                 text = m.group(2).strip()
                 if not text:
                     continue
-            if q is None:
+            if q is None and open_at is None:
                 continue
             lm, rm = LETTER.match(text), ROMAN.match(text)
             if lm and lm.group(1) == _next_letter(letter):

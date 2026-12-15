@@ -803,7 +803,8 @@
      "for": "explain the reason for your choice.",
      "marks": 3
     }
-   ]
+   ],
+   "topicId": "mandarin-chinese-3-1"
   },
   {
    "unit": "reading",
@@ -818,7 +819,194 @@
    "question": "Fill in the blanks. You will find the characters for the first column in the text.",
    "shape": "grid",
    "gridHead": "Radical of the character (Answer in Chinese)",
-   "marks": 12
+   "marks": 12,
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    1,
+    "c",
+    null
+   ],
+   "page": 5,
+   "schemePage": 3,
+   "question": "There are three ways to sign up for the event. Name two of them.",
+   "conceptId": "man-event-sign-there",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "go to the office"
+    },
+    {
+     "answer": "via phone call"
+    },
+    {
+     "answer": "by email"
+    }
+   ],
+   "directive": "(Answer any two of the three)",
+   "topicId": "mandarin-chinese-3-0"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    1,
+    "d",
+    null
+   ],
+   "page": 5,
+   "schemePage": 3,
+   "question": "Name two activities one can do if choosing to study Japanese.",
+   "conceptId": "man-activities-choosing-japanese",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Japanese paintings"
+    },
+    {
+     "answer": "Japanese calligraphy"
+    },
+    {
+     "answer": "Japanese paper folding / Origami"
+    }
+   ],
+   "directive": "(Answer any two of the three)",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    2,
+    "a",
+    null
+   ],
+   "page": 6,
+   "schemePage": 3,
+   "question": "There are four colours mentioned in the nursery rhyme. Name two of them.",
+   "conceptId": "man-colours-nursery-rhyme",
+   "shape": "pick",
+   "pick": 2,
+   "per": 1,
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "green"
+    },
+    {
+     "answer": "red"
+    },
+    {
+     "answer": "yellow"
+    },
+    {
+     "answer": "white"
+    }
+   ],
+   "directive": "(Answer any two of the four)",
+   "topicId": "mandarin-chinese-3-1"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "a",
+    null
+   ],
+   "page": 9,
+   "schemePage": 4,
+   "question": "Some children like to go to night markets. Name two reasons mentioned in the text.",
+   "conceptId": "man-children-like-markets",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "delicious food"
+    },
+    {
+     "answer": "nice beverage/drinks"
+    },
+    {
+     "answer": "fun activities"
+    }
+   ],
+   "directive": "(Answer any two of the three)",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "b",
+    null
+   ],
+   "page": 10,
+   "schemePage": 5,
+   "question": "Name two things young people like to do at Karaoke.",
+   "conceptId": "man-karaoke-like-people",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "singing"
+    },
+    {
+     "answer": "chatting"
+    },
+    {
+     "answer": "making friends"
+    }
+   ],
+   "directive": "(Answer any two of the three)",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "d",
+    null
+   ],
+   "page": 10,
+   "schemePage": 5,
+   "question": "Based on the text, identify two types of people who like to go to libraries in the evening.",
+   "conceptId": "man-based-evening-identify",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "People who enjoys peace and quiet"
+    },
+    {
+     "answer": "students"
+    },
+    {
+     "answer": "people who read"
+    },
+    {
+     "answer": "young people"
+    }
+   ],
+   "directive": "(Answer any two of the four)",
+   "topicId": "mandarin-chinese-3-2"
   }
  ]
 }

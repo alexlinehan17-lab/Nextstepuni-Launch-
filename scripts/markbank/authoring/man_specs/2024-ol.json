@@ -913,6 +913,92 @@
      "marks": 3
     }
    ]
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    2,
+    "d",
+    null
+   ],
+   "page": 4,
+   "schemePage": 3,
+   "question": "What activities do they often do after school? List any one of them.",
+   "conceptId": "man-activities-after-often",
+   "shape": "pick",
+   "pick": 1,
+   "per": 3,
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "Play football"
+    },
+    {
+     "answer": "play basketball"
+    }
+   ],
+   "directive": "(Answer any one of the two)",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    1,
+    null,
+    null
+   ],
+   "page": 3,
+   "schemePage": 3,
+   "question": "Match the following words and pictures by filling in the grid below.",
+   "shape": "points",
+   "marks": 8,
+   "rows": [
+    {
+     "answer": "C",
+     "marks": 1,
+     "for": "T 恤"
+    },
+    {
+     "answer": "D",
+     "marks": 1,
+     "for": "裤子"
+    },
+    {
+     "answer": "G",
+     "marks": 1,
+     "for": "本子"
+    },
+    {
+     "answer": "H",
+     "marks": 1,
+     "for": "铅笔"
+    },
+    {
+     "answer": "A",
+     "marks": 1,
+     "for": "面条"
+    },
+    {
+     "answer": "E",
+     "marks": 1,
+     "for": "西瓜"
+    },
+    {
+     "answer": "B",
+     "marks": 1,
+     "for": "香蕉"
+    },
+    {
+     "answer": "F",
+     "marks": 1,
+     "for": "蛋糕"
+    }
+   ],
+   "matchGrid": true,
+   "conceptId": "man-filling-grid-match",
+   "topicId": "mandarin-chinese-3-4"
   }
  ]
 }

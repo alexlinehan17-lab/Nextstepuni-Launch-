@@ -210,7 +210,7 @@ def _fold(text):
 
 
 # ------------------------------------------------------------- the page ----
-def page_rows(page, sitting=None, page_no=None, component='000'):
+def page_rows(page, sitting=None, page_no=None, component='000', *, ignore_actualtext=False, printed_only=False):
     """[[(x0, x1, text)]] — every printed row of the page, in printed order,
     each cut into its gap groups.
 
@@ -222,11 +222,16 @@ def page_rows(page, sitting=None, page_no=None, component='000'):
     broken = bool(sitting and page_no and page_no in BROKEN_PAGES.get(
         (sitting[0], sitting[1], component), ()))
     chars = []
-    for block in page.get_text('rawdict')['blocks']:
+    flags = pymupdf.TEXTFLAGS_RAWDICT
+    if ignore_actualtext:
+        flags |= pymupdf.TEXT_IGNORE_ACTUALTEXT
+    for block in page.get_text('rawdict', flags=flags)['blocks']:
         if block.get('type') != 0:
             continue
         for line in block['lines']:
             for span in line['spans']:
+                if printed_only and span.get('color') == 0xFFFFFF:
+                    continue
                 text = ''.join(c['c'] for c in span['chars'])
                 if broken:
                     text = repair_span(text, span['font'], sitting)

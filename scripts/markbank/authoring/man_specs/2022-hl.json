@@ -340,7 +340,12 @@
     {
      "answer": "7:00 pm / 7 pm / 19:00 pm",
      "marks": 2,
-     "note": "(7:00 = 1 mark)"
+     "note": "(7:00 = 1 mark)",
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -385,6 +390,27 @@
      "marks": 2
     }
    ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    null,
+    null,
+    null
+   ],
+   "page": 7,
+   "schemePage": 11,
+   "intro": "You will hear an announcement made by a tour guide.",
+   "question": "Complete the schedule below by inserting the starting times, places, and activities according to what you hear.",
+   "shape": "grid",
+   "gridHead": "Starting Time",
+   "marks": 20,
+   "givenAliases": {
+    "9:30 a.m.": "9:30 am",
+    "The Dublin Zoo": "Dublin Zoo",
+    "5:00 p.m.": "5:00 pm"
+   }
   },
   {
    "unit": "listening",
@@ -702,6 +728,244 @@
    "shape": "unprinted",
    "marks": 2,
    "directive": "(Any reasonable answer)"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "g",
+    null
+   ],
+   "page": 12,
+   "schemePage": 7,
+   "question": "Fill in the blanks. You will find the characters for the first column in the above letter.",
+   "shape": "grid",
+   "gridHead": "Radical of the character (Answer in Chinese)",
+   "marks": 12,
+   "gridCells": [
+    {
+     "row": 4,
+     "column": 1,
+     "answers": [
+      "英",
+      "节"
+     ],
+     "marks": 1
+    },
+    {
+     "row": 4,
+     "column": 2,
+     "answers": [
+      "English/England/UK",
+      "festival"
+     ],
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    1,
+    "a",
+    null
+   ],
+   "page": 4,
+   "schemePage": 4,
+   "question": "Name any three animals mentioned in the nursery rhyme.",
+   "conceptId": "man-animals-nursery-rhyme",
+   "shape": "pick",
+   "pick": 3,
+   "per": 1,
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "dog"
+    },
+    {
+     "answer": "cat"
+    },
+    {
+     "answer": "horse"
+    },
+    {
+     "answer": "bird"
+    }
+   ],
+   "directive": "(Any three of the four = 1 mark each)",
+   "topicId": "mandarin-chinese-3-1"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    1,
+    "d",
+    null
+   ],
+   "page": 5,
+   "schemePage": 4,
+   "question": "List any four measure words used in the nursery rhyme. Answer in Chinese.",
+   "conceptId": "man-measure-nursery-rhyme",
+   "shape": "pick",
+   "pick": 4,
+   "per": 1,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "个"
+    },
+    {
+     "answer": "只"
+    },
+    {
+     "answer": "群"
+    },
+    {
+     "answer": "条"
+    },
+    {
+     "answer": "座"
+    }
+   ],
+   "directive": "(Any four of the five)",
+   "answerIn": "chinese",
+   "topicId": "mandarin-chinese-3-1"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    2,
+    "c",
+    null
+   ],
+   "page": 6,
+   "schemePage": 4,
+   "question": "Name any three activities that they do in the living room.",
+   "conceptId": "man-activities-living-room",
+   "shape": "pick",
+   "pick": 3,
+   "per": 1,
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "To rest"
+    },
+    {
+     "answer": "listen to music"
+    },
+    {
+     "answer": "reading"
+    },
+    {
+     "answer": "watch TV"
+    }
+   ],
+   "directive": "Any three of the following:",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    3,
+    "d",
+    null
+   ],
+   "page": 9,
+   "schemePage": 6,
+   "question": "List two influences of 李小龙 mentioned in the article.",
+   "conceptId": "man-article-influences",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Many people know Chinese Kung Fu because of Li Xiaolong."
+    },
+    {
+     "answer": "Many people now like Chinese Kung Fu movies (because of Li Xiaolong)."
+    },
+    {
+     "answer": "Every year, a lot of people come to China to learn Kung Fu."
+    }
+   ],
+   "directive": "(Answer any two, 2 marks each)",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "b",
+    null
+   ],
+   "page": 10,
+   "schemePage": 6,
+   "question": "List any two subjects which Conor is learning.",
+   "conceptId": "man-conor-learning-subjects",
+   "shape": "pick",
+   "pick": 2,
+   "per": 1,
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Irish"
+    },
+    {
+     "answer": "English"
+    },
+    {
+     "answer": "Maths"
+    },
+    {
+     "answer": "Chinese"
+    },
+    {
+     "answer": "History"
+    },
+    {
+     "answer": "PE"
+    }
+   ],
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "c",
+    null
+   ],
+   "page": 11,
+   "schemePage": 7,
+   "question": "The letter mentioned four ways to celebrate St. Patrick’s Day. List any two of them.",
+   "conceptId": "man-celebrate-day-letter",
+   "shape": "pick",
+   "pick": 2,
+   "per": 1,
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Wearing Green clothes"
+    },
+    {
+     "answer": "take in a parade"
+    },
+    {
+     "answer": "eating together"
+    },
+    {
+     "answer": "playing together"
+    }
+   ],
+   "topicId": "mandarin-chinese-3-3"
   }
  ]
 }
