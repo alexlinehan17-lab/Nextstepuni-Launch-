@@ -123,6 +123,9 @@ def _lines(page, cuts=()):
 def parse_label(label):
     """'(b)(i)(ii)' -> [('b', ['i', 'ii'])]; '(c)(d)' -> [('c', []), ('d', [])]."""
     out = []
+    # A printed range, '(a)(ii)-(iv)' (OL 2025 p21, the dash ending the first line), names every roman between.
+    label = re.sub(r'\((%s)\)\s*[-\u2013]\s*\((%s)\)' % ('|'.join(ROMANS), '|'.join(ROMANS)),
+                   lambda m: ''.join(f'({r})' for r in ROMANS[ROMANS.index(m.group(1)):ROMANS.index(m.group(2)) + 1]), label)
     for tok in TOKEN.findall(label):
         if tok in ROMANS and out:
             out[-1][1].append(tok)
@@ -185,10 +188,15 @@ def _bars(page):
 
 
 class Scheme:
-    def __init__(self, year, lv, first_page=7, lang='EV'):
+    def __init__(self, year, lv, first_page=None, lang='EV'):
         self.year, self.lv = year, lv
         self.path = scheme_path(year, lv, lang)
         self.doc = fitz.open(self.path)
+        # The scale table and the first model solution move between years (2026: p6 and p7; 2025: p3 and p6).
+        self.table_page = next((i + 1 for i, p in enumerate(self.doc) if 'Scale label' in p.get_text()), 6)
+        if first_page is None:
+            first_page = next((i + 1 for i, p in enumerate(self.doc)
+                               if 'Model Solutions & Marking Notes' in p.get_text()), 7)
         self.units = []
         self.problems = []
         self._read(first_page)
@@ -232,7 +240,7 @@ class Scheme:
                 # "(c)(d) (c)" is ONE span crossing the rule (HL 2026 p25).
                 raw = page.get_text('text', clip=fitz.Rect(left, r0, c1, r1))
                 label = ' '.join(m.group(1).strip() for m in
-                                 (re.match(r'^\s*((?:\([a-z]+\)\s*,?\s*)+)', ln) for ln in raw.split('\n')) if m)
+                                 (re.match(r'^\s*((?:\([a-z]+\)\s*[,\-–]?\s*)+)', ln) for ln in raw.split('\n')) if m)
                 notes = cell(c2, right)
                 # A stacked fraction in the notes ("lets 1/2 bh equal 4h", HL 2026 p22) is read back into its
                 # row by mathtext.fractions; the row replaces the flattened lines and is quoted like any other.
@@ -275,9 +283,9 @@ class Scheme:
                 u.notes = _notes(notes[:scale_at] + notes[scale_at + 1:], [b for b in bars_all if not any(t - 1 <= b[2] <= bt + 1 for t, bt in bars_ok)])
                 self.units.append(u)
 
-    def scale_table(self, page=6):
-        """The page-6 table as printed: {'5C': [0, 2, 3, 5], ...}."""
-        text = self.doc[page - 1].get_text()
+    def scale_table(self, page=None):
+        """The scale table as printed (2026 p6, 2025 p3): {'5C': [0, 2, 3, 5], ...}."""
+        text = self.doc[(page or self.table_page) - 1].get_text()
         i = text.find('Scale label')
         seg = text[i:text.find('general descriptor', i)]
         cells = [c.strip() for c in seg.split('\n')]
@@ -315,12 +323,12 @@ if __name__ == '__main__':
     year, lv = int(sys.argv[1]), sys.argv[2]
     S, P = Scheme(year, lv), Paper(year, lv)
     table = S.scale_table()
-    print('scale table p6:', table)
+    print(f'scale table p{S.table_page}:', table)
     covered = []
     for u in S.units:
         parts = S.parts_of(u, P)
         covered += parts
-        flag = '' if table.get(u.code) == u.ladder else f'  <- table p6 prints {table.get(u.code)}'
+        flag = '' if table.get(u.code) == u.ladder else f'  <- table p{S.table_page} prints {table.get(u.code)}'
         print(f'Q{u.q:<2} {u.label:<14} {u.code:<4} {u.ladder} p{u.pages} notes={len(u.notes)}'
               f' -> {",".join((a or "") + ("." + r if r else "") for _, a, r in parts)}{flag}')
     asks = P.asks()

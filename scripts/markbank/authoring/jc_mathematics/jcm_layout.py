@@ -41,7 +41,8 @@ class Layout:
     def __init__(self, paper: Paper, keep_boxes=(), drop_lines=(), contexts=()):
         """keep_boxes: [(page, y)] boxes kept whole (y anywhere inside the box).
         drop_lines: [(page, text prefix)] printed lines that are not part of the question.
-        contexts: [(q, letter, roman, text prefix)] a lead-in printed inside a roman part's span, after
+        contexts: [(q, letter, roman, text prefix)] a lead-in printed inside a part's span (roman None:
+                  a letter with no romans, whose answer box the reader does not see), after
         its work space, that the later romans of the same letter need ("This triangle forms the ends of
         a triangular-based prism ...", HL 2026 p19, after Q10(b)(i)'s box): it is cut from that roman
         and shown with every later roman of the letter."""
@@ -101,7 +102,11 @@ class Layout:
                 raise SystemExit(f'declared context {prefix!r} not printed in Q{q}({a})({r})')
             k, y = hit
             out['part'][(a, r)] = segs[:k] + ([(segs[k][0], segs[k][1], y - 3)] if y - 3 > segs[k][1] + 1 else [])
-            out['rcontext'].append(((a, r), [(segs[k][0], y - 2, segs[k][2])] + segs[k + 1:]))
+            ctx = [(segs[k][0], y - 2, segs[k][2])] + segs[k + 1:]
+            if r is None:   # after a letter with no romans: a context for the letters after it (HL 2025 Q6(a))
+                out['context'].append((a, ctx))
+            else:
+                out['rcontext'].append(((a, r), ctx))
         out['letters'] = letters
         return out
 
@@ -234,6 +239,8 @@ class Layout:
             rows = M.fractions(self.P.doc[p - 1], cut=600, fix=self.P.fix[p])
             lines = list(self.P.lines[p])
             for x0, top, bottom, text in rows:
+                if re.search(r'/[:;]', text):
+                    continue    # a prose line read over a ratio's colons is no fraction (HL 2025 Q7(c), p15)
                 lines = [l for l in lines if not (top - 1 <= (l.y0 + l.y1) / 2 <= bottom + 1 and l.x0 >= x0 - 2)]
                 lines.append(Line(p, x0, top, x0 + 5 * len(text), bottom, text.strip()))
             lines.sort(key=lambda l: (round(l.y0), l.x0))
