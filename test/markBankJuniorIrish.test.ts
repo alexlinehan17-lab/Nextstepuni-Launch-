@@ -6,6 +6,9 @@
  * scripts/markbank/authoring/jc_irish_sittings.json by jc_irish_cards.py and
  * build-deck. The listening questions (Roinn A, Questions 1 to 3) have no card
  * until their recordings are hosted; every other printed part has one. */
+import { readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { inflateSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
 import { CARDS as HIGHER } from '../components/MarkBank/cards/jc-irish/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/jc-irish/ordinary';
@@ -17,6 +20,37 @@ type Criterion = { id: string; maxMarks: number; permittedMarks: number[]; bands
 const all = [...HIGHER, ...ORDINARY] as Card[];
 const sitting = (cards: Card[], year: number) => cards.filter(card => card.year === year);
 const question = (card: Card) => Number(/Q(\d+)/.exec(String(card.questionRef))![1]);
+
+// An 8-bit, non-interlaced PNG (grey, RGB or RGBA), read to one grey value per pixel.
+function readPng(path: string) {
+  const buf = readFileSync(path);
+  const width = buf.readUInt32BE(16), height = buf.readUInt32BE(20), depth = buf[24], colour = buf[25];
+  const channels = ({ 0: 1, 2: 3, 6: 4 } as Record<number, number>)[colour];
+  if (depth !== 8 || !channels || buf[28] !== 0) throw new Error(`${path}: unsupported PNG`);
+  const idat: Buffer[] = [];
+  for (let at = 8; at < buf.length;) {
+    const size = buf.readUInt32BE(at), type = buf.toString('ascii', at + 4, at + 8);
+    if (type === 'IDAT') idat.push(buf.subarray(at + 8, at + 8 + size));
+    at += size + 12;
+  }
+  const raw = inflateSync(Buffer.concat(idat)), stride = width * channels, px = Buffer.alloc(stride * height);
+  for (let y = 0; y < height; y++) {
+    const filter = raw[y * (stride + 1)], row = y * stride;
+    for (let i = 0; i < stride; i++) {
+      const value = raw[y * (stride + 1) + 1 + i];
+      const a = i >= channels ? px[row + i - channels] : 0, b = y ? px[row - stride + i] : 0;
+      const c = i >= channels && y ? px[row - stride + i - channels] : 0;
+      const p = a + b - c, pa = Math.abs(p - a), pb = Math.abs(p - b), pc = Math.abs(p - c);
+      const pred = [0, a, b, (a + b) >> 1, pa <= pb && pa <= pc ? a : pb <= pc ? b : c][filter];
+      px[row + i] = (value + pred) & 0xff;
+    }
+  }
+  const gray = (x: number, y: number) => {
+    const at = y * stride + x * channels;
+    return channels === 1 ? px[at] : 0.299 * px[at] + 0.587 * px[at + 1] + 0.114 * px[at + 2];
+  };
+  return { width, height, gray };
+}
 
 // Per sitting: the cards at each level and the marks each Roinn B question prints on the paper.
 const SITTINGS = {
@@ -180,6 +214,30 @@ describe('Junior Cycle Irish', () => {
   it('draws on the card the pictures a question asks about', () => {
     expect(Object.keys(PICTURES.cards).sort())
       .toEqual(['2023', '2024', '2025', '2026'].flatMap(year => ['hl-q6', 'ol-q8-a', 'ol-q8-b', 'ol-q9'].map(id => `jc-irish-${year}-${id}`)));
+  });
+
+  // Desk rule (15 Dec 2026): a picture ends on white paper with its last line whole. The Mark Bank cards draw their
+  // printed page whole (no cut), which ends on the page's own margin; the Ways In pictures in public/exam-figures/jc-irish
+  // are crops, so their outermost three rows and columns must hold no print (2025 OL Q9's strip was cut through its frames).
+  it('draws no picture cut through its own print', () => {
+    expect(PICTURES.cuts).toEqual([]);
+    for (const [, width, height] of PICTURES.previews as [string, number, number][]) {
+      expect(Math.abs(width / height - 595.22 / 842), `${width}x${height}`).toBeLessThan(0.002);
+    }
+    const dir = join(process.cwd(), 'public/exam-figures/jc-irish');
+    const files = readdirSync(dir).filter(name => name.endsWith('.png'));
+    expect(files.length).toBeGreaterThanOrEqual(7);
+    for (const name of files) {
+      const { width, height, gray } = readPng(join(dir, name));
+      const inked: string[] = [];
+      for (let y = 0; y < height; y++) {
+        for (let x = 0; x < width; x++) {
+          const edge = y < 3 || y >= height - 3 || x < 3 || x >= width - 3;
+          if (edge && gray(x, y) < 160) inked.push(`${x},${y}`);
+        }
+      }
+      expect(inked.slice(0, 5), name).toEqual([]);
+    }
   });
 
   it('files every card under a Junior Cycle Irish topic', () => {
