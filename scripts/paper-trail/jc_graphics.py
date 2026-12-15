@@ -26,6 +26,13 @@ page N is PDF page N + 1 (cover first), checked against the printed page number
 on that page; the question's anchor is the top of its first page, since every
 Graphics question begins on a new page.
 
+The 2022 scheme has no "Page N" in its headings, only "Question Q" and
+"Question Q continued" ("Ceist Q", "Ceist Q ar lean"); there the question's
+first paper page is the page that opens with the paper's own "Q." number
+(batch 2, 15 Dec 2026). The page number is read from the page's text lines,
+not only from a block of its own (2023 and 2025 print it inside a block); a
+page whose number is not in its text passes if it opens with the "Q." number.
+
 Safety: questions must read 1..N with ascending pages; every printed page the
 scheme names must carry its page number on the paper; otherwise nothing is
 written. Every map is checked by eye against the rendered pages before it ships.
@@ -45,6 +52,20 @@ CORPUS = os.path.join(REPO, "paper-trail-corpus")
 COPYRIGHT = "© State Examinations Commission"
 HEAD = re.compile(r"^(?:Page|Leathanach)\s*(\d{1,2})\s*[–-]\s*(?:Question|Ceist)\s*(\d{1,2})\s*$")
 TOTAL = re.compile(r"^(?:Total|Iomlán)\s*\d+\s*$")
+# 2022: "Question 3", "Question 3 continued", "Ceist 1.", "Ceist 3 ar lean".
+HEAD_2022 = re.compile(r"^(?:Question|Ceist)\s*(\d{1,2})\.?(?:\s+(?:continued|ar lean))?\s*$")
+
+
+def paper_lines(page):
+    return [t.strip() for t in page.get_text().splitlines() if t.strip()]
+
+
+def opening_page(paper, q):
+    """PDF page index (0-based) of the first paper page that prints the question number "q."."""
+    for pi in range(2, len(paper)):
+        if any(re.match(rf"^{q}\.(?:\s|$)", t) for t in paper_lines(paper[pi])):
+            return pi
+    return None
 
 
 def lines(page):
@@ -62,8 +83,19 @@ def build(year, paper_id):
     for pi, page in enumerate(scheme):
         for text, y in lines(page):
             m = HEAD.match(text)
+            m22 = None if m else HEAD_2022.match(text)
             if m:
                 pages.setdefault(int(m.group(2)), []).append((pi, y, int(m.group(1))))
+            elif m22:
+                q = int(m22.group(1))
+                if not pages.get(q):
+                    first = opening_page(paper, q)
+                    if first is None:
+                        return None, f"Q{q}: no paper page prints '{q}.'"
+                    printed = first  # printed page N is PDF page N + 1
+                else:
+                    printed = pages[q][-1][2] + 1
+                pages.setdefault(q, []).append((pi, y, printed))
             elif TOTAL.match(text):
                 total_cut[pi] = y
     qs = sorted(pages)
@@ -80,7 +112,10 @@ def build(year, paper_id):
             return None, f"Q{q}: scheme pages {sp} not contiguous"
         printed = min(r[2] for r in runs)
         ppage = paper[printed]  # printed page N is PDF page N + 1 (0-based index N)
-        if not any(b[4].strip() == str(printed) for b in ppage.get_text("blocks")):
+        # The 2023 Irish-version paper drops some page numbers from its text; its
+        # question still opens that page with its own "Q." number.
+        if str(printed) not in paper_lines(ppage) and not any(
+                re.match(rf"^{q}\.(?:\s|$)", t) for t in paper_lines(ppage)):
             return None, f"Q{q}: paper PDF page {printed + 1} does not carry page number {printed}"
         region = []
         for k, (pi, y, _n) in enumerate(runs):

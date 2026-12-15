@@ -157,6 +157,9 @@ CROSS_LANG_SCHEMES = {
     # (Alex, 15 Dec 2026: answer it from the English scheme).
     ("jc", 2026, "JC223CLP000IV.pdf"): ("JC223CLP000EV.pdf",
                                         "Irish paper with the matching English marking scheme."),
+    # Junior Cycle Jewish Studies 2023: no Irish scheme either (same ruling).
+    ("jc", 2023, "JC565CLP000IV.pdf"): ("JC565CLP000EV.pdf",
+                                        "Irish paper with the matching English marking scheme."),
 }
 
 # Per-row corrections for archive rows whose label, level or fileid is wrong,

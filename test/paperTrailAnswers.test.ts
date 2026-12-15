@@ -234,3 +234,57 @@ describe('Paper Trail answer flag ↔ sidecar consistency', () => {
     }
   });
 });
+
+/**
+ * Junior Cycle (Alex, 15 Dec 2026: "We need to make sure that it's completely
+ * accurate, and it doesn't show the whole marking scheme"). Every chip on every
+ * Junior Cycle answer map opens a crop of that question's own answers, never a
+ * page of the scheme, and a paper's chips name its printed questions 1..N, each
+ * once, with no gap. The printed number is the chip's own `n`, or the "Q<k>" its
+ * label shows where an older map numbers chips and labels them by section
+ * ("Section B · Q9"). A paper that truly cannot meet this is named below with its
+ * reason; the check is never loosened for it silently.
+ */
+const JC_CHIP_EXCEPTIONS: Record<string, string> = {};
+
+function printedNumber(q: PaperAnswerMap['q'][number]): number {
+  const labelled = /\bQ\s*(\d+)$/.exec(q.label ?? '');
+  return Number(labelled ? labelled[1] : q.n);
+}
+
+describe('Paper Trail Junior Cycle answer chips — crops of questions 1..N', () => {
+  const jcMaps = sidecars.filter(({ file }) => file.startsWith('JC'));
+
+  it('the Junior Cycle answer maps are present', () => {
+    expect(jcMaps.length).toBeGreaterThan(200);
+  });
+
+  for (const { source, year, file, map } of jcMaps) {
+    const key = `${year}/${file}`;
+    it(`${source}/${key}: every chip is a crop and the chips cover questions 1..N`, () => {
+      if (JC_CHIP_EXCEPTIONS[key]) return;
+      const notCrops = map.q.filter(q => q.mode !== 'crop' || !q.region?.length
+        || q.region.some(seg => !seg.r || seg.r.length !== 4 || !(seg.r[3] > seg.r[1])));
+      expect(notCrops.map(q => q.n), `${key} chips that are not a crop of the scheme`).toEqual([]);
+      const numbers = map.q.map(printedNumber);
+      expect(numbers.every(n => Number.isInteger(n) && n > 0), `${key} printed numbers ${numbers}`).toBe(true);
+      const sorted = [...numbers].sort((a, b) => a - b);
+      expect(sorted, `${key} chips must name questions 1..N once each`)
+        .toEqual(sorted.map((_, i) => i + 1));
+    });
+  }
+
+  it('every Junior Cycle paper with Answers on has its map checked here', () => {
+    const checked = new Set(jcMaps.map(({ year, file }) => `${year}/${file}`));
+    const missing: string[] = [];
+    for (const [subjectId, entries] of Object.entries(PAPER_TRAIL_INDEX)) {
+      if (!subjectId.startsWith('jc-')) continue;
+      for (const entry of entries) {
+        for (const item of entry.papers) {
+          if (item.answers === 1 && !checked.has(`${entry.year}/${item.doc.f}.json`)) missing.push(`${entry.year}/${item.doc.f}`);
+        }
+      }
+    }
+    expect(missing).toEqual([]);
+  });
+});
