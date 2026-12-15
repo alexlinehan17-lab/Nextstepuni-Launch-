@@ -1,0 +1,50 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * Your setup on a phone (PhoneSetup.tsx), as agreed on 15 Dec 2026 at 390 x 844.
+ */
+.psu-parts { display: flex; flex-direction: column; gap: 14px; }
+.psu-empty { display: flex; flex-direction: column; gap: var(--space-2); padding-bottom: var(--space-6); }
+.psu-empty > .ui-btn { margin-top: var(--space-2); }
+.psu-quiet { display: block; margin-top: var(--space-2); color: var(--ink-secondary); }
+.psu-vision { display: flex; align-items: center; gap: 18px; margin-top: var(--space-3); }
+.psu-vision > .t-meta { flex: 1; min-width: 0; color: var(--ink-secondary); }
+.psu-crew { display: grid; grid-template-columns: repeat(7, 44px); justify-content: space-between; gap: 10px 0; margin: var(--space-3) var(--space-2) 0 0; }
+.psu-crew > * { align-self: center; justify-self: center; }
+.psu-figures { display: flex; justify-content: space-between; margin: var(--space-3) var(--space-2) 0 0; }
+.psu-figures > span { display: flex; align-items: center; gap: var(--space-2); }
+.psu-figures b { font-size: 26px; font-weight: 400; line-height: 30px; letter-spacing: -0.045em; }
+.psu-figures .t-meta { color: var(--ink-secondary); }
+.psu-week { display: flex; gap: 6px; margin: var(--space-3) var(--space-2) 0 0; }
+.psu-week > span { flex: 1; color: var(--ink-muted); font-size: 12px; line-height: 18px; text-align: center; }
+.psu-week > span[data-study] { color: var(--ink-secondary); }
+.psu-week i { display: block; height: 5px; margin-bottom: 2px; border-radius: 3px; background: var(--hairline); }
+.dark .psu-week i { background: var(--outline-soft); }
+.psu-week > span[data-study] > i { background: var(--ink-primary); }
+.psu-sheet .t-title { margin: 0; font-size: 24px; line-height: 29px; }
+.psu-sheet .ys-date-form { display: flex; flex-direction: column; gap: var(--space-5); }
+.psu-sheet .t-sub { margin: var(--space-1) 0 0; }
+
+/* Subjects and goals: the two figures over the line they stand on, then the subjects on the page. */
+.psg-points { padding: var(--space-5) 0 14px; }
+.psg-points dl { display: flex; justify-content: space-between; margin: 0; }
+.psg-points dl > div { display: flex; flex-direction: column-reverse; }
+.psg-points dl > div + div { text-align: right; }
+.psg-points dt, .psg-scale { color: var(--ink-secondary); }
+.psg-points dd { margin: 0; font-size: 34px; line-height: 38px; letter-spacing: -0.045em; }
+.psg-bar { position: relative; height: 10px; margin-top: 14px; border-radius: 5px; background: var(--hairline); }
+.dark .psg-bar { background: var(--outline-soft); }
+.psg-bar > i { position: absolute; inset: 0 auto 0 0; border-radius: inherit; background: var(--ink-primary); }
+.psg-bar > b { position: absolute; top: -5px; width: 3px; height: 20px; border-radius: 2px; background: var(--ink-primary); }
+.psg-points .psg-scale { display: flex; justify-content: space-between; margin-top: 10px; }
+.psg-subjects { margin: 0; padding: 0; border-top: 1px solid var(--hairline); list-style: none; }
+.psg-subjects > li { display: flex; align-items: center; gap: 14px; min-height: 59px; border-bottom: 1px solid var(--hairline); }
+.psg-art { display: grid; flex: none; place-items: center; width: 44px; }
+.psg-name { display: flex; flex: 1; min-width: 0; flex-direction: column; }
+.psg-name > .t-meta { color: var(--ink-secondary); }
+.psg-grades { display: flex; flex: none; align-items: center; gap: var(--space-3); font-size: 17px; line-height: 22px; font-variant-numeric: tabular-nums; }
+.psg-grades > span { color: var(--ink-muted); }
+.psg-grades > svg { color: var(--ink-secondary); }
+.psg-grades > b { min-width: 26px; font-weight: 400; }
+.psg-change.ui-btn { justify-content: center; margin-top: 18px; }

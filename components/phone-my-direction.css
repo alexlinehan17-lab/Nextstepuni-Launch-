@@ -5,15 +5,7 @@
  * My Direction on a phone (PhoneMyDirection.tsx), as agreed on 15 Dec 2026 at 390 x 844. Phones only (usePhone), so
  * no width rule here.
  */
-.mdp { background: var(--surface-canvas); color: var(--ink-primary); font-family: var(--font-ui); }
-.mdp :is(h2, p) { margin: 0; }
-.mdp-bar { position: sticky; top: 0; z-index: var(--z-sticky); background: var(--surface-canvas); }
-.mdp-body { padding: 0 var(--space-6) calc(var(--space-8) + var(--edge-bottom)); }
-.mdp-body[data-loading] { opacity: .7; }
-.mdp-north { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; padding: 22px 0 6px; }
-.mdp-words { min-width: 0; }
-.mdp-label { color: var(--ink-muted); }
-.mdp-words > .t-name { margin-top: var(--space-2); overflow-wrap: anywhere; }
+.mdp .ph-head { padding-bottom: 6px; }
 .mdp-vision { margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--hairline); }
 .mdp-vision > .t-title { font-size: 24px; line-height: 29px; }
 .mdp-ideas { display: flex; flex-direction: column; gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; }
@@ -22,7 +14,6 @@
 .mdp-idea-words { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: 6px; }
 .mdp-place { display: flex; align-items: center; gap: 10px; }
 .mdp-place > .t-meta { color: var(--ink-secondary); }
-.mdp-chev { flex: none; color: var(--ink-muted); }
 .mdp-next { margin-top: 28px; }
 .mdp-next > .t-heading { margin-bottom: var(--space-3); }
 .mdp-next .ui-row-art { display: grid; place-items: center; }

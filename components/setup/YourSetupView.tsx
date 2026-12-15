@@ -23,12 +23,14 @@ import { Field } from '../ui/Field';
 import ThemeArtwork from '../ThemeArtwork';
 import SubjectAvatar from '../SubjectAvatar';
 import { useMobileAppDesign } from '../../hooks/useMobileAppDesign';
+import { usePhone } from '../../hooks/useNativePhone';
 import { useStudyNotifications } from '../../hooks/useStudyNotifications';
 import { useSettingsContext } from '../../contexts/SettingsContext';
 import type { StudentSubjectProfile, YearGroup } from '../subjectData';
 import type { NorthStar } from '../../types';
 import { canEditExamDate, examDateBounds, examDateProblem, summariseSetup } from './yourSetupModel';
 import { getDefaultExamDateForYear } from '../../utils/examDates';
+import PhoneSetup from './PhoneSetup';
 import './your-setup.css';
 
 interface Props {
@@ -43,6 +45,8 @@ interface Props {
   onSaveExamDate?: (examStartDate: string) => void;
   onEditNorthStar: () => void;
   onOpenSettings: () => void;
+  /** Moves the student on a school year (its own confirm). A phone's School year asks for it; without it, Settings opens. */
+  onAdvanceYear?: () => void;
   onOpenPlanner: () => void;
   onSetDarkMode: (dark: boolean) => void;
 }
@@ -62,7 +66,9 @@ function Section({ index, title, action, className = '', children }: {
   );
 }
 
-function ExamDateForm({ current, year, onSave, onClose }: { current: string | null; year?: YearGroup; onSave: (examStartDate: string) => void; onClose: () => void }) {
+function ExamDateForm({ current, year, onSave, onClose, inSheet = false }: { current: string | null; year?: YearGroup; onSave: (examStartDate: string) => void; onClose: () => void;
+  /** On a phone's sheet: one full-width button, and the sheet's own Close is the way out. */
+  inSheet?: boolean }) {
   const [value, setValue] = useState(() => current ?? getDefaultExamDateForYear(year));
   const [problem, setProblem] = useState<string | null>(null);
   const { min, max } = examDateBounds();
@@ -90,19 +96,20 @@ function ExamDateForm({ current, year, onSave, onClose }: { current: string | nu
         error={problem ?? undefined}
         onChange={event => { setValue(event.target.value); setProblem(null); }}
       />
-      <div className="ys-date-actions">
+      {inSheet ? <Button kind="main" size="lg" block type="submit">Save date</Button> : <div className="ys-date-actions">
         <Button kind="main" type="submit">Save date</Button>
         <Button onClick={onClose}>Cancel</Button>
-      </div>
+      </div>}
     </form>
   );
 }
 
 export default function YourSetupView({
   profile, northStar, yearGroup, darkMode, onBack, onFinishSetup, onEditSubjects, onSaveExamDate,
-  onEditNorthStar, onOpenSettings, onOpenPlanner, onSetDarkMode,
+  onEditNorthStar, onOpenSettings, onAdvanceYear, onOpenPlanner, onSetDarkMode,
 }: Props) {
   const mobileAppDesign = useMobileAppDesign();
+  const phone = usePhone();
   const setup = summariseSetup(profile, northStar, yearGroup);
   const notify = useStudyNotifications();
   // Settings are optional here (tests render the page without a provider).
@@ -114,6 +121,17 @@ export default function YourSetupView({
   const dateButton = canChangeDate && !editingDate
     ? <Button className="ys-date-edit" onClick={() => setEditingDate(true)}>{profile?.examStartDate ? 'Change exam date' : 'Set exam date'}</Button>
     : null;
+
+  if (phone) {
+    return (
+      <PhoneSetup setup={setup} hasProfile={Boolean(profile)} yearGroup={examYear} darkMode={darkMode} notify={notify}
+        quiz={settingsContext ? { on: quizOn, set: on => settingsContext.updateSetting('studyQuiz', on) } : undefined}
+        dateForm={canChangeDate && profile && onSaveExamDate
+          ? close => <ExamDateForm inSheet current={profile.examStartDate} year={examYear} onSave={onSaveExamDate} onClose={close} /> : undefined}
+        onBack={onBack} onFinishSetup={onFinishSetup} onEditSubjects={onEditSubjects} onEditNorthStar={onEditNorthStar}
+        onAdvanceYear={onAdvanceYear ?? onOpenSettings} onOpenPlanner={onOpenPlanner} onSetDarkMode={onSetDarkMode} />
+    );
+  }
 
   return (
     <KobraScope className={`nsu-your-setup${mobileAppDesign ? '' : ' ys--desk'}`}>

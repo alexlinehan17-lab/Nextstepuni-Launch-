@@ -10,11 +10,11 @@ import { useState } from 'react';
 import { ChevronRight } from 'lucide-react';
 import { VISION_CARD_ART } from '../northStarData';
 import type { DirectionItemState, DirectionProfile } from '../types';
-import PageHeader from './ui/PageHeader';
 import { TextButton } from './ui/Button';
 import { ChoiceGroup } from './ui/Choice';
 import { Drawing, StepMarks } from './ui/Drawing';
 import { List, PressBox, Row } from './ui/List';
+import { PhoneHead, PhonePage } from './ui/PhonePage';
 import { Sheet } from './ui/Sheet';
 import { ToolArtwork } from './launchpad/ToolMasthead';
 import './phone-my-direction.css';
@@ -45,16 +45,8 @@ export default function PhoneMyDirection({ quote, loaded, items, labels, states,
   const shownCard = idea ? labels.get(idea) : undefined;
   const art = idea ? VISION_CARD_ART[idea] : undefined;
   return (
-    <main className="mdp min-h-screen">
-      <div className="mdp-bar"><PageHeader onBack={onBack} title="My Direction" /></div>
-      <div className="mdp-body" data-loading={loaded ? undefined : ''}>
-        <section className="mdp-north" aria-labelledby="md-quote">
-          <div className="mdp-words">
-            <p className="t-label mdp-label">Your North Star</p>
-            <h2 id="md-quote" className="t-name">{quote}</h2>
-          </div>
-          <Drawing src="/assets/training/north-star-compass.png" maxHeight={122} eager />
-        </section>
+    <PhonePage title="My Direction" onBack={onBack} className="mdp" loading={!loaded}>
+        <PhoneHead label="Your North Star" headline={quote} art={<Drawing src="/assets/training/north-star-compass.png" maxHeight={122} eager />} />
         <TextButton arrow="forward" onClick={onEditNorthStar}>Edit my direction</TextButton>
         {items.length > 0 && <section className="mdp-vision" aria-labelledby="md-vision-title">
           <h2 id="md-vision-title" className="t-title">A glimpse of what could be.</h2>
@@ -70,7 +62,7 @@ export default function PhoneMyDirection({ quote, loaded, items, labels, states,
                   <span className="t-row">{card.label}</span>
                   <span className="mdp-place"><span className="t-meta">{place}</span><StepMarks reached={REACHED[item.state]} /></span>
                 </span>
-                <ChevronRight className="mdp-chev" size={20} strokeWidth={1.75} aria-hidden="true" />
+                <ChevronRight className="ph-chev" size={20} strokeWidth={1.75} aria-hidden="true" />
               </PressBox>
             </li>;
           })}</ul>
@@ -84,13 +76,12 @@ export default function PhoneMyDirection({ quote, loaded, items, labels, states,
               art={<ToolArtwork tool="points-passport" fit={{ size: 36, maxHeight: 38 }} />} /> : null}
           </List>
         </section>}
-      </div>
       <Sheet open={open && Boolean(shown && shownCard)} onClose={() => setOpen(false)} title={shownCard?.label ?? ''} hideTitle className="mdp-sheet">
         {art ? <div className="mdp-sheet-art"><Drawing src={art} size={114} maxHeight={122} eager /></div> : null}
         <p className="t-title mdp-sheet-name" aria-hidden="true">{shownCard?.label}</p>
         {shown ? <ChoiceGroup kind="one" legend="How do you feel about this one today?" value={shown.state}
           options={states.map(state => ({ value: state.id, label: state.label }))} onChange={state => onState(shown.id, state)} /> : null}
       </Sheet>
-    </main>
+    </PhonePage>
   );
 }
