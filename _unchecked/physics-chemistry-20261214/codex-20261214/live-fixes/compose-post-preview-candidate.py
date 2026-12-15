@@ -59,7 +59,7 @@ if trial['sourceProposalSha256'] != sha(proposal):
     p = C / 'post-preview-spectrum-photons-coils-boundary-amendment.json'
     inputs[str(p)] = sha(p)
 base = read(base_path)
-assert len(base) == 933 and base[photon] == trial['before']
+assert len(base) == 640 and base[photon] == trial['before']
 combined = copy.deepcopy(base)
 combined[photon] = copy.deepcopy(trial['after'])
 assert {k for k in set(base[photon]) | set(combined[photon]) if base[photon].get(k) != combined[photon].get(k)} == {'stem', 'questionFigureKey', 'questionFigureIncludesPrompt'}
@@ -71,8 +71,9 @@ overrides_path = L / 'combined-live-repairs-ledger-overrides.json'
 choices, removals, overrides = read(choices_path), read(removals_path), read(overrides_path)
 assert len(choices) == 82 and len(removals) == 37
 choices.update(copy.deepcopy(amendments))
-assert photon in removals and photon in choices
-removals.pop(photon)
+assert photon not in removals and photon in choices
+# The photon card already retains its original source attachment. Its old
+# wide question figure is removed by the canonical ledger delta, not this map.
 assert not set(removals) & set(choices)
 delta_path = L / 'post-preview-photons-ledger-override.json'
 delta = read(delta_path)
@@ -92,9 +93,9 @@ for name, data in outputs.items():
 receipt = {'status': 'Separate source candidate prepared; full generation, compiled tests and actual app review still owed',
            'previewBase': plan['commit'], 'inputs': inputs,
            'acceptedSourceAmendments': sorted(amendments), 'handCuts': len(choices), 'pictureRemovals': len(removals),
-           'newCanonicalCardDeltas': [photon], 'preservedCanonicalCards': 932,
+           'newCanonicalCardDeltas': [photon], 'preservedCanonicalCards': 639,
            'scoringFieldsUnchangedFromAcceptedPreview': True,
            'outputs': {name: sha(N / name) for name in outputs},
-           'integration': 'Wait for all18 frozen90ab capture groups and personal review before changing the isolated preview. Regenerate through heavy.sh with these separate inputs; keep old diagnostics and proofs. This933-card expectation intentionally retains the historical144-card deferred proof because the isolated preview has no deferred release. The later real release must preserve the approved143-card deferred candidate on its current reader, using narrow patches rather than copying this trial reader. No release/filing/shared-support gate is waived.'}
+           'integration': 'Wait for all18 frozen90ab capture groups and personal review before changing the isolated preview. Regenerate through heavy.sh with these separate inputs; keep old diagnostics and proofs. This expectation covers only the640live cards. The earlier933-card canonical trial separately preserved149cards from2013HL and the historical144-card deferred proof; no deferred candidate is imported here. The real later release must preserve the approved143-card deferred candidate on its current reader, using narrow patches rather than copying the trial reader. No release/filing/shared-support gate is waived.'}
 write(N / 'composition.json', receipt)
 print(json.dumps({k: receipt[k] for k in ['status', 'handCuts', 'pictureRemovals', 'newCanonicalCardDeltas', 'preservedCanonicalCards']}))

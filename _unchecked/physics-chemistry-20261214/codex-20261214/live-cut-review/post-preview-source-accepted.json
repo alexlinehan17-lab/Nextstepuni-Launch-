@@ -54,5 +54,40 @@
     "receipt": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-boyle-ohm-review/receipt.json",
     "receiptSha256": "2ce488b1630296cd6a5b1fabcdefe70ba4b20cb1650127972ff2f3f7d84d8942",
     "status": "Source personally accepted; apply only after frozen90ab capture finishes, then actual app review"
+  },
+  "pc-2025-hl-q6-b-i": {
+    "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-spectrum-photons-coils-proposed.json",
+    "proposalSha256": "27bc578385807d37df982473b582ae848742d0a0b092baf54f59cad1bcaf3246",
+    "receipt": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-spectrum-photons-coils-review/receipt.json",
+    "receiptSha256": "549ae1d87e897c04b2f1eaf0a47fcee888f45fcd454bb6052f6500bbe2429a63",
+    "status": "Source personally accepted; apply only after frozen90ab capture finishes, then actual app review"
+  },
+  "pc-2025-hl-q6-b-iv": {
+    "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-spectrum-photons-coils-proposed.json",
+    "proposalSha256": "27bc578385807d37df982473b582ae848742d0a0b092baf54f59cad1bcaf3246",
+    "receipt": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-spectrum-photons-coils-review/receipt.json",
+    "receiptSha256": "549ae1d87e897c04b2f1eaf0a47fcee888f45fcd454bb6052f6500bbe2429a63",
+    "status": "Source personally accepted; apply only after frozen90ab capture finishes, then actual app review"
+  },
+  "pc-2025-hl-q6-b-v": {
+    "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-spectrum-photons-coils-proposed.json",
+    "proposalSha256": "27bc578385807d37df982473b582ae848742d0a0b092baf54f59cad1bcaf3246",
+    "receipt": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-spectrum-photons-coils-review/receipt.json",
+    "receiptSha256": "549ae1d87e897c04b2f1eaf0a47fcee888f45fcd454bb6052f6500bbe2429a63",
+    "status": "Source personally accepted; apply only after frozen90ab capture finishes, then actual app review"
+  },
+  "pc-2025-hl-q6-c-v": {
+    "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-spectrum-photons-coils-proposed.json",
+    "proposalSha256": "27bc578385807d37df982473b582ae848742d0a0b092baf54f59cad1bcaf3246",
+    "receipt": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-spectrum-photons-coils-review/receipt.json",
+    "receiptSha256": "549ae1d87e897c04b2f1eaf0a47fcee888f45fcd454bb6052f6500bbe2429a63",
+    "status": "Source personally accepted; apply only after frozen90ab capture finishes, then actual app review"
+  },
+  "pc-2025-ol-q1-h": {
+    "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-lens-proposed.json",
+    "proposalSha256": "1a34274b35a2c43d160c8c18aecdf14d69a38ed92941fa41182413e504ad70a7",
+    "receipt": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-lens-review/receipt.json",
+    "receiptSha256": "4586771ae0a26466697ceef13b50ece11795cbfeaa2e166a16ba5d4c5af0bf9b",
+    "status": "Source personally accepted; apply only after frozen90ab capture finishes, then actual app review"
   }
 }

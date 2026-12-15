@@ -1,5 +1,5 @@
 {
-  "status": "Ink-boundary checks passed; personal source-render inspection owed",
+  "status": "Accepted original-source refinement after personal inspection; actual app views owed",
   "proposalSha256": "27bc578385807d37df982473b582ae848742d0a0b092baf54f59cad1bcaf3246",
   "cards": [
     "pc-2025-hl-q6-b-i",
@@ -10,5 +10,7 @@
   "imageSha256": {
     "sheet-01.png": "182331673ad75c769c7391c5e745c35eae6cb139f738a1fb8174832f9db932c0",
     "sheet-02.png": "d90cc3d6dc3091e99996d77aa0daadebb5d915d9e98d0a9c5ea1e23f6f2eda30"
-  }
+  },
+  "finding": "Personally inspected both sheets. Full spectrum includingGamma/Xrays/Ultraviolet/A/Infrared/B/RadioandRadar/TV/FM/AMlabels and borders preserved; exact setup and ownasks complete. Photon sentence retains underlinedphotons and exactowntermask. Bothcoils/battery/galvanometer/motionarrow/A/Blabels are complete after right-edge expansion, with exact stationary-coilsask. Actual app-size acceptance still owed.",
+  "reviewedAt": "2026-12-15T08:23:50.005619+00:00"
 }

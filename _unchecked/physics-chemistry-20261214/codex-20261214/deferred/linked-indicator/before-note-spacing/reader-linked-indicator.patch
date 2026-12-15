@@ -1,0 +1,56 @@
+--- a/scripts/markbank/authoring/pc_all.py
++++ b/scripts/markbank/authoring/pc_all.py
+@@ -398,6 +398,53 @@
+         self._merge_inline_romans()
+         self._merge_answered_last()
+         self._cards()
++        self._link_deferred_indicator_pair()
++
++    def _link_deferred_indicator_pair(self):
++        """Alex approved this one linked6-mark indicator card on15December2026.
++
++        Preserve both source-read answers and the printed reversed-pair exception.
++        This is deliberately limited to the unreleased2022Higher deferred pair.
++        """
++        approved = getattr(self.mod, 'LINKED_INDICATOR_PAIR', None)
++        if approved is None:
++            return
++        if not (self.year == 2022 and self.level == 'hl' and self.deferred
++                and approved == 'Q10(b)(i)–(ii)'):
++            raise ValueError('Linked indicator exception is limited to the approved2022deferred pair')
++        first_id = 'pc-2022-hl-deferred-q10-b-i'
++        second_id = 'pc-2022-hl-deferred-q10-b-ii'
++        first = next(c for c in self.cards if c['id'] == first_id)
++        second = next(c for c in self.cards if c['id'] == second_id)
++        opening = 'Name a suitable indicator for the titration of '
++        suffixes = ['a strong acid and a weak base', 'a weak acid and a strong base.']
++        answers = ['methyl orange', 'phenolphthalein']
++        for card, suffix, answer in zip([first, second], suffixes, answers):
++            assert card['questionText'] == opening + suffix
++            assert card['totalMarks'] == 3 and len(card['rows']) == 1
++            row = card['rows'][0]
++            assert row['kind'] == 'point' and row['marks'] == 3 and row['verbatim'] == answer
++            assert not card.get('stem') and not card.get('questionFigure') and not card.get('sourceMaterial')
++        assert first['topicId'] == second['topicId']
++        reverse_note = second['rows'][0]['contextNote']
++        assert reverse_note == '[reversed….3]'
++        card = dict(first)
++        card['id'] = first_id + '-ii'
++        card['conceptId'] = card['id'][len('pc-'):]
++        card['questionRef'] = '2022 HL Q10(b)(i)–(ii) — Deferred sitting'
++        card['questionText'] = opening.rstrip() + '\n(i) ' + suffixes[0] + '\n(ii) ' + suffixes[1]
++        card['totalMarks'] = 6
++        card['rows'] = [dict(first['rows'][0], id='r1', route='Correct indicators', contextNote='(i) ' + suffixes[0]),
++                        dict(second['rows'][0], id='r2', route='Correct indicators', contextNote='(ii) ' + suffixes[1]),
++                        {'id': 'r3', 'kind': 'point', 'verbatim': answers[1] + ' / ' + answers[0],
++                         'marks': 3, 'route': 'Reversed pair', 'alone': True,
++                         'contextNote': reverse_note + ' The pair earns3marks in all when the two indicators are reversed; this is not added to the correct-indicator route.'}]
++        # The answer words are source-read above; the joined reversed order is
++        # included in generated scheme provenance for the compiled-deck gate.
++        self.md_extra.append(card['rows'][2]['verbatim'])
++        at = self.cards.index(first)
++        self.cards = [c for c in self.cards if c['id'] not in {first_id, second_id}]
++        self.cards.insert(at, card)
+ 
+     def _merge_inline_romans(self):
+         """Parts asked INSIDE their letter's sentence ("Write the chemical formulae for: (i) copper(I) oxide

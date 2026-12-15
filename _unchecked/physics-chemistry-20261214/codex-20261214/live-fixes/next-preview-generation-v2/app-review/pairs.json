@@ -2698,5 +2698,1541 @@
     "status": "Accepted on actual preview: question/control presentation",
     "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance.",
     "finding": "Total-internal-reflection application ask and fibre-optics/mirage answer readable and complete on laptop/phone. Published partial3note, unselected0/3/6controls and unset guidance visible."
+  },
+  "pc-2025-ol-q1-j-light-award-3": {
+    "card": "pc-2025-ol-q1-j",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-j-light-laptop-award-3.png",
+        "sha256": "7f9fbcd285ecf89e7f364cbfef4e645bb768e650de5187f94fafacad7979bea8",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-j-light-phone-award-3.png",
+        "sha256": "b782af241127dd67c8cbd0d4b8a72921c7fc4898d577abf923dc6aa0f050539a",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-j-light-award-3.jpg",
+    "pairSha256": "7d39aab28ee1b7c0a03873d2ad16b4d22a4c569c75de6c7f9de6377f00eff8da",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-j-light-award-6": {
+    "card": "pc-2025-ol-q1-j",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-j-light-laptop-award-6.png",
+        "sha256": "b9b178190a2489439490833b551170cbb177c5495083ebabbf4c769128d21702",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-j-light-phone-award-6.png",
+        "sha256": "46d8e48f94a979b5e91f28aa0d93cb1516a7eb6cc08ccb82d8c4e3a7fb5d6b37",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-j-light-award-6.jpg",
+    "pairSha256": "be9508eb2a10a930c510656d23c01dd3473428900e96474f88146413a9c5940c",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-j-light-revealed": {
+    "card": "pc-2025-ol-q1-j",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-j-light-laptop-revealed.png",
+        "sha256": "8cd2af3a99e70ff93ed7855ddbaa21acc8e21a92bfa3b1b848fde2cb83e774d8",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-j-light-phone-revealed.png",
+        "sha256": "2e839cb2e5a344d757113c44d788a14c2ba1f4c2fb22ce10bc126175845a535f",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-j-light-revealed.jpg",
+    "pairSha256": "19db388435ee6b12637aed994d7beed5db48cced89a363f785550baa4e6f0b20",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-j-dark-award-3": {
+    "card": "pc-2025-ol-q1-j",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-j-dark-laptop-award-3.png",
+        "sha256": "ca32086db09fb8a73a189e400c3c9fdc544a50d8baefd3361cf6fc33ba194ff1",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-j-dark-phone-award-3.png",
+        "sha256": "3d9789dedb36e3fc635a8e52fd79680ef13bc423fae8bb3340a04c875bea403b",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-j-dark-award-3.jpg",
+    "pairSha256": "79314458460df9618e0aa2e9c70570f2ea5816e514a2efcc26e18871ea1ac083",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-j-dark-award-6": {
+    "card": "pc-2025-ol-q1-j",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-j-dark-laptop-award-6.png",
+        "sha256": "3d851bd17da1158a8d5ba589c2afb9ae38f60b2f98bd41918f75ea5bb2a84785",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-j-dark-phone-award-6.png",
+        "sha256": "a80765a28fe94c58a475c1a0416e724bb19af401a449cd321afe0d5a93c8d224",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-j-dark-award-6.jpg",
+    "pairSha256": "08ae9b93028c018813eb4d07fac2ab6baec514af211e401e01d9cef3dee60b33",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-j-dark-revealed": {
+    "card": "pc-2025-ol-q1-j",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-j-dark-laptop-revealed.png",
+        "sha256": "a6807fa399dcef83753ba2ec544420445dad94262820c7190778d2c7cd290153",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-j-dark-phone-revealed.png",
+        "sha256": "6a5a0610dd5b6eb2d5dd065b2a9b6246b61711297458baf2a0c050643fc045f9",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-j-dark-revealed.jpg",
+    "pairSha256": "11baaa1150b9406c15c6eccd031467714c9b6a79dbf50b40a149671637d1b44e",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-k-light-award-3": {
+    "card": "pc-2025-ol-q1-k",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-light-laptop-award-3.png",
+        "sha256": "7439b3af4829517172406f9076c9030c4b7abfceed337b227b822e46089430fe",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-light-phone-award-3.png",
+        "sha256": "bc399ddbb10502b0c3d848c3dbbc49323246eae123f028f0236fb128a70af99e",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-k-light-award-3.jpg",
+    "pairSha256": "c54b364b0c9ff8d252535685ba65e505de79e6c388b204a37ab2c7cec1bbce8b",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-k-light-award-6": {
+    "card": "pc-2025-ol-q1-k",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-light-laptop-award-6.png",
+        "sha256": "889ec4adf619c445f745b168780bf35ce802a71ae6c19400a0d78d06d9bc2999",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-light-phone-award-6.png",
+        "sha256": "1871ae894e6cf0cab8654afc63dda4d2233a30062fd8fa80473d597d99e777c0",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-k-light-award-6.jpg",
+    "pairSha256": "e9d7ad96ed55dc08de6025d729ff426029db5b8ceec2cab777db7f0922bad063",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-k-light-question": {
+    "card": "pc-2025-ol-q1-k",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-light-laptop-question.png",
+        "sha256": "d03ac3ce243fc1e4313b09692632c02605599739fe51979c74cd4c5eca2509b1",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-light-phone-question.png",
+        "sha256": "daf07963ca71d54bc97c277d104b155be7401804ca233fd26a80394574dfcca1",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-k-light-question.jpg",
+    "pairSha256": "116c660530259f2ec50eade30015dcf9b0104acb2fa6904ec90df6996ad3cbf8",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-k-light-revealed": {
+    "card": "pc-2025-ol-q1-k",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-light-laptop-revealed.png",
+        "sha256": "e68adbe7f9b98e64e40371ca2239397c6d99c56c321820e2cb5973ea6ee27d97",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-light-phone-revealed.png",
+        "sha256": "ffa6b4e98f258366bc0c8da13e33217b1473cab818584f406bc1aae8530d9a14",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-k-light-revealed.jpg",
+    "pairSha256": "b4c3f449579875add77f55093acf037761e31299c1a62687c1afd62d07cf691c",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-k-dark-award-3": {
+    "card": "pc-2025-ol-q1-k",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-dark-laptop-award-3.png",
+        "sha256": "6801126415f90de6c6427be6300627528455448469e22ae4977f7608fe7f12d5",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-dark-phone-award-3.png",
+        "sha256": "c06aa4862e587d01cce1b8f9bc44ed2f492d439ed610916870a494bf82d496d1",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-k-dark-award-3.jpg",
+    "pairSha256": "6fa3f2989f2c7c57e1426b0cd8fd648f51062e6dfa10ee913555cf97f038e243",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-k-dark-award-6": {
+    "card": "pc-2025-ol-q1-k",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-dark-laptop-award-6.png",
+        "sha256": "0d1d3a5bc71a96e15b1274c88d8ae02de392aac6b60f1d5a8eb988820d203688",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-dark-phone-award-6.png",
+        "sha256": "394ff886da9effbac3082dc64cd932db58d907b4410ac105e45eb0d249ffa7f5",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-k-dark-award-6.jpg",
+    "pairSha256": "78b662eb62cae1ad3fdae91e110f5dcc93a668aafbfa71c9911bb4bb41607cf3",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-k-dark-question": {
+    "card": "pc-2025-ol-q1-k",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-dark-laptop-question.png",
+        "sha256": "6293a1a0d0ce9e4f43193bf5b2c3425a36096f090dc9768e53b994a4d936290e",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-dark-phone-question.png",
+        "sha256": "dc82e2ab3c768fcd114c5c0f0e8483dbb86eaf7c14eb276b0c1332aec1f8575c",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-k-dark-question.jpg",
+    "pairSha256": "75163e084e4bd3c61855b31523670b00e95a858d62e9bebc87d11b425acd66d3",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-k-dark-revealed": {
+    "card": "pc-2025-ol-q1-k",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-dark-laptop-revealed.png",
+        "sha256": "e3675c417d4042d0ff55e203d72d5adeaa865c00b9eb4e7412312b3e6c59ee0b",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-k-dark-phone-revealed.png",
+        "sha256": "da71a882f43ac79622367dc57825f96f43642c0cc94b844ea1d1b487aec85ba1",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-k-dark-revealed.jpg",
+    "pairSha256": "9fc8e2a1eeb12dc1f1ea6efb8f4ac97dd86975b98d7994dc892c3915560bf129",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-l-light-award-3": {
+    "card": "pc-2025-ol-q1-l",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-l-light-laptop-award-3.png",
+        "sha256": "c77e06b5aad881e11f4a98d3fa9d6de4e4ba29c2de7d2859f7d75d3998f9c591",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-l-light-phone-award-3.png",
+        "sha256": "e7f44e697668629abec0ed1cf25306f67d256291b23b273318d40481f336fac2",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-l-light-award-3.jpg",
+    "pairSha256": "9bd3f8704fb0f3303b7870468b5147c580f758a574c914b99c06b89df5b53d8e",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-l-light-award-6": {
+    "card": "pc-2025-ol-q1-l",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-l-light-laptop-award-6.png",
+        "sha256": "ee3a217c607a719b2a4c5e6fce9225b8829786b155ece5aca21eda224b6d9a12",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-l-light-phone-award-6.png",
+        "sha256": "c6fa6551ad2524760fa1df3ce1c8631018ab7894bfbd8a4435810b3f272dbfcc",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-l-light-award-6.jpg",
+    "pairSha256": "7675dc737e0c603d0ceccaf814297b502e940711f1fc3d07ee2dca77f87169e0",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-l-light-revealed": {
+    "card": "pc-2025-ol-q1-l",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-l-light-laptop-revealed.png",
+        "sha256": "f035c95703353faef1699a88c6b68f5315925f73f39abb059952507f993849e2",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-l-light-phone-revealed.png",
+        "sha256": "7acdd1e2eaef9e6b88773e334f0544327e77e9516f44bc09c13e98b96c336c86",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-l-light-revealed.jpg",
+    "pairSha256": "cfa529b909cf25a6fbe1252b49a1bc23c35ed2c61802d137356959c308d38fab",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-l-dark-award-3": {
+    "card": "pc-2025-ol-q1-l",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-l-dark-laptop-award-3.png",
+        "sha256": "a559d7bdd63b9357a237e5705b43a42a7b34a5b89a97103b70cd5639a5a6bd88",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-l-dark-phone-award-3.png",
+        "sha256": "555cf4c3782fe0f10ed9ea2a1a76b8b73ef682c21954e1ac71a0493f0f29af1b",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-l-dark-award-3.jpg",
+    "pairSha256": "4b1b04b1a87101dd14c3dfe4e07889e936b3e953fc5279d4d77692a637b93d15",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-l-dark-award-6": {
+    "card": "pc-2025-ol-q1-l",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-l-dark-laptop-award-6.png",
+        "sha256": "855eb248fec30eafe65ec8023b62c619ddfa6c9f0cc630bbd4b380e1518d8820",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-l-dark-phone-award-6.png",
+        "sha256": "07b73ddde22519a6274f084de9bf2eac1cddebb7490e507dad50ac60c0e7c34d",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-l-dark-award-6.jpg",
+    "pairSha256": "12d979c3158dc20fbf7aa75bdf5387697320edd30cea104854042ec6fbcf9c0c",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-l-dark-revealed": {
+    "card": "pc-2025-ol-q1-l",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-l-dark-laptop-revealed.png",
+        "sha256": "3f2ebb9001151b1173b8202869bfe53df872dba64b292fdc46aa43745ccdaa87",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-l-dark-phone-revealed.png",
+        "sha256": "50eb33394e111b4336b44e468fc833024729be45bbedc69e5a867fe216fd668d",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-l-dark-revealed.jpg",
+    "pairSha256": "eb76dd6e6e9ddd170c714b2e9ed8ee8f5b938952c2e0711aaa4e0b8dc1e8a110",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-n-light-award-3": {
+    "card": "pc-2025-ol-q1-n",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-light-laptop-award-3.png",
+        "sha256": "d6eee26a0547ae5ed3714d70ed40aefaebeb32f97233564d3a48401916725cac",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-light-phone-award-3.png",
+        "sha256": "851afbf991fc632603a152e8ff95a6d79217eb351bb7476b4d153bcdf168f36e",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-n-light-award-3.jpg",
+    "pairSha256": "6adc8f8e209784d6cf654e3806c7fad3069f19b4635cf580403d6f04a3f7c727",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-n-light-award-6": {
+    "card": "pc-2025-ol-q1-n",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-light-laptop-award-6.png",
+        "sha256": "acf617ed1e1356bd1fadd296b201ba44a3ae28995bd530f215a0bf7378f2fa2b",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-light-phone-award-6.png",
+        "sha256": "8906498bea217222fddef3d7a5e6a9de1a685c66953934dfc544c4d7cc10102c",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-n-light-award-6.jpg",
+    "pairSha256": "e40cf993bd2e4098dd39a78beb803eeb23c7cb7838cd6672a53f4ffa6be08f4c",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-n-light-question": {
+    "card": "pc-2025-ol-q1-n",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-light-laptop-question.png",
+        "sha256": "c5d6f1c4583c0a7b958210cd789ce8a1636e6626f135e81e3a963caac9b025a6",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-light-phone-question.png",
+        "sha256": "a4770dabcdf96f4c63d39d1e1b0d228213c4f6e2e484182795a37ba4759a1fe1",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-n-light-question.jpg",
+    "pairSha256": "e13a4470d876cc84ab9b4ad7c909c8f29fe6a10e6b720cbe41cebb469c029481",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-n-light-revealed": {
+    "card": "pc-2025-ol-q1-n",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-light-laptop-revealed.png",
+        "sha256": "3dcbd8bb8e2a859e27c9378dd2d8d8b95f9b99ddd00c3a4c94885cf88e5e3915",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-light-phone-revealed.png",
+        "sha256": "1678c70b2654c44039d7f9b539d4e3957e1d6a0550d8cf41f9762bc7e56aee76",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-n-light-revealed.jpg",
+    "pairSha256": "7f4f2b1e6634861f4fc994a8defd9fd1cced627217c814f5a6810c4ee2891815",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-n-dark-award-3": {
+    "card": "pc-2025-ol-q1-n",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-dark-laptop-award-3.png",
+        "sha256": "3dc480c8eb2ef24f17aaa8c3ffa15e9ee6cc141406b596c00e44592d303b28dc",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-dark-phone-award-3.png",
+        "sha256": "7571b16eee8de3ab5c2584b62011cf9825917061a4b85b1438e06a6652874ec3",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-n-dark-award-3.jpg",
+    "pairSha256": "2f58d29f7ab171e1392f6963d8da45888f3d315bae62131cd1f5987f86a759ad",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-n-dark-award-6": {
+    "card": "pc-2025-ol-q1-n",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-dark-laptop-award-6.png",
+        "sha256": "a2086f66beae3b08456d6082ed17d539db18900d3bb4e3fbbf414e95e751a44b",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-dark-phone-award-6.png",
+        "sha256": "b3f6d8f9edd640d4041665e75548db2861d4c342d6b4764fb5365c1300848564",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-n-dark-award-6.jpg",
+    "pairSha256": "d02a1b573356a96774014b6b4b55d7cd504825caaeac96a736045ed9e8b0d810",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-n-dark-question": {
+    "card": "pc-2025-ol-q1-n",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-dark-laptop-question.png",
+        "sha256": "867fb563a933b6e34f11c66759cf335391ed0ff83c2f06eb8911897de4be2bad",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-dark-phone-question.png",
+        "sha256": "46fd13fdf8ef8b3d3f3b6e0b1db0794a9f83c8924ce6f2042cf99025880a501b",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-n-dark-question.jpg",
+    "pairSha256": "9b5bbd95d2094c396ed00e0485903f750ec29e18ce251960a0ad3e43085ae296",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-n-dark-revealed": {
+    "card": "pc-2025-ol-q1-n",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-dark-laptop-revealed.png",
+        "sha256": "11a8b7a25d85490392b239fbf070e6a49cdcd83d1b2a9882892ca47194ca2240",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-n-dark-phone-revealed.png",
+        "sha256": "b19be024dd23df7ecfb4a6212f76600f568e4aaa50aa1af6a90f1c19c711b72e",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-n-dark-revealed.jpg",
+    "pairSha256": "5dbe6671dfcd3e286f08c2e425222eb0cbe87acc4ed102c93f2ddfc1eaa51d1f",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-p-light-award-3": {
+    "card": "pc-2025-ol-q1-p",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-light-laptop-award-3.png",
+        "sha256": "9a3ef2c98795b905dbaac240286ea84908c4e4c2ddf65c21960ca95f73be6e3d",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-light-phone-award-3.png",
+        "sha256": "a160c764fd998820e087346f9289aeb197743060ed982cdf5ae5ceeececb2b30",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-p-light-award-3.jpg",
+    "pairSha256": "6c13c860b4f01499cc43cb5be67237d4bdf475b72d4a606a0fd3ed56888b3613",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-p-light-award-6": {
+    "card": "pc-2025-ol-q1-p",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-light-laptop-award-6.png",
+        "sha256": "579b7531a47e02797cc475fe1dd242c3d5e55634b3f4b6c48400f07b85dd2540",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-light-phone-award-6.png",
+        "sha256": "9849651431fa1a40cf0c20c82d057985b4a2c53d3c5fdc032496966853667ce5",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-p-light-award-6.jpg",
+    "pairSha256": "fa2025fe4cf14a7a97de8e4e226b2b25aa8b0b0412f558fcead4ca369abd7e41",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-p-light-page": {
+    "card": "pc-2025-ol-q1-p",
+    "theme": "light",
+    "variant": "page",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-light-laptop-page.png",
+        "sha256": "fcd8cdd077484dd039fbc57fef7aa3f9b4c929809d8c0be64923138e4a9c73e5",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-light-phone-page.png",
+        "sha256": "ea35ca1cba974feedf36168fbde65397aa42dfd9baa56d003541d88eb5267534",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-p-light-page.jpg",
+    "pairSha256": "02d53e0b8b43382605aa4f9d498247ad56440473ee1de6b0895577fb86497303",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-p-light-question": {
+    "card": "pc-2025-ol-q1-p",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-light-laptop-question.png",
+        "sha256": "11e718af1ceb740f33f2fae30437b05b02b590fae1649bcef89b1e55276b487a",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-light-phone-question.png",
+        "sha256": "599e34e07b5fee7d79aef9dba267c9c31de75f065257e2accf47e1d650c90f9f",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-p-light-question.jpg",
+    "pairSha256": "edb1f5296fe57e2be27a5e43a7ce8ebaf64461362fd38d226640f55949122095",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-p-light-revealed": {
+    "card": "pc-2025-ol-q1-p",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-light-laptop-revealed.png",
+        "sha256": "343a7304a45a32b5b39d4bbda64e2017f2c169c6cd81058c2e5bea4823fe8624",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-light-phone-revealed.png",
+        "sha256": "431b5aae22ff940b949de41a41672eb5426c55be2ded561e5b8b1da78a227e92",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-p-light-revealed.jpg",
+    "pairSha256": "c0d2a1006543558e1b4100db574ae88060faaf779772102a6643c4c919dd53c2",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-p-dark-award-3": {
+    "card": "pc-2025-ol-q1-p",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-dark-laptop-award-3.png",
+        "sha256": "b85174e40992c8f504ce7831eac31a6a787a153ed7e98730f388ab363cffb14f",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-dark-phone-award-3.png",
+        "sha256": "fcc61b46df3c6862b32bb6822c7d8b0c1bbc7d08f5b4bdd39ce1a541b0c8bac9",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-p-dark-award-3.jpg",
+    "pairSha256": "f04c4daca05f1c52460f84e5059e1c2cb70e63390fe1ce90a973db74d35e3e82",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-p-dark-award-6": {
+    "card": "pc-2025-ol-q1-p",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-dark-laptop-award-6.png",
+        "sha256": "ecaba857aa072bb295b388a9f38c8b9b7457878bcfdbf57e0855d0294c9791ed",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-dark-phone-award-6.png",
+        "sha256": "b25a57f196260e83e2bd40afafe65460ba4030194b77a7318ff74b1f7c334b35",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-p-dark-award-6.jpg",
+    "pairSha256": "2a577933c2ae0093ea9ef25da8a8a31cc6e78d1d7ea18a225625d32395628300",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-p-dark-page": {
+    "card": "pc-2025-ol-q1-p",
+    "theme": "dark",
+    "variant": "page",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-dark-laptop-page.png",
+        "sha256": "dedcab00571ddf1cf2815f663cb936526c688a1754411f78c3e9ed56147c1af6",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-dark-phone-page.png",
+        "sha256": "3ff9a542cf1c0687609a6e9437ba074093f548bdc7a9224b7e1bcd7d08158258",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-p-dark-page.jpg",
+    "pairSha256": "aa69de39f6ad78ba7c762fa4ae5705f5bb9ee3e63507c0f79a61ab987d94cabc",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-p-dark-question": {
+    "card": "pc-2025-ol-q1-p",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-dark-laptop-question.png",
+        "sha256": "c7cead4779f5a56a752d9ee7036db6f6cdb84f14bc487ee5d8e30f240b2aa9d9",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-dark-phone-question.png",
+        "sha256": "baf6dab6dccf8dd5ecaf8e7fa3f6df000559587402a2f5152f3067e491b7a856",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-p-dark-question.jpg",
+    "pairSha256": "797cf9f885e2bd626064ebe0c899544db2848fa3af31295d3ad4b55bed40c7b9",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-p-dark-revealed": {
+    "card": "pc-2025-ol-q1-p",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-dark-laptop-revealed.png",
+        "sha256": "673b4a47b0db7e3cb107635a01b53cd79ddf4dcd7b6ece3c3cb0aa3da894c872",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-p-dark-phone-revealed.png",
+        "sha256": "ac1f570c24faa9289fa84a570b007d1a5276261d4a79ae584a58762d44044cab",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-p-dark-revealed.jpg",
+    "pairSha256": "e97e532ca340d0e6c3e6631349b39974f95e994f0e6b030271266c131e94f0c6",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-r-light-award-3": {
+    "card": "pc-2025-ol-q1-r",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-light-laptop-award-3.png",
+        "sha256": "a22c698a8facc8ad21a7798f8b267d1fcfee205bf7fb684794eb073b8fc4d3a8",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-light-phone-award-3.png",
+        "sha256": "e01fc7f1d5b0552d5cd34d454a6f71fee3b4d96736247c4dbcae29b77939f813",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-r-light-award-3.jpg",
+    "pairSha256": "4ffd4947f5736c7d1277b45513efa5ff16ddacf02ff01269f90cc388e3bf90dd",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-r-light-award-6": {
+    "card": "pc-2025-ol-q1-r",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-light-laptop-award-6.png",
+        "sha256": "02713f1f811793076e9f5c9524404ba7d743034fe2c223cabf70c8fcd7d11c01",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-light-phone-award-6.png",
+        "sha256": "ab9313ea9435ead2f257502166c1a9b39939c4982b60dc2fd93d04a94c16ff18",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-r-light-award-6.jpg",
+    "pairSha256": "0c8cedc7d68e429ef60fb55d52ffdcb75c907665f0679f0efe145163cbf422ff",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-r-light-question": {
+    "card": "pc-2025-ol-q1-r",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-light-laptop-question.png",
+        "sha256": "3bd6d22d0fffcf24d83d9cc729ae715d5086021ff4da3cbe27f4c7edd153de27",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-light-phone-question.png",
+        "sha256": "35754a4701eff466715bb623fb49938fe85cf0fca83c83b8c40e873cec696a8e",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-r-light-question.jpg",
+    "pairSha256": "eaf0bfb14f8013228ebc4c309d8d002d087d34886db0d469b68b7d2050a36210",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-r-light-revealed": {
+    "card": "pc-2025-ol-q1-r",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-light-laptop-revealed.png",
+        "sha256": "0f83a3bf7788acf9b29859a71cabe0932efc3399e106b1340ba629a6b616377f",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-light-phone-revealed.png",
+        "sha256": "3d7c437cd5615387230a137ee0bce1f388aa4e7ecd26542e62e9de3e155ce98f",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-r-light-revealed.jpg",
+    "pairSha256": "4258ac0c10cd18c6115fc18ba7e05ff24092ac9969244f2da307bae75fd5d900",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-r-dark-award-3": {
+    "card": "pc-2025-ol-q1-r",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-dark-laptop-award-3.png",
+        "sha256": "64c86324fbf671a23ae5be3a718fec5197cbd15d98726d9506ddbded6749506f",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-dark-phone-award-3.png",
+        "sha256": "ae09ac00ae566b003660e7051de63c5ca1b6954f2cd8fddda8273a00150ced27",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-r-dark-award-3.jpg",
+    "pairSha256": "614bda379da12df71c31a0e16d03278174fe406d4134b5210d3bef3bc287ca70",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-r-dark-award-6": {
+    "card": "pc-2025-ol-q1-r",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-dark-laptop-award-6.png",
+        "sha256": "58e4e2955fd489812fcfce9609e93cdc8313f6057a687e1b1b9cae9bddc1a7d1",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-dark-phone-award-6.png",
+        "sha256": "20c5ad2861f4d16db432bf2d2ee0377471c3630504cf97103d4d75512b751fb3",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-r-dark-award-6.jpg",
+    "pairSha256": "5e4a7c78c124d647717456fa09914f305a1ddd741745f4002af0af0eeadc0e71",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-r-dark-question": {
+    "card": "pc-2025-ol-q1-r",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-dark-laptop-question.png",
+        "sha256": "5670ffa0ce501d73380ca3cd7f1992b096e320ae74b8d15cdb77307ccda8751c",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-dark-phone-question.png",
+        "sha256": "2c0e230ba730a3bcd7d5dbf385761bceb6aa36226651d21e75c46f7116f880b1",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-r-dark-question.jpg",
+    "pairSha256": "682841100255f71f3d771e693c1396b79d638d4762822d6019665893ce637b2d",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q1-r-dark-revealed": {
+    "card": "pc-2025-ol-q1-r",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-dark-laptop-revealed.png",
+        "sha256": "11e1c7e11412826a524c86f793989be520edf4bf1cb66de593d709fe1c4dadda",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q1-r-dark-phone-revealed.png",
+        "sha256": "8cc413e5cd356ea79311f300a3e1e41e589629859d3f45bc87e1202d10338b99",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q1-r-dark-revealed.jpg",
+    "pairSha256": "505677dc4b6082e04024dcfde0a1cccca092ef03d9a308b0e44b62eebf3e1fb6",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iii-light-alternative-4": {
+    "card": "pc-2025-ol-q10-c-iii",
+    "theme": "light",
+    "variant": "alternative-4",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-light-laptop-alternative-4.png",
+        "sha256": "7452acfaad483fd0f1ec4f10be0cf237872379d876c05b9783ffaf10998bfb02",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-light-phone-alternative-4.png",
+        "sha256": "e78d41ac2b68ffcd1d46359ec2d4b62e354a8f5449034c9d0a6bda86d80864d5",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iii-light-alternative-4.jpg",
+    "pairSha256": "27082827657aabada4a032b5a11dfd593fecd3b838d4c206a0932daecd7ec819",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iii-light-alternative-after-full": {
+    "card": "pc-2025-ol-q10-c-iii",
+    "theme": "light",
+    "variant": "alternative-after-full",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-light-laptop-alternative-after-full.png",
+        "sha256": "7452acfaad483fd0f1ec4f10be0cf237872379d876c05b9783ffaf10998bfb02",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-light-phone-alternative-after-full.png",
+        "sha256": "e78d41ac2b68ffcd1d46359ec2d4b62e354a8f5449034c9d0a6bda86d80864d5",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iii-light-alternative-after-full.jpg",
+    "pairSha256": "ccdbfb4fe28de1473858daa747c24ab5bc04cc49e1c06bed7a96133a50f8b8cb",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iii-light-full-route-1": {
+    "card": "pc-2025-ol-q10-c-iii",
+    "theme": "light",
+    "variant": "full-route-1",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-light-laptop-full-route-1.png",
+        "sha256": "1bf7aa49d2e4b75109f7e1da526b8973ff4032fd50adcf7938f91ec56d33e91a",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-light-phone-full-route-1.png",
+        "sha256": "e5b61a1d12d56a792409f190f45da80c8b9b27673b7730a55afed72fff9ccafa",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iii-light-full-route-1.jpg",
+    "pairSha256": "96f87d23d7d71b156aa4cd1d94d2cdc554e44dd4a95d719c699d94496a36be5b",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iii-light-question": {
+    "card": "pc-2025-ol-q10-c-iii",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-light-laptop-question.png",
+        "sha256": "2ec1062cbbdfdecc5786e63e0bde21ad318d6c038b218ad73a065846c4a0d5cd",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-light-phone-question.png",
+        "sha256": "ea23ae86aae6b1e49b70ea834b7512bd8f6e1af5fc667814cba2eabd417985c0",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iii-light-question.jpg",
+    "pairSha256": "381bb97408824f24cb1f99975eca4bf7c1a6809f0035bcbb3573c200ff02ac67",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iii-light-revealed": {
+    "card": "pc-2025-ol-q10-c-iii",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-light-laptop-revealed.png",
+        "sha256": "702ace0d9710579012b1d3da88b04d85b8581833f4e462fb3d0a34cb7cf48cee",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-light-phone-revealed.png",
+        "sha256": "73cc7ec8de6e9e708535fbdedb93ae1bc11df3915879df27e8355c1ea6739bcf",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iii-light-revealed.jpg",
+    "pairSha256": "6e2ba00d2e1e227870c4cd82da0f0de0ecf7175be25f20971203c1cab752ba70",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iii-dark-alternative-4": {
+    "card": "pc-2025-ol-q10-c-iii",
+    "theme": "dark",
+    "variant": "alternative-4",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-dark-laptop-alternative-4.png",
+        "sha256": "31397d0802e3029e4bb6c0a6b0e847fb44f50a568089ff1d1db657ebd1d82af3",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-dark-phone-alternative-4.png",
+        "sha256": "ea25b4e96565ba9f0482fafb0b7b32e7bdf96cbafcff401da45823483a9b2c80",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iii-dark-alternative-4.jpg",
+    "pairSha256": "52be07f80e657e1db576e8c086aeb71b0fd1e657aa7607830103c730fb82171a",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iii-dark-alternative-after-full": {
+    "card": "pc-2025-ol-q10-c-iii",
+    "theme": "dark",
+    "variant": "alternative-after-full",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-dark-laptop-alternative-after-full.png",
+        "sha256": "31397d0802e3029e4bb6c0a6b0e847fb44f50a568089ff1d1db657ebd1d82af3",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-dark-phone-alternative-after-full.png",
+        "sha256": "ea25b4e96565ba9f0482fafb0b7b32e7bdf96cbafcff401da45823483a9b2c80",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iii-dark-alternative-after-full.jpg",
+    "pairSha256": "0e63cb5563c51a1ca920c8ab6b7810dc1b73ae92444aa50c44b9a69419d7873d",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iii-dark-full-route-1": {
+    "card": "pc-2025-ol-q10-c-iii",
+    "theme": "dark",
+    "variant": "full-route-1",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-dark-laptop-full-route-1.png",
+        "sha256": "a721c08f4306011a5b7d1c35fd568739d05a3965a74ea4d033cdb999c48cca59",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-dark-phone-full-route-1.png",
+        "sha256": "714c521e370d5b7b7725bf8853b9807b766f9db009e4847b543c7cc1891f8961",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iii-dark-full-route-1.jpg",
+    "pairSha256": "6441ab769c82b0b9a65de01af9e2d981b1efcebbcf100393da64107d025d784b",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iii-dark-question": {
+    "card": "pc-2025-ol-q10-c-iii",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-dark-laptop-question.png",
+        "sha256": "863a6234078daa807f7f0b24c6ff2a15ec93ab4f0543770d93feafd24155e4ef",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-dark-phone-question.png",
+        "sha256": "ee80b02c9f095ed88c54076ef7ac5b2f85ef5c9e22b7fce45a715b45c07b55a7",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iii-dark-question.jpg",
+    "pairSha256": "ccbbb0fd6f34cdd77263559c48a765a9245997b9b3b43ef7f93e04ba08053b83",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iii-dark-revealed": {
+    "card": "pc-2025-ol-q10-c-iii",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-dark-laptop-revealed.png",
+        "sha256": "da078e012a1c5995ae6e8995bb75d4091c9e7ae1c7bffcbe3240a22b57188aaf",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iii-dark-phone-revealed.png",
+        "sha256": "f674bb75e93399446c2793121628cd84278c66c24838f602a781d4faa56b1f55",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iii-dark-revealed.jpg",
+    "pairSha256": "ec331d0728b8e851e4607db119d71a3ea584426f5ac82eb2e6f36915576f70dc",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iv-light-award-3": {
+    "card": "pc-2025-ol-q10-c-iv",
+    "theme": "light",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-light-laptop-award-3.png",
+        "sha256": "b1096427d994466e5fb4a4c3e595f2b5df867c26af7bf30f550aafd5dfb5c666",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-light-phone-award-3.png",
+        "sha256": "e02ed7cccf940a62d77ef5773c0c63b74166adeafe398b315afec21978b09e34",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iv-light-award-3.jpg",
+    "pairSha256": "fabcf9177d1d95eb26c0f15c850737a2e597ea6144951d86b1ceb0655ef7d038",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iv-light-award-6": {
+    "card": "pc-2025-ol-q10-c-iv",
+    "theme": "light",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-light-laptop-award-6.png",
+        "sha256": "16a9a4509e9e3778c83aeb63996d89d603e81870722ba9479f023c6f748e50f5",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-light-phone-award-6.png",
+        "sha256": "ac1e9e66e8f3d9538aa5013b59f711d12d407b61b3d5d26f367eedf1afb79606",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iv-light-award-6.jpg",
+    "pairSha256": "7676cb7bf97956fb2be9896301f3eb4620ac4ee47d9efdfea2a4b50183018760",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iv-light-question": {
+    "card": "pc-2025-ol-q10-c-iv",
+    "theme": "light",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-light-laptop-question.png",
+        "sha256": "b501d1ba86e3b26e796898f6d61510b95b98fbd47503b1433e21a5948d85518b",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-light-phone-question.png",
+        "sha256": "4ba3a094d35e68ef495399ecac86a01e20ba2c7275b82bb52b3e6c6532722e25",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iv-light-question.jpg",
+    "pairSha256": "ef8b9d22d067b7f30580f57d9fb3630c9cc646b935a1d50acf8935b8ef981f74",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iv-light-revealed": {
+    "card": "pc-2025-ol-q10-c-iv",
+    "theme": "light",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-light-laptop-revealed.png",
+        "sha256": "9ff7e4428817fb02de23b453a9ae291c07ebd6963c2d06b8904e289747095136",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-light-phone-revealed.png",
+        "sha256": "be1c6e6507b227aa49f00d43dfd591f531706409c540654394fd0f767162e1de",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iv-light-revealed.jpg",
+    "pairSha256": "411c1f56bf073b26ebf3bb7f033794337dd95e78ab372b07677be5661e10a6cd",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iv-dark-award-3": {
+    "card": "pc-2025-ol-q10-c-iv",
+    "theme": "dark",
+    "variant": "award-3",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-dark-laptop-award-3.png",
+        "sha256": "6e615e4e68202b95302e1e46e7b51ca10f676735653d5fb21400149d5a65de02",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-dark-phone-award-3.png",
+        "sha256": "634351f9eaa3b2e53c567ce7bfd389db1a200b9bcac7f037c5146ef0e4a1bd43",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iv-dark-award-3.jpg",
+    "pairSha256": "b857d1629c7a07dd67de85cd507c1824f33f84227f5b5492223604c6b5017997",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iv-dark-award-6": {
+    "card": "pc-2025-ol-q10-c-iv",
+    "theme": "dark",
+    "variant": "award-6",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-dark-laptop-award-6.png",
+        "sha256": "23adce5b406eeca4a9f6b43a1dfc54f0339772703936d38e31f3c8390920d370",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-dark-phone-award-6.png",
+        "sha256": "373dfabbb2af96e793aa60d2da96e2c5fd42b22355c1c86b51e92b5614e1370c",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iv-dark-award-6.jpg",
+    "pairSha256": "1f8969a3a7c45e7b6057150c945a86d41b5daa531a0111e30fa4fd6b4df7ad00",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iv-dark-question": {
+    "card": "pc-2025-ol-q10-c-iv",
+    "theme": "dark",
+    "variant": "question",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-dark-laptop-question.png",
+        "sha256": "aaaaa9e76cf4ebd9778087631dbb69b5b7ec3d50ada7fd6874c2c21b3d1cde5e",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-dark-phone-question.png",
+        "sha256": "fae8d2fd2178fd1f9a3a1cbc4c3a3e854f40e3c3ecbbda451624e003017fa342",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iv-dark-question.jpg",
+    "pairSha256": "dca5bb1d7edab13b74da6e4d081f6a572e0b9678808552952557863930ae7d50",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
+  },
+  "pc-2025-ol-q10-c-iv-dark-revealed": {
+    "card": "pc-2025-ol-q10-c-iv",
+    "theme": "dark",
+    "variant": "revealed",
+    "previewCommit": "90ab70798de64a201668c7244c4f01b0b77de357",
+    "sources": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-dark-laptop-revealed.png",
+        "sha256": "7b2515b42d6121bee32dc42fea8e9ac394469332c91b0e671f77484d085b1fea",
+        "cssWidth": 1280
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-stable-captures/pc-2025-ol-q10-c-iv-dark-phone-revealed.png",
+        "sha256": "b287967fe385c881091059165c63952547f804f9e1d8e88fa0b14bd33a3a612f",
+        "cssWidth": 390
+      }
+    ],
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-review/pc-2025-ol-q10-c-iv-dark-revealed.jpg",
+    "pairSha256": "048fd2631b617e9dd7e0ad5c6abd399d057a6e6a5168ba7c86a759bad76c788c",
+    "status": "Awaiting personal visual inspection",
+    "scope": "Actual question/source/control presentation. DOM assertions do not grant visual acceptance."
   }
 }

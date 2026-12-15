@@ -1,0 +1,14 @@
+{
+  "status": "Explanatory spacing corrected and revalidated; published words, scoring and all other card fields unchanged",
+  "changedCard": "pc-2022-hl-deferred-q10-b-i-ii",
+  "field": "rows[2].contextNote",
+  "oldPhrase": "The pair earns3marks in all when the two indicators are reversed; this is not added to the correct-indicator route.",
+  "newPhrase": "The pair earns 3 marks in all when the two indicators are reversed; this is not added to the correct-indicator route.",
+  "priorCandidatePath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/deferred/linked-indicator/before-note-spacing",
+  "priorPacketPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/independent-filings/deferred-linked-before-note-spacing",
+  "priorInputSha256": "3da4b5b2e4ed40dbe06bac8aa1f482510840fced4bbb2dac0fe107ef640d07c7",
+  "newInputSha256": "25edfc096c95092ee27358f21a97adb2379a9df74c701ed9164cf653faa729ce",
+  "authoredSha256": "1b89499aad8cba33d82d4e047d84271a00ea3d120959e9d6174ac9c4b9130709",
+  "scorerReceiptSha256": "60d0a2038f8e604b1cfe463efbcc1c382c01f5bd5fdce4b729b5ab2e67b8376d",
+  "independentReadingsStillRequired": 143
+}

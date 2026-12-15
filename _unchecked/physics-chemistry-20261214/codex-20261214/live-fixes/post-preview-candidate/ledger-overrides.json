@@ -1,0 +1,2501 @@
+{
+  "2025-hl": {
+    "Q11(a)(iii)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-4"
+    },
+    "Q11(a)(iv)": {
+      "stem": [
+        "The ethene collected is passed through a solution of acidified KMnO₄."
+      ],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-4"
+    },
+    "Q11(a)(v)": {
+      "stem": [
+        "The ethene collected is passed through a solution of acidified KMnO₄."
+      ],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-4"
+    },
+    "Q11(a)(vi)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-4"
+    },
+    "Q11(b)(i)": {
+      "qfigure": {
+        "page": 13,
+        "rect": [
+          83,
+          436,
+          504,
+          482
+        ],
+        "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
+        "labels": [
+          [
+            "A",
+            "the box after the hydration arrow",
+            true
+          ],
+          [
+            "B",
+            "the box after the oxidation arrow",
+            true
+          ],
+          [
+            "Z",
+            "the arrow from B to ethanoic acid",
+            false
+          ]
+        ]
+      }
+    },
+    "Q11(b)(ii)": {
+      "qfigure": {
+        "page": 13,
+        "rect": [
+          83,
+          436,
+          504,
+          482
+        ],
+        "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
+        "labels": [
+          [
+            "A",
+            "the box after the hydration arrow",
+            true
+          ],
+          [
+            "B",
+            "the box after the oxidation arrow",
+            true
+          ]
+        ]
+      },
+      "picture": true,
+      "topic": "physics-and-chemistry-8-4",
+      "picturePage": 13
+    },
+    "Q11(b)(iii)": {
+      "stem": [
+        "The reaction scheme shows how ethene can be converted to ethanoic acid.",
+        "the structures of molecules A and B, showing all the atoms and bonds."
+      ],
+      "topic": "physics-and-chemistry-8-4"
+    },
+    "Q11(b)(iv)": {
+      "qfigure": {
+        "page": 13,
+        "rect": [
+          83,
+          436,
+          504,
+          482
+        ],
+        "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
+        "labels": [
+          [
+            "Z",
+            "the arrow from B to ethanoic acid",
+            true
+          ]
+        ]
+      }
+    },
+    "Q12(c)(i)": {
+      "stem": [
+        "PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the equation: PCl₃ + 3H₂O → H₃PO₃ + 3X"
+      ],
+      "question": "Identify compound X?",
+      "picture": true,
+      "topic": "physics-and-chemistry-8-5",
+      "glue": false,
+      "keepStem": true
+    },
+    "Q4(a)(iv)": {
+      "stem": [
+        "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a suitable graph on graph paper showing the relationship between the pressure and volume of a gas."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-1-3",
+      "keepStem": true,
+      "glue": false
+    },
+    "Q4(a)(v)": {
+      "stem": [
+        "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a suitable graph on graph paper showing the relationship between the pressure and volume of a gas."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-1-3",
+      "keepStem": true,
+      "glue": false
+    },
+    "Q5(a)(i)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-6-11"
+    },
+    "Q5(a)(v)": {
+      "stem": [
+        "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 Plot a graph, on graph paper, of R versus V."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-6-11",
+      "keepStem": true,
+      "glue": false
+    },
+    "Q5(a)(vi)": {
+      "stem": [
+        "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 Plot a graph, on graph paper, of R versus V."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-6-11",
+      "keepStem": true,
+      "glue": false
+    },
+    "Q5(a)(vii)": {
+      "stem": [
+        "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8",
+        "One of the data points is inconsistent with the other data points."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-6-11"
+    },
+    "Q5(a)(viii)": {
+      "stem": [
+        "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8",
+        "One of the data points is inconsistent with the other data points."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-6-11"
+    },
+    "Q6(a)(v)": {
+      "stem": [
+        "Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted."
+      ],
+      "picture": false,
+      "topic": "physics-and-chemistry-7-6"
+    },
+    "Q6(a)(vi)": {
+      "stem": [
+        "Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted."
+      ],
+      "picture": false,
+      "topic": "physics-and-chemistry-7-6"
+    },
+    "Q6(b)(ii)": {
+      "stem": [],
+      "picture": false
+    },
+    "Q6(b)(v)": {
+      "picture": true,
+      "picturePage": 7,
+      "stem": [
+        "Under certain conditions photons cause electrons to be released from the surface of a metal."
+      ],
+      "glue": false,
+      "qfigure": null
+    },
+    "Q6(b)(vi)": {
+      "stem": [
+        "Under certain conditions photons cause electrons to be released from the surface of a metal."
+      ],
+      "picture": false
+    },
+    "Q6(b)(vii)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-3-0"
+    },
+    "Q6(b)(viii)": {
+      "stem": [
+        "a UV photon with a wavelength of 2.54 × 10⁻⁹ m."
+      ],
+      "picture": false
+    },
+    "Q6(c)(i)": {
+      "stem": [],
+      "picture": false
+    },
+    "Q6(c)(vi)": {
+      "stem": [
+        "The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown."
+      ],
+      "picture": true
+    },
+    "Q6(c)(vii)": {
+      "stem": [
+        "The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown."
+      ],
+      "picture": true
+    },
+    "Q9(c)(iv)": {
+      "stem": [
+        "The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the following balanced equation: MHCO₃ + HCl → MCl + H₂O + CO₂"
+      ],
+      "question": "Identify the element M.",
+      "picture": true,
+      "topic": "physics-and-chemistry-8-2",
+      "glue": false,
+      "keepStem": true
+    },
+    "Q10(a)(ii)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      ]
+    }
+  },
+  "2025-ol": {
+    "Q1(l)": {
+      "picture": false,
+      "topic": "physics-and-chemistry-5-5",
+      "rows": [
+        [
+          "ask",
+          6,
+          {
+            "note": "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\".",
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q10(b)(iv)": {
+      "stem": [
+        "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A",
+        "burette was prepared and filled with a solution of hydrochloric acid (HCl).",
+        "A white tile was placed under B and a few drops of another solution Z added."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-8-2"
+    },
+    "Q10(b)(v)": {
+      "stem": [
+        "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A",
+        "burette was prepared and filled with a solution of hydrochloric acid (HCl).",
+        "A white tile was placed under B and a few drops of another solution Z added."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-8-2"
+    },
+    "Q10(c)(iii)": {
+      "stem": [
+        "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration.",
+        "The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³ The volume of 0.18 M hydrochloric acid used in Titration 2 neutralised 25 cm³ of the potassium hydroxide solution."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-8-2",
+      "rows": [
+        [
+          "pt",
+          1,
+          3,
+          {
+            "route": "worked calculation",
+            "note": "The paper assigns 0.18 M to hydrochloric acid, while the scheme places M with 19.4 and 0.18 with 25 in its substitution. The printed substitution and 0.23 M result are retained here."
+          }
+        ],
+        [
+          "pt",
+          2,
+          3,
+          {
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "pt",
+          3,
+          3,
+          {
+            "piece": 1,
+            "sep": "[",
+            "note": "The scheme adds \"[award 4 marks for formula if not other marks awarded]\".",
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "region",
+          18,
+          [
+            [
+              198,
+              156,
+              484,
+              173
+            ]
+          ],
+          4,
+          {
+            "route": "formula only",
+            "alone": true,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      ]
+    },
+    "Q10(c)(iv)": {
+      "stem": [
+        "The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O"
+      ],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-2",
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q12(a)(ii)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-5"
+    },
+    "Q12(a)(iii)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-5"
+    },
+    "Q12(a)(iv)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-5"
+    },
+    "Q2(a)(iv)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-0-9",
+      "qfigure": {
+        "page": 3,
+        "rect": [
+          83,
+          97,
+          406,
+          151
+        ],
+        "alt": "The examination paper states that kinetic energy can be calculated using the equation below and prints K.E. = one half m v squared, with a proper stacked one-half fraction."
+      }
+    },
+    "Q2(b)(i)": {
+      "stem": [
+        "The diagram below shows an athlete of mass 68 kg taking part in a long jump.",
+        "During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-0-2",
+      "picturePage": 3
+    },
+    "Q2(b)(ii)": {
+      "stem": [
+        "The diagram below shows an athlete of mass 68 kg taking part in a long jump.",
+        "During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-0-2",
+      "picturePage": 3
+    },
+    "Q2(b)(iii)": {
+      "stem": [
+        "The diagram below shows an athlete of mass 68 kg taking part in a long jump.",
+        "During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-0-9",
+      "picturePage": 3
+    },
+    "Q3(a)(i)": {
+      "stem": [
+        "plane mirror."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-5-0"
+    },
+    "Q3(a)(ii)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-5-0"
+    },
+    "Q4(b)(iii)": {
+      "stem": [
+        "The following data were recorded during an experiment to investigate the relationship between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume (Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160",
+        "Draw a graph, on graph paper, of pressure (y‐axis) against volume (x‐axis)."
+      ],
+      "keepStem": true,
+      "rows": [
+        [
+          "pt",
+          0,
+          9,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              9
+            ]
+          }
+        ]
+      ]
+    },
+    "Q5(a)(iv)": {
+      "stem": [
+        "The force between the two‐point charges is 0.40 N."
+      ],
+      "picture": false
+    },
+    "Q5(b)(i)": {
+      "stem": [
+        "The following terms are used in stating Ohm's law: potential difference (voltage)",
+        "constant conductor current"
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-6-11",
+      "keepStem": true
+    },
+    "Q5(b)(iv)": {
+      "stem": [],
+      "picture": true,
+      "topic": "physics-and-chemistry-6-11"
+    },
+    "Q5(b)(v)": {
+      "stem": [
+        "The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-6-11",
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q6(a)(v)": {
+      "stem": [
+        "Paint can A of mass 9.0 kg slides towards paint can B of mass 6.0 kg. Both cans are moving in the same direction along a smooth floor. A has an initial velocity of 0.55 m s⁻¹ and B has an initial velocity of 0.35 m s⁻¹. The velocity of A after the collision is 0.45 m s⁻¹.",
+        "After the cans collide they continue to move in the same direction."
+      ],
+      "topic": "physics-and-chemistry-0-3"
+    },
+    "Q6(b)(iii)": {
+      "stem": [
+        "An air fryer uses the heating effect of an electric current to prepare a range of foods. The table below indicates the electrical energy converted over a six‐minute period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 900"
+      ],
+      "topic": "physics-and-chemistry-6-8"
+    },
+    "Q6(b)(iv)": {
+      "stem": [
+        "An air fryer uses the heating effect of an electric current to prepare a range of foods. The table below indicates the electrical energy converted over a six‐minute period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 900"
+      ],
+      "topic": "physics-and-chemistry-6-8",
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q6(d)(iii)": {
+      "stem": [
+        "The image shows the path of positively charged alpha‐particles, emitted by a radioactive substance, as they pass through a pair of oppositely charged plates."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-7-6",
+      "picturePage": 8
+    },
+    "Q9(b)(ii)": {
+      "stem": [
+        "Both oxidation and reduction occur during the process of the electrolysis of acidified water."
+      ],
+      "question": "Suggest a suitable material for use as the inert electrodes.",
+      "picture": false,
+      "topic": "physics-and-chemistry-8-3"
+    },
+    "Q9(b)(v)": {
+      "stem": [
+        "Both oxidation and reduction occur during the process of the electrolysis of acidified water. The image on the right shows an apparatus that can be used to carry out electrolysis of acidified water using inert electrodes."
+      ],
+      "topic": "physics-and-chemistry-8-3"
+    },
+    "Q1(a)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(b)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(d)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(e)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(f)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(g)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(h)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(i)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(j)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(k)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(n)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(p)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(r)": {
+      "rows": [
+        [
+          "pt",
+          [
+            0,
+            1
+          ],
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q5(b)(vi)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q5(b)(vii)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(a)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(h)": {
+      "rows": [
+        [
+          "pt",
+          1,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(j)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(l)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(m)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(o)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(p)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(q)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q11(b)(i)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(k)": {
+      "rows": [
+        [
+          "ask",
+          6,
+          {
+            "note": "The scheme draws the structure and prices it \"(6)\". [accept partial answer for 3]",
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(r)": {
+      "rows": [
+        [
+          "ask",
+          6,
+          {
+            "note": "The scheme draws the structure with the group circled, priced \"(6)\". [accept partial answer for 3]",
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(f)": {
+      "rows": [
+        [
+          "any",
+          [
+            0
+          ],
+          1,
+          [
+            6
+          ],
+          {
+            "sep": ",",
+            "route": "named substance"
+          }
+        ],
+        [
+          "region",
+          13,
+          [
+            [
+              395.7585754394531,
+              319.31988525390625,
+              542.8328857421875,
+              334.31988525390625
+            ]
+          ],
+          3,
+          {
+            "route": "partial answer",
+            "permittedMarks": [
+              0,
+              3
+            ],
+            "alone": true
+          }
+        ]
+      ]
+    },
+    "Q2(c)(ii)": {
+      "rows": [
+        [
+          "any",
+          [
+            0
+          ],
+          1,
+          [
+            6
+          ],
+          {
+            "sep": "//",
+            "route": "named precaution"
+          }
+        ],
+        [
+          "region",
+          7,
+          [
+            [
+              407,
+              666.7,
+              543,
+              681
+            ]
+          ],
+          3,
+          {
+            "route": "partial answer",
+            "alone": true,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      ]
+    },
+    "Q12(b)(i)": {
+      "rows": [
+        [
+          "any",
+          [
+            0,
+            1,
+            2,
+            {
+              "page": 20,
+              "region": [
+                [
+                  88,
+                  431,
+                  104,
+                  448
+                ],
+                [
+                  117,
+                  423,
+                  426,
+                  439.3
+                ],
+                [
+                  117,
+                  438.8,
+                  171,
+                  455
+                ],
+                [
+                  469,
+                  423,
+                  500,
+                  440
+                ]
+              ]
+            },
+            7,
+            {
+              "page": 20,
+              "region": [
+                [
+                  89,
+                  493,
+                  104,
+                  510
+                ],
+                [
+                  117,
+                  485,
+                  412,
+                  501.3
+                ],
+                [
+                  117,
+                  500.8,
+                  184,
+                  517
+                ],
+                [
+                  466,
+                  485,
+                  503,
+                  502
+                ]
+              ]
+            },
+            11
+          ],
+          7,
+          [
+            6,
+            5,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        ]
+      ]
+    }
+  },
+  "2026-hl": {
+    "Q10(b)(i)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-3"
+    },
+    "Q10(b)(ii)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-3"
+    },
+    "Q10(b)(iii)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-3"
+    },
+    "Q10(b)(v)": {
+      "stem": [
+        "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
+        "Identify the two ions formed when copper(II) sulfate dissociates in solution."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-8-3"
+    },
+    "Q11(c)(iii)": {
+      "stem": [],
+      "topic": "physics-and-chemistry-8-4"
+    },
+    "Q11(c)(iv)": {
+      "stem": [],
+      "topic": "physics-and-chemistry-8-4"
+    },
+    "Q11(c)(v)": {
+      "stem": [],
+      "topic": "physics-and-chemistry-8-4"
+    },
+    "Q11(d)(iv)": {
+      "stem": [
+        "Compounds B and C react together in the presence of sulfuric acid to form the ester G.",
+        "A C₂H₂ B C₂H₅OH C HCOOH D",
+        "C₆H₆"
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-8-4",
+      "keepStem": true
+    },
+    "Q11(d)(v)": {
+      "stem": [
+        "Compounds B and C react together in the presence of sulfuric acid to form the ester G.",
+        "A C₂H₂ B C₂H₅OH C HCOOH D",
+        "C₆H₆"
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-8-4",
+      "keepStem": true
+    },
+    "Q12(d)(iii)": {
+      "picture": true,
+      "topic": "physics-and-chemistry-8-5",
+      "qfigure": null,
+      "picturePage": 15
+    },
+    "Q2(a)(i)": {
+      "picture": false,
+      "topic": "physics-and-chemistry-0-4"
+    },
+    "Q3(b)(i)": {
+      "picture": true,
+      "topic": "physics-and-chemistry-5-2"
+    },
+    "Q3(b)(iv)": {
+      "stem": [
+        "In an experiment to verify Snell’s law, the angle of incidence i and the angle of refraction r for a ray of light as it passes from air into glass was measured and the following data collected. i (degrees) 30 40 50 60 70 80 r (degrees) 20 26 33 38 42 44",
+        "Draw a suitable graph to verify Snell’s law."
+      ]
+    },
+    "Q4(b)(iv)": {
+      "stem": [
+        "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer.",
+        "A constant volume gas thermometer, as shown, can be used as a standard thermometer."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-1-2"
+    },
+    "Q4(b)(v)": {
+      "stem": [
+        "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer.",
+        "A constant volume gas thermometer, as shown, can be used as a standard thermometer."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-1-2"
+    },
+    "Q5(b)(v)": {
+      "stem": [
+        "A constant current was passed through a fixed mass of water, at room temperature, for varying lengths of time t. The temperature of the water θ was recorded after each time interval as shown in the table below. t (s) 0 10 20 40 60 80 100 θ (°C) 15.9 17.2 18.4 20.5 23.2 25.6 28.0",
+        "Draw a graph, on graph paper, to show the relationship between t and θ."
+      ]
+    },
+    "Q6(b)(iii)": {
+      "stem": [
+        "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21",
+        "Draw a graph, on graph paper, to represent this data."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-7-6"
+    },
+    "Q6(b)(v)": {
+      "stem": [
+        "The nuclear equation below represents the beta decay of another isotope of thallium, Tl–208."
+      ],
+      "topic": "physics-and-chemistry-7-6"
+    },
+    "Q6(b)(vi)": {
+      "stem": [
+        "The nuclear equation below represents the beta decay of another isotope of thallium, Tl–208."
+      ],
+      "topic": "physics-and-chemistry-7-6"
+    },
+    "Q6(c)(iv)": {
+      "stem": [
+        "A 12 V battery is connected to four capacitors arranged as shown."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-6-7"
+    },
+    "Q6(c)(v)": {
+      "stem": [
+        "A 12 V battery is connected to four capacitors arranged as shown."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-6-7"
+    },
+    "Q6(d)(i)": {
+      "picture": false,
+      "topic": "physics-and-chemistry-5-5"
+    },
+    "Q6(d)(v)": {
+      "stem": [
+        "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below.",
+        "Calculate the wavelength of the light."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-5-5"
+    },
+    "Q6(d)(vi)": {
+      "stem": [
+        "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-5-5"
+    },
+    "Q7(m)": {
+      "picture": false,
+      "question": "Copy, complete and balance the following chemical equation: HCl + Mg(OH)₂ →",
+      "topic": "physics-and-chemistry-8-5"
+    },
+    "Q9(c)(ii)": {
+      "stem": [
+        "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).",
+        "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+        "Calculate the average volume (titre) of NaOH needed to neutralise the C₂H₅COOH."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-8-2"
+    },
+    "Q9(c)(iii)": {
+      "stem": [
+        "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).",
+        "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³"
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-8-2",
+      "rows": [
+        [
+          "pt",
+          0,
+          5,
+          {
+            "route": "worked calculation",
+            "note": "The scheme prints 0.00333 × 16.65 ÷ 1000 and gives 0.1332 M. Both are retained as printed."
+          }
+        ],
+        [
+          "pt",
+          1,
+          2,
+          {
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "pt",
+          2,
+          2,
+          {
+            "note": 0,
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "region",
+          18,
+          [
+            [
+              111.90036010742188,
+              355.00482177734375,
+              388.5219421386719,
+              368.98480224609375
+            ]
+          ],
+          3,
+          {
+            "route": "formula only",
+            "permittedMarks": [
+              0,
+              3
+            ],
+            "alone": true
+          }
+        ]
+      ]
+    },
+    "Q9(c)(iv)": {
+      "stem": [
+        "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).",
+        "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³"
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-8-2"
+    },
+    "Q9(c)(v)": {
+      "stem": [
+        "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).",
+        "Describe how a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³.",
+        "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³"
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-8-2"
+    }
+  },
+  "2026-ol": {
+    "Q10(a)(i)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-2"
+    },
+    "Q12(a)(iv)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-5"
+    },
+    "Q12(a)(v)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-2"
+    },
+    "Q2(b)(v)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-0-2"
+    },
+    "Q3(a)(i)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-5-2"
+    },
+    "Q3(b)(ii)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-5-3"
+    },
+    "Q3(c)(ii)": {
+      "stem": [
+        "A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens."
+      ],
+      "picture": false,
+      "topic": "physics-and-chemistry-5-4"
+    },
+    "Q3(c)(iii)": {
+      "stem": [
+        "A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens."
+      ],
+      "picture": false,
+      "topic": "physics-and-chemistry-5-4"
+    },
+    "Q4(b)(iv)": {
+      "stem": [
+        "Some laboratory thermometers contain the liquid metal mercury (Hg)."
+      ],
+      "picture": false,
+      "topic": "physics-and-chemistry-1-2"
+    },
+    "Q5(a)(iv)": {
+      "stem": [
+        "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode.",
+        "Calculate the number of kilowatt hours (kW h) consumed by the television when used for 3 hours each day.",
+        "For the remainder of each day (21 hours) the television is in standby mode."
+      ],
+      "picture": false
+    },
+    "Q5(b)(i)": {
+      "stem": [
+        "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two"
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-6-8",
+      "keepStem": true,
+      "picturePage": 6
+    },
+    "Q5(b)(ii)": {
+      "stem": [
+        "The diagram shows the plates of a charged parallel-plate capacitor."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-6-7"
+    },
+    "Q5(b)(iii)": {
+      "stem": [
+        "The diagram shows the plates of a charged parallel-plate capacitor."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-6-7"
+    },
+    "Q5(b)(iv)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-6-7"
+    },
+    "Q6(b)(v)": {
+      "picture": false,
+      "topic": "physics-and-chemistry-6-18"
+    },
+    "Q6(c)(ii)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-1-3"
+    },
+    "Q6(d)(v)": {
+      "stem": [
+        "During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted."
+      ],
+      "picture": false,
+      "topic": "physics-and-chemistry-7-6"
+    },
+    "Q6(d)(vi)": {
+      "stem": [
+        "During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted."
+      ],
+      "picture": false,
+      "topic": "physics-and-chemistry-7-6"
+    },
+    "Q7(l)": {
+      "picture": false,
+      "question": "Balance the following equation: FeCl₂ + Cl₂ → FeCl₃",
+      "topic": "physics-and-chemistry-8-5"
+    },
+    "Q8(a)(i)": {
+      "referenceMaterials": [
+        {
+          "kind": "source-text",
+          "referenceDocumentId": "sec-formulae-and-tables-2014",
+          "label": "FORMULAE AND TABLES",
+          "title": "Formulae and Tables · 2014 edition",
+          "pages": [
+            80,
+            81,
+            82
+          ],
+          "attribution": "SEC Formulae and Tables, SEC567/14-V5-Dec2014 — © State Examinations Commission.",
+          "presentationNote": "Printed pages 79–81 (PDF pages 80–82), exactly as published in the 2014 edition."
+        }
+      ]
+    },
+    "Q8(a)(ii)": {
+      "referenceMaterials": [
+        {
+          "kind": "source-text",
+          "referenceDocumentId": "sec-formulae-and-tables-2014",
+          "label": "FORMULAE AND TABLES",
+          "title": "Formulae and Tables · 2014 edition",
+          "pages": [
+            80,
+            81,
+            82
+          ],
+          "attribution": "SEC Formulae and Tables, SEC567/14-V5-Dec2014 — © State Examinations Commission.",
+          "presentationNote": "Printed pages 79–81 (PDF pages 80–82), exactly as published in the 2014 edition."
+        }
+      ]
+    },
+    "Q8(a)(iii)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-0"
+    },
+    "Q8(a)(v)": {
+      "stem": [],
+      "picture": false,
+      "topic": "physics-and-chemistry-8-0"
+    },
+    "Q8(a)(vi)": {
+      "referenceMaterials": [
+        {
+          "kind": "source-text",
+          "referenceDocumentId": "sec-formulae-and-tables-2014",
+          "label": "FORMULAE AND TABLES",
+          "title": "Formulae and Tables · 2014 edition",
+          "pages": [
+            80,
+            81,
+            82
+          ],
+          "attribution": "SEC Formulae and Tables, SEC567/14-V5-Dec2014 — © State Examinations Commission.",
+          "presentationNote": "Printed pages 79–81 (PDF pages 80–82), exactly as published in the 2014 edition."
+        }
+      ]
+    },
+    "Q8(b)(i)": {
+      "stem": [
+        "You should use the information found on pages 79, 80 and 81 of the Formulae and Tables booklet when answering this question.",
+        "The type of bonding in a compound is related to the electronegativity values of the elements it contains."
+      ],
+      "picture": true,
+      "topic": "physics-and-chemistry-8-0",
+      "referenceMaterials": [
+        {
+          "kind": "source-text",
+          "referenceDocumentId": "sec-formulae-and-tables-2014",
+          "label": "FORMULAE AND TABLES",
+          "title": "Formulae and Tables · 2014 edition",
+          "pages": [
+            80,
+            81,
+            82
+          ],
+          "attribution": "SEC Formulae and Tables, SEC567/14-V5-Dec2014 — © State Examinations Commission.",
+          "presentationNote": "Printed pages 79–81 (PDF pages 80–82), exactly as published in the 2014 edition."
+        }
+      ]
+    },
+    "Q8(b)(ii)": {
+      "stem": [],
+      "picture": false
+    },
+    "Q8(b)(iii)": {
+      "stem": [
+        "The arrangement of ions in a crystal of lithium chloride is shown."
+      ],
+      "picture": true
+    },
+    "Q9(a)(iii)": {
+      "stem": [
+        "Steam (H₂O) reacts with magnesium (Mg) according to the following equation H₂O + Mg → MgO + X"
+      ],
+      "question": "Identify substance X.",
+      "topic": "physics-and-chemistry-8-3",
+      "glue": false,
+      "keepStem": true
+    },
+    "Q1(a)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(b)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(c)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(d)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(e)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(f)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(g)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(i)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(j)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(k)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(m)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(n)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(o)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q1(q)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q2(a)(iii)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q6(b)(i)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q6(b)(ii)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q6(d)(i)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(g)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(i)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(o)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(p)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(r)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q9(b)(i)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q9(b)(vi)": {
+      "rows": [
+        [
+          "pt",
+          [
+            0,
+            1
+          ],
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q11(a)(ii)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q11(b)(iv)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q12(b)(ii)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q12(b)(iii)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q12(c)(iv)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q12(c)(v)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ]
+    },
+    "Q2(a)(i)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          5,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              5
+            ]
+          }
+        ]
+      ]
+    },
+    "Q10(c)(iii)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          3,
+          {
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "pt",
+          1,
+          3,
+          {
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "pt",
+          2,
+          3,
+          {
+            "note": 0,
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "region",
+          17,
+          [
+            [
+              111.89920043945312,
+              617.7440185546875,
+              291.4927062988281,
+              631.7239990234375
+            ]
+          ],
+          6,
+          {
+            "route": "formula only",
+            "permittedMarks": [
+              0,
+              6
+            ],
+            "alone": true
+          }
+        ]
+      ]
+    },
+    "Q3(c)(i)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          3,
+          {
+            "route": "drawn rays"
+          }
+        ],
+        [
+          "pt",
+          1,
+          3,
+          {
+            "note": 0,
+            "route": "drawn rays"
+          }
+        ],
+        [
+          "region",
+          8,
+          [
+            [
+              408.0032653808594,
+              484.9542541503906,
+              542.6513671875,
+              498.9342346191406
+            ]
+          ],
+          3,
+          {
+            "route": "partial answer",
+            "permittedMarks": [
+              0,
+              3
+            ],
+            "alone": true
+          }
+        ]
+      ]
+    },
+    "Q4(a)(iv)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          2,
+          {
+            "route": "written method"
+          }
+        ],
+        [
+          "pt",
+          1,
+          2,
+          {
+            "note": 0,
+            "route": "written method"
+          }
+        ],
+        [
+          "region",
+          9,
+          [
+            [
+              111.90139770507812,
+              292.65936279296875,
+              419.545654296875,
+              306.63934326171875
+            ]
+          ],
+          4,
+          {
+            "route": "labelled diagram",
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      ]
+    },
+    "Q7(m)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          4,
+          {
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "pt",
+          1,
+          2,
+          {
+            "note": 0,
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "region",
+          13,
+          [
+            [
+              409.2574462890625,
+              556.603759765625,
+              542.6043090820312,
+              570.583740234375
+            ]
+          ],
+          3,
+          {
+            "route": "partial answer",
+            "permittedMarks": [
+              0,
+              3
+            ],
+            "alone": true
+          }
+        ]
+      ]
+    },
+    "Q1(r)": {
+      "rows": [
+        [
+          "any",
+          [
+            0
+          ],
+          2,
+          [
+            4,
+            2
+          ],
+          {
+            "sep": ",",
+            "route": "named processes"
+          }
+        ],
+        [
+          "region",
+          6,
+          [
+            [
+              453,
+              191,
+              523,
+              205
+            ],
+            [
+              55,
+              204.5,
+              120,
+              218.5
+            ]
+          ],
+          3,
+          {
+            "route": "partial answer",
+            "permittedMarks": [
+              0,
+              3
+            ],
+            "alone": true
+          }
+        ]
+      ]
+    },
+    "Q10(c)(ii)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          3,
+          {
+            "piece": 1,
+            "sep": "//",
+            "route": "phenolphthalein"
+          }
+        ],
+        [
+          "pt",
+          1,
+          3,
+          {
+            "piece": 1,
+            "sep": "//",
+            "route": "phenolphthalein",
+            "note": 0
+          }
+        ],
+        [
+          "pt",
+          0,
+          3,
+          {
+            "piece": 2,
+            "sep": "//",
+            "route": "methyl-orange"
+          }
+        ],
+        [
+          "pt",
+          1,
+          3,
+          {
+            "piece": 2,
+            "sep": "//",
+            "route": "methyl-orange",
+            "note": 0
+          }
+        ],
+        [
+          "region",
+          17,
+          [
+            [
+              373.73602294921875,
+              536.0234375,
+              540.087646484375,
+              550.00341796875
+            ]
+          ],
+          3,
+          {
+            "route": "colours reversed",
+            "permittedMarks": [
+              0,
+              3
+            ],
+            "alone": true
+          }
+        ]
+      ]
+    },
+    "Q3(a)(ii)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          3
+        ],
+        [
+          "pt",
+          1,
+          3
+        ],
+        [
+          "pt",
+          2,
+          3,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      ]
+    }
+  }
+}

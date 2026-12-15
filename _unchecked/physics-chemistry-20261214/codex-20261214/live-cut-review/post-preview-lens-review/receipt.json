@@ -1,10 +1,12 @@
 {
-  "status": "Ink-boundary checks passed; personal source-render inspection owed",
+  "status": "Accepted original-source refinement after personal inspection; actual app views owed",
   "proposalSha256": "1a34274b35a2c43d160c8c18aecdf14d69a38ed92941fa41182413e504ad70a7",
   "cards": [
     "pc-2025-ol-q1-h"
   ],
   "imageSha256": {
     "sheet-01.png": "b653793c4b195b9d5ea805b128ecde6bf24174e3d9a3c8272a265a86252d2495"
-  }
+  },
+  "finding": "Personally inspected originalpaper2 and rendered source stack. All ownaskwords retained in order, and whole lens with three incoming and all outgoing rays preserved. No clipped ink or neighbouring waveform. Reopened phone presentation needs new actualappcapture.",
+  "reviewedAt": "2026-12-15T08:23:50.006191+00:00"
 }

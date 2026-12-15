@@ -44,7 +44,7 @@
 +                        dict(second['rows'][0], id='r2', route='Correct indicators', contextNote='(ii) ' + suffixes[1]),
 +                        {'id': 'r3', 'kind': 'point', 'verbatim': answers[1] + ' / ' + answers[0],
 +                         'marks': 3, 'route': 'Reversed pair', 'alone': True,
-+                         'contextNote': reverse_note + ' The pair earns3marks in all when the two indicators are reversed; this is not added to the correct-indicator route.'}]
++                         'contextNote': reverse_note + ' The pair earns 3 marks in all when the two indicators are reversed; this is not added to the correct-indicator route.'}]
 +        # The answer words are source-read above; the joined reversed order is
 +        # included in generated scheme provenance for the compiled-deck gate.
 +        self.md_extra.append(card['rows'][2]['verbatim'])

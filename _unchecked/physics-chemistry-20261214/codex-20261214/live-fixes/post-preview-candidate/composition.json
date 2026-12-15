@@ -1,0 +1,55 @@
+{
+  "status": "Separate source candidate prepared; full generation, compiled tests and actual app review still owed",
+  "previewBase": "90ab70798de64a201668c7244c4f01b0b77de357",
+  "inputs": {
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-source-accepted.json": "140e958d3f268a86ff5a1192d27c7b232984ac5bdc1d442af890f61b5349f9e0",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/next-preview-generation-v2/app-plan.json": "95d209c02bc2708758dff240a4aa08965675f3d1e90da51d9955d47adce5590a",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-cells-proposed.json": "2e1af31888fb039fc0a30572fad8c88d7348dc9b31edd54dcd95a858eb2ab89a",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-cells-review/receipt.json": "22c607217121db6210793c5e7ddd499a842d785c1b530f9392c383c7386ac1db",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-chain-graph-proposed.json": "b20b49fb7883dbda2d227b5e7138fbd460e02e6c82ef80db6926254be2ffb6ca",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-chain-graph-review/receipt.json": "2af0058abe62b08d88eca09a587ffa9dbf133df45e025c2b5cd11e9f5a6f4950",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-boyle-ohm-proposed.json": "806635f16b415872bb5ceedaa44d616b5f374fd188344b4a75d9f2ae46c8eaa0",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-boyle-ohm-review/receipt.json": "2ce488b1630296cd6a5b1fabcdefe70ba4b20cb1650127972ff2f3f7d84d8942",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-spectrum-photons-coils-proposed.json": "27bc578385807d37df982473b582ae848742d0a0b092baf54f59cad1bcaf3246",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-spectrum-photons-coils-review/receipt.json": "549ae1d87e897c04b2f1eaf0a47fcee888f45fcd454bb6052f6500bbe2429a63",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-lens-proposed.json": "1a34274b35a2c43d160c8c18aecdf14d69a38ed92941fa41182413e504ad70a7",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-lens-review/receipt.json": "4586771ae0a26466697ceef13b50ece11795cbfeaa2e166a16ba5d4c5af0bf9b",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-spectrum-photons-coils-first-diagnostic.json": "544b0c716a082bf204d9261810cd6209e1c0672c8937ce42c06735f85f1a3f81",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/post-preview-spectrum-photons-coils-boundary-amendment.json": "fdf4759f561057a31e43824122508f721d22d76fd5e6a1749973a26a81660908",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/post-preview-photons-trial.json": "6f737cbc005ec5e1645c4f11ad9344f2fbb67844553e30ef4613940599096fe9",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/combined-live-repairs-cards.json": "6ffd5c9ce113adc2850f89e77295f9eeba037b4152bcf256ee7ebdc782b7d84f",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-refined-page-choices.json": "7491a5fef0a48247d424029ae857ad5b428c243fd0767df54cea754bb65c7a91",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/live-final-picture-removals.json": "4f0b4068e60da57a813b5174b67069127a0b87394c3d2959cb652fe9f18aa74b",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/combined-live-repairs-ledger-overrides.json": "682cd6e17b5527e4831ace488c748795dd6eec38943765b34924cfb10a8fd722",
+    "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/post-preview-photons-ledger-override.json": "03debeb3e936136ec19e9d86bd62bc29023bdaca9b74ddc5f95d5072441d29fa"
+  },
+  "acceptedSourceAmendments": [
+    "pc-2025-hl-q10-b-iv",
+    "pc-2025-hl-q11-b-iii",
+    "pc-2025-hl-q3-b-i",
+    "pc-2025-hl-q4-a-iii",
+    "pc-2025-hl-q4-a-iv",
+    "pc-2025-hl-q4-a-v",
+    "pc-2025-hl-q5-a-v",
+    "pc-2025-hl-q5-a-vi",
+    "pc-2025-hl-q6-b-i",
+    "pc-2025-hl-q6-b-iv",
+    "pc-2025-hl-q6-b-v",
+    "pc-2025-hl-q6-c-v",
+    "pc-2025-ol-q1-h"
+  ],
+  "handCuts": 83,
+  "pictureRemovals": 37,
+  "newCanonicalCardDeltas": [
+    "pc-2025-hl-q6-b-v"
+  ],
+  "preservedCanonicalCards": 639,
+  "scoringFieldsUnchangedFromAcceptedPreview": true,
+  "outputs": {
+    "page-choices.json": "f0e5666f7bbf45bb771581ebef0d2dafac6582c4abda2e6b848c1603b76df9ce",
+    "picture-removals.json": "4f0b4068e60da57a813b5174b67069127a0b87394c3d2959cb652fe9f18aa74b",
+    "expected-combined-cards.json": "09a14d66a1efe3d83c76da2be12bc4cf1b70e928323915e981115eb36a005b33",
+    "ledger-overrides.json": "4d408663a0af327d27a96bc7a4dfbef36ea14e60ed67ef5e2a1b6e6ad98731bf"
+  },
+  "integration": "Wait for all18 frozen90ab capture groups and personal review before changing the isolated preview. Regenerate through heavy.sh with these separate inputs; keep old diagnostics and proofs. This expectation covers only the640live cards. The earlier933-card canonical trial separately preserved149cards from2013HL and the historical144-card deferred proof; no deferred candidate is imported here. The real later release must preserve the approved143-card deferred candidate on its current reader, using narrow patches rather than copying the trial reader. No release/filing/shared-support gate is waived."
+}

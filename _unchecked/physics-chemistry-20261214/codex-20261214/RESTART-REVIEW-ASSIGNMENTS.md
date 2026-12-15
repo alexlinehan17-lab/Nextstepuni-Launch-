@@ -1,3 +1,7 @@
+## Deferred packet amendment — 2026-12-15T08:24:18.680512+00:00
+
+Deferred remains unassigned. Its current packet has143cards following Alex’s linked6-mark indicator approval. Use `independent-filings/deferred-linked/deferred-second-reading-input.json`, SHA `25edfc096c95092ee27358f21a97adb2379a9df74c701ed9164cf653faa729ce`; the earlier144-card packet and first143-card packet are historical. The current review instructions and output location are in `independent-filings/deferred-linked/REVIEW-REQUEST.md`. No dispatch, acknowledgement or independent result is claimed.
+
 <!-- current-dispatch:start -->
 # Current dispatch queue — 2026-12-15 03:23 UTC
 

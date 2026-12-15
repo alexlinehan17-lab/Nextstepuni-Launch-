@@ -1036,7 +1036,7 @@
           "marks": 3,
           "route": "Reversed pair",
           "alone": true,
-          "contextNote": "[reversed….3] The pair earns3marks in all when the two indicators are reversed; this is not added to the correct-indicator route."
+          "contextNote": "[reversed….3] The pair earns 3 marks in all when the two indicators are reversed; this is not added to the correct-indicator route."
         }
       ],
       "year": 2022,
@@ -7819,7 +7819,7 @@
       "sha256": "8e142365294462d66e24ec9d77e951c9beea0a9959ddb97960c688eacaa5c4b6"
     }
   },
-  "sourceSnapshotSha256": "28610fe79e8511dc39a0943a2cecbfd7d0db293d29ed901711c9e58e9402774c",
+  "sourceSnapshotSha256": "1b89499aad8cba33d82d4e047d84271a00ea3d120959e9d6174ac9c4b9130709",
   "crosswalkSha256": "78ed7fc019702a37f8d7c20cdb32f4373118cc5138f087d82b234c9593d2b341",
   "sourceSnapshotPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/deferred/linked-indicator/authored.json",
   "amendment": {

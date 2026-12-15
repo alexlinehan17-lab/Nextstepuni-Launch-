@@ -1,0 +1,43 @@
+{
+  "status": "Prepared for approved143-card candidate; not captured",
+  "cards": 51,
+  "deviceThemeViews": 204,
+  "coversAllFigureCards": 28,
+  "allReviewedCutCards": 12,
+  "sourceCardsSha256": "28610fe79e8511dc39a0943a2cecbfd7d0db293d29ed901711c9e58e9402774c",
+  "pending": "Generate after PR7 and complete independent filings; verify final compiled card identities before copying these samples or capturing.",
+  "targetedInteractionsStillOwed": [
+    {
+      "card": "pc-2022-hl-deferred-q3-vii",
+      "action": "Select90-degree partial route, claim it, and verify3of9/Shaky; switch to180-degree route and verify9of9, with no cross-route addition. Capture phone/laptop in both themes."
+    },
+    {
+      "card": "pc-2022-hl-deferred-q12-b",
+      "action": "Select three distinct answers for18, then a fourth for19, then all seven for22; confirm visible total and no duplicated-option credit."
+    },
+    {
+      "card": "pc-2022-hl-deferred-q1-c",
+      "action": "Verify visible selectable awards0,3,5,6 correspond to the source partial-credit note."
+    },
+    {
+      "card": "pc-2022-hl-deferred-q10-b-i-ii",
+      "action": "On laptop and phone in both themes, reveal both exact asks; select one correct indicator for3of6, both for6of6, clear, select the reversed-pair route for3of6, verify the correct route is not added, switch back to6of6 and reset. Capture partial/full/reversed states and verify visible selected controls and grade guidance."
+    }
+  ],
+  "previousSourceCardsSha256": "0b6d538a2aa36d31522530b7f6d1f77f8671e277fe2406c084282a33fd90fcc8",
+  "sourceHashUpdateReason": "Alex approved one linked6-mark indicator card replacing two unreleased3-mark drafts; all142other cards and all33figure bytes are unchanged.",
+  "sourceCardsPath": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/deferred/linked-indicator/authored.json",
+  "samples": {
+    "PCDEFERRED": {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/deferred/linked-indicator/PCDEFERRED.json",
+      "sha256": "256e9df9aa3a98ae414557aed4b56686dd0f945eb894d479151ea30ffb1e2190",
+      "priorSha256": "44834c8f88410dfea77fd77acf73a20b98b571969798a2e6408b2fa74f15d4bf"
+    },
+    "PCDEFERREDDARK": {
+      "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/deferred/linked-indicator/PCDEFERREDDARK.json",
+      "sha256": "dd9a500b283db0a77e6390019a7d53a9c30e7119cb07b62ac9d268227d8df840",
+      "priorSha256": "39cd80d9200c8e1f754ecb3bb426a421b93a4a4042b4945745c9d883e909ba50"
+    }
+  },
+  "approvalSha256": "3605310edae476c2f99cc39b064d1553d1e33172f755abfb9b613081569063c3"
+}

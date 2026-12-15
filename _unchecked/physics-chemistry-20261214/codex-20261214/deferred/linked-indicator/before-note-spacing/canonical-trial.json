@@ -1,0 +1,18 @@
+{
+  "status": "Canonical proposal passed; scorer/app/filing/release checks owed",
+  "cards": 143,
+  "coveredParts": 95,
+  "totalMarks": 964,
+  "unchangedCards": 142,
+  "removedDraftIds": [
+    "pc-2022-hl-deferred-q10-b-i",
+    "pc-2022-hl-deferred-q10-b-ii"
+  ],
+  "newCard": "pc-2022-hl-deferred-q10-b-i-ii",
+  "approvalSha256": "3605310edae476c2f99cc39b064d1553d1e33172f755abfb9b613081569063c3",
+  "priorCardsSha256": "0b6d538a2aa36d31522530b7f6d1f77f8671e277fe2406c084282a33fd90fcc8",
+  "readerSha256": "1c7aef8611aeccc746de505508eaf5d1e4ea6a79457750a233012e00bf0b56ec",
+  "ledgerSha256": "35b6c39384e852a973be0b0b40996eb897e379efb691eb4e0a3556ec577ba985",
+  "authoredSha256": "28610fe79e8511dc39a0943a2cecbfd7d0db293d29ed901711c9e58e9402774c",
+  "schemeProofExtra": "phenolphthalein / methyl orange"
+}
