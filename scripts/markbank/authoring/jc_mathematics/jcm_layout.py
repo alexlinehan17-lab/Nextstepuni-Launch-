@@ -33,6 +33,7 @@ STEM_X = 66            # lines starting left of this sit at the stem / letter-ma
 LABEL_ONLY = re.compile(r'^(Reason|Calculations|Workings?)(,? if needed)?\s*:?\s*$')
 HEADER = re.compile(r'^(Question\s+\d+|\(Suggested maximum time)')
 CLIP_X = (48, 550)
+WIDE_X1 = 572
 
 
 def _prose_denominator(text):
@@ -50,15 +51,22 @@ def _inside(rect, line):
 
 
 class Layout:
-    def __init__(self, paper: Paper, keep_boxes=(), drop_lines=(), contexts=()):
+    def __init__(self, paper: Paper, keep_boxes=(), drop_lines=(), contexts=(), carry_figures=(), keep_areas=()):
         """keep_boxes: [(page, y)] boxes kept whole (y anywhere inside the box).
         drop_lines: [(page, text prefix)] printed lines that are not part of the question.
         contexts: [(q, letter, roman, text prefix)] a lead-in printed inside a part's span (roman None:
                   a letter with no romans, whose answer box the reader does not see), after
         its work space, that the later romans of the same letter need ("This triangle forms the ends of
         a triangular-based prism ...", HL 2026 p19, after Q10(b)(i)'s box): it is cut from that roman
-        and shown with every later roman of the letter."""
+        and shown with every later roman of the letter.
+        carry_figures: [(q, letter)] the drawing printed in a letter's span (under (a)'s instruction)
+        that the stem names ("The diagram below shows a curved shape ABC", HL 2023 Q12) is also shown
+        with the later letters of a card that does not hold that letter; the letter keeps it too."""
         self.P = paper
+        self.carry_figures = list(carry_figures)
+        # keep_areas: [(page, x0, y0, x1, y1)] a frame the box reader does not see (a light-grey answer box
+        # with a printed fraction bar, HL 2023 Q8(c)(i), OL 2023 Q8(c)), shown whole like a figure
+        self.keep_areas = list(keep_areas)
         self.keep_boxes = list(keep_boxes)
         self.drop_lines = list(drop_lines)
         self.contexts = list(contexts)
@@ -119,6 +127,16 @@ class Layout:
                 out['context'].append((a, ctx))
             else:
                 out['rcontext'].append(((a, r), ctx))
+        out['carry'] = []                                      # [(letter, segs)]: its drawing, shown again
+        for cq, a in self.carry_figures:
+            if cq != q:
+                continue
+            segs = out['part'].get((a, None)) or out['lead'].get(a)
+            found = [(p, g.y0 + 12, g.y1 - 12) for p, y0, y1 in segs for g in self._figure_groups(p)
+                     if y0 - 2 <= g.y0 + 12 and g.y1 - 12 <= y1 + 2]     # the groups carry a 12pt reach
+            if not found:
+                raise SystemExit(f'declared carried figure not printed in Q{q}({a})')
+            out['carry'].append((a, [(p, y0 - 2, y1 + 2) for p, y0, y1 in found]))
         out['letters'] = letters
         return out
 
@@ -152,6 +170,10 @@ class Layout:
             if a and a not in letters:
                 letters.append(a)
         for a in letters:
+            for after, ctx in Q['carry']:
+                if after not in letters and Q['letters'].index(after) < Q['letters'].index(a) \
+                        and not any(o[2] is ctx for o in out):
+                    out.append(('context', f'drawing of ({after})', ctx))
             for after, ctx in Q['context']:
                 if Q['letters'].index(after) < Q['letters'].index(a):
                     if not any(o[2] is ctx for o in out):
@@ -210,6 +232,9 @@ class Layout:
             if f.y1 < y0 or f.y0 > y1 or f.y0 >= 772:
                 continue
             out.append((fitz.Rect(f), None))
+        for pp, ax0, ay0, ax1, ay1 in self.keep_areas:
+            if pp == p and ay1 >= y0 and ay0 <= y1:
+                out.append((fitz.Rect(ax0, ay0, ax1, ay1), None))
         return [(r & fitz.Rect(0, y0, 600, y1), l) for r, l in out if (r & fitz.Rect(0, y0, 600, y1)).height >= 0]
 
     def _short_of_dropped(self, p, bottom, end):
@@ -249,20 +274,31 @@ class Layout:
             if cur:
                 out.append((p, self._clear_of_boxes(p, max(y0, cur[0] - 4), cur[0]), self._short_of_dropped(p, cur[1], min(y1, cur[1] + 4)), None))
             straddle = [f for f in self.P.figures.get(p, []) if y0 <= f.y0 < y1 - 4 and f.y1 > y1 + 4]
+            # the continuation starts where this segment's last band stopped, so no strip is shown twice
+            # (HL 2023 Q13(c): the stem's band runs to its end through "Image" on the poster)
+            shown = out[-1][2] if out and out[-1][0] == p and out[-1][3] is None and out[-1][2] > y1 - 3 else y1 - 3
             if straddle:
                 x0, x1 = min(f.x0 for f in straddle), max(f.x1 for f in straddle)
                 end = max(f.y1 for f in straddle)
+                # drawings touching it below the band's end ("0·5 m" and its arrow beside HL 2023 Q13's poster)
+                grow = True
+                while grow:
+                    grow = False
+                    for f in self.P.figures.get(p, []):
+                        if f.y1 > y1 and f.y0 < end and f.x0 <= x1 + 8 and f.x1 >= x0 - 8 \
+                                and (f.x0 < x0 or f.x1 > x1):
+                            x0, x1, end, grow = min(x0, f.x0), max(x1, f.x1), max(end, f.y1), True
                 # the figure's own labels just under it ("4 cm" below the candle)
                 labels = [l for l in self.P.lines[p] if l.x0 >= x0 - 6 and l.x1 <= x1 + 6 and end - 2 <= l.y0 <= end + 16]
                 end = max([end] + [l.y1 for l in labels])
-                out.append((p, y1 - 3, end + 4, (x0 - 6, x1 + 6)))
+                out.append((p, shown, end + 4, (x0 - 6, x1 + 6)))
         return [b for b in out if b[2] - b[1] > 4]
 
     def unit_bands(self, parts):
         """Every band of a unit, in print order; a figure's continuation is dropped where a full
         band of the same unit already shows that stretch of the page."""
         bands = [b for _, _, segs in self.pieces(parts) for b in self.bands(segs)]
-        full = [b for b in bands if b[3] is None]
+        full = merge_bands(sorted((b for b in bands if b[3] is None), key=lambda b: (b[0], b[1])))
         return [b for b in bands if b[3] is None or not any(
             f[0] == b[0] and f[1] <= b[1] + 4 and f[2] >= b[2] - 4 for f in full)]
 
@@ -363,14 +399,15 @@ def merge_bands(bands):
     return out
 
 
-def render(doc, bands, out_png, zoom=2.0, gap_px=18):
+def render(doc, bands, out_png, zoom=2.0, gap_px=18, wide=()):
     """Stack bands of `doc` into one PNG; a cut between non-touching bands leaves a white gap.
-    A band with an x-range shows only that range (the rest stays white), at its own place."""
+    A band with an x-range shows only that range (the rest stays white), at its own place.
+    `wide`: pages whose print runs past CLIP_X's right edge ("0·5 m" beside HL 2023 Q13's poster), shown to WIDE_X1."""
     bands = merge_bands(bands)
     pix = []
     for p, y0, y1, xr in bands:
         page = doc[p - 1]
-        clip = fitz.Rect(CLIP_X[0], y0, CLIP_X[1], y1)
+        clip = fitz.Rect(CLIP_X[0], y0, WIDE_X1 if p in wide else CLIP_X[1], y1)
         pm = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=clip, alpha=False)
         if xr is not None:
             ox, oy = pm.x, pm.y                 # a clipped pixmap keeps the page's coordinates

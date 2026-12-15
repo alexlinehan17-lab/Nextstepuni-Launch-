@@ -40,6 +40,7 @@ def _runs(page):
 
 def derive(paths):
     seen = defaultdict(Counter)
+    printed = set()                                       # every id the documents print, cleanly sighted or not
     for path in paths:
         with fitz.open(path) as doc:
             for page in doc:
@@ -49,6 +50,7 @@ def derive(paths):
                     for uc, gid, *_ in tr['chars']:
                         if gid < 0:
                             continue
+                        printed.add(gid)
                         c = chr(uc) if uc > 0 and uc != 0xFFFD else ''
                         if c and (first or c != prev):
                             seen[gid][c] += 1
@@ -92,6 +94,12 @@ def derive(paths):
                         c = _char(fam, g - start)
                         if c:
                             out[str(g)] = {'c': c, 'inferred': f'{fam} run from {start}', 'sightings': doubtful.pop(str(g))}
+                    elif str(g) not in out and g in printed:
+                        # printed only inside a run that repeats its first letter (OL 2023 p11 "Ava", "Jakub":
+                        # 1874 and 1873 between 1872 = t and 1875 = w), so never sighted cleanly
+                        c = _char(fam, g - start)
+                        if c:
+                            out[str(g)] = {'c': c, 'inferred': f'{fam} run from {start}', 'sightings': {}}
     return out, doubtful
 
 
@@ -151,12 +159,26 @@ def fix_table(page, table):
                 continue
             key = (round(origin[0], 1), round(origin[1], 1))
             trace.setdefault(key, []).append(table.get(gid, '\ufffd'))
+    # Plain Cambria shares Cambria Math's font collection and glyph ids. A plain Cambria glyph the text
+    # layer cannot name (U+FFFD in the trace; HL 2023 p18 prints the decimal point of "1·5%" as id 3401,
+    # read "\u0d49") takes the derived character for its id; every other plain Cambria character stays.
+    plain = {}
+    for tr in page.get_texttrace():
+        if 'Cambria' in tr['font'] and FONT not in tr['font']:
+            for uc, gid, origin, *_ in tr['chars']:
+                if uc == 0xFFFD and gid in table:
+                    plain[(round(origin[0], 1), round(origin[1], 1))] = table[gid]
     fix, used = {}, set()
     raw = page.get_text('rawdict')
     for bi, b in enumerate(raw['blocks']):
         for li, l in enumerate(b.get('lines', [])):
             for si, s in enumerate(l['spans']):
                 if FONT not in s['font']:
+                    if plain and 'Cambria' in s['font']:
+                        for ci, c in enumerate(s['chars']):
+                            key = (round(c['origin'][0], 1), round(c['origin'][1], 1))
+                            if key in plain:
+                                fix[(bi, li, si, ci)] = plain[key]
                     continue
                 for ci, c in enumerate(s['chars']):
                     key = (round(c['origin'][0], 1), round(c['origin'][1], 1))
