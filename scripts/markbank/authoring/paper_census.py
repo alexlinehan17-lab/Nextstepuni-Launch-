@@ -524,6 +524,9 @@ JUNIOR_SUBJECTS = {
     # walker missed 2026 Higher Question 7, whose head ("Question 7", two
     # trailing spaces) sits below the poem's footnotes on page 20.
     'jc-english': {'mode': 'merged', 'walker': 'jce'},
+    # One paper per level (T2): Roinn A listening, Roinn B reading and
+    # writing, read by the Irish lane's own walker (census_jc_irish).
+    'jc-irish': {'mode': 'merged', 'walker': 'jci'},
 }
 
 
