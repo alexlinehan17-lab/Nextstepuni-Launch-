@@ -1,0 +1,72 @@
+{
+  "status": "Original pages prepared; no new scoring approval or source mutation",
+  "candidateInventorySha256": "195cefff9ed83ef8bb7e7930a30cb08a0ff117f09ba60229db9bc472422fd8ec",
+  "sourcePdfs": {
+    "2026-hl": {
+      "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/examiner-reports/physics-and-chemistry/schemes/2026-hl.pdf",
+      "sha256": "196d9279224254233ca7ea52fdd359840904de277e622ed2185dec275e97ddb5"
+    }
+  },
+  "sourceImages": {
+    "2026-hl-scheme9.png": "916cee0789239e9fb032d37462b417434e818c49dd18ad3d8b2d02cb171e5a24"
+  },
+  "units": {
+    "pc-2026-hl-q3-b-iv": {
+      "questionRef": "2026 HL Q3(b)(iv)",
+      "pages": [
+        9
+      ],
+      "reprint": [
+        [
+          9,
+          "Use your graph to determine the refractive index of the material."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "slope = n / slope formula",
+          "cell": null,
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.4018325805664,
+            423.8852844238281,
+            349.2784423828125,
+            434.8652648925781
+          ]
+        },
+        {
+          "text": "n = 1.4 [maximum of 4 marks if graph not used]",
+          "cell": "[4+2]",
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.4018325805664,
+            439.30560302734375,
+            412.6527404785156,
+            450.28558349609375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "slope = n / slope formula",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "n = 1.4 [maximum of 4 marks if graph not used]",
+          "marks": 2
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and condition scope await personal review"
+    }
+  },
+  "problems": [],
+  "limits": "This packet is evidence only. Read each printed condition and its scope before changing controls. Retain all identities and published totals. Previously confirmed titration/table repairs retain their existing receipts."
+}

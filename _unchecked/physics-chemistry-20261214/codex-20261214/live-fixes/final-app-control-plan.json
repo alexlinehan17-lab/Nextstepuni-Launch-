@@ -1,0 +1,1035 @@
+{
+  "status": "Prepared only; no new final app acceptance",
+  "sourceTargets": 144,
+  "scoringControlTargets": 81,
+  "combinedTargets": 211,
+  "requiredDeviceThemePairs": 844,
+  "controls": {
+    "pc-2025-hl-q10-a-ii": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-a": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-b": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-d": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-e": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-f": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-g": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-h": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-i": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-j": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-k": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-l": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-n": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-p": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q1-r": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q5-b-v": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q5-b-vi": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q5-b-vii": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q6-b-iv": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q4-b-iii": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        9
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q7-a": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q7-h": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q7-j": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q7-l": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q7-m": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q7-o": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q7-p": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q7-q": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q11-b-i": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-a": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-b": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-c": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-d": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-e": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-f": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-g": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-i": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-j": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-k": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-m": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-n": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-o": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q1-q": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q2-a-iii": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q6-b-i": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q6-b-ii": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q6-d-i": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q7-g": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q7-i": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q7-o": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q7-p": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q7-r": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q9-b-i": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q9-b-vi": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q11-a-ii": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q11-b-iv": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q12-b-ii": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q12-b-iii": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q12-c-iv": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q12-c-v": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-ol-q2-a-i": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        5
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q7-k": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2025-ol-q7-r": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Reveal; verify exact available awards; select each and observe total. Capture a nonzero partial and final full award on both devices/themes. Keep current source wording/figures."
+    },
+    "pc-2026-hl-q9-c-iii": {
+      "kind": "alternative route",
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "0.00333 × 16.65 // (Mₐ ×25)/1",
+          "marks": 5,
+          "route": "worked calculation",
+          "contextNote": "The scheme prints 0.00333 × 16.65 ÷ 1000 and gives 0.1332 M. Both are retained as printed."
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "÷ 1000 // (0.2 ×16.65)/1",
+          "marks": 2,
+          "route": "worked calculation"
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "0.1332 (M) / 0.13",
+          "marks": 2,
+          "contextNote": "[award 3 marks if formula given with no other calculations]",
+          "route": "worked calculation"
+        },
+        {
+          "id": "r4",
+          "kind": "criterion",
+          "verbatim": "[award 3 marks if formula given with no other calculations]",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            3
+          ],
+          "route": "formula only",
+          "alone": true
+        }
+      ],
+      "totalMarks": 9,
+      "required": "Reveal; select every published route/award through visible controls, verify totals and clearing of other routes. Capture representative partial/full states on both devices/themes; no hidden-state injection."
+    },
+    "pc-2026-ol-q10-c-iii": {
+      "kind": "alternative route",
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "(19.8)(1.6)/1",
+          "marks": 3,
+          "route": "worked calculation"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "(20.0)(M2)/1",
+          "marks": 3,
+          "route": "worked calculation"
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "≈1.6 (M)",
+          "marks": 3,
+          "contextNote": "[correct formula only…. max 6 marks]",
+          "route": "worked calculation"
+        },
+        {
+          "id": "r4",
+          "kind": "criterion",
+          "verbatim": "[correct formula only…. max 6 marks]",
+          "marks": 6,
+          "permittedMarks": [
+            0,
+            6
+          ],
+          "route": "formula only",
+          "alone": true
+        }
+      ],
+      "totalMarks": 9,
+      "required": "Reveal; select every published route/award through visible controls, verify totals and clearing of other routes. Capture representative partial/full states on both devices/themes; no hidden-state injection."
+    },
+    "pc-2026-ol-q3-c-i": {
+      "kind": "alternative route",
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "ray emerging through F",
+          "marks": 3,
+          "route": "drawn rays"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "ray emerging parallel",
+          "marks": 3,
+          "contextNote": "[accept partial answer for 3]",
+          "route": "drawn rays"
+        },
+        {
+          "id": "r3",
+          "kind": "criterion",
+          "verbatim": "[accept partial answer for 3]",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            3
+          ],
+          "route": "partial answer",
+          "alone": true
+        }
+      ],
+      "totalMarks": 6,
+      "required": "Reveal; select every published route/award through visible controls, verify totals and clearing of other routes. Capture representative partial/full states on both devices/themes; no hidden-state injection."
+    },
+    "pc-2026-ol-q4-a-iv": {
+      "kind": "alternative route",
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "place unmarked thermometer in crushed ice and water",
+          "marks": 2,
+          "route": "written method"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "place unmarked thermometer in the boiling water",
+          "marks": 2,
+          "contextNote": "[Note: full marks may be awarded for a suitable labelled diagram]",
+          "route": "written method"
+        },
+        {
+          "id": "r3",
+          "kind": "criterion",
+          "verbatim": "[Note: full marks may be awarded for a suitable labelled diagram]",
+          "marks": 4,
+          "permittedMarks": [
+            0,
+            4
+          ],
+          "route": "labelled diagram"
+        }
+      ],
+      "totalMarks": 4,
+      "required": "Reveal; select every published route/award through visible controls, verify totals and clearing of other routes. Capture representative partial/full states on both devices/themes; no hidden-state injection."
+    },
+    "pc-2026-ol-q7-m": {
+      "kind": "alternative route",
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "pH = –log(0.018) / pH = –log(H⁺)",
+          "marks": 4,
+          "route": "worked calculation"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "= 1.7",
+          "marks": 2,
+          "contextNote": "[3 marks for partial answer]",
+          "route": "worked calculation"
+        },
+        {
+          "id": "r3",
+          "kind": "criterion",
+          "verbatim": "[3 marks for partial answer]",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            3
+          ],
+          "route": "partial answer",
+          "alone": true
+        }
+      ],
+      "totalMarks": 6,
+      "required": "Reveal; select every published route/award through visible controls, verify totals and clearing of other routes. Capture representative partial/full states on both devices/themes; no hidden-state injection."
+    },
+    "pc-2025-ol-q7-f": {
+      "kind": "alternative route",
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "water / ammonia / alcohols / carboxylic acids / DNA etc.",
+          "marks": null,
+          "group": {
+            "claimMax": 1,
+            "perOption": 6,
+            "options": [
+              "water",
+              "ammonia",
+              "alcohols",
+              "carboxylic acids",
+              "DNA etc."
+            ]
+          },
+          "route": "named substance"
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "[accept partial answer for 3]",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            3
+          ],
+          "route": "partial answer",
+          "alone": true
+        }
+      ],
+      "totalMarks": 6,
+      "required": "Reveal; select every published route/award through visible controls, verify totals and clearing of other routes. Capture representative partial/full states on both devices/themes; no hidden-state injection."
+    },
+    "pc-2026-ol-q1-r": {
+      "kind": "alternative route",
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "fission / fusion",
+          "marks": null,
+          "group": {
+            "claimMax": 2,
+            "perOption": 4,
+            "options": [
+              "fission",
+              "fusion"
+            ],
+            "perOptionSteps": [
+              4,
+              2
+            ]
+          },
+          "route": "named processes"
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "[accept partial answer for 3]",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            3
+          ],
+          "route": "partial answer",
+          "alone": true
+        }
+      ],
+      "totalMarks": 6,
+      "required": "Reveal; select every published route/award through visible controls, verify totals and clearing of other routes. Capture representative partial/full states on both devices/themes; no hidden-state injection."
+    },
+    "pc-2026-ol-q10-c-ii": {
+      "kind": "alternative route",
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "pink",
+          "marks": 3,
+          "route": "phenolphthalein"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "to colourless",
+          "marks": 3,
+          "contextNote": "[3 marks if correct colours reversed]",
+          "route": "phenolphthalein"
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "yellow or orange",
+          "marks": 3,
+          "route": "methyl-orange"
+        },
+        {
+          "id": "r4",
+          "kind": "point",
+          "verbatim": "pink or red",
+          "marks": 3,
+          "contextNote": "[3 marks if correct colours reversed]",
+          "route": "methyl-orange"
+        },
+        {
+          "id": "r5",
+          "kind": "criterion",
+          "verbatim": "[3 marks if correct colours reversed]",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            3
+          ],
+          "route": "colours reversed",
+          "alone": true
+        }
+      ],
+      "totalMarks": 6,
+      "required": "Reveal; select every published route/award through visible controls, verify totals and clearing of other routes. Capture representative partial/full states on both devices/themes; no hidden-state injection."
+    },
+    "pc-2026-ol-q3-a-ii": {
+      "kind": "row deduction",
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "A = incident",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "B = normal /perpendicular",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "kind": "criterion",
+          "verbatim": "C = refracted",
+          "marks": 3,
+          "contextNote": "[reflected instead of refracted -1]",
+          "permittedMarks": [
+            0,
+            2,
+            3
+          ]
+        }
+      ],
+      "totalMarks": 9,
+      "required": "Reveal; select every published route/award through visible controls, verify totals and clearing of other routes. Capture representative partial/full states on both devices/themes; no hidden-state injection."
+    },
+    "pc-2025-ol-q10-c-iii": {
+      "kind": "formula-only route",
+      "totalMarks": 9,
+      "alternativeAward": 4,
+      "required": "Select formula-only4; switch to worked calculation9; ensure no13 or replacement of calculation3 by4. Actual route changes bothdevices/themes."
+    },
+    "pc-2025-ol-q10-c-iv": {
+      "kind": "scalar",
+      "row": "r1",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "required": "Select0/3/6 and verify exact totals on bothdevices/themes."
+    },
+    "pc-2025-ol-q12-b-i": {
+      "kind": "matching menu",
+      "totalMarks": 21,
+      "required": "Inspect all7 complete matching descriptions including restored D/F, retain ladder6+5+2+2+2+2+2; exercise a first choice and full selection on bothdevices/themes."
+    },
+    "pc-2025-hl-q3-c-ii": {
+      "kind": "conditional cap pending shared contract/scope",
+      "required": "Preserve three rows and total9; represent the whole-card conditional cap without assigning that cap separately to individual rows. Shared control contract must be checked before authoring.",
+      "status": "Do not capture/accept until source scope and shared support are settled."
+    },
+    "pc-2025-ol-q4-b-ii": {
+      "kind": "conditional cap pending shared contract/scope",
+      "required": "Retain all three rows and six individual point increments. Add whole-card conditional cap9, never cap each row independently.",
+      "status": "Do not capture/accept until source scope and shared support are settled."
+    },
+    "pc-2025-ol-q6-b-ii": {
+      "kind": "conditional cap pending shared contract/scope",
+      "required": "Retain all three published rows and total12; add whole-card conditional cap6, never per-row6.",
+      "status": "Do not capture/accept until source scope and shared support are settled."
+    },
+    "pc-2026-ol-q2-b-i": {
+      "kind": "conditional cap pending shared contract/scope",
+      "required": "The3×1 form appears to modify the six plotted-point increments, while placement follows the graph rows. Preserve all rows/total; ask shared owner to confirm scope from original page before implementing a row or whole-card cap. Regardless, plotted points need0–6 individual increments.",
+      "status": "Do not capture/accept until source scope and shared support are settled."
+    },
+    "pc-2026-ol-q4-b-i": {
+      "kind": "conditional cap pending shared contract/scope",
+      "required": "The3×1 form appears to modify the six plotted-point increments, while placement follows the graph rows. Preserve all rows/total; ask shared owner to confirm scope from original page before implementing a row or whole-card cap. Regardless, plotted points need0–6 individual increments.",
+      "status": "Do not capture/accept until source scope and shared support are settled."
+    },
+    "pc-2026-hl-q3-b-iv": {
+      "kind": "inline cap pending original-source verification",
+      "required": "Original maximum4 ifgraphnotused requires source review before authoring; preserve6total.",
+      "status": "Source evidence queued; no confirmed repair/control yet."
+    }
+  },
+  "reusePolicy": "Retain a personally accepted question/source view only if final per-card rendered payload, assets and relevant rendering code match the bound859a evidence exactly. Scoring changes still need actual final controls. Do not recapture unchanged opened source pages without a relevant change. Revised source stacks/figure bindings and4booklet attachments always need final views.",
+  "execution": "Separate source-repair and scoring-interaction capture queues; at most8cards perheavy group, oneworker and resource guard. Do not alter/restart running137-card capture queue."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "Prepared only; await canonical alternative-award trial before execution",
+  "tests": 11,
+  "coverage": [
+    "Eight exact route totals, invalid numeric awards and stale cross-route claims",
+    "32 formula-only versus worked-calculation claim states",
+    "12 valid label-C deduction combinations plus invalid values"
+  ],
+  "limits": "Real existing scorer preflight over canonical in-memory rows; final compiled deck and actual app views remain owed"
+}

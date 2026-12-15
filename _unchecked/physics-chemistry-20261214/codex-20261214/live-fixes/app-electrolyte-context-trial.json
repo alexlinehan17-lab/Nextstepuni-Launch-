@@ -1,0 +1,21 @@
+{
+  "status": "Canonical in-memory trial accepted; full prior copper-sulfate instruction restored; all other fields exact; active preview unchanged",
+  "cards": 172,
+  "coveredParts": 183,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q10(b)(v)": {
+      "stem": [
+        "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
+        "Identify the two ions formed when copper(II) sulfate dissociates in solution."
+      ]
+    }
+  },
+  "changedCard": "pc-2026-hl-q10-b-v",
+  "changedField": "One exact prior question restored in full instead of its tail fragment; all other fields and171 other cards exact"
+}

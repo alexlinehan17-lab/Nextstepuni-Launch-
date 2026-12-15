@@ -1,0 +1,865 @@
+{
+  "status": "Source-approved alternative routes and C-label deduction; canonical/scorer/app/release gates remain",
+  "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+  "sourceEvidence": {
+    "evidence.json": "b47330a931cc70488447632c050a7e60f73fb4c80703ea60ba9b9f83a1aaf262",
+    "additional-evidence.json": "824a7b1c1ef44e1a3ca25d26ddbf0c7555170087868b9a73e60cf3a28b4376b7",
+    "further-evidence.json": "a5d3dbdb2a963c71f41f698caeb6e184ad8dd4d109ac2595ef882b561bbe18a5"
+  },
+  "cards": {
+    "pc-2026-hl-q9-c-iii": {
+      "sourceDecision": {
+        "image": "2026-hl-scheme18.png",
+        "status": "Missing published formula-only alternative confirmed",
+        "published": "Worked calculation5+2+2,total9; award3 if formula given with no other calculations.",
+        "repairScope": "Preserve all three existing priced rows and printed numerical inconsistency. Add mutually exclusive formula-only3 route under the printed no-other-calculations condition; never add3 to earned calculation credit.",
+        "sourceImageSha256": "897199e9d54220910be4253ebd7fe43f886fc420d33651387a2b0884082f74b4",
+        "sourceUnit": "2026 HL Q9(c)(iii)",
+        "formulaOnly": 3
+      },
+      "year": 2026,
+      "level": "hl",
+      "label": "Q9(c)(iii)",
+      "rowsRecipe": [
+        [
+          "pt",
+          0,
+          5,
+          {
+            "route": "worked calculation",
+            "note": "The scheme prints 0.00333 × 16.65 ÷ 1000 and gives 0.1332 M. Both are retained as printed."
+          }
+        ],
+        [
+          "pt",
+          1,
+          2,
+          {
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "pt",
+          2,
+          2,
+          {
+            "note": 0,
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "region",
+          18,
+          [
+            [
+              111.90036010742188,
+              355.00482177734375,
+              388.5219421386719,
+              368.98480224609375
+            ]
+          ],
+          3,
+          {
+            "route": "formula only",
+            "permittedMarks": [
+              0,
+              3
+            ],
+            "alone": true
+          }
+        ]
+      ],
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "0.00333 × 16.65 // (Mₐ ×25)/1",
+          "marks": 5,
+          "route": "worked calculation",
+          "contextNote": "The scheme prints 0.00333 × 16.65 ÷ 1000 and gives 0.1332 M. Both are retained as printed."
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "÷ 1000 // (0.2 ×16.65)/1",
+          "marks": 2,
+          "route": "worked calculation"
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "0.1332 (M) / 0.13",
+          "marks": 2,
+          "contextNote": "[award 3 marks if formula given with no other calculations]",
+          "route": "worked calculation"
+        },
+        {
+          "id": "r4",
+          "kind": "criterion",
+          "verbatim": "[award 3 marks if formula given with no other calculations]",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            3
+          ],
+          "route": "formula only",
+          "alone": true
+        }
+      ],
+      "newRow": "r4",
+      "alternativeRoute": "formula only",
+      "alternativeAward": 3,
+      "alone": true,
+      "unchangedTotal": 9
+    },
+    "pc-2026-ol-q10-c-iii": {
+      "sourceDecision": {
+        "image": "2026-ol-scheme17.png",
+        "status": "Missing published formula-only alternative confirmed",
+        "published": "Worked calculation3+3+3,total9; correct formula only maximum6.",
+        "repairScope": "Preserve three existing rows and total9. Add a mutually exclusive formula-only6 route with the exact source condition; never add6 to calculation credit.",
+        "sourceImageSha256": "3398f6642b98fee262150d74acd9d90e19bc8c9ccf18fa9f933f4a084096e85a",
+        "sourceUnit": "2026 OL Q10(c)(iii)",
+        "formulaOnly": 6
+      },
+      "year": 2026,
+      "level": "ol",
+      "label": "Q10(c)(iii)",
+      "rowsRecipe": [
+        [
+          "pt",
+          0,
+          3,
+          {
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "pt",
+          1,
+          3,
+          {
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "pt",
+          2,
+          3,
+          {
+            "note": 0,
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "region",
+          17,
+          [
+            [
+              111.89920043945312,
+              617.7440185546875,
+              291.4927062988281,
+              631.7239990234375
+            ]
+          ],
+          6,
+          {
+            "route": "formula only",
+            "permittedMarks": [
+              0,
+              6
+            ],
+            "alone": true
+          }
+        ]
+      ],
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "(19.8)(1.6)/1",
+          "marks": 3,
+          "route": "worked calculation"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "(20.0)(M2)/1",
+          "marks": 3,
+          "route": "worked calculation"
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "≈1.6 (M)",
+          "marks": 3,
+          "contextNote": "[correct formula only…. max 6 marks]",
+          "route": "worked calculation"
+        },
+        {
+          "id": "r4",
+          "kind": "criterion",
+          "verbatim": "[correct formula only…. max 6 marks]",
+          "marks": 6,
+          "permittedMarks": [
+            0,
+            6
+          ],
+          "route": "formula only",
+          "alone": true
+        }
+      ],
+      "newRow": "r4",
+      "alternativeRoute": "formula only",
+      "alternativeAward": 6,
+      "alone": true,
+      "unchangedTotal": 9
+    },
+    "pc-2026-ol-q3-c-i": {
+      "sourceDecision": {
+        "image": "2026-ol-scheme8.png",
+        "status": "Whole-answer partial alternative needs explicit route",
+        "published": "Two rays3+3,total6; accept partial answer for3.",
+        "repairScope": "Retain both original ray rows. One fully correct ray already earns3; allow a separate whole-answer partial3 without asserting a fully correct ray or adding it to regular credit. Preserve labelled source figure.",
+        "sourceImageSha256": "13f0e38f0f086df16fdcb2a52cddf439c3b1736c7a2637f7b10256417ffea079",
+        "sourceUnit": "2026 OL Q3(c)(i)",
+        "partialRoute": 3
+      },
+      "year": 2026,
+      "level": "ol",
+      "label": "Q3(c)(i)",
+      "rowsRecipe": [
+        [
+          "pt",
+          0,
+          3,
+          {
+            "route": "drawn rays"
+          }
+        ],
+        [
+          "pt",
+          1,
+          3,
+          {
+            "note": 0,
+            "route": "drawn rays"
+          }
+        ],
+        [
+          "region",
+          8,
+          [
+            [
+              408.0032653808594,
+              484.9542541503906,
+              542.6513671875,
+              498.9342346191406
+            ]
+          ],
+          3,
+          {
+            "route": "partial answer",
+            "permittedMarks": [
+              0,
+              3
+            ],
+            "alone": true
+          }
+        ]
+      ],
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "ray emerging through F",
+          "marks": 3,
+          "route": "drawn rays"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "ray emerging parallel",
+          "marks": 3,
+          "contextNote": "[accept partial answer for 3]",
+          "route": "drawn rays"
+        },
+        {
+          "id": "r3",
+          "kind": "criterion",
+          "verbatim": "[accept partial answer for 3]",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            3
+          ],
+          "route": "partial answer",
+          "alone": true
+        }
+      ],
+      "newRow": "r3",
+      "alternativeRoute": "partial answer",
+      "alternativeAward": 3,
+      "alone": true,
+      "unchangedTotal": 6
+    },
+    "pc-2026-ol-q4-a-iv": {
+      "sourceDecision": {
+        "image": "2026-ol-scheme9.png",
+        "status": "Published full-credit diagram alternative needs explicit route",
+        "published": "Two written steps2+2,total4; full marks may be awarded for suitable labelled diagram.",
+        "repairScope": "Preserve the two written steps and total4. Add one mutually exclusive suitable-labelled-diagram route4 lifted from the original note; never add diagram4 to written marks.",
+        "sourceImageSha256": "a5331a4b00e6a9e3c6d9225539ecc18efddcfe3851bace5b39dded04ff6f27c6",
+        "sourceUnit": "2026 OL Q4(a)(iv)",
+        "fullAlternative": 4
+      },
+      "year": 2026,
+      "level": "ol",
+      "label": "Q4(a)(iv)",
+      "rowsRecipe": [
+        [
+          "pt",
+          0,
+          2,
+          {
+            "route": "written method"
+          }
+        ],
+        [
+          "pt",
+          1,
+          2,
+          {
+            "note": 0,
+            "route": "written method"
+          }
+        ],
+        [
+          "region",
+          9,
+          [
+            [
+              111.90139770507812,
+              292.65936279296875,
+              419.545654296875,
+              306.63934326171875
+            ]
+          ],
+          4,
+          {
+            "route": "labelled diagram",
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      ],
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "place unmarked thermometer in crushed ice and water",
+          "marks": 2,
+          "route": "written method"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "place unmarked thermometer in the boiling water",
+          "marks": 2,
+          "contextNote": "[Note: full marks may be awarded for a suitable labelled diagram]",
+          "route": "written method"
+        },
+        {
+          "id": "r3",
+          "kind": "criterion",
+          "verbatim": "[Note: full marks may be awarded for a suitable labelled diagram]",
+          "marks": 4,
+          "permittedMarks": [
+            0,
+            4
+          ],
+          "route": "labelled diagram"
+        }
+      ],
+      "newRow": "r3",
+      "alternativeRoute": "labelled diagram",
+      "alternativeAward": 4,
+      "alone": false,
+      "unchangedTotal": 4
+    },
+    "pc-2026-ol-q7-m": {
+      "sourceDecision": {
+        "image": "2026-ol-scheme13.png",
+        "status": "Whole-answer partial alternative needs explicit route",
+        "published": "Formula4+result2,total6; partial answer3.",
+        "repairScope": "Preserve both priced rows. Offer a mutually exclusive whole-answer partial3 with its exact note; do not attach3 to the2-mark result row or add3 to regular credit.",
+        "sourceImageSha256": "91918c6572ee859ea8a54176651dd00d29653364fc685d34500f3ed4513d8aa1",
+        "sourceUnit": "2026 OL Q7(m)",
+        "partialRoute": 3
+      },
+      "year": 2026,
+      "level": "ol",
+      "label": "Q7(m)",
+      "rowsRecipe": [
+        [
+          "pt",
+          0,
+          4,
+          {
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "pt",
+          1,
+          2,
+          {
+            "note": 0,
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "region",
+          13,
+          [
+            [
+              409.2574462890625,
+              556.603759765625,
+              542.6043090820312,
+              570.583740234375
+            ]
+          ],
+          3,
+          {
+            "route": "partial answer",
+            "permittedMarks": [
+              0,
+              3
+            ],
+            "alone": true
+          }
+        ]
+      ],
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "pH = –log(0.018) / pH = –log(H⁺)",
+          "marks": 4,
+          "route": "worked calculation"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "= 1.7",
+          "marks": 2,
+          "contextNote": "[3 marks for partial answer]",
+          "route": "worked calculation"
+        },
+        {
+          "id": "r3",
+          "kind": "criterion",
+          "verbatim": "[3 marks for partial answer]",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            3
+          ],
+          "route": "partial answer",
+          "alone": true
+        }
+      ],
+      "newRow": "r3",
+      "alternativeRoute": "partial answer",
+      "alternativeAward": 3,
+      "alone": true,
+      "unchangedTotal": 6
+    },
+    "pc-2025-ol-q7-f": {
+      "sourceDecision": {
+        "image": "2025-ol-scheme13.png",
+        "sourceImageSha256": "8e0a206ae95ff17b24be5a3d05dc19fc57baef4445477bebaa9078abcda36468",
+        "sourceUnit": "2025 OL Q7(f)",
+        "status": "Whole-answer partial alternative needs explicit route",
+        "published": "Existing named menu reaches6; original note accepts partial answer for3.",
+        "repairScope": "Preserve named menu, original selected-answer tariff and total6. Add a mutually exclusive whole-answer partial3 using exact source words; do not price every menu option at3 or add3 to menu credit. Nuclear-reaction note wraps between opposite margins; preserve its complete phrase.",
+        "partialRoute": 3
+      },
+      "year": 2025,
+      "level": "ol",
+      "label": "Q7(f)",
+      "rowsRecipe": [
+        [
+          "any",
+          [
+            0
+          ],
+          1,
+          [
+            6
+          ],
+          {
+            "sep": ",",
+            "route": "named substance"
+          }
+        ],
+        [
+          "region",
+          13,
+          [
+            [
+              395.7585754394531,
+              319.31988525390625,
+              542.8328857421875,
+              334.31988525390625
+            ]
+          ],
+          3,
+          {
+            "route": "partial answer",
+            "permittedMarks": [
+              0,
+              3
+            ],
+            "alone": true
+          }
+        ]
+      ],
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "water / ammonia / alcohols / carboxylic acids / DNA etc.",
+          "marks": null,
+          "group": {
+            "claimMax": 1,
+            "perOption": 6,
+            "options": [
+              "water",
+              "ammonia",
+              "alcohols",
+              "carboxylic acids",
+              "DNA etc."
+            ]
+          },
+          "route": "named substance"
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "[accept partial answer for 3]",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            3
+          ],
+          "route": "partial answer",
+          "alone": true
+        }
+      ],
+      "newRow": "r2",
+      "alternativeRoute": "partial answer",
+      "alternativeAward": 3,
+      "alone": true,
+      "unchangedTotal": 6
+    },
+    "pc-2026-ol-q1-r": {
+      "sourceDecision": {
+        "image": "2026-ol-scheme6.png",
+        "sourceImageSha256": "877fc9133fc0f7409c1ca05cc6b3fc4afbbcf74a74eb5ac556c55acc037fa765",
+        "sourceUnit": "2026 OL Q1(r)",
+        "status": "Whole-answer partial alternative needs explicit route",
+        "published": "Existing named menu reaches6; original note accepts partial answer for3.",
+        "repairScope": "Preserve named menu, original selected-answer tariff and total6. Add a mutually exclusive whole-answer partial3 using exact source words; do not price every menu option at3 or add3 to menu credit. Nuclear-reaction note wraps between opposite margins; preserve its complete phrase.",
+        "partialRoute": 3
+      },
+      "year": 2026,
+      "level": "ol",
+      "label": "Q1(r)",
+      "rowsRecipe": [
+        [
+          "any",
+          [
+            0
+          ],
+          2,
+          [
+            4,
+            2
+          ],
+          {
+            "sep": ",",
+            "route": "named processes"
+          }
+        ],
+        [
+          "region",
+          6,
+          [
+            [
+              453,
+              191,
+              523,
+              205
+            ],
+            [
+              55,
+              204.5,
+              120,
+              218.5
+            ]
+          ],
+          3,
+          {
+            "route": "partial answer",
+            "permittedMarks": [
+              0,
+              3
+            ],
+            "alone": true
+          }
+        ]
+      ],
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "fission / fusion",
+          "marks": null,
+          "group": {
+            "claimMax": 2,
+            "perOption": 4,
+            "options": [
+              "fission",
+              "fusion"
+            ],
+            "perOptionSteps": [
+              4,
+              2
+            ]
+          },
+          "route": "named processes"
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "[accept partial answer for 3]",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            3
+          ],
+          "route": "partial answer",
+          "alone": true
+        }
+      ],
+      "newRow": "r2",
+      "alternativeRoute": "partial answer",
+      "alternativeAward": 3,
+      "alone": true,
+      "unchangedTotal": 6
+    },
+    "pc-2026-ol-q10-c-ii": {
+      "sourceDecision": {
+        "image": "2026-ol-scheme17.png",
+        "sourceImageSha256": "3398f6642b98fee262150d74acd9d90e19bc8c9ccf18fa9f933f4a084096e85a",
+        "sourceUnit": "2026 OL Q10(c)(ii)",
+        "status": "Additional source condition confirmed; canonical trial still owed",
+        "published": "Two separate indicator colour routes3+3 each,total6; correct colours reversed receive3.",
+        "repairScope": "Preserve both complete colour routes and their row IDs. Add one mutually exclusive reversed-colours3 route using exact source words; do not combine colours across indicators or add3 to full-route marks.",
+        "partialRoute": 3
+      },
+      "year": 2026,
+      "level": "ol",
+      "label": "Q10(c)(ii)",
+      "rowsRecipe": [
+        [
+          "pt",
+          0,
+          3,
+          {
+            "piece": 1,
+            "sep": "//",
+            "route": "phenolphthalein"
+          }
+        ],
+        [
+          "pt",
+          1,
+          3,
+          {
+            "piece": 1,
+            "sep": "//",
+            "route": "phenolphthalein",
+            "note": 0
+          }
+        ],
+        [
+          "pt",
+          0,
+          3,
+          {
+            "piece": 2,
+            "sep": "//",
+            "route": "methyl-orange"
+          }
+        ],
+        [
+          "pt",
+          1,
+          3,
+          {
+            "piece": 2,
+            "sep": "//",
+            "route": "methyl-orange",
+            "note": 0
+          }
+        ],
+        [
+          "region",
+          17,
+          [
+            [
+              373.73602294921875,
+              536.0234375,
+              540.087646484375,
+              550.00341796875
+            ]
+          ],
+          3,
+          {
+            "route": "colours reversed",
+            "permittedMarks": [
+              0,
+              3
+            ],
+            "alone": true
+          }
+        ]
+      ],
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "pink",
+          "marks": 3,
+          "route": "phenolphthalein"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "to colourless",
+          "marks": 3,
+          "contextNote": "[3 marks if correct colours reversed]",
+          "route": "phenolphthalein"
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "yellow or orange",
+          "marks": 3,
+          "route": "methyl-orange"
+        },
+        {
+          "id": "r4",
+          "kind": "point",
+          "verbatim": "pink or red",
+          "marks": 3,
+          "contextNote": "[3 marks if correct colours reversed]",
+          "route": "methyl-orange"
+        },
+        {
+          "id": "r5",
+          "kind": "criterion",
+          "verbatim": "[3 marks if correct colours reversed]",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            3
+          ],
+          "route": "colours reversed",
+          "alone": true
+        }
+      ],
+      "newRow": "r5",
+      "alternativeRoute": "colours reversed",
+      "alternativeAward": 3,
+      "alone": true,
+      "unchangedTotal": 6
+    },
+    "pc-2026-ol-q3-a-ii": {
+      "sourceDecision": {
+        "image": "2026-ol-scheme8.png",
+        "sourceImageSha256": "13f0e38f0f086df16fdcb2a52cddf439c3b1736c7a2637f7b10256417ffea079",
+        "sourceUnit": "2026 OL Q3(a)(ii)",
+        "status": "Additional source condition confirmed; canonical trial still owed",
+        "published": "A3+B3+C3,total9; reflected instead of refracted loses1 from C only.",
+        "repairScope": "Preserve A/B rows exactly. C row becomes criterion0/2/3 with original deduction note; no whole-card deduction or unrelated mark change.",
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "row": "r3"
+      },
+      "year": 2026,
+      "level": "ol",
+      "label": "Q3(a)(ii)",
+      "rowsRecipe": [
+        [
+          "pt",
+          0,
+          3
+        ],
+        [
+          "pt",
+          1,
+          3
+        ],
+        [
+          "pt",
+          2,
+          3,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      ],
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "A = incident",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "B = normal /perpendicular",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "kind": "criterion",
+          "verbatim": "C = refracted",
+          "marks": 3,
+          "contextNote": "[reflected instead of refracted -1]",
+          "permittedMarks": [
+            0,
+            2,
+            3
+          ]
+        }
+      ],
+      "changedRow": "r3",
+      "unchangedTotal": 9
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "Four source stacks personally accepted; fifth line-fit follow-up pending; all original5 ink checks passed",
+  "proposalSha256": "c1b97e730f3577452adcadfd007ac691093ad224c11ed7aab0208c0d9abac879",
+  "cards": [
+    "pc-2025-ol-q9-b-iv",
+    "pc-2025-ol-q9-b-v",
+    "pc-2026-hl-q1-m",
+    "pc-2026-hl-q10-b-v",
+    "pc-2026-hl-q10-b-vii"
+  ],
+  "imageSha256": {
+    "sheet-01.png": "7932b1da7cdacfad3435905fecb4850cce5433bb4909423a9a7c4a3d976d1417",
+    "sheet-02.png": "77fc616bea04501f54212e805f562e04ff2762fdf06226d3cfb7f8d3d5336268",
+    "sheet-03.png": "75f977e36bf36caff44a553ac012ac99d5d013cb9473e876e4d9863590182d29",
+    "sheet-04.png": "9b7f5a4a0c32c5a6b02ee977f9c656ea13fff2f6ccc30bd6fbf180c46cdf1dad",
+    "sheet-05.png": "486cb02dbf6a83528d08001f7a2f5e387faaaeee61174dab70e01897ec15914f"
+  },
+  "personalSourceReview": {
+    "pc-2025-ol-q9-b-iv": "Full original context, all apparatus/labels and exact own instruction personally inspected; source accepted; revised app views owed",
+    "pc-2025-ol-q9-b-v": "Full original context, all apparatus/labels and exact own instruction personally inspected; source accepted; revised app views owed",
+    "pc-2026-hl-q1-m": "Full original context, all apparatus/labels and exact own instruction personally inspected; source accepted; revised app views owed",
+    "pc-2026-hl-q10-b-v": "Full original context, all apparatus/labels and exact own instruction personally inspected; source accepted; revised app views owed",
+    "pc-2026-hl-q10-b-vii": "Full original words/diagram personally inspected; narrower remained line needs source-sheet line-fit follow-up68993 before final composition"
+  }
+}

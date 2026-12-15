@@ -1,0 +1,169 @@
+{
+  "status": "Source inventory only; personal interpretation/control review required",
+  "sourcePdfs": {
+    "2025-hl": {
+      "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/examiner-reports/physics-and-chemistry/schemes/2025-hl.pdf",
+      "sha256": "1c3d8cb2a66220aaa208595e84eb42761c15d5d85efe649e08bc0290f194cf52"
+    },
+    "2025-ol": {
+      "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/examiner-reports/physics-and-chemistry/schemes/2025-ol.pdf",
+      "sha256": "ee3f9e7ecd9764667dc099c3dd131e95d03a5af6872e9f9acdc88ab6836ef7df"
+    },
+    "2026-hl": {
+      "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/examiner-reports/physics-and-chemistry/schemes/2026-hl.pdf",
+      "sha256": "196d9279224254233ca7ea52fdd359840904de277e622ed2185dec275e97ddb5"
+    },
+    "2026-ol": {
+      "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/examiner-reports/physics-and-chemistry/schemes/2026-ol.pdf",
+      "sha256": "ae71c87dd25a5dc628a31079139e03286e5893672e6fcc8b4787d8d9a29b979f"
+    }
+  },
+  "alreadyReviewedOrPendingUnits": [
+    "2025-hl-Q3(c)(ii)",
+    "2025-hl-Q9(c)(iv)",
+    "2025-hl-Q10(a)(ii)",
+    "2025-ol-Q1(a)",
+    "2025-ol-Q1(b)",
+    "2025-ol-Q1(d)",
+    "2025-ol-Q1(e)",
+    "2025-ol-Q1(f)",
+    "2025-ol-Q1(g)",
+    "2025-ol-Q1(h)",
+    "2025-ol-Q1(i)",
+    "2025-ol-Q1(j)",
+    "2025-ol-Q1(k)",
+    "2025-ol-Q1(l)",
+    "2025-ol-Q1(n)",
+    "2025-ol-Q1(p)",
+    "2025-ol-Q1(r)",
+    "2025-ol-Q4(b)(ii)",
+    "2025-ol-Q4(b)(iii)",
+    "2025-ol-Q5(b)(v)",
+    "2025-ol-Q5(b)(vi)",
+    "2025-ol-Q5(b)(vii)",
+    "2025-ol-Q6(b)(ii)",
+    "2025-ol-Q6(b)(iv)",
+    "2025-ol-Q7(a)",
+    "2025-ol-Q7(f)",
+    "2025-ol-Q7(h)",
+    "2025-ol-Q7(j)",
+    "2025-ol-Q7(k)",
+    "2025-ol-Q7(l)",
+    "2025-ol-Q7(m)",
+    "2025-ol-Q7(o)",
+    "2025-ol-Q7(p)",
+    "2025-ol-Q7(q)",
+    "2025-ol-Q7(r)",
+    "2025-ol-Q10(c)(iii)",
+    "2025-ol-Q10(c)(iv)",
+    "2025-ol-Q11(b)(i)",
+    "2026-hl-Q3(b)(iv)",
+    "2026-hl-Q9(c)(iii)",
+    "2026-ol-Q1(a)",
+    "2026-ol-Q1(b)",
+    "2026-ol-Q1(c)",
+    "2026-ol-Q1(d)",
+    "2026-ol-Q1(e)",
+    "2026-ol-Q1(f)",
+    "2026-ol-Q1(g)",
+    "2026-ol-Q1(i)",
+    "2026-ol-Q1(j)",
+    "2026-ol-Q1(k)",
+    "2026-ol-Q1(m)",
+    "2026-ol-Q1(n)",
+    "2026-ol-Q1(o)",
+    "2026-ol-Q1(q)",
+    "2026-ol-Q1(r)",
+    "2026-ol-Q2(a)(i)",
+    "2026-ol-Q2(a)(iii)",
+    "2026-ol-Q2(b)(i)",
+    "2026-ol-Q3(c)(i)",
+    "2026-ol-Q4(b)(i)",
+    "2026-ol-Q6(b)(i)",
+    "2026-ol-Q6(b)(ii)",
+    "2026-ol-Q6(d)(i)",
+    "2026-ol-Q7(g)",
+    "2026-ol-Q7(i)",
+    "2026-ol-Q7(m)",
+    "2026-ol-Q7(o)",
+    "2026-ol-Q7(p)",
+    "2026-ol-Q7(r)",
+    "2026-ol-Q9(b)(i)",
+    "2026-ol-Q9(b)(vi)",
+    "2026-ol-Q10(c)(iii)",
+    "2026-ol-Q11(a)(ii)",
+    "2026-ol-Q11(b)(iv)",
+    "2026-ol-Q12(b)(ii)",
+    "2026-ol-Q12(b)(iii)",
+    "2026-ol-Q12(c)(iv)",
+    "2026-ol-Q12(c)(v)"
+  ],
+  "newCandidateUnits": {
+    "2025-ol-Q2(c)(ii)": {
+      "year": 2025,
+      "level": "ol",
+      "label": "Q2(c)(ii)",
+      "cards": [
+        "pc-2025-ol-q2-c-ii"
+      ],
+      "pages": [
+        7
+      ],
+      "tariff": null,
+      "reprint": [
+        [
+          7,
+          "State one precaution to ensure an accurate result."
+        ]
+      ],
+      "answers": [
+        {
+          "text": "avoid parallax error //use accurate timer//smooth sphere etc.",
+          "cell": "[any one] (6)",
+          "note": false,
+          "page": 7,
+          "bbox": [
+            113.3993148803711,
+            651.6595458984375,
+            426.66937255859375,
+            663.6595458984375
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 7,
+          "bbox": [
+            408.9599914550781,
+            668.2047119140625,
+            541.10400390625,
+            679.1846923828125
+          ]
+        }
+      ],
+      "currentRows": {
+        "pc-2025-ol-q2-c-ii": [
+          {
+            "id": "r1",
+            "kind": "anyN",
+            "verbatim": "avoid parallax error / use accurate timer / smooth sphere etc.",
+            "marks": null,
+            "group": {
+              "claimMax": 1,
+              "perOption": 6,
+              "options": [
+                "avoid parallax error",
+                "use accurate timer",
+                "smooth sphere etc."
+              ]
+            }
+          }
+        ]
+      },
+      "status": "Unreviewed source-condition candidate; not a confirmed missing control"
+    }
+  },
+  "unitsWithoutExactCardLabel": [],
+  "limits": "Do not infer an award or change a card from this text match. Preserve published scope and total."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "Ink-boundary checks passed; personal source-render inspection owed",
+  "proposalSha256": "8fcd3eb9a674946e4b6576f405d439b0bc22aa7bd0d031855f5cc66fe5a2df9b",
+  "cards": [
+    "pc-2026-hl-q10-b-vii"
+  ],
+  "imageSha256": {
+    "sheet-01.png": "57e44efdf33fb716812d97c993951820233481cbd0cad228627e342a8d891ff6"
+  }
+}

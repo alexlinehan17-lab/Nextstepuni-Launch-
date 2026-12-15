@@ -1,0 +1,118 @@
+{
+  "status": "Unreviewed inline-condition candidates; not confirmed defects",
+  "cards": {
+    "pc-2026-hl-q1-a": {
+      "questionRef": "2026 HL Q1(a)",
+      "totalMarks": 6,
+      "hits": [
+        {
+          "row": "r1",
+          "field": "verbatim",
+          "text": "a scalar quantity has magnitude only / a vector quantity has (magnitude and) direction"
+        }
+      ],
+      "review": "Text is ordinary answer wording or an explanatory source note, not a new conditional award; no control change proposed"
+    },
+    "pc-2026-hl-q10-a-iv": {
+      "questionRef": "2026 HL Q10(a)(iv)",
+      "totalMarks": 3,
+      "hits": [
+        {
+          "row": "r1",
+          "field": "verbatim",
+          "text": "if electrons are gained by one species another species must lose electrons"
+        }
+      ],
+      "review": "Text is ordinary answer wording or an explanatory source note, not a new conditional award; no control change proposed"
+    },
+    "pc-2026-hl-q11-c-v": {
+      "questionRef": "2026 HL Q11(c)(v)",
+      "totalMarks": 3,
+      "hits": [
+        {
+          "row": "r1",
+          "field": "contextNote",
+          "text": "The scheme prints only \"correct structure\" for this part."
+        }
+      ],
+      "review": "Text is ordinary answer wording or an explanatory source note, not a new conditional award; no control change proposed"
+    },
+    "pc-2026-hl-q11-d-v": {
+      "questionRef": "2026 HL Q11(d)(v)",
+      "totalMarks": 6,
+      "hits": [
+        {
+          "row": "r1",
+          "field": "contextNote",
+          "text": "The scheme prints only \"correct structure\" for this part."
+        }
+      ],
+      "review": "Text is ordinary answer wording or an explanatory source note, not a new conditional award; no control change proposed"
+    },
+    "pc-2026-hl-q3-b-iv": {
+      "questionRef": "2026 HL Q3(b)(iv)",
+      "totalMarks": 6,
+      "hits": [
+        {
+          "row": "r2",
+          "field": "verbatim",
+          "text": "n = 1.4 [maximum of 4 marks if graph not used]"
+        }
+      ],
+      "review": "Source verification queued for the explicit maximum4 if graph not used; no control change yet"
+    },
+    "pc-2026-ol-q7-k": {
+      "questionRef": "2026 OL Q7(k)",
+      "totalMarks": 6,
+      "hits": [
+        {
+          "row": "r1",
+          "field": "verbatim",
+          "text": "contains carbon and hydrogen (only)"
+        }
+      ],
+      "review": "Text is ordinary answer wording or an explanatory source note, not a new conditional award; no control change proposed"
+    },
+    "pc-2025-hl-q6-c-v": {
+      "questionRef": "2025 HL Q6(c)(v)",
+      "totalMarks": 3,
+      "hits": [
+        {
+          "row": "r1",
+          "field": "verbatim",
+          "text": "if coil B is attached to an a.c. supply"
+        }
+      ],
+      "review": "Text is ordinary answer wording or an explanatory source note, not a new conditional award; no control change proposed"
+    },
+    "pc-2025-ol-q11-a-i": {
+      "questionRef": "2025 OL Q11(a)(i)",
+      "totalMarks": 12,
+      "hits": [
+        {
+          "row": "r1",
+          "field": "verbatim",
+          "text": "substance consisting of hydrogen and carbon only"
+        },
+        {
+          "row": "r2",
+          "field": "verbatim",
+          "text": "hydrocarbons with C—C single bonds only"
+        }
+      ],
+      "review": "Text is ordinary answer wording or an explanatory source note, not a new conditional award; no control change proposed"
+    },
+    "pc-2025-ol-q7-e": {
+      "questionRef": "2025 OL Q7(e)",
+      "totalMarks": 6,
+      "hits": [
+        {
+          "row": "r1",
+          "field": "contextNote",
+          "text": "The scheme prints only \"any correct answer\" for this part."
+        }
+      ],
+      "review": "Text is ordinary answer wording or an explanatory source note, not a new conditional award; no control change proposed"
+    }
+  }
+}
