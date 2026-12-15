@@ -1941,4 +1941,977 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The pictures this question asks about, as the examination printed them."
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q4-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-cuir-iul-fior-breagach-habairti-leanas",
+    section: "B", questionRef: "2024 OL Q4(a)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cuir in iúl cé acu fíor nó bréagach atá na habairtí seo a leanas.\nCuir tic (✓) sa bhosca ceart.\n(i) Beidh Kellie Harrington ag caint le Rick O'Shea.\n(ii) Beidh Kellie Harrington i siopa Eason ar an Satharn 7 Iúil.\n(iii) Tá €18 ar chóip den ríomhleabhar.\n(iv) Tá ticéad ag teastáil don imeacht seo.\n(v) Bronnfar cóip shínithe den leabhar ar gach duine a bheidh i láthair.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q4-a-1", kind: "point", verbatim: "Fíor", marks: 2, contextNote: "(i) Beidh Kellie Harrington ag caint le Rick O'Shea." },
+    { id: "q4-a-2", kind: "point", verbatim: "Bréagach", marks: 2, contextNote: "(ii) Beidh Kellie Harrington i siopa Eason ar an Satharn 7 Iúil." },
+    { id: "q4-a-3", kind: "point", verbatim: "Bréagach", marks: 2, contextNote: "(iii) Tá €18 ar chóip den ríomhleabhar." },
+    { id: "q4-a-4", kind: "point", verbatim: "Fíor", marks: 2, contextNote: "(iv) Tá ticéad ag teastáil don imeacht seo." },
+    { id: "q4-a-5", kind: "point", verbatim: "Fíor", marks: 2, contextNote: "(v) Bronnfar cóip shínithe den leabhar ar gach duine a bheidh i láthair." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Kellie Harrington ag caint le Rick O’Shea",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1603,
+                            0.9173,
+                            0.5036
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 6: www.easons.ie, www.dublinlive.ie. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q4-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-feidir-coipeanna-den-leabhar-cheannach",
+    section: "B", questionRef: "2024 OL Q4(b)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cá háit ar féidir cóipeanna den leabhar a cheannach?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q4-b-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":5,"options":["Siopaí","Eason","ar líne","www.leabharmaith.com"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Kellie Harrington ag caint le Rick O’Shea",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1603,
+                            0.9173,
+                            0.5036
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 6: www.easons.ie, www.dublinlive.ie. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q4-c", topicId: "jc-irish-0-1", conceptId: "jc-irish-praghas-choip-den-leabhar-chludach-bog",
+    section: "B", questionRef: "2024 OL Q4(c)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén praghas atá ar chóip den leabhar faoi chlúdach bog?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q4-c-1", kind: "point", verbatim: "€12.00", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Kellie Harrington ag caint le Rick O’Shea",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1603,
+                            0.9173,
+                            0.5036
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 6: www.easons.ie, www.dublinlive.ie. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level, p.12 — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q5", topicId: "jc-irish-0-3", conceptId: "jc-irish-leigh-fogra-scriobh-teachtaireacht-chuig-cara",
+    section: "B", questionRef: "2024 OL Q5",
+    questionText: "Léigh an fógra seo.\nScríobh teachtaireacht chuig cara leat ag insint dó/di faoi chuairt Paul Mescal ar do scoil. Tabhair cuireadh dó/di teacht leat chun Paul Mescal a fheiceáil.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "teachtaireacht",
+                      "label": "Leibhéal na bhfreagraí",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [17,18,19,20],
+                                  "guidance": [
+                                        "Is léir go bhfuil cuireadh á thabhairt ag an iarrthóir sa teachtaireacht atá bunaithe ar an bhfógra thuas",
+                                        "4 phointe luaite",
+                                        "Tuiscint shoiléir léirithe",
+                                        "Tagairtí maithe don bhFógra",
+                                        "Smaointe forbartha go maith",
+                                        "Cumas maith maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [10,11,12,13,14,15,16],
+                                  "guidance": [
+                                        "Scríbhneoireacht mheasartha: stór focal measartha",
+                                        "2-4 phointe luaite",
+                                        "Tuiscint réasúnta léirithe",
+                                        "Tagairtí loma don bhFógra",
+                                        "Smaointe laga agus gan mórán forbartha déanta",
+                                        "Cumas measartha maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9],
+                                  "guidance": [
+                                        "1-4 phointe luaite",
+                                        "Iarracht ar achoimre ar na pointí",
+                                        "Eolas bearnach nó míchruinn nó lochtach",
+                                        "Cumas lag maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the grid it prints: pick the one band that fits your whole message, then a mark inside it."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Fógra",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0874,
+                            0.1093,
+                            0.9072,
+                            0.361
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 7: bunaithe ar fhoinsí éagsúla. An íomhá ar leathanach 7: www.rte.ie. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q6-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-saghas-cursa-luaite-bpostaer-cuir-tic",
+    section: "B", questionRef: "2024 OL Q6(a)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén saghas cúrsa atá luaite ar an bpóstaer?\nCuir tic (✓) leis an bhfreagra ceart.\nIs cúrsa ceoil agus damhsa é.\nIs cúrsa faoi Chonamara é.\nIs cúrsa Gaeilge sa Ghaeltacht é.",
+    questionChoices: ["Is cúrsa ceoil agus damhsa é.","Is cúrsa faoi Chonamara é.","Is cúrsa Gaeilge sa Ghaeltacht é."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-a-1", kind: "point", verbatim: "Is cúrsa Gaeilge sa Ghaeltacht é.", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Cúrsa Gaeilge sa Ghaeltacht",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.079,
+                            0.1105,
+                            0.919,
+                            0.5819
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 8: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 8: www.gaelinn.ie, www.donegaldaily.ie. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q6-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-fhad-mhaireann-cursa-cuir-tic-bhfreagra",
+    section: "B", questionRef: "2024 OL Q6(b)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cá fhad a mhaireann an cúrsa?\nCuir tic (✓) leis an bhfreagra ceart.\nLá amháin\nSeachtain\nDeireadh seachtaine",
+    questionChoices: ["Lá amháin","Seachtain","Deireadh seachtaine"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-b-1", kind: "point", verbatim: "Seachtain", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Cúrsa Gaeilge sa Ghaeltacht",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.079,
+                            0.1105,
+                            0.919,
+                            0.5819
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 8: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 8: www.gaelinn.ie, www.donegaldaily.ie. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q6-c", topicId: "jc-irish-0-1", conceptId: "jc-irish-bheidh-siul-maidin-cuir-tic-bhfreagra",
+    section: "B", questionRef: "2024 OL Q6(c)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cad a bheidh ar siúl ar maidin?\nCuir tic (✓) leis an bhfreagra ceart.\nAmhránaíocht\nDamhsa agus ceol\nRanganna Gaeilge",
+    questionChoices: ["Amhránaíocht","Damhsa agus ceol","Ranganna Gaeilge"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-c-1", kind: "point", verbatim: "Ranganna Gaeilge", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Cúrsa Gaeilge sa Ghaeltacht",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.079,
+                            0.1105,
+                            0.919,
+                            0.5819
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 8: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 8: www.gaelinn.ie, www.donegaldaily.ie. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q6-d", topicId: "jc-irish-0-1", conceptId: "jc-irish-bheidh-siul-trathnona-cuir-tic-bhfreagra",
+    section: "B", questionRef: "2024 OL Q6(d)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cad a bheidh ar siúl sa tráthnóna?\nCuir tic (✓) leis an bhfreagra ceart.\nTuras go hOileáin Árann\nCluichí, snámh agus siúlóidí\nDamhsa, ceol agus amhránaíocht",
+    questionChoices: ["Turas go hOileáin Árann","Cluichí, snámh agus siúlóidí","Damhsa, ceol agus amhránaíocht"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-d-1", kind: "point", verbatim: "Cluichí, snámh agus siúlóidí", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Cúrsa Gaeilge sa Ghaeltacht",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.079,
+                            0.1105,
+                            0.919,
+                            0.5819
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 8: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 8: www.gaelinn.ie, www.donegaldaily.ie. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q6-e", topicId: "jc-irish-0-1", conceptId: "jc-irish-luaigh-imeacht-bheidh-siul-halla-oiche",
+    section: "B", questionRef: "2024 OL Q6(e)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Luaigh imeacht amháin a bheidh ar siúl sa halla san oíche.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-e-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":3,"options":["Damhsa","ceol","amhránaíocht"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Cúrsa Gaeilge sa Ghaeltacht",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.079,
+                            0.1105,
+                            0.919,
+                            0.5819
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 8: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 8: www.gaelinn.ie, www.donegaldaily.ie. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q6-f", topicId: "jc-irish-0-1", conceptId: "jc-irish-bheidh-siul-deireadh-seachtaine",
+    section: "B", questionRef: "2024 OL Q6(f)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cad a bheidh ar siúl ag deireadh na seachtaine?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-f-1", kind: "point", verbatim: "Turas go hOileáin Árann", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Cúrsa Gaeilge sa Ghaeltacht",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.079,
+                            0.1105,
+                            0.919,
+                            0.5819
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 8: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 8: www.gaelinn.ie, www.donegaldaily.ie. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q6-g", topicId: "jc-irish-0-1", conceptId: "jc-irish-costas-gcursa",
+    section: "B", questionRef: "2024 OL Q6(g)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén costas atá ar an gcúrsa?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-g-1", kind: "point", verbatim: "€300", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Cúrsa Gaeilge sa Ghaeltacht",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.079,
+                            0.1105,
+                            0.919,
+                            0.5819
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 8: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 8: www.gaelinn.ie, www.donegaldaily.ie. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q6-h", topicId: "jc-irish-0-1", conceptId: "jc-irish-spriocdhata-chun-claru-don-chursa",
+    section: "B", questionRef: "2024 OL Q6(h)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cad é an spriocdháta chun clárú don chúrsa?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-h-1", kind: "point", verbatim: "18 Meitheamh 2024", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Cúrsa Gaeilge sa Ghaeltacht",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.079,
+                            0.1105,
+                            0.919,
+                            0.5819
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 8: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 8: www.gaelinn.ie, www.donegaldaily.ie. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q6-i", topicId: "jc-irish-0-1", additionalTopicIds: ["jc-irish-0-3"], conceptId: "jc-irish-mhaith-freastal-chursa-gaeilge-ghaeltacht-tabhair",
+    section: "B", questionRef: "2024 OL Q6(i)",
+    questionText: "Ar mhaith leat féin freastal ar chúrsa Gaeilge sa Ghaeltacht? Tabhair cúis amháin le do fhreagra.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q6-i-1", kind: "point", verbatim: "Freagra: Ba mhaith / níor mhaith", marks: 3 },
+    { id: "q6-i-2", kind: "point", verbatim: "Fáth: Fáth ar bith ciallmhar", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Cúrsa Gaeilge sa Ghaeltacht",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.079,
+                            0.1105,
+                            0.919,
+                            0.5819
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 8: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 8: www.gaelinn.ie, www.donegaldaily.ie. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q7-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-aois-bhi-taylor-swift-nuair-thosaigh",
+    section: "B", questionRef: "2024 OL Q7(a)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén aois a bhí Taylor Swift nuair a thosaigh sí ag seinm an ghiotáir? (Alt 1)\nCuir tic (✓) leis an bhfreagra ceart.\n12 bhliain d'aois\n13 bliana d'aois\n14 bliana d'aois",
+    questionChoices: ["12 bhliain d'aois","13 bliana d'aois","14 bliana d'aois"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-a-1", kind: "point", verbatim: "12 bhliain d'aois", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Taylor Swift: Réalta Cheoil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1116,
+                            0.919,
+                            0.6223
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.britanica.com, www.rollingstone.com. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q7-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-mbionn-lan-daoine-eisteacht-ceol-taylor",
+    section: "B", questionRef: "2024 OL Q7(b)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "An mbíonn a lán daoine ag éisteacht le ceol Taylor Swift gach lá? (Alt 1)\nCuir tic (✓) leis an bhfreagra ceart.\nBíonn cúpla duine ag éisteacht le ceol Taylor Swift.\nBíonn roinnt daoine ag éisteacht le ceol Taylor Swift.\nBíonn na milliúin duine ag éisteacht le ceol Taylor Swift.",
+    questionChoices: ["Bíonn cúpla duine ag éisteacht le ceol Taylor Swift.","Bíonn roinnt daoine ag éisteacht le ceol Taylor Swift.","Bíonn na milliúin duine ag éisteacht le ceol Taylor Swift."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-b-1", kind: "point", verbatim: "Bíonn na milliúin duine ag éisteacht le ceol Taylor Swift.", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Taylor Swift: Réalta Cheoil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1116,
+                            0.919,
+                            0.6223
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.britanica.com, www.rollingstone.com. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q7-c", topicId: "jc-irish-0-1", conceptId: "jc-irish-data-breithe-taylor-swift-alt",
+    section: "B", questionRef: "2024 OL Q7(c)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén dáta breithe atá ag Taylor Swift? (Alt 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-c-1", kind: "point", verbatim: "13 Nollaig 1989", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Taylor Swift: Réalta Cheoil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1116,
+                            0.919,
+                            0.6223
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.britanica.com, www.rollingstone.com. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q7-d", topicId: "jc-irish-0-1", conceptId: "jc-irish-fath-chuir-tuismitheoiri-taylor-nua-eabhrac",
+    section: "B", questionRef: "2024 OL Q7(d)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén fáth ar chuir tuismitheoirí Taylor go Nua-Eabhrac í? (Alt 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-d-1", kind: "point", verbatim: "Chun freastal ar ranganna ceoil agus aisteoireachta.", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Taylor Swift: Réalta Cheoil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1116,
+                            0.919,
+                            0.6223
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.britanica.com, www.rollingstone.com. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q7-e", topicId: "jc-irish-0-1", conceptId: "jc-irish-bhliain-eisigh-taylor-swift-cead-albam",
+    section: "B", questionRef: "2024 OL Q7(e)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén bhliain a d'eisigh Taylor Swift a céad albam? (Alt 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-e-1", kind: "point", verbatim: "2006", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Taylor Swift: Réalta Cheoil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1116,
+                            0.919,
+                            0.6223
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.britanica.com, www.rollingstone.com. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q7-f", topicId: "jc-irish-0-1", conceptId: "jc-irish-luaigh-ait-bhfuair-taylor-swift-lan",
+    section: "B", questionRef: "2024 OL Q7(f)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Luaigh áit amháin a bhfuair Taylor Swift a lán poiblíochta. (Alt 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-f-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":9,"options":["Nuachtáin","teilifís","meáin shóisialta"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Taylor Swift: Réalta Cheoil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1116,
+                            0.919,
+                            0.6223
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.britanica.com, www.rollingstone.com. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q7-g", topicId: "jc-irish-0-1", conceptId: "jc-irish-bhliain-raibh-amhran-look-what-you",
+    section: "B", questionRef: "2024 OL Q7(g)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén bhliain a raibh an t-amhrán \"Look What You Made Me Do\" ar bharr na gcairteacha? (Alt 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-g-1", kind: "point", verbatim: "2017", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Taylor Swift: Réalta Cheoil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1116,
+                            0.919,
+                            0.6223
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.britanica.com, www.rollingstone.com. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q7-h", topicId: "jc-irish-0-1", conceptId: "jc-irish-cathain-bheidh-taylor-swift-camchuairt-eirinn",
+    section: "B", questionRef: "2024 OL Q7(h)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cathain a bheidh Taylor Swift ar camchuairt in Éirinn? (Alt 5)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-h-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":9,"options":["Mí an Mheithimh","i mbliana","2024"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Taylor Swift: Réalta Cheoil",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1116,
+                            0.919,
+                            0.6223
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.britanica.com, www.rollingstone.com. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q7-i", topicId: "jc-irish-0-3", conceptId: "jc-irish-beidh-feile-cheoil-siul-luath-cheantar",
+    section: "B", questionRef: "2024 OL Q7(i)",
+    questionText: "Beidh Féile Cheoil ar siúl go luath i do cheantar. Scríobh amach an fógra/póstaer sa spás thíos faoin bhféile cheoil sin. Scríobh faoi na pointí seo a leanas:\n• ceoltóir/ceoltóirí\n• áit\n• praghas na dticéad\n• dáta agus lá\n• am\n• pointe ar bith eile",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q7-i-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The scheme gives 8 marks for four of these points, 6 for three, 4 for two and 2 for one.", group: {"claimMax":4,"perOption":2,"options":["ceoltóir/ceoltóirí","áit","praghas na dticéad","dáta agus lá","am","pointe ar bith eile"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q8-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-leigh-habairti-meaitseail-iad-pictiuir-scriobh",
+    section: "B", questionRef: "2024 OL Q8(a)",
+    questionText: "Léigh na habairtí seo (1-6). Meaitseáil iad leis na pictiúir thíos.\nScríobh an uimhir cheart faoi gach pictiúr. Tá an chéad cheann déanta mar shampla duit.\n(1) Téann daoine ag snámh agus ag sú na gréine anseo.\n(2) Tá a lán crann anseo agus bíonn ceol na n-éan le cloisteáil ann.\n(3) Bíonn daoine ag imirt cluichí agus ag traenáil anseo.\n(4) Is áit ard an áit seo agus is maith le daoine a bheith ag siúl ann.\n(5) Téann daoine ag iascaireacht san áit seo.\n(6) Bíonn a lán carranna á dtiomáint anseo.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "q8-a-1", kind: "point", verbatim: "Abairt: 3", marks: 3, contextNote: "Top row, middle picture." },
+    { id: "q8-a-2", kind: "point", verbatim: "Abairt: 1", marks: 3, contextNote: "Top row, right-hand picture." },
+    { id: "q8-a-3", kind: "point", verbatim: "Abairt: 6", marks: 3, contextNote: "Bottom row, left-hand picture." },
+    { id: "q8-a-4", kind: "point", verbatim: "Abairt: 2", marks: 3, contextNote: "Bottom row, middle picture." },
+    { id: "q8-a-5", kind: "point", verbatim: "Abairt: 5", marks: 3, contextNote: "Bottom row, right-hand picture." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Ceist 8",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.131,
+                            0.3183,
+                            0.924,
+                            0.8171
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 12: Coimisiún na Scrúduithe Stáit. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q8-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-scriobh-sios-ainm-haite-feiceail-ngach",
+    section: "B", questionRef: "2024 OL Q8(b)",
+    questionText: "Scríobh síos ainm na háite atá le feiceáil i ngach pictiúr thíos. Tá an chéad cheann déanta mar shampla duit.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q8-b-1", kind: "point", verbatim: "Áit: Páirc", marks: 2, contextNote: "Top row, middle picture." },
+    { id: "q8-b-2", kind: "point", verbatim: "Áit: Trá /cois farraige", marks: 2, contextNote: "Top row, right-hand picture." },
+    { id: "q8-b-3", kind: "point", verbatim: "Áit: Bóthar/mótarbhealach", marks: 2, contextNote: "Bottom row, left-hand picture." },
+    { id: "q8-b-4", kind: "point", verbatim: "Áit: Coill / foraois/páirc/", marks: 2, contextNote: "Bottom row, middle picture." },
+    { id: "q8-b-5", kind: "point", verbatim: "Áit: Loch / farraige / abhainn", marks: 2, contextNote: "Bottom row, right-hand picture." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Ceist 8",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.131,
+                            0.3183,
+                            0.924,
+                            0.8171
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 12: Coimisiún na Scrúduithe Stáit. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2024 Ordinary Level, p.18 — © State Examinations Commission.",
+    id: "jc-irish-2024-ol-q9", topicId: "jc-irish-0-3", conceptId: "jc-irish-tusa-duine-daoine-oga-feiceail-pictiuir",
+    section: "B", questionRef: "2024 OL Q9",
+    questionText: "Is tusa duine de na daoine óga atá le feiceáil sna pictiúir thíos. Scríobh síos an scéal atá léirithe sa tsraith pictiúr. Is tusa atá ag insint an scéil.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "sceal",
+                      "label": "Leibhéal na bhfreagraí",
+                      "maxMarks": 35,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35],
+                      "guidance": [
+                            "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [30,31,32,33,34,35],
+                                  "guidance": [
+                                        "Scríobhann an t-iarrthóir scéal bunaithe ar na híomhánna agus ar na pointí atá luaite.",
+                                        "Fócas maith / ábhar úrnua / smaointe cliste",
+                                        "5 phointe forbartha go maith",
+                                        "Soiléireacht agus léiriú cumasach / líofacht, éagsúlacht",
+                                        "Scríbhneoireacht eagraithe go maith",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán ard."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [18,19,20,21,22,23,24,25,26,27,28,29],
+                                  "guidance": [
+                                        "Cuid den fócas caillte / Ábhar cuí / smaointe réasúnta",
+                                        "Forbairt theoranta ar 3/5 phointe",
+                                        "Réasúnta soiléir ach lochtanna le sonrú",
+                                        "Scríbhneoireacht eagraithe de shaghas",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) in úsáid ar chaighdeán réasúnta."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "Ag streachailt leis an bhfócas, ní soiléir go tuigeadh an cheist",
+                                        "Iarracht forbairt a dhéanamh ar 1/5 phointe",
+                                        "Smaointe loma le fíor bheagán forbairt",
+                                        "Mí néata, mí eagraithe agus doiléir",
+                                        "Teanga theoranta bhriste",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán íseal",
+                                        "Stór focal theoranta le bearnaí móra agus botúin leanúnach."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this story on the grid it prints: pick the one band that fits your whole answer, then a mark inside it."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Lá ag múitseáil ón scoil",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.0806,
+                            0.1283,
+                            0.924,
+                            0.5024
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 13: Coimisiún na Scrúduithe Stáit. As printed in the SEC Junior Cycle Irish 2024 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
 ];
