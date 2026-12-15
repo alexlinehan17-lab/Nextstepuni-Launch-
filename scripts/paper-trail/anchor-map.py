@@ -69,6 +69,9 @@ COPYRIGHT = "© State Examinations Commission"
 LEFT_MARGIN_X = 140      # a header/marker token must start left of this (points)
 LEAD_INT_X = 95          # a 'N.' lead number sits within this of the left edge
 MAX_REGION_PAGES = 6     # a question's scheme region longer than this → pagejump
+# Per-subject exceptions, each checked by eye: the Junior Cycle Music scheme is
+# the annotated listening paper, and its Question 3 runs to eight pages (2026).
+MAX_REGION_PAGES_BY_CODE = {"JC046": 8}
 DIVIDER_TOP_FRAC = 0.5   # a band divider title sits in the top half of its page
 BLANK_MAX_DRAWINGS = 3   # a filler page may carry a footer rule; a real page many
 MIN_QUESTIONS = 3        # a paper needs ≥3 clean questions to be worth mapping
@@ -693,6 +696,47 @@ TAIL_BOUNDARY_PHRASES = (
     "practical coursework",
     "project marking scheme",
     "subjective marking",
+    # Junior Cycle English (2026): the scheme's Appendix 1 restates every task's
+    # indicators for candidates with a spelling/grammar waiver. It follows the
+    # last question, so without this the last chip swallowed a page of it.
+    "reasonable accommodation modified scheme",
+    # Junior Cycle Irish-version schemes (2026): the bonus-marks table for
+    # answering through Irish follows the last question.
+    "marcanna breise as ucht freagairt tr ghaeilge",
+    # Junior Cycle Irish and Irish T1 (2026): Aguisín 1, the reasonable-
+    # accommodation scheme ('SOCRUITHE RÉASÚNTA – Scéim Mhodhnaithe', whose
+    # pages open 'Ceist 1: Níl aon phionós ar bhotúin sa litriú ...').
+    "socruithe r as nta sc im mhodhnaithe",
+    "n l aon phion s ar bhot in sa litri",
+    # Junior Cycle Classics (2026): the appendix of translation-error examples.
+    "examples of minor and major errors in translation",
+    "sampla de mhionearr id agus de mh rearr id",
+    # Junior Cycle modern languages (2026): Appendix 1, the modified marking
+    # scheme for reasonable accommodations ('Scéim Mharcála Mhionathruithe' /
+    # 'Mhionathraithe' in the Irish versions).
+    "modified marking scheme",
+    "sc im mharc la mhionathr",
+    # Junior Cycle Music (2026): the recordings' acknowledgments page.
+    "audio acknowledgments",
+    "admh lacha fuaime",
+    # Junior Cycle Engineering (2026): the project marking scheme's cover.
+    "engineering project 2026 model",
+    "tionscadal le haghaidh innealt ireacht na sraithe s iseara",
+    # Junior Cycle Applied Technology (2026): the scheme reprints the paper's
+    # 'Additional writing space' page after the last question.
+    "additional writing space label all work clearly",
+    "sp s breise scr bhneoireachta",
+    # Junior Cycle Wood Technology (2026), Irish version: coursework scheme.
+    "sc im marc la na hoibre c rsa",  # 'trí' normalises to 'tr'
+
+)
+# Tail headings that can open PART-WAY down the last answer's page: the last
+# chip is cut at the heading rather than stopped before the page.
+# Junior Cycle Business Studies (2026): the examiners' annotation key sits
+# under the last answer on the same page.
+TAIL_CUT_PHRASES = (
+    "information about annotations used for marking",
+    "maidir leis na n ta m nithe a s idtear don mharc il",  # accents normalise away
 )
 # A "Blank Page" filler carries the literal words rather than empty text, so the
 # empty-text blank test misses it — match the normalised page text exactly.
@@ -711,7 +755,26 @@ def _norm_match(s):
 
 def is_tail_boundary(page):
     t = _norm_match(page.get_text("text"))
-    return any(p in t for p in TAIL_BOUNDARY_PHRASES)
+    return any(p in t for p in TAIL_BOUNDARY_PHRASES + TAIL_CUT_PHRASES)
+
+
+RESTART_RE = re.compile(r"^\s*(?:question|ceist|pregunta|domanda|frage)\s*1\b", re.I)
+
+
+def restarts_numbering(page):
+    """A page that opens on 'Question 1' / 'Ceist 1' again: a listening
+    transcript or a restated paper after the last answer (JC German 2026)."""
+    H = page.rect.height or 1.0
+    return any(b[1] / H < 0.3 and RESTART_RE.match(_deligature(b[4])) for b in page.get_text("blocks"))
+
+
+def tail_cut_y(page, after=0.0):
+    """Fractional y where a part-page tail appendix opens on this page (the top
+    of the first text block carrying a TAIL_CUT phrase below `after`), or None."""
+    H = page.rect.height or 1.0
+    ys = [b[1] / H for b in page.get_text("blocks")
+          if b[1] / H > after + 1e-6 and any(p in _norm_match(b[4]) for p in TAIL_CUT_PHRASES)]
+    return min(ys) if ys else None
 
 
 def is_blank(page):
@@ -886,7 +949,8 @@ def map_paper(paper_path, scheme_path, band_strategy, fallback_only=False):
     sm = sorted(markers)
     gaps = [markers[sm[i + 1]][0] - markers[sm[i]][0] for i in range(len(sm) - 1)]
     gaps = [g for g in gaps if g >= 0]
-    typ_span = max(1, min(sorted(gaps)[len(gaps) // 2] if gaps else 1, MAX_REGION_PAGES))
+    max_pages = MAX_REGION_PAGES_BY_CODE.get(os.path.basename(paper_path)[:5].upper(), MAX_REGION_PAGES)
+    typ_span = max(1, min(sorted(gaps)[len(gaps) // 2] if gaps else 1, max_pages))
     for n, p_pi, p_x0, p_y in headers:
         same = by_page[p_pi]
         nxt_same = next((yf for yf, nn in same if yf > p_y + 1e-6), 1.0)
@@ -897,20 +961,46 @@ def map_paper(paper_path, scheme_path, band_strategy, fallback_only=False):
         degrade = False
         if end is not None and end > (s_pi, s_yfrac):
             e_pi, e_yfrac = end
-        elif n == maxn and short_answer:
-            # A short answer never spans pages — crop to the bottom of its own page
-            # (extending into the next Section would over-run → needless pagejump).
-            e_pi, e_yfrac = s_pi, 1.0
         elif n == maxn:
             # Extend only across clean consecutive continuation pages, stopping at
             # the first blank or rotated page (schemes append landscape marks-total
             # / filler pages after the last answer — including them forces pagejump).
-            e_pi = s_pi
-            while (e_pi + 1 < band_end and e_pi - s_pi < typ_span
-                   and not is_blank(scheme[e_pi + 1]) and not scheme[e_pi + 1].rotation
-                   and not is_tail_boundary(scheme[e_pi + 1])):
-                e_pi += 1
-            e_yfrac = 1.0
+            e_pi, e_yfrac = s_pi, 1.0
+            own_cut = tail_cut_y(scheme[s_pi], after=s_yfrac)
+            # Recognised end first (2026 Junior Cycle): walk to the first blank,
+            # rotated or tail-appendix page, or the band's end, and cut at the
+            # appendix heading when it opens part-way down a page. Only when no
+            # such end is found within MAX_REGION_PAGES does the typical-span
+            # bound below apply (unknown appendices must not be swallowed).
+            walk, end_cut, ended = s_pi, None, own_cut is not None
+            while not ended and walk - s_pi < max_pages:
+                if walk + 1 >= band_end:
+                    ended = True
+                    break
+                nxt = scheme[walk + 1]
+                if is_blank(nxt) or nxt.rotation or (maxn > 1 and restarts_numbering(nxt)):
+                    ended = True
+                    break
+                if is_tail_boundary(nxt):
+                    cut = tail_cut_y(nxt)
+                    if cut is not None and cut > 0.15:
+                        walk, end_cut = walk + 1, cut
+                    ended = True
+                    break
+                walk += 1
+            if own_cut is not None:
+                e_yfrac = own_cut
+            elif ended:
+                e_pi, e_yfrac = walk, (end_cut if end_cut is not None else 1.0)
+            elif short_answer:
+                # A short answer never spans pages — crop to the bottom of its own page
+                # (extending into the next Section would over-run → needless pagejump).
+                e_pi, e_yfrac = s_pi, 1.0
+            else:
+                while (e_pi + 1 < band_end and e_pi - s_pi < typ_span
+                       and not is_blank(scheme[e_pi + 1]) and not scheme[e_pi + 1].rotation
+                       and not is_tail_boundary(scheme[e_pi + 1])):
+                    e_pi += 1
         else:
             degrade = True
             e_pi, e_yfrac = s_pi, 1.0
@@ -922,7 +1012,7 @@ def map_paper(paper_path, scheme_path, band_strategy, fallback_only=False):
             pass
         elif span == 0:
             region.append({"p": s_pi + 1, "r": [0.0, round(s_yfrac, 4), 1.0, round(e_yfrac, 4)]})
-        elif 0 < span <= MAX_REGION_PAGES:
+        elif 0 < span <= max_pages:
             region.append({"p": s_pi + 1, "r": [0.0, round(s_yfrac, 4), 1.0, 1.0]})
             for mid in range(s_pi + 1, e_pi):
                 if not is_blank(scheme[mid]):  # never crop a blank scheme page
@@ -1180,6 +1270,13 @@ def main():
     CLEARING_PRESERVE = {
         (2011, "LC014ALP013IV.pdf.json"),  # Art H&A IV 2011 (FILEID_FIXES year)
         (2011, "LC003ALP100IV.pdf.json"),  # Maths HL P1 IV 2011 (FILEID_FIXES year)
+        # Junior Cycle 2026 maps built outside this engine (answers lane, checked by eye):
+        # History by jc_history.py (EV) and its IV twin; RE by jc_lettered.py; Music IV
+        # re-anchored from the EV map on the IV's own 'Ceist N' lines.
+        (2026, "JC004CLP000EV.pdf.json"), (2026, "JC004CLP000IV.pdf.json"),
+        (2026, "JC223CLP000EV.pdf.json"), (2026, "JC223CLP000IV.pdf.json"),
+        (2026, "JC046CLP000IV.pdf.json"),
+        (2026, "JC013CLP000EV.pdf.json"), (2026, "JC013CLP000IV.pdf.json"),  # Italian, jc_lettered.py
     }
 
     def in_scope_sidecar(fn, year):
