@@ -276,7 +276,7 @@ describe('Paper Trail Junior Cycle answer chips — crops of questions 1..N', ()
     // A crop that goes back over a page it has already shown, or on past the place
     // the next question starts, puts another question's answers in front of the
     // student. Both were live on French, Italian and Religious Education maps.
-    it(`${source}/${key}: no chip repeats a page or runs into the next question`, () => {
+    it(`${source}/${key}: no chip repeats a page, runs into the next question or leaves scheme uncovered`, () => {
       if (JC_CHIP_EXCEPTIONS[key]) return;
       const faults: string[] = [];
       const inOrder = [...map.q].sort((a, b) => printedNumber(a) - printedNumber(b));
@@ -288,8 +288,13 @@ describe('Paper Trail Junior Cycle answer chips — crops of questions 1..N', ()
         if (q.region.some(seg => seg.p > next.p || (seg.p === next.p && (seg.r?.[3] ?? 1) > next.r![1] + 0.04))) {
           faults.push(`${q.n} runs into ${inOrder[i + 1].n}`);
         }
+        // A quarter page of scheme between two chips is an answer nobody can open.
+        const last = q.region[pages.length - 1];
+        if (next.p - last.p + next.r[1] - (last.r?.[3] ?? 1) > 0.25) {
+          faults.push(`scheme between ${q.n} and ${inOrder[i + 1].n} is on no chip`);
+        }
       });
-      expect(faults, `${key} chips that show another question`).toEqual([]);
+      expect(faults, `${key} chips that show another question or miss part of their own`).toEqual([]);
     });
   }
 
