@@ -1,4 +1,4 @@
-// A reviewed complete response may have two to five printed allocations without
+// A reviewed complete response may have printed allocations without
 // prices for the examples in its guidance. These are explicit self-assessments,
 // not chosen points, example awards, or source-published descriptor bands.
 const integerRange = (values, maximum) => Array.isArray(values)
@@ -13,8 +13,18 @@ const matchesPublishedSource = (row, parts) => {
   // its printed full stop), and a parenthesised total. Keep that source order.
   // A number sequence in the body, or a split without its matching total, is
   // insufficient. This does not assign allocations to individual examples.
-  const closing = new RegExp(`^[^\\d()]+\\(${allocations}\\.?\\)\\s*\\(${row.marks}(?:\\s+marks?)?\\)\\.?$`, 'i');
-  return (parts.length <= 4 && opening.test(lines[0] ?? '')) || closing.test(lines.at(-1) ?? '');
+  const closing = new RegExp(`^[^\\d()]+\\(${allocations}\\.?\\)\\.?\\s*\\(${row.marks}(?:\\s+marks?)?\\)\\.?$`, 'i');
+  // 2019 Higher Topic 10(ii)(c) prints three groups (3 + 3 + 2)
+  // inside the same closing allocation. Preserve every group and its order;
+  // this does not accept a generic six-to-eight-item comma list.
+  const groups = parts.length === 8
+    ? [parts.slice(0, 3), parts.slice(3, 6), parts.slice(6)]
+      .map(group => group.map(part => part.marks).join('\\s*,\\s*') + '\\.?')
+      .join('\\s+and\\s+') : null;
+  const groupedClosing = groups && new RegExp(`^[^\\d()]+\\(${groups}\\)\\.?\\s*\\(${row.marks}\\s+marks?\\)\\.?$`, 'i');
+  return (parts.length <= 4 && opening.test(lines[0] ?? ''))
+    || (parts.length <= 5 && closing.test(lines.at(-1) ?? ''))
+    || Boolean(groupedClosing && groupedClosing.test(lines.at(-1) ?? ''));
 };
 
 /** @param {import('../types/markBank').MarkRow} row */
@@ -25,7 +35,7 @@ export function isPublishedAllocationRow(row) {
     && !row.ask && !row.unprinted && !row.accepts?.length
     && Number.isInteger(row.marks) && row.marks > 0
     && integerRange(row.permittedMarks, row.marks)
-    && Array.isArray(parts) && parts.length >= 2 && parts.length <= 5
+    && Array.isArray(parts) && parts.length >= 2 && parts.length <= 8
     && new Set(parts.map(part => part.id)).size === parts.length
     && parts.every(part => part.id && Number.isInteger(part.marks) && part.marks > 0
       && part.verbatim === String(part.marks) && integerRange(part.permittedMarks, part.marks))
@@ -35,7 +45,7 @@ export function isPublishedAllocationRow(row) {
 }
 
 /** App labels, deliberately distinct from the original guidance above them. */
-export const publishedAllocationLabel = index => ['First', 'Second', 'Third', 'Fourth', 'Fifth'][index] + ' published allocation';
+export const publishedAllocationLabel = index => ['First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh', 'Eighth'][index] + ' published allocation';
 
 /** Preserve the reviewed 2010 explanation only where its own guidance says so. */
 export function publishedAllocationInstruction(row) {

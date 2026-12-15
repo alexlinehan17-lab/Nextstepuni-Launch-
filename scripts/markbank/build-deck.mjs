@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { taskGroupsFault } from './taskGroups.mjs';
 import { ancientGreekPhotoChoiceFault } from './ancientGreekPhotoChoice.mjs';
+import { classicalScoringContractFault } from './classicalScoringContracts.mjs';
 import { sourceBindingRegions } from './sourceBindingRegions.mjs';
 import { sourceMaterialRegionsFault } from './sourceMaterialRegions.mjs';
 /**
@@ -1884,12 +1885,18 @@ for (const c of cards) {
   // The reviewed photograph choice has priced response components, while
   // its indicative examples remain prose. Use the existing grouped rubric
   // renderer, with a source-specific gate; do not broaden other rubric paths.
-  if (c.kind === 'rubric' && SUBJECT_ID === 'ancient-greek' && c.rubric?.system === 'language-points') {
+  if (c.kind === 'rubric' && ((SUBJECT_ID === 'ancient-greek' && c.rubric?.system === 'language-points')
+      || (SUBJECT_ID === 'classical-studies' && ['language-writing', 'language-points'].includes(c.rubric?.system)))) {
     if (seenId.has(c.id)) { dropped.push(`${c.id}: duplicate id`); continue; }
     const scheme = schemeFor(SUBJECT_ID, c);
-    const fault = badQuestion(c.questionText, c) || ancientGreekPhotoChoiceFault(c, scheme);
+    const classical = SUBJECT_ID === 'classical-studies';
+    const fault = badQuestion(c.questionText, c) || (classical
+      ? classicalScoringContractFault(c, scheme) : ancientGreekPhotoChoiceFault(c, scheme));
     if (fault) { dropped.push(`${c.id}: ${fault}`); continue; }
-    const sources = [c.sourceMaterial, ...(c.additionalSourceMaterials ?? [])];
+    // Complete Classical text questions do not require a separate reader.
+    // Validate every supplied reader; retain the Greek photograph requirement.
+    const sources = [...(classical && c.sourceMaterial === undefined ? [] : [c.sourceMaterial]),
+      ...(c.additionalSourceMaterials ?? [])];
     const sourceFault = sources.map((source, i) => sourceMaterialFault(source, `source[${i}]`)).find(Boolean);
     if (sourceFault) { dropped.push(`${c.id}: ${sourceFault}`); continue; }
     repairGlyphs(c);
@@ -1902,14 +1909,15 @@ for (const c of cards) {
     ...base, kind: "rubric",
     year: ${c.year}, level: ${q(c.level)},
     paperFileid: ${q(fileid)},
-    schemeCitation: ${q(`Allocation and indicative guidance quoted from the SEC marking scheme, Ancient Greek 2023 Higher Level, pp.5,8 — © State Examinations Commission.`)},
+    schemeCitation: ${q(classical
+      ? `Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies ${c.year} ${LEVEL_WORD[c.level]} Level${c.level === 'higher' ? ', including Appendix 1' : ''} — © State Examinations Commission.`
+      : 'Allocation and indicative guidance quoted from the SEC marking scheme, Ancient Greek 2023 Higher Level, pp.5,8 — © State Examinations Commission.')},
     id: ${q(c.id)}, topicId: ${q(c.topicId)}, conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},
-    stem: ${q(c.stem)}, questionText: ${q(c.questionText)},
+    ${c.stem === undefined ? '' : `stem: ${q(c.stem)}, `}questionText: ${q(c.questionText)},
     totalMarks: ${c.totalMarks},
     rubric: ${JSON.stringify(c.rubric, null, 6).replace(/\n/g, '\n    ')},
-    sourceMaterial: ${JSON.stringify(c.sourceMaterial, null, 6).replace(/\n/g, '\n    ')},
-    additionalSourceMaterials: ${JSON.stringify(c.additionalSourceMaterials, null, 6).replace(/\n/g, '\n    ')},
+    ${c.sourceMaterial === undefined ? '' : `sourceMaterial: ${JSON.stringify(c.sourceMaterial, null, 6).replace(/\n/g, '\n    ')},\n    `}${c.additionalSourceMaterials === undefined ? '' : `additionalSourceMaterials: ${JSON.stringify(c.additionalSourceMaterials, null, 6).replace(/\n/g, '\n    ')},`}
   } as SecCard,` });
     continue;
   }

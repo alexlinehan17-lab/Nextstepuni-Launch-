@@ -1,0 +1,3148 @@
+{
+  "description": "Source-format fixtures and narrowly reviewed contracts; not authored release cards. Original guidance is retained. The source owner still validates complete cards and context.",
+  "appendices": [
+    {
+      "year": 2020,
+      "level": "hl",
+      "file": "examiner-reports/classical-studies/schemes/2020-hl.pdf",
+      "sha256": "fd99c406a8e6d2077253905fc383192f2bba464d91e69c9d8baacac729f01d06",
+      "page": 36,
+      "criteria": [
+        {
+          "criterionId": "engagement",
+          "cells": [
+            {
+              "box": [
+                195,
+                181,
+                288,
+                297
+              ],
+              "text": "Engagement with the question"
+            },
+            {
+              "box": [
+                288,
+                181,
+                405,
+                297
+              ],
+              "text": "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material"
+            },
+            {
+              "box": [
+                405,
+                181,
+                489,
+                297
+              ],
+              "text": "40%"
+            }
+          ]
+        },
+        {
+          "criterionId": "development",
+          "cells": [
+            {
+              "box": [
+                195,
+                297,
+                288,
+                411
+              ],
+              "text": "The extent to which ideas are developed"
+            },
+            {
+              "box": [
+                288,
+                297,
+                405,
+                411
+              ],
+              "text": "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy"
+            },
+            {
+              "box": [
+                405,
+                297,
+                489,
+                411
+              ],
+              "text": "40%"
+            }
+          ]
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "cells": [
+            {
+              "box": [
+                195,
+                411,
+                288,
+                570
+              ],
+              "text": "The overall quality of the answer"
+            },
+            {
+              "box": [
+                288,
+                411,
+                405,
+                570
+              ],
+              "text": "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response"
+            },
+            {
+              "box": [
+                405,
+                411,
+                489,
+                570
+              ],
+              "text": "20%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "level": "hl",
+      "file": "examiner-reports/classical-studies/schemes/2019-hl.pdf",
+      "sha256": "b72207469f143484488a40f8766a42d9ffa3a6b45286c08772873718bd278cab",
+      "page": 30,
+      "criteria": [
+        {
+          "criterionId": "engagement",
+          "cells": [
+            {
+              "box": [
+                195,
+                150,
+                290,
+                268
+              ],
+              "text": "Engagement with the question"
+            },
+            {
+              "box": [
+                290,
+                150,
+                410,
+                268
+              ],
+              "text": "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material"
+            },
+            {
+              "box": [
+                410,
+                150,
+                498,
+                268
+              ],
+              "text": "40%"
+            }
+          ]
+        },
+        {
+          "criterionId": "development",
+          "cells": [
+            {
+              "box": [
+                195,
+                268,
+                290,
+                387
+              ],
+              "text": "The extent to which ideas are developed"
+            },
+            {
+              "box": [
+                290,
+                268,
+                410,
+                387
+              ],
+              "text": "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy"
+            },
+            {
+              "box": [
+                410,
+                268,
+                498,
+                387
+              ],
+              "text": "40%"
+            }
+          ]
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "cells": [
+            {
+              "box": [
+                195,
+                387,
+                290,
+                549
+              ],
+              "text": "The overall quality of the answer"
+            },
+            {
+              "box": [
+                290,
+                387,
+                410,
+                549
+              ],
+              "text": "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response"
+            },
+            {
+              "box": [
+                410,
+                387,
+                498,
+                549
+              ],
+              "text": "20%"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "named": [
+    {
+      "id": "clas-2020-hl-t2iv",
+      "year": 2020,
+      "totalMarks": 50,
+      "questionSha256": "1fde0a045c597bfe4a81e618bb098a1923d432f0701b2640a7e4c8472b0c21e5",
+      "guidanceSha256": "85bdb29009678934132f0ba94747754ac5380945ae6dd4c03d94068134b47a0f",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2020-hl-t3ii",
+      "year": 2020,
+      "totalMarks": 50,
+      "questionSha256": "54475212ca13d1e05d3c38b8a2625b3ade22624d6d1341ebfe55510be5f2ea0e",
+      "guidanceSha256": "a2b3708e73a1923d135c1aae2e7ebe2c36dcc2c2efa0e1f2a058cd38fefd885f",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2020-hl-t4iv",
+      "year": 2020,
+      "totalMarks": 50,
+      "questionSha256": "ac56a649cce555984f0dd707ccb348a50508e878c748cddb3710f339e34dc0ff",
+      "guidanceSha256": "3081e0247a216bbff5730a05c803bf193686141916e05b72536bea5ec600f95b",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2020-hl-t5ii",
+      "year": 2020,
+      "totalMarks": 50,
+      "questionSha256": "6c460b7f208aded71a0db1cd933254a50c57cb4f3359dfdb203817b6b11d4f96",
+      "guidanceSha256": "d4435ba0f230983ae5673c2f0aea2b2e5b7234682d9450611f0c234febbf5902",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2020-hl-t5iv",
+      "year": 2020,
+      "totalMarks": 50,
+      "questionSha256": "239b938d3ff2f7d64a2d6ff53945d84c4fa10865a5027ada80435b1f33e476b1",
+      "guidanceSha256": "e4456a50abd7842ec1bc4f7968a3d98f38df3993a5452b3c9d5aff854a1cfcd3",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2020-hl-t6ii",
+      "year": 2020,
+      "totalMarks": 50,
+      "questionSha256": "2613e37150c5589842c65a89cbedb6d57b177bfc5c7f1746dfb0c314e63f660c",
+      "guidanceSha256": "bda7f5d7d552a970f3690faab3d39e21c5db2615d88856bac4d2d612aa319e82",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2020-hl-t6iv",
+      "year": 2020,
+      "totalMarks": 50,
+      "questionSha256": "324c49557d877f33606eff891519e4b153194d2fdca0ea6aec3360959fdd7e10",
+      "guidanceSha256": "0c23a4b598deb90cf6a61d15a91d0e5854c6516fababcdae008d9be4a5027348",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2020-hl-t7ii",
+      "year": 2020,
+      "totalMarks": 50,
+      "questionSha256": "d0ab6a0b879a0a2ea997eb6ffb53263c1878fc8b5b8fc9d7837b40d7b5e600ac",
+      "guidanceSha256": "be6b221fd86a9c674e060463e76f77fb15b6650b06e52f738787c27a6f3a6ea2",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2020-hl-t7iii",
+      "year": 2020,
+      "totalMarks": 50,
+      "questionSha256": "6b842504ea7a13cd79b23fb6f758a047e3de8c34745a47b6fa4560a97b50a259",
+      "guidanceSha256": "9bf6f6af7db6baa9da421de5ba3a7e1cc38e60263592e3f77f080a2f98c1f9df",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2020-hl-t9ii",
+      "year": 2020,
+      "totalMarks": 50,
+      "questionSha256": "c488c57f2e0f23bb0a6838f134dba9cae009e0d02eedf20f927f4b61f8785fc2",
+      "guidanceSha256": "736c9741432915c92c264a4f15399e1f926f84a07d26ae8da92a0e514c7e473c",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t1iv",
+      "year": 2019,
+      "totalMarks": 50,
+      "questionSha256": "3df9d5979630b57c8fd592f63eec7b687256f1c102bbbb34d9db04cb55e926d6",
+      "guidanceSha256": "0b1e58ca4e10db71a00521dc21db52bef81ac968de590dd05235c5e9adaae466",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t2iv",
+      "year": 2019,
+      "totalMarks": 50,
+      "questionSha256": "4a0faf15e0058ab8ce474235d920f1e77e1ee6805b8f655c8079171f6b4a18a1",
+      "guidanceSha256": "957329a512c808898e3352d511a13e438ade85945cd92fb82c24a49143e2491f",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t3ii",
+      "year": 2019,
+      "totalMarks": 50,
+      "questionSha256": "7d251d866d51af251563c18406d755e64d8a96ac6c3244def58099fec400036d",
+      "guidanceSha256": "583b418d060951ca7b0c4449bbbddf02a23eeca4feb7418cdb559d10794ce608",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t3iii",
+      "year": 2019,
+      "totalMarks": 50,
+      "questionSha256": "897b54e9f2b81e9ec4668395a939a4344ede539408b006b41806dc9d3f5d99d6",
+      "guidanceSha256": "8ec011e986c5ecf0830607acc386d7abf7f8f19fcddd9038f605a845d77035ee",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t4i",
+      "year": 2019,
+      "totalMarks": 50,
+      "questionSha256": "9aeeb540d19ba3a1000866c27c706438570f0a6659aaf42e9b6e09af001695e0",
+      "guidanceSha256": "07d0511f686eb3df91cfe7314490ac1d670494a228f150bb52caf435010c827e",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t4iii",
+      "year": 2019,
+      "totalMarks": 50,
+      "questionSha256": "c3894e1c7dfdd5046bd61f4fe369f7c21a21d5c08e104375acfb21572edccafa",
+      "guidanceSha256": "9808f9cafa02a521af2987e85a8f9fcc9e16630244ea5440d06c3943b3064da0",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t4iv",
+      "year": 2019,
+      "totalMarks": 50,
+      "questionSha256": "3c23465e05e3e8c2ebc968a5647279a2447374c0dcef4b15912f99b7b2aed729",
+      "guidanceSha256": "8002e0f98ec232ea1d40f725c287b883b793ee74205db9ba1f240438611cc39a",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t5i",
+      "year": 2019,
+      "totalMarks": 50,
+      "questionSha256": "0c7ad2a05eaed1e0127e29dfc78f3f54f2a4b87679dc9cbffaee93d666d95ec4",
+      "guidanceSha256": "5ad41b14eefe10ee788ce3bdaed97095f7cbee0ee120865190010a105267f882",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t5ii",
+      "year": 2019,
+      "totalMarks": 50,
+      "questionSha256": "c76bef2352381b4e878ef4dbd0c9a9e494c1f336418f3c08feae35837d783668",
+      "guidanceSha256": "9722bf82ff19329253cac64a8ad5e69193458f443473482fc64222eb41f60196",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t5iva",
+      "year": 2019,
+      "totalMarks": 40,
+      "questionSha256": "0997b954898f447f7daf0f33a519e85aeb218f43fc4125a7a0f4be51512a1ba7",
+      "guidanceSha256": "5ff26077f382a97ada2f93ee384f81feb8cc26d66de450718c094bf388b6a1c0",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 16,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 16,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 8,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t6ii",
+      "year": 2019,
+      "totalMarks": 50,
+      "questionSha256": "7e0b4d527f552d40e3941a90f73c76e37a8b42aa91d29c232bed97aee06c2f73",
+      "guidanceSha256": "c9029a707ce36d9b5fdd76ebdd76793b276a78910943a64f67b86970b1fd34ec",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t6iv",
+      "year": 2019,
+      "totalMarks": 50,
+      "questionSha256": "3b9f320024d4f211dd4f3a523dcee3e24bc41226d3fa20cd8beb16557feb8627",
+      "guidanceSha256": "20a3942648de0a701809a23faf27e450980e2678d488bd6540329099014eba26",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t7ii",
+      "year": 2019,
+      "totalMarks": 50,
+      "questionSha256": "fc74b79bc724c3835e0139f5decc492ada21f42d7ed212fbb4868751c9a95da6",
+      "guidanceSha256": "63bc2f14f9d5520f167c2442a7e3274971086ba4da84818b6701ff80ef31c0aa",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 20,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    {
+      "id": "clas-2019-hl-t9iva",
+      "year": 2019,
+      "totalMarks": 40,
+      "questionSha256": "c44558ce36cabb9cd8e326be7201e59bb44c6f7ae6b475fc9022f3591b1a5c4b",
+      "guidanceSha256": "ad8561b182763a4fb1cace93ff3e8498d2db1228346b94e8c52faea0f29bb403",
+      "criteria": [
+        {
+          "id": "engagement",
+          "label": "Engagement",
+          "maxMarks": 16,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "guidance": [
+            "Engagement with the question",
+            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+            "40%"
+          ]
+        },
+        {
+          "id": "development",
+          "label": "Development",
+          "maxMarks": 16,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "guidance": [
+            "The extent to which ideas are developed",
+            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+            "40%"
+          ]
+        },
+        {
+          "id": "overall-evaluation",
+          "label": "Overall Evaluation",
+          "maxMarks": 8,
+          "permittedMarks": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "guidance": [
+            "The overall quality of the answer",
+            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+            "20%"
+          ]
+        }
+      ],
+      "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    }
+  ],
+  "choices": [
+    {
+      "id": "clas-2019-ol-t1iv",
+      "year": 2019,
+      "questionSha256": "5d467f0e8b257d320771dc5990fa0e8072eb45dad64100bbe8890cb199ef8643",
+      "guidanceSha256": [
+        "b1a68e37db657e148e0ab55488dad6a35179fdcc03854c1a1ef1203414a24fe0",
+        "e828149f8eb0bfe8191f703506bc55388c5b10c1d9de144ad89868cb93141063",
+        "d3917e033e9e02bf7d5a781e48b39bd7f31cc46dac355f3fe568b49d274472a2",
+        "27f66c8922ea97fd98d4b0f79f9b4951abab7adc189dd57347485bfefedb0306"
+      ],
+      "groups": [
+        {
+          "id": "response-1",
+          "label": "Cleon",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-1-allocation-1",
+              "label": "Cleon · First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-1-allocation-2",
+              "label": "Cleon · Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-1-allocation-3",
+              "label": "Cleon · Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "response-2",
+          "label": "Pericles",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-2-allocation-1",
+              "label": "Pericles · First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-2-allocation-2",
+              "label": "Pericles · Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-2-allocation-3",
+              "label": "Pericles · Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "response-3",
+          "label": "Archidamus",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-3-allocation-1",
+              "label": "Archidamus · First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-3-allocation-2",
+              "label": "Archidamus · Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-3-allocation-3",
+              "label": "Archidamus · Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Assess each selected complete response against its full guidance above. The three published allocations are 9, 8 and 8 marks; the examples in the guidance have no individual prices. Only the two selected responses count."
+    },
+    {
+      "id": "clas-2019-ol-t2i",
+      "year": 2019,
+      "questionSha256": "c1d0a2fadfc639105af7169d5178303b131523f07429cb4ac400caac07c24f6e",
+      "guidanceSha256": [
+        "dec66db77df73d3962a5f1e2710b3c9472c540e3819ef73abcaea8c57e7ef305",
+        "ca408eda02dcccc21989b800e8fca77ca9dee0dbd9b76a57b5e5d6db80937a22",
+        "501fca6e0e1691079d39b53962dcd2603ecc9fa9fe8827c19b0e7834d09f25d2",
+        "27f66c8922ea97fd98d4b0f79f9b4951abab7adc189dd57347485bfefedb0306"
+      ],
+      "groups": [
+        {
+          "id": "response-1",
+          "label": "the Gordian Knot",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-1-allocation-1",
+              "label": "the Gordian Knot · First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-1-allocation-2",
+              "label": "the Gordian Knot · Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-1-allocation-3",
+              "label": "the Gordian Knot · Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "response-2",
+          "label": "the burning of Persepolis",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-2-allocation-1",
+              "label": "the burning of Persepolis · First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-2-allocation-2",
+              "label": "the burning of Persepolis · Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-2-allocation-3",
+              "label": "the burning of Persepolis · Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "response-3",
+          "label": "the Rock of Aornos",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-3-allocation-1",
+              "label": "the Rock of Aornos · First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-3-allocation-2",
+              "label": "the Rock of Aornos · Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-3-allocation-3",
+              "label": "the Rock of Aornos · Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Assess each selected complete response against its full guidance above. The three published allocations are 9, 8 and 8 marks; the examples in the guidance have no individual prices. Only the two selected responses count."
+    },
+    {
+      "id": "clas-2019-ol-t4ii",
+      "year": 2019,
+      "questionSha256": "1bde954b5f60a4e07f0af5f92cd7d729dd388a7ce11ee2975aaca74143836309",
+      "guidanceSha256": [
+        "110054b69479247e80ad25c5a527e1b7dc59dfbe248c4830b1fde8d35a516639",
+        "b194484d35ebb25c0ae27a4a239435f0754fe8039e015410438eba4416858008",
+        "37e78553db2d78c86f18c1edb4573606396c687db4784a01737f0ae494487c11",
+        "27f66c8922ea97fd98d4b0f79f9b4951abab7adc189dd57347485bfefedb0306"
+      ],
+      "groups": [
+        {
+          "id": "response-1",
+          "label": "Julia",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-1-allocation-1",
+              "label": "Julia · First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-1-allocation-2",
+              "label": "Julia · Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-1-allocation-3",
+              "label": "Julia · Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "response-2",
+          "label": "Sejanus",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-2-allocation-1",
+              "label": "Sejanus · First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-2-allocation-2",
+              "label": "Sejanus · Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-2-allocation-3",
+              "label": "Sejanus · Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "response-3",
+          "label": "Germanicus",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-3-allocation-1",
+              "label": "Germanicus · First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-3-allocation-2",
+              "label": "Germanicus · Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "response-3-allocation-3",
+              "label": "Germanicus · Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "markingGuideNote": "Assess each selected complete response against its full guidance above. The three published allocations are 9, 8 and 8 marks; the examples in the guidance have no individual prices. Only the two selected responses count."
+    }
+  ]
+}
