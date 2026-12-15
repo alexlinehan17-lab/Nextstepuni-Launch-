@@ -272,6 +272,25 @@ describe('Paper Trail Junior Cycle answer chips — crops of questions 1..N', ()
       expect(sorted, `${key} chips must name questions 1..N once each`)
         .toEqual(sorted.map((_, i) => i + 1));
     });
+
+    // A crop that goes back over a page it has already shown, or on past the place
+    // the next question starts, puts another question's answers in front of the
+    // student. Both were live on French, Italian and Religious Education maps.
+    it(`${source}/${key}: no chip repeats a page or runs into the next question`, () => {
+      if (JC_CHIP_EXCEPTIONS[key]) return;
+      const faults: string[] = [];
+      const inOrder = [...map.q].sort((a, b) => printedNumber(a) - printedNumber(b));
+      inOrder.forEach((q, i) => {
+        const pages = q.region.map(seg => seg.p);
+        if (pages.some((p, k) => k > 0 && p <= pages[k - 1])) faults.push(`${q.n} shows pages ${pages}`);
+        const next = inOrder[i + 1]?.region[0];
+        if (!next?.r) return;
+        if (q.region.some(seg => seg.p > next.p || (seg.p === next.p && (seg.r?.[3] ?? 1) > next.r![1] + 0.04))) {
+          faults.push(`${q.n} runs into ${inOrder[i + 1].n}`);
+        }
+      });
+      expect(faults, `${key} chips that show another question`).toEqual([]);
+    });
   }
 
   it('every Junior Cycle paper with Answers on has its map checked here', () => {
