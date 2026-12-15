@@ -647,7 +647,6 @@ def join_ticks(cards, leaves_out, n, year, tok, marks):
         'id': prefix[:-1],
         'questionRef': f"{year} {tok.upper()} Q{n}({labels[0]})\u2013({labels[-1]})",
         'questionText': '\n'.join(f"({l}) {c['questionText']}" for l, c in zip(labels, parts)),
-        # each part keeps its own printed options to tick (types/markBank.ts, partChoices)
         'partChoices': [{'part': l, 'options': c['questionChoices']} for l, c in zip(labels, parts)],
         'kind': 'rubric', 'totalMarks': marks,
         'rubric': {'system': 'french', 'taskRequirements': [], 'markingGuideNote': '',
