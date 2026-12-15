@@ -565,6 +565,9 @@ export interface SecCardBase extends CardBase {
   // German's two written-production sections, each a choice of (a) or (b):
   // Äußerung zum Thema and Schriftliche Produktion, cited "Section AT Q(a)".
   | 'AT' | 'SP'
+  // Junior Cycle History prints eight QUESTIONS and no lettered section, so,
+  // as for Latin, the section is the printed question: 'Q1' to 'Q8'.
+  | 'Q6' | 'Q7' | 'Q8'
   | `Topic ${number}(${'i' | 'ii' | 'iii' | 'iv' | 'v'})`;
   /** Real paper numbering, e.g. "2025 HL Q6(a)–(b)". */
   questionRef: string;

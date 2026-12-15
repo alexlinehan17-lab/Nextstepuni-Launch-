@@ -1,0 +1,2783 @@
+[
+ {
+  "id": "jc-history-2026-cl-q1-a",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)",
+  "topicId": "jc-history-0-8",
+  "conceptId": "jc-history-catastrophic-weather-events-becoming-more-common",
+  "questionText": "Why are catastrophic weather events becoming more common, according to Source 1?",
+  "stem": "This question deals with archaeology and the impact of climate change.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: Extracts from a government report on Ireland’s archaeological heritage.",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.091,
+      0.128,
+      0.916,
+      0.336
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "long-term-weather-conditions",
+    "kind": "point",
+    "verbatim": "Long-term weather conditions are changing/climate change",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q1-b",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(b)",
+  "topicId": "jc-history-0-8",
+  "conceptId": "jc-history-damage-caused-catastrophic-weather-events-1",
+  "questionText": "What damage is caused by catastrophic weather events, according to Source 1?",
+  "stem": "This question deals with archaeology and the impact of climate change.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: Extracts from a government report on Ireland’s archaeological heritage.",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.091,
+      0.128,
+      0.916,
+      0.336
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "flooding-wind-damage-coastal",
+    "kind": "anyN",
+    "verbatim": "Flooding/Wind damage/coastal erosion/soil movement/wildfires",
+    "marks": 3,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      1
+     ],
+     "options": [
+      "Flooding",
+      "Wind damage",
+      "coastal erosion",
+      "soil movement",
+      "wildfires"
+     ]
+    },
+    "contextNote": "1 example: 2 marks\n2+ examples: 3 marks"
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q1-c",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)",
+  "topicId": "jc-history-0-8",
+  "conceptId": "jc-history-possible-benefit-climate-change-irish-archaeology",
+  "questionText": "What is one possible benefit of climate change for Irish archaeology and heritage, according to Source 1?",
+  "stem": "This question deals with archaeology and the impact of climate change.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: Extracts from a government report on Ireland’s archaeological heritage.",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.091,
+      0.128,
+      0.916,
+      0.336
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "discovery-new-archaeological-sites",
+    "kind": "point",
+    "verbatim": "Discovery of new archaeological sites/more visits to heritage sites",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q1-d",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(d)",
+  "topicId": "jc-history-0-8",
+  "conceptId": "jc-history-2-match-statements-below-correct-photograph",
+  "questionText": "Use Source 2 to match the statements below with the correct photograph number. An example is given.\nDrought affects crop growth and can reveal hidden archaeological features underground. — 2\nFlooding around historic sites can weaken foundations and walls.\nStorms cause underwater sands to shift and can expose sunken ships and their contents.\nViolent winds can damage historic buildings causing them to collapse.\nWildfires can reveal historic sites which had been overgrown.\nRising sea levels cause coastal erosion leading to the gradual loss of historic sites on or near the coast.",
+  "stem": "This question deals with archaeology and the impact of climate change.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Source 2",
+   "title": "Source 2: Photographs of historic sites.",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.091,
+      0.343,
+      0.916,
+      0.879
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "flooding-around-historic-sites",
+    "kind": "point",
+    "verbatim": "Flooding around historic sites can weaken foundations and walls. — 1",
+    "marks": 3
+   },
+   {
+    "id": "storms-cause-underwater-sands",
+    "kind": "point",
+    "verbatim": "Storms cause underwater sands to shift and can expose sunken ships and their contents. — 6",
+    "marks": 3
+   },
+   {
+    "id": "violent-winds-can-damage",
+    "kind": "point",
+    "verbatim": "Violent winds can damage historic buildings causing them to collapse. — 3",
+    "marks": 3
+   },
+   {
+    "id": "wildfires-can-reveal-historic",
+    "kind": "point",
+    "verbatim": "Wildfires can reveal historic sites which had been overgrown. — 5",
+    "marks": 3
+   },
+   {
+    "id": "rising-sea-levels-cause",
+    "kind": "point",
+    "verbatim": "Rising sea levels cause coastal erosion leading to the gradual loss of historic sites on or near the coast. — 4",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "additionalTopicIds": [
+   "jc-history-0-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q1-e",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(e)",
+  "topicId": "jc-history-0-8",
+  "conceptId": "jc-history-opinion-impact-climate-change-irelands-archaeological",
+  "questionText": "In your opinion, what is the impact of climate change on Ireland’s archaeological heritage? Tick (✓) one of the following.\nPositive\nNegative\nBoth positive and negative\nGive two reasons for your opinion, using evidence from Source 1 and/or Source 2.",
+  "stem": "This question deals with archaeology and the impact of climate change.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: Extracts from a government report on Ireland’s archaeological heritage.",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.091,
+      0.128,
+      0.916,
+      0.336
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Source 2",
+    "title": "Source 2: Photographs of historic sites.",
+    "pages": [
+     4
+    ],
+    "regions": [
+     {
+      "p": 4,
+      "r": [
+       0.091,
+       0.343,
+       0.916,
+       0.879
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The pictures this question asks about, as the examination printed them."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "if-attempt-made-justify",
+    "kind": "criterion",
+    "verbatim": "If an attempt is made to justify the choice, award any tick",
+    "marks": 3
+   },
+   {
+    "id": "reasons",
+    "kind": "criterion",
+    "verbatim": "Two reasons",
+    "marks": 6,
+    "contextNote": "Mark the quality of each reason on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = incorrect/no merit/irrelevant\nSpecific evidence from the source(s) required to earn full 3 marks.",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "parts": [
+     {
+      "id": "reason-1",
+      "verbatim": "Reason 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "reason-2",
+      "verbatim": "Reason 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "additionalTopicIds": [
+   "jc-history-0-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q1-f-g",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(f)–(g)",
+  "topicId": "jc-history-0-6",
+  "conceptId": "jc-history-location-historic-site-building-studied-visited",
+  "questionText": "(f) Give the name and location of a historic site or building you studied/visited.\n(g) Give a description of this site or building. Explain why it is considered historically significant.",
+  "stem": "This question deals with archaeology and the impact of climate change.",
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "historic-site-building",
+    "kind": "criterion",
+    "verbatim": "Name of historic site or building",
+    "marks": 3
+   },
+   {
+    "id": "location-site-building",
+    "kind": "criterion",
+    "verbatim": "Location of site or building",
+    "marks": 3,
+    "contextNote": "If no location is given award 0 marks to generic “castle” or “monastery” etc."
+   },
+   {
+    "id": "description",
+    "kind": "criterion",
+    "verbatim": "Description",
+    "marks": 6,
+    "contextNote": "Mark the quality of the answer on a sliding scale out of 6 marks:\n5-6 marks = excellent\n3-4 marks = good/very good\n1-2 marks = poor/fair\n0 marks = incorrect/no merit/irrelevant",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "significance",
+    "kind": "criterion",
+    "verbatim": "Significance",
+    "marks": 6,
+    "contextNote": "Mark the quality of the answer on a sliding scale out of 6 marks:\n5-6 marks = excellent\n3-4 marks = good/very good\n1-2 marks = poor/fair\n0 marks = incorrect/no merit/irrelevant",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   5,
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-history-0-8",
+   "jc-history-1-12"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q2-a",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(a)",
+  "topicId": "jc-history-2-4",
+  "conceptId": "jc-history-foodstuffs-introduced-europe-foodstuffs-introduced-america",
+  "questionText": "Name two foodstuffs that were introduced to Europe and two foodstuffs that were introduced to America, according to Source 1.",
+  "stem": "This question deals with the Age of Exploration. Look at the diagram below and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Source 1",
+   "title": "Source 1: Diagram showing the movement of plants, animals and diseases after 1492.",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.091,
+      0.152,
+      0.916,
+      0.471
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "foodstuffs-introduced-europe-2",
+    "kind": "anyN",
+    "verbatim": "Two foodstuffs introduced to Europe: 2 x 3 marks",
+    "marks": 6,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    }
+   },
+   {
+    "id": "foodstuffs-introduced-america-2",
+    "kind": "anyN",
+    "verbatim": "Two foodstuffs introduced to America: 2 x 3 marks",
+    "marks": 6,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-history-0-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q2-b",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(b)",
+  "topicId": "jc-history-2-4",
+  "conceptId": "jc-history-choose-product-america-had-significant-impact",
+  "questionText": "Choose one product from America which had a significant impact in Europe. Explain whether the impact of this product was positive or negative, in your opinion.",
+  "stem": "This question deals with the Age of Exploration. Look at the diagram below and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Source 1",
+   "title": "Source 1: Diagram showing the movement of plants, animals and diseases after 1492.",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.091,
+      0.152,
+      0.916,
+      0.471
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "product-america",
+    "kind": "criterion",
+    "verbatim": "One product from America",
+    "marks": 3
+   },
+   {
+    "id": "explanation-impact",
+    "kind": "criterion",
+    "verbatim": "Explanation of its impact",
+    "marks": 3,
+    "contextNote": "Mark the quality of the explanation on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = incorrect/no merit/irrelevant",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q2-c",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(c)",
+  "topicId": "jc-history-2-4",
+  "conceptId": "jc-history-choose-import-europe-greatly-changed-lives",
+  "questionText": "Choose one import from Europe which greatly changed the lives of people in America. Explain your choice.",
+  "stem": "This question deals with the Age of Exploration. Look at the diagram below and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Source 1",
+   "title": "Source 1: Diagram showing the movement of plants, animals and diseases after 1492.",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.091,
+      0.152,
+      0.916,
+      0.471
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "import-europe",
+    "kind": "criterion",
+    "verbatim": "One import from Europe",
+    "marks": 3
+   },
+   {
+    "id": "explanation-choice",
+    "kind": "criterion",
+    "verbatim": "Explanation of choice",
+    "marks": 3,
+    "contextNote": "Mark the quality of the explanation on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = incorrect/no merit/irrelevant",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q2-d-e",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(d)–(e)",
+  "topicId": "jc-history-2-4",
+  "conceptId": "jc-history-conquistador-studied-civilisation-he-conquered",
+  "questionText": "(d) Name a conquistador you studied and name the civilisation he conquered.\n(e) Write an account of the conquistador’s actions. Your account could include points such as:\n• The conquistador’s aims\n• Tactics used by the conquistador\n• The impact of the conquistador’s actions on the civilisation, etc.",
+  "stem": "This question deals with the Age of Exploration. Look at the diagram below and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Source 1",
+   "title": "Source 1: Diagram showing the movement of plants, animals and diseases after 1492.",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.091,
+      0.152,
+      0.916,
+      0.471
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 21,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "conquistador",
+    "kind": "criterion",
+    "verbatim": "Name of conquistador",
+    "marks": 3
+   },
+   {
+    "id": "civilisation",
+    "kind": "criterion",
+    "verbatim": "Name of civilisation",
+    "marks": 3,
+    "contextNote": "Award marks to the civilisation linked to the named conquistador, e.g. CAM: Cortes-Aztecs-Mexico or PIP: Pizzaro-Incas-Peru"
+   },
+   {
+    "id": "award-3-marks-each",
+    "kind": "anyN",
+    "verbatim": "Award 3 marks to each of the following to a maximum of 15 marks: • A key point relating to the named conquistador’s aims, tactics, impact, etc. • A development of a key point offering new information.",
+    "marks": 15,
+    "openList": true,
+    "group": {
+     "claimMax": 5,
+     "perOption": 3,
+     "options": [],
+     "responseSlotsOnly": true
+    },
+    "contextNote": "Unrelated biographical information earns 0 marks."
+   }
+  ],
+  "schemePages": [
+   7,
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q3-a",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(a)",
+  "topicId": "jc-history-2-2",
+  "conceptId": "jc-history-books-produced-medieval-europe-later-renaissance",
+  "questionText": "Describe how books were produced in medieval Europe and, later, in Renaissance Europe. Use the images in Source 1 and Source 2 to support your answer.",
+  "stem": "This question deals with the Renaissance. Look at the sources below and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Source 1",
+   "title": "Source 1: Scribes in Echternach Abbey, Luxembourg, c. 1040.",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.091,
+      0.152,
+      0.916,
+      0.501
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Source 2",
+    "title": "Source 2: A printer’s workshop in Belgium, c. 1600.",
+    "pages": [
+     10
+    ],
+    "regions": [
+     {
+      "p": 10,
+      "r": [
+       0.091,
+       0.52,
+       0.916,
+       0.855
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The pictures this question asks about, as the examination printed them."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "award-3-marks-each",
+    "kind": "anyN",
+    "verbatim": "Award 3 marks to each relevant point to a maximum of 12 marks: • A key point relating to the production of books by scribes and by the printing press. • A development of a key point offering new information.",
+    "marks": 12,
+    "openList": true,
+    "group": {
+     "claimMax": 4,
+     "perOption": 3,
+     "options": [],
+     "responseSlotsOnly": true
+    },
+    "contextNote": "If an answer does not deal with both hand-written manuscripts and the printing press, cap the maximum mark at 9 marks."
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-history-2-1",
+   "jc-history-0-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q3-b",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(b)",
+  "topicId": "jc-history-2-2",
+  "conceptId": "jc-history-ways-invention-printing-changed-life-europe",
+  "questionText": "Explain three ways in which the invention of printing changed life in Europe.",
+  "stem": "This question deals with the Renaissance. Look at the sources below and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Source 1",
+   "title": "Source 1: Scribes in Echternach Abbey, Luxembourg, c. 1040.",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.091,
+      0.152,
+      0.916,
+      0.501
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Source 2",
+    "title": "Source 2: A printer’s workshop in Belgium, c. 1600.",
+    "pages": [
+     10
+    ],
+    "regions": [
+     {
+      "p": 10,
+      "r": [
+       0.091,
+       0.52,
+       0.916,
+       0.855
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The pictures this question asks about, as the examination printed them."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "different-changes",
+    "kind": "criterion",
+    "verbatim": "Three different changes",
+    "marks": 9,
+    "contextNote": "Mark the quality of each explanation on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = incorrect/no merit/irrelevant",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "parts": [
+     {
+      "id": "change-1",
+      "verbatim": "Change 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "change-2",
+      "verbatim": "Change 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "change-3",
+      "verbatim": "Change 3",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-history-2-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q3-c",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(c)",
+  "topicId": "jc-history-2-2",
+  "conceptId": "jc-history-write-about-named-renaissance-figure-choice",
+  "questionText": "Write about one named Renaissance figure of your choice. Include details such as:\n• Brief biographical details relevant to this person’s work\n• Details about specific works/inventions by this person\n• How this person changed art/science/literature, etc.",
+  "stem": "This question deals with the Renaissance. Look at the sources below and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Source 1",
+   "title": "Source 1: Scribes in Echternach Abbey, Luxembourg, c. 1040.",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.091,
+      0.152,
+      0.916,
+      0.501
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Source 2",
+    "title": "Source 2: A printer’s workshop in Belgium, c. 1600.",
+    "pages": [
+     10
+    ],
+    "regions": [
+     {
+      "p": 10,
+      "r": [
+       0.091,
+       0.52,
+       0.916,
+       0.855
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The pictures this question asks about, as the examination printed them."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "renaissance-figure",
+    "kind": "criterion",
+    "verbatim": "Name of Renaissance figure",
+    "marks": 3
+   },
+   {
+    "id": "award-3-marks-each",
+    "kind": "anyN",
+    "verbatim": "Award 3 marks to each of the following to a maximum of 15 marks: • A key point relating to the named figure’s work, achievements, relevant life events, and/or impact on art/science/literature, etc. • A development of a key point offering new information.",
+    "marks": 15,
+    "openList": true,
+    "group": {
+     "claimMax": 5,
+     "perOption": 3,
+     "options": [],
+     "responseSlotsOnly": true
+    },
+    "contextNote": "Unrelated biographical information earns 0 marks."
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q4-a",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)",
+  "topicId": "jc-history-0-8",
+  "conceptId": "jc-history-cities-visited-marianne-elliott-research-wolfe",
+  "questionText": "Name two cities visited by Marianne Elliott for her research on Wolfe Tone.",
+  "stem": "Answer the questions below which relate to a pre-twentieth century rebellion in Ireland.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: Historian Marianne Elliott describes her research into the life of Wolfe Tone (1763-1798) for a book published in 1989.",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.091,
+      0.134,
+      0.916,
+      0.513
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "paris",
+    "kind": "point",
+    "verbatim": "Paris",
+    "marks": 3
+   },
+   {
+    "id": "washington-dc",
+    "kind": "point",
+    "verbatim": "Washington DC",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-history-1-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q4-b",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)",
+  "topicId": "jc-history-0-0",
+  "conceptId": "jc-history-marianne-elliotts-book-wolfe-tone-primary",
+  "questionText": "Is Marianne Elliott’s book, Wolfe Tone, a primary source or a secondary source? Give a reason for your answer.",
+  "stem": "Answer the questions below which relate to a pre-twentieth century rebellion in Ireland.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: Historian Marianne Elliott describes her research into the life of Wolfe Tone (1763-1798) for a book published in 1989.",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.091,
+      0.134,
+      0.916,
+      0.513
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "secondary",
+    "kind": "point",
+    "verbatim": "Secondary source",
+    "marks": 3
+   },
+   {
+    "id": "reason",
+    "kind": "criterion",
+    "verbatim": "Reason",
+    "marks": 3,
+    "contextNote": "Mark the quality of the reason on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = incorrect/no merit/irrelevant",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-history-1-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q4-c",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(c)",
+  "topicId": "jc-history-0-8",
+  "conceptId": "jc-history-different-types-records-created-wolfe-tone",
+  "questionText": "What were three different types of records created by Wolfe Tone, according to Source 1?",
+  "stem": "Answer the questions below which relate to a pre-twentieth century rebellion in Ireland.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: Historian Marianne Elliott describes her research into the life of Wolfe Tone (1763-1798) for a book published in 1989.",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.091,
+      0.134,
+      0.916,
+      0.513
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "journals-account-life-letters",
+    "kind": "anyN",
+    "verbatim": "Journals, his account of his life, letters, notes",
+    "marks": 9,
+    "group": {
+     "claimMax": 3,
+     "perOption": 3,
+     "options": [
+      "Journals",
+      "his account of his life",
+      "letters",
+      "notes"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-history-1-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q4-d",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(d)",
+  "topicId": "jc-history-1-4",
+  "conceptId": "jc-history-meant-physical-force-tradition-irish-politics",
+  "questionText": "What is meant by the “physical force tradition” in Irish politics?",
+  "stem": "Answer the questions below which relate to a pre-twentieth century rebellion in Ireland.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "violence-rebellion-revolution-achieve",
+    "kind": "criterion",
+    "verbatim": "The use of violence/rebellion/revolution to achieve independence from Britain.",
+    "marks": 3,
+    "contextNote": "Mark the quality of the answer on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = incorrect/no merit/irrelevant",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q4-e",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(e)",
+  "topicId": "jc-history-1-4",
+  "conceptId": "jc-history-pre-twentieth-century-irish-rebellion-studied",
+  "questionText": "Name the pre‐twentieth century Irish rebellion you studied for your Junior Cycle History course. What was the impact of this rebellion on Ireland?",
+  "stem": "Answer the questions below which relate to a pre-twentieth century rebellion in Ireland.",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "rebellion",
+    "kind": "criterion",
+    "verbatim": "Name of rebellion",
+    "marks": 3,
+    "contextNote": "Do not accept the 1916 Rising."
+   },
+   {
+    "id": "look-3-ways-named",
+    "kind": "anyN",
+    "verbatim": "Look for 3 ways in which the named rebellion had an impact on Ireland for 3 x 3 marks.",
+    "marks": 9,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q5-a",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(a)",
+  "topicId": "jc-history-0-2",
+  "conceptId": "jc-history-similarity-difference-between-posters-1",
+  "questionText": "What is one similarity and one difference between the posters in Source 1?",
+  "stem": "Answer the questions that follow in relation to the world war you studied.\nDid you study World War I or World War II? Tick (✓) one of the following:\nWorld War I\nWorld War II",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Source 1",
+   "title": "Source 1: British wartime posters.",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.091,
+      0.195,
+      0.916,
+      0.641
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "similarity",
+    "kind": "criterion",
+    "verbatim": "One similarity",
+    "marks": 3,
+    "contextNote": "Answer may refer to the central figure, background, text, use of colour, etc."
+   },
+   {
+    "id": "difference",
+    "kind": "criterion",
+    "verbatim": "One difference",
+    "marks": 3,
+    "contextNote": "Answer may refer to the central figure, background, text, use of colour, etc."
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-history-2-7"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q5-b",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(b)",
+  "topicId": "jc-history-2-7",
+  "conceptId": "jc-history-does-poster-suggest-womens-work-helped",
+  "questionText": "How does the poster suggest that women’s work helped the war effort in the world war you studied?",
+  "stem": "Answer the questions that follow in relation to the world war you studied.\nDid you study World War I or World War II? Tick (✓) one of the following:\nWorld War I\nWorld War II",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Source 1",
+   "title": "Source 1: British wartime posters.",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.091,
+      0.195,
+      0.916,
+      0.641
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "mark-quality-answer-sliding",
+    "kind": "criterion",
+    "verbatim": "Mark the quality of the answer on a sliding scale out of 6 marks",
+    "marks": 6,
+    "contextNote": "5-6 marks = excellent\n3-4 marks = good/very good\n1-2 marks = poor/fair\n0 marks = incorrect/no merit/irrelevant\nAnswer must refer to relevant poster to gain an “excellent” mark.",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-history-0-2",
+   "jc-history-1-7"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q5-c-d",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(c)–(d)",
+  "topicId": "jc-history-2-7",
+  "conceptId": "jc-history-apart-britain-other-countries-took-part",
+  "questionText": "(c) Apart from Britain, name three other countries which took part in the world war you studied.\n(d) What caused one of the countries you named in part (c) to became involved in the war?",
+  "stem": "Answer the questions that follow in relation to the world war you studied.\nDid you study World War I or World War II? Tick (✓) one of the following:\nWorld War I\nWorld War II",
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "named-countries-relating-relevant",
+    "kind": "anyN",
+    "verbatim": "Three named countries relating to the relevant war: 3 x 3 marks",
+    "marks": 9,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "Accept Ireland for World War I.\nAccept Northern Ireland for World War II."
+   },
+   {
+    "id": "look-reasons-factors-led",
+    "kind": "anyN",
+    "verbatim": "Look for three reasons/factors that led to this country becoming involved in the war: 3 x 3 marks",
+    "marks": 9,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "Do not award marks for naming the country again."
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-history-0-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q5-e",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(e)",
+  "topicId": "jc-history-1-6",
+  "conceptId": "jc-history-ways-lives-people-ireland-north-south",
+  "questionText": "Describe four ways in which the lives of people in Ireland, North and/or South, were affected by the world war you studied.",
+  "stem": "Answer the questions that follow in relation to the world war you studied.\nDid you study World War I or World War II? Tick (✓) one of the following:\nWorld War I\nWorld War II",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "relevant-points",
+    "kind": "criterion",
+    "verbatim": "Four relevant points",
+    "marks": 12,
+    "contextNote": "Mark each point on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = incorrect/no merit/irrelevant",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "parts": [
+     {
+      "id": "point-1",
+      "verbatim": "Point 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "point-2",
+      "verbatim": "Point 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "point-3",
+      "verbatim": "Point 3",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "point-4",
+      "verbatim": "Point 4",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-history-2-7"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q6-a",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(a)",
+  "topicId": "jc-history-2-9",
+  "conceptId": "jc-history-age-each-member-family-when-they",
+  "questionText": "What age was each member of the family when they were killed?",
+  "stem": "Ettie Steinberg is one of six Irish people known to have been murdered in the Holocaust. Read the following account and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: Account of Ettie Steinberg and her family.",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.091,
+      0.152,
+      0.916,
+      0.689
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "ettie-steinberg-28",
+    "kind": "point",
+    "verbatim": "Ettie Steinberg: 28",
+    "marks": 3
+   },
+   {
+    "id": "wojteck-gl-ck-29",
+    "kind": "point",
+    "verbatim": "Wojteck Glück: 29/30",
+    "marks": 3
+   },
+   {
+    "id": "leon-gl-ck-3",
+    "kind": "point",
+    "verbatim": "Leon Glück: 3",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q6-b",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(b)",
+  "topicId": "jc-history-0-3",
+  "conceptId": "jc-history-information-1-insert-key-facts-into",
+  "questionText": "Use information from Source 1 to insert six key facts into a timeline of Ettie Steinberg’s life. An example is given.",
+  "stem": "Ettie Steinberg is one of six Irish people known to have been murdered in the Holocaust. Read the following account and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: Account of Ettie Steinberg and her family.",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.091,
+      0.152,
+      0.916,
+      0.689
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Timeline",
+    "title": "Timeline of Ettie Steinberg’s life",
+    "pages": [
+     19
+    ],
+    "regions": [
+     {
+      "p": 19,
+      "r": [
+       0.091,
+       0.178,
+       0.916,
+       0.867
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The pictures this question asks about, as the examination printed them."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1914-ettie-steinberg-born",
+    "kind": "point",
+    "verbatim": "1914: Ettie Steinberg was born.",
+    "marks": 3
+   },
+   {
+    "id": "1925-steinberg-family-moved",
+    "kind": "point",
+    "verbatim": "1925: The Steinberg family moved to Dublin/Ireland.",
+    "marks": 3
+   },
+   {
+    "id": "1937-ettie-steinberg-married",
+    "kind": "point",
+    "verbatim": "1937: Ettie Steinberg married Wojteck Glück.",
+    "marks": 3
+   },
+   {
+    "id": "1939-leon-gl-ck",
+    "kind": "point",
+    "verbatim": "1939: Leon Glück was born.",
+    "marks": 3
+   },
+   {
+    "id": "1940-germany-invaded-france",
+    "kind": "point",
+    "verbatim": "1940: Germany invaded France/the family left Paris.",
+    "marks": 3
+   },
+   {
+    "id": "1942-gl-ck-family",
+    "kind": "point",
+    "verbatim": "1942: The Glück family was arrested/deported/murdered.",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-history-2-9"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q6-c",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(c)",
+  "topicId": "jc-history-0-3",
+  "conceptId": "jc-history-draw-arrow-link-each-key-fact",
+  "questionText": "Draw an arrow to link each key fact to the correct date on the timeline, as shown by the blue arrow pointing to 1912.",
+  "stem": "Ettie Steinberg is one of six Irish people known to have been murdered in the Holocaust. Read the following account and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: Account of Ettie Steinberg and her family.",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.091,
+      0.152,
+      0.916,
+      0.689
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Timeline",
+    "title": "Timeline of Ettie Steinberg’s life",
+    "pages": [
+     19
+    ],
+    "regions": [
+     {
+      "p": 19,
+      "r": [
+       0.091,
+       0.178,
+       0.916,
+       0.867
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The pictures this question asks about, as the examination printed them."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "arrows-reasonably-target-6",
+    "kind": "anyN",
+    "verbatim": "Six arrows reasonably on target: 6 x 3 marks",
+    "marks": 18,
+    "openList": true,
+    "group": {
+     "claimMax": 6,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-history-2-9"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q6-d",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(d)",
+  "topicId": "jc-history-2-9",
+  "conceptId": "jc-history-terms-as-they-relate-nazi-persecution",
+  "questionText": "Explain six of the following terms as they relate to Nazi persecution of Jewish people.\n• Antisemitism\n• Propaganda\n• Nuremberg Laws\n• Gestapo\n• Kristallnacht\n• Ghetto\n• Concentration Camp\n• Einsatzgruppen\n• Final Solution\n• Genocide\n• Nuremberg Trials\n• Holocaust Denial",
+  "stem": "Ettie Steinberg is one of six Irish people known to have been murdered in the Holocaust. Read the following account and answer the questions which follow.",
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "explanation-terms",
+    "kind": "criterion",
+    "verbatim": "Explanation of six terms",
+    "marks": 18,
+    "contextNote": "Mark each point on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = incorrect/no merit/irrelevant\nBe careful to award marks to the SIX highest-scoring answers only.\nLook for definitions such as the following, or words to similar effect:\nAntisemitism: Hostility to or prejudice against Jewish people.\nPropaganda: The organised spreading of information/misinformation to persuade people to believe a particular point-of-view.\nNuremberg Laws: A set of anti-Jewish laws introduced in 1935. German Jews were no longer regarded as German citizens. Jews were banned from marrying or having relationships with non-Jews.\nGestapo: A secret police force in Nazi Germany which persecuted anyone seen as an opponent of the Nazi regime, including Jewish people.\nKristallnacht: An attack, organised by the Nazis, on Jewish synagogues, homes and businesses in November 1938. Around 100 Jewish people were killed, thousands were arrested and there was widespread damage to property.\nGhetto: An over-crowded, closely-guarded area of a city/town where Jewish people were forced to live separately from non-Jews.\nConcentration Camp: A place of imprisonment/forced labour/death for those seen as enemies by the Nazi regime.\nEinsatzgruppen: Paramilitary death squads/mobile killing units which accompanied the German army into Nazi-occupied Europe and carried out mass murder of Jews and other people, often by shooting.\nFinal Solution: The Nazi plan to kill all Jewish people in Europe.\nGenocide: The crime of deliberately trying to destroy a group of people based on their religious, national, racial or ethnic background.\nNuremberg Trials: The trial of leading Nazis accused of war crimes and crimes against humanity, held in Nuremberg after World War II ended.\nHolocaust Denial: The use of antisemitic propaganda to falsely allege that the Holocaust did not happen and/or to minimise its seriousness. Holocaust deniers deny the historical reality of the Holocaust.",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "parts": [
+     {
+      "id": "term-1",
+      "verbatim": "Term 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "term-2",
+      "verbatim": "Term 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "term-3",
+      "verbatim": "Term 3",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "term-4",
+      "verbatim": "Term 4",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "term-5",
+      "verbatim": "Term 5",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "term-6",
+      "verbatim": "Term 6",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   12,
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q7-a",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(a)",
+  "topicId": "jc-history-0-1",
+  "conceptId": "jc-history-do-think-cartoonist-approved-disapproved-ira",
+  "questionText": "Do you think that the cartoonist approved or disapproved of the IRA? Tick (✓) one of the following:\nApproved\nDisapproved\nExplain your answer with reference to how the cartoon is drawn and worded.",
+  "stem": "This question deals with the Northern Ireland Troubles.\nIn October 1996, the IRA bombed the British Army headquarters in Lisburn, Co. Antrim. One soldier was killed and 30 people were injured in the attack. The Irish Times published the following cartoon in reaction to the attack.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Source 1",
+   "title": "Source 1: Cartoon by Martyn Turner, The Irish Times, 10 October 1996.",
+   "pages": [
+    21
+   ],
+   "regions": [
+    {
+     "p": 21,
+     "r": [
+      0.091,
+      0.201,
+      0.916,
+      0.49
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "tick-disapproved",
+    "kind": "point",
+    "verbatim": "Tick for disapproved",
+    "marks": 3
+   },
+   {
+    "id": "explanation-re-drawing",
+    "kind": "criterion",
+    "verbatim": "Explanation re. drawing",
+    "marks": 3,
+    "contextNote": "Mark the quality of each explanation on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = incorrect/no merit/irrelevant",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "explanation-re-wording",
+    "kind": "criterion",
+    "verbatim": "Explanation re. wording",
+    "marks": 3,
+    "contextNote": "Mark the quality of each explanation on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = incorrect/no merit/irrelevant",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "additionalTopicIds": [
+   "jc-history-0-2",
+   "jc-history-1-9"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q7-b-c-d",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(b)–(d)",
+  "topicId": "jc-history-1-9",
+  "conceptId": "jc-history-apart-event-mentioned-previous-page-key",
+  "questionText": "(b) Apart from the event mentioned on the previous page, name one key event that took place during the course of the Northern Ireland Troubles, 1968‐1998.\n(c) Outline what happened during this event.\n(d) Why is this event considered important and/or controversial?",
+  "stem": "This question deals with the Northern Ireland Troubles.\nIn October 1996, the IRA bombed the British Army headquarters in Lisburn, Co. Antrim. One soldier was killed and 30 people were injured in the attack. The Irish Times published the following cartoon in reaction to the attack.",
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "specific-identifiable-event",
+    "kind": "criterion",
+    "verbatim": "Name of specific/identifiable event",
+    "marks": 3
+   },
+   {
+    "id": "look-points-giving-details",
+    "kind": "anyN",
+    "verbatim": "Look for three points giving details of the event: 3 x 3 marks",
+    "marks": 9,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    }
+   },
+   {
+    "id": "mark-quality-answer-sliding",
+    "kind": "criterion",
+    "verbatim": "Mark the quality of the answer on a sliding scale out of 6 marks",
+    "marks": 6,
+    "contextNote": "5-6 marks = excellent\n3-4 marks = good/very good\n1-2 marks = poor/fair\n0 marks = incorrect/no merit/irrelevant\nAnswer must address the significant and/or controversial nature of the event to earn an “excellent” mark.",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "additionalTopicIds": [
+   "jc-history-0-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q7-e",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(e)",
+  "topicId": "jc-history-1-9",
+  "conceptId": "jc-history-good-friday-agreement-1998-ended-30",
+  "questionText": "The Good Friday Agreement, 1998, ended 30 years of violence in Northern Ireland. The following terms relate to the Good Friday Agreement (GFA). Match the terms with the explanations given in the box below. An example is given.\n1. Decommissioning\n2. Prisoner releases\n3. Principle of consent\n4. Power-sharing\n5. Referendum\n6. Right of identity/citizenship\nHundreds of Loyalists and Republicans were let out of jail on condition that their organisations supported the GFA.\nA public vote, held in May 1998, in which the people of Northern Ireland and the people of the Republic of Ireland voted to accept the GFA.\nAll political parties who support the GFA work together to govern Northern Ireland.\nPeople in Northern Ireland can regard themselves as British or Irish or both British and Irish, and are entitled to hold British and/or Irish passports.\nA united Ireland can be created if a majority of people in Northern Ireland agree to it.\nParamilitary groups who supported the GFA took part in a supervised process which put guns, explosives and other weapons out of use. — 1",
+  "stem": "This question deals with the Northern Ireland Troubles.\nIn October 1996, the IRA bombed the British Army headquarters in Lisburn, Co. Antrim. One soldier was killed and 30 people were injured in the attack. The Irish Times published the following cartoon in reaction to the attack.",
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "hundreds-loyalists-republicans-let",
+    "kind": "point",
+    "verbatim": "Hundreds of Loyalists and Republicans were let out of jail on condition that their organisations supported the GFA. — 2",
+    "marks": 3
+   },
+   {
+    "id": "public-vote-held-may",
+    "kind": "point",
+    "verbatim": "A public vote, held in May 1998, in which the people of Northern Ireland and the people of the Republic of Ireland voted to accept the GFA. — 5",
+    "marks": 3
+   },
+   {
+    "id": "all-political-parties-who",
+    "kind": "point",
+    "verbatim": "All political parties who support the GFA work together to govern Northern Ireland. — 4",
+    "marks": 3
+   },
+   {
+    "id": "people-northern-ireland-can",
+    "kind": "point",
+    "verbatim": "People in Northern Ireland can regard themselves as British or Irish or both British and Irish, and are entitled to hold British and/or Irish passports. — 6",
+    "marks": 3
+   },
+   {
+    "id": "united-ireland-can-be",
+    "kind": "point",
+    "verbatim": "A united Ireland can be created if a majority of people in Northern Ireland agree to it. — 3",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q8-a",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(a)",
+  "topicId": "jc-history-1-8",
+  "conceptId": "jc-history-drama-society-aisteoir-ghaoth-dobhair-established",
+  "questionText": "Why was the drama society, Aisteoirí Ghaoth Dobhair, established?",
+  "stem": "This question deals with the impact of sporting, cultural and social movements on Irish life.\nIn 1931, people in Gweedore, Co. Donegal, set up a drama society to perform plays in Irish.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: The front cover and an extract from Aisteoirí Ghaoth Dobhair 1931-1981 / The Gweedore Players 1931-1981 by historian Noel Ó Gallchóir.",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.091,
+      0.169,
+      0.916,
+      0.814
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "put-plays-irish-pass",
+    "kind": "point",
+    "verbatim": "To put on plays in Irish/to pass the long winter evenings/to provide recreation for the community",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q8-b",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(b)",
+  "topicId": "jc-history-1-8",
+  "conceptId": "jc-history-who-backbone-society-early-years",
+  "questionText": "Who was the backbone of the society in its early years?",
+  "stem": "This question deals with the impact of sporting, cultural and social movements on Irish life.\nIn 1931, people in Gweedore, Co. Donegal, set up a drama society to perform plays in Irish.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: The front cover and an extract from Aisteoirí Ghaoth Dobhair 1931-1981 / The Gweedore Players 1931-1981 by historian Noel Ó Gallchóir.",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.091,
+      0.169,
+      0.916,
+      0.814
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "ine-n-c-giolla",
+    "kind": "point",
+    "verbatim": "Áine Níc Giolla Bhríde",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q8-c",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(c)",
+  "topicId": "jc-history-1-8",
+  "conceptId": "jc-history-evidence-1-shows-drama-society-successful",
+  "questionText": "What evidence from Source 1 shows that the drama society was successful?",
+  "stem": "This question deals with the impact of sporting, cultural and social movements on Irish life.\nIn 1931, people in Gweedore, Co. Donegal, set up a drama society to perform plays in Irish.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: The front cover and an extract from Aisteoirí Ghaoth Dobhair 1931-1981 / The Gweedore Players 1931-1981 by historian Noel Ó Gallchóir.",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.091,
+      0.169,
+      0.916,
+      0.814
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "long-history-prizes-won",
+    "kind": "point",
+    "verbatim": "Long history/prizes won/challenges overcome/achievements",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q8-d",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(d)",
+  "topicId": "jc-history-0-0",
+  "conceptId": "jc-history-suggest-primary-historian-noel-gallch-ir",
+  "questionText": "Suggest one primary source historian Noel Ó Gallchóir could have used in his research into the history of the Gweedore Players. What information would you expect to find in this source?",
+  "stem": "This question deals with the impact of sporting, cultural and social movements on Irish life.\nIn 1931, people in Gweedore, Co. Donegal, set up a drama society to perform plays in Irish.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Source 1",
+   "title": "Source 1: The front cover and an extract from Aisteoirí Ghaoth Dobhair 1931-1981 / The Gweedore Players 1931-1981 by historian Noel Ó Gallchóir.",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.091,
+      0.169,
+      0.916,
+      0.814
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "primary",
+    "kind": "criterion",
+    "verbatim": "One primary source",
+    "marks": 3,
+    "contextNote": "e.g., photograph/newspaper article/play programme/interview with member of the society or member of an audience, etc."
+   },
+   {
+    "id": "information-could-be-found",
+    "kind": "criterion",
+    "verbatim": "Information that could be found in the named source",
+    "marks": 3,
+    "contextNote": "Mark the quality of the explanation on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = incorrect/no merit/irrelevant",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "additionalTopicIds": [
+   "jc-history-1-8"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q8-e",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(e)",
+  "topicId": "jc-history-1-8",
+  "conceptId": "jc-history-sporting-cultural-social-movement-studied-has",
+  "questionText": "Name a sporting, cultural or social movement you studied which has had an impact on Irish life at local and/or national level.",
+  "stem": "This question deals with the impact of sporting, cultural and social movements on Irish life.\nIn 1931, people in Gweedore, Co. Donegal, set up a drama society to perform plays in Irish.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "verifiable-movement-organisation",
+    "kind": "criterion",
+    "verbatim": "Name of a verifiable movement/organisation",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q8-f",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(f)",
+  "topicId": "jc-history-0-8",
+  "conceptId": "jc-history-meant-term-artefact",
+  "questionText": "What is meant by the term ‘artefact’?",
+  "stem": "This question deals with the impact of sporting, cultural and social movements on Irish life.\nIn 1931, people in Gweedore, Co. Donegal, set up a drama society to perform plays in Irish.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "item-made-used-people",
+    "kind": "point",
+    "verbatim": "An item made and/or used by people in the past",
+    "marks": 3,
+    "route": "a"
+   },
+   {
+    "id": "answer-such-as-item",
+    "kind": "criterion",
+    "verbatim": "Answer such as “item found by an archaeologist”",
+    "marks": 1,
+    "route": "b",
+    "alone": true
+   },
+   {
+    "id": "named-artefact-without-explanation",
+    "kind": "criterion",
+    "verbatim": "A named artefact without explanation",
+    "marks": 1,
+    "route": "c",
+    "alone": true
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q8-g",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(g)",
+  "topicId": "jc-history-1-8",
+  "conceptId": "jc-history-example-artefact-would-help-learn-about",
+  "questionText": "Give one example of an artefact that would help you to learn about the sporting, cultural or social movement you studied. Give a reason for your choice.",
+  "stem": "This question deals with the impact of sporting, cultural and social movements on Irish life.\nIn 1931, people in Gweedore, Co. Donegal, set up a drama society to perform plays in Irish.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "artefact",
+    "kind": "criterion",
+    "verbatim": "Artefact",
+    "marks": 3
+   },
+   {
+    "id": "reason-it-would-be",
+    "kind": "criterion",
+    "verbatim": "Reason it would be helpful",
+    "marks": 3,
+    "contextNote": "Mark the quality of the reason on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = incorrect/no merit/irrelevant",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "additionalTopicIds": [
+   "jc-history-0-8"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-history-2026-cl-q8-h",
+  "subjectId": "jc-history",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(h)",
+  "topicId": "jc-history-1-8",
+  "conceptId": "jc-history-movement-studied-had-impact-irish-life",
+  "questionText": "Explain how the movement you studied had an impact on Irish life at local and/or national level.",
+  "stem": "This question deals with the impact of sporting, cultural and social movements on Irish life.\nIn 1931, people in Gweedore, Co. Donegal, set up a drama society to perform plays in Irish.",
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "award-3-marks-each",
+    "kind": "anyN",
+    "verbatim": "Award 3 marks to each of the following to a maximum of 15 marks: • A key point relating to the impact of the movement on Irish life at local and/or national level • A development of a key point offering new information.",
+    "marks": 15,
+    "openList": true,
+    "group": {
+     "claimMax": 5,
+     "perOption": 3,
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ }
+]

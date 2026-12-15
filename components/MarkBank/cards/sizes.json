@@ -219,5 +219,8 @@
  "jc-mathematics": {
   "higher": 64,
   "ordinary": 69
+ },
+ "jc-history": {
+  "common": 37
  }
 }

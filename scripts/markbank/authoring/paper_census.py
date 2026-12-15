@@ -524,6 +524,10 @@ JUNIOR_SUBJECTS = {
     # walker missed 2026 Higher Question 7, whose head ("Question 7", two
     # trailing spaces) sits below the poem's footnotes on page 20.
     'jc-english': {'mode': 'merged', 'walker': 'jce'},
+    # One Common Level paper, Questions 1-8 numbered straight through; its own
+    # reader (jc_history_paper.py) because the merged walker misses a head set
+    # with a non-breaking space ("Question\u00a02", 2026 page 7).
+    'jc-history': {'mode': 'merged', 'walker': 'jch'},
 }
 
 
@@ -4287,6 +4291,21 @@ def census_jc_english(subject, year, level):
     return set(texts), texts, [paper_path(year, full)], total
 
 
+def census_jc_history(subject, year, level):
+    """Junior Cycle History: the History lane's reader, jc_history_paper.py.
+
+    One Common Level paper a sitting. The reader keys each printed ask by its
+    question and part letter, (n, letter, None) -- 2026: 8 questions, 42
+    parts, checked by eye against the paper -- and the checksum is the total
+    the paper prints on its own cover (360 in 2026).
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from jc_history_paper import paper_path, summary            # noqa: E402
+    s = summary(year)
+    texts = {(leaf['q'], leaf['label'], None): leaf['text'] for leaf in s['leaves']}
+    return set(texts), texts, [paper_path(year)], s['total']
+
+
 def census_history(subject, year, level, field):
     """History: its own reader, for the reasons hist_paper.py gives.
 
@@ -4906,6 +4925,9 @@ def _census_subject(subject):
                 elif cfg.get('walker') == 'jce':
                     parts, texts, files, jce_total = census_jc_english(
                         subject, year, level)
+                elif cfg.get('walker') == 'jch':
+                    parts, texts, files, jce_total = census_jc_history(
+                        subject, year, level)
                 elif cfg.get('walker') == 'lcvp':
                     parts, texts, files, marks, _stems = census_lcvp(
                         subject, year, level)
@@ -5105,7 +5127,7 @@ def _census_subject(subject):
             elif cfg.get('walker') == 're':
                 total = re_cover_marks(files[0])
                 marks = {(None, 0): total} if total else {}
-            elif cfg.get('walker') == 'jce':
+            elif cfg.get('walker') in ('jce', 'jch'):
                 marks = {(None, 0): jce_total}
             elif subject == 'physics' and year == 2022:
                 # Both official 2022 papers print Section B as 224 marks and

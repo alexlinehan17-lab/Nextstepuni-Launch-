@@ -186,6 +186,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-english',
     blocked: new Set(),
   },
+  'jc-history': {
+    title: 'Junior Cycle History',
+    specVersion: 'jc-history-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle History specification.\n * One Common Level paper a sitting.',
+    figureDir: 'public/exam-figures/jc-history',
+    blocked: new Set(),
+  },
   chemistry: {
     title: 'Chemistry',
     /* The syllabus examined before the 2027 redevelopment. Named by what it is
