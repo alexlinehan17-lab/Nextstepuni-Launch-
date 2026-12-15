@@ -1212,6 +1212,16 @@
    "inferred": "MATHEMATICAL ITALIC run from 3002",
    "sightings": {}
   },
+  "3043": {
+   "c": "𝑝",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {}
+  },
+  "3044": {
+   "c": "𝑞",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {}
+  },
   "3045": {
    "c": "𝑟",
    "inferred": "MATHEMATICAL ITALIC run from 3002",
@@ -1272,6 +1282,30 @@
     "𝟓": 11,
     "𝑹": 4
    }
+  },
+  "4672": {
+   "c": "(",
+   "readOffPrint": "the 4672='(' 4673=')' bracket run (Leaving Cert derive_glyphs.py NEIGHBOUR); printed as the opening bracket before a fraction, 2025 HL scheme p11 and 2025 OL scheme p19"
+  },
+  "4673": {
+   "c": ")",
+   "readOffPrint": "same run; printed as the closing bracket after the fraction on the same lines"
+  },
+  "4674": {
+   "c": "[",
+   "readOffPrint": "follows 4673=')' in the bracket run (Leaving Cert derive_glyphs.py); printed as the opening square bracket before 14/21 + 15/21, 2022 OL scheme p13 Q10(a)"
+  },
+  "4675": {
+   "c": "]",
+   "readOffPrint": "same run; printed as the closing square bracket after 15/21 on the same line"
+  },
+  "3120": {
+   "c": "4",
+   "readOffPrint": "the small-digit run 3117..3122 derives as 1, 2, 3, ?, 5, 6; printed as the 4 of 14/21 in the High Partial Credit row of 2022 OL scheme p13 Q10(a)"
+  },
+  "3123": {
+   "c": "7",
+   "readOffPrint": "next in the small-digit run 3117..3122 (1..6); printed as the 7 of 5^7 x 25^3, 2023 HL paper p17 Q9(c)"
   }
  },
  "doubtful": {}

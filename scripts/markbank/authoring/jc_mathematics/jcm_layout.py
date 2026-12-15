@@ -58,7 +58,8 @@ class Layout:
                   a letter with no romans, whose answer box the reader does not see), after
         its work space, that the later romans of the same letter need ("This triangle forms the ends of
         a triangular-based prism ...", HL 2026 p19, after Q10(b)(i)'s box): it is cut from that roman
-        and shown with every later roman of the letter.
+        and shown with every later roman of the letter; cut from a letter's last roman, it is shown with
+        the letters after it.
         carry_figures: [(q, letter)] the drawing printed in a letter's span (under (a)'s instruction)
         that the stem names ("The diagram below shows a curved shape ABC", HL 2023 Q12) is also shown
         with the later letters of a card that does not hold that letter; the letter keeps it too."""
@@ -123,7 +124,9 @@ class Layout:
             k, y = hit
             out['part'][(a, r)] = segs[:k] + ([(segs[k][0], segs[k][1], y - 3)] if y - 3 > segs[k][1] + 1 else [])
             ctx = [(segs[k][0], y - 2, segs[k][2])] + segs[k + 1:]
-            if r is None:   # after a letter with no romans: a context for the letters after it (HL 2025 Q6(a))
+            if r is None or r == P.romans_of(q, a)[-1]:
+                # after a letter with no romans (HL 2025 Q6(a)), or after a letter's last roman (OL 2022 Q11(a)(ii),
+                # whose "Answer:" box the reader does not see): a context for the letters after it
                 out['context'].append((a, ctx))
             else:
                 out['rcontext'].append(((a, r), ctx))
