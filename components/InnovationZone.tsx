@@ -52,7 +52,7 @@ const OralExamTrainer = lazy(() => import('./OralExamTrainer'));
 const ExaminersChair = lazy(() => import('./ExaminersChair'));
 import { InnovationDataProvider } from '../contexts/InnovationDataContext';
 import { loadMarkBank } from './viewLoaders';
-import { JUNIOR_RELEASED_SUBJECT_IDS, juniorToolOpen } from './MarkBank/juniorRelease';
+import { JUNIOR_RELEASED_SUBJECT_IDS, juniorToolOpen, toolClosedForCycle } from './MarkBank/juniorRelease';
 import { getNotifications } from './gc/gcNotifications';
 // ReflectionModal import removed — "Already Studied" flow gives 2 pts, no reflection
 import StudyJournalModal from './StudyJournalModal';
@@ -250,8 +250,16 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
     const updateDemoProgress = progress?.updateDemoProgress ?? NOOP_DEMO_UPDATE;
     const isDemo = user?.uid === DEMO_STUDENT_UID;
     const nav = useNavigation();
-    const activeTool = nav.state.activeTool;
+    // A tool shut to this student (toolClosedForCycle: Mark Bank, Topic Atlas or Listening Studio for a
+    // junior student until a Junior Cycle subject is released) never shows, however it was reached (an old
+    // address, a remembered tool, a link or a hand-off): the Launchpad's front page shows in its place and
+    // takes over its history entry, so Back does not return to it.
+    const requestedTool = nav.state.activeTool;
+    const activeTool = toolClosedForCycle(requestedTool, user?.curriculumLevel) ? null : requestedTool;
     const setActiveTool = nav.setActiveTool;
+    useEffect(() => {
+        if (requestedTool && !activeTool) setActiveTool(null, { replace: true });
+    }, [requestedTool, activeTool, setActiveTool]);
     const navigateToModule = nav.navigateToModule;
     const handleJourneySelectModule = useCallback((moduleId: string) => {
         // This is the one route that should expose “Back to Journey Results”.
@@ -941,6 +949,10 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
     const activeToolRef = useRef(activeTool);
     activeToolRef.current = activeTool;
     const openInPlace = useCallback((href: string) => {
+      // A link to a tool shut to this student does nothing; the student stays where they are.
+      let linked: string | null = null;
+      try { linked = new URL(href, 'https://app.invalid').searchParams.get('tool'); } catch { /* Not a tool link. */ }
+      if (toolClosedForCycle(linked, user?.curriculumLevel)) return;
       const tool = holdLinkInPlace(href);
       if (!tool) return;
       setMarkBankRuns(runs => {
@@ -951,7 +963,7 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
         return tool === 'mark-bank' && runs.some(run => run.parked) ? [...runs, { key: `mark-bank-${runs.length + 1}`, parked: false }] : runs;
       });
       setActiveTool(tool);
-    }, [setActiveTool]);
+    }, [setActiveTool, user?.curriculumLevel]);
     useEffect(() => {
       setMarkBankRuns(runs => {
         if (!runs.length) return runs;

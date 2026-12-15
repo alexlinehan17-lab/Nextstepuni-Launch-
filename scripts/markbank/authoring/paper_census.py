@@ -519,9 +519,11 @@ SUBJECTS = {
 JUNIOR_SUBJECTS = {
     # One paper per level, Question 1 onwards numbered straight through.
     'jc-mathematics': {'mode': 'merged'},
-    # One paper per level in Sections A-D; the reader is the English lane's
-    # to choose, and 'merged' is only the default until it does.
-    'jc-english': {'mode': 'merged'},
+    # One paper per level in Sections A-D, read by the English lane's own
+    # walker (census_jc_english; jc/groundwork/REQUESTS.md 1). The merged
+    # walker missed 2026 Higher Question 7, whose head ("Question 7", two
+    # trailing spaces) sits below the poem's footnotes on page 20.
+    'jc-english': {'mode': 'merged', 'walker': 'jce'},
 }
 
 
@@ -4264,6 +4266,27 @@ def census_re(subject, year, level):
     return set(texts), texts, [P.path]
 
 
+def census_jc_english(subject, year, level):
+    """Junior Cycle English: the English lane's reader, jc_english_paper.py.
+
+    That reader walks every page of the paper (checked by eye against both
+    2026 papers: Higher 17 asks, Ordinary 33) and keys each printed ask by its
+    question and part letter, (n, letter or None, None). It reads the paper
+    from the Paper Trail corpus by its SEC file id; the sittings are still the
+    ones on disk under examiner-reports/jc-english/papers/. The checksum is the
+    sum of the question totals the paper prints (180 at both levels in 2026).
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from jc_english_paper import paper_path, summary            # noqa: E402
+    full = {'hl': 'higher', 'ol': 'ordinary'}[level]
+    s = summary(year, full)
+    texts = {(leaf['q'], leaf['label'], None): leaf['text'] for leaf in s['leaves']}
+    if len(texts) != len(s['leaves']):
+        raise AssertionError(f'jc-english {year} {level}: two printed asks share one key')
+    total = sum(q['marks'] or 0 for q in s['questions'])
+    return set(texts), texts, [paper_path(year, full)], total
+
+
 def census_history(subject, year, level, field):
     """History: its own reader, for the reasons hist_paper.py gives.
 
@@ -4880,6 +4903,9 @@ def _census_subject(subject):
                         subject, year, level)
                 elif cfg.get('walker') == 're':
                     parts, texts, files = census_re(subject, year, level)
+                elif cfg.get('walker') == 'jce':
+                    parts, texts, files, jce_total = census_jc_english(
+                        subject, year, level)
                 elif cfg.get('walker') == 'lcvp':
                     parts, texts, files, marks, _stems = census_lcvp(
                         subject, year, level)
@@ -5079,6 +5105,8 @@ def _census_subject(subject):
             elif cfg.get('walker') == 're':
                 total = re_cover_marks(files[0])
                 marks = {(None, 0): total} if total else {}
+            elif cfg.get('walker') == 'jce':
+                marks = {(None, 0): jce_total}
             elif subject == 'physics' and year == 2022:
                 # Both official 2022 papers print Section B as 224 marks and
                 # say to answer four questions at 56 marks each (page 5).
