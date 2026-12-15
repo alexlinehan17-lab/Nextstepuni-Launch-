@@ -1,0 +1,69 @@
+--- a/scripts/markbank/authoring/pc_all.py
++++ b/scripts/markbank/authoring/pc_all.py
+@@ -167,6 +167,11 @@
+             raise ValueError(f'{u.label}: empty table cell rectangle {box}')
+         texts.append(text)
+     return (' ' if formula else ' — ').join(texts)
++
++
++# Original schemes personally reviewed,15 December2026; exact rows/routes only.
++REVIEWED_LIVE_ROW_AWARDS = {(2025, 'ol', 'Q2(c)(ii)', 2, 'region'): [0, 3]}
++REVIEWED_LIVE_ALONE_ROUTES = {(2025, 'ol', 'Q2(c)(ii)'): {'partial answer': 3}}
+ 
+ 
+ def ledger_rows(u, spec, units=None, scheme=None):
+@@ -298,9 +303,12 @@
+             # 2013 Higher Q9(e), scheme p23, explicitly prices the acid-only
+             # answer and the volume/significant-figure deductions. Keep these
+             # source-defined awards selectable; do not infer them elsewhere.
+-            if not (scheme and scheme.year == 2013 and scheme.level == 'hl'
+-                    and not scheme.deferred and home.label == 'Q9(e)' and kind in ('pt', 'crit')):
+-                raise ValueError(f'{home.label}: explicit partial awards require the reviewed 2013 Higher Q9(e) source')
++            reviewed_live = (scheme and not scheme.deferred
++                             and REVIEWED_LIVE_ROW_AWARDS.get((scheme.year, scheme.level, home.label, len(rows), kind))
++                             == opts['permittedMarks'])
++            if not (reviewed_live or (scheme and scheme.year == 2013 and scheme.level == 'hl'
++                    and not scheme.deferred and home.label == 'Q9(e)' and kind in ('pt', 'crit'))):
++                raise ValueError(f'{home.label}: explicit partial awards require an exact reviewed source row')
+             permitted = opts['permittedMarks']
+             cap = rows[-1].get('marks')
+             if (not isinstance(permitted, list) or not permitted
+@@ -309,6 +317,13 @@
+                     or permitted[-1] != cap):
+                 raise ValueError(f'{home.label}: partial awards must be sorted, unique and include 0 and {cap}')
+             rows[-1]['permittedMarks'] = permitted
++        if opts.get('alone'):
++            allowed = (REVIEWED_LIVE_ALONE_ROUTES.get((scheme.year, scheme.level, home.label), {})
++                       if scheme and not scheme.deferred else {})
++            if not (opts.get('route') in allowed and rows[-1].get('marks') == allowed[opts['route']]
++                    and rows[-1].get('permittedMarks') == [0, allowed[opts['route']]]):
++                raise ValueError(f'{home.label}: alone credit requires an exact reviewed source route')
++            rows[-1]['alone'] = True
+     return rows
+ 
+ 
+@@ -1731,6 +1746,8 @@
+                 row['contextNote'] = note
+             if 'permittedMarks' in r:
+                 row.update(kind='criterion', permittedMarks=r['permittedMarks'])
++            if r.get('alone'):
++                row['alone'] = True
+             if r.get('route'):
+                 row['route'] = r['route']
+                 routes[r['route']] = routes.get(r['route'], 0) + worth
+@@ -1777,8 +1794,13 @@
+             for i, r in enumerate(out, 1):
+                 r['id'] = f'r{i}'
+         if routes:
+-            vals = set(routes.values())
+-            if len(vals) != 1:
++            alone = {name for name in routes if all(r.get('alone') for r in out if r.get('route') == name)}
++            vals = {value for name, value in routes.items() if name not in alone}
++            allowed = REVIEWED_LIVE_ALONE_ROUTES.get((self.year, self.level, u.label), {}) if not self.deferred else {}
++            valid_partial = (not alone or (len(vals) == 1 and all(
++                name in allowed and routes[name] == allowed[name] and 0 < routes[name] < next(iter(vals))
++                for name in alone)))
++            if len(vals) != 1 or not valid_partial:
+                 self.problems.append(f'{u.label}: routes pay {routes}')
+                 return None, 0
+             total += vals.pop()

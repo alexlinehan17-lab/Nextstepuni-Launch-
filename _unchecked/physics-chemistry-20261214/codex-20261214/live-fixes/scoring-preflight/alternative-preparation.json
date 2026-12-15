@@ -6,5 +6,10 @@
     "32 formula-only versus worked-calculation claim states",
     "12 valid label-C deduction combinations plus invalid values"
   ],
-  "limits": "Real existing scorer preflight over canonical in-memory rows; final compiled deck and actual app views remain owed"
+  "limits": "Real existing scorer preflight over canonical in-memory rows; final compiled deck and actual app views remain owed",
+  "actualScorerResult": {
+    "status": "11/11 tests passed on real existing scorer with canonical reviewed rows",
+    "resultSha256": "509e8286b63d757974cc17899dbaa4e7a5c9f98b572311a1b06778571ad73d40",
+    "limitations": "No final compiled-deck or app acceptance claimed; final live-awards regression prepared separately"
+  }
 }

@@ -1,0 +1,88 @@
+{
+  "sourcePdf": "/Users/alexlinehan/nsu-design-work/physics-chemistry/examiner-reports/physics-and-chemistry/papers/2026-hl-paper.pdf",
+  "sourceSha256": "4c9dca90a7ac0b7bb463fa7d3415e2c9d6049165d5cb9bc3e2c3088591ed4d49",
+  "ledgerOverrides": {
+    "Q5(b)(v)": {
+      "stem": [
+        "A constant current was passed through a fixed mass of water, at room temperature, for varying lengths of time t. The temperature of the water θ was recorded after each time interval as shown in the table below. t (s) 0 10 20 40 60 80 100 θ (°C) 15.9 17.2 18.4 20.5 23.2 25.6 28.0",
+        "Draw a graph, on graph paper, to show the relationship between t and θ."
+      ]
+    },
+    "Q6(b)(iii)": {
+      "stem": [
+        "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21",
+        "Draw a graph, on graph paper, to represent this data."
+      ]
+    }
+  },
+  "before": {
+    "pc-2026-hl-q5-b-v": {
+      "id": "pc-2026-hl-q5-b-v",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-1-0",
+      "conceptId": "2026-hl-q5-b-v",
+      "section": "I",
+      "questionRef": "2026 HL Q5(b)(v)",
+      "stem": "A constant current was passed through a fixed mass of water, at room temperature, for varying lengths of time t. The temperature of the water θ was recorded after each time interval as shown in the table below. t (s) 0 10 20 40 60 80 100 θ (°C) 15.9 17.2 18.4 20.5 23.2 25.6 28.0",
+      "questionText": "Use your graph to determine the time taken to increase the temperature of the water by 11 °C.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "≈90 s",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          6
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    },
+    "pc-2026-hl-q6-b-iii": {
+      "id": "pc-2026-hl-q6-b-iii",
+      "subjectId": "physics-and-chemistry",
+      "topicId": "physics-and-chemistry-7-6",
+      "conceptId": "2026-hl-q6-b-iii",
+      "section": "I",
+      "questionRef": "2026 HL Q6(b)(iii)",
+      "stem": "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21",
+      "questionText": "Use your graph to estimate the half-life of Tl–201.",
+      "tariffModel": {
+        "kind": "fixed"
+      },
+      "totalMarks": 3,
+      "rows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "value from graph ≈ 72 hours",
+          "marks": 3
+        }
+      ],
+      "year": 2026,
+      "level": "higher",
+      "sourceMaterial": {
+        "kind": "source-illustration",
+        "label": "OFFICIAL QUESTION PAGE",
+        "title": "Official question page",
+        "pages": [
+          7
+        ],
+        "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+        "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+      }
+    }
+  }
+}

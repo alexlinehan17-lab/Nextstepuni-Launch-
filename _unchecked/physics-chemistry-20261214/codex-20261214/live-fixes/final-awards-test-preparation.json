@@ -1,0 +1,15 @@
+{
+  "status": "Prepared only; run against final compiled release deck, not the current pre-fix deck",
+  "file": "physicsChemistryLiveAwards.test.ts",
+  "sha256": "77735b20139783a1cdcde90a64e70d609c13672a304ad21efaa0e9465d94c833",
+  "scalarCards": 63,
+  "alternativeAndDeductionCards": 10,
+  "matchingTableCards": 1,
+  "checks": "63 scalar tests;9 route tests;2formula-combination tests;1deduction test;1matching-table test with128selection states and stale duplicate/invalid indices. Existing two titration tests remain separate.",
+  "sourcePlans": {
+    "live-scalar-awards-plan.json": "1c2089c9ddb067fa417b0561e697f759ff029678a513de48f83fdba5f158a49b",
+    "live-alternative-awards-plan.json": "fb4f1a0ddd7df8138d37e85b5d94044ed146e588d2e1bf6f3a0a720eb30f5996",
+    "live-precaution-awards-plan.json": "41e5bce649c566651c2a10591203874271a9f58b0a27c736009467a51aa0c5c4",
+    "app-matching-table-card.json": "fc5da79902a01d92a103249d109b29c77d080654b3c2cd2500da1f57198c9932"
+  }
+}

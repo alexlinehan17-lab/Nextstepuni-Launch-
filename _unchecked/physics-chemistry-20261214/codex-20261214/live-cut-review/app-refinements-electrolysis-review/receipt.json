@@ -1,5 +1,5 @@
 {
-  "status": "Four source stacks personally accepted; fifth line-fit follow-up pending; all original5 ink checks passed",
+  "status": "Four original stacks personally accepted; fifth superseded by personally accepted line-fit source proposal;all5 final stacks require revised app views",
   "proposalSha256": "c1b97e730f3577452adcadfd007ac691093ad224c11ed7aab0208c0d9abac879",
   "cards": [
     "pc-2025-ol-q9-b-iv",
@@ -21,5 +21,6 @@
     "pc-2026-hl-q1-m": "Full original context, all apparatus/labels and exact own instruction personally inspected; source accepted; revised app views owed",
     "pc-2026-hl-q10-b-v": "Full original context, all apparatus/labels and exact own instruction personally inspected; source accepted; revised app views owed",
     "pc-2026-hl-q10-b-vii": "Full original words/diagram personally inspected; narrower remained line needs source-sheet line-fit follow-up68993 before final composition"
-  }
+  },
+  "acceptedLineFitReceiptSha256": "81248e88febdb0a3d7cfa7504f9ea9486b5ce4c0f8ae18e9d42515edfa717b6e"
 }

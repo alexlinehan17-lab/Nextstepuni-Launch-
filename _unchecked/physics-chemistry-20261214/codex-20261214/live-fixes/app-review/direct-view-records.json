@@ -1,0 +1,46 @@
+{
+  "PCLIVEPREVIEW-pc-2026-hl-q4-b-v": {
+    "card": "pc-2026-hl-q4-b-v",
+    "package": "PCLIVEPREVIEW",
+    "status": "Revision required after actual preview inspection",
+    "finding": "Both direct actual views have an as shown thermometer reference but no inline apparatus. Keep full original two-sentence context and put the existing whole C-labelled thermometer drawing inline with the exact gas/justification ask.",
+    "method": "Both original device images personally inspected directly; no unviewed montage acceptance",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q4-b-v-laptop-question.png",
+        "sha256": "a12253747264b8920ad0015ac18b92a17771f2122ca147cad2123fb2a358ffaa",
+        "logSha256": "71e9514d06d28cd329fa0874d66e91c336623dd3e9223c42921ca5211eff0061"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q4-b-v-phone-question.png",
+        "sha256": "41646c05df9e5e760dad40494e34337da59c91736c4176be28673890be9bb5a8",
+        "logSha256": "dd88eee29cad4bf148d61e9a421bf6d2dd0028abb14cd3bbb5f50cf1d7ac5f3f"
+      }
+    ],
+    "at": "2026-12-15T05:53:59.165893+00:00"
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q4-c": {
+    "card": "pc-2026-hl-q4-c",
+    "package": "PCLIVEPREVIEW",
+    "status": "Revision required after actual preview inspection",
+    "finding": "Full four-ask18mark question and pressure-temperature graph are present, but original two-column source shrinks text excessively on phone. Fit complete exact introduction, four asks and graph in separate printed regions; preserve allpart labels and18total.",
+    "method": "Both original device images personally inspected directly; no unviewed montage acceptance",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q4-c-laptop-question.png",
+        "sha256": "855ee629497184df38fccf9be88fd95bb02b87649d98c1d768cd93d140b20068",
+        "logSha256": "0e0a3032239f1af13e0c818b972666ebcccecc2fb35fa2d92387cc3c1a4367c5"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q4-c-phone-question.png",
+        "sha256": "c0aa21a56237bd270621a6e0a554231c90c30869609cdbb35c12a00954bcd6f9",
+        "logSha256": "e1c3358edbe374ce002c8d0467de2a12157e089b79a89bdbc41b41440d56f4b6"
+      }
+    ],
+    "at": "2026-12-15T05:53:59.166292+00:00"
+  }
+}

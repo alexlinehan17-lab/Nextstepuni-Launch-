@@ -1,0 +1,86 @@
+{
+  "status": "Canonical in-memory trial accepted;1 exact award repair;639 other cards and all totals unchanged",
+  "planSha256": "41e5bce649c566651c2a10591203874271a9f58b0a27c736009467a51aa0c5c4",
+  "readerBaseSha256": "cfe1c773a1837306b8f6f790c89fb18c6bfa7197a2e4d18e121726cd9b5ce4d1",
+  "cards": 640,
+  "censuses": {
+    "2025-hl": {
+      "cards": 173,
+      "coveredParts": 172,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    },
+    "2025-ol": {
+      "cards": 147,
+      "coveredParts": 147,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    },
+    "2026-hl": {
+      "cards": 172,
+      "coveredParts": 183,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    },
+    "2026-ol": {
+      "cards": 148,
+      "coveredParts": 149,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    }
+  },
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "ledgerOverrides": {
+    "2025-ol": {
+      "Q2(c)(ii)": {
+        "rows": [
+          [
+            "any",
+            [
+              0
+            ],
+            1,
+            [
+              6
+            ],
+            {
+              "sep": "//",
+              "route": "named precaution"
+            }
+          ],
+          [
+            "region",
+            7,
+            [
+              [
+                407,
+                666.7,
+                543,
+                681
+              ]
+            ],
+            3,
+            {
+              "route": "partial answer",
+              "alone": true,
+              "permittedMarks": [
+                0,
+                3
+              ]
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "changedCards": [
+    "pc-2025-ol-q2-c-ii"
+  ],
+  "limits": "Canonical in-memory trial only;639 unrelated cards,all identities/totals must remain exact. Rebase precise guards onto final reader retaining deferred/titration/scalar support. Actual scorer, compiled-deck and app acceptance remain required."
+}

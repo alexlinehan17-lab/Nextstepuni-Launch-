@@ -3,8 +3,8 @@
   "cards": 640,
   "textOrAttachmentRepairsFromOriginal": 99,
   "unchangedCardsFromOriginal": 541,
-  "additionalStemDeltas": 10,
-  "combinedHandCuts": 71,
+  "additionalStemDeltas": 12,
+  "combinedHandCuts": 74,
   "additionalCutTargets": [
     "pc-2025-hl-q4-a-iii",
     "pc-2025-hl-q4-a-iv",
@@ -15,24 +15,30 @@
     "pc-2025-ol-q5-b-i",
     "pc-2025-ol-q6-b-iii",
     "pc-2025-ol-q6-b-iv",
-    "pc-2025-ol-q6-d-iii"
+    "pc-2025-ol-q6-d-iii",
+    "pc-2026-hl-q12-d-iii",
+    "pc-2026-hl-q3-b-i",
+    "pc-2026-hl-q4-b-v"
   ],
   "originalRemovals": 41,
   "bookletAttachments": "Not in this640-card intermediate; included in live-final-expected-cards.json",
   "activePreview": "unchanged859a",
   "files": {
-    "app-refined-expected-live-cards.json": "1d03bd174bbf0d4983f5c0919304f3bac637fdeec87b16fd08ce6043a699a49f",
-    "app-refined-page-choices.json": "97ce471f3c9b18231cec612c17dae7cc83e3de3f15b16ccbe99318d9424aa653"
+    "app-refined-expected-live-cards.json": "6011bf8439fe1f7632e59bb6cc95f9269b2625cb3e4cba7f1a95ec7cf5049e83",
+    "app-refined-page-choices.json": "8d0938f762f90922c25a7107528c7b2aa2f052207388f82035b7e892ad69bb41"
   },
   "additionalSourceAttachmentRemovals": 1,
-  "combinedRemovals": 39,
+  "combinedRemovals": 38,
   "withdrawnPictureRemovals": [
     "pc-2025-ol-q2-b-i",
     "pc-2025-ol-q2-b-ii",
-    "pc-2025-ol-q2-b-iii"
+    "pc-2025-ol-q2-b-iii",
+    "pc-2026-hl-q3-b-i"
   ],
-  "sourceRefinementStacks": 27,
+  "sourceRefinementStacks": 40,
   "missingSourceAttachmentsAdded": [
     "pc-2025-ol-q6-d-iii"
-  ]
+  ],
+  "electrolyteContextTrialSha256": "9e7c799d9858fa4154204e3c95d9ad61ca250a05129757356929204280611869",
+  "context2026TrialSha256": "1d323dfe98afa213174771ca54d178795e502154b80771ad8817ecd40d95d3e5"
 }

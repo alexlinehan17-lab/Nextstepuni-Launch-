@@ -1,15 +1,15 @@
 {
   "status": "Source preparation accepted; active preview unchanged; no app acceptance for revised content",
   "previewBase": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
-  "sourceStackRefinements": 27,
-  "graphStemAdditions": 5,
-  "questionFigureBoundsChanges": 3,
+  "sourceStackRefinements": 40,
+  "graphStemAdditions": 6,
+  "questionFigureBoundsChanges": 2,
   "duplicateStemRemoval": 1,
   "allOtherCardFields": "Exact in accepted individual canonical context trials; rows/totals remain unchanged in source composition. Scoring repairs still separate.",
   "receipts": {
     "live-fixes/app-refinement-trial.json": "490c2a74a1d5de8681033b3d5173266ffa8f3670a52a882332557f854c13d607",
     "live-fixes/app-photons-refinement-trial.json": "cd8950e97e8e070f116c0885e8e6e96ded75bcadf917be2ce5e55ed97c4ea3c4",
-    "live-cut-review/app-refinements-source-accepted.json": "18875a750c8be1587ea8307f3c65a8813d570cb3824d29e06046c08c6862179b",
+    "live-cut-review/app-refinements-source-accepted.json": "e1b22853a46a762d059a0ae2977b1d9b10b6867f850a343c51d0e35bf2fd0e84",
     "live-cut-review/app-refinements-spectrum-review/receipt.json": "48a50132c3d3b95ccec5a27075f381d920447b2ca17af5af3aed0a4f161b0ff3",
     "live-cut-review/app-refinements-coils-review/receipt.json": "e3f46cdbc590707815576cd151c0c423199d775c2ecdfca6bb31d8eb5fe87731",
     "live-fixes/app-titration-picture-removal-trial.json": "69726a214d03f5a79adc2c958d7cf25497268c226c541238fd789eb767fa1b17",
@@ -23,11 +23,19 @@
     "live-cut-review/app-refinements-ohms-review/receipt.json": "6139cd102d1e5851f464182d05937709f3a944ac57430ef0a0ecb87da85b8635",
     "live-cut-review/app-refinements-resistance-review/receipt.json": "76b97fdb61f4b56ce04047df368b324ba8b209e76cfaa708e728b7a800816b39",
     "live-fixes/app-housing-picture-trial.json": "481556185976c2364f7fb8b747c7f2e2cb1e144a6d6d9e48327c9c1a5f27ed0d",
-    "live-cut-review/app-refinements-air-housing-orbital-review/receipt.json": "fdf4d20d45079b4560b7612ec265285ed7a847e41ef3ab0ecbad7293643fa5e0"
+    "live-cut-review/app-refinements-air-housing-orbital-review/receipt.json": "fdf4d20d45079b4560b7612ec265285ed7a847e41ef3ab0ecbad7293643fa5e0",
+    "live-cut-review/app-refinements-electrolysis-review/receipt.json": "7d34d2b546f223144b51e3e4c0f7fad2b6eeea35d44577a685ebd57ce0a51e7b",
+    "live-cut-review/app-refinements-electrolysis-linefit-review/receipt.json": "81248e88febdb0a3d7cfa7504f9ea9486b5ce4c0f8ae18e9d42515edfa717b6e",
+    "live-fixes/app-electrolyte-context-trial.json": "9e7c799d9858fa4154204e3c95d9ad61ca250a05129757356929204280611869",
+    "live-cut-review/app-refinements-2026-context-review/receipt.json": "02c9029c040b3dd6565c3b1aac6516f8875339922cbb11a2ef53e5ba3a2979d1",
+    "live-cut-review/app-refinements-thermometer-graph-review/receipt.json": "17d099dfe4f41a5e398c30ffaca469899a33812b036a8897f1f8e0bc335128c2",
+    "live-fixes/app-2026-context-trial.json": "1d323dfe98afa213174771ca54d178795e502154b80771ad8817ecd40d95d3e5"
   },
   "sourceAttachmentRemoval": 1,
   "exactAthleteStemRestores": 3,
   "completeImageReferenceSentenceRemoval": 1,
-  "sourceAttachmentsRestored": 3,
-  "missingSourceAttachmentsAdded": 1
+  "sourceAttachmentsRestored": 4,
+  "missingSourceAttachmentsAdded": 1,
+  "completePriorCopperSulfateInstructionRestores": 1,
+  "supersededMaskedQuestionFigure": "pc-2026-hl-q12-d-iii"
 }

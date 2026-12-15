@@ -935,6 +935,75 @@
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
         }
       }
+    },
+    "pc-2026-hl-q3-b-iv": {
+      "decision": {
+        "image": "2026-hl-scheme9.png",
+        "status": "Published whole-card cap requires compatible control support",
+        "published": "The6-mark graph-derived refractive-index answer has rows4+2 and an explicit maximum4 ifgraphnotused.",
+        "repairScope": "Preserve r1/r2 and6total; when graph not used, cap the whole earned sum once at4, never grant4 when fewer marks were earned.",
+        "sourceImageSha256": "916cee0789239e9fb032d37462b417434e818c49dd18ad3d8b2d02cb171e5a24",
+        "sourceUnit": "2026 HL Q3(b)(iv)"
+      },
+      "sourceUnit": {
+        "questionRef": "2026 HL Q3(b)(iv)",
+        "pages": [
+          9
+        ],
+        "reprint": [
+          [
+            9,
+            "Use your graph to determine the refractive index of the material."
+          ]
+        ],
+        "tariff": null,
+        "answers": [
+          {
+            "text": "slope = n / slope formula",
+            "cell": null,
+            "note": false,
+            "page": 9,
+            "bbox": [
+              113.4018325805664,
+              423.8852844238281,
+              349.2784423828125,
+              434.8652648925781
+            ]
+          },
+          {
+            "text": "n = 1.4 [maximum of 4 marks if graph not used]",
+            "cell": "[4+2]",
+            "note": false,
+            "page": 9,
+            "bbox": [
+              113.4018325805664,
+              439.30560302734375,
+              412.6527404785156,
+              450.28558349609375
+            ]
+          }
+        ],
+        "currentRows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "slope = n / slope formula",
+            "marks": 4
+          },
+          {
+            "id": "r2",
+            "kind": "point",
+            "verbatim": "n = 1.4 [maximum of 4 marks if graph not used]",
+            "marks": 2
+          }
+        ],
+        "totalMarks": 6,
+        "status": "Original source image and condition scope await personal review"
+      },
+      "sourcePdf": {
+        "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/examiner-reports/physics-and-chemistry/schemes/2026-hl.pdf",
+        "sha256": "196d9279224254233ca7ea52fdd359840904de277e622ed2185dec275e97ddb5"
+      }
     }
   },
   "currentSharedContract": {

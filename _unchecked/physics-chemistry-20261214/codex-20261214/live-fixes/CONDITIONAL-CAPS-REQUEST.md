@@ -2,13 +2,14 @@
 
 For the existing coordinator/shared-code owner. Original pages were personally read and are already local. Data and exact PDF/image hashes are in `conditional-caps-request.json` and `scoring-source-review/evidence.json`. PC has not edited shared controls.
 
-Three confirmed whole-card caps require compatible support:
+Four confirmed whole-card caps require compatible support:
 
 | Card | Current published rows | Condition | Required result |
 | --- | --- | --- | --- |
 | 2025 HL Q3(c)(ii), scheme9 | 5+2+2=9 | convex lens used | Whole earned total capped at5 |
 | 2025 OL Q4(b)(ii), scheme9 | 3+6×1+6=15 | graph paper not used | Whole earned total capped at9 |
 | 2025 OL Q6(b)(ii), scheme11 | 3+6+3=12 | graph paper not used | Whole earned total capped at6 |
+| 2026 HL Q3(b)(iv), scheme9 | 4+2=6 | graph not used | Whole earned total capped at4 |
 
 Keep each priced row and its identity. The cap must apply once to the earned sum, not separately to rows; it must never grant the cap when earned marks are lower. Preserve the source-defined six point increments where printed. Reopened/stale claims must obey the same condition. Unaffected cards must retain exact scoring. Preserve the approved current design and check actual condition changes on laptop/phone, light/dark.
 
@@ -22,3 +23,5 @@ Two additional original instructions need an independent scope reading before th
 The3×1 form appears tied to the plotted points, but the note follows the graph rows. Confirm from the original pages whether it limits that row or the complete graph. These two source decisions remain explicitly pending; no assumed scope has been implemented.
 
 No helper or new terminal is requested. No SEC request, subject ownership change, release/preview mutation or duplicate CI. PR6’s separate26 independent filings and the previous booklet-cutter finding remain unchanged.
+
+2026-12-15 05:55 UTC: The fourth cap was found inside a scored answer line, then personally verified on the original scheme9. Evidence: `scoring-source-review/inline-cap-evidence.json`; PDF SHA196d9279224254233ca7ea52fdd359840904de277e622ed2185dec275e97ddb5, image SHA916cee0789239e9fb032d37462b417434e818c49dd18ad3d8b2d02cb171e5a24. No shared implementation or source mutation.

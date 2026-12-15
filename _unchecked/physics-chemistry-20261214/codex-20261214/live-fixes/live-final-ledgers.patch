@@ -239,7 +239,7 @@
 + 'topic': 'physics-and-chemistry-8-3'})
 --- a/scripts/markbank/authoring/pc_2026_hl.py
 +++ b/scripts/markbank/authoring/pc_2026_hl.py
-@@ -97,3 +97,128 @@
+@@ -97,3 +97,122 @@
  LEDGER['Q1(r)']['question'] = ('Identify particle X which is formed by the fusion of two helium–3 nuclei as shown by '
                                 'the equation:')
  LEDGER['Q7(q)']['solution']['rect'] = (60, 257, 500, 320)
@@ -252,7 +252,7 @@
 +LEDGER.setdefault('Q10(b)(v)', {}).update({'stem': ['The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. '
 +          'This is a type of partially purified copper characterised by its blistered or bubbly '
 +          'surface due to the release of SO₂ gas.',
-+          'copper(II) sulfate dissociates in solution.'],
++          'Identify the two ions formed when copper(II) sulfate dissociates in solution.'],
 + 'picture': True,
 + 'topic': 'physics-and-chemistry-8-3'})
 +LEDGER.setdefault('Q11(c)(iii)', {}).update({'stem': [], 'topic': 'physics-and-chemistry-8-4'})
@@ -270,19 +270,13 @@
 + 'picture': True,
 + 'topic': 'physics-and-chemistry-8-4',
 + 'keepStem': True})
-+LEDGER.setdefault('Q12(d)(iii)', {}).update({'picture': False,
-+ 'topic': 'physics-and-chemistry-8-5',
-+ 'qfigure': {'page': 15,
-+             'rect': [111, 80, 532, 221],
-+             'holes': [[111, 161, 287.3, 178]],
-+             'alt': 'The paper gives three formation reactions and their enthalpies: carbon plus '
-+                    'oxygen to carbon dioxide, minus393.5 kilojoules per mole; hydrogen plus half '
-+                    'oxygen to liquid water, minus285.8; eight hydrogen plus seven carbon to '
-+                    'liquid heptane, minus223.9. It names heat of combustion of heptane and shows '
-+                    'liquid heptane plus eleven oxygen giving seven carbon dioxide and eight '
-+                    'liquid water. The preceding calculation instruction is omitted.'}})
++LEDGER.setdefault('Q12(d)(iii)', {}).update({'picture': True, 'topic': 'physics-and-chemistry-8-5', 'qfigure': None, 'picturePage': 15})
 +LEDGER.setdefault('Q2(a)(i)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-0-4'})
-+LEDGER.setdefault('Q3(b)(i)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-5-2'})
++LEDGER.setdefault('Q3(b)(i)', {}).update({'picture': True, 'topic': 'physics-and-chemistry-5-2'})
++LEDGER.setdefault('Q3(b)(iv)', {}).update({'stem': ['In an experiment to verify Snell’s law, the angle of incidence i and the angle of '
++          'refraction r for a ray of light as it passes from air into glass was measured and the '
++          'following data collected. i (degrees) 30 40 50 60 70 80 r (degrees) 20 26 33 38 42 44',
++          'Draw a suitable graph to verify Snell’s law.']})
 +LEDGER.setdefault('Q4(b)(iv)', {}).update({'stem': ['The growing understanding of the properties of matter led to the development of a wide '
 +          'range of measuring instruments, including the thermometer.',
 +          'A constant volume gas thermometer, as shown, can be used as a standard thermometer.'],

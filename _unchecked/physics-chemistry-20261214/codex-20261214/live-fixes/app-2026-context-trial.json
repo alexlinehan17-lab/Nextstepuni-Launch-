@@ -1,0 +1,33 @@
+{
+  "status": "Canonical in-memory trial accepted;3 exact source-context repairs;169 other cards and all scoring unchanged",
+  "cards": 172,
+  "coveredParts": 183,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q3(b)(i)": {
+      "picture": true
+    },
+    "Q3(b)(iv)": {
+      "stem": [
+        "In an experiment to verify Snell’s law, the angle of incidence i and the angle of refraction r for a ray of light as it passes from air into glass was measured and the following data collected. i (degrees) 30 40 50 60 70 80 r (degrees) 20 26 33 38 42 44",
+        "Draw a suitable graph to verify Snell’s law."
+      ]
+    },
+    "Q12(d)(iii)": {
+      "picture": true,
+      "picturePage": 15,
+      "qfigure": null
+    }
+  },
+  "changedCards": [
+    "pc-2026-hl-q3-b-i",
+    "pc-2026-hl-q3-b-iv",
+    "pc-2026-hl-q12-d-iii"
+  ],
+  "limits": "Source-only trial;169 other cards and all rows/totals exact. Whole printed stack replaces the previously masked Q12(d)(iii) figure. Active preview unchanged; final canonical generation and revised app views owed."
+}

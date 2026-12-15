@@ -1,0 +1,47 @@
+{
+  "pc-2025-ol-q2-c-ii": {
+    "id": "pc-2025-ol-q2-c-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-4",
+    "conceptId": "2025-ol-q2-c-ii",
+    "section": "I",
+    "questionRef": "2025 OL Q2(c)(ii)",
+    "questionText": "State one precaution to ensure an accurate result.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "avoid parallax error / use accurate timer / smooth sphere etc.",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "avoid parallax error",
+            "use accurate timer",
+            "smooth sphere etc."
+          ]
+        },
+        "route": "named precaution"
+      },
+      {
+        "id": "r2",
+        "kind": "criterion",
+        "verbatim": "[accept partial answer for 3]",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ],
+        "alone": true,
+        "route": "partial answer"
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  }
+}

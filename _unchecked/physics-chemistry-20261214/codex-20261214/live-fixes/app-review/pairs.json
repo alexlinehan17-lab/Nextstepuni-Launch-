@@ -5173,7 +5173,9 @@
         "logSha256": "dd88eee29cad4bf148d61e9a421bf6d2dd0028abb14cd3bbb5f50cf1d7ac5f3f"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revision required after actual preview inspection",
+    "finding": "Both direct actual views have an as shown thermometer reference but no inline apparatus. Keep full original two-sentence context and put the existing whole C-labelled thermometer drawing inline with the exact gas/justification ask.",
+    "directInspectionMethod": "Both original device images personally inspected directly; no unviewed montage acceptance"
   },
   "PCLIVEPREVIEW-pc-2026-hl-q4-c": {
     "card": "pc-2026-hl-q4-c",
@@ -5203,7 +5205,9 @@
         "logSha256": "e1c3358edbe374ce002c8d0467de2a12157e089b79a89bdbc41b41440d56f4b6"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revision required after actual preview inspection",
+    "finding": "Full four-ask18mark question and pressure-temperature graph are present, but original two-column source shrinks text excessively on phone. Fit complete exact introduction, four asks and graph in separate printed regions; preserve allpart labels and18total.",
+    "directInspectionMethod": "Both original device images personally inspected directly; no unviewed montage acceptance"
   },
   "PCLIVEPREVIEW-pc-2026-hl-q5-b-v": {
     "card": "pc-2026-hl-q5-b-v",
@@ -5233,7 +5237,8 @@
         "logSha256": "d48fc527a48ed471e101afc1549bd2af7dfabb7388b25f7a3d174abf0f935dfc"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Complete heating table/own ask are present but print is too small on phone and the prior plotting instruction is missing. Restore the exact graph instruction and split original prose at word boundaries; preserve every datum."
   },
   "PCLIVEPREVIEW-pc-2026-hl-q5-c-iii": {
     "card": "pc-2026-hl-q5-c-iii",
@@ -5263,7 +5268,8 @@
         "logSha256": "9b34735cbcf07bec83b0cd4e72bc02f5ce280b7e63d4ae2c3f212a1a1695a072"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Complete 6 V circuit, three 3 ohm resistors and 6 A own ask present. Phone own ask and introduction are too small; tighten/split exact original text regions while retaining the whole circuit."
   },
   "PCLIVEPREVIEW-pc-2026-hl-q6-b-ii": {
     "card": "pc-2026-hl-q6-b-ii",
@@ -5293,7 +5299,8 @@
         "logSha256": "5950d8f429eff9302f2dd6080ceec4415c3899c085b434792a227bd1e6385b39"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Complete thallium decay table and graph-paper instruction present; phone print is too small. Tighten original introduction/own ask and keep all seven data columns and units."
   },
   "PCLIVEPREVIEW-pc-2026-hl-q6-b-iii": {
     "card": "pc-2026-hl-q6-b-iii",
@@ -5323,7 +5330,8 @@
         "logSha256": "393b6f12b88940ca7d84929126c0a986698375581f323e478e09712dd15b2140"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Unrelated exam-wide Answer any two/33-marks instruction is visible; prior graph-paper instruction is missing and phone prose is too small. Remove only the exam-wide instruction, include the full necessary plotting instruction and exact half-life ask."
   },
   "PCLIVEPREVIEW-pc-2026-hl-q6-b-v": {
     "card": "pc-2026-hl-q6-b-v",
@@ -5353,7 +5361,8 @@
         "logSha256": "cbb1795246d5c562f008f675e6a6740543acbdd603b0ef580c1273c1bc2f6136"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "The card refers to a nuclear equation below but the equation is absent inline on both devices. Restore the complete original Tl-208 equation with all superscripts/subscripts and exact own Y ask."
   },
   "PCLIVEPREVIEW-pc-2026-hl-q6-b-vi": {
     "card": "pc-2026-hl-q6-b-vi",
@@ -5383,7 +5392,8 @@
         "logSha256": "a6c363c1e3e9ee2fd0c245d232e30b08cace0670d99fd5b43899778b67bb599f"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "The card refers to a nuclear equation below but the equation is absent inline on both devices. Restore the complete original Tl-208 equation with all superscripts/subscripts and exact own Z ask."
   },
   "PCLIVEPREVIEW-pc-2026-hl-q6-c-iv": {
     "card": "pc-2026-hl-q6-c-iv",
@@ -5413,7 +5423,8 @@
         "logSha256": "c41f827b1638bfed23446a092e8722ac5906602a974a9a4f81fbbdbd30ab8340"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Whole capacitor circuit, A/B/C labels and values present, but original intro/own ask are too small on phone. Tighten exact text regions while retaining all circuit components and the B-to-A condition."
   },
   "PCLIVEPREVIEW-pc-2026-hl-q6-c-v": {
     "card": "pc-2026-hl-q6-c-v",
@@ -5443,7 +5454,8 @@
         "logSha256": "c3cdf23ca8685affc67fdf5f7b2fa14d891347b91a25f25b256e64d78185a7b6"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Whole capacitor circuit present; unrelated (33) section subtotal remains beside the own ask and phone text is too small. Remove only subtotal, preserve full B-to-C observation/justification ask and all circuit context."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q12-d-iii": {
     "card": "pc-2026-hl-q12-d-iii",
@@ -5473,7 +5485,8 @@
         "logSha256": "f6038dee33ed72412be3de224e9aa3db95fc5ea9b01a57efd96e1107be40278d"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revision required after actual preview inspection",
+    "finding": "Personally inspected both actual dark-theme device views. Actual preview exposes a dangling heat-of-combustion fragment after masking the start of the prior instruction. Restore its whole reference instruction; retain full original thermochemical equations/values and own exothermic/endothermic justification ask. Phone equation lettering also needs revised app inspection. Light question view only; revised/dark views remain separate."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q2-a-i": {
     "card": "pc-2026-hl-q2-a-i",
@@ -5503,7 +5516,8 @@
         "logSha256": "e66fdc0222c0981a8c5c69aa1d8523bbf178377ecd74d518ae94a34eb299273c"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Personally inspected both actual dark-theme device views. Full gravity-experiment context and exact labelled-apparatus instruction readable on both devices. Light question view only; revised/dark views remain separate."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q3-b-i": {
     "card": "pc-2026-hl-q3-b-i",
@@ -5533,7 +5547,8 @@
         "logSha256": "ad4eee0ccd6249155fe2e6219a258168c2c662d0bad956e11978b0806573e713"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revision required after actual preview inspection",
+    "finding": "Personally inspected both actual dark-theme device views. Measured i/r table is flattened into prose. Restore complete original inline table/context plus exact own apparatus ask; all numbers/labels/borders must survive. Light question view only; revised/dark views remain separate."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q3-b-iv": {
     "card": "pc-2026-hl-q3-b-iv",
@@ -5563,7 +5578,8 @@
         "logSha256": "b02eda8e214e8d7813195f3230757e3da2a2caa53b0a8a6bc8669890869177c2"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revision required after actual preview inspection",
+    "finding": "Personally inspected both actual dark-theme device views. Complete i/r table but text/table/own ask very small on phone and the prior graph plotting instruction is missing. Restore exact preceding graph instruction and tighten source bounds. Light question view only; revised/dark views remain separate."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q3-c-iv": {
     "card": "pc-2026-hl-q3-c-iv",
@@ -5593,7 +5609,8 @@
         "logSha256": "5f8b9832137e9a777cf4eda9e7223800f26f9ad8b919aa700ae67d9e2429baca"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revision required after actual preview inspection",
+    "finding": "Personally inspected both actual dark-theme device views. Full acrylic-block ray diagram retained with 25\u00b0/X\u00b0 and all rays; introduction and own critical-angle sketch instruction are very small. Tighten exact context and own ask without altering the figure. Light question view only; revised/dark views remain separate."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q4-b-iv": {
     "card": "pc-2026-hl-q4-b-iv",
@@ -5623,7 +5640,8 @@
         "logSha256": "4ff5db56f20e857a7eda51acf12fe6ecde7023f8cf51000e2249a9d0039ca31f"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Personally inspected both actual dark-theme device views. Complete thermometer context, full C-labelled apparatus and exact short/narrow-tube ask readable on both devices. Light question view only; revised/dark views remain separate."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q4-b-v": {
     "card": "pc-2026-hl-q4-b-v",
@@ -5653,7 +5671,8 @@
         "logSha256": "da7aa3011a9d2bcb4df3b74b033cde0cb719debe9f8a57e79a298251ca4b3229"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revision required after actual preview inspection",
+    "finding": "Personally inspected both actual dark-theme device views. Both direct actual views have an as shown thermometer reference but no inline apparatus. Keep full original two-sentence context and put the existing whole C-labelled thermometer drawing inline with the exact gas/justification ask."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q4-c": {
     "card": "pc-2026-hl-q4-c",
@@ -5683,7 +5702,8 @@
         "logSha256": "8814b32405f37a350da653bf73d29e7af99dd5b901b31e0d7f36811941c53a74"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revision required after actual preview inspection",
+    "finding": "Personally inspected both actual dark-theme device views. Full four-ask18mark question and pressure-temperature graph are present, but original two-column source shrinks text excessively on phone. Fit complete exact introduction, four asks and graph in separate printed regions; preserve allpart labels and18total."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q5-b-v": {
     "card": "pc-2026-hl-q5-b-v",
@@ -5713,7 +5733,8 @@
         "logSha256": "fe906d282df0d0cf391fdc55bf92b3e9e13a06dd63b50f897e2d04c3a9d3798b"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Personally inspected both actual dark-theme device views. Complete heating table/own ask are present but print is too small on phone and the prior plotting instruction is missing. Restore the exact graph instruction and split original prose at word boundaries; preserve every datum."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q5-c-iii": {
     "card": "pc-2026-hl-q5-c-iii",
@@ -5743,7 +5764,8 @@
         "logSha256": "82fc09cabc8cfdcde1e3a0c98a065dc18e6982927c52c3a0811374eaffd6596a"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Personally inspected both actual dark-theme device views. Complete 6 V circuit, three 3 ohm resistors and 6 A own ask present. Phone own ask and introduction are too small; tighten/split exact original text regions while retaining the whole circuit."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q6-b-ii": {
     "card": "pc-2026-hl-q6-b-ii",
@@ -5773,7 +5795,8 @@
         "logSha256": "ad6bfb13f25475d452b27b267cd903784cd74de1de0278561a1805c801ac8ddb"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Personally inspected both actual dark-theme device views. Complete thallium decay table and graph-paper instruction present; phone print is too small. Tighten original introduction/own ask and keep all seven data columns and units."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q6-b-iii": {
     "card": "pc-2026-hl-q6-b-iii",
@@ -5803,7 +5826,8 @@
         "logSha256": "5c89e6712bc050d3f964f64ed0b0977877e99d64505f10eaad84da08e9440947"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Personally inspected both actual dark-theme device views. Unrelated exam-wide Answer any two/33-marks instruction is visible; prior graph-paper instruction is missing and phone prose is too small. Remove only the exam-wide instruction, include the full necessary plotting instruction and exact half-life ask."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q6-b-v": {
     "card": "pc-2026-hl-q6-b-v",
@@ -5833,7 +5857,8 @@
         "logSha256": "9eb819f9ad202e9583bfaab7a77354d589124744e9509c4c6bc0b169261076c7"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Personally inspected both actual dark-theme device views. The card refers to a nuclear equation below but the equation is absent inline on both devices. Restore the complete original Tl-208 equation with all superscripts/subscripts and exact own Y ask."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q6-b-vi": {
     "card": "pc-2026-hl-q6-b-vi",
@@ -5863,7 +5888,8 @@
         "logSha256": "797b7e5797017d84582230795c32f393f16e462b1a815787088217b337efe5d9"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Personally inspected both actual dark-theme device views. The card refers to a nuclear equation below but the equation is absent inline on both devices. Restore the complete original Tl-208 equation with all superscripts/subscripts and exact own Z ask."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q6-c-iv": {
     "card": "pc-2026-hl-q6-c-iv",
@@ -5893,7 +5919,8 @@
         "logSha256": "2a5415e4a64a0cbf5b64081da451156c6de1b0fe41cb21becf87ff3a31d361cf"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Personally inspected both actual dark-theme device views. Whole capacitor circuit, A/B/C labels and values present, but original intro/own ask are too small on phone. Tighten exact text regions while retaining all circuit components and the B-to-A condition."
   },
   "PCLIVEPREVIEWDARK-pc-2026-hl-q6-c-v": {
     "card": "pc-2026-hl-q6-c-v",
@@ -5923,6 +5950,7 @@
         "logSha256": "f7f0784832e7cc115112d0ac16c7a3ed0171cea9d317ac0411efb157a8654be2"
       }
     ],
-    "status": "Awaiting personal visual inspection"
+    "status": "Revise source crop before final app acceptance",
+    "finding": "Personally inspected both actual dark-theme device views. Whole capacitor circuit present; unrelated (33) section subtotal remains beside the own ask and phone text is too small. Remove only subtotal, preserve full B-to-C observation/justification ask and all circuit context."
   }
 }

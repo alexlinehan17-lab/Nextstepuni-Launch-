@@ -1,9 +1,8 @@
 {
   "status": "Prepared only; no new final app acceptance",
   "sourceTargets": 144,
-  "scoringControlTargets": 81,
-  "combinedTargets": 211,
-  "requiredDeviceThemePairs": 844,
+  "scoringControlTargets": 82,
+  "combinedTargets": 212,
   "controls": {
     "pc-2025-hl-q10-a-ii": {
       "kind": "scalar",
@@ -1025,11 +1024,21 @@
       "status": "Do not capture/accept until source scope and shared support are settled."
     },
     "pc-2026-hl-q3-b-iv": {
-      "kind": "inline cap pending original-source verification",
-      "required": "Original maximum4 ifgraphnotused requires source review before authoring; preserve6total.",
-      "status": "Source evidence queued; no confirmed repair/control yet."
+      "kind": "confirmed whole-card cap pending shared contract",
+      "totalMarks": 6,
+      "cap": 4,
+      "required": "When graph notused cap the wholeearned sum at4 withoutgranting4; retain4+2 rows and6total.",
+      "status": "Original scheme9 personally accepted; shared support/integration/UI owed"
+    },
+    "pc-2025-ol-q2-c-ii": {
+      "kind": "exclusive precaution partial route",
+      "totalMarks": 6,
+      "alternativeAward": 3,
+      "required": "Keep three complete original options; select partial3 then named-precaution6 through visible controls, verify route clearing/noadditive9, bothdevices/themes.",
+      "status": "Original source accepted; canonical trial51135pending"
     }
   },
   "reusePolicy": "Retain a personally accepted question/source view only if final per-card rendered payload, assets and relevant rendering code match the bound859a evidence exactly. Scoring changes still need actual final controls. Do not recapture unchanged opened source pages without a relevant change. Revised source stacks/figure bindings and4booklet attachments always need final views.",
-  "execution": "Separate source-repair and scoring-interaction capture queues; at most8cards perheavy group, oneworker and resource guard. Do not alter/restart running137-card capture queue."
+  "execution": "Separate source-repair and scoring-interaction capture queues; at most8cards perheavy group, oneworker and resource guard. Do not alter/restart running137-card capture queue.",
+  "requiredDeviceThemeViews": 848
 }

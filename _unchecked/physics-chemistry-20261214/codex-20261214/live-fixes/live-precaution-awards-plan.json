@@ -1,0 +1,94 @@
+{
+  "status": "Source-approved precaution partial award; canonical/scorer/app/release gates remain",
+  "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+  "sourceEvidence": {
+    "precaution-evidence.json": "b8fd7847ccad47940dc37439708c106018fbdd21752cbff22c4689131221ae8e"
+  },
+  "cards": {
+    "pc-2025-ol-q2-c-ii": {
+      "sourceDecision": {
+        "image": "2025-ol-scheme7.png",
+        "status": "Missing published whole-answer partial3 confirmed",
+        "published": "Anyone precaution6; explicit acceptpartialanswerfor3. Original menu has no partial route.",
+        "repairScope": "Keep complete three-option menu/identity6; append one exclusive partial3 route rather than grant3 peroption.",
+        "sourceImageSha256": "043c7094547497b94fa7dbd7b560929a6cefd50135fb8caf607e8902e0cc7be7",
+        "sourceUnit": "2025 OL Q2(c)(ii)"
+      },
+      "year": 2025,
+      "level": "ol",
+      "label": "Q2(c)(ii)",
+      "rowsRecipe": [
+        [
+          "any",
+          [
+            0
+          ],
+          1,
+          [
+            6
+          ],
+          {
+            "sep": "//",
+            "route": "named precaution"
+          }
+        ],
+        [
+          "region",
+          7,
+          [
+            [
+              407,
+              666.7,
+              543,
+              681
+            ]
+          ],
+          3,
+          {
+            "route": "partial answer",
+            "alone": true,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      ],
+      "expectedRows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "avoid parallax error / use accurate timer / smooth sphere etc.",
+          "marks": null,
+          "group": {
+            "claimMax": 1,
+            "perOption": 6,
+            "options": [
+              "avoid parallax error",
+              "use accurate timer",
+              "smooth sphere etc."
+            ]
+          },
+          "route": "named precaution"
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "[accept partial answer for 3]",
+          "marks": 3,
+          "permittedMarks": [
+            0,
+            3
+          ],
+          "route": "partial answer",
+          "alone": true
+        }
+      ],
+      "newRow": "r2",
+      "alternativeRoute": "partial answer",
+      "alternativeAward": 3,
+      "alone": true,
+      "unchangedTotal": 6
+    }
+  }
+}

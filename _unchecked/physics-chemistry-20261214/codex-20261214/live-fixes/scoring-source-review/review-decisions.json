@@ -1085,6 +1085,22 @@
       "published": "Two separate indicator colour routes3+3 each,total6; correct colours reversed receive3.",
       "repairScope": "Preserve both complete colour routes and their row IDs. Add one mutually exclusive reversed-colours3 route using exact source words; do not combine colours across indicators or add3 to full-route marks.",
       "partialRoute": 3
+    },
+    "pc-2026-hl-q3-b-iv": {
+      "image": "2026-hl-scheme9.png",
+      "status": "Published whole-card cap requires compatible control support",
+      "published": "The6-mark graph-derived refractive-index answer has rows4+2 and an explicit maximum4 ifgraphnotused.",
+      "repairScope": "Preserve r1/r2 and6total; when graph not used, cap the whole earned sum once at4, never grant4 when fewer marks were earned.",
+      "sourceImageSha256": "916cee0789239e9fb032d37462b417434e818c49dd18ad3d8b2d02cb171e5a24",
+      "sourceUnit": "2026 HL Q3(b)(iv)"
+    },
+    "pc-2025-ol-q2-c-ii": {
+      "image": "2025-ol-scheme7.png",
+      "status": "Missing published whole-answer partial3 confirmed",
+      "published": "Anyone precaution6; explicit acceptpartialanswerfor3. Original menu has no partial route.",
+      "repairScope": "Keep complete three-option menu/identity6; append one exclusive partial3 route rather than grant3 peroption.",
+      "sourceImageSha256": "043c7094547497b94fa7dbd7b560929a6cefd50135fb8caf607e8902e0cc7be7",
+      "sourceUnit": "2025 OL Q2(c)(ii)"
     }
   }
 }
