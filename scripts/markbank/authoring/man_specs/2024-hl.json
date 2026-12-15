@@ -869,16 +869,34 @@
    "unit": "reading",
    "key": [
     "A",
-    4,
-    "f",
+    2,
+    "c",
     null
    ],
-   "page": 10,
-   "schemePage": 6,
-   "question": "Mention one similarity or one difference between the format of an email in Mandarin Chinese and English.",
-   "shape": "unprinted",
-   "marks": 4,
-   "directive": "(Any reasonable answer)"
+   "page": 5,
+   "schemePage": 3,
+   "question": "The first paragraph mentioned an animal with four black body parts. Name three of the body parts.",
+   "shape": "pick",
+   "pick": 3,
+   "per": 1,
+   "rows": [
+    {
+     "answer": "eyes"
+    },
+    {
+     "answer": "ears"
+    },
+    {
+     "answer": "hands"
+    },
+    {
+     "answer": "feet (paws)"
+    }
+   ],
+   "marks": 3,
+   "directive": "(Answer any three of the four)",
+   "conceptId": "man-animal-black-body",
+   "topicId": "mandarin-chinese-3-2"
   },
   {
    "unit": "reading",
@@ -894,6 +912,117 @@
    "shape": "grid",
    "gridHead": "Radical of the character (Answer in Chinese)",
    "marks": 12
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "f",
+    null
+   ],
+   "page": 10,
+   "schemePage": 6,
+   "question": "Mention one similarity or one difference between the format of an email in Mandarin Chinese and English.",
+   "shape": "unprinted",
+   "marks": 4,
+   "directive": "(Any reasonable answer)"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    3,
+    "e",
+    null
+   ],
+   "page": 8,
+   "schemePage": 5,
+   "question": "Chinese people like Ai Fukuhara for a few reasons. Give two of them.",
+   "conceptId": "man-few-fukuhara-like",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "She was the youngest Japanese Olympic athlete of the table tennis."
+    },
+    {
+     "answer": "She learnt table tennis in China."
+    },
+    {
+     "answer": "She plays table tennis very well."
+    },
+    {
+     "answer": "She is friendly."
+    }
+   ],
+   "directive": "(Answer any two of the four)",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "a",
+    null
+   ],
+   "page": 9,
+   "schemePage": 5,
+   "question": "At the calligraphy camp, one can learn through four types of activities. Name two of them.",
+   "conceptId": "man-activities-calligraphy-camp",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "To learn the history of Chinese language and the Chinese characters."
+    },
+    {
+     "answer": "To use calligraphy writing Chinese characters."
+    },
+    {
+     "answer": "To write your Chinese name."
+    },
+    {
+     "answer": "To draw/paint with Chinese characters."
+    }
+   ],
+   "directive": "(Answer any two of the four)",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "b",
+    null
+   ],
+   "page": 9,
+   "schemePage": 5,
+   "question": "At the food camp, one can learn three different types of skills. Name two of them.",
+   "conceptId": "man-camp-different-food",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "To buy tasty dishes in the Chinese restaurant."
+    },
+    {
+     "answer": "To chat with the waiters or waitress."
+    },
+    {
+     "answer": "To cook Chinese dishes home."
+    }
+   ],
+   "directive": "(Answer any two of the three)",
+   "topicId": "mandarin-chinese-3-2"
   }
  ]
 }

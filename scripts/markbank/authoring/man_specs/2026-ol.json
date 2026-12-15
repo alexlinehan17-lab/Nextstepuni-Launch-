@@ -825,7 +825,94 @@
      "answer": "Top-bottom structure",
      "marks": 2
     }
-   ]
+   ],
+   "topicId": "mandarin-chinese-3-0"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    2,
+    "d",
+    null
+   ],
+   "page": 5,
+   "schemePage": 3,
+   "question": "The notice mentioned two items of clothing to be worn on Sports Day. Name one of them.",
+   "conceptId": "man-clothing-day-items",
+   "shape": "pick",
+   "pick": 1,
+   "per": 5,
+   "marks": 5,
+   "rows": [
+    {
+     "answer": "sportswear"
+    },
+    {
+     "answer": "sports shoes"
+    }
+   ],
+   "directive": "(Answer any one of the two)",
+   "topicId": "mandarin-chinese-3-3"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    1,
+    null,
+    null
+   ],
+   "page": 3,
+   "schemePage": 3,
+   "question": "Match the following words and pictures by filling in the grid below.",
+   "shape": "points",
+   "marks": 8,
+   "rows": [
+    {
+     "answer": "E",
+     "marks": 1,
+     "for": "手"
+    },
+    {
+     "answer": "C",
+     "marks": 1,
+     "for": "脚"
+    },
+    {
+     "answer": "H",
+     "marks": 1,
+     "for": "雨伞"
+    },
+    {
+     "answer": "G",
+     "marks": 1,
+     "for": "老师"
+    },
+    {
+     "answer": "A",
+     "marks": 1,
+     "for": "桌子"
+    },
+    {
+     "answer": "F",
+     "marks": 1,
+     "for": "饺子"
+    },
+    {
+     "answer": "D",
+     "marks": 1,
+     "for": "电脑"
+    },
+    {
+     "answer": "B",
+     "marks": 1,
+     "for": "冰淇淋"
+    }
+   ],
+   "matchGrid": true,
+   "conceptId": "man-filling-grid-match",
+   "topicId": "mandarin-chinese-3-4"
   }
  ]
 }

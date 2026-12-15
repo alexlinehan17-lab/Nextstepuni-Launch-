@@ -6,7 +6,7 @@
     python3 scripts/markbank/authoring/man_all.py \
         > scripts/markbank/authored/mandarin-chinese.json
 
-Census-driven: the ten sittings print 683 leaf asks across three booklets, and
+Census-driven: the ten sittings print 703 leaf asks across three booklets, and
 this walks that census rather than choosing what to card.
 
 WHAT ONE CARD IS
@@ -89,8 +89,7 @@ GRID_EVIDENCE = (
 LISTENING_EVIDENCE = (
     'the scheme gives marks and an answer for this question and the SEC '
     'archive lists the sitting\'s recording (LC566ZLP017BV.mp3). Its card is '
-    'made from the sitting\'s reviewed spec (man_specs/), which is not '
-    'written yet.')
+    'made from the sitting\'s reviewed spec (man_specs/) once its recording is hosted.')
 
 TABLE_EVIDENCE = (
     'the scheme sets this answer in a four-column GRID and the text layer '
@@ -133,7 +132,7 @@ def question_ref(year, level, key, variant=False):
     reconcile reported them as orphans.
     """
     section, q, letter, roman = key
-    ref = f'{year} {level.upper()} Section {section} Q{q}'
+    ref = f'{year} {level.upper()} Section {section}' + (f' Q{q}' if q is not None else '')
     if letter:
         ref += f'({letter})'
     if roman:
@@ -143,6 +142,10 @@ def question_ref(year, level, key, variant=False):
 
 def build():
     cards, excluded = [], []
+    # Source repairs must not move existing cards within their sitting. The
+    # inventory records the 245 ids released by the 2026–2025 batch, in order.
+    with open(os.path.join(DIR, 'man_specs', 'released-order.json'), encoding='utf-8') as fh:
+        released_order = {cid: n for n, cid in enumerate(json.load(fh))}
     refused = collections.Counter()
     examples = collections.defaultdict(list)
 
@@ -152,6 +155,7 @@ def build():
         excluded.append({'ref': ref, 'reason': reason, 'evidence': evidence})
 
     for year, level in sittings(SUBJECT):
+        sitting_start = len(cards)
         P = ManPaper(year, level, SUBJECT)
         asks = P.asks()
         stamp = f'{year} {level.upper()}'
@@ -266,6 +270,8 @@ def build():
         if clash:
             raise SystemExit(f'{stamp}: man_more would re-make live card(s) {clash}')
         cards.extend(more)
+        cards[sitting_start:] = sorted(cards[sitting_start:],
+                                       key=lambda c: released_order.get(c['id'], len(released_order)))
     return cards, refused, examples, excluded
 
 
@@ -503,13 +509,20 @@ def _card(P, S, ask, pair, year, level, cards, key=None, items=()):
                   f' marks. The paper prints it on page {ask.page} of the '
                   f'written booklet.'),
     }
-    if ask.stem and len(ask.stem) >= 12 and ask.stem != ask.text:
+    if ask.stem and len(ask.stem) >= 12 and not card['questionText'].startswith(ask.stem):
         card['stem'] = ask.stem
     if pair.directives:
         card['answerNote'] = ' '.join(pair.directives)
     source = _source(P, ask, year, level, language)
     if source:
         card['sourceMaterial'] = source
+        if ask.stem and card['questionText'].startswith(ask.stem) and len(ask.stem) >= 12:
+            # This repair removes a duplicated whole instruction. Bind its
+            # source to the same part instead of reopening the old whole page.
+            docs = man_more.Docs(year, level)
+            page = man_more.find_page(docs, 'written', ask.text, ask.page)
+            regions = man_more.written_regions(docs, ask.q, ask.letter, [page])
+            source.update(regions=regions, pages=sorted({r['p'] for r in regions}))
     cards.append(card)
 
 
