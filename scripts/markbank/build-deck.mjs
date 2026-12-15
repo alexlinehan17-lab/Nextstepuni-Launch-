@@ -47,6 +47,7 @@ import { withLiveConceptId } from './liveConceptIds.mjs';
 import { isUnlistedOnlyGroup, isResponseSlotsOnlyGroup, groupSourceClaims } from './unlistedAnswerGroup.mjs';
 import { isPublishedAllocationRow } from '../../utils/markBankPublishedAllocations.mjs';
 import { conditionalMarksFault } from '../../utils/markBankConditionalMarks.mjs';
+import { noAwardFault } from '../../utils/markBankNoAward.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -679,7 +680,7 @@ const UNPRICED_SECTION_LINE = 'The paper gives {total} marks for {label} as a wh
  * card, carrying no marks; the `questionTotal` tariff; no total of its own (0);
  * and the section's printed name and total, which the authoring lifts from
  * the paper's text layer (the papers are PDFs only, so this build cannot read
- * them). A total of 0 is refused on any card without the field. Returns the
+ * them). Apart from a reviewed explicit no-award, 0 requires this field. Returns the
  * reason to drop the card, or null.
  */
 function unpricedSectionFault(c) {
@@ -1882,6 +1883,10 @@ const seenHash = new Map();
 let unresolvedPapers = 0;
 
 for (const c of cards) {
+  if (c.noAward !== undefined) {
+    const fault = noAwardFault(c);
+    if (fault) { dropped.push(`${c.id}: ${fault}`); continue; }
+  }
   // The reviewed photograph choice has priced response components, while
   // its indicative examples remain prose. Use the existing grouped rubric
   // renderer, with a source-specific gate; do not broaden other rubric paths.
@@ -2269,7 +2274,7 @@ for (const c of cards) {
   }
   /* A paper that prices only the question's section (CARD-STANDARD 10i):
    * held to its shape here, then traced row by row like any card. */
-  if (c.unpricedSection !== undefined || (typeof c.totalMarks === 'number' && c.totalMarks <= 0)) {
+  if (c.noAward === undefined && (c.unpricedSection !== undefined || (typeof c.totalMarks === 'number' && c.totalMarks <= 0))) {
     const fault = unpricedSectionFault(c);
     if (fault) { dropped.push(`${c.id}: ${fault}`); continue; }
   }
@@ -2277,6 +2282,9 @@ for (const c of cards) {
   const scheme = c.noScheme ? null : schemeFor(SUBJECT_ID, c);
   if (!c.noScheme && !scheme) { dropped.push(`${c.id}: no scheme on disk for ${c.year} ${c.level}`); continue; }
   const untraceable = [];
+  if (c.noAward && !claimMatches(scheme, c.noAward.sourceText)) {
+    untraceable.push('explicit no-award instruction is not found in the scheme');
+  }
   if (c.conditionalMarks && !claimMatches(scheme, c.conditionalMarks.sourceText)) {
     untraceable.push('conditional marks: published condition is not found in the scheme');
   }
@@ -2463,7 +2471,7 @@ for (const c of cards) {
     id: ${q(c.id)}, topicId: ${q(c.topicId)},${c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
     questionText: ${q(c.questionText)},${c.answerPresentation ? `\n    answerPresentation: ${q(c.answerPresentation)},` : ''}${c.practiceFocus ? `\n    practiceFocus: ${q(c.practiceFocus)},` : ''}${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}
-    tariffModel: ${JSON.stringify(c.tariffModel)}, totalMarks: ${c.totalMarks},${c.conditionalMarks ? `\n    conditionalMarks: ${JSON.stringify(c.conditionalMarks)},` : ''}${c.noScheme ? '\n    noScheme: true,' : ''}${c.unpricedSection ? `\n    unpricedSection: ${JSON.stringify(c.unpricedSection)},` : ''}
+    tariffModel: ${JSON.stringify(c.tariffModel)}, totalMarks: ${c.totalMarks},${c.conditionalMarks ? `\n    conditionalMarks: ${JSON.stringify(c.conditionalMarks)},` : ''}${c.noScheme ? '\n    noScheme: true,' : ''}${c.noAward ? `\n    noAward: ${JSON.stringify(c.noAward)},` : ''}${c.unpricedSection ? `\n    unpricedSection: ${JSON.stringify(c.unpricedSection)},` : ''}
     rows: [
 ${rows}
     ],${c.mathematicsScale ? `\n    mathematicsScale: ${JSON.stringify(c.mathematicsScale)},` : ''}${c.taskGroups ? `\n    taskGroups: ${JSON.stringify(c.taskGroups)},` : ''}${c.questionBonus ? `\n    questionBonus: ${JSON.stringify(c.questionBonus)},` : ''}${c.answerVariants ? `\n    answerVariants: ${JSON.stringify(c.answerVariants, null, 6).replace(/\n/g, '\n    ')},` : ''}${c.sourceMaterial ? `\n    sourceMaterial: ${JSON.stringify(c.sourceMaterial, null, 6).replace(/\n/g, '\n    ')},` : ''}${c.audioMaterial ? `\n    audioMaterial: ${JSON.stringify(c.audioMaterial, null, 6).replace(/\n/g, '\n    ')},` : ''}${c.videoMaterial ? `\n    videoMaterial: ${JSON.stringify(c.videoMaterial, null, 6).replace(/\n/g, '\n    ')},` : ''}${c.additionalSourceMaterials?.length ? `\n    additionalSourceMaterials: ${JSON.stringify(c.additionalSourceMaterials, null, 6).replace(/\n/g, '\n    ')},` : ''}${questionFigure ? `\n    questionFigure: ${JSON.stringify(questionFigure, null, 6).replace(/\n/g, '\n    ')},` : ''}${figure ? `\n    figure: ${JSON.stringify(figure, null, 6).replace(/\n/g, '\n    ')},` : ''}${labelKey ? `\n    labelKey: ${JSON.stringify(labelKey)},` : ''}

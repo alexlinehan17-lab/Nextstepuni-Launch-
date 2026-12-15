@@ -49,7 +49,7 @@ import {
   commitReview, ensureDeck, fetchDeck, mergeDecks, readChoice, readLocal,
   writeChoice, writeLocal, type DeckState,
 } from './store';
-import { MARK_BANK_LEVEL_LABELS, isConfidenceReviewCard, isUnpricedSectionCard, type SecCard } from '../../types/markBank';
+import { MARK_BANK_LEVEL_LABELS, isUnscoredReviewCard, type SecCard } from '../../types/markBank';
 
 import { Button } from '../ui/Button';
 import { AnswerTick } from '../ui/Choice';
@@ -383,7 +383,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     // Only a practice card carries its think time; Listening Studio and the starting-point check earn their own way.
     const timing = cardTimings.current.get(r.cardId);
     cardTimings.current.delete(r.cardId);
-    if (sendJourneyEvent && card && timing && !isConfidenceReviewCard(card) && !isUnpricedSectionCard(card)) {
+    if (sendJourneyEvent && card && timing && !isUnscoredReviewCard(card)) {
       const marks = r.marksAvailable || card.totalMarks || 0;
       const outcome = sendJourneyEvent('card', r.cardId, {
         marks,
@@ -400,9 +400,9 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
         sendJourneyEvent('due-cleared', deckId, { due: dueAtStart });
       }
     }
-    // A confidence review has no mark total, and a section-total card (CARD-STANDARD 10i)
-    // has no marks of its own, so neither is an assessed zero: they record no accuracy at all.
-    if (uid && uid !== DEMO_STUDENT_UID && card && !isConfidenceReviewCard(card) && !isUnpricedSectionCard(card)) {
+    // Unscored reviews, including an explicit SEC no-award, are not assessed
+    // zeros: they record no numerical accuracy.
+    if (uid && uid !== DEMO_STUDENT_UID && card && !isUnscoredReviewCard(card)) {
       const ratio = r.marksAvailable > 0 ? r.marksClaimed / r.marksAvailable : 0;
       const accuracyBand = ratio >= 1 ? 'full' : ratio >= 0.7 ? 'strong' : ratio > 0 ? 'partial' : 'none';
       trackProgrammeEvent('practice_attempt_completed', {
@@ -456,11 +456,10 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   /* -------------------------------------------------------------- close ---- */
 
   if (screen.name === 'close') {
-    // Confidence reviews and section-total cards (CARD-STANDARD 10i) were never scored,
-    // so they stay out of the totals: a section-total card must never read as "0 available".
+    // Unscored reviews stay out of totals, percentages and missed-mark suggestions.
     const scored = screen.results.filter(result => {
       const resultCard = cards.find(card => card.id === result.cardId);
-      return !resultCard || (!isConfidenceReviewCard(resultCard) && !isUnpricedSectionCard(resultCard));
+      return !resultCard || !isUnscoredReviewCard(resultCard);
     });
     const unscoredCount = screen.results.length - scored.length;
     const reviewOnly = scored.length === 0;

@@ -58,6 +58,7 @@
  * PARSED from the notation printed in the scheme. Never inferred, never defaulted.
  */
 import { isPublishedAllocationRow } from '../utils/markBankPublishedAllocations.mjs';
+import { noAwardFault } from '../utils/markBankNoAward.mjs';
 import { conditionalMarksFault } from '../utils/markBankConditionalMarks.mjs';
 
 export type TariffModel =
@@ -755,6 +756,10 @@ export interface SecPointCardBase extends SecCardBase {
    * carries no marks either way.
    */
   noScheme?: true;
+  /** A reviewed, explicit SEC instruction awarding no marks for this question.
+   * Preserve its published answer for reference; no numeric assessment or
+   * accuracy is recorded. Never use for an absent or unsettled allocation. */
+  noAward?: { sourceText: string; schemePages: number[] };
   /**
    * The paper prices only the SECTION this question sits in, never the
    * question (Portuguese 2015 Higher Part I prints "Parte I (30 pontos)" and
@@ -2006,6 +2011,9 @@ export const isPointCard = (c: SecCard): c is SecPointCard => c.kind === 'questi
 export const isRubricCard = (c: SecCard): c is SecRubricCard => c.kind === 'rubric';
 /** A card whose paper has no published marking scheme: shown, never scored. */
 export const isNoSchemeCard = (c: SecCard): boolean => (c.kind === 'question' || c.kind === 'diagram') && c.noScheme === true;
+/** A published instruction explicitly excludes this question from scoring. */
+export const isNoAwardCard = (c: SecCard): c is SecPointCard & { noAward: NonNullable<SecPointCard['noAward']> } =>
+  isPointCard(c) && c.noAward !== undefined;
 /** A card whose paper prices only its section (`unpricedSection`): a self-check, never scored. */
 export const isUnpricedSectionCard = (c: SecCard): c is SecPointCard & { unpricedSection: { label: string; totalMarks: number } } =>
   (c.kind === 'question' || c.kind === 'diagram') && c.unpricedSection !== undefined;
@@ -2026,6 +2034,10 @@ const CONFIDENCE_REVIEW_SUBJECTS = new Set(['russian', 'lcvp']);
 export const isConfidenceReviewCard = (c: SecCard): boolean =>
   isPointCard(c) && c.tariffModel.kind === 'questionTotal' && !c.mathematicsScale
   && CONFIDENCE_REVIEW_SUBJECTS.has(c.subjectId);
+/** Reviewable cards that must never create numerical accuracy or session totals. */
+export const isUnscoredReviewCard = (c: SecCard): boolean =>
+  isConfidenceReviewCard(c) || isUnpricedSectionCard(c) || isNoAwardCard(c)
+  || (isPointCard(c) && c.tariffModel.kind === 'questionTotal' && c.answerPresentation === 'reference');
 export const isDiagramCard = (c: MarkBankCard): c is SecDiagramCard =>
   c.source === 'sec' && c.kind === 'diagram';
 
@@ -2288,6 +2300,7 @@ export function rowPartsReconcile(row: MarkRow): boolean {
 }
 
 export function tariffReconciles(card: SecCard): boolean {
+  if ('noAward' in card && card.noAward !== undefined) return isPointCard(card) && noAwardFault(card) === null;
   if (isPointCard(card) && conditionalMarksFault(card)) return false;
   if (card.extraneousMaterialRule && (card.extraneousMaterialRule.multiplier !== 0.5
     || !card.extraneousMaterialRule.sourceText.trim() || !card.extraneousMaterialRule.schemePages.length
@@ -2733,8 +2746,8 @@ export function tariffReconciles(card: SecCard): boolean {
   const { tariffModel: t, rows, totalMarks } = card;
   // The paper prices only the question's section (CARD-STANDARD 10i): the
   // scheme's answer rows with no marks, no total of the card's own, and the
-  // section's printed name and total in `unpricedSection`. A card without
-  // that field never has a total of 0 or less.
+  // section's printed name and total in `unpricedSection`. Apart from the
+  // reviewed explicit no-award above, no other card has a total of 0 or less.
   if (card.unpricedSection !== undefined || totalMarks <= 0) {
     const section = card.unpricedSection;
     return section !== undefined && t.kind === 'questionTotal' && totalMarks === 0 && !card.noScheme

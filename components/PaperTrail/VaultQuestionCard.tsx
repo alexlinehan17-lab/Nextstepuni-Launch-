@@ -38,7 +38,7 @@ import FrenchPaperAudio from './FrenchPaperAudio';
 import AudioSourcePlayer from '../MarkBank/AudioSourcePlayer';
 import { asksForQuestion, isModelSubject, isQuestionAlias, markBankLinkForCards } from './atlasModel';
 import { inPlaceLinkProps, useOpenInPlace } from '../launchpad/openInPlace';
-import { isUnpricedSectionCard, unpricedSectionChip, type SecCard } from '../../types/markBank';
+import { isNoAwardCard, isUnpricedSectionCard, unpricedSectionChip, type SecCard } from '../../types/markBank';
 import AtlasDone from '../journey/AtlasDone';
 import { attemptNs } from './attemptStore';
 
@@ -220,7 +220,7 @@ const PartsOnThisTopic: React.FC<{ sibling: TopicSibling; topicId: string; onOpe
               <div className="ta-parts-row">
                 <span className="ui-readout ta-parts-ref">{card.questionRef.replace(/^\d{4} [A-Z]{2} /, '')}</span>
                 <span data-testid="atlas-part-question" className="ta-parts-text">{card.questionText}</span>
-                <span className="ui-readout ta-parts-marks">{isUnpricedSectionCard(card) ? unpricedSectionChip(card.unpricedSection) : `${card.totalMarks}m`}</span>
+                <span className="ui-readout ta-parts-marks">{isNoAwardCard(card) ? 'No marks awarded' : isUnpricedSectionCard(card) ? unpricedSectionChip(card.unpricedSection) : `${card.totalMarks}m`}</span>
               </div>
             </li>
           );
