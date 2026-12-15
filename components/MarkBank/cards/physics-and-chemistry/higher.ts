@@ -418,23 +418,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q10-b-i", topicId: "physics-and-chemistry-8-3", conceptId: "2026-hl-q10-b-i",
     section: "II", questionRef: "2026 HL Q10(b)(i)",
-    stem: "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
     questionText: "State Faraday’s first law of electrolysis.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "mass or volume or amount of a substance liberated at an electrode", marks: 3 },
     { id: "r2", kind: "point", verbatim: "is proportional to the quantity of charge that passes through an electrolyte", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                12
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -443,23 +432,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q10-b-ii", topicId: "physics-and-chemistry-8-3", conceptId: "2026-hl-q10-b-ii",
     section: "II", questionRef: "2026 HL Q10(b)(ii)",
-    stem: "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
     questionText: "What energy conversion occurs during electrolysis?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "electrical", marks: 3 },
     { id: "r2", kind: "point", verbatim: "to chemical", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                12
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -468,23 +446,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q10-b-iii", topicId: "physics-and-chemistry-8-3", conceptId: "2026-hl-q10-b-iii",
     section: "II", questionRef: "2026 HL Q10(b)(iii)",
-    stem: "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
     questionText: "Identify the two ions formed when copper(II) sulfate dissociates in solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "Cu²⁺", marks: 3 },
     { id: "r2", kind: "point", verbatim: "SO₄²⁻", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                12
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -518,7 +485,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q10-b-v", topicId: "physics-and-chemistry-8-3", conceptId: "2026-hl-q10-b-v",
     section: "II", questionRef: "2026 HL Q10(b)(v)",
-    stem: "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
+    stem: "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas. copper(II) sulfate dissociates in solution.",
     questionText: "Write a balanced chemical equation for the reaction occurring at the cathode.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -775,7 +742,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q11-c-iii", topicId: "physics-and-chemistry-8-4", conceptId: "2026-hl-q11-c-iii",
     section: "II", questionRef: "2026 HL Q11(c)(iii)",
-    stem: "C₂H₂ is a gaseous unsaturated hydrocarbon that can be prepared in a school laboratory using the apparatus shown.",
     questionText: "What is meant by the term unsaturated hydrocarbon?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -789,7 +755,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q11-c-iv", topicId: "physics-and-chemistry-8-4", conceptId: "2026-hl-q11-c-iv",
     section: "II", questionRef: "2026 HL Q11(c)(iv)",
-    stem: "C₂H₂ is a gaseous unsaturated hydrocarbon that can be prepared in a school laboratory using the apparatus shown.",
     questionText: "Describe how acidified potassium permanganate can be used to show C₂H₂ is unsaturated.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -804,7 +769,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q11-c-v", topicId: "physics-and-chemistry-8-4", conceptId: "2026-hl-q11-c-v",
     section: "II", questionRef: "2026 HL Q11(c)(v)",
-    stem: "C₂H₂ is a gaseous unsaturated hydrocarbon that can be prepared in a school laboratory using the apparatus shown.",
     questionText: "Draw the structure of the product of the addition of bromine to C₂H₂ showing all atoms and bonds.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -890,7 +854,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q11-d-iv", topicId: "physics-and-chemistry-8-4", conceptId: "2026-hl-q11-d-iv",
     section: "II", questionRef: "2026 HL Q11(d)(iv)",
-    stem: "Compound A can be converted to compound B via the following scheme. Compounds B and C react together in the presence of sulfuric acid to form the ester G.",
+    stem: "Compounds B and C react together in the presence of sulfuric acid to form the ester G. A C₂H₂ B C₂H₅OH C HCOOH D C₆H₆",
     questionText: "State the IUPAC name of ester G.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -914,7 +878,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q11-d-v", topicId: "physics-and-chemistry-8-4", conceptId: "2026-hl-q11-d-v",
     section: "II", questionRef: "2026 HL Q11(d)(v)",
-    stem: "Compound A can be converted to compound B via the following scheme.",
+    stem: "Compounds B and C react together in the presence of sulfuric acid to form the ester G. A C₂H₂ B C₂H₅OH C HCOOH D C₆H₆",
     questionText: "Draw the structure of ester G, showing all atoms and all bonds.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -1179,6 +1143,15 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "exothermic", marks: 4 },
     { id: "r2", kind: "point", verbatim: "heat released / ∆H negative / reference to combustion", marks: 2 },
     ],
+    questionFigure: {
+          "candId": "physics-and-chemistry-2026-hl-q12-d-iii-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2026-hl-q12-d-iii-paper.png",
+          "srcHash": "a51d10e3aa29580c709400b44030dd5e",
+          "alt": "The paper gives three formation reactions and their enthalpies: carbon plus oxygen to carbon dioxide, minus393.5 kilojoules per mole; hydrogen plus half oxygen to liquid water, minus285.8; eight hydrogen plus seven carbon to liquid heptane, minus223.9. It names heat of combustion of heptane and shows liquid heptane plus eleven oxygen giving seven carbon dioxide and eight liquid water. The preceding calculation instruction is omitted.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1195,16 +1168,6 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "point", verbatim: "ball and release mechanism // string", marks: 4 },
     { id: "r3", kind: "point", verbatim: "pressure plate // correct arrangement of bob", marks: 4 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                4
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1418,16 +1381,6 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "anyN", verbatim: "transparent block / ray box / laser / pins / detail e.g. paper, ruler, protractor", marks: null, group: {"claimMax":2,"perOption":6,"options":["transparent block","ray box / laser / pins","detail e.g. paper, ruler, protractor"],"perOptionSteps":[6,3]} },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                4
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1740,7 +1693,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q4-b-iv", topicId: "physics-and-chemistry-1-2", conceptId: "2026-hl-q4-b-iv",
     section: "I", questionRef: "2026 HL Q4(b)(iv)",
-    stem: "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer.",
+    stem: "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer. A constant volume gas thermometer, as shown, can be used as a standard thermometer.",
     questionText: "Explain why the tube labelled C should be kept as short and narrow as possible.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -1773,13 +1726,23 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q4-b-v", topicId: "physics-and-chemistry-1-2", conceptId: "2026-hl-q4-b-v",
     section: "I", questionRef: "2026 HL Q4(b)(v)",
-    stem: "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer.",
+    stem: "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer. A constant volume gas thermometer, as shown, can be used as a standard thermometer.",
     questionText: "Identify a gas suitable for use in the gas thermometer at very low temperatures. Justify your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "helium / He", marks: 2 },
     { id: "r2", kind: "point", verbatim: "behaves as an ideal gas (at low temperatures)", marks: 2 },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -2228,6 +2191,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q6-b-iii", topicId: "physics-and-chemistry-7-6", conceptId: "2026-hl-q6-b-iii",
     section: "I", questionRef: "2026 HL Q6(b)(iii)",
+    stem: "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21",
     questionText: "Use your graph to estimate the half-life of Tl–201.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -2275,6 +2239,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q6-b-v", topicId: "physics-and-chemistry-7-6", conceptId: "2026-hl-q6-b-v",
     section: "I", questionRef: "2026 HL Q6(b)(v)",
+    stem: "The nuclear equation below represents the beta decay of another isotope of thallium, Tl–208.",
     questionText: "Identify the number Y.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -2298,6 +2263,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q6-b-vi", topicId: "physics-and-chemistry-7-6", conceptId: "2026-hl-q6-b-vi",
     section: "I", questionRef: "2026 HL Q6(b)(vi)",
+    stem: "The nuclear equation below represents the beta decay of another isotope of thallium, Tl–208.",
     questionText: "Identify the element represented by Z.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -2398,6 +2364,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q6-c-iv", topicId: "physics-and-chemistry-6-7", conceptId: "2026-hl-q6-c-iv",
     section: "I", questionRef: "2026 HL Q6(c)(iv)",
+    stem: "A 12 V battery is connected to four capacitors arranged as shown.",
     questionText: "Calculate the charge stored in the circuit when B is connected to A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -2422,18 +2389,29 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q6-c-v", topicId: "physics-and-chemistry-6-7", conceptId: "2026-hl-q6-c-v",
     section: "I", questionRef: "2026 HL Q6(c)(v)",
+    stem: "A 12 V battery is connected to four capacitors arranged as shown.",
     questionText: "What would be observed if B is then connected to C? Justify your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "anyN", verbatim: "the bulb flashes / capacitors discharge / sending a current through the bulb", marks: null, group: {"claimMax":2,"perOption":4,"options":["the bulb flashes","capacitors discharge","sending a current through the bulb"],"perOptionSteps":[4,2]} },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
     year: 2026, level: "higher",
     paperFileid: "LC023ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
-    id: "pc-2026-hl-q6-d-i", topicId: "physics-and-chemistry-3-0", conceptId: "2026-hl-q6-d-i",
+    id: "pc-2026-hl-q6-d-i", topicId: "physics-and-chemistry-5-5", conceptId: "2026-hl-q6-d-i",
     section: "I", questionRef: "2026 HL Q6(d)(i)",
     questionText: "Explain what is meant by a monochromatic light source.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
@@ -2498,8 +2476,9 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "higher",
     paperFileid: "LC023ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
-    id: "pc-2026-hl-q6-d-v", topicId: "physics-and-chemistry-3-0", conceptId: "2026-hl-q6-d-v",
+    id: "pc-2026-hl-q6-d-v", topicId: "physics-and-chemistry-5-5", conceptId: "2026-hl-q6-d-v",
     section: "I", questionRef: "2026 HL Q6(d)(v)",
+    stem: "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below.",
     questionText: "Calculate the energy of a photon of this wavelength.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -2507,6 +2486,16 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "point", verbatim: "E = 6.626 × 10⁻³⁴ × (2.9979×10⁸)/(8.9972 × 10⁻⁷) /E = 6.626x10⁻³⁴x 3.332x10¹⁴/ 2.9979x10⁸= 8.9972x10⁻⁷f", marks: 2 },
     { id: "r3", kind: "point", verbatim: "E = 2.21× 10⁻¹⁹ J", marks: 2 },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -2515,11 +2504,22 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q6-d-vi", topicId: "physics-and-chemistry-5-5", conceptId: "2026-hl-q6-d-vi",
     section: "I", questionRef: "2026 HL Q6(d)(vi)",
+    stem: "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below.",
     questionText: "What other phenomenon occurs as the light passes through the slits?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r1", kind: "point", verbatim: "diffraction", marks: 3 },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -2762,7 +2762,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q7-m", topicId: "physics-and-chemistry-8-5", conceptId: "2026-hl-q7-m",
     section: "II", questionRef: "2026 HL Q7(m)",
-    questionText: "Copy, complete and balance the following chemical equation:",
+    questionText: "Copy, complete and balance the following chemical equation: HCl + Mg(OH)₂ →",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "2HCl + Mg(OH)₂ → MgCl₂ + 2H₂O", marks: 6, contextNote: "The scheme prices this equation \"[2×2 + 2]\"." },
@@ -3163,7 +3163,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q9-c-ii", topicId: "physics-and-chemistry-8-2", conceptId: "2026-hl-q9-c-ii",
     section: "II", questionRef: "2026 HL Q9(c)(ii)",
-    stem: "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation:",
+    stem: "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
     questionText: "Calculate the number of moles of NaOH in the average titre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -3187,7 +3187,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q9-c-iii", topicId: "physics-and-chemistry-8-2", conceptId: "2026-hl-q9-c-iii",
     section: "II", questionRef: "2026 HL Q9(c)(iii)",
-    stem: "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation:",
+    stem: "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
     questionText: "Calculate the concentration of the dilute C₂H₅COOH solution in moles per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -3213,7 +3213,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q9-c-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2026-hl-q9-c-iv",
     section: "II", questionRef: "2026 HL Q9(c)(iv)",
-    stem: "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation:",
+    stem: "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
     questionText: "Calculate the concentration of the dilute C₂H₅COOH solution in grams per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -3238,7 +3238,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q9-c-v", topicId: "physics-and-chemistry-8-2", conceptId: "2026-hl-q9-c-v",
     section: "II", questionRef: "2026 HL Q9(c)(v)",
-    stem: "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation:",
+    stem: "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³. 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
     questionText: "Calculate the concentration of the original C₂H₅COOH solution in grams per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -3886,22 +3886,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q11-a-iii", topicId: "physics-and-chemistry-8-4", conceptId: "2025-hl-q11-a-iii",
     section: "II", questionRef: "2025 HL Q11(a)(iii)",
-    stem: "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown.",
     questionText: "Explain why it is possible to collect ethene over water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r1", kind: "point", verbatim: "ethene is insoluble in water", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                13
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3910,23 +3899,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q11-a-iv", topicId: "physics-and-chemistry-8-4", conceptId: "2025-hl-q11-a-iv",
     section: "II", questionRef: "2025 HL Q11(a)(iv)",
-    stem: "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown. The ethene collected is passed through a solution of acidified KMnO₄. The ethene collected is passed through a solution of acidified KMnO₄.",
+    stem: "The ethene collected is passed through a solution of acidified KMnO₄.",
     questionText: "State the colour change that occurs.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "purple", marks: 3 },
     { id: "r2", kind: "point", verbatim: "to colourless", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                13
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3935,22 +3914,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q11-a-v", topicId: "physics-and-chemistry-8-4", conceptId: "2025-hl-q11-a-v",
     section: "II", questionRef: "2025 HL Q11(a)(v)",
-    stem: "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown. The ethene collected is passed through a solution of acidified KMnO₄.",
+    stem: "The ethene collected is passed through a solution of acidified KMnO₄.",
     questionText: "Identify the property of ethene responsible for the colour change.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r1", kind: "point", verbatim: "unsaturation", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                13
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3959,22 +3928,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q11-a-vi", topicId: "physics-and-chemistry-8-4", conceptId: "2025-hl-q11-a-vi",
     section: "II", questionRef: "2025 HL Q11(a)(vi)",
-    stem: "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown.",
     questionText: "Write a balanced chemical equation for the combustion of ethene.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "C₂H₄ + 3O₂ → 2CO₂ + 2H₂O", marks: 6, contextNote: "The scheme prices this equation \"(4 × 1 + 2)\"." },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                13
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -4023,6 +3981,16 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Draw the structures of molecules A and B, showing all the atoms and bonds.", marks: 8, contextNote: "The scheme draws the two structures, shown below, and prices them \"(2 × 4)\".", ask: true },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
     questionFigure: {
           "candId": "physics-and-chemistry-2025-hl-q11-b-ii-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q11-b-ii-paper.png",
@@ -4053,7 +4021,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q11-b-iii", topicId: "physics-and-chemistry-8-4", conceptId: "2025-hl-q11-b-iii",
     section: "II", questionRef: "2025 HL Q11(b)(iii)",
-    stem: "The reaction scheme shows how ethene can be converted to ethanoic acid.",
+    stem: "The reaction scheme shows how ethene can be converted to ethanoic acid. the structures of molecules A and B, showing all the atoms and bonds.",
     questionText: "Clearly label the functional group in each molecule from (ii).",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -4327,8 +4295,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q12-c-i", topicId: "physics-and-chemistry-8-5", conceptId: "2025-hl-q12-c-i",
     section: "II", questionRef: "2025 HL Q12(c)(i)",
-    stem: "PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the equation:",
-    questionText: "PCl₃ + 3H₂O → H₃PO₃ + 3X Identify compound X?",
+    stem: "PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the equation: PCl₃ + 3H₂O → H₃PO₃ + 3X",
+    questionText: "Identify compound X?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r1", kind: "point", verbatim: "HCl / hydrochloric acid", marks: 3 },
@@ -4943,6 +4911,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q4-a-iv", topicId: "physics-and-chemistry-1-3", conceptId: "2025-hl-q4-a-iv",
     section: "I", questionRef: "2025 HL Q4(a)(iv)",
+    stem: "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07",
     questionText: "Explain how your graph verifies Boyle’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -4966,7 +4935,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q4-a-v", topicId: "physics-and-chemistry-1-3", conceptId: "2025-hl-q4-a-v",
     section: "I", questionRef: "2025 HL Q4(a)(v)",
-    stem: "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained.",
+    stem: "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07",
     questionText: "Use the slope of the graph to find temperature, T.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -5059,23 +5028,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q5-a-i", topicId: "physics-and-chemistry-6-11", conceptId: "2025-hl-q5-a-i",
     section: "I", questionRef: "2025 HL Q5(a)(i)",
-    stem: "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R.",
     questionText: "State Ohm’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "current in a conductor is proportional to potential difference // I ∝ V", marks: 4 },
     { id: "r2", kind: "point", verbatim: "at constant temperature", marks: 2 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                6
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -5186,7 +5144,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q5-a-v", topicId: "physics-and-chemistry-6-11", conceptId: "2025-hl-q5-a-v",
     section: "I", questionRef: "2025 HL Q5(a)(v)",
-    stem: "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R.",
+    stem: "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8",
     questionText: "Explain how your graph verifies Ohm’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -5210,7 +5168,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q5-a-vi", topicId: "physics-and-chemistry-6-11", conceptId: "2025-hl-q5-a-vi",
     section: "I", questionRef: "2025 HL Q5(a)(vi)",
-    stem: "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R.",
+    stem: "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8",
     questionText: "Use your graph to find the constant current, I, flowing in each resistor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -5235,7 +5193,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q5-a-vii", topicId: "physics-and-chemistry-6-11", conceptId: "2025-hl-q5-a-vii",
     section: "I", questionRef: "2025 HL Q5(a)(vii)",
-    stem: "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. One of the data points is inconsistent with the other data points.",
+    stem: "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 One of the data points is inconsistent with the other data points.",
     questionText: "Identify the point.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -5259,7 +5217,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q5-a-viii", topicId: "physics-and-chemistry-6-11", conceptId: "2025-hl-q5-a-viii",
     section: "I", questionRef: "2025 HL Q5(a)(viii)",
-    stem: "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. One of the data points is inconsistent with the other data points.",
+    stem: "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 One of the data points is inconsistent with the other data points.",
     questionText: "Suggest, with reference to Ohm's law, a reason for the inconsistency.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -5421,7 +5379,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q6-a-v", topicId: "physics-and-chemistry-7-6", conceptId: "2025-hl-q6-a-v",
     section: "I", questionRef: "2025 HL Q6(a)(v)",
-    stem: "Thulium–170 (Tm—170) is a radioisotope commonly used in portable X–ray equipment. It has a half-life of 128.6 days. It decays by beta emission. Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted.",
+    stem: "Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted.",
     questionText: "State the effect of gamma ray emission on the atomic number of Cu—62.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -5435,7 +5393,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q6-a-vi", topicId: "physics-and-chemistry-7-6", conceptId: "2025-hl-q6-a-vi",
     section: "I", questionRef: "2025 HL Q6(a)(vi)",
-    stem: "Thulium–170 (Tm—170) is a radioisotope commonly used in portable X–ray equipment. It has a half-life of 128.6 days. It decays by beta emission. Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted.",
+    stem: "Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted.",
     questionText: "State one precaution medical personnel should take when using radioisotopes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -5473,22 +5431,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q6-b-ii", topicId: "physics-and-chemistry-5-9", conceptId: "2025-hl-q6-b-ii",
     section: "I", questionRef: "2025 HL Q6(b)(ii)",
-    stem: "The image below shows a series of different types of radiation arranged in order of increasing wavelength.",
     questionText: "State the speed of X–rays in a vacuum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r1", kind: "point", verbatim: "2.99792458 ×10⁸m s⁻¹ / 3 × 10⁸ m s⁻¹", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                7
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -5566,7 +5513,7 @@ export const CARDS: SecCard[] = [
           "label": "OFFICIAL QUESTION PAGE",
           "title": "Official question page",
           "pages": [
-                12
+                7
           ],
           "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
@@ -5588,22 +5535,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q6-b-vi", topicId: "physics-and-chemistry-7-2", conceptId: "2025-hl-q6-b-vi",
     section: "I", questionRef: "2025 HL Q6(b)(vi)",
-    stem: "The image below shows a series of different types of radiation arranged in order of increasing wavelength. Under certain conditions photons cause electrons to be released from the surface of a metal.",
+    stem: "Under certain conditions photons cause electrons to be released from the surface of a metal.",
     questionText: "Identify this phenomenon.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r1", kind: "point", verbatim: "photoelectric effect", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                7
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -5612,23 +5549,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q6-b-vii", topicId: "physics-and-chemistry-3-0", conceptId: "2025-hl-q6-b-vii",
     section: "I", questionRef: "2025 HL Q6(b)(vii)",
-    stem: "The image below shows a series of different types of radiation arranged in order of increasing wavelength.",
     questionText: "Calculate the frequency of a UV photon with a wavelength of 2.54 × 10⁻⁹ m.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Calculate the frequency of a UV photon with a wavelength of 2.54 × 10⁻⁹ m.", marks: 3, contextNote: "The scheme writes the formula and the values substituted into it, shown below, and prices them (3).", ask: true },
     { id: "r2", kind: "point", verbatim: "f = 1.18 × 10¹⁷Hz", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                7
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
     figure: {
           "candId": "physics-and-chemistry-2025-hl-q6-b-vii-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q6-b-vii-scheme.png",
@@ -5646,23 +5572,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q6-b-viii", topicId: "physics-and-chemistry-7-2", conceptId: "2025-hl-q6-b-viii",
     section: "I", questionRef: "2025 HL Q6(b)(viii)",
-    stem: "The image below shows a series of different types of radiation arranged in order of increasing wavelength.",
+    stem: "a UV photon with a wavelength of 2.54 × 10⁻⁹ m.",
     questionText: "Calculate the energy of the UV photon in (vii).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "E = hf / E = 6.626 × 10⁻³⁴× 1.18 × 10¹⁷", marks: 3 },
     { id: "r2", kind: "point", verbatim: "E=7.82 × 10⁻¹⁷J", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                7
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -5671,23 +5587,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q6-c-i", topicId: "physics-and-chemistry-6-16", conceptId: "2025-hl-q6-c-i",
     section: "I", questionRef: "2025 HL Q6(c)(i)",
-    stem: "The diagram shows a coil A, at rest and attached to a galvanometer. Coil B attached to a d.c. supply, moves towards A. The galvanometer deflects.",
     questionText: "What is meant by electromagnetic induction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "emf induced", marks: 3 },
     { id: "r2", kind: "point", verbatim: "by changing magnetic flux (field)", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                8
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -5794,7 +5699,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q6-c-vi", topicId: "physics-and-chemistry-6-16", conceptId: "2025-hl-q6-c-vi",
     section: "I", questionRef: "2025 HL Q6(c)(vi)",
-    stem: "The diagram shows a coil A, at rest and attached to a galvanometer. Coil B attached to a d.c. supply, moves towards A. The galvanometer deflects. The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown.",
+    stem: "The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown.",
     questionText: "Which letter shows the direction of the current?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -5818,7 +5723,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q6-c-vii", topicId: "physics-and-chemistry-6-16", conceptId: "2025-hl-q6-c-vii",
     section: "I", questionRef: "2025 HL Q6(c)(vii)",
-    stem: "The diagram shows a coil A, at rest and attached to a galvanometer. Coil B attached to a d.c. supply, moves towards A. The galvanometer deflects. The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown.",
+    stem: "The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown.",
     questionText: "Which letter shows the direction of the magnetic field?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -6658,8 +6563,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q9-c-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2025-hl-q9-c-iv",
     section: "II", questionRef: "2025 HL Q9(c)(iv)",
-    stem: "The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the following balanced equation:",
-    questionText: "MHCO₃ + HCl → MCl + H₂O + CO₂ Identify the element M.",
+    stem: "The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the following balanced equation: MHCO₃ + HCl → MCl + H₂O + CO₂",
+    questionText: "Identify the element M.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
     { id: "r1", kind: "point", verbatim: "M+ 61= 100.2", marks: 6 },

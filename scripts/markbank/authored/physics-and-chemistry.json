@@ -722,7 +722,6 @@
   "conceptId": "2026-hl-q10-b-i",
   "section": "II",
   "questionRef": "2026 HL Q10(b)(i)",
-  "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
   "questionText": "State Faraday’s first law of electrolysis.",
   "tariffModel": {
    "kind": "fixed"
@@ -743,17 +742,7 @@
    }
   ],
   "year": 2026,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    12
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2026-hl-q10-b-ii",
@@ -762,7 +751,6 @@
   "conceptId": "2026-hl-q10-b-ii",
   "section": "II",
   "questionRef": "2026 HL Q10(b)(ii)",
-  "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
   "questionText": "What energy conversion occurs during electrolysis?",
   "tariffModel": {
    "kind": "fixed"
@@ -783,17 +771,7 @@
    }
   ],
   "year": 2026,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    12
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2026-hl-q10-b-iii",
@@ -802,7 +780,6 @@
   "conceptId": "2026-hl-q10-b-iii",
   "section": "II",
   "questionRef": "2026 HL Q10(b)(iii)",
-  "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
   "questionText": "Identify the two ions formed when copper(II) sulfate dissociates in solution.",
   "tariffModel": {
    "kind": "fixed"
@@ -823,17 +800,7 @@
    }
   ],
   "year": 2026,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    12
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2026-hl-q10-b-iv",
@@ -882,7 +849,7 @@
   "conceptId": "2026-hl-q10-b-v",
   "section": "II",
   "questionRef": "2026 HL Q10(b)(v)",
-  "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
+  "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas. copper(II) sulfate dissociates in solution.",
   "questionText": "Write a balanced chemical equation for the reaction occurring at the cathode.",
   "tariffModel": {
    "kind": "fixed"
@@ -1294,7 +1261,6 @@
   "conceptId": "2026-hl-q11-c-iii",
   "section": "II",
   "questionRef": "2026 HL Q11(c)(iii)",
-  "stem": "C₂H₂ is a gaseous unsaturated hydrocarbon that can be prepared in a school laboratory using the apparatus shown.",
   "questionText": "What is meant by the term unsaturated hydrocarbon?",
   "tariffModel": {
    "kind": "fixed"
@@ -1318,7 +1284,6 @@
   "conceptId": "2026-hl-q11-c-iv",
   "section": "II",
   "questionRef": "2026 HL Q11(c)(iv)",
-  "stem": "C₂H₂ is a gaseous unsaturated hydrocarbon that can be prepared in a school laboratory using the apparatus shown.",
   "questionText": "Describe how acidified potassium permanganate can be used to show C₂H₂ is unsaturated.",
   "tariffModel": {
    "kind": "fixed"
@@ -1348,7 +1313,6 @@
   "conceptId": "2026-hl-q11-c-v",
   "section": "II",
   "questionRef": "2026 HL Q11(c)(v)",
-  "stem": "C₂H₂ is a gaseous unsaturated hydrocarbon that can be prepared in a school laboratory using the apparatus shown.",
   "questionText": "Draw the structure of the product of the addition of bromine to C₂H₂ showing all atoms and bonds.",
   "tariffModel": {
    "kind": "fixed"
@@ -1476,7 +1440,7 @@
   "conceptId": "2026-hl-q11-d-iv",
   "section": "II",
   "questionRef": "2026 HL Q11(d)(iv)",
-  "stem": "Compound A can be converted to compound B via the following scheme. Compounds B and C react together in the presence of sulfuric acid to form the ester G.",
+  "stem": "Compounds B and C react together in the presence of sulfuric acid to form the ester G. A C₂H₂ B C₂H₅OH C HCOOH D C₆H₆",
   "questionText": "State the IUPAC name of ester G.",
   "tariffModel": {
    "kind": "fixed"
@@ -1510,7 +1474,7 @@
   "conceptId": "2026-hl-q11-d-v",
   "section": "II",
   "questionRef": "2026 HL Q11(d)(v)",
-  "stem": "Compound A can be converted to compound B via the following scheme.",
+  "stem": "Compounds B and C react together in the presence of sulfuric acid to form the ester G. A C₂H₂ B C₂H₅OH C HCOOH D C₆H₆",
   "questionText": "Draw the structure of ester G, showing all atoms and all bonds.",
   "tariffModel": {
    "kind": "fixed"
@@ -1995,7 +1959,9 @@
    }
   ],
   "year": 2026,
-  "level": "higher"
+  "level": "higher",
+  "questionFigureKey": "physics-and-chemistry-2026-hl-q12-d-iii-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2026-hl-q2-a-i",
@@ -2031,17 +1997,7 @@
    }
   ],
   "year": 2026,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    4
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2026-hl-q2-a-ii",
@@ -2466,17 +2422,7 @@
    }
   ],
   "year": 2026,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    4
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2026-hl-q3-b-ii",
@@ -2986,7 +2932,7 @@
   "conceptId": "2026-hl-q4-b-iv",
   "section": "I",
   "questionRef": "2026 HL Q4(b)(iv)",
-  "stem": "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer.",
+  "stem": "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer. A constant volume gas thermometer, as shown, can be used as a standard thermometer.",
   "questionText": "Explain why the tube labelled C should be kept as short and narrow as possible.",
   "tariffModel": {
    "kind": "fixed"
@@ -3029,7 +2975,7 @@
   "conceptId": "2026-hl-q4-b-v",
   "section": "I",
   "questionRef": "2026 HL Q4(b)(v)",
-  "stem": "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer.",
+  "stem": "The growing understanding of the properties of matter led to the development of a wide range of measuring instruments, including the thermometer. A constant volume gas thermometer, as shown, can be used as a standard thermometer.",
   "questionText": "Identify a gas suitable for use in the gas thermometer at very low temperatures. Justify your answer.",
   "tariffModel": {
    "kind": "fixed"
@@ -3050,7 +2996,17 @@
    }
   ],
   "year": 2026,
-  "level": "higher"
+  "level": "higher",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    5
+   ],
+   "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2026-hl-q4-c",
@@ -3834,6 +3790,7 @@
   "conceptId": "2026-hl-q6-b-iii",
   "section": "I",
   "questionRef": "2026 HL Q6(b)(iii)",
+  "stem": "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21",
   "questionText": "Use your graph to estimate the half-life of Tl–201.",
   "tariffModel": {
    "kind": "fixed"
@@ -3901,6 +3858,7 @@
   "conceptId": "2026-hl-q6-b-v",
   "section": "I",
   "questionRef": "2026 HL Q6(b)(v)",
+  "stem": "The nuclear equation below represents the beta decay of another isotope of thallium, Tl–208.",
   "questionText": "Identify the number Y.",
   "tariffModel": {
    "kind": "fixed"
@@ -3934,6 +3892,7 @@
   "conceptId": "2026-hl-q6-b-vi",
   "section": "I",
   "questionRef": "2026 HL Q6(b)(vi)",
+  "stem": "The nuclear equation below represents the beta decay of another isotope of thallium, Tl–208.",
   "questionText": "Identify the element represented by Z.",
   "tariffModel": {
    "kind": "fixed"
@@ -4104,6 +4063,7 @@
   "conceptId": "2026-hl-q6-c-iv",
   "section": "I",
   "questionRef": "2026 HL Q6(c)(iv)",
+  "stem": "A 12 V battery is connected to four capacitors arranged as shown.",
   "questionText": "Calculate the charge stored in the circuit when B is connected to A.",
   "tariffModel": {
    "kind": "fixed"
@@ -4143,6 +4103,7 @@
   "conceptId": "2026-hl-q6-c-v",
   "section": "I",
   "questionRef": "2026 HL Q6(c)(v)",
+  "stem": "A 12 V battery is connected to four capacitors arranged as shown.",
   "questionText": "What would be observed if B is then connected to C? Justify your answer.",
   "tariffModel": {
    "kind": "fixed"
@@ -4170,12 +4131,22 @@
    }
   ],
   "year": 2026,
-  "level": "higher"
+  "level": "higher",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2026-hl-q6-d-i",
   "subjectId": "physics-and-chemistry",
-  "topicId": "physics-and-chemistry-3-0",
+  "topicId": "physics-and-chemistry-5-5",
   "conceptId": "2026-hl-q6-d-i",
   "section": "I",
   "questionRef": "2026 HL Q6(d)(i)",
@@ -4290,10 +4261,11 @@
  {
   "id": "pc-2026-hl-q6-d-v",
   "subjectId": "physics-and-chemistry",
-  "topicId": "physics-and-chemistry-3-0",
+  "topicId": "physics-and-chemistry-5-5",
   "conceptId": "2026-hl-q6-d-v",
   "section": "I",
   "questionRef": "2026 HL Q6(d)(v)",
+  "stem": "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below.",
   "questionText": "Calculate the energy of a photon of this wavelength.",
   "tariffModel": {
    "kind": "fixed"
@@ -4320,7 +4292,17 @@
    }
   ],
   "year": 2026,
-  "level": "higher"
+  "level": "higher",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2026-hl-q6-d-vi",
@@ -4329,6 +4311,7 @@
   "conceptId": "2026-hl-q6-d-vi",
   "section": "I",
   "questionRef": "2026 HL Q6(d)(vi)",
+  "stem": "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below.",
   "questionText": "What other phenomenon occurs as the light passes through the slits?",
   "tariffModel": {
    "kind": "fixed"
@@ -4343,7 +4326,17 @@
    }
   ],
   "year": 2026,
-  "level": "higher"
+  "level": "higher",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2026-hl-q7-a",
@@ -4789,7 +4782,7 @@
   "conceptId": "2026-hl-q7-m",
   "section": "II",
   "questionRef": "2026 HL Q7(m)",
-  "questionText": "Copy, complete and balance the following chemical equation:",
+  "questionText": "Copy, complete and balance the following chemical equation: HCl + Mg(OH)₂ →",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -5530,7 +5523,7 @@
   "conceptId": "2026-hl-q9-c-ii",
   "section": "II",
   "questionRef": "2026 HL Q9(c)(ii)",
-  "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation:",
+  "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
   "questionText": "Calculate the number of moles of NaOH in the average titre.",
   "tariffModel": {
    "kind": "fixed"
@@ -5564,7 +5557,7 @@
   "conceptId": "2026-hl-q9-c-iii",
   "section": "II",
   "questionRef": "2026 HL Q9(c)(iii)",
-  "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation:",
+  "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
   "questionText": "Calculate the concentration of the dilute C₂H₅COOH solution in moles per litre.",
   "tariffModel": {
    "kind": "fixed"
@@ -5611,7 +5604,7 @@
   "conceptId": "2026-hl-q9-c-iv",
   "section": "II",
   "questionRef": "2026 HL Q9(c)(iv)",
-  "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation:",
+  "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
   "questionText": "Calculate the concentration of the dilute C₂H₅COOH solution in grams per litre.",
   "tariffModel": {
    "kind": "fixed"
@@ -5651,7 +5644,7 @@
   "conceptId": "2026-hl-q9-c-v",
   "section": "II",
   "questionRef": "2026 HL Q9(c)(v)",
-  "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation:",
+  "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³. 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
   "questionText": "Calculate the concentration of the original C₂H₅COOH solution in grams per litre.",
   "tariffModel": {
    "kind": "fixed"
@@ -6177,7 +6170,6 @@
   "conceptId": "2026-ol-q10-a-i",
   "section": "II",
   "questionRef": "2026 OL Q10(a)(i)",
-  "stem": "The diagram shows a standard solution of hydrochloric acid (HCl).",
   "questionText": "What is meant by the term standard solution?",
   "tariffModel": {
    "kind": "fixed"
@@ -6192,17 +6184,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    12
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q10-a-ii",
@@ -7060,7 +7042,6 @@
   "conceptId": "2026-ol-q12-a-iv",
   "section": "II",
   "questionRef": "2026 OL Q12(a)(iv)",
-  "stem": "Carbon dioxide (CO₂) can be prepared and collected using a laboratory set up as shown.",
   "questionText": "Describe a test to verify that the gas jar is full of CO₂.",
   "tariffModel": {
    "kind": "fixed"
@@ -7081,17 +7062,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    14
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q12-a-v",
@@ -7100,7 +7071,6 @@
   "conceptId": "2026-ol-q12-a-v",
   "section": "II",
   "questionRef": "2026 OL Q12(a)(v)",
-  "stem": "Carbon dioxide (CO₂) can be prepared and collected using a laboratory set up as shown.",
   "questionText": "Describe a chemical test to verify that CO₂ is an acidic gas.",
   "tariffModel": {
    "kind": "fixed"
@@ -7121,17 +7091,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    14
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q12-b-i",
@@ -7789,7 +7749,6 @@
   "conceptId": "2026-ol-q2-b-v",
   "section": "I",
   "questionRef": "2026 OL Q2(b)(v)",
-  "stem": "The table shows the velocity of an e-scooter at constant time intervals along a road. Time (s) 0.0 0.5 1.0 1.5 2.0 2.5 Velocity (m s⁻¹) 0.0 0.8 1.6 2.4 3.2 4.0",
   "questionText": "State two factors which determine the maximum acceleration of an e-scooter.",
   "tariffModel": {
    "kind": "fixed"
@@ -7810,17 +7769,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    3
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q3-a-i",
@@ -7829,7 +7778,6 @@
   "conceptId": "2026-ol-q3-a-i",
   "section": "I",
   "questionRef": "2026 OL Q3(a)(i)",
-  "stem": "The diagram below shows how a ray of light travels through a rectangular glass block.",
   "questionText": "What is meant by the refraction of light?",
   "tariffModel": {
    "kind": "fixed"
@@ -7844,17 +7792,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    4
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q3-a-ii",
@@ -7990,7 +7928,6 @@
   "conceptId": "2026-ol-q3-b-ii",
   "section": "I",
   "questionRef": "2026 OL Q3(b)(ii)",
-  "stem": "The diagram shows a ray of monochromatic light entering a fibre optic cable.",
   "questionText": "Name the phenomenon that allows light to travel through an optical fibre without escaping.",
   "tariffModel": {
    "kind": "fixed"
@@ -8005,17 +7942,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    4
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q3-b-iii",
@@ -8099,7 +8026,7 @@
   "conceptId": "2026-ol-q3-c-ii",
   "section": "I",
   "questionRef": "2026 OL Q3(c)(ii)",
-  "stem": "The diagram below shows two rays travelling towards a converging (convex) lens. A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens.",
+  "stem": "A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens.",
   "questionText": "Calculate the image distance, v.",
   "tariffModel": {
    "kind": "fixed"
@@ -8120,17 +8047,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    4
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q3-c-iii",
@@ -8139,7 +8056,7 @@
   "conceptId": "2026-ol-q3-c-iii",
   "section": "I",
   "questionRef": "2026 OL Q3(c)(iii)",
-  "stem": "The diagram below shows two rays travelling towards a converging (convex) lens. A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens.",
+  "stem": "A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens.",
   "questionText": "Calculate the magnification, m.",
   "tariffModel": {
    "kind": "fixed"
@@ -8160,17 +8077,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    4
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q4-a-i",
@@ -8421,7 +8328,7 @@
   "conceptId": "2026-ol-q4-b-iv",
   "section": "I",
   "questionRef": "2026 OL Q4(b)(iv)",
-  "stem": "The following table shows the data obtained in an experiment to establish the calibration curve of a thermometer. Temperature (°C) 0 20 40 60 80 100 Length (mm) 20 48 76 104 132 160 Some laboratory thermometers contain the liquid metal mercury (Hg).",
+  "stem": "Some laboratory thermometers contain the liquid metal mercury (Hg).",
   "questionText": "State two reasons why mercury is suitable for use in a thermometer.",
   "tariffModel": {
    "kind": "fixed"
@@ -8446,17 +8353,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    5
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q5-a-i",
@@ -8559,7 +8456,7 @@
   "conceptId": "2026-ol-q5-a-iv",
   "section": "I",
   "questionRef": "2026 OL Q5(a)(iv)",
-  "stem": "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode. For the remainder of each day (21 hours) the television is in standby mode. For the remainder of each day (21 hours) the television is in standby mode.",
+  "stem": "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode. For the remainder of each day (21 hours) the television is in standby mode.",
   "questionText": "Calculate the total number of kilowatt hours (kW h) consumed by the television in one day.",
   "tariffModel": {
    "kind": "fixed"
@@ -8619,7 +8516,7 @@
   "conceptId": "2026-ol-q5-b-i",
   "section": "I",
   "questionRef": "2026 OL Q5(b)(i)",
-  "stem": "The following terms are used in expressing Coulomb’s law of electrical forces:",
+  "stem": "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two",
   "questionText": "Copy and complete the following statement of Coulomb’s law in your answerbook: “The force between ………… charged particles is directly proportional to the ………… of the charges and is ………… proportional to the ………… of the ………… between the charges.”",
   "tariffModel": {
    "kind": "fixed"
@@ -8652,17 +8549,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    6
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q5-b-ii",
@@ -8671,7 +8558,7 @@
   "conceptId": "2026-ol-q5-b-ii",
   "section": "I",
   "questionRef": "2026 OL Q5(b)(ii)",
-  "stem": "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two The diagram shows the plates of a charged parallel-plate capacitor.",
+  "stem": "The diagram shows the plates of a charged parallel-plate capacitor.",
   "questionText": "Copy the diagram into your answerbook showing the electric field between the plates and its direction.",
   "tariffModel": {
    "kind": "fixed"
@@ -8707,11 +8594,11 @@
  {
   "id": "pc-2026-ol-q5-b-iii",
   "subjectId": "physics-and-chemistry",
-  "topicId": "physics-and-chemistry-6-8",
+  "topicId": "physics-and-chemistry-6-7",
   "conceptId": "2026-ol-q5-b-iii",
   "section": "I",
   "questionRef": "2026 OL Q5(b)(iii)",
-  "stem": "The following terms are used in expressing Coulomb’s law of electrical forces:",
+  "stem": "The diagram shows the plates of a charged parallel-plate capacitor.",
   "questionText": "What happens to the electric field between the plates when they are discharged?",
   "tariffModel": {
    "kind": "fixed"
@@ -8745,7 +8632,6 @@
   "conceptId": "2026-ol-q5-b-iv",
   "section": "I",
   "questionRef": "2026 OL Q5(b)(iv)",
-  "stem": "The following terms are used in expressing Coulomb’s law of electrical forces:",
   "questionText": "State three factors which affect the capacitance of a parallel-plate capacitor.",
   "tariffModel": {
    "kind": "fixed"
@@ -8772,17 +8658,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    6
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q6-a-i",
@@ -9098,7 +8974,7 @@
  {
   "id": "pc-2026-ol-q6-b-v",
   "subjectId": "physics-and-chemistry",
-  "topicId": "physics-and-chemistry-6-6",
+  "topicId": "physics-and-chemistry-6-18",
   "conceptId": "2026-ol-q6-b-v",
   "section": "I",
   "questionRef": "2026 OL Q6(b)(v)",
@@ -9184,7 +9060,6 @@
   "conceptId": "2026-ol-q6-c-ii",
   "section": "I",
   "questionRef": "2026 OL Q6(c)(ii)",
-  "stem": "Many discoveries about the nature of matter are based on the study of gases and their properties. Consider the descriptions in the table below. The kinetic theory of gases makes predictions about the particle nature of gases.",
   "questionText": "State two assumptions of the kinetic theory of gases.",
   "tariffModel": {
    "kind": "fixed"
@@ -9205,17 +9080,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    8
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q6-d-i",
@@ -9327,7 +9192,7 @@
   "conceptId": "2026-ol-q6-d-v",
   "section": "I",
   "questionRef": "2026 OL Q6(d)(v)",
-  "stem": "In 1977 the Voyager 2 space probe was launched on an initial trajectory to pass Uranus and Neptune and in 2026 continues to send back data from interstellar space. Voyager 2 is powered using the energy released during the decay of plutonium-238 which is a radioactive isotope with a half-life of 88 years.",
+  "stem": "During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.",
   "questionText": "How could a stream of alpha particles be deflected?",
   "tariffModel": {
    "kind": "fixed"
@@ -9351,7 +9216,7 @@
   "conceptId": "2026-ol-q6-d-vi",
   "section": "I",
   "questionRef": "2026 OL Q6(d)(vi)",
-  "stem": "In 1977 the Voyager 2 space probe was launched on an initial trajectory to pass Uranus and Neptune and in 2026 continues to send back data from interstellar space. Voyager 2 is powered using the energy released during the decay of plutonium-238 which is a radioactive isotope with a half-life of 88 years.",
+  "stem": "During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.",
   "questionText": "State two other types of nuclear radiation.",
   "tariffModel": {
    "kind": "fixed"
@@ -9697,7 +9562,7 @@
   "conceptId": "2026-ol-q7-l",
   "section": "II",
   "questionRef": "2026 OL Q7(l)",
-  "questionText": "Balance the following equation:",
+  "questionText": "Balance the following equation: FeCl₂ + Cl₂ → FeCl₃",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -10002,7 +9867,6 @@
   "conceptId": "2026-ol-q8-a-iii",
   "section": "II",
   "questionRef": "2026 OL Q8(a)(iii)",
-  "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. You should use the information found on pages 79, 80 and 81 of the Formulae and Tables booklet when answering this question.",
   "questionText": "What do elements in the same group have in common?",
   "tariffModel": {
    "kind": "fixed"
@@ -10017,17 +9881,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    10
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q8-a-iv",
@@ -10070,7 +9924,6 @@
   "conceptId": "2026-ol-q8-a-v",
   "section": "II",
   "questionRef": "2026 OL Q8(a)(v)",
-  "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. You should use the information found on pages 79, 80 and 81 of the Formulae and Tables booklet when answering this question.",
   "questionText": "What is meant by the first ionisation energy of an atom of an element?",
   "tariffModel": {
    "kind": "fixed"
@@ -10091,17 +9944,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    10
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q8-a-vi",
@@ -10144,7 +9987,7 @@
   "conceptId": "2026-ol-q8-b-i",
   "section": "II",
   "questionRef": "2026 OL Q8(b)(i)",
-  "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. The type of bonding in a compound is related to the electronegativity values of the elements it contains.",
+  "stem": "You should use the information found on pages 79, 80 and 81 of the Formulae and Tables booklet when answering this question. The type of bonding in a compound is related to the electronegativity values of the elements it contains.",
   "questionText": "Use electronegativity values to show that the bonding in lithium chloride (LiCl) is ionic.",
   "tariffModel": {
    "kind": "fixed"
@@ -10190,7 +10033,6 @@
   "conceptId": "2026-ol-q8-b-ii",
   "section": "II",
   "questionRef": "2026 OL Q8(b)(ii)",
-  "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. The type of bonding in a compound is related to the electronegativity values of the elements it contains.",
   "questionText": "Draw a dot and cross diagram to show the arrangement of the valence electrons in LiCl.",
   "tariffModel": {
    "kind": "fixed"
@@ -10213,17 +10055,7 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    10
-   ],
-   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2026-ol-q8-b-iii",
@@ -10232,7 +10064,7 @@
   "conceptId": "2026-ol-q8-b-iii",
   "section": "II",
   "questionRef": "2026 OL Q8(b)(iii)",
-  "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. The type of bonding in a compound is related to the electronegativity values of the elements it contains. The arrangement of ions in a crystal of lithium chloride is shown.",
+  "stem": "The arrangement of ions in a crystal of lithium chloride is shown.",
   "questionText": "What is the maximum number of chloride ions that can surround (as its nearest neighbours) a lithium ion in the crystal?",
   "tariffModel": {
    "kind": "fixed"
@@ -10400,8 +10232,8 @@
   "conceptId": "2026-ol-q9-a-iii",
   "section": "II",
   "questionRef": "2026 OL Q9(a)(iii)",
-  "stem": "A stream of hydrogen gas (H₂) passed over a heated sample of copper oxide (CuO) will cause the hydrogen gas to be oxidised.",
-  "questionText": "Steam (H₂O) reacts with magnesium (Mg) according to the following equation Identify substance X.",
+  "stem": "Steam (H₂O) reacts with magnesium (Mg) according to the following equation H₂O + Mg → MgO + X",
+  "questionText": "Identify substance X.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -11751,7 +11583,6 @@
   "conceptId": "2025-hl-q11-a-iii",
   "section": "II",
   "questionRef": "2025 HL Q11(a)(iii)",
-  "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown.",
   "questionText": "Explain why it is possible to collect ethene over water.",
   "tariffModel": {
    "kind": "fixed"
@@ -11766,17 +11597,7 @@
    }
   ],
   "year": 2025,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    13
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2025-hl-q11-a-iv",
@@ -11785,7 +11606,7 @@
   "conceptId": "2025-hl-q11-a-iv",
   "section": "II",
   "questionRef": "2025 HL Q11(a)(iv)",
-  "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown. The ethene collected is passed through a solution of acidified KMnO₄. The ethene collected is passed through a solution of acidified KMnO₄.",
+  "stem": "The ethene collected is passed through a solution of acidified KMnO₄.",
   "questionText": "State the colour change that occurs.",
   "tariffModel": {
    "kind": "fixed"
@@ -11806,17 +11627,7 @@
    }
   ],
   "year": 2025,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    13
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2025-hl-q11-a-v",
@@ -11825,7 +11636,7 @@
   "conceptId": "2025-hl-q11-a-v",
   "section": "II",
   "questionRef": "2025 HL Q11(a)(v)",
-  "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown. The ethene collected is passed through a solution of acidified KMnO₄.",
+  "stem": "The ethene collected is passed through a solution of acidified KMnO₄.",
   "questionText": "Identify the property of ethene responsible for the colour change.",
   "tariffModel": {
    "kind": "fixed"
@@ -11840,17 +11651,7 @@
    }
   ],
   "year": 2025,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    13
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2025-hl-q11-a-vi",
@@ -11859,7 +11660,6 @@
   "conceptId": "2025-hl-q11-a-vi",
   "section": "II",
   "questionRef": "2025 HL Q11(a)(vi)",
-  "stem": "Ethene is used as a starting material for a large number of industrial compounds. Ethene can be prepared in a school laboratory using the apparatus shown.",
   "questionText": "Write a balanced chemical equation for the combustion of ethene.",
   "tariffModel": {
    "kind": "fixed"
@@ -11875,17 +11675,7 @@
    }
   ],
   "year": 2025,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    13
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2025-hl-q11-b-i",
@@ -11985,7 +11775,17 @@
     "meaning": "the box after the oxidation arrow",
     "askedInThisQuestion": true
    }
-  ]
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    13
+   ],
+   "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2025-hl-q11-b-iii",
@@ -11994,7 +11794,7 @@
   "conceptId": "2025-hl-q11-b-iii",
   "section": "II",
   "questionRef": "2025 HL Q11(b)(iii)",
-  "stem": "The reaction scheme shows how ethene can be converted to ethanoic acid.",
+  "stem": "The reaction scheme shows how ethene can be converted to ethanoic acid. the structures of molecules A and B, showing all the atoms and bonds.",
   "questionText": "Clearly label the functional group in each molecule from (ii).",
   "tariffModel": {
    "kind": "fixed"
@@ -12450,8 +12250,8 @@
   "conceptId": "2025-hl-q12-c-i",
   "section": "II",
   "questionRef": "2025 HL Q12(c)(i)",
-  "stem": "PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the equation:",
-  "questionText": "PCl₃ + 3H₂O → H₃PO₃ + 3X Identify compound X?",
+  "stem": "PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the equation: PCl₃ + 3H₂O → H₃PO₃ + 3X",
+  "questionText": "Identify compound X?",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -13570,6 +13370,7 @@
   "conceptId": "2025-hl-q4-a-iv",
   "section": "I",
   "questionRef": "2025 HL Q4(a)(iv)",
+  "stem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07",
   "questionText": "Explain how your graph verifies Boyle’s law.",
   "tariffModel": {
    "kind": "fixed"
@@ -13603,7 +13404,7 @@
   "conceptId": "2025-hl-q4-a-v",
   "section": "I",
   "questionRef": "2025 HL Q4(a)(v)",
-  "stem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained.",
+  "stem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07",
   "questionText": "Use the slope of the graph to find temperature, T.",
   "tariffModel": {
    "kind": "fixed"
@@ -13771,7 +13572,6 @@
   "conceptId": "2025-hl-q5-a-i",
   "section": "I",
   "questionRef": "2025 HL Q5(a)(i)",
-  "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R.",
   "questionText": "State Ohm’s law.",
   "tariffModel": {
    "kind": "fixed"
@@ -13792,17 +13592,7 @@
    }
   ],
   "year": 2025,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    6
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2025-hl-q5-a-ii",
@@ -13961,7 +13751,7 @@
   "conceptId": "2025-hl-q5-a-v",
   "section": "I",
   "questionRef": "2025 HL Q5(a)(v)",
-  "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R.",
+  "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8",
   "questionText": "Explain how your graph verifies Ohm’s law.",
   "tariffModel": {
    "kind": "fixed"
@@ -13995,7 +13785,7 @@
   "conceptId": "2025-hl-q5-a-vi",
   "section": "I",
   "questionRef": "2025 HL Q5(a)(vi)",
-  "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R.",
+  "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8",
   "questionText": "Use your graph to find the constant current, I, flowing in each resistor.",
   "tariffModel": {
    "kind": "fixed"
@@ -14035,7 +13825,7 @@
   "conceptId": "2025-hl-q5-a-vii",
   "section": "I",
   "questionRef": "2025 HL Q5(a)(vii)",
-  "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. One of the data points is inconsistent with the other data points.",
+  "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 One of the data points is inconsistent with the other data points.",
   "questionText": "Identify the point.",
   "tariffModel": {
    "kind": "fixed"
@@ -14069,7 +13859,7 @@
   "conceptId": "2025-hl-q5-a-viii",
   "section": "I",
   "questionRef": "2025 HL Q5(a)(viii)",
-  "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. One of the data points is inconsistent with the other data points.",
+  "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 One of the data points is inconsistent with the other data points.",
   "questionText": "Suggest, with reference to Ohm's law, a reason for the inconsistency.",
   "tariffModel": {
    "kind": "fixed"
@@ -14350,7 +14140,7 @@
   "conceptId": "2025-hl-q6-a-v",
   "section": "I",
   "questionRef": "2025 HL Q6(a)(v)",
-  "stem": "Thulium–170 (Tm—170) is a radioisotope commonly used in portable X–ray equipment. It has a half-life of 128.6 days. It decays by beta emission. Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted.",
+  "stem": "Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted.",
   "questionText": "State the effect of gamma ray emission on the atomic number of Cu—62.",
   "tariffModel": {
    "kind": "fixed"
@@ -14374,7 +14164,7 @@
   "conceptId": "2025-hl-q6-a-vi",
   "section": "I",
   "questionRef": "2025 HL Q6(a)(vi)",
-  "stem": "Thulium–170 (Tm—170) is a radioisotope commonly used in portable X–ray equipment. It has a half-life of 128.6 days. It decays by beta emission. Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted.",
+  "stem": "Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted.",
   "questionText": "State one precaution medical personnel should take when using radioisotopes.",
   "tariffModel": {
    "kind": "fixed"
@@ -14432,7 +14222,6 @@
   "conceptId": "2025-hl-q6-b-ii",
   "section": "I",
   "questionRef": "2025 HL Q6(b)(ii)",
-  "stem": "The image below shows a series of different types of radiation arranged in order of increasing wavelength.",
   "questionText": "State the speed of X–rays in a vacuum.",
   "tariffModel": {
    "kind": "fixed"
@@ -14447,17 +14236,7 @@
    }
   ],
   "year": 2025,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    7
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2025-hl-q6-b-iii",
@@ -14577,7 +14356,7 @@
    "label": "OFFICIAL QUESTION PAGE",
    "title": "Official question page",
    "pages": [
-    12
+    7
    ],
    "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
    "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
@@ -14590,7 +14369,7 @@
   "conceptId": "2025-hl-q6-b-vi",
   "section": "I",
   "questionRef": "2025 HL Q6(b)(vi)",
-  "stem": "The image below shows a series of different types of radiation arranged in order of increasing wavelength. Under certain conditions photons cause electrons to be released from the surface of a metal.",
+  "stem": "Under certain conditions photons cause electrons to be released from the surface of a metal.",
   "questionText": "Identify this phenomenon.",
   "tariffModel": {
    "kind": "fixed"
@@ -14605,17 +14384,7 @@
    }
   ],
   "year": 2025,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    7
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2025-hl-q6-b-vii",
@@ -14624,7 +14393,6 @@
   "conceptId": "2025-hl-q6-b-vii",
   "section": "I",
   "questionRef": "2025 HL Q6(b)(vii)",
-  "stem": "The image below shows a series of different types of radiation arranged in order of increasing wavelength.",
   "questionText": "Calculate the frequency of a UV photon with a wavelength of 2.54 × 10⁻⁹ m.",
   "tariffModel": {
    "kind": "fixed"
@@ -14648,17 +14416,7 @@
   ],
   "year": 2025,
   "level": "higher",
-  "figureKey": "physics-and-chemistry-2025-hl-q6-b-vii-scheme",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    7
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "figureKey": "physics-and-chemistry-2025-hl-q6-b-vii-scheme"
  },
  {
   "id": "pc-2025-hl-q6-b-viii",
@@ -14667,7 +14425,7 @@
   "conceptId": "2025-hl-q6-b-viii",
   "section": "I",
   "questionRef": "2025 HL Q6(b)(viii)",
-  "stem": "The image below shows a series of different types of radiation arranged in order of increasing wavelength.",
+  "stem": "a UV photon with a wavelength of 2.54 × 10⁻⁹ m.",
   "questionText": "Calculate the energy of the UV photon in (vii).",
   "tariffModel": {
    "kind": "fixed"
@@ -14688,17 +14446,7 @@
    }
   ],
   "year": 2025,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    7
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2025-hl-q6-c-i",
@@ -14707,7 +14455,6 @@
   "conceptId": "2025-hl-q6-c-i",
   "section": "I",
   "questionRef": "2025 HL Q6(c)(i)",
-  "stem": "The diagram shows a coil A, at rest and attached to a galvanometer. Coil B attached to a d.c. supply, moves towards A. The galvanometer deflects.",
   "questionText": "What is meant by electromagnetic induction?",
   "tariffModel": {
    "kind": "fixed"
@@ -14728,17 +14475,7 @@
    }
   ],
   "year": 2025,
-  "level": "higher",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    8
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "higher"
  },
  {
   "id": "pc-2025-hl-q6-c-ii",
@@ -14906,7 +14643,7 @@
   "conceptId": "2025-hl-q6-c-vi",
   "section": "I",
   "questionRef": "2025 HL Q6(c)(vi)",
-  "stem": "The diagram shows a coil A, at rest and attached to a galvanometer. Coil B attached to a d.c. supply, moves towards A. The galvanometer deflects. The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown.",
+  "stem": "The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown.",
   "questionText": "Which letter shows the direction of the current?",
   "tariffModel": {
    "kind": "fixed"
@@ -14940,7 +14677,7 @@
   "conceptId": "2025-hl-q6-c-vii",
   "section": "I",
   "questionRef": "2025 HL Q6(c)(vii)",
-  "stem": "The diagram shows a coil A, at rest and attached to a galvanometer. Coil B attached to a d.c. supply, moves towards A. The galvanometer deflects. The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown.",
+  "stem": "The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown.",
   "questionText": "Which letter shows the direction of the magnetic field?",
   "tariffModel": {
    "kind": "fixed"
@@ -16468,8 +16205,8 @@
   "conceptId": "2025-hl-q9-c-iv",
   "section": "II",
   "questionRef": "2025 HL Q9(c)(iv)",
-  "stem": "The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the following balanced equation:",
-  "questionText": "MHCO₃ + HCl → MCl + H₂O + CO₂ Identify the element M.",
+  "stem": "The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the following balanced equation: MHCO₃ + HCl → MCl + H₂O + CO₂",
+  "questionText": "Identify the element M.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -16821,17 +16558,7 @@
   ],
   "year": 2025,
   "level": "ordinary",
-  "figureKey": "physics-and-chemistry-2025-ol-q1-l-scheme",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    2
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "figureKey": "physics-and-chemistry-2025-ol-q1-l-scheme"
  },
  {
   "id": "pc-2025-ol-q1-m",
@@ -17208,7 +16935,7 @@
   "conceptId": "2025-ol-q10-b-iv",
   "section": "II",
   "questionRef": "2025 OL Q10(b)(iv)",
-  "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A burette was prepared and filled with a solution of hydrochloric acid (HCl).",
+  "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A burette was prepared and filled with a solution of hydrochloric acid (HCl). A white tile was placed under B and a few drops of another solution Z added.",
   "questionText": "What type of solution is Z?",
   "tariffModel": {
    "kind": "fixed"
@@ -17223,7 +16950,17 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary"
+  "level": "ordinary",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    12
+   ],
+   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2025-ol-q10-b-v",
@@ -17232,7 +16969,7 @@
   "conceptId": "2025-ol-q10-b-v",
   "section": "II",
   "questionRef": "2025 OL Q10(b)(v)",
-  "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A burette was prepared and filled with a solution of hydrochloric acid (HCl).",
+  "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A burette was prepared and filled with a solution of hydrochloric acid (HCl). A white tile was placed under B and a few drops of another solution Z added.",
   "questionText": "State the purpose of Z.",
   "tariffModel": {
    "kind": "fixed"
@@ -17247,7 +16984,17 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary"
+  "level": "ordinary",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    12
+   ],
+   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2025-ol-q10-c-i",
@@ -17324,7 +17071,7 @@
   "conceptId": "2025-ol-q10-c-iii",
   "section": "II",
   "questionRef": "2025 OL Q10(c)(iii)",
-  "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³ The volume of 0.18 M hydrochloric acid used in Titration 2 neutralised 25 cm³ of the potassium hydroxide solution. The volume of 0.18 M hydrochloric acid used in Titration 2 neutralised 25 cm³ of the potassium hydroxide solution.",
+  "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³ The volume of 0.18 M hydrochloric acid used in Titration 2 neutralised 25 cm³ of the potassium hydroxide solution.",
   "questionText": "Calculate the concentration of the potassium hydroxide solution.",
   "tariffModel": {
    "kind": "fixed"
@@ -17371,7 +17118,7 @@
   "conceptId": "2025-ol-q10-c-iv",
   "section": "II",
   "questionRef": "2025 OL Q10(c)(iv)",
-  "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³",
+  "stem": "The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O",
   "questionText": "Name a technique that can be used to separate the salt, KCl, from the water.",
   "tariffModel": {
    "kind": "fixed"
@@ -17751,7 +17498,6 @@
   "conceptId": "2025-ol-q12-a-ii",
   "section": "II",
   "questionRef": "2025 OL Q12(a)(ii)",
-  "stem": "The diagram below shows a set up for the preparation and collection of oxygen (O₂) gas by the decomposition of liquid A in the presence of a solid catalyst B.",
   "questionText": "Explain the role of a catalyst in a chemical reaction.",
   "tariffModel": {
    "kind": "fixed"
@@ -17766,17 +17512,7 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    14
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2025-ol-q12-a-iii",
@@ -17785,7 +17521,6 @@
   "conceptId": "2025-ol-q12-a-iii",
   "section": "II",
   "questionRef": "2025 OL Q12(a)(iii)",
-  "stem": "The diagram below shows a set up for the preparation and collection of oxygen (O₂) gas by the decomposition of liquid A in the presence of a solid catalyst B.",
   "questionText": "Describe a test to verify that the gas collected is oxygen.",
   "tariffModel": {
    "kind": "fixed"
@@ -17812,17 +17547,7 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    14
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2025-ol-q12-a-iv",
@@ -17831,7 +17556,6 @@
   "conceptId": "2025-ol-q12-a-iv",
   "section": "II",
   "questionRef": "2025 OL Q12(a)(iv)",
-  "stem": "The diagram below shows a set up for the preparation and collection of oxygen (O₂) gas by the decomposition of liquid A in the presence of a solid catalyst B.",
   "questionText": "State one use for oxygen gas.",
   "tariffModel": {
    "kind": "fixed"
@@ -17846,17 +17570,7 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    14
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2025-ol-q12-b-i",
@@ -18219,7 +17933,6 @@
   "conceptId": "2025-ol-q2-a-iv",
   "section": "I",
   "questionRef": "2025 OL Q2(a)(iv)",
-  "stem": "Define Kinetic energy (K.E.) can be calculated using the equation below: K.E.",
   "questionText": "Identify two factors (variables) which change the kinetic energy of a moving object.",
   "tariffModel": {
    "kind": "fixed"
@@ -18242,16 +17955,8 @@
   ],
   "year": 2025,
   "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    3
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "questionFigureKey": "physics-and-chemistry-2025-ol-q2-a-iv-paper",
+  "questionFigureIncludesPrompt": false
  },
  {
   "id": "pc-2025-ol-q2-b-i",
@@ -18260,7 +17965,7 @@
   "conceptId": "2025-ol-q2-b-i",
   "section": "I",
   "questionRef": "2025 OL Q2(b)(i)",
-  "stem": "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+  "stem": "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
   "questionText": "Calculate the average acceleration of the athlete.",
   "tariffModel": {
    "kind": "fixed"
@@ -18281,17 +17986,7 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    3
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2025-ol-q2-b-ii",
@@ -18300,7 +17995,7 @@
   "conceptId": "2025-ol-q2-b-ii",
   "section": "I",
   "questionRef": "2025 OL Q2(b)(ii)",
-  "stem": "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+  "stem": "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
   "questionText": "Calculate the force produced by the athlete during the acceleration.",
   "tariffModel": {
    "kind": "fixed"
@@ -18321,17 +18016,7 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    3
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2025-ol-q2-b-iii",
@@ -18340,7 +18025,7 @@
   "conceptId": "2025-ol-q2-b-iii",
   "section": "I",
   "questionRef": "2025 OL Q2(b)(iii)",
-  "stem": "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+  "stem": "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
   "questionText": "Calculate the change in kinetic energy of the athlete during the acceleration.",
   "tariffModel": {
    "kind": "fixed"
@@ -18361,17 +18046,7 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    3
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2025-ol-q2-c-i",
@@ -18458,7 +18133,7 @@
   "conceptId": "2025-ol-q3-a-i",
   "section": "I",
   "questionRef": "2025 OL Q3(a)(i)",
-  "stem": "The diagram shows an incident ray of light striking a plane mirror.",
+  "stem": "plane mirror.",
   "questionText": "What is meant by the underlined term?",
   "tariffModel": {
    "kind": "fixed"
@@ -18492,7 +18167,6 @@
   "conceptId": "2025-ol-q3-a-ii",
   "section": "I",
   "questionRef": "2025 OL Q3(a)(ii)",
-  "stem": "The diagram shows an incident ray of light striking a plane mirror.",
   "questionText": "State the laws of reflection of light.",
   "tariffModel": {
    "kind": "fixed"
@@ -18513,17 +18187,7 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    4
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2025-ol-q3-a-iii",
@@ -19123,7 +18787,7 @@
   "conceptId": "2025-ol-q5-a-iv",
   "section": "I",
   "questionRef": "2025 OL Q5(a)(iv)",
-  "stem": "The image shows a pair of point charges.",
+  "stem": "The image shows a pair of point charges. The force between the two‐point charges is 0.40 N.",
   "questionText": "What will happen to the size of the force if the distance between the charges is doubled?",
   "tariffModel": {
    "kind": "fixed"
@@ -19147,7 +18811,7 @@
   "conceptId": "2025-ol-q5-b-i",
   "section": "I",
   "questionRef": "2025 OL Q5(b)(i)",
-  "stem": "The following terms are used in stating Ohm's law:",
+  "stem": "The following terms are used in stating Ohm's law: potential difference (voltage) constant conductor current",
   "questionText": "Copy and complete the following statement of Ohm's law in your answerbook: \"The............ in a............. is directly proportional to the............. between its ends at a............. temperature.\"",
   "tariffModel": {
    "kind": "fixed"
@@ -19267,7 +18931,6 @@
   "conceptId": "2025-ol-q5-b-iv",
   "section": "I",
   "questionRef": "2025 OL Q5(b)(iv)",
-  "stem": "The following terms are used in stating Ohm's law:",
   "questionText": "State the SI unit of electrical current.",
   "tariffModel": {
    "kind": "fixed"
@@ -19301,7 +18964,7 @@
   "conceptId": "2025-ol-q5-b-v",
   "section": "I",
   "questionRef": "2025 OL Q5(b)(v)",
-  "stem": "The following terms are used in stating Ohm's law: potential difference constant conductor current The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply.",
+  "stem": "The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply.",
   "questionText": "Calculate the combined resistance of the two resistors.",
   "tariffModel": {
    "kind": "fixed"
@@ -19524,7 +19187,7 @@
   "conceptId": "2025-ol-q6-a-v",
   "section": "I",
   "questionRef": "2025 OL Q6(a)(v)",
-  "stem": "After the cans collide they continue to move in the same direction.",
+  "stem": "Paint can A of mass 9.0 kg slides towards paint can B of mass 6.0 kg. Both cans are moving in the same direction along a smooth floor. A has an initial velocity of 0.55 m s⁻¹ and B has an initial velocity of 0.35 m s⁻¹. The velocity of A after the collision is 0.45 m s⁻¹. After the cans collide they continue to move in the same direction.",
   "questionText": "Calculate the momentum of can A after the collision.",
   "tariffModel": {
    "kind": "fixed"
@@ -19677,7 +19340,7 @@
   "conceptId": "2025-ol-q6-b-iii",
   "section": "I",
   "questionRef": "2025 OL Q6(b)(iii)",
-  "stem": "An air fryer uses the heating effect of an electric current to prepare a range of foods.",
+  "stem": "An air fryer uses the heating effect of an electric current to prepare a range of foods. The table below indicates the electrical energy converted over a six‐minute period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 900",
   "questionText": "How many joules of electrical energy are converted during each minute?",
   "tariffModel": {
    "kind": "fixed"
@@ -19711,7 +19374,7 @@
   "conceptId": "2025-ol-q6-b-iv",
   "section": "I",
   "questionRef": "2025 OL Q6(b)(iv)",
-  "stem": "An air fryer uses the heating effect of an electric current to prepare a range of foods.",
+  "stem": "An air fryer uses the heating effect of an electric current to prepare a range of foods. The table below indicates the electrical energy converted over a six‐minute period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 900",
   "questionText": "Calculate the power rating (wattage) of this air fryer.",
   "tariffModel": {
    "kind": "fixed"
@@ -19988,6 +19651,7 @@
   "conceptId": "2025-ol-q6-d-iii",
   "section": "I",
   "questionRef": "2025 OL Q6(d)(iii)",
+  "stem": "The image shows the path of positively charged alpha‐particles, emitted by a radioactive substance, as they pass through a pair of oppositely charged plates.",
   "questionText": "Suggest a suitable chemical element which could be used for the housing of the radioactive substance.",
   "tariffModel": {
    "kind": "fixed"
@@ -21082,8 +20746,8 @@
   "conceptId": "2025-ol-q9-b-ii",
   "section": "II",
   "questionRef": "2025 OL Q9(b)(ii)",
-  "stem": "Both oxidation and reduction occur during the process of the electrolysis of acidified water. The image on the right shows an apparatus that can be used to carry out electrolysis of acidified water using inert electrodes.",
-  "questionText": "Suggest a suitable material for use as the inert ‐ + electrodes.",
+  "stem": "Both oxidation and reduction occur during the process of the electrolysis of acidified water.",
+  "questionText": "Suggest a suitable material for use as the inert electrodes.",
   "tariffModel": {
    "kind": "fixed"
   },
@@ -21106,17 +20770,7 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    11
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2025-ol-q9-b-iii",
@@ -21189,7 +20843,7 @@
   "conceptId": "2025-ol-q9-b-v",
   "section": "II",
   "questionRef": "2025 OL Q9(b)(v)",
-  "stem": "Both oxidation and reduction occur during the process of the electrolysis of acidified water.",
+  "stem": "Both oxidation and reduction occur during the process of the electrolysis of acidified water. The image on the right shows an apparatus that can be used to carry out electrolysis of acidified water using inert electrodes.",
   "questionText": "Describe a test to identify gas A.",
   "tariffModel": {
    "kind": "fixed"

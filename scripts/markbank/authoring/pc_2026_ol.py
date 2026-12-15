@@ -116,3 +116,84 @@ LEDGER = {
 # Q5(b)(i): the scheme fills Coulomb's law into its reprint, the five filled words priced [7+2+2+2+2]
 # (the reader read "(b)" as a sub-letter until 8 Dec; settled by the coordinator after the helper's report).
 LEDGER['Q5(b)(i)'] = {'rows': [('rpwords', [(1, 4), (1, 12), (2, 4), (2, 8), (2, 11)], 5, [7, 2, 2, 2, 2])]}
+
+# Source-reviewed live context repairs, 15 December 2026. Every text fragment
+# is lifted from the original paper; IDs, published rows and marks are unchanged.
+LEDGER.setdefault('Q10(a)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-2'})
+LEDGER.setdefault('Q12(a)(iv)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
+LEDGER.setdefault('Q12(a)(v)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-2'})
+LEDGER.setdefault('Q2(b)(v)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-0-2'})
+LEDGER.setdefault('Q3(a)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-5-2'})
+LEDGER.setdefault('Q3(b)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-5-3'})
+LEDGER.setdefault('Q3(c)(ii)', {}).update({'stem': ['A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of '
+          'the lens.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-5-4'})
+LEDGER.setdefault('Q3(c)(iii)', {}).update({'rows': [['pt', 1, 6], ['pt', 2, 3]],
+ 'stem': ['A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of '
+          'the lens.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-5-4'})
+LEDGER.setdefault('Q4(b)(iv)', {}).update({'rows': [['any', [0, 1], 2, [1, 1]]],
+ 'stem': ['Some laboratory thermometers contain the liquid metal mercury (Hg).'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-1-2'})
+LEDGER.setdefault('Q5(a)(iv)', {}).update({'rows': [['pt', 0, 4], ['pt', 1, 2]],
+ 'stem': ['A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in '
+          'standby mode.',
+          'For the remainder of each day (21 hours) the television is in standby mode.'],
+ 'picture': False})
+LEDGER.setdefault('Q5(b)(i)', {}).update({'rows': [['rpwords', [[1, 4], [1, 12], [2, 4], [2, 8], [2, 11]], 5, [7, 2, 2, 2, 2]]],
+ 'stem': ['The following terms are used in expressing Coulomb’s law of electrical forces: distance '
+          'inversely product square two'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-6-8',
+ 'keepStem': True})
+LEDGER.setdefault('Q5(b)(ii)', {}).update({'stem': ['The diagram shows the plates of a charged parallel-plate capacitor.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-7'})
+LEDGER.setdefault('Q5(b)(iii)', {}).update({'stem': ['The diagram shows the plates of a charged parallel-plate capacitor.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-7'})
+LEDGER.setdefault('Q5(b)(iv)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-6-7'})
+LEDGER.setdefault('Q6(b)(v)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-6-18'})
+LEDGER.setdefault('Q6(c)(ii)', {}).update({'rows': [['pt', 0, 2], ['pt', 1, 2]],
+ 'stem': [],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-1-3'})
+LEDGER.setdefault('Q6(d)(v)', {}).update({'stem': ['During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-7-6'})
+LEDGER.setdefault('Q6(d)(vi)', {}).update({'stem': ['During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-7-6'})
+LEDGER.setdefault('Q7(l)', {}).update({'rows': [['rp', 1, 6, {'note': 'The scheme prices this equation "[4+2]".'}]],
+ 'picture': False,
+ 'question': 'Balance the following equation: FeCl₂ + Cl₂ → FeCl₃',
+ 'topic': 'physics-and-chemistry-8-5'})
+LEDGER.setdefault('Q8(a)(iii)', {}).update({'rows': [['pt', 0, 2]], 'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-0'})
+LEDGER.setdefault('Q8(a)(v)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-0'})
+LEDGER.setdefault('Q8(b)(i)', {}).update({'stem': ['You should use the information found on pages 79, 80 and 81 of the Formulae and Tables '
+          'booklet when answering this question.',
+          'The type of bonding in a compound is related to the electronegativity values of the '
+          'elements it contains.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-0'})
+LEDGER.setdefault('Q8(b)(ii)', {}).update({'rows': [['crit', 0, 4, {'note': 'The scheme prices this line "[2+2]".'}],
+          ['crit', 1, 4, {'note': 'The scheme prices this line "[2+2]".'}]],
+ 'stem': [],
+ 'picture': False})
+LEDGER.setdefault('Q8(b)(iii)', {}).update({'rows': [['pt', 1, 6]],
+ 'stem': ['The arrangement of ions in a crystal of lithium chloride is shown.'],
+ 'picture': True})
+LEDGER.setdefault('Q9(a)(iii)', {}).update({'rows': [['pt',
+           0,
+           9,
+           {'note': 'The scheme prices (i) to (iv) with one cell, "[9+9+9+3+3]", printed after '
+                    '(iv).'}]],
+ 'stem': ['Steam (H₂O) reacts with magnesium (Mg) according to the following equation H₂O + Mg → '
+          'MgO + X'],
+ 'question': 'Identify substance X.',
+ 'topic': 'physics-and-chemistry-8-3',
+ 'glue': False,
+ 'keepStem': True})

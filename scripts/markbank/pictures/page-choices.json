@@ -2010,138 +2010,31 @@
     ],
     "why": "A drawing set beside the parts: the rules' cut held another part's line (pictures/verify.py \"neighbour\"); the cut is the lead-in, the drawing and this part only, read off the paper."
   },
-  "pc-2025-ol-q12-a-ii": {
-    "regions": [
-      [
-        14,
-        0.1344,
-        0.0998,
-        0.8988,
-        0.304
-      ],
-      [
-        14,
-        0.1344,
-        0.3266,
-        0.8602,
-        0.3456
-      ]
-    ],
-    "why": "A drawing set beside the parts: the rules' cut held another part's line (pictures/verify.py \"neighbour\"); the cut is the lead-in, the drawing and this part only, read off the paper."
-  },
-  "pc-2025-ol-q12-a-iii": {
-    "regions": [
-      [
-        14,
-        0.1344,
-        0.0998,
-        0.8988,
-        0.304
-      ],
-      [
-        14,
-        0.1344,
-        0.3515,
-        0.8602,
-        0.3705
-      ]
-    ],
-    "why": "A drawing set beside the parts: the rules' cut held another part's line (pictures/verify.py \"neighbour\"); the cut is the lead-in, the drawing and this part only, read off the paper."
-  },
-  "pc-2025-ol-q12-a-iv": {
-    "regions": [
-      [
-        14,
-        0.1344,
-        0.0998,
-        0.8988,
-        0.304
-      ],
-      [
-        14,
-        0.1344,
-        0.3765,
-        0.8602,
-        0.3955
-      ]
-    ],
-    "why": "A drawing set beside the parts: the rules' cut held another part's line (pictures/verify.py \"neighbour\"); the cut is the lead-in, the drawing and this part only, read off the paper."
-  },
   "pc-2026-hl-q11-c-ii": {
     "regions": [
       [
         13,
-        0.0874,
-        0.2815,
+        0.1394,
+        0.28,
         0.5796,
-        0.3207
+        0.3361
       ],
       [
         13,
-        0.1344,
-        0.3658,
-        0.5796,
-        0.4014
-      ]
-    ],
-    "why": "The apparatus is drawn beside the parts (part (i) shows it as its own figure); this part does not ask about it, so the cut is the lead-in and this part's own lines, left of the drawing."
-  },
-  "pc-2026-hl-q11-c-iii": {
-    "regions": [
-      [
-        13,
-        0.0874,
-        0.2815,
-        0.5796,
-        0.3207
+        0.5947,
+        0.2838,
+        0.9123,
+        0.4314
       ],
       [
         13,
-        0.1344,
-        0.4074,
-        0.5796,
-        0.4418
+        0.1394,
+        0.364,
+        0.5561,
+        0.4026
       ]
     ],
-    "why": "The apparatus is drawn beside the parts (part (i) shows it as its own figure); this part does not ask about it, so the cut is the lead-in and this part's own lines, left of the drawing."
-  },
-  "pc-2026-hl-q11-c-iv": {
-    "regions": [
-      [
-        13,
-        0.0874,
-        0.2815,
-        0.5796,
-        0.3207
-      ],
-      [
-        13,
-        0.1344,
-        0.4489,
-        0.8602,
-        0.4846
-      ]
-    ],
-    "why": "The apparatus is drawn beside the parts (part (i) shows it as its own figure); this part does not ask about it, so the cut is the lead-in and this part's own lines, left of the drawing."
-  },
-  "pc-2026-hl-q11-c-v": {
-    "regions": [
-      [
-        13,
-        0.0874,
-        0.2815,
-        0.5796,
-        0.3207
-      ],
-      [
-        13,
-        0.1344,
-        0.4905,
-        0.8602,
-        0.5285
-      ]
-    ],
-    "why": "The apparatus is drawn beside the parts (part (i) shows it as its own figure); this part does not ask about it, so the cut is the lead-in and this part's own lines, left of the drawing."
+    "why": "Restore all three lines of own ethyne-preparation lead-in, full water/Y preparation apparatus and own reaction ask; exclude separately priced tests/definitions."
   },
   "irish-2012-fl-w-4a": {
     "regions": [
@@ -14880,5 +14773,1461 @@
       ]
     ],
     "why": "Only the hydrogen-peroxide context and this roman; the apparatus is not needed for this ask. Omit the other romans and the general instruction line."
+  },
+  "pc-2025-hl-q5-a-iv": {
+    "regions": [
+      [
+        6,
+        0.1344,
+        0.0641,
+        0.9072,
+        0.3029
+      ],
+      [
+        6,
+        0.1378,
+        0.4157,
+        0.882,
+        0.5154
+      ],
+      [
+        6,
+        0.1361,
+        0.527,
+        0.5578,
+        0.5499
+      ]
+    ],
+    "why": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+  },
+  "pc-2025-hl-q5-a-v": {
+    "regions": [
+      [
+        6,
+        0.1344,
+        0.0641,
+        0.9072,
+        0.3029
+      ],
+      [
+        6,
+        0.1378,
+        0.4157,
+        0.882,
+        0.5154
+      ],
+      [
+        6,
+        0.1361,
+        0.5511,
+        0.5578,
+        0.5748
+      ]
+    ],
+    "why": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+  },
+  "pc-2025-hl-q5-a-vi": {
+    "regions": [
+      [
+        6,
+        0.1344,
+        0.0641,
+        0.9072,
+        0.3029
+      ],
+      [
+        6,
+        0.1378,
+        0.4157,
+        0.882,
+        0.5154
+      ],
+      [
+        6,
+        0.1361,
+        0.5748,
+        0.7829,
+        0.5998
+      ]
+    ],
+    "why": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+  },
+  "pc-2025-hl-q5-a-vii": {
+    "regions": [
+      [
+        6,
+        0.1344,
+        0.0641,
+        0.9072,
+        0.3029
+      ],
+      [
+        6,
+        0.1378,
+        0.4157,
+        0.882,
+        0.5154
+      ],
+      [
+        6,
+        0.1378,
+        0.6078,
+        0.6855,
+        0.6306
+      ],
+      [
+        6,
+        0.1361,
+        0.6318,
+        0.3545,
+        0.6556
+      ]
+    ],
+    "why": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+  },
+  "pc-2025-hl-q5-a-viii": {
+    "regions": [
+      [
+        6,
+        0.1344,
+        0.0641,
+        0.9072,
+        0.3029
+      ],
+      [
+        6,
+        0.1378,
+        0.4157,
+        0.882,
+        0.5154
+      ],
+      [
+        6,
+        0.1378,
+        0.6078,
+        0.6855,
+        0.6306
+      ],
+      [
+        6,
+        0.1361,
+        0.6568,
+        0.7728,
+        0.6805
+      ]
+    ],
+    "why": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+  },
+  "pc-2026-hl-q9-b": {
+    "regions": [
+      [
+        11,
+        0.0907,
+        0.0662,
+        0.7157,
+        0.158
+      ],
+      [
+        11,
+        0.1344,
+        0.31,
+        0.6468,
+        0.3501
+      ],
+      [
+        11,
+        0.3814,
+        0.3507,
+        0.6183,
+        0.4504
+      ],
+      [
+        11,
+        0.1361,
+        0.4596,
+        0.8064,
+        0.5487
+      ]
+    ],
+    "why": "Keep the complete acid/base context, all indicator data and this jointly priced indicator question; omit spray bottle, previous dilution tasks and section total."
+  },
+  "pc-2026-hl-q9-c-i": {
+    "regions": [
+      [
+        11,
+        0.0907,
+        0.0662,
+        0.7157,
+        0.158
+      ],
+      [
+        11,
+        0.1344,
+        0.5641,
+        0.9106,
+        0.7295
+      ],
+      [
+        11,
+        0.1361,
+        0.7328,
+        0.877,
+        0.7553
+      ]
+    ],
+    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+  },
+  "pc-2026-hl-q9-c-ii": {
+    "regions": [
+      [
+        11,
+        0.0907,
+        0.0662,
+        0.7157,
+        0.158
+      ],
+      [
+        11,
+        0.1344,
+        0.5641,
+        0.9106,
+        0.7295
+      ],
+      [
+        11,
+        0.1361,
+        0.7574,
+        0.7023,
+        0.7803
+      ]
+    ],
+    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+  },
+  "pc-2026-hl-q9-c-iii": {
+    "regions": [
+      [
+        11,
+        0.0907,
+        0.0662,
+        0.7157,
+        0.158
+      ],
+      [
+        11,
+        0.1344,
+        0.5641,
+        0.9106,
+        0.7295
+      ],
+      [
+        11,
+        0.1361,
+        0.7815,
+        0.8484,
+        0.8052
+      ]
+    ],
+    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+  },
+  "pc-2026-hl-q9-c-iv": {
+    "regions": [
+      [
+        11,
+        0.0907,
+        0.0662,
+        0.7157,
+        0.158
+      ],
+      [
+        11,
+        0.1344,
+        0.5641,
+        0.9106,
+        0.7295
+      ],
+      [
+        11,
+        0.1361,
+        0.8064,
+        0.8484,
+        0.8302
+      ]
+    ],
+    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+  },
+  "pc-2026-hl-q9-c-v": {
+    "regions": [
+      [
+        11,
+        0.0907,
+        0.0662,
+        0.7157,
+        0.158
+      ],
+      [
+        11,
+        0.1848,
+        0.1663,
+        0.6855,
+        0.2078,
+        [
+          [
+            0.1848,
+            0.1663,
+            0.3041,
+            0.1865
+          ]
+        ]
+      ],
+      [
+        11,
+        0.1344,
+        0.5641,
+        0.9106,
+        0.7295
+      ],
+      [
+        11,
+        0.1361,
+        0.8311,
+        0.8619,
+        0.8551
+      ]
+    ],
+    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+  },
+  "pc-2026-hl-q11-d-iv": {
+    "regions": [
+      [
+        13,
+        0.7342,
+        0.0701,
+        0.9089,
+        0.1508
+      ],
+      [
+        13,
+        0.1361,
+        0.7245,
+        0.8635,
+        0.7482
+      ],
+      [
+        13,
+        0.1361,
+        0.7494,
+        0.4822,
+        0.772
+      ]
+    ],
+    "why": "Keep the full A–D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
+  },
+  "pc-2026-hl-q11-d-v": {
+    "regions": [
+      [
+        13,
+        0.7342,
+        0.0701,
+        0.9089,
+        0.1508
+      ],
+      [
+        13,
+        0.1361,
+        0.7245,
+        0.8635,
+        0.7482
+      ],
+      [
+        13,
+        0.1361,
+        0.774,
+        0.7308,
+        0.7981
+      ]
+    ],
+    "why": "Keep the full A–D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
+  },
+  "pc-2025-hl-q1-e": {
+    "regions": [
+      [
+        2,
+        0.1394,
+        0.2993,
+        0.5628,
+        0.3729
+      ],
+      [
+        2,
+        0.588,
+        0.2993,
+        0.9022,
+        0.3979
+      ]
+    ],
+    "why": "Own complete optician prompt and entire test-card/mirror drawing including both75cm/280cm labels; no exam instructions or next reflection ask."
+  },
+  "pc-2025-hl-q3-b-i": {
+    "regions": [
+      [
+        4,
+        0.1394,
+        0.2482,
+        0.8719,
+        0.6425
+      ]
+    ],
+    "why": "Restore full reciprocal-distance graph and axes, own experiment context/ask and published work-on-answerbook note; stop before separately priced magnification ask."
+  },
+  "pc-2025-hl-q4-a-v": {
+    "regions": [
+      [
+        5,
+        0.1394,
+        0.1158,
+        0.8131,
+        0.1544
+      ],
+      [
+        5,
+        0.2335,
+        0.1621,
+        0.7661,
+        0.2355
+      ],
+      [
+        5,
+        0.1394,
+        0.3046,
+        0.6149,
+        0.3254
+      ]
+    ],
+    "why": "Complete0.15mol experiment context and both V/P table rows, then own temperature-from-slope question; omit prior asks and whole-section42marks."
+  },
+  "pc-2025-hl-q10-b-iv": {
+    "regions": [
+      [
+        12,
+        0.0358,
+        0.2064,
+        0.9212,
+        0.4656
+      ],
+      [
+        12,
+        0.0358,
+        0.5793,
+        0.9212,
+        0.6039,
+        [
+          [
+            0.8689,
+            0.5807,
+            0.9082,
+            0.5997
+          ]
+        ]
+      ]
+    ],
+    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+  },
+  "pc-2025-ol-q3-a-iii": {
+    "regions": [
+      [
+        4,
+        0.0407,
+        0.0662,
+        0.9235,
+        0.1084
+      ],
+      [
+        4,
+        0.0407,
+        0.1571,
+        0.5924,
+        0.234
+      ],
+      [
+        4,
+        0.5957,
+        0.1182,
+        0.9145,
+        0.231,
+        [
+          [
+            0.8689,
+            0.211,
+            0.9083,
+            0.23
+          ]
+        ]
+      ]
+    ],
+    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+  },
+  "pc-2025-ol-q3-c-ii": {
+    "regions": [
+      [
+        4,
+        0.0407,
+        0.4754,
+        0.9235,
+        0.652
+      ],
+      [
+        4,
+        0.0407,
+        0.704,
+        0.9235,
+        0.7458,
+        [
+          [
+            0.8688,
+            0.7229,
+            0.9082,
+            0.7419
+          ]
+        ]
+      ]
+    ],
+    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+  },
+  "pc-2025-ol-q4-b-iii": {
+    "regions": [
+      [
+        5,
+        0.0358,
+        0.2236,
+        0.9212,
+        0.3495
+      ],
+      [
+        5,
+        0.0358,
+        0.4201,
+        0.9212,
+        0.462,
+        [
+          [
+            0.8689,
+            0.4389,
+            0.9083,
+            0.4579
+          ]
+        ]
+      ]
+    ],
+    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+  },
+  "pc-2025-ol-q9-b-iv": {
+    "regions": [
+      [
+        11,
+        0.0358,
+        0.2378,
+        0.5952,
+        0.2818
+      ],
+      [
+        11,
+        0.5986,
+        0.2447,
+        0.9145,
+        0.5255,
+        [
+          [
+            0.8689,
+            0.5053,
+            0.9083,
+            0.5243
+          ]
+        ]
+      ],
+      [
+        11,
+        0.0358,
+        0.3034,
+        0.5952,
+        0.3655
+      ],
+      [
+        11,
+        0.0358,
+        0.4302,
+        0.5952,
+        0.4564
+      ]
+    ],
+    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+  },
+  "pc-2025-ol-q9-b-v": {
+    "regions": [
+      [
+        11,
+        0.0358,
+        0.2378,
+        0.5952,
+        0.2818
+      ],
+      [
+        11,
+        0.5986,
+        0.2447,
+        0.9145,
+        0.5255,
+        [
+          [
+            0.8689,
+            0.5053,
+            0.9083,
+            0.5243
+          ]
+        ]
+      ],
+      [
+        11,
+        0.0358,
+        0.4546,
+        0.5952,
+        0.5285
+      ]
+    ],
+    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+  },
+  "pc-2026-hl-q3-b-iv": {
+    "regions": [
+      [
+        4,
+        0.0358,
+        0.1321,
+        0.9212,
+        0.2473
+      ],
+      [
+        4,
+        0.0358,
+        0.3311,
+        0.9212,
+        0.3557,
+        [
+          [
+            0.8688,
+            0.3325,
+            0.9082,
+            0.3515
+          ]
+        ]
+      ]
+    ],
+    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+  },
+  "pc-2026-hl-q3-c-iv": {
+    "regions": [
+      [
+        4,
+        0.0358,
+        0.3697,
+        0.9212,
+        0.6903
+      ],
+      [
+        4,
+        0.0358,
+        0.7794,
+        0.9212,
+        0.8219,
+        [
+          [
+            0.8687,
+            0.7984,
+            0.9081,
+            0.8174
+          ]
+        ]
+      ]
+    ],
+    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+  },
+  "pc-2026-hl-q4-c": {
+    "regions": [
+      [
+        5,
+        0.0359,
+        0.5344,
+        0.9212,
+        0.8438,
+        [
+          [
+            0.8689,
+            0.8209,
+            0.9083,
+            0.8399
+          ]
+        ]
+      ]
+    ],
+    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+  },
+  "pc-2026-hl-q5-b-v": {
+    "regions": [
+      [
+        6,
+        0.0358,
+        0.1784,
+        0.9213,
+        0.3011
+      ],
+      [
+        6,
+        0.0358,
+        0.4332,
+        0.9213,
+        0.4768,
+        [
+          [
+            0.8688,
+            0.4534,
+            0.9082,
+            0.4724
+          ]
+        ]
+      ]
+    ],
+    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+  },
+  "pc-2026-hl-q5-c-iii": {
+    "regions": [
+      [
+        6,
+        0.0358,
+        0.492,
+        0.9213,
+        0.731
+      ],
+      [
+        6,
+        0.0358,
+        0.7892,
+        0.9213,
+        0.8325,
+        [
+          [
+            0.8689,
+            0.8094,
+            0.9083,
+            0.8284
+          ]
+        ]
+      ]
+    ],
+    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+  },
+  "pc-2026-hl-q10-b-vii": {
+    "regions": [
+      [
+        12,
+        0.0358,
+        0.2978,
+        0.5669,
+        0.3934
+      ],
+      [
+        12,
+        0.5702,
+        0.2975,
+        0.869,
+        0.5677
+      ],
+      [
+        12,
+        0.0358,
+        0.6324,
+        0.9211,
+        0.6995,
+        [
+          [
+            0.8687,
+            0.6766,
+            0.9081,
+            0.6956
+          ]
+        ]
+      ]
+    ],
+    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+  },
+  "pc-2026-ol-q8-a-vi": {
+    "regions": [
+      [
+        10,
+        0.0358,
+        0.0662,
+        0.9187,
+        0.3515
+      ],
+      [
+        10,
+        0.0358,
+        0.4926,
+        0.9187,
+        0.5344,
+        [
+          [
+            0.8497,
+            0.5114,
+            0.8891,
+            0.5304
+          ]
+        ]
+      ]
+    ],
+    "why": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+  },
+  "pc-2025-ol-q1-j": {
+    "regions": [
+      [
+        2,
+        0.0358,
+        0.454,
+        0.7517,
+        0.4801
+      ],
+      [
+        2,
+        0.755,
+        0.4353,
+        0.9085,
+        0.5276
+      ]
+    ],
+    "why": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+  },
+  "pc-2025-ol-q7-a": {
+    "regions": [
+      [
+        9,
+        0.0358,
+        0.1502,
+        0.7944,
+        0.1862
+      ],
+      [
+        9,
+        0.7978,
+        0.149,
+        0.9054,
+        0.2215
+      ]
+    ],
+    "why": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+  },
+  "pc-2025-ol-q12-a-i": {
+    "regions": [
+      [
+        14,
+        0.0358,
+        0.098,
+        0.9212,
+        0.3254
+      ]
+    ],
+    "why": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+  },
+  "pc-2025-ol-q12-b-i": {
+    "regions": [
+      [
+        14,
+        0.0358,
+        0.4059,
+        0.9212,
+        0.7553
+      ]
+    ],
+    "why": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+  },
+  "pc-2026-hl-q1-m": {
+    "regions": [
+      [
+        2,
+        0.0358,
+        0.6416,
+        0.8206,
+        0.6844
+      ],
+      [
+        2,
+        0.824,
+        0.6018,
+        0.9018,
+        0.709
+      ]
+    ],
+    "why": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+  },
+  "pc-2026-hl-q6-b-ii": {
+    "regions": [
+      [
+        7,
+        0.0358,
+        0.3884,
+        0.9213,
+        0.5235
+      ]
+    ],
+    "why": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+  },
+  "pc-2025-ol-q6-b-ii": {
+    "regions": [
+      [
+        7,
+        0.0358,
+        0.5056,
+        0.7363,
+        0.549
+      ],
+      [
+        7,
+        0.0358,
+        0.5713,
+        0.7363,
+        0.6099
+      ],
+      [
+        7,
+        0.0358,
+        0.6099,
+        0.9211,
+        0.715
+      ]
+    ],
+    "why": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+  },
+  "pc-2025-hl-q6-c-v": {
+    "regions": [
+      [
+        8,
+        0.1394,
+        0.0662,
+        0.9106,
+        0.2387
+      ],
+      [
+        8,
+        0.1394,
+        0.3726,
+        0.9089,
+        0.3943
+      ]
+    ],
+    "why": "Retain own complete coils and galvanometer setup/labels plus stationary-coils ask; omit the following separately priced hand-rule tasks."
+  },
+  "pc-2025-hl-q6-c-vi": {
+    "regions": [
+      [
+        8,
+        0.1394,
+        0.4216,
+        0.667,
+        0.4608
+      ],
+      [
+        8,
+        0.7023,
+        0.3943,
+        0.8955,
+        0.5309
+      ],
+      [
+        8,
+        0.1394,
+        0.4638,
+        0.5947,
+        0.4846
+      ]
+    ],
+    "why": "Complete right-hand-rule lead-in, own X/Y/Z hand diagram and own letter ask; omit previous coils and whole-section33marks."
+  },
+  "pc-2025-hl-q6-c-vii": {
+    "regions": [
+      [
+        8,
+        0.1394,
+        0.4216,
+        0.667,
+        0.4608
+      ],
+      [
+        8,
+        0.7023,
+        0.3943,
+        0.8955,
+        0.5309
+      ],
+      [
+        8,
+        0.1394,
+        0.4884,
+        0.6552,
+        0.5095
+      ]
+    ],
+    "why": "Complete right-hand-rule lead-in, own X/Y/Z hand diagram and own letter ask; omit previous coils and whole-section33marks."
+  },
+  "pc-2026-hl-q11-a-ii": {
+    "regions": [
+      [
+        13,
+        0.1394,
+        0.0909,
+        0.672,
+        0.1306
+      ],
+      [
+        13,
+        0.7342,
+        0.0701,
+        0.9089,
+        0.1508
+      ]
+    ],
+    "why": "Restore full A–D identity table including A=C2H2 and complete own homologous-series question; remove whole-section15marks."
+  },
+  "pc-2025-hl-q6-b-i": {
+    "regions": [
+      [
+        7,
+        0.0358,
+        0.375,
+        0.944,
+        0.5662
+      ]
+    ],
+    "why": "Remove only examination choice instructions; retain complete spectrum or gas-collection setup and this own question."
+  },
+  "pc-2025-hl-q6-b-iv": {
+    "regions": [
+      [
+        7,
+        0.0358,
+        0.375,
+        0.944,
+        0.5297
+      ],
+      [
+        7,
+        0.0358,
+        0.6155,
+        0.944,
+        0.6398
+      ]
+    ],
+    "why": "Remove only examination choice instructions; retain complete spectrum or gas-collection setup and this own question."
+  },
+  "pc-2026-ol-q12-a-iii": {
+    "regions": [
+      [
+        14,
+        0.0358,
+        0.0906,
+        0.9212,
+        0.3628
+      ],
+      [
+        14,
+        0.0358,
+        0.4323,
+        0.9212,
+        0.4742
+      ]
+    ],
+    "why": "Remove only examination choice instructions; retain complete spectrum or gas-collection setup and this own question."
+  },
+  "pc-2026-ol-q3-a-iii": {
+    "regions": [
+      [
+        4,
+        0.0359,
+        0.0662,
+        0.9212,
+        0.2919
+      ],
+      [
+        4,
+        0.0359,
+        0.3385,
+        0.9212,
+        0.4056,
+        [
+          [
+            0.8688,
+            0.3826,
+            0.9082,
+            0.4016
+          ]
+        ]
+      ]
+    ],
+    "why": "Retain the refraction diagram establishing the30-degree angle to the normal and all given angle data; mask only whole-section24marks."
+  },
+  "pc-2025-hl-q11-b-iii": {
+    "regions": [
+      [
+        13,
+        0.0359,
+        0.4807,
+        0.9212,
+        0.5724
+      ],
+      [
+        13,
+        0.236,
+        0.6102,
+        0.8266,
+        0.633
+      ],
+      [
+        13,
+        0.0359,
+        0.6351,
+        0.9212,
+        0.6594
+      ]
+    ],
+    "why": "Retain the reaction scheme and exact source fragment identifying structures of molecules A and B, showing all atoms/bonds; remove only prior Draw instruction, then own functional-group labelling ask."
+  },
+  "pc-2026-hl-q10-b-v": {
+    "regions": [
+      [
+        12,
+        0.0358,
+        0.2978,
+        0.5669,
+        0.3934
+      ],
+      [
+        12,
+        0.5702,
+        0.2975,
+        0.869,
+        0.5677
+      ],
+      [
+        12,
+        0.1865,
+        0.4774,
+        0.5343,
+        0.4976
+      ],
+      [
+        12,
+        0.0358,
+        0.5425,
+        0.5669,
+        0.584
+      ]
+    ],
+    "why": "Retain the purification apparatus and own cathode reaction, adding the source copper(II)sulfate electrolyte fragment needed to identify the reacting ions."
+  },
+  "pc-2025-ol-q1-h": {
+    "regions": [
+      [
+        2,
+        0.0358,
+        0.3875,
+        0.7025,
+        0.429
+      ],
+      [
+        2,
+        0.7065,
+        0.3602,
+        0.9072,
+        0.4341
+      ]
+    ],
+    "why": "Keep own lens question and full lens/rays, omitting exam header and the following waveform X arrow."
+  },
+  "pc-2025-ol-q3-a-i": {
+    "regions": [
+      [
+        4,
+        0.1428,
+        0.0852,
+        0.2654,
+        0.1048
+      ],
+      [
+        4,
+        0.1394,
+        0.1081,
+        0.5242,
+        0.1295
+      ]
+    ],
+    "why": "Keep the exact underlined term plane mirror and its own definition ask; omit unrelated ray task, diagram and section marks."
+  },
+  "pc-2025-ol-q3-b-ii": {
+    "regions": [
+      [
+        4,
+        0.1394,
+        0.2411,
+        0.5897,
+        0.2972
+      ],
+      [
+        4,
+        0.1394,
+        0.3251,
+        0.6048,
+        0.3812
+      ],
+      [
+        4,
+        0.6216,
+        0.2779,
+        0.9072,
+        0.4222
+      ]
+    ],
+    "why": "Keep full pin/mirror/F/C context, own ray-drawing instruction and complete diagram once; remove preceding task and duplicate mirror slice."
+  },
+  "pc-2025-ol-q5-b-v": {
+    "regions": [
+      [
+        6,
+        0.0359,
+        0.4121,
+        0.9212,
+        0.4374
+      ],
+      [
+        6,
+        0.0359,
+        0.511,
+        0.6465,
+        0.5526
+      ],
+      [
+        6,
+        0.6499,
+        0.4774,
+        0.9083,
+        0.5974
+      ]
+    ],
+    "why": "Keep complete circuit with both resistance values and 12 V supply, own combined-resistance ask; remove the unrelated Ohm-law word bank."
+  },
+  "pc-2026-ol-q1-f": {
+    "regions": [
+      [
+        2,
+        0.0359,
+        0.3423,
+        0.8146,
+        0.3863
+      ],
+      [
+        2,
+        0.8179,
+        0.2975,
+        0.9103,
+        0.4258
+      ]
+    ],
+    "why": "Keep own diffraction question and complete incident wavefront/gap diagram; remove exam instructions and neighbouring tiger photo."
+  },
+  "pc-2026-ol-q5-b-ii": {
+    "regions": [
+      [
+        6,
+        0.0359,
+        0.5273,
+        0.8242,
+        0.5965
+      ],
+      [
+        6,
+        0.8276,
+        0.522,
+        0.9103,
+        0.6505
+      ]
+    ],
+    "why": "Keep full charged parallel-plate capacitor lead-in, own field-drawing ask and plate diagram; omit unrelated Coulomb word bank."
+  },
+  "pc-2026-ol-q5-b-iii": {
+    "regions": [
+      [
+        6,
+        0.1394,
+        0.5282,
+        0.7023,
+        0.5499
+      ],
+      [
+        6,
+        0.0359,
+        0.5947,
+        0.8242,
+        0.6387
+      ],
+      [
+        6,
+        0.8276,
+        0.522,
+        0.9103,
+        0.6505
+      ]
+    ],
+    "why": "Restore the charged parallel-plate capacitor lead-in and keep own discharge ask/diagram; omit unrelated Coulomb word bank."
+  },
+  "pc-2026-ol-q6-c-i": {
+    "regions": [
+      [
+        8,
+        0.0835,
+        0.0662,
+        0.9211,
+        0.4525
+      ]
+    ],
+    "why": "Keep complete A–H table and all eight candidate terms; remove following kinetic-theory lead-in."
+  },
+  "pc-2026-ol-q8-b-i": {
+    "regions": [
+      [
+        10,
+        0.1394,
+        0.1081,
+        0.9089,
+        0.1467
+      ],
+      [
+        10,
+        0.0924,
+        0.5591,
+        0.9106,
+        0.5986
+      ],
+      [
+        10,
+        0.1394,
+        0.6012,
+        0.6636,
+        0.6401
+      ]
+    ],
+    "why": "Keep own bonding context and LiCl electronegativity ask, restore original booklet-reference line; remove later crystal. Student access to the cited data remains required."
+  },
+  "pc-2026-ol-q8-b-iii": {
+    "regions": [
+      [
+        10,
+        0.1394,
+        0.685,
+        0.6871,
+        0.7067
+      ],
+      [
+        10,
+        0.1394,
+        0.7096,
+        0.6552,
+        0.7651
+      ],
+      [
+        10,
+        0.7082,
+        0.6001,
+        0.909,
+        0.742
+      ]
+    ],
+    "why": "Keep complete own crystal-arrangement lead-in, neighbour-count ask and whole crystal diagram; remove unrelated earlier headings and duplicate question slice."
+  },
+  "pc-2026-ol-q9-a-ii": {
+    "regions": [
+      [
+        11,
+        0.1394,
+        0.0662,
+        0.9089,
+        0.1057
+      ],
+      [
+        11,
+        0.0359,
+        0.3459,
+        0.9211,
+        0.3925
+      ]
+    ],
+    "why": "Keep hydrogen/heated copper-oxide conditions, incomplete printed reaction and own completion ask; omit apparatus used by another task."
+  },
+  "pc-2026-ol-q9-a-iii": {
+    "regions": [
+      [
+        11,
+        0.0359,
+        0.3985,
+        0.9211,
+        0.4718
+      ]
+    ],
+    "why": "Keep only complete steam/magnesium reaction including MgO+X and own identification ask; omit unrelated copper-oxide context and apparatus."
+  },
+  "pc-2026-ol-q10-a-ii": {
+    "regions": [
+      [
+        12,
+        0.0359,
+        0.0662,
+        0.7513,
+        0.0923
+      ],
+      [
+        12,
+        0.7546,
+        0.0698,
+        0.9103,
+        0.3156
+      ],
+      [
+        12,
+        0.1394,
+        0.1158,
+        0.5443,
+        0.1366
+      ]
+    ],
+    "why": "Keep full hydrochloric-acid label/pictogram and own safety ask; remove duplicate bottle slice and whole-section marks."
+  },
+  "pc-2026-ol-q10-a-iii": {
+    "regions": [
+      [
+        12,
+        0.0359,
+        0.0662,
+        0.7513,
+        0.0923
+      ],
+      [
+        12,
+        0.7546,
+        0.0698,
+        0.9103,
+        0.3156
+      ],
+      [
+        12,
+        0.1394,
+        0.1398,
+        0.7023,
+        0.1793
+      ]
+    ],
+    "why": "Keep full hydrochloric-acid label/pictogram and own safety ask; remove duplicate bottle slice and whole-section marks."
   }
 }

@@ -279,22 +279,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q10-a-i", topicId: "physics-and-chemistry-8-2", conceptId: "2026-ol-q10-a-i",
     section: "II", questionRef: "2026 OL Q10(a)(i)",
-    stem: "The diagram shows a standard solution of hydrochloric acid (HCl).",
     questionText: "What is meant by the term standard solution?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r1", kind: "point", verbatim: "(solution of )known concentration", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                12
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -822,23 +811,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q12-a-iv", topicId: "physics-and-chemistry-8-5", conceptId: "2026-ol-q12-a-iv",
     section: "II", questionRef: "2026 OL Q12(a)(iv)",
-    stem: "Carbon dioxide (CO₂) can be prepared and collected using a laboratory set up as shown.",
     questionText: "Describe a test to verify that the gas jar is full of CO₂.",
     tariffModel: {"kind":"fixed"}, totalMarks: 13,
     rows: [
     { id: "r1", kind: "point", verbatim: "lit splint (into the jar)", marks: 10 },
     { id: "r2", kind: "point", verbatim: "it will extinguish / flame will go out", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                14
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -847,23 +825,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q12-a-v", topicId: "physics-and-chemistry-8-2", conceptId: "2026-ol-q12-a-v",
     section: "II", questionRef: "2026 OL Q12(a)(v)",
-    stem: "Carbon dioxide (CO₂) can be prepared and collected using a laboratory set up as shown.",
     questionText: "Describe a chemical test to verify that CO₂ is an acidic gas.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "litmus / universal indicator ( into the jar)", marks: 2 },
     { id: "r2", kind: "point", verbatim: "goes red / result", marks: 2 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                14
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1259,23 +1226,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q2-b-v", topicId: "physics-and-chemistry-0-2", conceptId: "2026-ol-q2-b-v",
     section: "I", questionRef: "2026 OL Q2(b)(v)",
-    stem: "The table shows the velocity of an e-scooter at constant time intervals along a road. Time (s) 0.0 0.5 1.0 1.5 2.0 2.5 Velocity (m s⁻¹) 0.0 0.8 1.6 2.4 3.2 4.0",
     questionText: "State two factors which determine the maximum acceleration of an e-scooter.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "mass (of scooter)", marks: 2 },
     { id: "r2", kind: "point", verbatim: "forces (on scooter) / friction / gravity etc.", marks: 2 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                3
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1284,22 +1240,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q3-a-i", topicId: "physics-and-chemistry-5-2", conceptId: "2026-ol-q3-a-i",
     section: "I", questionRef: "2026 OL Q3(a)(i)",
-    stem: "The diagram below shows how a ray of light travels through a rectangular glass block.",
     questionText: "What is meant by the refraction of light?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "the bending of light", marks: 6 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                4
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1384,22 +1329,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q3-b-ii", topicId: "physics-and-chemistry-5-3", conceptId: "2026-ol-q3-b-ii",
     section: "I", questionRef: "2026 OL Q3(b)(ii)",
-    stem: "The diagram shows a ray of monochromatic light entering a fibre optic cable.",
     questionText: "Name the phenomenon that allows light to travel through an optical fibre without escaping.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "total internal reflection", marks: 6 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                4
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1457,23 +1391,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q3-c-ii", topicId: "physics-and-chemistry-5-4", conceptId: "2026-ol-q3-c-ii",
     section: "I", questionRef: "2026 OL Q3(c)(ii)",
-    stem: "The diagram below shows two rays travelling towards a converging (convex) lens. A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens.",
+    stem: "A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens.",
     questionText: "Calculate the image distance, v.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "1/u +1/v = 1/f / substitution", marks: 6 },
     { id: "r2", kind: "point", verbatim: "v = 3 cm", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                4
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1482,23 +1406,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q3-c-iii", topicId: "physics-and-chemistry-5-4", conceptId: "2026-ol-q3-c-iii",
     section: "I", questionRef: "2026 OL Q3(c)(iii)",
-    stem: "The diagram below shows two rays travelling towards a converging (convex) lens. A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens.",
+    stem: "A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of the lens.",
     questionText: "Calculate the magnification, m.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "m = v/u /substitution", marks: 6 },
     { id: "r2", kind: "point", verbatim: "m = 0.5", marks: 3 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                4
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1642,22 +1556,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q4-b-iv", topicId: "physics-and-chemistry-1-2", conceptId: "2026-ol-q4-b-iv",
     section: "I", questionRef: "2026 OL Q4(b)(iv)",
-    stem: "The following table shows the data obtained in an experiment to establish the calibration curve of a thermometer. Temperature (°C) 0 20 40 60 80 100 Length (mm) 20 48 76 104 132 160 Some laboratory thermometers contain the liquid metal mercury (Hg).",
+    stem: "Some laboratory thermometers contain the liquid metal mercury (Hg).",
     questionText: "State two reasons why mercury is suitable for use in a thermometer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "r1", kind: "anyN", verbatim: "high thermal conductivity / expands uniformly / high boiling point / low freezing point", marks: null, group: {"claimMax":2,"perOption":1,"options":["high thermal conductivity","expands uniformly","high boiling point","low freezing point"]} },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                5
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1710,7 +1614,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q5-a-iv", topicId: "physics-and-chemistry-6-12", conceptId: "2026-ol-q5-a-iv",
     section: "I", questionRef: "2026 OL Q5(a)(iv)",
-    stem: "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode. For the remainder of each day (21 hours) the television is in standby mode. For the remainder of each day (21 hours) the television is in standby mode.",
+    stem: "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode. For the remainder of each day (21 hours) the television is in standby mode.",
     questionText: "Calculate the total number of kilowatt hours (kW h) consumed by the television in one day.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -1740,22 +1644,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q5-b-i", topicId: "physics-and-chemistry-6-8", conceptId: "2026-ol-q5-b-i",
     section: "I", questionRef: "2026 OL Q5(b)(i)",
-    stem: "The following terms are used in expressing Coulomb’s law of electrical forces:",
+    stem: "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two",
     questionText: "Copy and complete the following statement of Coulomb’s law in your answerbook: “The force between ………… charged particles is directly proportional to the ………… of the charges and is ………… proportional to the ………… of the ………… between the charges.”",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
     { id: "r1", kind: "anyN", verbatim: "two / product / inversely / square / distance", marks: null, group: {"claimMax":5,"perOption":7,"options":["two","product","inversely","square","distance"],"perOptionSteps":[7,2,2,2,2]} },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                6
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1764,7 +1658,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q5-b-ii", topicId: "physics-and-chemistry-6-7", conceptId: "2026-ol-q5-b-ii",
     section: "I", questionRef: "2026 OL Q5(b)(ii)",
-    stem: "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two The diagram shows the plates of a charged parallel-plate capacitor.",
+    stem: "The diagram shows the plates of a charged parallel-plate capacitor.",
     questionText: "Copy the diagram into your answerbook showing the electric field between the plates and its direction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -1787,9 +1681,9 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "LC023GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
-    id: "pc-2026-ol-q5-b-iii", topicId: "physics-and-chemistry-6-8", conceptId: "2026-ol-q5-b-iii",
+    id: "pc-2026-ol-q5-b-iii", topicId: "physics-and-chemistry-6-7", conceptId: "2026-ol-q5-b-iii",
     section: "I", questionRef: "2026 OL Q5(b)(iii)",
-    stem: "The following terms are used in expressing Coulomb’s law of electrical forces:",
+    stem: "The diagram shows the plates of a charged parallel-plate capacitor.",
     questionText: "What happens to the electric field between the plates when they are discharged?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -1813,7 +1707,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q5-b-iv", topicId: "physics-and-chemistry-6-7", conceptId: "2026-ol-q5-b-iv",
     section: "I", questionRef: "2026 OL Q5(b)(iv)",
-    stem: "The following terms are used in expressing Coulomb’s law of electrical forces:",
     questionText: "State three factors which affect the capacitance of a parallel-plate capacitor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -1821,16 +1714,6 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "point", verbatim: "permittivity", marks: 2 },
     { id: "r3", kind: "point", verbatim: "area of overlap", marks: 2 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                6
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -2036,7 +1919,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "LC023GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
-    id: "pc-2026-ol-q6-b-v", topicId: "physics-and-chemistry-6-6", conceptId: "2026-ol-q6-b-v",
+    id: "pc-2026-ol-q6-b-v", topicId: "physics-and-chemistry-6-18", conceptId: "2026-ol-q6-b-v",
     section: "I", questionRef: "2026 OL Q6(b)(v)",
     stem: "An electrical transformer is based on the principle of electromagnetic induction and is used with a.c. voltage sources.",
     questionText: "Why are high voltages used to transmit electrical power over long distances?",
@@ -2076,23 +1959,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q6-c-ii", topicId: "physics-and-chemistry-1-3", conceptId: "2026-ol-q6-c-ii",
     section: "I", questionRef: "2026 OL Q6(c)(ii)",
-    stem: "Many discoveries about the nature of matter are based on the study of gases and their properties. Consider the descriptions in the table below. The kinetic theory of gases makes predictions about the particle nature of gases.",
     questionText: "State two assumptions of the kinetic theory of gases.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "particles in constant motion", marks: 2 },
     { id: "r2", kind: "point", verbatim: "volume occupied (by particles) is negligible", marks: 2 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                8
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -2158,7 +2030,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q6-d-v", topicId: "physics-and-chemistry-7-6", conceptId: "2026-ol-q6-d-v",
     section: "I", questionRef: "2026 OL Q6(d)(v)",
-    stem: "In 1977 the Voyager 2 space probe was launched on an initial trajectory to pass Uranus and Neptune and in 2026 continues to send back data from interstellar space. Voyager 2 is powered using the energy released during the decay of plutonium-238 which is a radioactive isotope with a half-life of 88 years.",
+    stem: "During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.",
     questionText: "How could a stream of alpha particles be deflected?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -2172,7 +2044,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q6-d-vi", topicId: "physics-and-chemistry-7-6", conceptId: "2026-ol-q6-d-vi",
     section: "I", questionRef: "2026 OL Q6(d)(vi)",
-    stem: "In 1977 the Voyager 2 space probe was launched on an initial trajectory to pass Uranus and Neptune and in 2026 continues to send back data from interstellar space. Voyager 2 is powered using the energy released during the decay of plutonium-238 which is a radioactive isotope with a half-life of 88 years.",
+    stem: "During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.",
     questionText: "State two other types of nuclear radiation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -2336,7 +2208,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q7-l", topicId: "physics-and-chemistry-8-5", conceptId: "2026-ol-q7-l",
     section: "II", questionRef: "2026 OL Q7(l)",
-    questionText: "Balance the following equation:",
+    questionText: "Balance the following equation: FeCl₂ + Cl₂ → FeCl₃",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "2FeCl₂ + Cl₂ → 2FeCl₃", marks: 6, contextNote: "The scheme prices this equation \"[4+2]\"." },
@@ -2501,22 +2373,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q8-a-iii", topicId: "physics-and-chemistry-8-0", conceptId: "2026-ol-q8-a-iii",
     section: "II", questionRef: "2026 OL Q8(a)(iii)",
-    stem: "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. You should use the information found on pages 79, 80 and 81 of the Formulae and Tables booklet when answering this question.",
     questionText: "What do elements in the same group have in common?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "r1", kind: "point", verbatim: "same properties / same number of electrons on outer shell", marks: 2 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                10
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -2549,23 +2410,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q8-a-v", topicId: "physics-and-chemistry-8-0", conceptId: "2026-ol-q8-a-v",
     section: "II", questionRef: "2026 OL Q8(a)(v)",
-    stem: "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. You should use the information found on pages 79, 80 and 81 of the Formulae and Tables booklet when answering this question.",
     questionText: "What is meant by the first ionisation energy of an atom of an element?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "(minimum) energy required", marks: 2 },
     { id: "r2", kind: "point", verbatim: "to remove (the mostly loosely bound) or outer )electron", marks: 2 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                10
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -2598,7 +2448,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q8-b-i", topicId: "physics-and-chemistry-8-0", conceptId: "2026-ol-q8-b-i",
     section: "II", questionRef: "2026 OL Q8(b)(i)",
-    stem: "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. The type of bonding in a compound is related to the electronegativity values of the elements it contains.",
+    stem: "You should use the information found on pages 79, 80 and 81 of the Formulae and Tables booklet when answering this question. The type of bonding in a compound is related to the electronegativity values of the elements it contains.",
     questionText: "Use electronegativity values to show that the bonding in lithium chloride (LiCl) is ionic.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -2624,23 +2474,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q8-b-ii", topicId: "physics-and-chemistry-8-1", conceptId: "2026-ol-q8-b-ii",
     section: "II", questionRef: "2026 OL Q8(b)(ii)",
-    stem: "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. The type of bonding in a compound is related to the electronegativity values of the elements it contains.",
     questionText: "Draw a dot and cross diagram to show the arrangement of the valence electrons in LiCl.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "correct electrons and charge on lithium", marks: 4, contextNote: "The scheme prices this line \"[2+2]\"." },
     { id: "r2", kind: "criterion", verbatim: "correct electrons and charge on chlorine", marks: 4, contextNote: "The scheme prices this line \"[2+2]\"." },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                10
-          ],
-          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -2649,7 +2488,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q8-b-iii", topicId: "physics-and-chemistry-8-1", conceptId: "2026-ol-q8-b-iii",
     section: "II", questionRef: "2026 OL Q8(b)(iii)",
-    stem: "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. The type of bonding in a compound is related to the electronegativity values of the elements it contains. The arrangement of ions in a crystal of lithium chloride is shown.",
+    stem: "The arrangement of ions in a crystal of lithium chloride is shown.",
     questionText: "What is the maximum number of chloride ions that can surround (as its nearest neighbours) a lithium ion in the crystal?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -2760,8 +2599,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q9-a-iii", topicId: "physics-and-chemistry-8-3", conceptId: "2026-ol-q9-a-iii",
     section: "II", questionRef: "2026 OL Q9(a)(iii)",
-    stem: "A stream of hydrogen gas (H₂) passed over a heated sample of copper oxide (CuO) will cause the hydrogen gas to be oxidised.",
-    questionText: "Steam (H₂O) reacts with magnesium (Mg) according to the following equation Identify substance X.",
+    stem: "Steam (H₂O) reacts with magnesium (Mg) according to the following equation H₂O + Mg → MgO + X",
+    questionText: "Identify substance X.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "H₂", marks: 9, contextNote: "The scheme prices (i) to (iv) with one cell, \"[9+9+9+3+3]\", printed after (iv)." },
@@ -3100,16 +2939,6 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "criterion", verbatim: "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.", marks: 6, contextNote: "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\".", ask: true },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                2
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
     figure: {
           "candId": "physics-and-chemistry-2025-ol-q1-l-scheme",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-ol-q1-l-scheme.png",
@@ -3331,12 +3160,22 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q10-b-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2025-ol-q10-b-iv",
     section: "II", questionRef: "2025 OL Q10(b)(iv)",
-    stem: "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A burette was prepared and filled with a solution of hydrochloric acid (HCl).",
+    stem: "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A burette was prepared and filled with a solution of hydrochloric acid (HCl). A white tile was placed under B and a few drops of another solution Z added.",
     questionText: "What type of solution is Z?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "r1", kind: "point", verbatim: "indicator", marks: 2 },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3345,12 +3184,22 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q10-b-v", topicId: "physics-and-chemistry-8-2", conceptId: "2025-ol-q10-b-v",
     section: "II", questionRef: "2025 OL Q10(b)(v)",
-    stem: "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A burette was prepared and filled with a solution of hydrochloric acid (HCl).",
+    stem: "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. A burette was prepared and filled with a solution of hydrochloric acid (HCl). A white tile was placed under B and a few drops of another solution Z added.",
     questionText: "State the purpose of Z.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "r1", kind: "point", verbatim: "identify endpoint", marks: 2 },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3407,7 +3256,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q10-c-iii", topicId: "physics-and-chemistry-8-2", conceptId: "2025-ol-q10-c-iii",
     section: "II", questionRef: "2025 OL Q10(c)(iii)",
-    stem: "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³ The volume of 0.18 M hydrochloric acid used in Titration 2 neutralised 25 cm³ of the potassium hydroxide solution. The volume of 0.18 M hydrochloric acid used in Titration 2 neutralised 25 cm³ of the potassium hydroxide solution.",
+    stem: "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³ The volume of 0.18 M hydrochloric acid used in Titration 2 neutralised 25 cm³ of the potassium hydroxide solution.",
     questionText: "Calculate the concentration of the potassium hydroxide solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -3433,7 +3282,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q10-c-iv", topicId: "physics-and-chemistry-8-2", conceptId: "2025-ol-q10-c-iv",
     section: "II", questionRef: "2025 OL Q10(c)(iv)",
-    stem: "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³",
+    stem: "The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O",
     questionText: "Name a technique that can be used to separate the salt, KCl, from the water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -3672,22 +3521,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q12-a-ii", topicId: "physics-and-chemistry-8-5", conceptId: "2025-ol-q12-a-ii",
     section: "II", questionRef: "2025 OL Q12(a)(ii)",
-    stem: "The diagram below shows a set up for the preparation and collection of oxygen (O₂) gas by the decomposition of liquid A in the presence of a solid catalyst B.",
     questionText: "Explain the role of a catalyst in a chemical reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "r1", kind: "point", verbatim: "speeds up a chemical reaction", marks: 8 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                14
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3696,7 +3534,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q12-a-iii", topicId: "physics-and-chemistry-8-5", conceptId: "2025-ol-q12-a-iii",
     section: "II", questionRef: "2025 OL Q12(a)(iii)",
-    stem: "The diagram below shows a set up for the preparation and collection of oxygen (O₂) gas by the decomposition of liquid A in the presence of a solid catalyst B.",
     questionText: "Describe a test to verify that the gas collected is oxygen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -3704,16 +3541,6 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "point", verbatim: "hold over test tube of gas", marks: 2 },
     { id: "r3", kind: "point", verbatim: "glowing splint relights", marks: 2 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                14
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3722,22 +3549,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q12-a-iv", topicId: "physics-and-chemistry-8-5", conceptId: "2025-ol-q12-a-iv",
     section: "II", questionRef: "2025 OL Q12(a)(iv)",
-    stem: "The diagram below shows a set up for the preparation and collection of oxygen (O₂) gas by the decomposition of liquid A in the presence of a solid catalyst B.",
     questionText: "State one use for oxygen gas.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "r1", kind: "point", verbatim: "respiration/ combustion etc.", marks: 2 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                14
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3974,22 +3790,20 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q2-a-iv", topicId: "physics-and-chemistry-0-9", conceptId: "2025-ol-q2-a-iv",
     section: "I", questionRef: "2025 OL Q2(a)(iv)",
-    stem: "Define Kinetic energy (K.E.) can be calculated using the equation below: K.E.",
     questionText: "Identify two factors (variables) which change the kinetic energy of a moving object.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "mass / m", marks: 2, contextNote: "The scheme prices (i) to (iv) with one cell, \"(8+8+4+2+2)\", printed after (iv)." },
     { id: "r2", kind: "point", verbatim: "velocity / v", marks: 2 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                3
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    questionFigure: {
+          "candId": "physics-and-chemistry-2025-ol-q2-a-iv-paper",
+          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-ol-q2-a-iv-paper.png",
+          "srcHash": "d22e23b06b8290f36615114c1ed2ec83",
+          "alt": "The examination paper states that kinetic energy can be calculated using the equation below and prints K.E. = one half m v squared, with a proper stacked one-half fraction.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
     },
   } as SecCard,
   {
@@ -3999,23 +3813,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q2-b-i", topicId: "physics-and-chemistry-0-2", conceptId: "2025-ol-q2-b-i",
     section: "I", questionRef: "2025 OL Q2(b)(i)",
-    stem: "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+    stem: "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
     questionText: "Calculate the average acceleration of the athlete.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
     { id: "r1", kind: "point", verbatim: "7.6 - 6", marks: 8 },
     { id: "r2", kind: "point", verbatim: "÷ 2 s = 0.6 ms⁻¹", marks: 8 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                3
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -4024,23 +3828,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q2-b-ii", topicId: "physics-and-chemistry-0-2", conceptId: "2025-ol-q2-b-ii",
     section: "I", questionRef: "2025 OL Q2(b)(ii)",
-    stem: "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+    stem: "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
     questionText: "Calculate the force produced by the athlete during the acceleration.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "68 × 0.6", marks: 2 },
     { id: "r2", kind: "point", verbatim: "40.8 N", marks: 2 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                3
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -4049,23 +3843,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q2-b-iii", topicId: "physics-and-chemistry-0-9", conceptId: "2025-ol-q2-b-iii",
     section: "I", questionRef: "2025 OL Q2(b)(iii)",
-    stem: "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+    stem: "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
     questionText: "Calculate the change in kinetic energy of the athlete during the acceleration.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "KE(final) - KE(initial) / ½(68)(7.3)² - / ½(68)(6.1)²", marks: 2 },
     { id: "r2", kind: "point", verbatim: "546.72 J", marks: 2 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                3
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -4110,7 +3894,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q3-a-i", topicId: "physics-and-chemistry-5-0", conceptId: "2025-ol-q3-a-i",
     section: "I", questionRef: "2025 OL Q3(a)(i)",
-    stem: "The diagram shows an incident ray of light striking a plane mirror.",
+    stem: "plane mirror.",
     questionText: "What is meant by the underlined term?",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -4134,23 +3918,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q3-a-ii", topicId: "physics-and-chemistry-5-0", conceptId: "2025-ol-q3-a-ii",
     section: "I", questionRef: "2025 OL Q3(a)(ii)",
-    stem: "The diagram shows an incident ray of light striking a plane mirror.",
     questionText: "State the laws of reflection of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
     { id: "r1", kind: "point", verbatim: "angle of incidence equals angle of reflection", marks: 8 },
     { id: "r2", kind: "point", verbatim: "incident, reflected and normal ray all lie in the same plane", marks: 4 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                4
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -4518,7 +4291,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q5-a-iv", topicId: "physics-and-chemistry-6-4", conceptId: "2025-ol-q5-a-iv",
     section: "I", questionRef: "2025 OL Q5(a)(iv)",
-    stem: "The image shows a pair of point charges.",
+    stem: "The image shows a pair of point charges. The force between the two‐point charges is 0.40 N.",
     questionText: "What will happen to the size of the force if the distance between the charges is doubled?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -4532,7 +4305,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q5-b-i", topicId: "physics-and-chemistry-6-11", conceptId: "2025-ol-q5-b-i",
     section: "I", questionRef: "2025 OL Q5(b)(i)",
-    stem: "The following terms are used in stating Ohm's law:",
+    stem: "The following terms are used in stating Ohm's law: potential difference (voltage) constant conductor current",
     questionText: "Copy and complete the following statement of Ohm's law in your answerbook: \"The............ in a............. is directly proportional to the............. between its ends at a............. temperature.\"",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -4607,7 +4380,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q5-b-iv", topicId: "physics-and-chemistry-6-11", conceptId: "2025-ol-q5-b-iv",
     section: "I", questionRef: "2025 OL Q5(b)(iv)",
-    stem: "The following terms are used in stating Ohm's law:",
     questionText: "State the SI unit of electrical current.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -4631,7 +4403,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q5-b-v", topicId: "physics-and-chemistry-6-11", conceptId: "2025-ol-q5-b-v",
     section: "I", questionRef: "2025 OL Q5(b)(v)",
-    stem: "The following terms are used in stating Ohm's law: potential difference constant conductor current The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply.",
+    stem: "The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply.",
     questionText: "Calculate the combined resistance of the two resistors.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -4777,7 +4549,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q6-a-v", topicId: "physics-and-chemistry-0-3", conceptId: "2025-ol-q6-a-v",
     section: "I", questionRef: "2025 OL Q6(a)(v)",
-    stem: "After the cans collide they continue to move in the same direction.",
+    stem: "Paint can A of mass 9.0 kg slides towards paint can B of mass 6.0 kg. Both cans are moving in the same direction along a smooth floor. A has an initial velocity of 0.55 m s⁻¹ and B has an initial velocity of 0.35 m s⁻¹. The velocity of A after the collision is 0.45 m s⁻¹. After the cans collide they continue to move in the same direction.",
     questionText: "Calculate the momentum of can A after the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -4867,7 +4639,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q6-b-iii", topicId: "physics-and-chemistry-6-8", conceptId: "2025-ol-q6-b-iii",
     section: "I", questionRef: "2025 OL Q6(b)(iii)",
-    stem: "An air fryer uses the heating effect of an electric current to prepare a range of foods.",
+    stem: "An air fryer uses the heating effect of an electric current to prepare a range of foods. The table below indicates the electrical energy converted over a six‐minute period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 900",
     questionText: "How many joules of electrical energy are converted during each minute?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -4891,7 +4663,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q6-b-iv", topicId: "physics-and-chemistry-6-8", conceptId: "2025-ol-q6-b-iv",
     section: "I", questionRef: "2025 OL Q6(b)(iv)",
-    stem: "An air fryer uses the heating effect of an electric current to prepare a range of foods.",
+    stem: "An air fryer uses the heating effect of an electric current to prepare a range of foods. The table below indicates the electrical energy converted over a six‐minute period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 900",
     questionText: "Calculate the power rating (wattage) of this air fryer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -5038,6 +4810,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q6-d-iii", topicId: "physics-and-chemistry-7-6", conceptId: "2025-ol-q6-d-iii",
     section: "I", questionRef: "2025 OL Q6(d)(iii)",
+    stem: "The image shows the path of positively charged alpha‐particles, emitted by a radioactive substance, as they pass through a pair of oppositely charged plates.",
     questionText: "Suggest a suitable chemical element which could be used for the housing of the radioactive substance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -5699,22 +5472,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q9-b-ii", topicId: "physics-and-chemistry-8-3", conceptId: "2025-ol-q9-b-ii",
     section: "II", questionRef: "2025 OL Q9(b)(ii)",
-    stem: "Both oxidation and reduction occur during the process of the electrolysis of acidified water. The image on the right shows an apparatus that can be used to carry out electrolysis of acidified water using inert electrodes.",
-    questionText: "Suggest a suitable material for use as the inert ‐ + electrodes.",
+    stem: "Both oxidation and reduction occur during the process of the electrolysis of acidified water.",
+    questionText: "Suggest a suitable material for use as the inert electrodes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "anyN", verbatim: "graphite / platinum / gold etc.", marks: null, group: {"claimMax":1,"perOption":6,"options":["graphite","platinum","gold etc."]} },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                11
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -5762,7 +5525,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q9-b-v", topicId: "physics-and-chemistry-8-3", conceptId: "2025-ol-q9-b-v",
     section: "II", questionRef: "2025 OL Q9(b)(v)",
-    stem: "Both oxidation and reduction occur during the process of the electrolysis of acidified water.",
+    stem: "Both oxidation and reduction occur during the process of the electrolysis of acidified water. The image on the right shows an apparatus that can be used to carry out electrolysis of acidified water using inert electrodes.",
     questionText: "Describe a test to identify gas A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [

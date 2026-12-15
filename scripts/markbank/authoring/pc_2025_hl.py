@@ -323,3 +323,141 @@ LEDGER['Q9(a)(iii)'] = {**LEDGER.get('Q9(a)(iii)', {}), 'rows': [('any', [[0, 1]
 # alternating current is alternating current's topic (the reader filed it under potential difference); the
 # Atlas's StudyClix heading for this part agrees (test/studyclixQuestionParity).
 LEDGER['Q1(m)'] = {**LEDGER.get('Q1(m)', {}), 'topic': 'physics-and-chemistry-6-17'}
+
+# Source-reviewed live context repairs, 15 December 2026. Every text fragment
+# is lifted from the original paper; IDs, published rows and marks are unchanged.
+LEDGER.setdefault('Q11(a)(iii)', {}).update({'rows': [['pt', 0, 3]], 'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-4'})
+LEDGER.setdefault('Q11(a)(iv)', {}).update({'rows': [['pt', 0, 3], ['pt', 1, 3]],
+ 'stem': ['The ethene collected is passed through a solution of acidified KMnO₄.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-8-4'})
+LEDGER.setdefault('Q11(a)(v)', {}).update({'stem': ['The ethene collected is passed through a solution of acidified KMnO₄.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-8-4'})
+LEDGER.setdefault('Q11(a)(vi)', {}).update({'rows': [['pt', 0, 6, {'note': 'The scheme prices this equation "(4 × 1 + 2)".'}]],
+ 'stem': [],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-8-4'})
+LEDGER.setdefault('Q11(b)(ii)', {}).update({'rows': [['ask',
+           8,
+           {'note': 'The scheme draws the two structures, shown below, and prices them "(2 × '
+                    '4)".'}]],
+ 'solution': {'page': 24,
+              'rect': [110, 220, 370, 315],
+              'alt': "The marking scheme's structures, every atom and bond shown: ethanol, with "
+                     'its O–H group circled; and ethanal, with its C=O group and the hydrogen on '
+                     'that carbon circled.'},
+ 'qfigure': {'page': 13,
+             'rect': [85, 436, 502, 476],
+             'alt': 'The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, '
+                    'by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.',
+             'labels': [['A', 'the box after the hydration arrow', True],
+                        ['B', 'the box after the oxidation arrow', True]]},
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-4',
+ 'picturePage': 13})
+LEDGER.setdefault('Q11(b)(iii)', {}).update({'rows': [['crit',
+           0,
+           4,
+           {'note': 'The scheme circles the functional group on each structure and prices them "(2 '
+                    '× 2)".'}]],
+ 'stem': ['The reaction scheme shows how ethene can be converted to ethanoic acid.',
+          'the structures of molecules A and B, showing all the atoms and bonds.'],
+ 'topic': 'physics-and-chemistry-8-4'})
+LEDGER.setdefault('Q12(c)(i)', {}).update({'stem': ['PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the '
+          'equation: PCl₃ + 3H₂O → H₃PO₃ + 3X'],
+ 'question': 'Identify compound X?',
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-5',
+ 'glue': False,
+ 'keepStem': True})
+LEDGER.setdefault('Q4(a)(iv)', {}).update({'stem': ["An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a "
+          'temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 '
+          '5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-1-3'})
+LEDGER.setdefault('Q4(a)(v)', {}).update({'stem': ["An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a "
+          'temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 '
+          '5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-1-3'})
+LEDGER.setdefault('Q5(a)(i)', {}).update({'rows': [['pt', 0, 4], ['pt', 1, 2, {'piece': 1, 'sep': '//'}]],
+ 'stem': [],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-6-11'})
+LEDGER.setdefault('Q5(a)(v)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
+          'resistors with resistance R. The potential difference, V, across each resistor was '
+          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
+          '4.8'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-11'})
+LEDGER.setdefault('Q5(a)(vi)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
+          'resistors with resistance R. The potential difference, V, across each resistor was '
+          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
+          '4.8'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-11'})
+LEDGER.setdefault('Q5(a)(vii)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
+          'resistors with resistance R. The potential difference, V, across each resistor was '
+          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
+          '4.8',
+          'One of the data points is inconsistent with the other data points.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-11'})
+LEDGER.setdefault('Q5(a)(viii)', {}).update({'rows': [['pt', 0, 2]],
+ 'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
+          'resistors with resistance R. The potential difference, V, across each resistor was '
+          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
+          '4.8',
+          'One of the data points is inconsistent with the other data points.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-11'})
+LEDGER.setdefault('Q6(a)(v)', {}).update({'stem': ['Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream '
+          'and a scan is carried out to detect the gamma rays emitted.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-7-6'})
+LEDGER.setdefault('Q6(a)(vi)', {}).update({'stem': ['Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream '
+          'and a scan is carried out to detect the gamma rays emitted.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-7-6'})
+LEDGER.setdefault('Q6(b)(ii)', {}).update({'stem': [], 'picture': False})
+LEDGER.setdefault('Q6(b)(v)', {}).update({'qfigure': {'page': 7,
+             'rect': [80, 536, 548, 558],
+             'alt': 'The paper\'s sentence before Q6(b)(v), with the word "photons" underlined.'},
+ 'picture': True,
+ 'picturePage': 7})
+LEDGER.setdefault('Q6(b)(vi)', {}).update({'stem': ['Under certain conditions photons cause electrons to be released from the surface of a '
+          'metal.'],
+ 'picture': False})
+LEDGER.setdefault('Q6(b)(vii)', {}).update({'rows': [['ask',
+           3,
+           {'note': 'The scheme writes the formula and the values substituted into it, shown '
+                    'below, and prices them (3).'}],
+          ['pt', 3, 3]],
+ 'solution': {'page': 14,
+              'rect': [105, 643, 215, 688],
+              'alt': "The marking scheme's working: f equals c over lambda, f equals 2.997 × 10^8 "
+                     'over 2.54 × 10^-9, and f = 1.18 × 10^17 Hz.'},
+ 'stem': [],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-3-0'})
+LEDGER.setdefault('Q6(b)(viii)', {}).update({'rows': [['pt', 0, 3], ['pt', 1, 3]],
+ 'stem': ['a UV photon with a wavelength of 2.54 × 10⁻⁹ m.'],
+ 'picture': False})
+LEDGER.setdefault('Q6(c)(i)', {}).update({'stem': [], 'picture': False})
+LEDGER.setdefault('Q6(c)(vi)', {}).update({'stem': ['The Right-Hand Rule can be used to determine the direction of the current in a '
+          'conductor as shown.'],
+ 'picture': True})
+LEDGER.setdefault('Q6(c)(vii)', {}).update({'stem': ['The Right-Hand Rule can be used to determine the direction of the current in a '
+          'conductor as shown.'],
+ 'picture': True})
+LEDGER.setdefault('Q9(c)(iv)', {}).update({'rows': [['pt', 0, 6], ['pt', 1, 2], ['pt', 2, 2, {'note': 0}]],
+ 'stem': ['The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and '
+          'making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was '
+          'required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the '
+          'following balanced equation: MHCO₃ + HCl → MCl + H₂O + CO₂'],
+ 'question': 'Identify the element M.',
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-2',
+ 'glue': False,
+ 'keepStem': True})

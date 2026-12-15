@@ -97,3 +97,142 @@ LEDGER.update({
 LEDGER['Q1(r)']['question'] = ('Identify particle X which is formed by the fusion of two helium–3 nuclei as shown by '
                                'the equation:')
 LEDGER['Q7(q)']['solution']['rect'] = (60, 257, 500, 320)
+
+# Source-reviewed live context repairs, 15 December 2026. Every text fragment
+# is lifted from the original paper; IDs, published rows and marks are unchanged.
+LEDGER.setdefault('Q10(b)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-3'})
+LEDGER.setdefault('Q10(b)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-3'})
+LEDGER.setdefault('Q10(b)(iii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-3'})
+LEDGER.setdefault('Q10(b)(v)', {}).update({'rows': [['pt', 0, 6, {'note': 'The scheme prices this equation "[3×1+3]".'}]],
+ 'stem': ['The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. '
+          'This is a type of partially purified copper characterised by its blistered or bubbly '
+          'surface due to the release of SO₂ gas.',
+          'copper(II) sulfate dissociates in solution.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-3'})
+LEDGER.setdefault('Q11(c)(iii)', {}).update({'stem': [], 'topic': 'physics-and-chemistry-8-4'})
+LEDGER.setdefault('Q11(c)(iv)', {}).update({'stem': [], 'topic': 'physics-and-chemistry-8-4'})
+LEDGER.setdefault('Q11(c)(v)', {}).update({'rows': [['unprinted', 3, 'The scheme prints only "correct structure" for this part.']],
+ 'stem': [],
+ 'topic': 'physics-and-chemistry-8-4'})
+LEDGER.setdefault('Q11(d)(iv)', {}).update({'stem': ['Compounds B and C react together in the presence of sulfuric acid to form the ester G.',
+          'A C₂H₂ B C₂H₅OH C HCOOH D',
+          'C₆H₆'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-4',
+ 'keepStem': True})
+LEDGER.setdefault('Q11(d)(v)', {}).update({'rows': [['unprinted', 6, 'The scheme prints only "correct structure" for this part.']],
+ 'stem': ['Compounds B and C react together in the presence of sulfuric acid to form the ester G.',
+          'A C₂H₂ B C₂H₅OH C HCOOH D',
+          'C₆H₆'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-4',
+ 'keepStem': True})
+LEDGER.setdefault('Q12(d)(iii)', {}).update({'picture': False,
+ 'topic': 'physics-and-chemistry-8-5',
+ 'qfigure': {'page': 15,
+             'rect': [111, 80, 532, 221],
+             'holes': [[111, 161, 287.3, 178]],
+             'alt': 'The paper gives three formation reactions and their enthalpies: carbon plus '
+                    'oxygen to carbon dioxide, minus393.5 kilojoules per mole; hydrogen plus half '
+                    'oxygen to liquid water, minus285.8; eight hydrogen plus seven carbon to '
+                    'liquid heptane, minus223.9. It names heat of combustion of heptane and shows '
+                    'liquid heptane plus eleven oxygen giving seven carbon dioxide and eight '
+                    'liquid water. The preceding calculation instruction is omitted.'}})
+LEDGER.setdefault('Q2(a)(i)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-0-4'})
+LEDGER.setdefault('Q3(b)(i)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-5-2'})
+LEDGER.setdefault('Q4(b)(iv)', {}).update({'qfigure': {'page': 5,
+             'rect': [420, 276, 545, 422],
+             'alt': 'A constant volume gas thermometer: a round glass bulb joined by a narrow '
+                    'tube, labelled C, to a U-tube holding a liquid whose open arm rises above it.',
+             'labels': [['C', 'the narrow tube joining the bulb to the U-tube', True]]},
+ 'stem': ['The growing understanding of the properties of matter led to the development of a wide '
+          'range of measuring instruments, including the thermometer.',
+          'A constant volume gas thermometer, as shown, can be used as a standard thermometer.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-1-2'})
+LEDGER.setdefault('Q4(b)(v)', {}).update({'stem': ['The growing understanding of the properties of matter led to the development of a wide '
+          'range of measuring instruments, including the thermometer.',
+          'A constant volume gas thermometer, as shown, can be used as a standard thermometer.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-1-2'})
+LEDGER.setdefault('Q6(b)(iii)', {}).update({'rows': [['pt', 0, 3]],
+ 'stem': ['The table shows the radioactive decay of a sample of Thallium–201 measured over a '
+          '240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 '
+          '0.25 0.21'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-7-6'})
+LEDGER.setdefault('Q6(b)(v)', {}).update({'rows': [['pt', 0, 4]],
+ 'stem': ['The nuclear equation below represents the beta decay of another isotope of thallium, '
+          'Tl–208.'],
+ 'topic': 'physics-and-chemistry-7-6'})
+LEDGER.setdefault('Q6(b)(vi)', {}).update({'rows': [['pt', 0, 2]],
+ 'stem': ['The nuclear equation below represents the beta decay of another isotope of thallium, '
+          'Tl–208.'],
+ 'topic': 'physics-and-chemistry-7-6'})
+LEDGER.setdefault('Q6(c)(iv)', {}).update({'stem': ['A 12 V battery is connected to four capacitors arranged as shown.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-7'})
+LEDGER.setdefault('Q6(c)(v)', {}).update({'stem': ['A 12 V battery is connected to four capacitors arranged as shown.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-7'})
+LEDGER.setdefault('Q6(d)(i)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-5-5'})
+LEDGER.setdefault('Q6(d)(v)', {}).update({'rows': [['pt', 1, 5], ['pt', 2, 2], ['pt', 3, 2, {'piece': 1, 'sep': '['}]],
+ 'stem': ['Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an '
+          'interference pattern on a screen as shown in the diagram below.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-5-5'})
+LEDGER.setdefault('Q6(d)(vi)', {}).update({'stem': ['Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an '
+          'interference pattern on a screen as shown in the diagram below.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-5-5'})
+LEDGER.setdefault('Q7(m)', {}).update({'rows': [['rp', 1, 6, {'note': 'The scheme prices this equation "[2×2 + 2]".'}]],
+ 'picture': False,
+ 'question': 'Copy, complete and balance the following chemical equation: HCl + Mg(OH)₂ →',
+ 'topic': 'physics-and-chemistry-8-5'})
+LEDGER.setdefault('Q9(c)(ii)', {}).update({'stem': ['Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as '
+          'a preservative to prevent mould. A student carried out an investigation in a school '
+          'laboratory to determine the concentration of propanoic acid in a solution of '
+          'preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).',
+          '25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. '
+          'The titration reaction is described by the following balanced chemical equation: '
+          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
+          'carried out. The results are shown in the table below. Approximate titration First '
+          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-2'})
+LEDGER.setdefault('Q9(c)(iii)', {}).update({'stem': ['Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as '
+          'a preservative to prevent mould. A student carried out an investigation in a school '
+          'laboratory to determine the concentration of propanoic acid in a solution of '
+          'preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).',
+          '25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. '
+          'The titration reaction is described by the following balanced chemical equation: '
+          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
+          'carried out. The results are shown in the table below. Approximate titration First '
+          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-2'})
+LEDGER.setdefault('Q9(c)(iv)', {}).update({'stem': ['Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as '
+          'a preservative to prevent mould. A student carried out an investigation in a school '
+          'laboratory to determine the concentration of propanoic acid in a solution of '
+          'preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).',
+          '25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. '
+          'The titration reaction is described by the following balanced chemical equation: '
+          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
+          'carried out. The results are shown in the table below. Approximate titration First '
+          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-2'})
+LEDGER.setdefault('Q9(c)(v)', {}).update({'stem': ['Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as '
+          'a preservative to prevent mould. A student carried out an investigation in a school '
+          'laboratory to determine the concentration of propanoic acid in a solution of '
+          'preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).',
+          'a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 '
+          'cm³.',
+          '25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. '
+          'The titration reaction is described by the following balanced chemical equation: '
+          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
+          'carried out. The results are shown in the table below. Approximate titration First '
+          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-2'})
