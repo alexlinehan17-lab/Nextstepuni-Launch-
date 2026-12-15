@@ -1,0 +1,43 @@
+{
+  "pc-2025-ol-q12-a-i": {
+    "source": 0,
+    "regions": [
+      [
+        14,
+        0.0924,
+        0.09857,
+        0.5897,
+        0.11758
+      ],
+      [
+        14,
+        0.58802,
+        0.09857,
+        0.89379,
+        0.11758
+      ],
+      [
+        14,
+        0.13944,
+        0.11758,
+        0.69218,
+        0.13658
+      ],
+      [
+        14,
+        0.28057,
+        0.13777,
+        0.71906,
+        0.30344
+      ],
+      [
+        14,
+        0.13944,
+        0.3038,
+        0.33601,
+        0.32304
+      ]
+    ],
+    "why": "Actual phone view shrinks the short Identify A and B ask into a wide source stack. Preserve the entire oxygen preparation context (first printed line split only at the gap after preparation), complete apparatus/labels, and own ask in a tighter source region; omit neighbouring parts."
+  }
+}

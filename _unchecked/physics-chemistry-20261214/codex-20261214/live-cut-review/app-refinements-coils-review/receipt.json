@@ -1,0 +1,14 @@
+{
+  "status": "Personally inspected and source-accepted; canonical application and replacement app views required",
+  "proposalSha256": "a66a918d66c4af036e2f2da28b8f89064bcc0171d2c469ee47b320923735fc4f",
+  "cards": [
+    "pc-2025-hl-q6-c-v"
+  ],
+  "imageSha256": {
+    "sheet-01.png": "ff6ad66d0de0493c4388f7873258f3076e79426c4abdee112e2c74754d83b433"
+  },
+  "observations": [
+    "Original complete coil context, arrow, galvanometer, battery and coilA/B labels unchanged.",
+    "Own question split after the word the; both exact segments complete, no duplicated or clipped glyphs, no neighbouring hand-rule task."
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "status": "Source-text finding; original page image and full proposed controls still to verify. No scoring change applied.",
+  "sourcePdf": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2025/LC023GLP000EV.pdf",
+  "sourceSha256": "ee3f9e7ecd9764667dc099c3dd131e95d03a5af6872e9f9acdc88ab6836ef7df",
+  "page": 18,
+  "findings": {
+    "pc-2025-ol-q10-c-iii": {
+      "before": {
+        "id": "pc-2025-ol-q10-c-iii",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-8-2",
+        "conceptId": "2025-ol-q10-c-iii",
+        "section": "II",
+        "questionRef": "2025 OL Q10(c)(iii)",
+        "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³ The volume of 0.18 M hydrochloric acid used in Titration 2 neutralised 25 cm³ of the potassium hydroxide solution.",
+        "questionText": "Calculate the concentration of the potassium hydroxide solution.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "(19.4 × M)/1",
+            "marks": 3
+          },
+          {
+            "id": "r2",
+            "kind": "point",
+            "verbatim": "(25 × 0.18)/1",
+            "marks": 3
+          },
+          {
+            "id": "r3",
+            "kind": "point",
+            "verbatim": "0.23 M",
+            "marks": 3,
+            "contextNote": "The scheme adds \"[award 4 marks for formula if not other marks awarded]\"."
+          }
+        ],
+        "year": 2025,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "publishedRule": "[award 4 marks for formula if not other marks awarded]",
+      "problem": "The rule exists only as a context note; current rows allow0,3,6,9, not4.",
+      "proposedControl": "Keep r1/r2/r3 and published3+3+3 on worked calculation route. Add exact printed formula criterion as a4-mark alone route, unavailable with other credit. Keep total9 and identity fixed.",
+      "sourceDiscrepancy": "The paper gives0.18M to hydrochloric acid and19.4cm3 used; scheme instead prints19.4×M/1,25×0.18/1 and0.23M. Retain the published answer; explanatory source note remains to prepare.",
+      "actualAppEvidence": {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q10-c-iii-phone-revealed.png",
+        "sha256": "ee924c3c9cee7a2d6ac320579bae39c28cc70aa3442033e571f3a430abe0a43b",
+        "status": "Personally inspected: published partial award appears only as prose; no corresponding selectable award.",
+        "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+      }
+    },
+    "pc-2025-ol-q10-c-iv": {
+      "before": {
+        "id": "pc-2025-ol-q10-c-iv",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-8-2",
+        "conceptId": "2025-ol-q10-c-iv",
+        "section": "II",
+        "questionRef": "2025 OL Q10(c)(iv)",
+        "stem": "The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O",
+        "questionText": "Name a technique that can be used to separate the salt, KCl, from the water.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "evaporation / distillation",
+            "marks": 6,
+            "contextNote": "[accept partial answer for 3]"
+          }
+        ],
+        "year": 2025,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "publishedRule": "[accept partial answer for 3]",
+      "problem": "Only a six-mark tick is available; partial3 is in a note.",
+      "proposedControl": "Preserve r1, exact answer, note and total6; criterion permits0,3,6.",
+      "actualAppEvidence": {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q10-c-iv-phone-revealed.png",
+        "sha256": "be97e57fcf20f53355650e78da5440f114b7263b3d8f7befbdd4569b059d84a8",
+        "status": "Personally inspected: published partial award appears only as prose; no corresponding selectable award.",
+        "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+      }
+    }
+  },
+  "futureRegression": "physicsChemistry2025TitrationAwards.test.ts; prepared, NOT RUN; requires actual generated release deck",
+  "limits": "The existing104-card context-only expected data and guards remain unchanged until this separate source/scoring change is verified. No shared scoring code is needed if the existing exclusive routes/alone/criterion controls reproduce the printed rule."
+}

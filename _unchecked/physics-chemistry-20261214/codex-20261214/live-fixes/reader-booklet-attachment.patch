@@ -1,0 +1,17 @@
+--- a/scripts/markbank/authoring/pc_all.py
++++ b/scripts/markbank/authoring/pc_all.py
+@@ -800,6 +800,14 @@
+                                    'examination paper — © State Examinations Commission.',
+                     'presentationNote': 'Open the exact examination page to use its published chart, table, '
+                                         'photograph or diagram.'}
++            if spec.get('referenceMaterials'):
++                # The four source-reviewed 2026 Ordinary Q8 asks need the exact
++                # original Formulae and Tables pages. The shared deck builder
++                # validates the document identity, edition and permitted pages.
++                if self.deferred or self.year != 2026 or self.level != 'ol' or u.label not in {
++                        'Q8(a)(i)', 'Q8(a)(ii)', 'Q8(a)(vi)', 'Q8(b)(i)'}:
++                    raise ValueError(f'{u.label}: reference materials require a reviewed source binding')
++                card['additionalSourceMaterials'] = spec['referenceMaterials']
+             card['_ctx'] = (q, a, ask, ' '.join(stems), answer_words, bool(spec.get('topic')))
+             # An older part printing several subtotals: a card per ask where the scheme agrees (_split); a part the
+             # ledger splits ('split', _ledger_split); a joint part's own further asks (_further).

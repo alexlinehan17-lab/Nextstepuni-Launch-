@@ -1,0 +1,468 @@
+--- a/scripts/markbank/authoring/pc_2025_hl.py
++++ b/scripts/markbank/authoring/pc_2025_hl.py
+@@ -323,3 +323,125 @@
+ # alternating current is alternating current's topic (the reader filed it under potential difference); the
+ # Atlas's StudyClix heading for this part agrees (test/studyclixQuestionParity).
+ LEDGER['Q1(m)'] = {**LEDGER.get('Q1(m)', {}), 'topic': 'physics-and-chemistry-6-17'}
++
++# Source-reviewed live context and original-reference bindings, 15 December 2026.
++# All words are lifted from the original papers; published scoring is unchanged.
++LEDGER.setdefault('Q11(a)(iii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(a)(iv)', {}).update({'stem': ['The ethene collected is passed through a solution of acidified KMnO₄.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(a)(v)', {}).update({'stem': ['The ethene collected is passed through a solution of acidified KMnO₄.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(a)(vi)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(b)(i)', {}).update({'qfigure': {'page': 13,
++             'rect': [83, 436, 504, 482],
++             'alt': 'The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, '
++                    'by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.',
++             'labels': [['A', 'the box after the hydration arrow', True],
++                        ['B', 'the box after the oxidation arrow', True],
++                        ['Z', 'the arrow from B to ethanoic acid', False]]}})
++LEDGER.setdefault('Q11(b)(ii)', {}).update({'qfigure': {'page': 13,
++             'rect': [83, 436, 504, 482],
++             'alt': 'The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, '
++                    'by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.',
++             'labels': [['A', 'the box after the hydration arrow', True],
++                        ['B', 'the box after the oxidation arrow', True]]},
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-4',
++ 'picturePage': 13})
++LEDGER.setdefault('Q11(b)(iii)', {}).update({'stem': ['The reaction scheme shows how ethene can be converted to ethanoic acid.',
++          'the structures of molecules A and B, showing all the atoms and bonds.'],
++ 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(b)(iv)', {}).update({'qfigure': {'page': 13,
++             'rect': [83, 436, 504, 482],
++             'alt': 'The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, '
++                    'by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.',
++             'labels': [['Z', 'the arrow from B to ethanoic acid', True]]}})
++LEDGER.setdefault('Q12(c)(i)', {}).update({'stem': ['PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the '
++          'equation: PCl₃ + 3H₂O → H₃PO₃ + 3X'],
++ 'question': 'Identify compound X?',
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-5',
++ 'glue': False,
++ 'keepStem': True})
++LEDGER.setdefault('Q4(a)(iv)', {}).update({'stem': ["An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a "
++          'temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 '
++          '5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a '
++          'suitable graph on graph paper showing the relationship between the pressure and volume '
++          'of a gas.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-1-3',
++ 'keepStem': True,
++ 'glue': False})
++LEDGER.setdefault('Q4(a)(v)', {}).update({'stem': ["An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a "
++          'temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 '
++          '5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a '
++          'suitable graph on graph paper showing the relationship between the pressure and volume '
++          'of a gas.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-1-3',
++ 'keepStem': True,
++ 'glue': False})
++LEDGER.setdefault('Q5(a)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-6-11'})
++LEDGER.setdefault('Q5(a)(v)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
++          'resistors with resistance R. The potential difference, V, across each resistor was '
++          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
++          '4.8 Plot a graph, on graph paper, of R versus V.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-11',
++ 'keepStem': True,
++ 'glue': False})
++LEDGER.setdefault('Q5(a)(vi)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
++          'resistors with resistance R. The potential difference, V, across each resistor was '
++          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
++          '4.8 Plot a graph, on graph paper, of R versus V.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-11',
++ 'keepStem': True,
++ 'glue': False})
++LEDGER.setdefault('Q5(a)(vii)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
++          'resistors with resistance R. The potential difference, V, across each resistor was '
++          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
++          '4.8',
++          'One of the data points is inconsistent with the other data points.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-11'})
++LEDGER.setdefault('Q5(a)(viii)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
++          'resistors with resistance R. The potential difference, V, across each resistor was '
++          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
++          '4.8',
++          'One of the data points is inconsistent with the other data points.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-11'})
++LEDGER.setdefault('Q6(a)(v)', {}).update({'stem': ['Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream '
++          'and a scan is carried out to detect the gamma rays emitted.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q6(a)(vi)', {}).update({'stem': ['Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream '
++          'and a scan is carried out to detect the gamma rays emitted.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q6(b)(ii)', {}).update({'stem': [], 'picture': False})
++LEDGER.setdefault('Q6(b)(v)', {}).update({'picture': True, 'picturePage': 7, 'stem': [], 'glue': False})
++LEDGER.setdefault('Q6(b)(vi)', {}).update({'stem': ['Under certain conditions photons cause electrons to be released from the surface of a '
++          'metal.'],
++ 'picture': False})
++LEDGER.setdefault('Q6(b)(vii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-3-0'})
++LEDGER.setdefault('Q6(b)(viii)', {}).update({'stem': ['a UV photon with a wavelength of 2.54 × 10⁻⁹ m.'], 'picture': False})
++LEDGER.setdefault('Q6(c)(i)', {}).update({'stem': [], 'picture': False})
++LEDGER.setdefault('Q6(c)(vi)', {}).update({'stem': ['The Right-Hand Rule can be used to determine the direction of the current in a '
++          'conductor as shown.'],
++ 'picture': True})
++LEDGER.setdefault('Q6(c)(vii)', {}).update({'stem': ['The Right-Hand Rule can be used to determine the direction of the current in a '
++          'conductor as shown.'],
++ 'picture': True})
++LEDGER.setdefault('Q9(c)(iv)', {}).update({'stem': ['The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and '
++          'making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was '
++          'required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the '
++          'following balanced equation: MHCO₃ + HCl → MCl + H₂O + CO₂'],
++ 'question': 'Identify the element M.',
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2',
++ 'glue': False,
++ 'keepStem': True})
+--- a/scripts/markbank/authoring/pc_2025_ol.py
++++ b/scripts/markbank/authoring/pc_2025_ol.py
+@@ -176,3 +176,101 @@
+ # 8 Dec 2026 (coordinator): the reprinted "(Avogadro's constant = ...)" line is question data, not working; since
+ # the reader reads a bracketed line with "=" as working, the row is named.
+ LEDGER['Q7(h)'] = {**LEDGER.get('Q7(h)', {}), 'rows': [('pt', 1, 6, {'note': 0})]}
++
++# Source-reviewed live context and original-reference bindings, 15 December 2026.
++# All words are lifted from the original papers; published scoring is unchanged.
++LEDGER.setdefault('Q1(l)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-5-5'})
++LEDGER.setdefault('Q10(b)(iv)', {}).update({'stem': ['Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B '
++          'in preparation for a titration. A',
++          'burette was prepared and filled with a solution of hydrochloric acid (HCl).',
++          'A white tile was placed under B and a few drops of another solution Z added.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q10(b)(v)', {}).update({'stem': ['Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B '
++          'in preparation for a titration. A',
++          'burette was prepared and filled with a solution of hydrochloric acid (HCl).',
++          'A white tile was placed under B and a few drops of another solution Z added.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q10(c)(iii)', {}).update({'stem': ['Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B '
++          'in preparation for a titration.',
++          'The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide '
++          '(KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette '
++          'containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 '
++          'cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³ The volume of 0.18 M hydrochloric acid used in '
++          'Titration 2 neutralised 25 cm³ of the potassium hydroxide solution.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q10(c)(iv)', {}).update({'stem': ['The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide '
++          '(KOH) is: HCl + KOH → KCl + H₂O'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q12(a)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
++LEDGER.setdefault('Q12(a)(iii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
++LEDGER.setdefault('Q12(a)(iv)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
++LEDGER.setdefault('Q2(a)(iv)', {}).update({'stem': [],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-0-9',
++ 'qfigure': {'page': 3,
++             'rect': [83, 97, 406, 151],
++             'alt': 'The examination paper states that kinetic energy can be calculated using the '
++                    'equation below and prints K.E. = one half m v squared, with a proper stacked '
++                    'one-half fraction.'}})
++LEDGER.setdefault('Q2(b)(i)', {}).update({'stem': ['an athlete of mass 68 kg taking part in a long jump.',
++          'the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 '
++          'seconds.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-0-2'})
++LEDGER.setdefault('Q2(b)(ii)', {}).update({'stem': ['an athlete of mass 68 kg taking part in a long jump.',
++          'the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 '
++          'seconds.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-0-2'})
++LEDGER.setdefault('Q2(b)(iii)', {}).update({'stem': ['an athlete of mass 68 kg taking part in a long jump.',
++          'the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 '
++          'seconds.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-0-9'})
++LEDGER.setdefault('Q3(a)(i)', {}).update({'stem': ['plane mirror.'], 'picture': True, 'topic': 'physics-and-chemistry-5-0'})
++LEDGER.setdefault('Q3(a)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-5-0'})
++LEDGER.setdefault('Q5(a)(iv)', {}).update({'stem': ['The image shows a pair of point charges.',
++          'The force between the two‐point charges is 0.40 N.'],
++ 'picture': False})
++LEDGER.setdefault('Q5(b)(i)', {}).update({'stem': ["The following terms are used in stating Ohm's law: potential difference (voltage)",
++          'constant conductor current'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-11',
++ 'keepStem': True})
++LEDGER.setdefault('Q5(b)(iv)', {}).update({'stem': [], 'picture': True, 'topic': 'physics-and-chemistry-6-11'})
++LEDGER.setdefault('Q5(b)(v)', {}).update({'stem': ['The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-11'})
++LEDGER.setdefault('Q6(a)(v)', {}).update({'stem': ['Paint can A of mass 9.0 kg slides towards paint can B of mass 6.0 kg. Both cans are '
++          'moving in the same direction along a smooth floor. A has an initial velocity of 0.55 m '
++          's⁻¹ and B has an initial velocity of 0.35 m s⁻¹. The velocity of A after the collision '
++          'is 0.45 m s⁻¹.',
++          'After the cans collide they continue to move in the same direction.'],
++ 'topic': 'physics-and-chemistry-0-3'})
++LEDGER.setdefault('Q6(b)(iii)', {}).update({'stem': ['An air fryer uses the heating effect of an electric current to prepare a range of '
++          'foods. The table below indicates the electrical energy converted over a six‐minute '
++          'period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 '
++          '900'],
++ 'topic': 'physics-and-chemistry-6-8'})
++LEDGER.setdefault('Q6(b)(iv)', {}).update({'stem': ['An air fryer uses the heating effect of an electric current to prepare a range of '
++          'foods. The table below indicates the electrical energy converted over a six‐minute '
++          'period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 '
++          '900'],
++ 'topic': 'physics-and-chemistry-6-8'})
++LEDGER.setdefault('Q6(d)(iii)', {}).update({'stem': ['The image shows the path of positively charged alpha‐particles, emitted by a '
++          'radioactive substance, as they pass through a pair of oppositely charged plates.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q9(b)(ii)', {}).update({'stem': ['Both oxidation and reduction occur during the process of the electrolysis of acidified '
++          'water.'],
++ 'question': 'Suggest a suitable material for use as the inert electrodes.',
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-8-3'})
++LEDGER.setdefault('Q9(b)(v)', {}).update({'stem': ['Both oxidation and reduction occur during the process of the electrolysis of acidified '
++          'water. The image on the right shows an apparatus that can be used to carry out '
++          'electrolysis of acidified water using inert electrodes.'],
++ 'topic': 'physics-and-chemistry-8-3'})
+--- a/scripts/markbank/authoring/pc_2026_hl.py
++++ b/scripts/markbank/authoring/pc_2026_hl.py
+@@ -97,3 +97,128 @@
+ LEDGER['Q1(r)']['question'] = ('Identify particle X which is formed by the fusion of two helium–3 nuclei as shown by '
+                                'the equation:')
+ LEDGER['Q7(q)']['solution']['rect'] = (60, 257, 500, 320)
++
++# Source-reviewed live context and original-reference bindings, 15 December 2026.
++# All words are lifted from the original papers; published scoring is unchanged.
++LEDGER.setdefault('Q10(b)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-3'})
++LEDGER.setdefault('Q10(b)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-3'})
++LEDGER.setdefault('Q10(b)(iii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-3'})
++LEDGER.setdefault('Q10(b)(v)', {}).update({'stem': ['The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. '
++          'This is a type of partially purified copper characterised by its blistered or bubbly '
++          'surface due to the release of SO₂ gas.',
++          'copper(II) sulfate dissociates in solution.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-3'})
++LEDGER.setdefault('Q11(c)(iii)', {}).update({'stem': [], 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(c)(iv)', {}).update({'stem': [], 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(c)(v)', {}).update({'stem': [], 'topic': 'physics-and-chemistry-8-4'})
++LEDGER.setdefault('Q11(d)(iv)', {}).update({'stem': ['Compounds B and C react together in the presence of sulfuric acid to form the ester G.',
++          'A C₂H₂ B C₂H₅OH C HCOOH D',
++          'C₆H₆'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-4',
++ 'keepStem': True})
++LEDGER.setdefault('Q11(d)(v)', {}).update({'stem': ['Compounds B and C react together in the presence of sulfuric acid to form the ester G.',
++          'A C₂H₂ B C₂H₅OH C HCOOH D',
++          'C₆H₆'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-4',
++ 'keepStem': True})
++LEDGER.setdefault('Q12(d)(iii)', {}).update({'picture': False,
++ 'topic': 'physics-and-chemistry-8-5',
++ 'qfigure': {'page': 15,
++             'rect': [111, 80, 532, 221],
++             'holes': [[111, 161, 287.3, 178]],
++             'alt': 'The paper gives three formation reactions and their enthalpies: carbon plus '
++                    'oxygen to carbon dioxide, minus393.5 kilojoules per mole; hydrogen plus half '
++                    'oxygen to liquid water, minus285.8; eight hydrogen plus seven carbon to '
++                    'liquid heptane, minus223.9. It names heat of combustion of heptane and shows '
++                    'liquid heptane plus eleven oxygen giving seven carbon dioxide and eight '
++                    'liquid water. The preceding calculation instruction is omitted.'}})
++LEDGER.setdefault('Q2(a)(i)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-0-4'})
++LEDGER.setdefault('Q3(b)(i)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-5-2'})
++LEDGER.setdefault('Q4(b)(iv)', {}).update({'stem': ['The growing understanding of the properties of matter led to the development of a wide '
++          'range of measuring instruments, including the thermometer.',
++          'A constant volume gas thermometer, as shown, can be used as a standard thermometer.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-1-2'})
++LEDGER.setdefault('Q4(b)(v)', {}).update({'stem': ['The growing understanding of the properties of matter led to the development of a wide '
++          'range of measuring instruments, including the thermometer.',
++          'A constant volume gas thermometer, as shown, can be used as a standard thermometer.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-1-2'})
++LEDGER.setdefault('Q6(b)(iii)', {}).update({'stem': ['The table shows the radioactive decay of a sample of Thallium–201 measured over a '
++          '240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 '
++          '0.25 0.21'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q6(b)(v)', {}).update({'stem': ['The nuclear equation below represents the beta decay of another isotope of thallium, '
++          'Tl–208.'],
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q6(b)(vi)', {}).update({'stem': ['The nuclear equation below represents the beta decay of another isotope of thallium, '
++          'Tl–208.'],
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q6(c)(iv)', {}).update({'stem': ['A 12 V battery is connected to four capacitors arranged as shown.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-7'})
++LEDGER.setdefault('Q6(c)(v)', {}).update({'stem': ['A 12 V battery is connected to four capacitors arranged as shown.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-7'})
++LEDGER.setdefault('Q6(d)(i)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-5-5'})
++LEDGER.setdefault('Q6(d)(v)', {}).update({'stem': ['Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an '
++          'interference pattern on a screen as shown in the diagram below.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-5-5'})
++LEDGER.setdefault('Q6(d)(vi)', {}).update({'stem': ['Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an '
++          'interference pattern on a screen as shown in the diagram below.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-5-5'})
++LEDGER.setdefault('Q7(m)', {}).update({'picture': False,
++ 'question': 'Copy, complete and balance the following chemical equation: HCl + Mg(OH)₂ →',
++ 'topic': 'physics-and-chemistry-8-5'})
++LEDGER.setdefault('Q9(c)(ii)', {}).update({'stem': ['Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as '
++          'a preservative to prevent mould. A student carried out an investigation in a school '
++          'laboratory to determine the concentration of propanoic acid in a solution of '
++          'preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).',
++          '25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. '
++          'The titration reaction is described by the following balanced chemical equation: '
++          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
++          'carried out. The results are shown in the table below. Approximate titration First '
++          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q9(c)(iii)', {}).update({'stem': ['Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as '
++          'a preservative to prevent mould. A student carried out an investigation in a school '
++          'laboratory to determine the concentration of propanoic acid in a solution of '
++          'preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).',
++          '25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. '
++          'The titration reaction is described by the following balanced chemical equation: '
++          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
++          'carried out. The results are shown in the table below. Approximate titration First '
++          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q9(c)(iv)', {}).update({'stem': ['Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as '
++          'a preservative to prevent mould. A student carried out an investigation in a school '
++          'laboratory to determine the concentration of propanoic acid in a solution of '
++          'preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).',
++          '25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. '
++          'The titration reaction is described by the following balanced chemical equation: '
++          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
++          'carried out. The results are shown in the table below. Approximate titration First '
++          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q9(c)(v)', {}).update({'stem': ['Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as '
++          'a preservative to prevent mould. A student carried out an investigation in a school '
++          'laboratory to determine the concentration of propanoic acid in a solution of '
++          'preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH).',
++          'a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 '
++          'cm³.',
++          '25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. '
++          'The titration reaction is described by the following balanced chemical equation: '
++          'C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were '
++          'carried out. The results are shown in the table below. Approximate titration First '
++          'accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-2'})
+--- a/scripts/markbank/authoring/pc_2026_ol.py
++++ b/scripts/markbank/authoring/pc_2026_ol.py
+@@ -116,3 +116,102 @@
+ # Q5(b)(i): the scheme fills Coulomb's law into its reprint, the five filled words priced [7+2+2+2+2]
+ # (the reader read "(b)" as a sub-letter until 8 Dec; settled by the coordinator after the helper's report).
+ LEDGER['Q5(b)(i)'] = {'rows': [('rpwords', [(1, 4), (1, 12), (2, 4), (2, 8), (2, 11)], 5, [7, 2, 2, 2, 2])]}
++
++# Source-reviewed live context and original-reference bindings, 15 December 2026.
++# All words are lifted from the original papers; published scoring is unchanged.
++LEDGER.setdefault('Q10(a)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q12(a)(iv)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
++LEDGER.setdefault('Q12(a)(v)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-2'})
++LEDGER.setdefault('Q2(b)(v)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-0-2'})
++LEDGER.setdefault('Q3(a)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-5-2'})
++LEDGER.setdefault('Q3(b)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-5-3'})
++LEDGER.setdefault('Q3(c)(ii)', {}).update({'stem': ['A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of '
++          'the lens.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-5-4'})
++LEDGER.setdefault('Q3(c)(iii)', {}).update({'stem': ['A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of '
++          'the lens.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-5-4'})
++LEDGER.setdefault('Q4(b)(iv)', {}).update({'stem': ['Some laboratory thermometers contain the liquid metal mercury (Hg).'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-1-2'})
++LEDGER.setdefault('Q5(a)(iv)', {}).update({'stem': ['A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in '
++          'standby mode.',
++          'For the remainder of each day (21 hours) the television is in standby mode.'],
++ 'picture': False})
++LEDGER.setdefault('Q5(b)(i)', {}).update({'stem': ['The following terms are used in expressing Coulomb’s law of electrical forces: distance '
++          'inversely product square two'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-6-8',
++ 'keepStem': True})
++LEDGER.setdefault('Q5(b)(ii)', {}).update({'stem': ['The diagram shows the plates of a charged parallel-plate capacitor.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-7'})
++LEDGER.setdefault('Q5(b)(iii)', {}).update({'stem': ['The diagram shows the plates of a charged parallel-plate capacitor.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-6-7'})
++LEDGER.setdefault('Q5(b)(iv)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-6-7'})
++LEDGER.setdefault('Q6(b)(v)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-6-18'})
++LEDGER.setdefault('Q6(c)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-1-3'})
++LEDGER.setdefault('Q6(d)(v)', {}).update({'stem': ['During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q6(d)(vi)', {}).update({'stem': ['During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.'],
++ 'picture': False,
++ 'topic': 'physics-and-chemistry-7-6'})
++LEDGER.setdefault('Q7(l)', {}).update({'picture': False,
++ 'question': 'Balance the following equation: FeCl₂ + Cl₂ → FeCl₃',
++ 'topic': 'physics-and-chemistry-8-5'})
++LEDGER.setdefault('Q8(a)(i)', {}).update({'referenceMaterials': [{'kind': 'source-text',
++                         'referenceDocumentId': 'sec-formulae-and-tables-2014',
++                         'label': 'FORMULAE AND TABLES',
++                         'title': 'Formulae and Tables · 2014 edition',
++                         'pages': [80, 81, 82],
++                         'attribution': 'SEC Formulae and Tables, SEC567/14-V5-Dec2014 — © State '
++                                        'Examinations Commission.',
++                         'presentationNote': 'Printed pages 79–81 (PDF pages 80–82), exactly as '
++                                             'published in the 2014 edition.'}]})
++LEDGER.setdefault('Q8(a)(ii)', {}).update({'referenceMaterials': [{'kind': 'source-text',
++                         'referenceDocumentId': 'sec-formulae-and-tables-2014',
++                         'label': 'FORMULAE AND TABLES',
++                         'title': 'Formulae and Tables · 2014 edition',
++                         'pages': [80, 81, 82],
++                         'attribution': 'SEC Formulae and Tables, SEC567/14-V5-Dec2014 — © State '
++                                        'Examinations Commission.',
++                         'presentationNote': 'Printed pages 79–81 (PDF pages 80–82), exactly as '
++                                             'published in the 2014 edition.'}]})
++LEDGER.setdefault('Q8(a)(iii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-0'})
++LEDGER.setdefault('Q8(a)(v)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-0'})
++LEDGER.setdefault('Q8(a)(vi)', {}).update({'referenceMaterials': [{'kind': 'source-text',
++                         'referenceDocumentId': 'sec-formulae-and-tables-2014',
++                         'label': 'FORMULAE AND TABLES',
++                         'title': 'Formulae and Tables · 2014 edition',
++                         'pages': [80, 81, 82],
++                         'attribution': 'SEC Formulae and Tables, SEC567/14-V5-Dec2014 — © State '
++                                        'Examinations Commission.',
++                         'presentationNote': 'Printed pages 79–81 (PDF pages 80–82), exactly as '
++                                             'published in the 2014 edition.'}]})
++LEDGER.setdefault('Q8(b)(i)', {}).update({'stem': ['You should use the information found on pages 79, 80 and 81 of the Formulae and Tables '
++          'booklet when answering this question.',
++          'The type of bonding in a compound is related to the electronegativity values of the '
++          'elements it contains.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-8-0',
++ 'referenceMaterials': [{'kind': 'source-text',
++                         'referenceDocumentId': 'sec-formulae-and-tables-2014',
++                         'label': 'FORMULAE AND TABLES',
++                         'title': 'Formulae and Tables · 2014 edition',
++                         'pages': [80, 81, 82],
++                         'attribution': 'SEC Formulae and Tables, SEC567/14-V5-Dec2014 — © State '
++                                        'Examinations Commission.',
++                         'presentationNote': 'Printed pages 79–81 (PDF pages 80–82), exactly as '
++                                             'published in the 2014 edition.'}]})
++LEDGER.setdefault('Q8(b)(ii)', {}).update({'stem': [], 'picture': False})
++LEDGER.setdefault('Q8(b)(iii)', {}).update({'stem': ['The arrangement of ions in a crystal of lithium chloride is shown.'], 'picture': True})
++LEDGER.setdefault('Q9(a)(iii)', {}).update({'stem': ['Steam (H₂O) reacts with magnesium (Mg) according to the following equation H₂O + Mg → '
++          'MgO + X'],
++ 'question': 'Identify substance X.',
++ 'topic': 'physics-and-chemistry-8-3',
++ 'glue': False,
++ 'keepStem': True})

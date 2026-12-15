@@ -1,3 +1,19 @@
+<!-- current-dispatch:start -->
+# Current dispatch queue — 2026-12-15 03:23 UTC
+
+The original two requested reviews are complete. These are the current independent packets for the existing terminals; full instructions and claim history follow below.
+
+| Existing terminal | Current packet | State | Output |
+|---|---|---|---|
+| Maths | PC PR7: 328 blind second readings | Reserved; delivery pending | `independent-filings/pr7-second-reading.json` |
+| growth | PC live repairs: 23 third readings | Reserved; delivery pending | `live-fixes/organic-third-reading.json` |
+| Recordings | Arabic 2015: 10 third readings | Reserved; delivery pending | `arabic/work/2015-diagnostic/reader3-2015-codex.json` from lanes root |
+
+Known connector active-writer failures prevent this coordinator from delivering these follow-ups. No delivery, acknowledgement or running reviewer is claimed. The original dispatching terminal may send the matching final assignment section to each existing terminal. Check for a newer claim/result at actual start. No new helper or source-owner replacement.
+
+Coordinator completed the PC live 66-part and PR6 308-part second readings. Do not redispatch either. PC alone compares and integrates; coordinator cannot provide their third readings. PC deferred 144-part second review is still unassigned. No SEC requests or release edits are authorised by a review assignment.
+<!-- current-dispatch:end -->
+
 # Restart review assignments — 2026-12-14 23:35 UTC
 
 Alex has asked all nine existing terminals to resume. These two bounded review claims are reserved by the coordinator for dispatch to the finished Maths and growth terminals. **Both packets were dispatched and completed; the claim log below records the actual acknowledgements and results.** Source owners retain integration and release checks. No new helper and no source-owner replacement.

@@ -1,0 +1,91 @@
+{
+  "status": "Canonical in-memory trial accepted; four reference attachments only; all other fields exact; source/app release unchanged",
+  "sharedSupportCommit": "6c0533a2b0adafd539b83c910383e1697a6e0edc",
+  "cards": 148,
+  "coveredParts": 149,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "attachmentCards": [
+    "pc-2026-ol-q8-a-i",
+    "pc-2026-ol-q8-a-ii",
+    "pc-2026-ol-q8-a-vi",
+    "pc-2026-ol-q8-b-i"
+  ],
+  "ledgerOverrides": {
+    "Q8(a)(i)": {
+      "referenceMaterials": [
+        {
+          "kind": "source-text",
+          "referenceDocumentId": "sec-formulae-and-tables-2014",
+          "label": "FORMULAE AND TABLES",
+          "title": "Formulae and Tables · 2014 edition",
+          "pages": [
+            80,
+            81,
+            82
+          ],
+          "attribution": "SEC Formulae and Tables, SEC567/14-V5-Dec2014 — © State Examinations Commission.",
+          "presentationNote": "Printed pages 79–81 (PDF pages 80–82), exactly as published in the 2014 edition."
+        }
+      ]
+    },
+    "Q8(b)(i)": {
+      "referenceMaterials": [
+        {
+          "kind": "source-text",
+          "referenceDocumentId": "sec-formulae-and-tables-2014",
+          "label": "FORMULAE AND TABLES",
+          "title": "Formulae and Tables · 2014 edition",
+          "pages": [
+            80,
+            81,
+            82
+          ],
+          "attribution": "SEC Formulae and Tables, SEC567/14-V5-Dec2014 — © State Examinations Commission.",
+          "presentationNote": "Printed pages 79–81 (PDF pages 80–82), exactly as published in the 2014 edition."
+        }
+      ]
+    },
+    "Q8(a)(vi)": {
+      "referenceMaterials": [
+        {
+          "kind": "source-text",
+          "referenceDocumentId": "sec-formulae-and-tables-2014",
+          "label": "FORMULAE AND TABLES",
+          "title": "Formulae and Tables · 2014 edition",
+          "pages": [
+            80,
+            81,
+            82
+          ],
+          "attribution": "SEC Formulae and Tables, SEC567/14-V5-Dec2014 — © State Examinations Commission.",
+          "presentationNote": "Printed pages 79–81 (PDF pages 80–82), exactly as published in the 2014 edition."
+        }
+      ]
+    },
+    "Q8(a)(ii)": {
+      "referenceMaterials": [
+        {
+          "kind": "source-text",
+          "referenceDocumentId": "sec-formulae-and-tables-2014",
+          "label": "FORMULAE AND TABLES",
+          "title": "Formulae and Tables · 2014 edition",
+          "pages": [
+            80,
+            81,
+            82
+          ],
+          "attribution": "SEC Formulae and Tables, SEC567/14-V5-Dec2014 — © State Examinations Commission.",
+          "presentationNote": "Printed pages 79–81 (PDF pages 80–82), exactly as published in the 2014 edition."
+        }
+      ]
+    }
+  },
+  "readerBeforeSha256": "cfe1c773a1837306b8f6f790c89fb18c6bfa7197a2e4d18e121726cd9b5ce4d1",
+  "readerAfterSha256": "3d4cc7b8d46f20760b7c2d4bce062080dc60dcc8d3b4e8ac1b03aee2acececcd",
+  "limits": "Rebase this tiny insertion onto the post-PR7/deferred reader; shared support must be integrated; source-cut compatibility and four whole-card app reviews remain release gates."
+}

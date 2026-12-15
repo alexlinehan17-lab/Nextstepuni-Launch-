@@ -1,0 +1,19 @@
+{
+  "status": "Composed source-accepted deltas only; actual combined canonical generation and revised app views owed",
+  "cards": 640,
+  "textOrAttachmentRepairsFromOriginal": 101,
+  "unchangedCardsFromOriginal": 539,
+  "additionalStemDeltas": 5,
+  "combinedHandCuts": 63,
+  "additionalCutTargets": [
+    "pc-2025-hl-q4-a-iii",
+    "pc-2025-hl-q4-a-iv"
+  ],
+  "originalRemovals": 41,
+  "bookletAttachments": "not yet included; separate trial pending",
+  "activePreview": "unchanged859a",
+  "files": {
+    "app-refined-expected-live-cards.json": "a15ee4d5829a61c786fe66b498b85de6fb50c15b8367d878a9b3d944c1fc71d4",
+    "app-refined-page-choices.json": "32ea1f572ad9a3611af6c13f9716d645a3c9dd5b26fbc4aff28a13bfbc0eb967"
+  }
+}

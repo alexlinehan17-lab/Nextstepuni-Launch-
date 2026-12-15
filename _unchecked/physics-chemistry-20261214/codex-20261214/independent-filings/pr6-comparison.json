@@ -1,0 +1,2450 @@
+{
+  "batch": "pr6",
+  "inputSha256": "e1a37e25bfe55a33522ba3fa9204821493338e6146d3d6536e1bd2803d9f5d23",
+  "firstSha256": "454533d95389a29007dee932491a5dafa6e2bf97c62ae518a7bf046f941bfe8a",
+  "secondSha256": "5df2777a4c0ea6774edb620de08fe47c4ca592618652661def0caa95c30098a0",
+  "agreed": {
+    "pc-2012-hl-q1-a": {
+      "headings": [
+        "p-speed-displacement-velocity"
+      ],
+      "how": "r2",
+      "reason": "Defines displacement as directed distance."
+    },
+    "pc-2012-hl-q1-d": {
+      "headings": [
+        "p-reflection-and-mirrors"
+      ],
+      "how": "r2",
+      "reason": "Explains lateral inversion of an image."
+    },
+    "pc-2012-hl-q1-h": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Identifies properties used to measure temperature."
+    },
+    "pc-2012-hl-q1-i": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Interprets thermometric property values on the Celsius scale."
+    },
+    "pc-2012-hl-q1-j": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "States kinetic theory assumptions for gases."
+    },
+    "pc-2012-hl-q10-a": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Explains magnesium's reactivity and natural occurrence."
+    },
+    "pc-2012-hl-q10-b": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Compares metals' reactivities with water."
+    },
+    "pc-2012-hl-q10-c": {
+      "headings": [
+        "c-oxidation-and-reduction"
+      ],
+      "how": "r2",
+      "reason": "Defines oxidation by electron loss."
+    },
+    "pc-2012-hl-q10-c-2": {
+      "headings": [
+        "c-oxidation-and-reduction"
+      ],
+      "how": "r2",
+      "reason": "Identifies the species reduced during magnesium extraction."
+    },
+    "pc-2012-hl-q10-c-3": {
+      "headings": [
+        "c-oxidation-and-reduction"
+      ],
+      "how": "r2",
+      "reason": "Defines reduction by electron gain."
+    },
+    "pc-2012-hl-q10-c-4": {
+      "headings": [
+        "c-oxidation-and-reduction"
+      ],
+      "how": "r2",
+      "reason": "Identifies the reducing agent."
+    },
+    "pc-2012-hl-q10-c-5": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Explains sacrificial protection using magnesium's greater reactivity."
+    },
+    "pc-2012-hl-q10-d": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Defines electrolysis as electrically driven chemical change."
+    },
+    "pc-2012-hl-q10-d-2": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "States Faraday's first law of electrolysis."
+    },
+    "pc-2012-hl-q10-d-3": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Writes the electrode reactions in magnesium chloride electrolysis."
+    },
+    "pc-2012-hl-q10-d-ii": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Uses Faraday's law to calculate deposited magnesium."
+    },
+    "pc-2012-hl-q12-a": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Identifies an atomic orbital from its shape."
+    },
+    "pc-2012-hl-q12-a-2": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Writes phosphorus's electron configuration."
+    },
+    "pc-2012-hl-q12-a-3": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Counts occupied atomic orbitals."
+    },
+    "pc-2012-hl-q12-a-i": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Defines an atomic energy level."
+    },
+    "pc-2012-hl-q12-a-ii": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Defines an atomic orbital."
+    },
+    "pc-2012-hl-q12-b": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Distinguishes strong and weak proton donors."
+    },
+    "pc-2012-hl-q12-b-2": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Identifies conjugate partners and a proton acceptor."
+    },
+    "pc-2012-hl-q12-b-i": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Defines a Brønsted-Lowry acid."
+    },
+    "pc-2012-hl-q12-b-ii": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Defines a conjugate acid-base pair."
+    },
+    "pc-2012-hl-q12-c": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Defines the mole and amount of substance."
+    },
+    "pc-2012-hl-q12-c-i": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Converts aluminium oxide mass into moles."
+    },
+    "pc-2012-hl-q12-c-ii": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Uses reaction stoichiometry to find water moles."
+    },
+    "pc-2012-hl-q12-c-iii": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Calculates product mass using reaction stoichiometry."
+    },
+    "pc-2012-hl-q12-d": {
+      "headings": [
+        "c-thermochemistry"
+      ],
+      "how": "r2",
+      "reason": "Defines the molar heat of combustion."
+    },
+    "pc-2012-hl-q12-d-2": {
+      "headings": [
+        "c-thermochemistry"
+      ],
+      "how": "r2",
+      "reason": "Combines reaction enthalpies using Hess's law."
+    },
+    "pc-2012-hl-q12-d-3": {
+      "headings": [
+        "c-organic-chemistry"
+      ],
+      "how": "r2",
+      "reason": "Names the displayed aromatic hydrocarbon."
+    },
+    "pc-2012-hl-q2": {
+      "headings": [
+        "p-work-energy-power"
+      ],
+      "how": "r2",
+      "reason": "Defines kinetic energy."
+    },
+    "pc-2012-hl-q2-2": {
+      "headings": [
+        "p-work-energy-power"
+      ],
+      "how": "r2",
+      "reason": "Defines power as the rate of doing work."
+    },
+    "pc-2012-hl-q2-3": {
+      "headings": [
+        "p-force-mass-momentum"
+      ],
+      "how": "r2",
+      "reason": "States Newton's second law."
+    },
+    "pc-2012-hl-q2-4": {
+      "headings": [
+        "p-force-mass-momentum"
+      ],
+      "how": "r2",
+      "reason": "Derives the newton from force, mass and acceleration."
+    },
+    "pc-2012-hl-q2-7": {
+      "headings": [
+        "p-work-energy-power"
+      ],
+      "how": "r2",
+      "reason": "Identifies energy conversions during braking."
+    },
+    "pc-2012-hl-q2-iii": {
+      "headings": [
+        "p-force-mass-momentum"
+      ],
+      "how": "r2",
+      "reason": "Calculates braking force using Newton's second law."
+    },
+    "pc-2012-hl-q2-iv": {
+      "headings": [
+        "p-work-energy-power"
+      ],
+      "how": "r2",
+      "reason": "Calculates braking power from work and elapsed time."
+    },
+    "pc-2012-hl-q4": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "States the gas pressure-volume relationship at constant temperature."
+    },
+    "pc-2012-hl-q4-2": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Describes an experiment verifying Boyle's gas law."
+    },
+    "pc-2012-hl-q4-3": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Distinguishes real and ideal gas behaviour."
+    },
+    "pc-2012-hl-q4-4": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Explains conditions for ideal gas behaviour."
+    },
+    "pc-2012-hl-q4-5": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Interprets absolute zero using gas volume and temperature."
+    },
+    "pc-2012-hl-q4-i": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Applies the ideal gas equation to measured gas data."
+    },
+    "pc-2012-hl-q4-ii": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Uses Boyle's gas law to deduce pressure."
+    },
+    "pc-2012-hl-q4-iii": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Identifies absolute zero on a temperature graph."
+    },
+    "pc-2012-hl-q6-a": {
+      "headings": [
+        "p-gravitation"
+      ],
+      "how": "r2",
+      "reason": "States Newton's inverse-square law of gravitation."
+    },
+    "pc-2012-hl-q6-a-2": {
+      "headings": [
+        "p-gravitation"
+      ],
+      "how": "r2",
+      "reason": "Measures gravitational acceleration experimentally."
+    },
+    "pc-2012-hl-q6-a-3": {
+      "headings": [
+        "p-gravitation"
+      ],
+      "how": "r2",
+      "reason": "Calculates gravitational attraction between two masses."
+    },
+    "pc-2012-hl-q7-a-i": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Counts neutrons from mass and atomic numbers."
+    },
+    "pc-2012-hl-q7-a-ii": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Counts electrons in a charged ion."
+    },
+    "pc-2012-hl-q7-b": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Defines first ionisation energy."
+    },
+    "pc-2012-hl-q7-c": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Relates diamond's hardness to its covalent network."
+    },
+    "pc-2012-hl-q7-d": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Interprets electronic energy levels and transition frequency."
+    },
+    "pc-2012-hl-q7-e": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Converts gas volume into moles and molecules."
+    },
+    "pc-2012-hl-q7-f": {
+      "headings": [
+        "c-thermochemistry"
+      ],
+      "how": "r2",
+      "reason": "Distinguishes heat release from heat absorption."
+    },
+    "pc-2012-hl-q7-h": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Calculates the pH of a strong base."
+    },
+    "pc-2012-hl-q7-i": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Writes the balanced sodium-water reaction equation."
+    },
+    "pc-2012-hl-q7-j": {
+      "headings": [
+        "c-oxides"
+      ],
+      "how": "r2",
+      "reason": "Identifies uses of sulfur dioxide and hydrogen peroxide."
+    },
+    "pc-2012-hl-q7-k": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Balances atoms in the supplied chemical equation."
+    },
+    "pc-2012-hl-q7-l": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Calculates percentage composition from relative formula mass."
+    },
+    "pc-2012-hl-q7-m": {
+      "headings": [
+        "c-organic-chemistry"
+      ],
+      "how": "r2",
+      "reason": "Draws a structural isomer of an alkane."
+    },
+    "pc-2012-hl-q7-n": {
+      "headings": [
+        "c-organic-chemistry"
+      ],
+      "how": "r2",
+      "reason": "Writes the photochemical substitution reaction of methane with chlorine."
+    },
+    "pc-2012-hl-q7-o": {
+      "headings": [
+        "c-organic-chemistry"
+      ],
+      "how": "r2",
+      "reason": "Draws the carbonyl functional group."
+    },
+    "pc-2012-hl-q8-b-3": {
+      "headings": [
+        "c-the-elements"
+      ],
+      "how": "r2",
+      "reason": "Identifies a characteristic property of transition metals."
+    },
+    "pc-2012-ol-q1-b": {
+      "headings": [
+        "p-work-energy-power"
+      ],
+      "how": "r2",
+      "reason": "Calculates mechanical work from force and displacement."
+    },
+    "pc-2012-ol-q1-c": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Converts Celsius temperature to kelvin."
+    },
+    "pc-2012-ol-q1-d": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Identifies a thermometric property."
+    },
+    "pc-2012-ol-q1-e": {
+      "headings": [
+        "p-refraction-and-lenses"
+      ],
+      "how": "r2",
+      "reason": "Identifies total internal reflection inside a prism."
+    },
+    "pc-2012-ol-q1-f": {
+      "headings": [
+        "p-reflection-and-mirrors"
+      ],
+      "how": "r2",
+      "reason": "Identifies a use of a concave mirror."
+    },
+    "pc-2012-ol-q1-g": {
+      "headings": [
+        "p-reflection-and-mirrors"
+      ],
+      "how": "r2",
+      "reason": "Completes the law of reflection."
+    },
+    "pc-2012-ol-q1-h": {
+      "headings": [
+        "p-conductors-insulators-and-electric-fields"
+      ],
+      "how": "r2",
+      "reason": "Draws the electric field of a positive charge."
+    },
+    "pc-2012-ol-q1-i": {
+      "headings": [
+        "p-conductors-insulators-and-electric-fields"
+      ],
+      "how": "r2",
+      "reason": "Identifies charge separation in Coulomb's law."
+    },
+    "pc-2012-ol-q1-j": {
+      "headings": [
+        "p-current-electricity"
+      ],
+      "how": "r2",
+      "reason": "Calculates the equivalent resistance of series resistors."
+    },
+    "pc-2012-ol-q1-k": {
+      "headings": [
+        "p-current-electricity"
+      ],
+      "how": "r2",
+      "reason": "Calculates electrical energy consumption in kilowatt-hours."
+    },
+    "pc-2012-ol-q1-m": {
+      "headings": [
+        "p-electromagnetic-induction-ac-dc-transformers"
+      ],
+      "how": "r2",
+      "reason": "Identifies a device that uses a transformer."
+    },
+    "pc-2012-ol-q1-n": {
+      "headings": [
+        "p-radioactivity"
+      ],
+      "how": "r2",
+      "reason": "Applies successive radioactive half-lives."
+    },
+    "pc-2012-ol-q1-o": {
+      "headings": [
+        "p-radioactivity"
+      ],
+      "how": "r2",
+      "reason": "States mass-energy equivalence."
+    },
+    "pc-2012-ol-q10-i": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Identifies an acid-base titration."
+    },
+    "pc-2012-ol-q10-ii": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Identifies the apparatus used for an acid-base titration."
+    },
+    "pc-2012-ol-q10-iii": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Describes correct pipette use in an acid-base titration."
+    },
+    "pc-2012-ol-q10-iv": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Explains an indicator's role in detecting neutralisation."
+    },
+    "pc-2012-ol-q10-v": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Identifies safety precautions for an acid-base titration."
+    },
+    "pc-2012-ol-q10-vi": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Completes the balanced neutralisation reaction equation."
+    },
+    "pc-2012-ol-q10-viii": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Explains improving the accuracy of an acid-base titration."
+    },
+    "pc-2012-ol-q11-ix": {
+      "headings": [
+        "c-thermochemistry"
+      ],
+      "how": "r2",
+      "reason": "Converts reaction enthalpy into molar heat of combustion."
+    },
+    "pc-2012-ol-q11-vii": {
+      "headings": [
+        "c-thermochemistry"
+      ],
+      "how": "r2",
+      "reason": "Identifies an exothermic reaction from its enthalpy change."
+    },
+    "pc-2012-ol-q11-viii": {
+      "headings": [
+        "c-thermochemistry"
+      ],
+      "how": "r2",
+      "reason": "Defines the heat of combustion."
+    },
+    "pc-2012-ol-q11-x": {
+      "headings": [
+        "c-oxides"
+      ],
+      "how": "r2",
+      "reason": "Identifies chemical tests for carbon dioxide."
+    },
+    "pc-2012-ol-q12-a": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Defines the mole as an amount of substance."
+    },
+    "pc-2012-ol-q12-a-2": {
+      "headings": [
+        "c-the-elements"
+      ],
+      "how": "r2",
+      "reason": "Describes magnesium's physical appearance."
+    },
+    "pc-2012-ol-q12-a-3": {
+      "headings": [
+        "c-the-elements"
+      ],
+      "how": "r2",
+      "reason": "Describes bromine's physical appearance."
+    },
+    "pc-2012-ol-q12-a-4": {
+      "headings": [
+        "c-the-elements"
+      ],
+      "how": "r2",
+      "reason": "Identifies a use of elemental magnesium."
+    },
+    "pc-2012-ol-q12-a-i": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Converts magnesium mass into moles."
+    },
+    "pc-2012-ol-q12-a-ii": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Calculates product mass using reaction stoichiometry."
+    },
+    "pc-2012-ol-q12-b-i": {
+      "headings": [
+        "c-oxides"
+      ],
+      "how": "r2",
+      "reason": "Identifies the formula of hydrogen peroxide."
+    },
+    "pc-2012-ol-q12-b-ii": {
+      "headings": [
+        "c-oxides"
+      ],
+      "how": "r2",
+      "reason": "Describes hydrogen peroxide's appearance."
+    },
+    "pc-2012-ol-q12-b-v": {
+      "headings": [
+        "c-the-elements"
+      ],
+      "how": "r2",
+      "reason": "Describes the identification test for oxygen."
+    },
+    "pc-2012-ol-q12-b-vi": {
+      "headings": [
+        "c-the-elements"
+      ],
+      "how": "r2",
+      "reason": "Identifies a commercial use of oxygen."
+    },
+    "pc-2012-ol-q12-c": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Defines a nonbonding electron pair."
+    },
+    "pc-2012-ol-q12-c-2": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Shows water's bonding and lone electron pairs."
+    },
+    "pc-2012-ol-q12-c-3": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Relates electron pairs to molecular shapes."
+    },
+    "pc-2012-ol-q2": {
+      "headings": [
+        "p-gravitation"
+      ],
+      "how": "r2",
+      "reason": "Describes experimental measurement of gravitational acceleration."
+    },
+    "pc-2012-ol-q2-2": {
+      "headings": [
+        "p-gravitation"
+      ],
+      "how": "r2",
+      "reason": "Improves accuracy when measuring gravitational acceleration."
+    },
+    "pc-2012-ol-q2-3": {
+      "headings": [
+        "p-force-mass-momentum"
+      ],
+      "how": "r2",
+      "reason": "Applies Newton's first law to constant velocity."
+    },
+    "pc-2012-ol-q2-i": {
+      "headings": [
+        "p-acceleration"
+      ],
+      "how": "r2",
+      "reason": "Defines acceleration as velocity change per unit time."
+    },
+    "pc-2012-ol-q2-iii": {
+      "headings": [
+        "p-acceleration"
+      ],
+      "how": "r2",
+      "reason": "Calculates acceleration from velocity change and time."
+    },
+    "pc-2012-ol-q2-iv": {
+      "headings": [
+        "p-force-mass-momentum"
+      ],
+      "how": "r2",
+      "reason": "Calculates net force from mass and acceleration."
+    },
+    "pc-2012-ol-q6-b": {
+      "headings": [
+        "p-light-waves-and-particles"
+      ],
+      "how": "r2",
+      "reason": "Identifies radiations in the electromagnetic spectrum."
+    },
+    "pc-2012-ol-q6-b-2": {
+      "headings": [
+        "p-conductors-insulators-and-electric-fields"
+      ],
+      "how": "r2",
+      "reason": "Describes electrostatic charging by induction."
+    },
+    "pc-2012-ol-q6-b-3": {
+      "headings": [
+        "p-light-waves-and-particles"
+      ],
+      "how": "r2",
+      "reason": "Identifies the photoelectric effect."
+    },
+    "pc-2012-ol-q6-b-4": {
+      "headings": [
+        "p-light-waves-and-particles"
+      ],
+      "how": "r2",
+      "reason": "Explains electron emission under ultraviolet illumination."
+    },
+    "pc-2012-ol-q6-c": {
+      "headings": [
+        "p-capacitor-and-capacitance"
+      ],
+      "how": "r2",
+      "reason": "Shows opposite charges on capacitor plates."
+    },
+    "pc-2012-ol-q6-c-2": {
+      "headings": [
+        "p-capacitor-and-capacitance"
+      ],
+      "how": "r2",
+      "reason": "Identifies factors determining capacitance."
+    },
+    "pc-2012-ol-q6-c-3": {
+      "headings": [
+        "p-capacitor-and-capacitance"
+      ],
+      "how": "r2",
+      "reason": "Identifies an application of capacitors."
+    },
+    "pc-2012-ol-q6-c-i": {
+      "headings": [
+        "p-capacitor-and-capacitance"
+      ],
+      "how": "r2",
+      "reason": "Calculates effective series capacitance."
+    },
+    "pc-2012-ol-q6-c-ii": {
+      "headings": [
+        "p-capacitor-and-capacitance"
+      ],
+      "how": "r2",
+      "reason": "Calculates effective parallel capacitance."
+    },
+    "pc-2012-ol-q6-d": {
+      "headings": [
+        "p-radioactivity"
+      ],
+      "how": "r2",
+      "reason": "States properties of alpha radiation."
+    },
+    "pc-2012-ol-q6-d-2": {
+      "headings": [
+        "p-radioactivity"
+      ],
+      "how": "r2",
+      "reason": "Identifies beta and gamma nuclear radiation."
+    },
+    "pc-2012-ol-q6-d-3": {
+      "headings": [
+        "p-radioactivity"
+      ],
+      "how": "r2",
+      "reason": "Identifies applications of nuclear radiation."
+    },
+    "pc-2012-ol-q7-b": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "States a proton's properties."
+    },
+    "pc-2012-ol-q7-c": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Calculates neutron number from isotope notation."
+    },
+    "pc-2012-ol-q7-d": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Identifies emission during an electronic energy transition."
+    },
+    "pc-2012-ol-q7-f": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Calculates percentage composition from relative formula mass."
+    },
+    "pc-2012-ol-q7-h": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Describes electrolysis of acidified water."
+    },
+    "pc-2012-ol-q7-i": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Completes and balances the carbonate-acid reaction."
+    },
+    "pc-2012-ol-q7-j": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Calculates the pH of nitric acid."
+    },
+    "pc-2012-ol-q7-k": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Orders metals by activity."
+    },
+    "pc-2012-ol-q7-l": {
+      "headings": [
+        "c-oxides"
+      ],
+      "how": "r2",
+      "reason": "Identifies an oxide with amphoteric properties."
+    },
+    "pc-2012-ol-q7-m": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Converts moles into molecule count using Avogadro's constant."
+    },
+    "pc-2012-ol-q7-n": {
+      "headings": [
+        "c-organic-chemistry"
+      ],
+      "how": "r2",
+      "reason": "Identifies a member of the alkene homologous series."
+    },
+    "pc-2012-ol-q7-o": {
+      "headings": [
+        "c-organic-chemistry"
+      ],
+      "how": "r2",
+      "reason": "Identifies benzene from its aromatic structure."
+    },
+    "pc-2012-ol-q8-a": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Defines an atomic orbital."
+    },
+    "pc-2012-ol-q8-a-2": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Writes sodium's electron configuration."
+    },
+    "pc-2012-ol-q8-a-i": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Draws the shape of an s orbital."
+    },
+    "pc-2012-ol-q8-a-ii": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Draws the shape of a p orbital."
+    },
+    "pc-2012-ol-q8-c": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Identifies the greatest electronegativity in the periodic table."
+    },
+    "pc-2012-ol-q8-c-2": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Explains why nonbonding argon lacks an electronegativity value."
+    },
+    "pc-2012-ol-q9-b": {
+      "headings": [
+        "c-oxidation-and-reduction"
+      ],
+      "how": "r2",
+      "reason": "Defines oxidation and reduction by electron transfer."
+    },
+    "pc-2012-ol-q9-b-2": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Writes and balances magnesium's reaction with oxygen."
+    },
+    "pc-2012-ol-q9-b-3": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Completes the copper oxide-hydrogen reaction equation."
+    },
+    "pc-2012-ol-q9-b-i": {
+      "headings": [
+        "c-oxidation-and-reduction"
+      ],
+      "how": "r2",
+      "reason": "Identifies the oxidised substance."
+    },
+    "pc-2012-ol-q9-b-ii": {
+      "headings": [
+        "c-oxidation-and-reduction"
+      ],
+      "how": "r2",
+      "reason": "Identifies the reduced substance."
+    },
+    "pc-2013-hl-q1-h": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "States Boyle's gas law."
+    },
+    "pc-2013-hl-q1-i": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Defines and exemplifies a thermometric property."
+    },
+    "pc-2013-hl-q10-a": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Orders metals by electrochemical reactivity."
+    },
+    "pc-2013-hl-q10-a-2": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Connects low metal reactivity with occurrence free in nature."
+    },
+    "pc-2013-hl-q10-b-2": {
+      "headings": [
+        "c-the-elements"
+      ],
+      "how": "r2",
+      "reason": "Identifies transition metals."
+    },
+    "pc-2013-hl-q10-b-3": {
+      "headings": [
+        "c-the-elements"
+      ],
+      "how": "r2",
+      "reason": "States characteristic properties of transition metals."
+    },
+    "pc-2013-hl-q10-c-2": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Explains galvanising and sacrificial protection."
+    },
+    "pc-2013-hl-q10-d": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Writes and balances the sodium-water reaction."
+    },
+    "pc-2013-hl-q10-e": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Describes observations from a zinc-copper electrochemical cell."
+    },
+    "pc-2013-hl-q10-e-2": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Explains simple-cell observations using relative metal reactivity."
+    },
+    "pc-2013-hl-q10-f": {
+      "headings": [
+        "c-oxidation-and-reduction"
+      ],
+      "how": "r2",
+      "reason": "Identifies reducing agents in the displayed reactions."
+    },
+    "pc-2013-hl-q10-f-i": {
+      "headings": [
+        "c-oxidation-and-reduction"
+      ],
+      "how": "r2",
+      "reason": "Defines oxidation by electron loss."
+    },
+    "pc-2013-hl-q10-f-ii": {
+      "headings": [
+        "c-oxidation-and-reduction"
+      ],
+      "how": "r2",
+      "reason": "Defines reduction by electron gain."
+    },
+    "pc-2013-hl-q12-b": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Identifies the cathode in water electrolysis."
+    },
+    "pc-2013-hl-q12-b-2": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Identifies the gas produced at the cathode."
+    },
+    "pc-2013-hl-q12-b-3": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Writes the cathodic half-reaction for water electrolysis."
+    },
+    "pc-2013-hl-q12-b-4": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Uses Faraday's law to calculate electrolytic gas yield."
+    },
+    "pc-2013-hl-q12-c-i-iii": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Calculates reactant moles, product mass and molecule count stoichiometrically."
+    },
+    "pc-2013-hl-q12-d": {
+      "headings": [
+        "c-thermochemistry"
+      ],
+      "how": "r2",
+      "reason": "States Hess's law of reaction enthalpy."
+    },
+    "pc-2013-hl-q12-d-2": {
+      "headings": [
+        "c-thermochemistry"
+      ],
+      "how": "r2",
+      "reason": "Calculates reaction enthalpy from heats of formation."
+    },
+    "pc-2013-hl-q12-d-3": {
+      "headings": [
+        "c-oxides"
+      ],
+      "how": "r2",
+      "reason": "Compares harmful properties of gaseous oxides."
+    },
+    "pc-2013-hl-q2-a-ii": {
+      "headings": [
+        "p-work-energy-power"
+      ],
+      "how": "r2",
+      "reason": "Defines potential energy."
+    },
+    "pc-2013-hl-q2-b": {
+      "headings": [
+        "p-work-energy-power"
+      ],
+      "how": "r2",
+      "reason": "States conservation of energy."
+    },
+    "pc-2013-hl-q2-c-i": {
+      "headings": [
+        "p-work-energy-power"
+      ],
+      "how": "r2",
+      "reason": "Identifies energy conversions during falling."
+    },
+    "pc-2013-hl-q2-c-ii": {
+      "headings": [
+        "p-work-energy-power"
+      ],
+      "how": "r2",
+      "reason": "Identifies energy conversions during impact."
+    },
+    "pc-2013-hl-q2-c-iii": {
+      "headings": [
+        "p-work-energy-power"
+      ],
+      "how": "r2",
+      "reason": "Identifies energy conversions during upward motion."
+    },
+    "pc-2013-hl-q2-e-iv": {
+      "headings": [
+        "p-acceleration"
+      ],
+      "how": "r2",
+      "reason": "Calculates maximum height under constant gravitational acceleration."
+    },
+    "pc-2013-hl-q3-a": {
+      "headings": [
+        "p-reflection-and-mirrors"
+      ],
+      "how": "r2",
+      "reason": "States the laws of reflection."
+    },
+    "pc-2013-hl-q3-b": {
+      "headings": [
+        "p-reflection-and-mirrors"
+      ],
+      "how": "r2",
+      "reason": "Distinguishes real and virtual image formation."
+    },
+    "pc-2013-hl-q3-c": {
+      "headings": [
+        "p-reflection-and-mirrors"
+      ],
+      "how": "r2",
+      "reason": "Constructs the ray diagram for a convex mirror."
+    },
+    "pc-2013-hl-q3-d-i-vi": {
+      "headings": [
+        "p-reflection-and-mirrors"
+      ],
+      "how": "r2",
+      "reason": "Measures convex-mirror focal length using image positions and parallax."
+    },
+    "pc-2013-hl-q3-e": {
+      "headings": [
+        "p-reflection-and-mirrors"
+      ],
+      "how": "r2",
+      "reason": "Compares convex and plane mirrors for driving."
+    },
+    "pc-2013-hl-q3-f-i": {
+      "headings": [
+        "p-reflection-and-mirrors"
+      ],
+      "how": "r2",
+      "reason": "Calculates image distance using the mirror equation."
+    },
+    "pc-2013-hl-q3-f-ii": {
+      "headings": [
+        "p-reflection-and-mirrors"
+      ],
+      "how": "r2",
+      "reason": "Calculates mirror magnification."
+    },
+    "pc-2013-hl-q4-a": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "States assumptions of the kinetic theory of gases."
+    },
+    "pc-2013-hl-q4-a-2": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Defines an ideal gas."
+    },
+    "pc-2013-hl-q4-a-3": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Compares real and ideal gas behaviour."
+    },
+    "pc-2013-hl-q4-a-4": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Demonstrates Brownian motion as evidence of molecular motion."
+    },
+    "pc-2013-hl-q4-b": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Graphs the gas volume-temperature relationship in Charles's law."
+    },
+    "pc-2013-hl-q4-b-2": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Relates absolute zero to Charles's gas law."
+    },
+    "pc-2013-hl-q4-c": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Uses Charles's law to calculate gas temperature."
+    },
+    "pc-2013-hl-q4-c-2": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Uses the ideal gas equation to calculate gas amount."
+    },
+    "pc-2013-hl-q4-c-3": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Calculates atmospheric pressure using the gas laws."
+    },
+    "pc-2013-hl-q5-c": {
+      "headings": [
+        "p-current-electricity"
+      ],
+      "how": "r2",
+      "reason": "Calculates electrical current from power and voltage."
+    },
+    "pc-2013-hl-q6-a-3": {
+      "headings": [
+        "p-gravitation"
+      ],
+      "how": "r2",
+      "reason": "Measures gravitational acceleration experimentally."
+    },
+    "pc-2013-hl-q6-a-4": {
+      "headings": [
+        "p-gravitation"
+      ],
+      "how": "r2",
+      "reason": "States Newton's universal law of gravitation."
+    },
+    "pc-2013-hl-q6-a-5": {
+      "headings": [
+        "p-gravitation"
+      ],
+      "how": "r2",
+      "reason": "Calculates gravitational attraction between the earth and an apple."
+    },
+    "pc-2013-hl-q7-a": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Identifies metal ions from characteristic atomic emission colours."
+    },
+    "pc-2013-hl-q7-b": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Defines relative atomic mass using isotopes or carbon-12."
+    },
+    "pc-2013-hl-q7-c": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Interprets electron quantum numbers."
+    },
+    "pc-2013-hl-q7-d": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Explains periodic ionisation-energy and atomic-radius trends."
+    },
+    "pc-2013-hl-q7-e": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Explains electrical conduction using metallic bonding."
+    },
+    "pc-2013-hl-q7-f": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Identifies molecular dipole moments from bonding and shape."
+    },
+    "pc-2013-hl-q7-g": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Calculates percentage composition from relative formula mass."
+    },
+    "pc-2013-hl-q7-h": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Defines valency in terms of bonding capacity."
+    },
+    "pc-2013-hl-q7-i-i": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Identifies a conjugate acid by adding a proton."
+    },
+    "pc-2013-hl-q7-i-ii": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Identifies a conjugate base by removing a proton."
+    },
+    "pc-2013-hl-q7-j": {
+      "headings": [
+        "c-oxides"
+      ],
+      "how": "r2",
+      "reason": "Identifies basic and amphoteric oxides."
+    },
+    "pc-2013-hl-q7-k": {
+      "headings": [
+        "c-thermochemistry"
+      ],
+      "how": "r2",
+      "reason": "Defines the molar heat of solution."
+    },
+    "pc-2013-hl-q7-l": {
+      "headings": [
+        "c-organic-chemistry"
+      ],
+      "how": "r2",
+      "reason": "Connects cooling water correctly to a distillation condenser."
+    },
+    "pc-2013-hl-q7-m": {
+      "headings": [
+        "c-organic-chemistry"
+      ],
+      "how": "r2",
+      "reason": "Defines an organic functional group."
+    },
+    "pc-2013-hl-q7-n": {
+      "headings": [
+        "c-organic-chemistry"
+      ],
+      "how": "r2",
+      "reason": "Explains photochemical initiation of methane chlorination."
+    },
+    "pc-2013-hl-q7-o": {
+      "headings": [
+        "c-organic-chemistry"
+      ],
+      "how": "r2",
+      "reason": "Draws the molecular structure of an ester."
+    },
+    "pc-2013-hl-q8-a": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Shows electron transfer forming an ionic compound."
+    },
+    "pc-2013-hl-q8-a-2": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Describes sodium chloride's ionic lattice."
+    },
+    "pc-2013-hl-q8-b": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Uses electronegativity difference to classify a bond."
+    },
+    "pc-2013-hl-q8-b-2": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Uses electron-pair repulsion to predict molecular shape."
+    },
+    "pc-2013-hl-q8-b-3": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "States the bond angle of water."
+    },
+    "pc-2013-hl-q8-b-4": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Identifies intermolecular bonding in ice."
+    },
+    "pc-2013-hl-q8-b-5": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Explains hydrogen bonding between water molecules."
+    },
+    "pc-2013-hl-q8-c-i": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Explains ionic crystal solubility in polar water."
+    },
+    "pc-2013-hl-q8-d": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Classifies diamond's covalent crystal structure."
+    },
+    "pc-2013-hl-q8-d-2": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Identifies particles occupying diamond's lattice points."
+    },
+    "pc-2013-hl-q8-d-3": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Relates diamond's hardness to its covalent network."
+    },
+    "pc-2013-ol-q1-a": {
+      "headings": [
+        "p-speed-displacement-velocity"
+      ],
+      "how": "r2",
+      "reason": "Calculates distance from constant speed and time."
+    },
+    "pc-2013-ol-q1-b": {
+      "headings": [
+        "p-force-mass-momentum"
+      ],
+      "how": "r2",
+      "reason": "Calculates force using Newton's second law."
+    },
+    "pc-2013-ol-q1-c": {
+      "headings": [
+        "p-gravitation"
+      ],
+      "how": "r2",
+      "reason": "Identifies the universal gravitational constant."
+    },
+    "pc-2013-ol-q1-d": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "States Boyle's gas pressure-volume law."
+    },
+    "pc-2013-ol-q1-e": {
+      "headings": [
+        "p-refraction-and-lenses"
+      ],
+      "how": "r2",
+      "reason": "Draws refraction through a converging lens."
+    },
+    "pc-2013-ol-q1-f": {
+      "headings": [
+        "p-light-waves-and-particles"
+      ],
+      "how": "r2",
+      "reason": "Identifies dispersion into component colours."
+    },
+    "pc-2013-ol-q1-g": {
+      "headings": [
+        "p-light-waves-and-particles"
+      ],
+      "how": "r2",
+      "reason": "Identifies the photoelectric effect."
+    },
+    "pc-2013-ol-q1-h": {
+      "headings": [
+        "p-capacitor-and-capacitance"
+      ],
+      "how": "r2",
+      "reason": "Identifies how to increase capacitance."
+    },
+    "pc-2013-ol-q1-j": {
+      "headings": [
+        "p-current-electricity"
+      ],
+      "how": "r2",
+      "reason": "Calculates current from electrical power and voltage."
+    },
+    "pc-2013-ol-q1-k": {
+      "headings": [
+        "p-current-electricity"
+      ],
+      "how": "r2",
+      "reason": "Calculates electrical energy use in kilowatt-hours."
+    },
+    "pc-2013-ol-q1-m": {
+      "headings": [
+        "p-capacitor-and-capacitance"
+      ],
+      "how": "r2",
+      "reason": "Adds parallel capacitances."
+    },
+    "pc-2013-ol-q1-n": {
+      "headings": [
+        "p-radioactivity"
+      ],
+      "how": "r2",
+      "reason": "Identifies shielding for nuclear radiation."
+    },
+    "pc-2013-ol-q1-o": {
+      "headings": [
+        "p-radioactivity"
+      ],
+      "how": "r2",
+      "reason": "Describes nuclei combining in nuclear fusion."
+    },
+    "pc-2013-ol-q11-c": {
+      "headings": [
+        "c-thermochemistry"
+      ],
+      "how": "r2",
+      "reason": "Defines the heat of combustion."
+    },
+    "pc-2013-ol-q11-c-2": {
+      "headings": [
+        "c-thermochemistry"
+      ],
+      "how": "r2",
+      "reason": "Calculates heat release from molar combustion enthalpy."
+    },
+    "pc-2013-ol-q11-d": {
+      "headings": [
+        "c-oxides"
+      ],
+      "how": "r2",
+      "reason": "Describes a chemical test for carbon dioxide."
+    },
+    "pc-2013-ol-q12-a": {
+      "headings": [
+        "c-organic-chemistry"
+      ],
+      "how": "r2",
+      "reason": "Describes ethanol's physical appearance."
+    },
+    "pc-2013-ol-q12-a-2": {
+      "headings": [
+        "c-the-elements"
+      ],
+      "how": "r2",
+      "reason": "Describes sodium's physical appearance."
+    },
+    "pc-2013-ol-q12-a-i": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Converts ethanol mass into moles."
+    },
+    "pc-2013-ol-q12-a-ii": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Calculates sodium mass using reaction stoichiometry."
+    },
+    "pc-2013-ol-q12-a-iii": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Calculates hydrogen yield from the reaction's mole ratio."
+    },
+    "pc-2013-ol-q12-b": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Completes properties of the three subatomic particles."
+    },
+    "pc-2013-ol-q12-b-2": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Counts protons and neutrons from atomic and mass numbers."
+    },
+    "pc-2013-ol-q12-b-3": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Writes fluorine's electron configuration."
+    },
+    "pc-2013-ol-q12-c": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Defines the electrochemical series."
+    },
+    "pc-2013-ol-q12-c-2": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Compares metal reactivities with water."
+    },
+    "pc-2013-ol-q12-c-3": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Identifies a metal below copper in the activity series."
+    },
+    "pc-2013-ol-q2-a-2": {
+      "headings": [
+        "p-acceleration"
+      ],
+      "how": "r2",
+      "reason": "Defines acceleration."
+    },
+    "pc-2013-ol-q2-a-i": {
+      "headings": [
+        "p-acceleration"
+      ],
+      "how": "r2",
+      "reason": "Calculates acceleration from velocity change and time."
+    },
+    "pc-2013-ol-q2-a-iii": {
+      "headings": [
+        "p-acceleration"
+      ],
+      "how": "r2",
+      "reason": "Calculates travel time under constant acceleration."
+    },
+    "pc-2013-ol-q2-b-4": {
+      "headings": [
+        "p-force-mass-momentum"
+      ],
+      "how": "r2",
+      "reason": "Shows the forces balancing on a stationary person."
+    },
+    "pc-2013-ol-q6-b": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "States assumptions of the kinetic theory of gases."
+    },
+    "pc-2013-ol-q6-b-2": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Describes experimental demonstration of Brownian motion."
+    },
+    "pc-2013-ol-q6-b-3": {
+      "headings": [
+        "p-heat"
+      ],
+      "how": "r2",
+      "reason": "Interprets Brownian motion as evidence for molecular motion."
+    },
+    "pc-2013-ol-q6-c": {
+      "headings": [
+        "p-light-waves-and-particles"
+      ],
+      "how": "r2",
+      "reason": "Defines wavelength in a light-wave experiment."
+    },
+    "pc-2013-ol-q6-c-2": {
+      "headings": [
+        "p-light-waves-and-particles"
+      ],
+      "how": "r2",
+      "reason": "Identifies a monochromatic light source."
+    },
+    "pc-2013-ol-q6-c-3": {
+      "headings": [
+        "p-light-waves-and-particles"
+      ],
+      "how": "r2",
+      "reason": "Identifies measurements for determining wavelength by interference."
+    },
+    "pc-2013-ol-q6-c-4": {
+      "headings": [
+        "p-light-waves-and-particles"
+      ],
+      "how": "r2",
+      "reason": "Shows wave superposition producing interference."
+    },
+    "pc-2013-ol-q6-d": {
+      "headings": [
+        "p-radioactivity"
+      ],
+      "how": "r2",
+      "reason": "Defines radioactivity and half-life."
+    },
+    "pc-2013-ol-q6-d-2": {
+      "headings": [
+        "p-radioactivity"
+      ],
+      "how": "r2",
+      "reason": "States a property of alpha radiation."
+    },
+    "pc-2013-ol-q6-d-3": {
+      "headings": [
+        "p-radioactivity"
+      ],
+      "how": "r2",
+      "reason": "Calculates the fraction remaining after two half-lives."
+    },
+    "pc-2013-ol-q6-d-4": {
+      "headings": [
+        "p-radioactivity"
+      ],
+      "how": "r2",
+      "reason": "States precautions for handling radioactive sources."
+    },
+    "pc-2013-ol-q7-a": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "States the maximum electron occupancy of an orbital."
+    },
+    "pc-2013-ol-q7-b": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Defines isotopes through proton and neutron numbers."
+    },
+    "pc-2013-ol-q7-c": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Compares elements' electronegativities."
+    },
+    "pc-2013-ol-q7-d": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Identifies a low-reactivity metal occurring free in nature."
+    },
+    "pc-2013-ol-q7-e": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Identifies a molecule with a dipole moment."
+    },
+    "pc-2013-ol-q7-f": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Converts elemental mass into atoms using Avogadro's constant."
+    },
+    "pc-2013-ol-q7-g": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Calculates percentage composition from relative formula mass."
+    },
+    "pc-2013-ol-q7-i": {
+      "headings": [
+        "c-acids-and-bases"
+      ],
+      "how": "r2",
+      "reason": "Calculates the pH of hydrochloric acid."
+    },
+    "pc-2013-ol-q7-j": {
+      "headings": [
+        "c-thermochemistry"
+      ],
+      "how": "r2",
+      "reason": "Defines an endothermic reaction."
+    },
+    "pc-2013-ol-q7-k": {
+      "headings": [
+        "c-thermochemistry"
+      ],
+      "how": "r2",
+      "reason": "States Hess's law."
+    },
+    "pc-2013-ol-q7-l": {
+      "headings": [
+        "c-chemical-equations"
+      ],
+      "how": "r2",
+      "reason": "Completes and balances the magnesium carbonate-acid reaction."
+    },
+    "pc-2013-ol-q7-n": {
+      "headings": [
+        "c-organic-chemistry"
+      ],
+      "how": "r2",
+      "reason": "Identifies uses of ethanoic acid."
+    },
+    "pc-2013-ol-q7-o": {
+      "headings": [
+        "c-organic-chemistry"
+      ],
+      "how": "r2",
+      "reason": "States benzene's molecular formula."
+    },
+    "pc-2013-ol-q8-a": {
+      "headings": [
+        "c-atomic-theory"
+      ],
+      "how": "r2",
+      "reason": "Shows electron shells in a chlorine atom."
+    },
+    "pc-2013-ol-q8-a-3": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Shows electron sharing in a chlorine molecule."
+    },
+    "pc-2013-ol-q8-a-4": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "States the shape of a diatomic molecule."
+    },
+    "pc-2013-ol-q8-a-5": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Relates chlorine's gaseous state to weak intermolecular forces."
+    },
+    "pc-2013-ol-q8-b-4": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "Identifies ionic bonding in sodium chloride."
+    },
+    "pc-2013-ol-q8-b-5": {
+      "headings": [
+        "c-bonding-and-molecular-theory"
+      ],
+      "how": "r2",
+      "reason": "States characteristic properties of ionic substances."
+    },
+    "pc-2013-ol-q9-a": {
+      "headings": [
+        "c-oxidation-and-reduction"
+      ],
+      "how": "r2",
+      "reason": "Defines oxidation and reduction by electron transfer."
+    },
+    "pc-2013-ol-q9-a-2": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Selects suitable electrodes for water electrolysis."
+    },
+    "pc-2013-ol-q9-a-3": {
+      "headings": [
+        "c-electrochemistry-and-the-activity-series"
+      ],
+      "how": "r2",
+      "reason": "Identifies products of water electrolysis."
+    }
+  },
+  "disagreements": {
+    "pc-2012-hl-q10-d-4": {
+      "first": {
+        "headings": [
+          "c-electrochemistry-and-the-activity-series"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "bdfa0362780fc3d46cfbdab77d02c50bfa76704fd9696ee4f1b42df608d3e2a8"
+      },
+      "second": {
+        "headings": [
+          "c-bonding-and-molecular-theory"
+        ],
+        "reason": "Mobile ions allow molten magnesium chloride to conduct.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2012-hl-q10-d-i": {
+      "first": {
+        "headings": [
+          "c-electrochemistry-and-the-activity-series"
+        ],
+        "reason": "calculates charge passed during electrolysis",
+        "cardSha256": "8716acc7d7bfb524a63ad084255bccd484c70954e644d13c7c0db65d109ab569"
+      },
+      "second": {
+        "headings": [
+          "p-current-electricity"
+        ],
+        "reason": "Calculates charge from current and time.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2012-hl-q12-c-2": {
+      "first": {
+        "headings": [
+          "c-oxides"
+        ],
+        "reason": "explains the amphoteric character of aluminium oxide",
+        "cardSha256": "1e4a7fef000ce4340af50fb5a5e4951374bcc5bb6d054eb0cc63711180604ae8"
+      },
+      "second": {
+        "headings": [
+          "c-acids-and-bases"
+        ],
+        "reason": "Defines amphoteric behaviour as both acidic and basic.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2012-hl-q2-5": {
+      "first": {
+        "headings": [
+          "p-acceleration"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "0bbd5b862daec5e952df1bf6e5bcdf182d9dc9f9dc017342f11ed62943cef0f2"
+      },
+      "second": {
+        "headings": [
+          "p-force-mass-momentum"
+        ],
+        "reason": "Selects apparatus to investigate Newton's second law.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2012-hl-q2-6": {
+      "first": {
+        "headings": [
+          "p-acceleration"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "3eff545f7ce26282e064e051333d780d427da1c4ac64ad5178c0ac98e2aab728"
+      },
+      "second": {
+        "headings": [
+          "p-force-mass-momentum"
+        ],
+        "reason": "Establishes the force-acceleration relationship at constant mass.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2012-hl-q6-a-4": {
+      "first": {
+        "headings": [
+          "p-gravitation"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "5397a23541d5e6dc38fbaa2388bd81069044a4f91a69ad75cc5da2475e283642"
+      },
+      "second": {
+        "headings": [
+          "p-force-mass-momentum"
+        ],
+        "reason": "Explains why friction prevents motion under a small force.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2012-hl-q7-g": {
+      "first": {
+        "headings": [
+          "c-chlorides"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "d392d161411ed78c7f71e793248ca7598d6221d647b5eac5d95f0c1f3c111a22"
+      },
+      "second": {
+        "headings": [
+          "c-bonding-and-molecular-theory"
+        ],
+        "reason": "Explains ionic conduction through mobile ions.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2012-ol-q1-a": {
+      "first": {
+        "headings": [
+          "p-pressure-moments-gravity"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "e934483d0f1ee67813f37004145c8c0263989d83474d0aed3ce7afbc95aff5b9"
+      },
+      "second": {
+        "headings": [
+          "p-gravitation"
+        ],
+        "reason": "Calculates weight from mass and gravitational acceleration.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2012-ol-q1-l": {
+      "first": {
+        "headings": [
+          "p-electromagnetic-induction-ac-dc-transformers"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "340461118e1934af0430d47c7149519f0452f508a9844f515517b57d028ab26a"
+      },
+      "second": {
+        "headings": [
+          "p-current-electricity"
+        ],
+        "reason": "Explains reducing resistive losses during electricity transmission.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2012-ol-q10-vii": {
+      "first": {
+        "headings": [
+          "c-acids-and-bases"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "4b0fbe76ff933b3f4bfb398ba41a348749f1e97eac8b0b9d9e1f4a52869b9013"
+      },
+      "second": {
+        "headings": [
+          "c-chemical-equations"
+        ],
+        "reason": "Calculates solution concentration using titration stoichiometry.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": [
+          {
+            "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q10-i-paper.png",
+            "sha256": "207fd333996b2d1b77f8b29eac98bb2823de4fe1924da93491f2fb9c41b9ebb9",
+            "kind": "original source crop actually viewed"
+          },
+          {
+            "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q10-vii-scheme.png",
+            "sha256": "22694eb064f58457ccb9e47ee265ae4069c2c87966729be0485f9549dcd5e198",
+            "kind": "original source crop actually viewed"
+          }
+        ]
+      }
+    },
+    "pc-2012-ol-q12-b-iii": {
+      "first": {
+        "headings": [
+          "c-oxides"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "02e8ac40e50aa2fbf402a7f88bc65eac5eb3f0107dd4a513edcb4048ccb73af1"
+      },
+      "second": {
+        "headings": [
+          "c-the-elements"
+        ],
+        "reason": "Identifies the catalyst in laboratory oxygen preparation.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": [
+          {
+            "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q12-b-iii-paper.png",
+            "sha256": "b0853a3ab17a31eecbd6f27cb3dce885ffbe674994cd7a347711f89c24814957",
+            "kind": "original source crop actually viewed"
+          }
+        ]
+      }
+    },
+    "pc-2012-ol-q12-b-iv": {
+      "first": {
+        "headings": [
+          "c-oxides"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "8a74d2fd943ef5c3721821cf9a3cbaaefbf3eedfeb0a9e85e75e5f6094741002"
+      },
+      "second": {
+        "headings": [
+          "c-the-elements"
+        ],
+        "reason": "Explains the catalyst's role in preparing oxygen.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": [
+          {
+            "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-ol-q12-b-iii-paper.png",
+            "sha256": "b0853a3ab17a31eecbd6f27cb3dce885ffbe674994cd7a347711f89c24814957",
+            "kind": "original source crop actually viewed"
+          }
+        ]
+      }
+    },
+    "pc-2012-ol-q7-e": {
+      "first": {
+        "headings": [
+          "c-bonding-and-molecular-theory"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "7a96b70c472a3204b67b1e1cfee1318b960dd3bd2844d0ffdd2ccfc5d6c019e3"
+      },
+      "second": {
+        "headings": [
+          "c-the-elements"
+        ],
+        "reason": "Defines allotropy of an element.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2012-ol-q9-b-ii-2": {
+      "first": {
+        "headings": [
+          "c-oxides"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "a6be4edf8088ae90b20359d8e70cf93ddc1510865d320e907a17ab60158aa33a"
+      },
+      "second": {
+        "headings": [
+          "c-oxidation-and-reduction"
+        ],
+        "reason": "Identifies the colour change when copper oxide is reduced.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2013-hl-q10-c": {
+      "first": {
+        "headings": [
+          "c-oxides"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "66233be58eca788958ba15b8fcb91b8bcb256ba874a58138c32ae698e4cf880f"
+      },
+      "second": {
+        "headings": [
+          "c-electrochemistry-and-the-activity-series"
+        ],
+        "reason": "Explains oxide-layer protection against metal corrosion.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2013-hl-q12-c": {
+      "first": {
+        "headings": [
+          "c-oxides"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "ecba802aa445c7ba7e765a7a479fa7f0adccd7bf7f2b45756f12b3703ac59057"
+      },
+      "second": {
+        "headings": [
+          "c-the-elements"
+        ],
+        "reason": "Explains aluminium's reaction with sodium hydroxide during storage.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2013-hl-q6-a": {
+      "first": {
+        "headings": [
+          "p-pressure-moments-gravity"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "5a18338cf75a0b549cdaa110ad9b4b2279de3722e68a07e954b7dbf16e3d942f"
+      },
+      "second": {
+        "headings": [
+          "p-gravitation"
+        ],
+        "reason": "Defines weight as gravitational force.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2013-hl-q6-a-2": {
+      "first": {
+        "headings": [
+          "p-pressure-moments-gravity"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "cf1e72426bfb41fe00bdf51852fc4db17333e34b61d7a2733fdadae3aca84e02"
+      },
+      "second": {
+        "headings": [
+          "p-gravitation"
+        ],
+        "reason": "Calculates an apple's weight.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2013-hl-q8-c-ii": {
+      "first": {
+        "headings": [
+          "c-chlorides"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "3c246784821fa2bcd021f787f26563d3eed872c29a439563ff173048d497d058"
+      },
+      "second": {
+        "headings": [
+          "c-bonding-and-molecular-theory"
+        ],
+        "reason": "Explains ionic conduction by mobile dissolved ions.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2013-ol-q1-i": {
+      "first": {
+        "headings": [
+          "p-current-electricity"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "15544a474f5dd16757fbb10f6d5b80153252d51db9827a06e23c41f4f89dd2a8"
+      },
+      "second": {
+        "headings": [
+          "p-electromagnetic-induction-ac-dc-transformers"
+        ],
+        "reason": "Identifies apparatus for producing an electromagnet.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2013-ol-q1-l": {
+      "first": {
+        "headings": [
+          "p-current-electricity"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "0cb76c11d3b43595fbeab6f7c71bb7b98510ac1e14beeee73fbc0b6b909e088c"
+      },
+      "second": {
+        "headings": [
+          "p-electromagnetic-induction-ac-dc-transformers"
+        ],
+        "reason": "Explains the magnetic force on a current-carrying conductor.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2013-ol-q2-b-i": {
+      "first": {
+        "headings": [
+          "p-pressure-moments-gravity"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "1eb22334425c54c40de8fc0bc2c2663416a67ade95fee22b63ee5c119bbe6ae6"
+      },
+      "second": {
+        "headings": [
+          "p-gravitation"
+        ],
+        "reason": "Calculates weight from mass and gravitational acceleration.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2013-ol-q8-b": {
+      "first": {
+        "headings": [
+          "c-bonding-and-molecular-theory"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "0236876ba8970316fa159acb89fe8cf1c4a4cf57139bbbe1272010e6624c1fe3"
+      },
+      "second": {
+        "headings": [
+          "c-atomic-theory"
+        ],
+        "reason": "Explains ion formation by electron gain or loss.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2013-ol-q8-b-2": {
+      "first": {
+        "headings": [
+          "c-chlorides"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "8448b3b847f030feb2a5ab270494d111574d37404931a4fc88c9f6a380825780"
+      },
+      "second": {
+        "headings": [
+          "c-bonding-and-molecular-theory"
+        ],
+        "reason": "Identifies cations in an ionic crystal.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2013-ol-q8-b-3": {
+      "first": {
+        "headings": [
+          "c-chlorides"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "8e07318412d735fb0a15d43a8ea037189f03d521b6e65a250635b63d9269244e"
+      },
+      "second": {
+        "headings": [
+          "c-atomic-theory"
+        ],
+        "reason": "Explains ionic size using occupied electron shells.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    },
+    "pc-2013-ol-q9-a-4": {
+      "first": {
+        "headings": [
+          "c-electrochemistry-and-the-activity-series"
+        ],
+        "reason": "Owner reviewed all asks; retained this canonical heading in the recorded batch review.",
+        "cardSha256": "bc22ab2b2831b64fa1ff2086318526dd9c3a8bb839214c8fb6165ad322310301"
+      },
+      "second": {
+        "headings": [
+          "c-the-elements"
+        ],
+        "reason": "Describes identification tests for hydrogen and oxygen.",
+        "reader": "existing Codex coordinator — independent second reader",
+        "evidence": []
+      }
+    }
+  },
+  "status": "Awaiting third readings"
+}

@@ -1,0 +1,34 @@
+{
+  "status": "Source patch prepared only; shared support, final generation and app/release gates remain",
+  "inputs": {
+    "ledger-lift-trial.json": "046c9d404a426529383bb3f2a30af3a835b8902fe4403b44b23a75e1e61224d4",
+    "app-refinement-trial.json": "490c2a74a1d5de8681033b3d5173266ffa8f3670a52a882332557f854c13d607",
+    "app-photons-refinement-trial.json": "cd8950e97e8e070f116c0885e8e6e96ded75bcadf917be2ce5e55ed97c4ea3c4",
+    "booklet-authoring-trial.json": "8428c3e1daa4e384ed2755edec5353bb28b9dbe3f11cee57a613d7fbb2f2971c",
+    "live-final-expected-cards.json": "230ccfcf198ef184d7abc2d29e36ca246d19c87aadd8814c9aa6c9e80fe18d84"
+  },
+  "ledgerBaselines": {
+    "scripts/markbank/authoring/pc_2025_hl.py": {
+      "sha256": "9dbc5b6188e759269bcd590ac95a36b181bf1547b2b690d65ac4a99c285c47f9",
+      "changedLedgerEntries": 27
+    },
+    "scripts/markbank/authoring/pc_2025_ol.py": {
+      "sha256": "1b7928d270fd8fc6cc46d4afe195a675cea337789f7d7b88c255c86bd5c2f294",
+      "changedLedgerEntries": 24
+    },
+    "scripts/markbank/authoring/pc_2026_hl.py": {
+      "sha256": "14c7880f9c2a8521972628624c755d0827408d938babf4d6021fb909140e5028",
+      "changedLedgerEntries": 27
+    },
+    "scripts/markbank/authoring/pc_2026_ol.py": {
+      "sha256": "2d4cb3e1505e8928231654fb2a086b4eea79afc4f680fb839d07f656e906e6e1",
+      "changedLedgerEntries": 28
+    }
+  },
+  "changedLedgerEntries": 106,
+  "expectedCardChanges": 104,
+  "scoringFieldsUnchanged": true,
+  "overridesSha256": "6d02dd0caa70caaa9047f9f6fb1d667aed426a82d0e873aca357d050c7212a9e",
+  "patchSha256": "a7f68d8fc68684f28f05dd904b324b61a27713cd9458650a2f3a3ccabbf94cce",
+  "limits": "Replaces the earlier live-repair-ledgers.patch; do not apply both. Reader-live-repairs and reader-booklet-attachment remain separate tiny insertions rebased onto the final reader. Original61/app11 cuts,41removals and3figure bounds remain separately source-bound. Active preview unchanged."
+}

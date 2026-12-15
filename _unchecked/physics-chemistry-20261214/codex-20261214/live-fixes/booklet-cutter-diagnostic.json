@@ -1,0 +1,811 @@
+{
+  "sharedSupportCommit": "6c0533a2b0adafd539b83c910383e1697a6e0edc",
+  "previewHead": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+  "status": "Diagnostic only, no source/generated/app files changed",
+  "cards": {
+    "pc-2026-ol-q8-a-i": {
+      "referenceResolvedByExistingQuestionCutter": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+      "runs": {
+        "ordinary": {
+          "before": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.0666,
+                      0.9187,
+                      0.3771
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "head+own",
+                  "own": "(i)  Identify the values S, T and U for the element lithium ",
+                  "numbered": true,
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 38355,
+                  "height": 0.31,
+                  "mine": 0.82,
+                  "picture": true,
+                  "novel": 18,
+                  "figure_words": 28,
+                  "names_picture": true
+                }
+              ]
+            ]
+          },
+          "withReference": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.0666,
+                      0.9187,
+                      0.3771
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "head+own",
+                  "own": "(i)  Identify the values S, T and U for the element lithium ",
+                  "numbered": true,
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 38355,
+                  "height": 0.31,
+                  "mine": 0.82,
+                  "picture": true,
+                  "novel": 18,
+                  "figure_words": 28,
+                  "names_picture": true
+                }
+              ],
+              [
+                1,
+                null,
+                {
+                  "fail": "page out of range"
+                }
+              ]
+            ]
+          }
+        },
+        "table-fault": {
+          "before": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.0666,
+                      0.9187,
+                      0.3771
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "head+own",
+                  "own": "(i)  Identify the values S, T and U for the element lithium ",
+                  "numbered": true,
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 38355,
+                  "height": 0.31,
+                  "mine": 0.82,
+                  "picture": true,
+                  "novel": 18,
+                  "figure_words": 28,
+                  "names_picture": true
+                }
+              ]
+            ]
+          },
+          "withReference": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.0666,
+                      0.9187,
+                      0.3771
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "head+own",
+                  "own": "(i)  Identify the values S, T and U for the element lithium ",
+                  "numbered": true,
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 38355,
+                  "height": 0.31,
+                  "mine": 0.82,
+                  "picture": true,
+                  "novel": 18,
+                  "figure_words": 28,
+                  "names_picture": true
+                }
+              ],
+              [
+                1,
+                null,
+                {
+                  "fail": "page out of range"
+                }
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "pc-2026-ol-q8-a-ii": {
+      "referenceResolvedByExistingQuestionCutter": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+      "runs": {
+        "ordinary": {
+          "before": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.0666,
+                      0.9187,
+                      0.3518
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.3774,
+                      0.9187,
+                      0.4191
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "head+own",
+                  "own": "(ii)  Identify the values V, W, X, Y and Z for the element c",
+                  "numbered": true,
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 38355,
+                  "height": 0.327,
+                  "mine": 0.82,
+                  "picture": true,
+                  "novel": 16,
+                  "figure_words": 28,
+                  "names_picture": true
+                }
+              ]
+            ]
+          },
+          "withReference": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.0666,
+                      0.9187,
+                      0.3518
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.3774,
+                      0.9187,
+                      0.4191
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "head+own",
+                  "own": "(ii)  Identify the values V, W, X, Y and Z for the element c",
+                  "numbered": true,
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 38355,
+                  "height": 0.327,
+                  "mine": 0.82,
+                  "picture": true,
+                  "novel": 16,
+                  "figure_words": 28,
+                  "names_picture": true
+                }
+              ],
+              [
+                1,
+                null,
+                {
+                  "fail": "page out of range"
+                }
+              ]
+            ]
+          }
+        },
+        "table-fault": {
+          "before": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.0666,
+                      0.9187,
+                      0.3518
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.3774,
+                      0.9187,
+                      0.4191
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "head+own",
+                  "own": "(ii)  Identify the values V, W, X, Y and Z for the element c",
+                  "numbered": true,
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 38355,
+                  "height": 0.327,
+                  "mine": 0.82,
+                  "picture": true,
+                  "novel": 16,
+                  "figure_words": 28,
+                  "names_picture": true
+                }
+              ]
+            ]
+          },
+          "withReference": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.0666,
+                      0.9187,
+                      0.3518
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.3774,
+                      0.9187,
+                      0.4191
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "head+own",
+                  "own": "(ii)  Identify the values V, W, X, Y and Z for the element c",
+                  "numbered": true,
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 38355,
+                  "height": 0.327,
+                  "mine": 0.82,
+                  "picture": true,
+                  "novel": 16,
+                  "figure_words": 28,
+                  "names_picture": true
+                }
+              ],
+              [
+                1,
+                null,
+                {
+                  "fail": "page out of range"
+                }
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "pc-2026-ol-q8-a-vi": {
+      "referenceResolvedByExistingQuestionCutter": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+      "runs": {
+        "ordinary": {
+          "before": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.0662,
+                      0.9187,
+                      0.3515
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.4926,
+                      0.9187,
+                      0.5344,
+                      [
+                        [
+                          0.8497,
+                          0.5114,
+                          0.8891,
+                          0.5304
+                        ]
+                      ]
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "read off the paper",
+                  "own": "Mask only the printed whole-section mark; preserve every que",
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 38355,
+                  "height": 0.327,
+                  "mine": 0.9,
+                  "picture": true,
+                  "novel": 19,
+                  "figure_words": 28,
+                  "names_picture": false
+                }
+              ]
+            ]
+          },
+          "withReference": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.0662,
+                      0.9187,
+                      0.3515
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.4926,
+                      0.9187,
+                      0.5344,
+                      [
+                        [
+                          0.8497,
+                          0.5114,
+                          0.8891,
+                          0.5304
+                        ]
+                      ]
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "read off the paper",
+                  "own": "Mask only the printed whole-section mark; preserve every que",
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 38355,
+                  "height": 0.327,
+                  "mine": 0.9,
+                  "picture": true,
+                  "novel": 19,
+                  "figure_words": 28,
+                  "names_picture": false
+                }
+              ],
+              [
+                1,
+                null,
+                {
+                  "fail": "page out of range"
+                }
+              ]
+            ]
+          }
+        },
+        "table-fault": {
+          "before": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.0662,
+                      0.9187,
+                      0.3515
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.4926,
+                      0.9187,
+                      0.5344,
+                      [
+                        [
+                          0.8497,
+                          0.5114,
+                          0.8891,
+                          0.5304
+                        ]
+                      ]
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "read off the paper",
+                  "own": "Mask only the printed whole-section mark; preserve every que",
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 38355,
+                  "height": 0.327,
+                  "mine": 0.9,
+                  "picture": true,
+                  "novel": 19,
+                  "figure_words": 28,
+                  "names_picture": false
+                }
+              ]
+            ]
+          },
+          "withReference": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.0662,
+                      0.9187,
+                      0.3515
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.0358,
+                      0.4926,
+                      0.9187,
+                      0.5344,
+                      [
+                        [
+                          0.8497,
+                          0.5114,
+                          0.8891,
+                          0.5304
+                        ]
+                      ]
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "read off the paper",
+                  "own": "Mask only the printed whole-section mark; preserve every que",
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 38355,
+                  "height": 0.327,
+                  "mine": 0.9,
+                  "picture": true,
+                  "novel": 19,
+                  "figure_words": 28,
+                  "names_picture": false
+                }
+              ],
+              [
+                1,
+                null,
+                {
+                  "fail": "page out of range"
+                }
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "pc-2026-ol-q8-b-i": {
+      "referenceResolvedByExistingQuestionCutter": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+      "runs": {
+        "ordinary": {
+          "before": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.1394,
+                      0.1081,
+                      0.9089,
+                      0.1467
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.0924,
+                      0.5591,
+                      0.9106,
+                      0.5986
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.1394,
+                      0.6012,
+                      0.6636,
+                      0.6401
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "read off the paper",
+                  "own": "Keep own bonding context and LiCl electronegativity ask, res",
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 0,
+                  "height": 0.117,
+                  "mine": 1.0,
+                  "picture": false,
+                  "novel": 0,
+                  "figure_words": 0,
+                  "names_picture": false
+                }
+              ]
+            ]
+          },
+          "withReference": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.1394,
+                      0.1081,
+                      0.9089,
+                      0.1467
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.0924,
+                      0.5591,
+                      0.9106,
+                      0.5986
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.1394,
+                      0.6012,
+                      0.6636,
+                      0.6401
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "read off the paper",
+                  "own": "Keep own bonding context and LiCl electronegativity ask, res",
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 0,
+                  "height": 0.117,
+                  "mine": 1.0,
+                  "picture": false,
+                  "novel": 0,
+                  "figure_words": 0,
+                  "names_picture": false
+                }
+              ],
+              [
+                1,
+                null,
+                {
+                  "fail": "page out of range"
+                }
+              ]
+            ]
+          }
+        },
+        "table-fault": {
+          "before": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.1394,
+                      0.1081,
+                      0.9089,
+                      0.1467
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.0924,
+                      0.5591,
+                      0.9106,
+                      0.5986
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.1394,
+                      0.6012,
+                      0.6636,
+                      0.6401
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "read off the paper",
+                  "own": "Keep own bonding context and LiCl electronegativity ask, res",
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 0,
+                  "height": 0.117,
+                  "mine": 1.0,
+                  "picture": false,
+                  "novel": 0,
+                  "figure_words": 0,
+                  "names_picture": false
+                }
+              ]
+            ]
+          },
+          "withReference": {
+            "cuts": [
+              [
+                0,
+                [
+                  [
+                    10,
+                    [
+                      0.1394,
+                      0.1081,
+                      0.9089,
+                      0.1467
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.0924,
+                      0.5591,
+                      0.9106,
+                      0.5986
+                    ]
+                  ],
+                  [
+                    10,
+                    [
+                      0.1394,
+                      0.6012,
+                      0.6636,
+                      0.6401
+                    ]
+                  ]
+                ],
+                {
+                  "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+                  "mode": "read off the paper",
+                  "own": "Keep own bonding context and LiCl electronegativity ask, res",
+                  "ask": 1.0,
+                  "stem": 1.0,
+                  "images": 0,
+                  "drawn_area": 0,
+                  "height": 0.117,
+                  "mine": 1.0,
+                  "picture": false,
+                  "novel": 0,
+                  "figure_words": 0,
+                  "names_picture": false
+                }
+              ],
+              [
+                1,
+                null,
+                {
+                  "fail": "page out of range"
+                }
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

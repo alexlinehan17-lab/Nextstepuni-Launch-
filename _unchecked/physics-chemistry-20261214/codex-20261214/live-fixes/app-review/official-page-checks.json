@@ -16,5 +16,23 @@
     "status": "Personally visually checked",
     "observation": "Correct2025Higherquestionpaper14, completepage visible; sectionQ12(c),PCl3reaction andIdentifycompoundX are present.",
     "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  },
+  "pc-2025-hl-q9-c-iv": {
+    "size": "phone",
+    "page": 11,
+    "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q9-c-iv-phone-page.png",
+    "imageSha256": "eb6b973e7840857cd7f54644bae05444202855a0ecb33933d8cad0256e795adc",
+    "status": "Personally visually checked",
+    "observation": "Correct2025Higherquestionpaper11; entireQ9 visible, including all titration values, full balanced reaction and part(c)(iv)IdentifytheelementM. Printedpage11andmodalPDFpage11agree.",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  },
+  "pc-2025-ol-q10-b-iv": {
+    "size": "phone",
+    "page": 12,
+    "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q10-b-iv-phone-page.png",
+    "imageSha256": "ddd8cb7ba14e3a69f7898ff0b98f17e42819c35bed15a9d89546bd6164e0df95",
+    "status": "Personally visually checked",
+    "observation": "Correct 2025 Ordinary paper page12: full Q10, diagrams A/B, solution Z context and exact part(b)(iv) visible. Printed and modal page12 agree.",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
   }
 }

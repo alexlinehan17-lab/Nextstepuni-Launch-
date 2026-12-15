@@ -81,9 +81,27 @@
     "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
   },
   "pc-2025-hl-q6-c-v": {
-    "status": "Source refinement preparation owed; active preview unchanged",
+    "status": "Source refinement reviewed/guarded; canonical application and replacement app views still owed",
     "finding": "Both coils, galvanometer, battery, motion arrow and exact introductory context are intact. The long own question is too small on phone. Split it at a source-word boundary into separately fitted exact printed segments, retaining complete diagram/context; no scoring or shared UI change.",
     "observedPair": "PCLIVEPREVIEW-pc-2025-hl-q6-c-v",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  },
+  "pc-2025-ol-q10-c-iii": {
+    "status": "Actual question-view finding; source-crop proof being prepared",
+    "finding": "Inline titration table is missing; required values are flattened into prose. Add full original grouped table/equation/context and own ask without unrelated parts. Existing context-only scope preserves scoring; separately investigate the published four-mark formula-only award, which is currently only a note.",
+    "observedPair": "PCLIVEPREVIEW-pc-2025-ol-q10-c-iii",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  },
+  "pc-2025-ol-q10-c-iv": {
+    "status": "Actual app finding; source refinement proposed",
+    "finding": "Remove unrelated pipette/table/27-mark source illustration; retain reviewed reaction lead-in and exact typed salt/water-separation ask. Source picture=False delta prepared, canonical trial and app views owed.",
+    "observedPair": "PCLIVEPREVIEW-pc-2025-ol-q10-c-iv",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  },
+  "pc-2025-ol-q12-a-i": {
+    "status": "Actual app finding; source refinement proposed",
+    "finding": "Split the original introduction only at source whitespace, preserve full oxygen apparatus/labels, and crop Identify A and B tightly so the own ask is readable on phone.",
+    "observedPair": "PCLIVEPREVIEW-pc-2025-ol-q12-a-i",
     "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
   }
 }

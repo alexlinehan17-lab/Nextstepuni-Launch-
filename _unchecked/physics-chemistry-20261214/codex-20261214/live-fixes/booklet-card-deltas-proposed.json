@@ -1,0 +1,24 @@
+{
+  "sharedSupportCommit": "6c0533a2b0adafd539b83c910383e1697a6e0edc",
+  "sharedFixtureSha256": "f1094f20c449878a7b01fa8fd9787e416145f7a823626ee904e66ba97e744136",
+  "source": {
+    "kind": "source-text",
+    "referenceDocumentId": "sec-formulae-and-tables-2014",
+    "label": "FORMULAE AND TABLES",
+    "title": "Formulae and Tables · 2014 edition",
+    "pages": [
+      80,
+      81,
+      82
+    ],
+    "attribution": "SEC Formulae and Tables, SEC567/14-V5-Dec2014 — © State Examinations Commission.",
+    "presentationNote": "Printed pages 79–81 (PDF pages 80–82), exactly as published in the 2014 edition."
+  },
+  "cards": [
+    "pc-2026-ol-q8-a-i",
+    "pc-2026-ol-q8-a-ii",
+    "pc-2026-ol-q8-a-vi",
+    "pc-2026-ol-q8-b-i"
+  ],
+  "status": "Attachment proposal only; current reviewed card content preserved; whole-card app review and release owed"
+}

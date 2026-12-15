@@ -1,0 +1,16 @@
+{
+  "status": "Source preparation only; final canonical generation, shared cutter fix, complete revised app views and all release gates required",
+  "cards": 640,
+  "changedFromOriginal": 104,
+  "unchangedFromOriginal": 536,
+  "bookletAttachmentCards": [
+    "pc-2026-ol-q8-a-i",
+    "pc-2026-ol-q8-a-ii",
+    "pc-2026-ol-q8-a-vi",
+    "pc-2026-ol-q8-b-i"
+  ],
+  "expectedCardsSha256": "230ccfcf198ef184d7abc2d29e36ca246d19c87aadd8814c9aa6c9e80fe18d84",
+  "bookletAuthoringTrialSha256": "8428c3e1daa4e384ed2755edec5353bb28b9dbe3f11cee57a613d7fbb2f2971c",
+  "sharedSupportCommit": "6c0533a2b0adafd539b83c910383e1697a6e0edc",
+  "activePreview": "unchanged859a"
+}

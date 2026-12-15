@@ -1703,5 +1703,749 @@
     ],
     "status": "Accepted on actual preview app at laptop and phone sizes",
     "finding": "Complete right-hand-rule lead-in, full hand and arrows withX/Y/Z labels, and own magnetic-field direction ask are legible at both sizes. No neighbouring task or section mark. Light theme personally inspected; dark still owed."
+  },
+  "PCLIVEPREVIEW-pc-2025-hl-q9-c-iv": {
+    "card": "pc-2025-hl-q9-c-iv",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-hl-q9-c-iv.jpg",
+    "pairSha256": "6b26a53d9cdb3526c50e537c27debf4be2672d47ae5fa6f724a18079ebf21eca",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q9-c-iv-laptop-question.png",
+        "sha256": "1771566988e58fd0be3e23190f1a4ac626eac0f74ba0af4dfc38685488a54b3b",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "a35149402c9e7a8ead7316b66c87446d4bfc3f3a0a9405e4057443fb019e1a14"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q9-c-iv-phone-question.png",
+        "sha256": "195a15751f13c7dd881ae1ded596477e877e23e6f2a2754024896471982d5efb",
+        "pixels": [
+          780,
+          1824
+        ],
+        "logSha256": "a6247628c90a339ef246ebefe3974a3d756a95814d5a0bc2f7d8f8aa810e02db"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "All required2.0g/250cm\u00b3/19.2cm\u00b3/0.104M/25.0cm\u00b3 data and complete MHCO\u2083+HCl reaction are retained once, with legible subscripts and own M-identification ask. Light theme personally inspected; dark still owed. Official-page control present; page content acceptance is a separate check."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q6-b-vi": {
+    "card": "pc-2025-hl-q6-b-vi",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q6-b-vi.jpg",
+    "pairSha256": "dffaf20cebd924b52f268ce0dc9f089f120845d0ef2a2722617ebb7df30d08c1",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-b-vi-laptop-question.png",
+        "sha256": "c87ba9ee26245e3fd54945abdb0fd1ccd051840ac66c7ffe0b70003cd1a613c4",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "fa22acfafa330c9e375bd735e74daf2707062efedeafd1bbc0be75a2bab6ee7d"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-b-vi-phone-question.png",
+        "sha256": "09d3d84d5b606fb04b3eda786537c7f18d894e6f39b84299a0d46fdcb598dc60",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "080eb69549a220a84568a7583b7609c061f802247a5744a612e8a1d667cfa601"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Dark theme personally inspected: Exact photons/metal context and own identification ask read clearly, with unrelated spectrum removed. Text contrast and controls are clear."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q6-b-vii": {
+    "card": "pc-2025-hl-q6-b-vii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q6-b-vii.jpg",
+    "pairSha256": "6bdbaf63ace58e8ce3193f44c9193c054ff0d946f9f1292f0eb21074576f177a",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-b-vii-laptop-question.png",
+        "sha256": "408d8f00a16bc72c9750a607facfa44c834252cfc60ebb5502a48397d84cd02f",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "fa08c6a73c1f4ad491a6aebf6840f814be5f05c2740a65fc9264df74919e72d8"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-b-vii-phone-question.png",
+        "sha256": "5cc033f496dd603b68070693c487543befe382d630a2ebf29d56530888c996c5",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "8121d567a7e4bdb8bb10b1cdcbc7a0aa411fc18ca9fc1e017aa0971c77ea0301"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Dark theme personally inspected: Self-contained frequency calculation shows the exact2.54\u00d710\u207b\u2079m wavelength and superscript clearly. Text contrast and controls are clear."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q6-b-viii": {
+    "card": "pc-2025-hl-q6-b-viii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q6-b-viii.jpg",
+    "pairSha256": "3be303516cfbdcbb380b5630ddc5df188dc0d8b26e604e4095446bd513540503",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-b-viii-laptop-question.png",
+        "sha256": "72cbcc84a3a09a3fe5ab13ca412930f22d54b9755ba43b985de599bfa9a4c94a",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "532998117e433d3e71c5ef0792b95fae5bf4fcc29031e15aa64e016e571d4e1a"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-b-viii-phone-question.png",
+        "sha256": "ece7527bf3c0d02b8c6d7dd3a5fb72f03db859d227bd07dbccf71ae8c95a8e1c",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "527dceb88e8c0ed0379353f39b1e01004b683eb949314913ea69d847908ae2b9"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Dark theme personally inspected: Required exact prior photon/wavelength phrase is present; own energy ask and superscript are legible, with no unrelated spectrum. Printed/source text and controls remain clear in dark mode."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q6-c-i": {
+    "card": "pc-2025-hl-q6-c-i",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q6-c-i.jpg",
+    "pairSha256": "a4445180c0be71959f30887c4655be448c1e012a26d05ece537c96a84f38f59e",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-c-i-laptop-question.png",
+        "sha256": "7419ff787cd0825807b47aeb9730ba98a2f7e526a6745e801018099dc636c77c",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "eb79975535d460ae7caf39fa24a1cb7cef2a6f75fddef3fb808fd1e7cf48b726"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-c-i-phone-question.png",
+        "sha256": "c7d0d236162b1cf7f7b23cd8fdfd93fe992e7ecd903c94f209664793e49ccdb0",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "20c655253705f71200c79375a7a39d9718e55b4be8176cc71e84ab30fdb6a2fc"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Dark theme personally inspected: Complete self-contained electromagnetic-induction definition ask reads clearly after irrelevant diagram removal. Printed/source text and controls remain clear in dark mode."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q6-c-v": {
+    "card": "pc-2025-hl-q6-c-v",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q6-c-v.jpg",
+    "pairSha256": "fe591dee02568d36b4435fa07d027ab42d4668651922fb772b8a0de9c4180b81",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-c-v-laptop-question.png",
+        "sha256": "5a9dee3dd10088a53cdd63e1c129c0ac6c9db9e6d3265bb68f24ce8ae6c24f14",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "c1baea3d194f5fda12de53a6f78c843c1ca4b8190879d3d85a552500e4fd6be4"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-c-v-phone-question.png",
+        "sha256": "53457c3414035a370a91d9f46ff9deb9ff46f89a7377b2bb6ba3084ed72e5852",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "1b388adae177037320409377281fea1fcd8ab24e2680a5adfc71583a830567f9"
+      }
+    ],
+    "status": "Revision required after personal app inspection",
+    "finding": "Dark theme personally inspected: original coils/context intact, but own long question is too small on phone. The source-accepted two-segment crop is prepared; canonical application and replacement views remain required."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q6-c-vi": {
+    "card": "pc-2025-hl-q6-c-vi",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q6-c-vi.jpg",
+    "pairSha256": "d8f2387ee8ff718279f53ce7fc0e5573e4256b7ede253b32aeb424fda76a835b",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-c-vi-laptop-question.png",
+        "sha256": "b29b82fb4e82767464828f737e8d0dc5837f60591867298a393bfb387f6e0e76",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "91ff9c212871f1dc771e22973421365cb4e9dec858ee0668b91f03194d57325d"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-c-vi-phone-question.png",
+        "sha256": "d88f53a8cbaa3fc0f540bc38832d2501036aa9248c525e360b3270b17cb1995d",
+        "pixels": [
+          780,
+          1956
+        ],
+        "logSha256": "ac9a2f79d1f241d664e293f3f8b749e64a86b61960d67dea487a53095a4bf0e5"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Dark theme personally inspected: Complete right-hand-rule lead-in, full hand and arrows withX/Y/Z labels, and own current direction ask are legible at both sizes. No neighbouring task or section mark. Printed/source text and controls remain clear in dark mode."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q6-c-vii": {
+    "card": "pc-2025-hl-q6-c-vii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q6-c-vii.jpg",
+    "pairSha256": "3ade0ea12a09a6aaee3043369dc860a9bbfbde78d4ccbef9366e8a37b53bc5bd",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-c-vii-laptop-question.png",
+        "sha256": "f8a475f96fb0520f93c000431645f9642c51c8aaabadcfe5305131f98f26e2d4",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "3775adc412f16d9a551a2f58861e6fe6901ab7e7aebcb3a5343cc975de166ca1"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q6-c-vii-phone-question.png",
+        "sha256": "e099219474350c47480bce0ae6890f5ae633edf6a710182b22e30eb384c20342",
+        "pixels": [
+          780,
+          1952
+        ],
+        "logSha256": "5befb58bd9963a048d7139053cb8c70db2be9454085093d4e3708344527d5f11"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Dark theme personally inspected: Complete right-hand-rule lead-in, full hand and arrows withX/Y/Z labels, and own magnetic-field direction ask are legible at both sizes. No neighbouring task or section mark. Printed/source text and controls remain clear in dark mode."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q9-c-iv": {
+    "card": "pc-2025-hl-q9-c-iv",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q9-c-iv.jpg",
+    "pairSha256": "30c868ba403b04e03b9e90f14fbc98ddbd0458aa48a84e24fc2a8d24c73667c2",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q9-c-iv-laptop-question.png",
+        "sha256": "d6e017bcc9826769f0a6c202e0231ddc8045e2133a614ff54db2c87576fe12ec",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "9f802838621c0833b9dfbc64cb693a6b6c607b9a6bad6b923ba2399568fb55e6"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q9-c-iv-phone-question.png",
+        "sha256": "4a8cb3020b6c15f9d9e755e9473add8c6aa9f0a8f3566f0b6d8ac3a36e9e63a6",
+        "pixels": [
+          780,
+          1824
+        ],
+        "logSha256": "e127509847d1161e6a51eef09dbecdbecac9bbea90b79656a64f979586dbebfc"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Dark theme personally inspected: full titration data, complete reaction with legible subscripts, and own M-identification ask retained once without clipping. Correct page11 separately viewed on phone in light theme."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q1-h": {
+    "card": "pc-2025-ol-q1-h",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q1-h.jpg",
+    "pairSha256": "d2d4f2a9a722d624f1f43600f45b8b220c9530793ff714ee5193a6794fd97185",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q1-h-laptop-question.png",
+        "sha256": "d03a61f17b470f3bf49b46e6f357087814f41556c512b39b96f400e37fb01f34",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "e448562aee4b21db6bad6486193c19f40f82a555e3f80fee3ab220d41762e863"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q1-h-phone-question.png",
+        "sha256": "cd5bf64e88f63d0e2ed6be964de3bbd5ae43762d60f620be524cb61464feb27f",
+        "pixels": [
+          780,
+          1716
+        ],
+        "logSha256": "6714e9de2feccb3ebc0ce955643aafe1f3981eb1e9f32435f8564a4e6e9a64c1"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Complete exact lens-identification wording and full convex-lens/parallel/converging-ray diagram are visible and legible; no neighbouring part or section marks. Light theme personally inspected; dark still owed. Source positional wording is retained exactly while the printed pieces stack vertically."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q1-j": {
+    "card": "pc-2025-ol-q1-j",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q1-j.jpg",
+    "pairSha256": "a39d56efbe5260b424bf0e7e648fffeb8acef3a7ba4a64ef9ed24cea3b560609",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q1-j-laptop-question.png",
+        "sha256": "dbbfed3998326b1d9b32b2396a970c43c3baa4b481967373ccdf7ef1ac48730c",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "c278e3902fc7dd595d6a9c71ab39c40b01bd777d8b087d74d6616cf4547679c3"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q1-j-phone-question.png",
+        "sha256": "ece2c0b61524ebfd7d6b3751e8f6aead7f277fbdf451da1a7ed4b1cbaa5cbb7d",
+        "pixels": [
+          780,
+          1746
+        ],
+        "logSha256": "09d19ffe1935a7b8c4741d5ff865cbbb00e68923cd0202e2ffc355c9037d27c8"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Complete waveform, both ends of the X arrow and exact distance-identification wording are visible without clipping on laptop and phone. Light theme personally inspected."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q1-l": {
+    "card": "pc-2025-ol-q1-l",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q1-l.jpg",
+    "pairSha256": "a10e1ebab02175cdbb1f551de1a1eb088222cd5d5527710d02750d38b300c245",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q1-l-laptop-question.png",
+        "sha256": "26dc5893550669fb79264eb1c8d8ede191273a32c106d989f48e7785a412f09e",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "761857df19de201ed7d6893926a95f2257db8801d50e5034ea2e92edae7a07be"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q1-l-phone-question.png",
+        "sha256": "81dc468ad997e2c1ebba88b2cc463eb58b45b6d381503187df3e9d4756c8dc47",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "ed907e1a402143ce906be9ad150cca6735159eb5660ea69c1235c77d99f4e868"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "The complete exact diffraction sketch question is legible on laptop and phone, with no unrelated inherited context. Light theme personally inspected."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q10-b-iv": {
+    "card": "pc-2025-ol-q10-b-iv",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q10-b-iv.jpg",
+    "pairSha256": "2bc0b31a281e95cb7532ee5b6a6b4c50abc0cf11dc0f99ac3dfee14542380c8f",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q10-b-iv-laptop-question.png",
+        "sha256": "9805c84b9010e19914df30856d9da14d3cd60c4f3a8f84f1eb454fdf0ad15658",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "0589983a78327fc6d00d29c794233200a1e5ec6932c61a1349449f53dd19891a"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q10-b-iv-phone-question.png",
+        "sha256": "3a548986e87690990bfeb61ef838d5955d8953f8e35088cf27f471d1bd89b86a",
+        "pixels": [
+          780,
+          1776
+        ],
+        "logSha256": "bdca2bb28e84ca92e0548833772117f352506700ffbc77515808c0d9831f7225"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Full titration context, potassium hydroxide and hydrochloric acid formulae, solution Z and exact own ask are legible on both devices; official-page control is present before Reveal. Light theme personally inspected. Official-page contents are checked separately."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q10-b-v": {
+    "card": "pc-2025-ol-q10-b-v",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q10-b-v.jpg",
+    "pairSha256": "02764d9e299ca2ced55ada0ce36509bb940e7647c0450b354fa287fc34924416",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q10-b-v-laptop-question.png",
+        "sha256": "3144e195ff8ec9139f253b6151faafd05999c5b0c878c20583de03e11304e14a",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "6ff3dc1c3dd6ee355c5d979c416d725bdc902ca427c9417398934c35eb712607"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q10-b-v-phone-question.png",
+        "sha256": "1fd7ffab689f50dcd2dcf65719118ab03c3d7d9e5718991142a2de0992d7f051",
+        "pixels": [
+          780,
+          1776
+        ],
+        "logSha256": "f14d80aac18cf4bb48086e8f5cc0b0d8fd8791357e09549de95223e0a6afd68f"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Full titration context and exact purpose-of-Z ask are legible, with correct chemical formulae and no duplicate lead-in. Laptop and phone light views personally inspected; original-page access is present."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q10-c-iii": {
+    "card": "pc-2025-ol-q10-c-iii",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q10-c-iii.jpg",
+    "pairSha256": "f4c416cb689fd2dcdbdbd621bb5a73ed7948147d33ab34d76e29458d41f30f3e",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q10-c-iii-laptop-question.png",
+        "sha256": "b5e8c67af87d93a5f58469181bc7d7b87d4fa4276fb132a4c6094a66e002f20d",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "d8274beb3bfdaa2e831a6d0a126adbca4ec36381b5f273d7d6db25a2343c4bbb"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q10-c-iii-phone-question.png",
+        "sha256": "f096d9d0af66c1f561ea202df072e4d905ac29d489afff0e2bb2f916347f8601",
+        "pixels": [
+          780,
+          2064
+        ],
+        "logSha256": "0ef2907b49bbac10f8c60511d435325a4254729bbb6ba9e90ca94c6d46526442"
+      }
+    ],
+    "status": "Revision required after actual app inspection",
+    "finding": "Laptop and phone show the titration table flattened into prose; no inline printed table appears, only the official-page button. Preserve all exact context, full reaction, grouped table values and the own concentration ask in source crops; do not make students open the paper. Duplicate lead-in removal itself is correct."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q10-c-iv": {
+    "card": "pc-2025-ol-q10-c-iv",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q10-c-iv.jpg",
+    "pairSha256": "9972ec27bf794abefa32bb6e8d26c5ed1ba99eeadd15e0050f3aa561072f9537",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q10-c-iv-laptop-question.png",
+        "sha256": "7fae7b09ef7696e9f0917b2b04a6e2e22d3b69918036729899cb01eb3aef8b45",
+        "pixels": [
+          2560,
+          2346
+        ],
+        "logSha256": "5a15909151dc70662831709fa298709cd919ed5762179f515e1891aaf063436e"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q10-c-iv-phone-question.png",
+        "sha256": "61a352858de9f514f0b1b71cbc71db57e71143312544b78bec49daed1c897e24",
+        "pixels": [
+          780,
+          2622
+        ],
+        "logSha256": "3cc3285f0d2cdc215ccfc528c15ff0ab4dd21bef606da62f24353a354e90212e"
+      }
+    ],
+    "status": "Revision required after actual app inspection",
+    "finding": "Own salt/water-separation ask is self-contained, but current app carries an irrelevant tall pipette extract, table and misleading section-total (27). Phone own ask is tiny. Retain the exact already-reviewed reaction lead-in and typed own question; remove only the unrelated source illustration after a source-bound generation check. Published partial-credit rule also needs separate verification."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q12-a-i": {
+    "card": "pc-2025-ol-q12-a-i",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q12-a-i.jpg",
+    "pairSha256": "4d27ac083d1022f628b1eabde201b8a72a6d003826ab951f65e4cf7fd7effecb",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q12-a-i-laptop-question.png",
+        "sha256": "d382d7885dea37be52f55d3b65dd82034f9be49a3c722821ab1325e48ff555f7",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "a3d226ebac2daaa678c50a7ac0d1e8580acac07339b911b364aa3b63c63920d7"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q12-a-i-phone-question.png",
+        "sha256": "22a08aba44cce1eac4f9ec241714832a16c1f733bdf4d783169eb4e783b617a8",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "c1c400cca84e4a558f565ef59ca6a0c9ac163aa23cc53ebd9d6cc6a88f51fe5a"
+      }
+    ],
+    "status": "Revision required after actual app inspection",
+    "finding": "Complete oxygen setup and A/B labels are present, but the short Identify A and B ask shares a full-width crop and is unnecessarily tiny on phone. Preserve full source context and apparatus; give the exact own ask its own tighter region."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q1-h": {
+    "card": "pc-2025-ol-q1-h",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q1-h.jpg",
+    "pairSha256": "86bd58db76c2a279a7744f137542bac27760f4625ccd2e6a16799b60ee6b4870",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q1-h-laptop-question.png",
+        "sha256": "dbc8aa975e0553e68d20f88097dba851da7e84d6a4338614e754eaa050edfea2",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "cd0a56d1bf929b142ed6f25f05d0012a58dde08bb72fb086f0f178b0c9d2cdf6"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q1-h-phone-question.png",
+        "sha256": "e1d4f5befccd2d38a07e6d53126a31acc96fb8c5794f4125a17cf044ec53a602",
+        "pixels": [
+          780,
+          1716
+        ],
+        "logSha256": "9050aa89ce7718d131089102c326f3c85397b16706364201a4539b119e3a905f"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Full lens and ray diagram remain clear on white printed paper; exact lens-identification wording and all ray ends retained. Phone and laptop dark theme personally inspected."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q1-j": {
+    "card": "pc-2025-ol-q1-j",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q1-j.jpg",
+    "pairSha256": "98b16fc9e9170be102acd36fa092f106bc343cfdb9fa303b59cae160375df7de",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q1-j-laptop-question.png",
+        "sha256": "327c0ffa25300b83b76f16517c43743cb9513d862a9f25f7b336e1ce1e37ad8e",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "0d36a6928be940f8732cf875a12950719bbbf3ec3d92a7ccb5dc1a6455962aeb"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q1-j-phone-question.png",
+        "sha256": "ee2468dfb1de598cc9e31c86612c1cae21e547fedbdf6ec1310f48e20f4764e2",
+        "pixels": [
+          780,
+          1746
+        ],
+        "logSha256": "81ec308c49c0bdd89d643ab6f164dbcd4f236395f6062d24dd94ffffec879a18"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Complete waveform and X arrow with both endpoints are visible on white paper; exact ask and dark controls are legible at both sizes."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q1-l": {
+    "card": "pc-2025-ol-q1-l",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q1-l.jpg",
+    "pairSha256": "f443888f7b3c4e61f9af12cb59b40a8ebc92d4332651aaeeac7c01893d6eb706",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q1-l-laptop-question.png",
+        "sha256": "0ce32f9c65378a0bc8dc9889e191cf004f0fe9021b3abdc582418c90ff7ec6dc",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "d01639008f7babb74a2a7053cfd7ac6685b4f24939947a62ed598ca0aed0998e"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q1-l-phone-question.png",
+        "sha256": "89a4ce469267fff237ce0e719fdc209a1501bd98c760565cdf99c7d6b775f737",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "7f4511ee2212ca6ef045616eec67cd3e3cecf0ed8a6ba8b8d3952e840b6b846f"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Exact diffraction sketch question is complete and legible in dark mode on laptop and phone; no unrelated inherited context or clipping."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q10-b-iv": {
+    "card": "pc-2025-ol-q10-b-iv",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q10-b-iv.jpg",
+    "pairSha256": "6a7d3129b8e673d485c54ab5c6aa79efde0dd375714af52fe27f2ce86c89d03d",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q10-b-iv-laptop-question.png",
+        "sha256": "0b52e196cea28b2bbb17ca5ea3bab855db8c9f592c3259e6359f56edb5950db7",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "5776d00f674775fca1f94375095c66945282caedce80b12fe0dac5b91ce12068"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q10-b-iv-phone-question.png",
+        "sha256": "f489f3aff83de57632c99914e71b422a698c8e9983f7e0d4537fd3e951fb8612",
+        "pixels": [
+          780,
+          1776
+        ],
+        "logSha256": "a7e02699a8ca3f5cb9db261e90b01f45c21e650555e604c8ff1aa6ca14ce2774"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Full solution Z/titration context and exact type-of-solution ask remain legible on both devices in dark mode. Formulae, source-page control and own two-mark label are intact."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q10-b-v": {
+    "card": "pc-2025-ol-q10-b-v",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q10-b-v.jpg",
+    "pairSha256": "a256602b04befa7b1a3b36b994b5981c1b483b7f7b43d352962394600df08afc",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q10-b-v-laptop-question.png",
+        "sha256": "e82dda713fe72bccf9b73d0a3416e4abbde21b2cb5415ab424c1cdb127d99070",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "0b663708590c8aaba6fd9c967fd8a14a262c0aa55a6d5f73b38acb9221919105"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q10-b-v-phone-question.png",
+        "sha256": "e4ca863e6b88b4e905ba1a6a8736432aae986fcbb9658136bb7482cff730d66a",
+        "pixels": [
+          780,
+          1776
+        ],
+        "logSha256": "bf13e33c3235655ad9a973e18c48596a16e0d4ea5894769de4217d4d42e79eff"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Exact full titration/solution Z context and purpose-of-Z ask are clear in dark mode at both widths. No clipping, duplicated sentence or missing chemical notation."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q10-c-iii": {
+    "card": "pc-2025-ol-q10-c-iii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q10-c-iii.jpg",
+    "pairSha256": "ba27e6a9558cb1abaa39f3d86be45b62bc9cf5283ddc5b3a99541b0913934b04",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q10-c-iii-laptop-question.png",
+        "sha256": "5dcfc464163446693ab175cbf5e330eb7c15f771c57f7ba16fac5bfe414bcf83",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "cdf78ea0b804987a796f95ee0abdeaaa0450f109d8b685daedb55123c0889f41"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q10-c-iii-phone-question.png",
+        "sha256": "7b51920994aee2890244734033fb8b26d2daad62112afd85af6e1ce10feb0985",
+        "pixels": [
+          780,
+          2064
+        ],
+        "logSha256": "5e6a84739dea1404693a0994e31a62dfe21796365f42bfd8545125a86bb99106"
+      }
+    ],
+    "status": "Revision required after actual app inspection",
+    "finding": "Dark phone and laptop confirm the same missing inline titration table and flattened data as light mode. Exact quantities/equation and own ask are present; prepared source-table crop is still required."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q10-c-iv": {
+    "card": "pc-2025-ol-q10-c-iv",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q10-c-iv.jpg",
+    "pairSha256": "94ed46128bbb7ef0bceb6e829579130d7351fe8eb73af355dabefa27db538a21",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q10-c-iv-laptop-question.png",
+        "sha256": "cfa3f3f9cd44ac199a1912dd103472ea1df89b019e9ced6de5b949294d242286",
+        "pixels": [
+          2560,
+          2346
+        ],
+        "logSha256": "35995763edd15e1eea1efc93dad4542861f816ded09d8c5200a3b00f6294af9b"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q10-c-iv-phone-question.png",
+        "sha256": "bd3294a9a1d04c7b76e7e1cd7608172af7c1bffe7000fd0c2655b750e9494677",
+        "pixels": [
+          780,
+          2622
+        ],
+        "logSha256": "c2cdd22e49240bd35af5f4a0470c9e24da4911c9b5a071734bb30b93c2b78925"
+      }
+    ],
+    "status": "Revision required after actual app inspection",
+    "finding": "Dark phone and laptop confirm the same irrelevant tall pipette/table/27-mark crop and tiny own ask. Keep the exact reaction lead-in/typed own question and remove this source illustration as proposed; source trial/app replacement owed."
   }
 }
