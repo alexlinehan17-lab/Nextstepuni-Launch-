@@ -86,6 +86,7 @@
    ],
    "schemeLabel": "(a)",
    "scale": "5C",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -130,6 +131,7 @@
    ],
    "schemeLabel": "(b)",
    "scale": "10D",
+   "marks": 10,
    "ladder": [
     0,
     3,
@@ -186,6 +188,7 @@
    ],
    "schemeLabel": "(a) (i),(ii)",
    "scale": "10D",
+   "marks": 10,
    "ladder": [
     0,
     3,
@@ -241,6 +244,7 @@
    ],
    "schemeLabel": "(a)(iii)",
    "scale": "5C",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -290,6 +294,7 @@
    ],
    "schemeLabel": "(b)",
    "scale": "10C",
+   "marks": 10,
    "ladder": [
     0,
     3,
@@ -329,6 +334,7 @@
    ],
    "schemeLabel": "(a)",
    "scale": "15D",
+   "marks": 15,
    "ladder": [
     0,
     4,
@@ -382,6 +388,7 @@
    ],
    "schemeLabel": "(b) (i)(ii)",
    "scale": "10D",
+   "marks": 10,
    "ladder": [
     0,
     3,
@@ -438,6 +445,7 @@
    ],
    "schemeLabel": "(b) (iii)",
    "scale": "5C",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -482,6 +490,7 @@
    ],
    "schemeLabel": "(a)",
    "scale": "5B",
+   "marks": 5,
    "ladder": [
     0,
     3,
@@ -528,6 +537,7 @@
    ],
    "schemeLabel": "(b)",
    "scale": "5C",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -576,6 +586,7 @@
    ],
    "schemeLabel": "(c)",
    "scale": "5D",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -632,6 +643,7 @@
    ],
    "schemeLabel": "(d)",
    "scale": "5C",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -681,6 +693,7 @@
    ],
    "schemeLabel": "(a)",
    "scale": "5C",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -719,6 +732,7 @@
    ],
    "schemeLabel": "(b)",
    "scale": "10C",
+   "marks": 10,
    "ladder": [
     0,
     3,
@@ -757,6 +771,7 @@
    ],
    "schemeLabel": "(a)",
    "scale": "5C",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -800,6 +815,7 @@
    ],
    "schemeLabel": "(b)",
    "scale": "5B",
+   "marks": 5,
    "ladder": [
     0,
     3,
@@ -841,6 +857,7 @@
    ],
    "schemeLabel": "(a) (i)",
    "scale": "5B",
+   "marks": 5,
    "ladder": [
     0,
     3,
@@ -881,73 +898,43 @@
    "notesInCropOnly": 0
   },
   {
-   "id": "jc-mathematics-2026-hl-q7-a-ii",
+   "id": "jc-mathematics-2026-hl-q7-a-ii-b-i",
    "printedParts": [
-    "Q7(a)(ii)"
-   ],
-   "schemeLabel": "(a) (ii)",
-   "scale": "10C",
-   "ladder": [
-    0,
-    3,
-    6,
-    10
-   ],
-   "tableLadder": [
-    0,
-    3,
-    6,
-    10
-   ],
-   "schemePages": [
-    16
-   ],
-   "sourcePages": [
-    12
-   ],
-   "bands": [
-    [
-     12,
-     72.5,
-     181.7
-    ],
-    [
-     12,
-     188.3,
-     460.2
-    ],
-    [
-     12,
-     595.5,
-     669.8
-    ]
-   ],
-   "topicId": "jc-mathematics-1-7",
-   "additionalTopicIds": [],
-   "reason": "Fills in missing values of a three-set Venn diagram.",
-   "notesQuoted": 3,
-   "notesInCropOnly": 0
-  },
-  {
-   "id": "jc-mathematics-2026-hl-q7-b-i",
-   "printedParts": [
+    "Q7(a)(ii)",
     "Q7(b)(i)"
    ],
-   "schemeLabel": "(b) (i)",
-   "scale": "5D",
+   "schemeLabel": "(a) (ii) + (b) (i)",
+   "scale": "10C + 5D",
+   "marks": 15,
    "ladder": [
-    0,
-    2,
-    3,
-    4,
-    5
+    [
+     0,
+     3,
+     6,
+     10
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ]
    ],
    "tableLadder": [
-    0,
-    2,
-    3,
-    4,
-    5
+    [
+     0,
+     3,
+     6,
+     10
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ]
    ],
    "schemePages": [
     16
@@ -968,6 +955,11 @@
      460.2
     ],
     [
+     12,
+     595.5,
+     669.8
+    ],
+    [
      13,
      53.6,
      352.5
@@ -977,9 +969,14 @@
    "additionalTopicIds": [
     "jc-mathematics-3-1"
    ],
-   "reason": "Forms equations from set cardinalities in the Venn diagram.",
-   "notesQuoted": 5,
-   "notesInCropOnly": 0
+   "reason": "Completes a three-set Venn diagram, then forms equations from it.",
+   "notesQuoted": 8,
+   "notesInCropOnly": 0,
+   "joined": [
+    "q7-a-ii",
+    "q7-b-i"
+   ],
+   "joinedBecause": "(b)(i) shows the equations from the Venn diagram completed in (a)(ii); its three missing values are the student's."
   },
   {
    "id": "jc-mathematics-2026-hl-q7-b-ii",
@@ -988,6 +985,7 @@
    ],
    "schemeLabel": "(b) (ii)",
    "scale": "10D",
+   "marks": 10,
    "ladder": [
     0,
     3,
@@ -1043,32 +1041,66 @@
    "notesInCropOnly": 0
   },
   {
-   "id": "jc-mathematics-2026-hl-q8-a",
+   "id": "jc-mathematics-2026-hl-q8-a-b-c",
    "printedParts": [
     "Q8(a)(i)",
-    "Q8(a)(ii)"
+    "Q8(a)(ii)",
+    "Q8(b)(i)",
+    "Q8(b)(ii)",
+    "Q8(c)"
    ],
-   "schemeLabel": "(a)",
-   "scale": "10D",
+   "schemeLabel": "(a) + (b) + (c)",
+   "scale": "10D + 5D + 5B",
+   "marks": 20,
    "ladder": [
-    0,
-    3,
-    5,
-    7,
-    10
+    [
+     0,
+     3,
+     5,
+     7,
+     10
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     3,
+     5
+    ]
    ],
    "tableLadder": [
-    0,
-    3,
-    5,
-    7,
-    10
+    [
+     0,
+     3,
+     5,
+     7,
+     10
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     3,
+     5
+    ]
    ],
    "schemePages": [
-    18
+    18,
+    19
    ],
    "sourcePages": [
-    14
+    14,
+    15
    ],
    "bands": [
     [
@@ -1085,48 +1117,6 @@
      14,
      376.4,
      718.1
-    ]
-   ],
-   "topicId": "jc-mathematics-3-6",
-   "additionalTopicIds": [],
-   "reason": "Tabulates and graphs an exponential function.",
-   "notesQuoted": 6,
-   "notesInCropOnly": 0
-  },
-  {
-   "id": "jc-mathematics-2026-hl-q8-b",
-   "printedParts": [
-    "Q8(b)(i)",
-    "Q8(b)(ii)"
-   ],
-   "schemeLabel": "(b)",
-   "scale": "5D",
-   "ladder": [
-    0,
-    2,
-    3,
-    4,
-    5
-   ],
-   "tableLadder": [
-    0,
-    2,
-    3,
-    4,
-    5
-   ],
-   "schemePages": [
-    18
-   ],
-   "sourcePages": [
-    14,
-    15
-   ],
-   "bands": [
-    [
-     14,
-     72.5,
-     163.9
     ],
     [
      15,
@@ -1142,43 +1132,6 @@
      15,
      174.1,
      225.5
-    ]
-   ],
-   "topicId": "jc-mathematics-3-6",
-   "additionalTopicIds": [],
-   "reason": "Reads estimates from the graph of the function.",
-   "notesQuoted": 7,
-   "notesInCropOnly": 0
-  },
-  {
-   "id": "jc-mathematics-2026-hl-q8-c",
-   "printedParts": [
-    "Q8(c)"
-   ],
-   "schemeLabel": "(c)",
-   "scale": "5B",
-   "ladder": [
-    0,
-    3,
-    5
-   ],
-   "tableLadder": [
-    0,
-    3,
-    5
-   ],
-   "schemePages": [
-    19
-   ],
-   "sourcePages": [
-    14,
-    15
-   ],
-   "bands": [
-    [
-     14,
-     72.5,
-     163.9
     ],
     [
      15,
@@ -1186,11 +1139,19 @@
      375.7
     ]
    ],
-   "topicId": "jc-mathematics-3-0",
-   "additionalTopicIds": [],
-   "reason": "Identifies the pattern in the table as exponential, with reason.",
-   "notesQuoted": 4,
-   "notesInCropOnly": 0
+   "topicId": "jc-mathematics-3-6",
+   "additionalTopicIds": [
+    "jc-mathematics-3-0"
+   ],
+   "reason": "Tabulates, graphs and reads an exponential function; names its pattern.",
+   "notesQuoted": 17,
+   "notesInCropOnly": 0,
+   "joined": [
+    "q8-a",
+    "q8-b",
+    "q8-c"
+   ],
+   "joinedBecause": "(b) reads estimates from the graph drawn in (a)(ii); (c) names the pattern in the table filled in (a)(i)."
   },
   {
    "id": "jc-mathematics-2026-hl-q8-d",
@@ -1199,6 +1160,7 @@
    ],
    "schemeLabel": "(d)",
    "scale": "5C",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -1245,6 +1207,7 @@
    ],
    "schemeLabel": "(a)",
    "scale": "5C",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -1283,6 +1246,7 @@
    ],
    "schemeLabel": "(b)",
    "scale": "5C",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -1321,6 +1285,7 @@
    ],
    "schemeLabel": "(c)",
    "scale": "10D",
+   "marks": 10,
    "ladder": [
     0,
     3,
@@ -1367,6 +1332,7 @@
    ],
    "schemeLabel": "(a)",
    "scale": "10C",
+   "marks": 10,
    "ladder": [
     0,
     3,
@@ -1415,6 +1381,7 @@
    ],
    "schemeLabel": "(b)(i)",
    "scale": "5C",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -1442,7 +1409,7 @@
     [
      19,
      74.3,
-     400.9
+     245.7
     ]
    ],
    "topicId": "jc-mathematics-2-1",
@@ -1458,6 +1425,7 @@
    ],
    "schemeLabel": "(b)(ii)",
    "scale": "10D",
+   "marks": 10,
    "ladder": [
     0,
     3,
@@ -1486,6 +1454,11 @@
     ],
     [
      19,
+     252.2,
+     400.9
+    ],
+    [
+     19,
      401.9,
      444.8
     ]
@@ -1505,6 +1478,7 @@
    ],
    "schemeLabel": "(a)",
    "scale": "5C",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -1540,9 +1514,11 @@
      326.2
     ]
    ],
-   "topicId": "jc-mathematics-2-5",
-   "additionalTopicIds": [],
-   "reason": "Slope as rise over run compared with a recommended maximum.",
+   "topicId": "jc-mathematics-2-4",
+   "additionalTopicIds": [
+    "jc-mathematics-2-5"
+   ],
+   "reason": "Slope as a ratio of sides of a right-angled triangle.",
    "notesQuoted": 4,
    "notesInCropOnly": 0
   },
@@ -1553,6 +1529,7 @@
    ],
    "schemeLabel": "(b)",
    "scale": "5C",
+   "marks": 5,
    "ladder": [
     0,
     2,
@@ -1602,6 +1579,7 @@
    ],
    "schemeLabel": "(c)(d)",
    "scale": "10D",
+   "marks": 10,
    "ladder": [
     0,
     3,
@@ -1658,6 +1636,7 @@
    ],
    "schemeLabel": "(a)",
    "scale": "10C",
+   "marks": 10,
    "ladder": [
     0,
     3,
@@ -1706,6 +1685,7 @@
    ],
    "schemeLabel": "(b)",
    "scale": "10C",
+   "marks": 10,
    "ladder": [
     0,
     3,
@@ -1744,6 +1724,7 @@
    ],
    "schemeLabel": "",
    "scale": "15D",
+   "marks": 15,
    "ladder": [
     0,
     4,
@@ -1793,7 +1774,7 @@
   "Both sets of totals add to the paper's 270 marks (cover, p1). Cards carry the scale each unit is marked on."
  ],
  "totals": {
-  "cards": 36,
+  "cards": 33,
   "marks": 270
  }
 }

@@ -63,6 +63,17 @@ def suffix(parts, paper):
     return f'q{q}-' + '-'.join(letters)
 
 
+def joined_suffix(sfxs):
+    """'q8-a' + 'q8-b' + 'q8-c' -> 'q8-a-b-c'; 'q7-a-ii' + 'q7-b-i' -> 'q7-a-ii-b-i'."""
+    return sfxs[0] + ''.join('-' + x.split('-', 1)[1] for x in sfxs[1:])
+
+
+def unit_label(sfx):
+    """'q8-b' -> 'Q8(b)', 'q7-a-ii' -> 'Q7(a)(ii)'."""
+    q, *rest = sfx.split('-')
+    return 'Q' + q[1:] + ''.join(f'({x})' for x in rest)
+
+
 def printed(parts):
     return [f'Q{q}' + (f'({a})' if a else '') + (f'({r})' if r else '') for q, a, r in parts]
 
@@ -97,7 +108,7 @@ def build(year, lv, out_dir=FIG_DIR):
     decl = SITTINGS[(year, lv)]
     level = LEVEL_WORD[lv]
     P, S = Paper(year, lv), Scheme(year, lv)
-    L = Layout(P, keep_boxes=decl.get('keep_boxes', ()))
+    L = Layout(P, keep_boxes=decl.get('keep_boxes', ()), contexts=decl.get('contexts', ()))
     asks = P.asks()
     problems = list(S.problems)
     covered = []
@@ -107,10 +118,26 @@ def build(year, lv, out_dir=FIG_DIR):
     LV = lv.upper()
     table = S.scale_table()
     os.makedirs(out_dir, exist_ok=True)
-    for u in S.units:
-        parts = S.parts_of(u, P)
+    units = [(u, S.parts_of(u, P)) for u in S.units]
+    by_sfx = {suffix(parts, P): (u, parts) for u, parts in units}
+    joins = [j['units'] for j in decl.get('joins', [])]
+    join_why = {joined_suffix(j['units']): j['why'] for j in decl.get('joins', [])}
+    joined_of = {s: j for j in joins for s in j}
+    for j in joins:
+        if any(s not in by_sfx for s in j):
+            problems.append(f'join {j}: the scheme prints no unit {[s for s in j if s not in by_sfx]}')
+    groups = []
+    for u, parts in units:
         covered += parts
-        sfx = suffix(parts, P)
+        s = suffix(parts, P)
+        if s not in joined_of:
+            groups.append([(u, parts)])
+        elif joined_of[s][0] == s and all(x in by_sfx for x in joined_of[s]):
+            groups.append([by_sfx[x] for x in joined_of[s]])
+    for group in groups:
+        u = group[0][0]
+        parts = [pt for _, ps in group for pt in ps]
+        sfx = joined_suffix([suffix(ps, P) for _, ps in group])
         cid = f'{SUBJECT}-{year}-{lv}-{sfx}'
         topic = decl['topics'].get(sfx)
         if topic is None:
@@ -137,10 +164,12 @@ def build(year, lv, out_dir=FIG_DIR):
         skey = f'{SUBJECT}-{year}-{LV}-scheme-{sfx}'
         qpng, spng = f'{out_dir}/{qkey}.png', f'{out_dir}/{skey}.png'
         render(P.doc, bands, qpng)
-        _render_rows(scheme_doc, u.regions, spng)
+        regions = [r for gu, _ in group for r in gu.regions]
+        _render_rows(scheme_doc, regions, spng)
         ref = f'{year} {LV} ' + ', '.join(printed(parts))
         attribution = f'SEC Junior Cycle Mathematics {year} {LEVEL_TITLE[lv]} — © State Examinations Commission'
-        clean = [(b, t) for b, t, ok in u.notes if ok]
+        cleans = [[(b, t) for b, t, ok in gu.notes if ok] for gu, _ in group]
+        clean = [bt for c in cleans for bt in c]
         notes_text = ' '.join(f'{b}: {t}' if b not in ('Note', 'Step') else t for b, t in clean)
         figures[qkey] = dict(src=f'/{FIG_DIR[len("public/"):]}/{qkey}.png', md5=md5(qpng),
                              alt=('The question as printed on the paper — ' + (stem + ' ' if stem else '') + qtext)[:600],
@@ -148,15 +177,25 @@ def build(year, lv, out_dir=FIG_DIR):
                              attribution=attribution)
         figures[skey] = dict(src=f'/{FIG_DIR[len("public/"):]}/{skey}.png', md5=md5(spng),
                              alt=(f"The marking scheme's printed worked solution and marking notes for {ref}, typeset as the "
-                                  f'State Examinations Commission set it. {u.scale_line}. ' + notes_text)[:600],
+                                  f'State Examinations Commission set it. ' + ''.join(f'{gu.scale_line}. ' for gu, _ in group) + notes_text)[:600],
                              solution=True, lettersVisible=[], labelMeanings=[], questionRef=ref, year=year, level=level,
                              attribution=attribution)
         rows = []
-        for i, (b, t) in enumerate(clean):
-            verbatim = t if b in ('Note', 'Step') else f'{b} — {t}'
-            rows.append(dict(id=f'{cid}-scheme-{i + 1}', kind='point', verbatim=verbatim, marks=None, contextNote=CTX))
+        for (gu, ps), c in zip(group, cleans):
+            ctx = CTX if len(group) == 1 else f'From the scheme for {unit_label(suffix(ps, P))}. ' + CTX
+            for b, t in c:
+                verbatim = t if b in ('Note', 'Step') else f'{b} — {t}'
+                rows.append(dict(id=f'{cid}-scheme-{len(rows) + 1}', kind='point', verbatim=verbatim, marks=None, contextNote=ctx))
         primary, extra, reason = topic
         ladder = u.ladder
+        scheme_pages = list(dict.fromkeys(pg for gu, _ in group for pg in gu.pages))
+        if len(group) == 1:
+            scale = dict(code=u.code, marks=ladder, fullCreditMinusOne=True)
+        else:
+            # Joined parts (JC-LANE.md, "Which parts go on one card"): each part keeps its own printed
+            # scale and the Full Credit -1 its own scale allows; nothing is added or split.
+            scale = dict(components=[dict(id=suffix(ps, P), label=unit_label(suffix(ps, P)), code=gu.code, marks=gu.ladder,
+                                          fullCreditMinusOne=True) for gu, ps in group], fullCreditMinusOne=False)
         card = dict(
             id=cid, topicId=f'{SUBJECT}-{primary}', conceptId=sfx, level=level, year=year, subjectId=SUBJECT,
             section='A', questionRef=ref,
@@ -166,13 +205,13 @@ def build(year, lv, out_dir=FIG_DIR):
         if stem:
             card['stem'] = stem
         card.update(
-            questionText=qtext, tariffModel={'kind': 'questionTotal'}, totalMarks=u.marks, rows=rows,
+            questionText=qtext, tariffModel={'kind': 'questionTotal'}, totalMarks=sum(gu.marks for gu, _ in group), rows=rows,
             notes=f'Read from the {year} {LEVEL_TITLE[lv]} paper and scheme by jc_mathematics/jcm_build.py; '
                   f'every crop opened and checked before release.',
             questionFigureKey=qkey, figureKey=skey,
             mathematicsScale=dict(
-                code=u.code, marks=ladder, fullCreditMinusOne=True, schemeFileid=sfile, schemePages=u.pages,
-                schemeRegions=[dict(p=p, r=norm(r, scheme_doc[p - 1])) for p, r in u.regions],
+                **scale, schemeFileid=sfile, schemePages=scheme_pages,
+                schemeRegions=[dict(p=p, r=norm(r, scheme_doc[p - 1])) for p, r in regions],
                 generalNotesPages=decl['general_notes']),
             sourceMaterial=dict(
                 kind='source-question', label='OFFICIAL QUESTION PAGES', title='Question, diagrams and working space',
@@ -182,11 +221,16 @@ def build(year, lv, out_dir=FIG_DIR):
                                  'needed for this task. Zoom in, then close the pages to return to your answer.'),
         )
         cards.append(card)
-        units_out.append(dict(id=cid, printedParts=printed(parts), schemeLabel=u.label, scale=u.code, ladder=ladder,
-                              tableLadder=table.get(u.code), schemePages=u.pages, sourcePages=pages,
+        codes = [gu.code for gu, _ in group]
+        units_out.append(dict(id=cid, printedParts=printed(parts), schemeLabel=' + '.join(gu.label for gu, _ in group),
+                              scale=' + '.join(codes), marks=card['totalMarks'],
+                              ladder=ladder if len(group) == 1 else [gu.ladder for gu, _ in group],
+                              tableLadder=table.get(u.code) if len(group) == 1 else [table.get(c) for c in codes],
+                              schemePages=scheme_pages, sourcePages=pages,
                               bands=[[p, round(a, 1), round(b, 1)] + ([[round(x, 1) for x in xr]] if xr else []) for p, a, b, xr in bands],
                               topicId=card['topicId'], additionalTopicIds=card.get('additionalTopicIds', []),
-                              reason=reason, notesQuoted=len(clean), notesInCropOnly=len(u.notes) - len(clean)))
+                              reason=reason, notesQuoted=len(clean), notesInCropOnly=sum(len(gu.notes) for gu, _ in group) - len(clean),
+                              **({'joined': [suffix(ps, P) for _, ps in group], 'joinedBecause': join_why[sfx]} if len(group) > 1 else {})))
     missing = [a for a in asks if a not in covered]
     twice = sorted({c for c in covered if covered.count(c) > 1})
     if missing or twice:

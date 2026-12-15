@@ -24,9 +24,9 @@ def question_tags(review):
     for u in review['units']:
         q = u['printedParts'][0][1:].split('(')[0]
         w = weight.setdefault(q, OrderedDict())
-        w[u['topicId']] = w.get(u['topicId'], 0) + 2 * int(u['scale'][:-1])
+        w[u['topicId']] = w.get(u['topicId'], 0) + 2 * u['marks']
         for t in u['additionalTopicIds']:
-            w[t] = w.get(t, 0) + int(u['scale'][:-1])
+            w[t] = w.get(t, 0) + u['marks']
     out = []
     for q, w in weight.items():
         ranked = sorted(w.items(), key=lambda kv: -kv[1])          # stable: earlier card wins a tie

@@ -14,6 +14,16 @@ SITTINGS = {
         'general_notes': [3, 4, 6],
         # "On the grid below, draw ..." -- the 1 cm grids are what the student draws on
         'keep_boxes': [(18, 200), (18, 500)],
+        # Alex, 15 Dec 2026 (JC-LANE.md "Which parts go on one card"): a part that needs what the student
+        # made in an earlier part goes on one card with it; each part keeps its own printed scale.
+        'joins': [
+            {'units': ['q7-a-ii', 'q7-b-i'],
+             'why': '(b)(i) shows the equations from the Venn diagram completed in (a)(ii); its three missing values are the student\'s.'},
+            {'units': ['q8-a', 'q8-b', 'q8-c'],
+             'why': '(b) reads estimates from the graph drawn in (a)(ii); (c) names the pattern in the table filled in (a)(i).'},
+        ],
+        # p19: the prism (its length (h + 4) cm) is printed after Q10(b)(i)'s box and is what (b)(ii) needs.
+        'contexts': [(10, 'b', 'i', 'This triangle forms the ends')],
         'topics': {
             'q1-a': ('4-0', None, 'Lists every outcome of spinner and die in a sample-space table.'),
             'q1-b': ('4-1', None, 'Probability of single and combined equally likely outcomes.'),
@@ -32,12 +42,9 @@ SITTINGS = {
             'q6-a': ('3-6', None, 'Completes a mapping diagram for a linear function.'),
             'q6-b': ('3-6', None, 'Decides which mapping diagram is not a function, with reason.'),
             'q7-a-i': ('1-7', None, 'Describes the students in one region of a three-set Venn diagram.'),
-            'q7-a-ii': ('1-7', None, 'Fills in missing values of a three-set Venn diagram.'),
-            'q7-b-i': ('1-7', ['3-1'], 'Forms equations from set cardinalities in the Venn diagram.'),
+            'q7-a-ii-b-i': ('1-7', ['3-1'], 'Completes a three-set Venn diagram, then forms equations from it.'),
             'q7-b-ii': ('3-3', None, 'Solves a pair of simultaneous linear equations.'),
-            'q8-a': ('3-6', None, 'Tabulates and graphs an exponential function.'),
-            'q8-b': ('3-6', None, 'Reads estimates from the graph of the function.'),
-            'q8-c': ('3-0', None, 'Identifies the pattern in the table as exponential, with reason.'),
+            'q8-a-b-c': ('3-6', ['3-0'], 'Tabulates, graphs and reads an exponential function; names its pattern.'),
             'q8-d': ('1-1', ['1-3'], 'Evaluates the function and writes it in scientific notation.'),
             'q9-a': ('3-3', None, 'Solves a quadratic equation to two decimal places.'),
             'q9-b': ('3-2', None, 'Combines two algebraic fractions into a single fraction.'),
@@ -45,7 +52,7 @@ SITTINGS = {
             'q10-a': ('2-1', None, 'Draws shapes with a given perimeter and area on a grid.'),
             'q10-b-i': ('2-1', None, 'Uses the area of a triangle to find its base.'),
             'q10-b-ii': ('2-2', ['3-3'], 'Volume of a triangular prism leads to a quadratic in h.'),
-            'q11-a': ('2-5', None, 'Slope as rise over run compared with a recommended maximum.'),
+            'q11-a': ('2-4', ['2-5'], 'Slope as a ratio of sides of a right-angled triangle.'),
             'q11-b': ('2-4', None, 'Finds the length of the incline with the theorem of Pythagoras.'),
             'q11-c-d': ('2-4', None, 'Finds an angle and a side using trigonometric ratios.'),
             'q12-a': ('2-3', None, 'Finds angles using circle and triangle theorems.'),
@@ -65,14 +72,14 @@ SITTINGS = {
         'keep_boxes': [],
         'topics': {
             'q1-a': ('1-0', None, 'Addition, multiplication and division with brackets.'),
-            'q1-b-c': ('1-0', ['1-2'], 'Midpoint of two numbers, then a lowest common multiple.'),
+            'q1-b-c': ('1-2', ['1-0'], 'Midpoint of two numbers, then a lowest common multiple.'),
             'q2-a': ('1-6', None, 'Totals a shopping bill and works out the change.'),
             'q2-b': ('4-0', None, 'Lists and counts the possible meal choices.'),
             'q3-a': ('4-3', None, 'Tallies data into a frequency table and a line plot.'),
             'q3-b': ('4-4', ['4-2'], 'Mode as the measure of centre; bias from survey timing.'),
             'q3-c': ('4-3', None, 'Measures pie chart angles and finds a frequency from one.'),
             'q4-a-i-ii': ('1-8', None, 'Reads distance and stopped time from a distance-time graph.'),
-            'q4-a-iii': ('2-0', ['1-8'], 'Adds the race duration from the graph to a start time.'),
+            'q4-a-iii': ('1-8', ['2-0'], 'Adds the race duration from the graph to a start time.'),
             'q4-a-iv': ('1-8', None, 'Fastest stage judged by the steepness of the graph.'),
             'q4-b': ('1-8', ['1-4'], 'Minutes as a fraction of an hour, then average speed.'),
             'q5-a-b': ('2-1', None, 'Area of a square; side length from the perimeter.'),

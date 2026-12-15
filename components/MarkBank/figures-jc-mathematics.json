@@ -34,8 +34,8 @@
  },
  "jc-mathematics-2026-HL-ask-q10-b-i": {
   "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-ask-q10-b-i.png",
-  "md5": "44552b7a5377a34dae74f0704e7b9db7",
-  "alt": "The question as printed on the paper — A triangle has a base length of k cm and a perpendicular height of h cm. The area of the triangle is 4h cm². Find the value of k. This triangle forms the ends of a triangular-based prism, as shown below.",
+  "md5": "637b6d0d55eb791f1e63e57a8f99d21d",
+  "alt": "The question as printed on the paper — A triangle has a base length of k cm and a perpendicular height of h cm. The area of the triangle is 4h cm². Find the value of k.",
   "lettersVisible": [],
   "labelMeanings": [],
   "questionRef": "2026 HL Q10(b)(i)",
@@ -45,8 +45,8 @@
  },
  "jc-mathematics-2026-HL-ask-q10-b-ii": {
   "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-ask-q10-b-ii.png",
-  "md5": "b33be4ed6f3d8ce6c79515357e64a32c",
-  "alt": "The question as printed on the paper — A triangle has a base length of k cm and a perpendicular height of h cm. Work out the value of h, the perpendicular height of the triangle.",
+  "md5": "d109209b2f525d1561a3ab36c54103b0",
+  "alt": "The question as printed on the paper — A triangle has a base length of k cm and a perpendicular height of h cm. This triangle forms the ends of a triangular-based prism, as shown below. Work out the value of h, the perpendicular height of the triangle.",
   "lettersVisible": [],
   "labelMeanings": [],
   "questionRef": "2026 HL Q10(b)(ii)",
@@ -285,24 +285,13 @@
   "level": "higher",
   "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"
  },
- "jc-mathematics-2026-HL-ask-q7-a-ii": {
-  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-ask-q7-a-ii.png",
-  "md5": "018826af512b8d5eab6df7fd8ad1cbac",
-  "alt": "The question as printed on the paper — A group of students (U) were given three maths problems to solve: an algebra problem (A), a geometry problem (G), and a probability problem (P). The Venn diagram below shows the number of students who solved some of the different types of problem. For example, 4 students solved the algebra problem (A) only. Some of the values are given in terms of x and y, where x, y ∈ℕ. Three values are missing. Use the following information to fill in the three missing values in the Venn diagram: • 2 students solved all three problems • 2x students solved the geometry p",
+ "jc-mathematics-2026-HL-ask-q7-a-ii-b-i": {
+  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-ask-q7-a-ii-b-i.png",
+  "md5": "54ba874632616839d6ee3c17886ba608",
+  "alt": "The question as printed on the paper — A group of students (U) were given three maths problems to solve: an algebra problem (A), a geometry problem (G), and a probability problem (P). The Venn diagram below shows the number of students who solved some of the different types of problem. For example, 4 students solved the algebra problem (A) only. Some of the values are given in terms of x and y, where x, y ∈ℕ. Three values are missing. (a)(ii) Use the following information to fill in the three missing values in the Venn diagram: • 2 students solved all three problems • 2x students solved the ge",
   "lettersVisible": [],
   "labelMeanings": [],
-  "questionRef": "2026 HL Q7(a)(ii)",
-  "year": 2026,
-  "level": "higher",
-  "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"
- },
- "jc-mathematics-2026-HL-ask-q7-b-i": {
-  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-ask-q7-b-i.png",
-  "md5": "7fa6b587faf9d27f7447e8137d5028da",
-  "alt": "The question as printed on the paper — A group of students (U) were given three maths problems to solve: an algebra problem (A), a geometry problem (G), and a probability problem (P). The Venn diagram below shows the number of students who solved some of the different types of problem. For example, 4 students solved the algebra problem (A) only. Some of the values are given in terms of x and y, where x, y ∈ℕ. Three values are missing. #(A∪G) = 29 and #P = 13. Use this information to show that the following two equations are true: 3x + y = 18 x + 2y = 11",
-  "lettersVisible": [],
-  "labelMeanings": [],
-  "questionRef": "2026 HL Q7(b)(i)",
+  "questionRef": "2026 HL Q7(a)(ii), Q7(b)(i)",
   "year": 2026,
   "level": "higher",
   "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"
@@ -318,35 +307,13 @@
   "level": "higher",
   "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"
  },
- "jc-mathematics-2026-HL-ask-q8-a": {
-  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-ask-q8-a.png",
-  "md5": "70ed5929fc30f6b1baa42a3202d0cff2",
-  "alt": "The question as printed on the paper — During an experiment, the number of bacteria in a sample can be modelled by the function: b(t) = 10(2^t) where b(t) is the number of bacteria t hours after the start of the experiment, with 0 ≤ t ≤ 24, t∈ℝ. (i) Complete the table below to show the number of bacteria for the first 4 hours of the experiment. (ii) Hence, draw the graph of the function b(t) in the domain 0 ≤ t ≤ 4, t∈ℝ.",
+ "jc-mathematics-2026-HL-ask-q8-a-b-c": {
+  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-ask-q8-a-b-c.png",
+  "md5": "3e19157a437020a8be1076df12cbf433",
+  "alt": "The question as printed on the paper — During an experiment, the number of bacteria in a sample can be modelled by the function: b(t) = 10(2^t) where b(t) is the number of bacteria t hours after the start of the experiment, with 0 ≤ t ≤ 24, t∈ℝ. Use your graph to answer parts (b)(i) and (b)(ii). (a)(i) Complete the table below to show the number of bacteria for the first 4 hours of the experiment. (a)(ii) Hence, draw the graph of the function b(t) in the domain 0 ≤ t ≤ 4, t∈ℝ. (b)(i) Estimate the number of bacteria 2∙5 hours after the start of the experiment. Show your work on the graph. (b)(i",
   "lettersVisible": [],
   "labelMeanings": [],
-  "questionRef": "2026 HL Q8(a)(i), Q8(a)(ii)",
-  "year": 2026,
-  "level": "higher",
-  "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"
- },
- "jc-mathematics-2026-HL-ask-q8-b": {
-  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-ask-q8-b.png",
-  "md5": "96d372ecb4e484df1167712026044eb0",
-  "alt": "The question as printed on the paper — During an experiment, the number of bacteria in a sample can be modelled by the function: b(t) = 10(2^t) where b(t) is the number of bacteria t hours after the start of the experiment, with 0 ≤ t ≤ 24, t∈ℝ. Use your graph to answer parts (b)(i) and (b)(ii). (i) Estimate the number of bacteria 2∙5 hours after the start of the experiment. Show your work on the graph. (ii) Estimate how many hours it takes until there are 120 bacteria. Show your work on the graph. Give your answer correct to 1 decimal place.",
-  "lettersVisible": [],
-  "labelMeanings": [],
-  "questionRef": "2026 HL Q8(b)(i), Q8(b)(ii)",
-  "year": 2026,
-  "level": "higher",
-  "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"
- },
- "jc-mathematics-2026-HL-ask-q8-c": {
-  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-ask-q8-c.png",
-  "md5": "6a4a44f8701a79e3d8a298f361038576",
-  "alt": "The question as printed on the paper — During an experiment, the number of bacteria in a sample can be modelled by the function: b(t) = 10(2^t) where b(t) is the number of bacteria t hours after the start of the experiment, with 0 ≤ t ≤ 24, t∈ℝ. What kind of pattern is made by the number of bacteria in the table on the previous page? Give a reason for your answer. Answer: Linear Quadratic Exponential None of these (Tick (✓) one box only)",
-  "lettersVisible": [],
-  "labelMeanings": [],
-  "questionRef": "2026 HL Q8(c)",
+  "questionRef": "2026 HL Q8(a)(i), Q8(a)(ii), Q8(b)(i), Q8(b)(ii), Q8(c)",
   "year": 2026,
   "level": "higher",
   "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"
@@ -707,26 +674,14 @@
   "level": "higher",
   "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"
  },
- "jc-mathematics-2026-HL-scheme-q7-a-ii": {
-  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-scheme-q7-a-ii.png",
-  "md5": "4b6b1330fc57e1e643325129d0e52470",
-  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q7(a)(ii), typeset as the State Examinations Commission set it. Scale 10C (0, 3, 6, 10). Accept correct answers on diagram without supporting work Low Partial Credit: Work of merit in calculating one entry High Partial Credit: Two correct entries",
+ "jc-mathematics-2026-HL-scheme-q7-a-ii-b-i": {
+  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-scheme-q7-a-ii-b-i.png",
+  "md5": "2ca9b40b49d26ecc3b27b80a12dc931d",
+  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q7(a)(ii), Q7(b)(i), typeset as the State Examinations Commission set it. Scale 10C (0, 3, 6, 10). Scale 5D (0, 2, 3, 4, 5). Accept correct answers on diagram without supporting work Low Partial Credit: Work of merit in calculating one entry High Partial Credit: Two correct entries Low Partial Credit: Work of merit in finding one equation Mid Partial Credit: One correct equation found Mid Partial Credit: Work of merit in finding both equations High Partial Credit: One equation found and work of merit in finding the othe",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
-  "questionRef": "2026 HL Q7(a)(ii)",
-  "year": 2026,
-  "level": "higher",
-  "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"
- },
- "jc-mathematics-2026-HL-scheme-q7-b-i": {
-  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-scheme-q7-b-i.png",
-  "md5": "57b8f1b7df89a2415f37193aa2e43983",
-  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q7(b)(i), typeset as the State Examinations Commission set it. Scale 5D (0, 2, 3, 4, 5). Low Partial Credit: Work of merit in finding one equation Mid Partial Credit: One correct equation found Mid Partial Credit: Work of merit in finding both equations High Partial Credit: One equation found and work of merit in finding the other Full Credit −1: Correct equations from their incorrect work but with no conclusion",
-  "solution": true,
-  "lettersVisible": [],
-  "labelMeanings": [],
-  "questionRef": "2026 HL Q7(b)(i)",
+  "questionRef": "2026 HL Q7(a)(ii), Q7(b)(i)",
   "year": 2026,
   "level": "higher",
   "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"
@@ -743,38 +698,14 @@
   "level": "higher",
   "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"
  },
- "jc-mathematics-2026-HL-scheme-q8-a": {
-  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-scheme-q8-a.png",
-  "md5": "267d7dd6f1679bf46a1526d1be96bbe8",
-  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q8(a)(i), Q8(a)(ii), typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 7, 10). Note: Award LPC at most if function is treated as linear Consider solution as consisting of 10 parts: 4 parts: 4 values in the table in part (i) 5 parts: 5 pointed plotted from the values in the table 1 part: All points joined appropriately (must be exponential) Low Partial Credit: 1 part correct Mid Partial Credit: 6 parts correct High Partial Credit: 8 parts correct Full Credit −1: Fully correct apart from 1 part",
+ "jc-mathematics-2026-HL-scheme-q8-a-b-c": {
+  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-scheme-q8-a-b-c.png",
+  "md5": "3326aa177d49c5425775d8bd4fb1fb8e",
+  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q8(a)(i), Q8(a)(ii), Q8(b)(i), Q8(b)(ii), Q8(c), typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 7, 10). Scale 5D (0, 2, 3, 4, 5). Scale 5B (0, 3, 5). Note: Award LPC at most if function is treated as linear Consider solution as consisting of 10 parts: 4 parts: 4 values in the table in part (i) 5 parts: 5 pointed plotted from the values in the table 1 part: All points joined appropriately (must be exponential) Low Partial Credit: 1 part correct Mid Partial Credit: 6 parts correct High Partial Cr",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
-  "questionRef": "2026 HL Q8(a)(i), Q8(a)(ii)",
-  "year": 2026,
-  "level": "higher",
-  "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"
- },
- "jc-mathematics-2026-HL-scheme-q8-b": {
-  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-scheme-q8-b.png",
-  "md5": "4a0465c917a69e8d8a77b28e4889a0d0",
-  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q8(b)(i), Q8(b)(ii), typeset as the State Examinations Commission set it. Scale 5D (0, 2, 3, 4, 5). Note: One part is considered correct if it has supporting work on graph Note: Accept answers consistent with candidate’s graph Note: Accept answers between 50 and 60 in (i) and between 3∙3 and 3∙8 in (ii) Low Partial Credit: Work of merit in one part, for example, relevant work on diagram; one correct value given without supporting work on graph Mid Partial Credit: One part correct Mid Partial Credit: Work of merit in bot",
-  "solution": true,
-  "lettersVisible": [],
-  "labelMeanings": [],
-  "questionRef": "2026 HL Q8(b)(i), Q8(b)(ii)",
-  "year": 2026,
-  "level": "higher",
-  "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"
- },
- "jc-mathematics-2026-HL-scheme-q8-c": {
-  "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2026-HL-scheme-q8-c.png",
-  "md5": "bb93c105e52a8709ddf536ef143e2476",
-  "alt": "The marking scheme's printed worked solution and marking notes for 2026 HL Q8(c), typeset as the State Examinations Commission set it. Scale 5B (0, 3, 5). Note: Accept answer consistent with candidate’s table Partial Credit: Correct answer with incorrect or no reason Partial Credit: Incorrect answer with work of merit in reason Partial Credit: Shows understanding of linear/quadratic/exponential functions",
-  "solution": true,
-  "lettersVisible": [],
-  "labelMeanings": [],
-  "questionRef": "2026 HL Q8(c)",
+  "questionRef": "2026 HL Q8(a)(i), Q8(a)(ii), Q8(b)(i), Q8(b)(ii), Q8(c)",
   "year": 2026,
   "level": "higher",
   "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level — © State Examinations Commission"

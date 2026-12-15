@@ -120,6 +120,7 @@
   ],
   "jc-mathematics-2026-hl-q11-a": [
    [
+    "jc-mathematics-2-4",
     "jc-mathematics-2-5"
    ],
    "r1"
@@ -246,13 +247,7 @@
    ],
    "r1"
   ],
-  "jc-mathematics-2026-hl-q7-a-ii": [
-   [
-    "jc-mathematics-1-7"
-   ],
-   "r1"
-  ],
-  "jc-mathematics-2026-hl-q7-b-i": [
+  "jc-mathematics-2026-hl-q7-a-ii-b-i": [
    [
     "jc-mathematics-1-7",
     "jc-mathematics-3-1"
@@ -265,20 +260,9 @@
    ],
    "r1"
   ],
-  "jc-mathematics-2026-hl-q8-a": [
+  "jc-mathematics-2026-hl-q8-a-b-c": [
    [
-    "jc-mathematics-3-6"
-   ],
-   "r1"
-  ],
-  "jc-mathematics-2026-hl-q8-b": [
-   [
-    "jc-mathematics-3-6"
-   ],
-   "r1"
-  ],
-  "jc-mathematics-2026-hl-q8-c": [
-   [
+    "jc-mathematics-3-6",
     "jc-mathematics-3-0"
    ],
    "r1"
@@ -316,8 +300,8 @@
   ],
   "jc-mathematics-2026-ol-q1-b-c": [
    [
-    "jc-mathematics-1-0",
-    "jc-mathematics-1-2"
+    "jc-mathematics-1-2",
+    "jc-mathematics-1-0"
    ],
    "r1"
   ],
@@ -409,8 +393,8 @@
   ],
   "jc-mathematics-2026-ol-q4-a-iii": [
    [
-    "jc-mathematics-2-0",
-    "jc-mathematics-1-8"
+    "jc-mathematics-1-8",
+    "jc-mathematics-2-0"
    ],
    "r1"
   ],

@@ -1570,55 +1570,113 @@
   }
  },
  {
-  "id": "jc-mathematics-2026-hl-q7-a-ii",
+  "id": "jc-mathematics-2026-hl-q7-a-ii-b-i",
   "topicId": "jc-mathematics-1-7",
-  "conceptId": "q7-a-ii",
+  "conceptId": "q7-a-ii-b-i",
   "level": "higher",
   "year": 2026,
   "subjectId": "jc-mathematics",
   "section": "A",
-  "questionRef": "2026 HL Q7(a)(ii)",
+  "questionRef": "2026 HL Q7(a)(ii), Q7(b)(i)",
+  "additionalTopicIds": [
+   "jc-mathematics-3-1"
+  ],
   "stem": "A group of students (U) were given three maths problems to solve: an algebra problem (A), a geometry problem (G), and a probability problem (P). The Venn diagram below shows the number of students who solved some of the different types of problem. For example, 4 students solved the algebra problem (A) only. Some of the values are given in terms of x and y, where x, y ∈ℕ. Three values are missing.",
-  "questionText": "Use the following information to fill in the three missing values in the Venn diagram: • 2 students solved all three problems • 2x students solved the geometry problem only • 7 students solved both the algebra problem and the geometry problem.",
+  "questionText": "(a)(ii) Use the following information to fill in the three missing values in the Venn diagram: • 2 students solved all three problems • 2x students solved the geometry problem only • 7 students solved both the algebra problem and the geometry problem. (b)(i) #(A∪G) = 29 and #P = 13. Use this information to show that the following two equations are true: 3x + y = 18 x + 2y = 11",
   "tariffModel": {
    "kind": "questionTotal"
   },
-  "totalMarks": 10,
+  "totalMarks": 15,
   "rows": [
    {
-    "id": "jc-mathematics-2026-hl-q7-a-ii-scheme-1",
+    "id": "jc-mathematics-2026-hl-q7-a-ii-b-i-scheme-1",
     "kind": "point",
     "verbatim": "Accept correct answers on diagram without supporting work",
     "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+    "contextNote": "From the scheme for Q7(a)(ii). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
-    "id": "jc-mathematics-2026-hl-q7-a-ii-scheme-2",
+    "id": "jc-mathematics-2026-hl-q7-a-ii-b-i-scheme-2",
     "kind": "point",
     "verbatim": "Low Partial Credit — Work of merit in calculating one entry",
     "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+    "contextNote": "From the scheme for Q7(a)(ii). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
-    "id": "jc-mathematics-2026-hl-q7-a-ii-scheme-3",
+    "id": "jc-mathematics-2026-hl-q7-a-ii-b-i-scheme-3",
     "kind": "point",
     "verbatim": "High Partial Credit — Two correct entries",
     "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+    "contextNote": "From the scheme for Q7(a)(ii). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q7-a-ii-b-i-scheme-4",
+    "kind": "point",
+    "verbatim": "Low Partial Credit — Work of merit in finding one equation",
+    "marks": null,
+    "contextNote": "From the scheme for Q7(b)(i). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q7-a-ii-b-i-scheme-5",
+    "kind": "point",
+    "verbatim": "Mid Partial Credit — One correct equation found",
+    "marks": null,
+    "contextNote": "From the scheme for Q7(b)(i). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q7-a-ii-b-i-scheme-6",
+    "kind": "point",
+    "verbatim": "Mid Partial Credit — Work of merit in finding both equations",
+    "marks": null,
+    "contextNote": "From the scheme for Q7(b)(i). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q7-a-ii-b-i-scheme-7",
+    "kind": "point",
+    "verbatim": "High Partial Credit — One equation found and work of merit in finding the other",
+    "marks": null,
+    "contextNote": "From the scheme for Q7(b)(i). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q7-a-ii-b-i-scheme-8",
+    "kind": "point",
+    "verbatim": "Full Credit −1 — Correct equations from their incorrect work but with no conclusion",
+    "marks": null,
+    "contextNote": "From the scheme for Q7(b)(i). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    }
   ],
   "notes": "Read from the 2026 Higher Level paper and scheme by jc_mathematics/jcm_build.py; every crop opened and checked before release.",
-  "questionFigureKey": "jc-mathematics-2026-HL-ask-q7-a-ii",
-  "figureKey": "jc-mathematics-2026-HL-scheme-q7-a-ii",
+  "questionFigureKey": "jc-mathematics-2026-HL-ask-q7-a-ii-b-i",
+  "figureKey": "jc-mathematics-2026-HL-scheme-q7-a-ii-b-i",
   "mathematicsScale": {
-   "code": "10C",
-   "marks": [
-    0,
-    3,
-    6,
-    10
+   "components": [
+    {
+     "id": "q7-a-ii",
+     "label": "Q7(a)(ii)",
+     "code": "10C",
+     "marks": [
+      0,
+      3,
+      6,
+      10
+     ],
+     "fullCreditMinusOne": true
+    },
+    {
+     "id": "q7-b-i",
+     "label": "Q7(b)(i)",
+     "code": "5D",
+     "marks": [
+      0,
+      2,
+      3,
+      4,
+      5
+     ],
+     "fullCreditMinusOne": true
+    }
    ],
-   "fullCreditMinusOne": true,
+   "fullCreditMinusOne": false,
    "schemeFileid": "JC003ALP000EV.pdf",
    "schemePages": [
     16
@@ -1632,99 +1690,7 @@
       0.9037,
       0.4383
      ]
-    }
-   ],
-   "generalNotesPages": [
-    3,
-    4,
-    6
-   ]
-  },
-  "sourceMaterial": {
-   "kind": "source-question",
-   "label": "OFFICIAL QUESTION PAGES",
-   "title": "Question, diagrams and working space",
-   "pages": [
-    12
-   ],
-   "sourceFileid": "JC003ALP000EV.pdf",
-   "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
-  }
- },
- {
-  "id": "jc-mathematics-2026-hl-q7-b-i",
-  "topicId": "jc-mathematics-1-7",
-  "conceptId": "q7-b-i",
-  "level": "higher",
-  "year": 2026,
-  "subjectId": "jc-mathematics",
-  "section": "A",
-  "questionRef": "2026 HL Q7(b)(i)",
-  "additionalTopicIds": [
-   "jc-mathematics-3-1"
-  ],
-  "stem": "A group of students (U) were given three maths problems to solve: an algebra problem (A), a geometry problem (G), and a probability problem (P). The Venn diagram below shows the number of students who solved some of the different types of problem. For example, 4 students solved the algebra problem (A) only. Some of the values are given in terms of x and y, where x, y ∈ℕ. Three values are missing.",
-  "questionText": "#(A∪G) = 29 and #P = 13. Use this information to show that the following two equations are true: 3x + y = 18 x + 2y = 11",
-  "tariffModel": {
-   "kind": "questionTotal"
-  },
-  "totalMarks": 5,
-  "rows": [
-   {
-    "id": "jc-mathematics-2026-hl-q7-b-i-scheme-1",
-    "kind": "point",
-    "verbatim": "Low Partial Credit — Work of merit in finding one equation",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   },
-   {
-    "id": "jc-mathematics-2026-hl-q7-b-i-scheme-2",
-    "kind": "point",
-    "verbatim": "Mid Partial Credit — One correct equation found",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   },
-   {
-    "id": "jc-mathematics-2026-hl-q7-b-i-scheme-3",
-    "kind": "point",
-    "verbatim": "Mid Partial Credit — Work of merit in finding both equations",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   },
-   {
-    "id": "jc-mathematics-2026-hl-q7-b-i-scheme-4",
-    "kind": "point",
-    "verbatim": "High Partial Credit — One equation found and work of merit in finding the other",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   },
-   {
-    "id": "jc-mathematics-2026-hl-q7-b-i-scheme-5",
-    "kind": "point",
-    "verbatim": "Full Credit −1 — Correct equations from their incorrect work but with no conclusion",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   }
-  ],
-  "notes": "Read from the 2026 Higher Level paper and scheme by jc_mathematics/jcm_build.py; every crop opened and checked before release.",
-  "questionFigureKey": "jc-mathematics-2026-HL-ask-q7-b-i",
-  "figureKey": "jc-mathematics-2026-HL-scheme-q7-b-i",
-  "mathematicsScale": {
-   "code": "5D",
-   "marks": [
-    0,
-    2,
-    3,
-    4,
-    5
-   ],
-   "fullCreditMinusOne": true,
-   "schemeFileid": "JC003ALP000EV.pdf",
-   "schemePages": [
-    16
-   ],
-   "schemeRegions": [
+    },
     {
      "p": 16,
      "r": [
@@ -1875,80 +1841,192 @@
   }
  },
  {
-  "id": "jc-mathematics-2026-hl-q8-a",
+  "id": "jc-mathematics-2026-hl-q8-a-b-c",
   "topicId": "jc-mathematics-3-6",
-  "conceptId": "q8-a",
+  "conceptId": "q8-a-b-c",
   "level": "higher",
   "year": 2026,
   "subjectId": "jc-mathematics",
   "section": "A",
-  "questionRef": "2026 HL Q8(a)(i), Q8(a)(ii)",
-  "stem": "During an experiment, the number of bacteria in a sample can be modelled by the function: b(t) = 10(2^t) where b(t) is the number of bacteria t hours after the start of the experiment, with 0 ≤ t ≤ 24, t∈ℝ.",
-  "questionText": "(i) Complete the table below to show the number of bacteria for the first 4 hours of the experiment. (ii) Hence, draw the graph of the function b(t) in the domain 0 ≤ t ≤ 4, t∈ℝ.",
+  "questionRef": "2026 HL Q8(a)(i), Q8(a)(ii), Q8(b)(i), Q8(b)(ii), Q8(c)",
+  "additionalTopicIds": [
+   "jc-mathematics-3-0"
+  ],
+  "stem": "During an experiment, the number of bacteria in a sample can be modelled by the function: b(t) = 10(2^t) where b(t) is the number of bacteria t hours after the start of the experiment, with 0 ≤ t ≤ 24, t∈ℝ. Use your graph to answer parts (b)(i) and (b)(ii).",
+  "questionText": "(a)(i) Complete the table below to show the number of bacteria for the first 4 hours of the experiment. (a)(ii) Hence, draw the graph of the function b(t) in the domain 0 ≤ t ≤ 4, t∈ℝ. (b)(i) Estimate the number of bacteria 2∙5 hours after the start of the experiment. Show your work on the graph. (b)(ii) Estimate how many hours it takes until there are 120 bacteria. Show your work on the graph. Give your answer correct to 1 decimal place. (c) What kind of pattern is made by the number of bacteria in the table on the previous page? Give a reason for your answer. Answer: Linear Quadratic Exponential None of these (Tick (✓) one box only)",
   "tariffModel": {
    "kind": "questionTotal"
   },
-  "totalMarks": 10,
+  "totalMarks": 20,
   "rows": [
    {
-    "id": "jc-mathematics-2026-hl-q8-a-scheme-1",
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-1",
     "kind": "point",
     "verbatim": "Note: Award LPC at most if function is treated as linear",
     "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+    "contextNote": "From the scheme for Q8(a). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
-    "id": "jc-mathematics-2026-hl-q8-a-scheme-2",
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-2",
     "kind": "point",
     "verbatim": "Consider solution as consisting of 10 parts: 4 parts: 4 values in the table in part (i) 5 parts: 5 pointed plotted from the values in the table 1 part: All points joined appropriately (must be exponential)",
     "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+    "contextNote": "From the scheme for Q8(a). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
-    "id": "jc-mathematics-2026-hl-q8-a-scheme-3",
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-3",
     "kind": "point",
     "verbatim": "Low Partial Credit — 1 part correct",
     "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+    "contextNote": "From the scheme for Q8(a). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
-    "id": "jc-mathematics-2026-hl-q8-a-scheme-4",
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-4",
     "kind": "point",
     "verbatim": "Mid Partial Credit — 6 parts correct",
     "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+    "contextNote": "From the scheme for Q8(a). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
-    "id": "jc-mathematics-2026-hl-q8-a-scheme-5",
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-5",
     "kind": "point",
     "verbatim": "High Partial Credit — 8 parts correct",
     "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+    "contextNote": "From the scheme for Q8(a). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    },
    {
-    "id": "jc-mathematics-2026-hl-q8-a-scheme-6",
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-6",
     "kind": "point",
     "verbatim": "Full Credit −1 — Fully correct apart from 1 part",
     "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+    "contextNote": "From the scheme for Q8(a). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-7",
+    "kind": "point",
+    "verbatim": "Note: One part is considered correct if it has supporting work on graph",
+    "marks": null,
+    "contextNote": "From the scheme for Q8(b). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-8",
+    "kind": "point",
+    "verbatim": "Note: Accept answers consistent with candidate’s graph",
+    "marks": null,
+    "contextNote": "From the scheme for Q8(b). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-9",
+    "kind": "point",
+    "verbatim": "Note: Accept answers between 50 and 60 in (i) and between 3∙3 and 3∙8 in (ii)",
+    "marks": null,
+    "contextNote": "From the scheme for Q8(b). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-10",
+    "kind": "point",
+    "verbatim": "Low Partial Credit — Work of merit in one part, for example, relevant work on diagram; one correct value given without supporting work on graph",
+    "marks": null,
+    "contextNote": "From the scheme for Q8(b). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-11",
+    "kind": "point",
+    "verbatim": "Mid Partial Credit — One part correct",
+    "marks": null,
+    "contextNote": "From the scheme for Q8(b). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-12",
+    "kind": "point",
+    "verbatim": "Mid Partial Credit — Work of merit in both parts",
+    "marks": null,
+    "contextNote": "From the scheme for Q8(b). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-13",
+    "kind": "point",
+    "verbatim": "High Partial Credit — One part correct and work of merit in the other part",
+    "marks": null,
+    "contextNote": "From the scheme for Q8(b). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-14",
+    "kind": "point",
+    "verbatim": "Note: Accept answer consistent with candidate’s table",
+    "marks": null,
+    "contextNote": "From the scheme for Q8(c). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-15",
+    "kind": "point",
+    "verbatim": "Partial Credit — Correct answer with incorrect or no reason",
+    "marks": null,
+    "contextNote": "From the scheme for Q8(c). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-16",
+    "kind": "point",
+    "verbatim": "Partial Credit — Incorrect answer with work of merit in reason",
+    "marks": null,
+    "contextNote": "From the scheme for Q8(c). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
+   },
+   {
+    "id": "jc-mathematics-2026-hl-q8-a-b-c-scheme-17",
+    "kind": "point",
+    "verbatim": "Partial Credit — Shows understanding of linear/quadratic/exponential functions",
+    "marks": null,
+    "contextNote": "From the scheme for Q8(c). Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
    }
   ],
   "notes": "Read from the 2026 Higher Level paper and scheme by jc_mathematics/jcm_build.py; every crop opened and checked before release.",
-  "questionFigureKey": "jc-mathematics-2026-HL-ask-q8-a",
-  "figureKey": "jc-mathematics-2026-HL-scheme-q8-a",
+  "questionFigureKey": "jc-mathematics-2026-HL-ask-q8-a-b-c",
+  "figureKey": "jc-mathematics-2026-HL-scheme-q8-a-b-c",
   "mathematicsScale": {
-   "code": "10D",
-   "marks": [
-    0,
-    3,
-    5,
-    7,
-    10
+   "components": [
+    {
+     "id": "q8-a",
+     "label": "Q8(a)",
+     "code": "10D",
+     "marks": [
+      0,
+      3,
+      5,
+      7,
+      10
+     ],
+     "fullCreditMinusOne": true
+    },
+    {
+     "id": "q8-b",
+     "label": "Q8(b)",
+     "code": "5D",
+     "marks": [
+      0,
+      2,
+      3,
+      4,
+      5
+     ],
+     "fullCreditMinusOne": true
+    },
+    {
+     "id": "q8-c",
+     "label": "Q8(c)",
+     "code": "5B",
+     "marks": [
+      0,
+      3,
+      5
+     ],
+     "fullCreditMinusOne": true
+    }
    ],
-   "fullCreditMinusOne": true,
+   "fullCreditMinusOne": false,
    "schemeFileid": "JC003ALP000EV.pdf",
    "schemePages": [
-    18
+    18,
+    19
    ],
    "schemeRegions": [
     {
@@ -1959,110 +2037,7 @@
       0.9239,
       0.5078
      ]
-    }
-   ],
-   "generalNotesPages": [
-    3,
-    4,
-    6
-   ]
-  },
-  "sourceMaterial": {
-   "kind": "source-question",
-   "label": "OFFICIAL QUESTION PAGES",
-   "title": "Question, diagrams and working space",
-   "pages": [
-    14
-   ],
-   "sourceFileid": "JC003ALP000EV.pdf",
-   "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
-  }
- },
- {
-  "id": "jc-mathematics-2026-hl-q8-b",
-  "topicId": "jc-mathematics-3-6",
-  "conceptId": "q8-b",
-  "level": "higher",
-  "year": 2026,
-  "subjectId": "jc-mathematics",
-  "section": "A",
-  "questionRef": "2026 HL Q8(b)(i), Q8(b)(ii)",
-  "stem": "During an experiment, the number of bacteria in a sample can be modelled by the function: b(t) = 10(2^t) where b(t) is the number of bacteria t hours after the start of the experiment, with 0 ≤ t ≤ 24, t∈ℝ. Use your graph to answer parts (b)(i) and (b)(ii).",
-  "questionText": "(i) Estimate the number of bacteria 2∙5 hours after the start of the experiment. Show your work on the graph. (ii) Estimate how many hours it takes until there are 120 bacteria. Show your work on the graph. Give your answer correct to 1 decimal place.",
-  "tariffModel": {
-   "kind": "questionTotal"
-  },
-  "totalMarks": 5,
-  "rows": [
-   {
-    "id": "jc-mathematics-2026-hl-q8-b-scheme-1",
-    "kind": "point",
-    "verbatim": "Note: One part is considered correct if it has supporting work on graph",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   },
-   {
-    "id": "jc-mathematics-2026-hl-q8-b-scheme-2",
-    "kind": "point",
-    "verbatim": "Note: Accept answers consistent with candidate’s graph",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   },
-   {
-    "id": "jc-mathematics-2026-hl-q8-b-scheme-3",
-    "kind": "point",
-    "verbatim": "Note: Accept answers between 50 and 60 in (i) and between 3∙3 and 3∙8 in (ii)",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   },
-   {
-    "id": "jc-mathematics-2026-hl-q8-b-scheme-4",
-    "kind": "point",
-    "verbatim": "Low Partial Credit — Work of merit in one part, for example, relevant work on diagram; one correct value given without supporting work on graph",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   },
-   {
-    "id": "jc-mathematics-2026-hl-q8-b-scheme-5",
-    "kind": "point",
-    "verbatim": "Mid Partial Credit — One part correct",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   },
-   {
-    "id": "jc-mathematics-2026-hl-q8-b-scheme-6",
-    "kind": "point",
-    "verbatim": "Mid Partial Credit — Work of merit in both parts",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   },
-   {
-    "id": "jc-mathematics-2026-hl-q8-b-scheme-7",
-    "kind": "point",
-    "verbatim": "High Partial Credit — One part correct and work of merit in the other part",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   }
-  ],
-  "notes": "Read from the 2026 Higher Level paper and scheme by jc_mathematics/jcm_build.py; every crop opened and checked before release.",
-  "questionFigureKey": "jc-mathematics-2026-HL-ask-q8-b",
-  "figureKey": "jc-mathematics-2026-HL-scheme-q8-b",
-  "mathematicsScale": {
-   "code": "5D",
-   "marks": [
-    0,
-    2,
-    3,
-    4,
-    5
-   ],
-   "fullCreditMinusOne": true,
-   "schemeFileid": "JC003ALP000EV.pdf",
-   "schemePages": [
-    18
-   ],
-   "schemeRegions": [
+    },
     {
      "p": 18,
      "r": [
@@ -2071,88 +2046,7 @@
       0.9239,
       0.8783
      ]
-    }
-   ],
-   "generalNotesPages": [
-    3,
-    4,
-    6
-   ]
-  },
-  "sourceMaterial": {
-   "kind": "source-question",
-   "label": "OFFICIAL QUESTION PAGES",
-   "title": "Question, diagrams and working space",
-   "pages": [
-    14,
-    15
-   ],
-   "sourceFileid": "JC003ALP000EV.pdf",
-   "attribution": "SEC Junior Cycle Mathematics 2026 Higher Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
-  }
- },
- {
-  "id": "jc-mathematics-2026-hl-q8-c",
-  "topicId": "jc-mathematics-3-0",
-  "conceptId": "q8-c",
-  "level": "higher",
-  "year": 2026,
-  "subjectId": "jc-mathematics",
-  "section": "A",
-  "questionRef": "2026 HL Q8(c)",
-  "stem": "During an experiment, the number of bacteria in a sample can be modelled by the function: b(t) = 10(2^t) where b(t) is the number of bacteria t hours after the start of the experiment, with 0 ≤ t ≤ 24, t∈ℝ.",
-  "questionText": "What kind of pattern is made by the number of bacteria in the table on the previous page? Give a reason for your answer. Answer: Linear Quadratic Exponential None of these (Tick (✓) one box only)",
-  "tariffModel": {
-   "kind": "questionTotal"
-  },
-  "totalMarks": 5,
-  "rows": [
-   {
-    "id": "jc-mathematics-2026-hl-q8-c-scheme-1",
-    "kind": "point",
-    "verbatim": "Note: Accept answer consistent with candidate’s table",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   },
-   {
-    "id": "jc-mathematics-2026-hl-q8-c-scheme-2",
-    "kind": "point",
-    "verbatim": "Partial Credit — Correct answer with incorrect or no reason",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   },
-   {
-    "id": "jc-mathematics-2026-hl-q8-c-scheme-3",
-    "kind": "point",
-    "verbatim": "Partial Credit — Incorrect answer with work of merit in reason",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   },
-   {
-    "id": "jc-mathematics-2026-hl-q8-c-scheme-4",
-    "kind": "point",
-    "verbatim": "Partial Credit — Shows understanding of linear/quadratic/exponential functions",
-    "marks": null,
-    "contextNote": "Each point is labelled with the part of the printed scheme it comes from. The worked solution and the full marking notes are in the scheme crop and the SEC scheme pages."
-   }
-  ],
-  "notes": "Read from the 2026 Higher Level paper and scheme by jc_mathematics/jcm_build.py; every crop opened and checked before release.",
-  "questionFigureKey": "jc-mathematics-2026-HL-ask-q8-c",
-  "figureKey": "jc-mathematics-2026-HL-scheme-q8-c",
-  "mathematicsScale": {
-   "code": "5B",
-   "marks": [
-    0,
-    3,
-    5
-   ],
-   "fullCreditMinusOne": true,
-   "schemeFileid": "JC003ALP000EV.pdf",
-   "schemePages": [
-    19
-   ],
-   "schemeRegions": [
+    },
     {
      "p": 19,
      "r": [
@@ -2672,7 +2566,7 @@
   "section": "A",
   "questionRef": "2026 HL Q10(b)(i)",
   "stem": "A triangle has a base length of k cm and a perpendicular height of h cm.",
-  "questionText": "The area of the triangle is 4h cm². Find the value of k. This triangle forms the ends of a triangular-based prism, as shown below.",
+  "questionText": "The area of the triangle is 4h cm². Find the value of k.",
   "tariffModel": {
    "kind": "questionTotal"
   },
@@ -2750,7 +2644,7 @@
   "additionalTopicIds": [
    "jc-mathematics-3-3"
   ],
-  "stem": "A triangle has a base length of k cm and a perpendicular height of h cm.",
+  "stem": "A triangle has a base length of k cm and a perpendicular height of h cm. This triangle forms the ends of a triangular-based prism, as shown below.",
   "questionText": "Work out the value of h, the perpendicular height of the triangle.",
   "tariffModel": {
    "kind": "questionTotal"
@@ -2883,13 +2777,16 @@
  },
  {
   "id": "jc-mathematics-2026-hl-q11-a",
-  "topicId": "jc-mathematics-2-5",
+  "topicId": "jc-mathematics-2-4",
   "conceptId": "q11-a",
   "level": "higher",
   "year": 2026,
   "subjectId": "jc-mathematics",
   "section": "A",
   "questionRef": "2026 HL Q11(a)",
+  "additionalTopicIds": [
+   "jc-mathematics-2-5"
+  ],
   "stem": "A school designs a new wheelchair ramp for their entrance, as shown in the diagram below. The ramp has a perpendicular height of 40 cm and a horizontal length of 6 m.",
   "questionText": "The slope of this ramp is (|BC |)/(|AB |) . The recommended maximum slope for this type of a wheelchair ramp is 1/12. Does this wheelchair ramp meet this recommendation? Use calculations to support your answer. Answer: (Tick (✓) one box only)",
   "tariffModel": {
@@ -3544,7 +3441,7 @@
  },
  {
   "id": "jc-mathematics-2026-ol-q1-b-c",
-  "topicId": "jc-mathematics-1-0",
+  "topicId": "jc-mathematics-1-2",
   "conceptId": "q1-b-c",
   "level": "ordinary",
   "year": 2026,
@@ -3552,7 +3449,7 @@
   "section": "A",
   "questionRef": "2026 OL Q1(b), Q1(c)",
   "additionalTopicIds": [
-   "jc-mathematics-1-2"
+   "jc-mathematics-1-0"
   ],
   "questionText": "(b) What number is halfway between 8 and 14? (c) Find the Lowest Common Multiple (LCM) of 5 and 6.",
   "tariffModel": {
@@ -4229,7 +4126,7 @@
  },
  {
   "id": "jc-mathematics-2026-ol-q4-a-iii",
-  "topicId": "jc-mathematics-2-0",
+  "topicId": "jc-mathematics-1-8",
   "conceptId": "q4-a-iii",
   "level": "ordinary",
   "year": 2026,
@@ -4237,7 +4134,7 @@
   "section": "A",
   "questionRef": "2026 OL Q4(a)(iii)",
   "additionalTopicIds": [
-   "jc-mathematics-1-8"
+   "jc-mathematics-2-0"
   ],
   "stem": "The race included a run, a cycle, and a mountain climb. The graph below shows Aileen’s distance from the start line, along the Use the information in the graph to answer parts (a)(i) to (a)(iv).",
   "questionText": "Aileen started the race at 9:00 a.m. At what time did she finish the race?",

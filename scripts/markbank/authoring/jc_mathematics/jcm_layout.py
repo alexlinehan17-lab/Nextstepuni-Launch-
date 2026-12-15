@@ -38,12 +38,17 @@ def _inside(rect, line):
 
 
 class Layout:
-    def __init__(self, paper: Paper, keep_boxes=(), drop_lines=()):
+    def __init__(self, paper: Paper, keep_boxes=(), drop_lines=(), contexts=()):
         """keep_boxes: [(page, y)] boxes kept whole (y anywhere inside the box).
-        drop_lines: [(page, text prefix)] printed lines that are not part of the question."""
+        drop_lines: [(page, text prefix)] printed lines that are not part of the question.
+        contexts: [(q, letter, roman, text prefix)] a lead-in printed inside a roman part's span, after
+        its work space, that the later romans of the same letter need ("This triangle forms the ends of
+        a triangular-based prism ...", HL 2026 p19, after Q10(b)(i)'s box): it is cut from that roman
+        and shown with every later roman of the letter."""
         self.P = paper
         self.keep_boxes = list(keep_boxes)
         self.drop_lines = list(drop_lines)
+        self.contexts = list(contexts)
         self._pieces = {}
         self._frac = {}
         self._groups = {}
@@ -85,6 +90,18 @@ class Layout:
             ctx = [(segs[k][0], y - 2, segs[k][2])] + segs[k + 1:]
             out['part'][key] = keep
             out['context'].append((key[0], ctx))
+        out['rcontext'] = []                                   # [((letter, roman), segs)], declared per sitting
+        for cq, a, r, prefix in self.contexts:
+            if cq != q:
+                continue
+            segs = out['part'][(a, r)]
+            hit = next(((k, l.y0) for k, (p, y0, y1) in enumerate(segs) for l in P.lines[p]
+                        if y0 <= l.y0 and l.y1 <= y1 + 1 and l.text.strip().startswith(prefix)), None)
+            if hit is None:
+                raise SystemExit(f'declared context {prefix!r} not printed in Q{q}({a})({r})')
+            k, y = hit
+            out['part'][(a, r)] = segs[:k] + ([(segs[k][0], segs[k][1], y - 3)] if y - 3 > segs[k][1] + 1 else [])
+            out['rcontext'].append(((a, r), [(segs[k][0], y - 2, segs[k][2])] + segs[k + 1:]))
         out['letters'] = letters
         return out
 
@@ -126,6 +143,11 @@ class Layout:
                 out.append(('lead', f'({a})', Q['lead'][a]))
             for _, aa, r in parts:
                 if aa == a:
+                    for (ca, cr), ctx in Q['rcontext']:
+                        romans = self.P.romans_of(q, a)
+                        if ca == a and r in romans and romans.index(cr) < romans.index(r) \
+                                and not any(o[2] is ctx for o in out):
+                            out.append(('context', f'after ({ca})({cr})', ctx))
                     out.append(('part', f'({a})' + (f'({r})' if r else ''), Q['part'][(a, r)]))
         if not letters:                                  # a question printed with no parts
             out = [('part', f'Q{q}', Q['stem'])]
