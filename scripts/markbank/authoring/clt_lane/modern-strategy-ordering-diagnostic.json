@@ -1,0 +1,112 @@
+{
+  "status": "Existing cap behaviour is correct; independent strategy slots still need the printed ordering contract.",
+  "cases": [
+    {
+      "id": "clas-2025-hl-q7a",
+      "guidanceSha256": "d4966d8b76d58e4b3070d5852be96c919a4aee41670949dbddc39d446b7ddf92",
+      "examples": [
+        {
+          "qualities": [
+            "full",
+            "partial",
+            "partial"
+          ],
+          "outcomes": [
+            {
+              "fullResponsePosition": 1,
+              "marks": 15
+            },
+            {
+              "fullResponsePosition": 2,
+              "marks": 15
+            },
+            {
+              "fullResponsePosition": 3,
+              "marks": 14
+            }
+          ],
+          "bestPrintedAssignment": 15,
+          "responseOrderInvariant": false
+        },
+        {
+          "qualities": [
+            "full",
+            "basic",
+            "basic"
+          ],
+          "outcomes": [
+            {
+              "fullResponsePosition": 1,
+              "marks": 11
+            },
+            {
+              "fullResponsePosition": 2,
+              "marks": 11
+            },
+            {
+              "fullResponsePosition": 3,
+              "marks": 10
+            }
+          ],
+          "bestPrintedAssignment": 11,
+          "responseOrderInvariant": false
+        }
+      ]
+    },
+    {
+      "id": "clas-2025-hl-q7b",
+      "guidanceSha256": "d4966d8b76d58e4b3070d5852be96c919a4aee41670949dbddc39d446b7ddf92",
+      "examples": [
+        {
+          "qualities": [
+            "full",
+            "partial",
+            "partial"
+          ],
+          "outcomes": [
+            {
+              "fullResponsePosition": 1,
+              "marks": 15
+            },
+            {
+              "fullResponsePosition": 2,
+              "marks": 15
+            },
+            {
+              "fullResponsePosition": 3,
+              "marks": 14
+            }
+          ],
+          "bestPrintedAssignment": 15,
+          "responseOrderInvariant": false
+        },
+        {
+          "qualities": [
+            "full",
+            "basic",
+            "basic"
+          ],
+          "outcomes": [
+            {
+              "fullResponsePosition": 1,
+              "marks": 11
+            },
+            {
+              "fullResponsePosition": 2,
+              "marks": 11
+            },
+            {
+              "fullResponsePosition": 3,
+              "marks": 10
+            }
+          ],
+          "bestPrintedAssignment": 11,
+          "responseOrderInvariant": false
+        }
+      ]
+    }
+  ],
+  "sharedSourceAcceptance": false,
+  "authoredWritten": false,
+  "releaseReady": false
+}

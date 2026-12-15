@@ -35,7 +35,11 @@ for(const card of cards){
   }else{
     const first=card.rubric.groups[0].criteria[0];
     const partial={...capped,[languageScoreId(first.id)]:0};
-    assert.equal(languageMarks(card,partial),Math.min(card.totalMarks-first.maxMarks,maximum));
+    // The reviewed strategy controls can put either remaining full response
+    // into a seven-mark column; the original7/7/6 ordering is not fixed to
+    // the response positions. The exhaustive ordering proof also covers this.
+    const strategy=card.id==='clas-2025-hl-q7a'||card.id==='clas-2025-hl-q7b';
+    assert.equal(languageMarks(card,partial),strategy?14:Math.min(card.totalMarks-first.maxMarks,maximum));
   }
   report.push({id:card.id,fullTotal:card.totalMarks,conditionalCap:maximum,untouchedZero:true,clearingConditionRestoresPlacement:true});
 }

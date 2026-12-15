@@ -15,12 +15,17 @@ for part in review['parts']:
     if part['id'] not in ['clas-2025-hl-q7a','clas-2025-hl-q7b','clas-2025-hl-q9c']: continue
     guidance=part['guidance'].strip()
     strategy=part['id'].endswith(('q7a','q7b'))
-    maxima=[7,7,6] if strategy else [6]
+    # Each response can occupy either printed column. Three assessments on
+    # the source's 0–7 range, capped at20, give exactly the better assignment
+    # to7/7/6. The coordinator's512-placement proof and actual scorer check
+    # cover both these placements and the independent14-mark condition.
+    maxima=[7,7,7] if strategy else [6]
     limit=14 if strategy else 3
     condition=guidance.split('**',1)[1].strip()
     prompt='military or political is not addressed' if strategy else 'Greek and Roman roles/ practices are confused'
     assert prompt in condition
-    note='The scheme prints three strategy allocations of 7, 7 and 6, in any order. Assess each strategy against the original guidance.' if strategy else 'Assess the developed point against the original guidance. The printed condition caps the total without adding an answer requirement.'
+    note=('App scoring note: the scheme awards 7+7+6 in any order. Assess each strategy on the printed 1–7 range (zero means no credit); the combined score is capped at20. This gives the better permitted assignment to the printed columns, without tying the6-mark column to answer order. The separate published14-mark condition still applies when military or political strategy is missing.'
+          if strategy else 'Assess the developed point against the original guidance. The printed condition caps the total without adding an answer requirement.')
     card={'id':part['id'],'subjectId':'classical-studies','level':'higher','year':2025,'section':'A',
           'topicId':current_topic(part['questionText']), 'conceptId':concept_for(part['questionText']),
           'questionRef':part['questionRef'],'questionText':part['questionText'],
@@ -42,7 +47,9 @@ for part in review['parts']:
                                    'sourceText':condition,'schemePages':[part['schemePage']]}]},
                     'markingGuideNote':note},
           'notes':'Prepared source candidate using the existing grouped allocation cap. No model answer is printed or invented. Shared source-gate and current-design acceptance pending.'}
-    assert card['topicId'] and sum(maxima)==card['totalMarks'] and not part['photoLetters']
+    if strategy:
+        card['notes']='Coordinator scorer proposal only: equivalent placement control, not an authored or source-gate-accepted release card.'
+    assert card['topicId'] and min(sum(maxima),card['rubric']['allocationCap']['maxMarks'])==card['totalMarks'] and not part['photoLetters']
     cards.append(card)
 (lane/'modern-cap-candidates.json').write_text(json.dumps(cards,ensure_ascii=False,indent=2)+'\n')
 print('Prepared three complete grouped-cap candidates; no authored write.')

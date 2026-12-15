@@ -73,7 +73,7 @@
             {
               "id": "response-3-quality",
               "label": "Strategy 3",
-              "maxMarks": 6,
+              "maxMarks": 7,
               "permittedMarks": [
                 0,
                 1,
@@ -81,7 +81,8 @@
                 3,
                 4,
                 5,
-                6
+                6,
+                7
               ],
               "guidance": []
             }
@@ -109,9 +110,9 @@
           }
         ]
       },
-      "markingGuideNote": "The scheme prints three strategy allocations of 7, 7 and 6, in any order. Assess each strategy against the original guidance."
+      "markingGuideNote": "App scoring note: the scheme awards 7+7+6 in any order. Assess each strategy on the printed 1–7 range (zero means no credit); the combined score is capped at20. This gives the better permitted assignment to the printed columns, without tying the6-mark column to answer order. The separate published14-mark condition still applies when military or political strategy is missing."
     },
-    "notes": "Prepared source candidate using the existing grouped allocation cap. No model answer is printed or invented. Shared source-gate and current-design acceptance pending."
+    "notes": "Coordinator scorer proposal only: equivalent placement control, not an authored or source-gate-accepted release card."
   },
   {
     "id": "clas-2025-hl-q7b",
@@ -187,7 +188,7 @@
             {
               "id": "response-3-quality",
               "label": "Strategy 3",
-              "maxMarks": 6,
+              "maxMarks": 7,
               "permittedMarks": [
                 0,
                 1,
@@ -195,7 +196,8 @@
                 3,
                 4,
                 5,
-                6
+                6,
+                7
               ],
               "guidance": []
             }
@@ -223,9 +225,9 @@
           }
         ]
       },
-      "markingGuideNote": "The scheme prints three strategy allocations of 7, 7 and 6, in any order. Assess each strategy against the original guidance."
+      "markingGuideNote": "App scoring note: the scheme awards 7+7+6 in any order. Assess each strategy on the printed 1–7 range (zero means no credit); the combined score is capped at20. This gives the better permitted assignment to the printed columns, without tying the6-mark column to answer order. The separate published14-mark condition still applies when military or political strategy is missing."
     },
-    "notes": "Prepared source candidate using the existing grouped allocation cap. No model answer is printed or invented. Shared source-gate and current-design acceptance pending."
+    "notes": "Coordinator scorer proposal only: equivalent placement control, not an authored or source-gate-accepted release card."
   },
   {
     "id": "clas-2025-hl-q9c",

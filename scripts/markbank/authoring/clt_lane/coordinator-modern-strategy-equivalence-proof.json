@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-15 00:54 UTC",
+  "sourceCandidateSha256": "07f72c6d1742d9700cdf1951e7c61a500a8fb1e7c234a76dd812e755d891cdd5",
+  "sourceImage": "classical-studies/codex-review/2025-hl-remaining-scheme-p8.png",
+  "sourceImageViewed": true,
+  "sourceImageSha256": "b263b2acb9978458d31346cb5b78158599d983de3371a6247a05e598ac90ab2c",
+  "placements": 512,
+  "conditionalStates": 1024,
+  "failures": [],
+  "identity": "max over assignments of sum(min(response score, printed column maximum)) = min(20, sum(response scores)) for all triples in0..7",
+  "fullSourceRetained": true,
+  "publishedConditionCap": 14,
+  "actualScorerAccepted": false,
+  "sourceGateAccepted": false,
+  "visualAccepted": false,
+  "releaseAccepted": false
+}

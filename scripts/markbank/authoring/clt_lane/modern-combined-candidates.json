@@ -1,0 +1,127 @@
+[
+  {
+    "id": "clas-2025-ol-q3c",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-3-2",
+    "conceptId": "greek-roman-funerary-practices-similarities-today",
+    "questionRef": "2025 OL Q3(c)",
+    "questionText": "Mention two ways that ancient Greek and Roman funerary practices are similar to funerary practices today.",
+    "totalMarks": 12,
+    "coversAsks": 1,
+    "notes": "Original question/context and complete source instructions retained. Combined placements use the coordinator’s checked existing-control contract; no extra published bands or model answer are invented. Shared source gate and whole-card/current-design release acceptance remain pending.",
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "12 marks (9+3 banded, in any order), one valid point for each.\n9 marks: full + 3 marks: full\n4 marks: partial 1 mark: partial"
+      ],
+      "criteria": [
+        {
+          "id": "combined-responses",
+          "label": "12 marks (9+3 banded, in any order), one valid point for each.",
+          "maxMarks": 12,
+          "permittedMarks": [
+            0,
+            4,
+            5,
+            9,
+            10,
+            12
+          ],
+          "guidance": [
+            "9 marks: full + 3 marks: full",
+            "4 marks: partial 1 mark: partial"
+          ]
+        }
+      ],
+      "markingGuideNote": "App scoring note: assess the two responses using the original columns, in either order. The combined totals are: neither response earns credit, 0; one partial, 4; two partial, 5; one full, 9; one full and one partial, 10; two full, 12. These totals combine the printed awards; they are not additional published bands."
+    }
+  },
+  {
+    "id": "clas-2026-ol-q5a",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-3-3",
+    "conceptId": "arguments-crito-makes-when-trying-convince",
+    "questionRef": "2026 OL Q5(a)",
+    "questionText": "Give two arguments that Crito makes when trying to convince Socrates to escape from prison.",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "stem": "Plato’s Crito.",
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "10 marks (6+4 marks in any order), based on level of understanding and accuracy\n6/4 marks: partial/full (good information, mostly accurate)\n2 marks: basic/very basic (some information, lacking accuracy)"
+      ],
+      "criteria": [
+        {
+          "id": "combined-responses",
+          "label": "10 marks (6+4 marks in any order), based on level of understanding and accuracy",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "guidance": [
+            "6/4 marks: partial/full (good information, mostly accurate)",
+            "2 marks: basic/very basic (some information, lacking accuracy)"
+          ]
+        }
+      ],
+      "markingGuideNote": "App scoring note: assess the two responses using the original 6/4 and 2-mark instructions, in either order. The combined totals are: neither response earns credit, 0; one basic, 2; two basic, 4; one response at the printed partial/full level, 6; one partial/full and one basic, 8; two partial/full, 10. These totals combine the printed awards; they are not additional published bands."
+    },
+    "notes": "Original question/context and complete source instructions retained. Combined placements use the coordinator’s checked existing-control contract; no extra published bands or model answer are invented. Shared source gate and whole-card/current-design release acceptance remain pending."
+  },
+  {
+    "id": "clas-2026-ol-q5b",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2026,
+    "section": "A",
+    "topicId": "classical-studies-3-3",
+    "conceptId": "reasons-socrates-will-not-let-his",
+    "questionRef": "2026 OL Q5(b)",
+    "questionText": "Give two reasons why Socrates will not let his friends take him out of prison.",
+    "totalMarks": 10,
+    "coversAsks": 1,
+    "stem": "Plato’s Crito.",
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-writing",
+      "taskRequirements": [
+        "10 marks (6+4 marks in any order), based on level of understanding and accuracy\n6/4 marks: partial/full (good information, mostly accurate)\n2 marks: basic/very basic (some information, lacking accuracy)"
+      ],
+      "criteria": [
+        {
+          "id": "combined-responses",
+          "label": "10 marks (6+4 marks in any order), based on level of understanding and accuracy",
+          "maxMarks": 10,
+          "permittedMarks": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "guidance": [
+            "6/4 marks: partial/full (good information, mostly accurate)",
+            "2 marks: basic/very basic (some information, lacking accuracy)"
+          ]
+        }
+      ],
+      "markingGuideNote": "App scoring note: assess the two responses using the original 6/4 and 2-mark instructions, in either order. The combined totals are: neither response earns credit, 0; one basic, 2; two basic, 4; one response at the printed partial/full level, 6; one partial/full and one basic, 8; two partial/full, 10. These totals combine the printed awards; they are not additional published bands."
+    },
+    "notes": "Original question/context and complete source instructions retained. Combined placements use the coordinator’s checked existing-control contract; no extra published bands or model answer are invented. Shared source gate and whole-card/current-design release acceptance remain pending."
+  }
+]

@@ -9,7 +9,9 @@
     "questionText": "In Homer’s Odyssey, why is the god Poseidon an enemy of Odysseus?",
     "completeGuidance": "Poseidon is an enemy of Oedipus because his son, Polyphemus is the Cyclops who is tricked and blinded by Odysseus and his men. Polyphemus calls on his father to avenge him against Odysseus.\n\nTwo points. (10, 10.) (20 marks)",
     "appliedToAuthored": false,
-    "visualAccepted": false
+    "visualAccepted": false,
+    "appliedToScratch": true,
+    "scratchTarget": "reviewed reader/ledger and scratch source cards"
   },
   {
     "id": "clas-2016-ol-t7ivb",
@@ -21,7 +23,9 @@
     "questionText": "Summarise your chosen poem.",
     "completeGuidance": "The main thing here is that there are references to the poem itself in the candidate’s explanation of whether or not he/she enjoyed it.\n\nThree points. (9, 8, 8.) (25 marks)",
     "appliedToAuthored": false,
-    "visualAccepted": false
+    "visualAccepted": false,
+    "appliedToScratch": true,
+    "scratchTarget": "reviewed reader/ledger and scratch source cards"
   },
   {
     "id": "clas-2015-hl-t10ivc",
@@ -33,7 +37,9 @@
     "questionText": "Describe one difference (other than the trend towards enclosed interiors) between Roman and Greek theatres.",
     "completeGuidance": "Other differences could include: the change of shape of the orchestra from circular to semi-circular; the use of the orchestra no longer for performers, but for audience seating; the much wider and deeper stage (scaena).\n\nTwo points (5,5) (10 marks)",
     "appliedToAuthored": false,
-    "visualAccepted": false
+    "visualAccepted": false,
+    "appliedToScratch": true,
+    "scratchTarget": "reviewed reader/ledger and scratch source cards"
   },
   {
     "id": "clas-2013-ol-t2iv",
@@ -48,6 +54,8 @@
     ],
     "why": "The printed question offers only these three people; the scheme adds Bessus, who is not an available choice. Keep the three requested source answers and their printed choose-two contract.",
     "appliedToAuthored": false,
-    "visualAccepted": false
+    "visualAccepted": false,
+    "appliedToScratch": true,
+    "scratchTarget": "choice-candidates.json"
   }
 ]

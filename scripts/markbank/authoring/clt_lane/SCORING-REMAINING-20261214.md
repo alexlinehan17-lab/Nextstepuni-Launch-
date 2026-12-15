@@ -48,3 +48,7 @@ These later cases do not replace the first 29 held cases. No shared utility or c
 ## Modern ordering settled for preparation
 
 See coordinator-20261214/MODERN-UNEQUAL-ORDER-DECISION.md. The three unequal-response contracts must be invariant under swapping the same assessed answers. Independent numeric slots can under-award; they remain unaccepted. Exact quality pairs/totals are in the coordinator’s modern-unequal-order-analysis.json. No source condition or model answer has been invented. The shared implementation remains the coordinator’s work after first29/#592.
+
+## Current existing-control candidates — 15 December, after the queued checks
+
+The later runtime proposals are now concrete and checked, while their shared source gates remain pending. The two Higher strategies use the coordinator’s equivalent three0–7 assessments capped at20, with the original14condition:2048 actual scorer states passed. The three Ordinary combined-total controls retain the original columns and exact source labels; the coordinator’s36tests and24current-component views passed. Complete source candidates and preserved evidence are in LATER-SCORING-20261214.md. No authored card or shared implementation changed. First29/#592 and the first267 release remain priority.
