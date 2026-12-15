@@ -812,40 +812,42 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
-    year: 2026, level: "ordinary",
-    paperFileid: "JC002GLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q6-a", topicId: "jc-english-1-1", conceptId: "jc-english-name-novel-short-story-studied-takes",
-    section: "B", questionRef: "2026 OL Q6(a)",
-    stem: "Read parts (a), (b) and (c) before starting your answer.",
-    questionText: "Name a novel or short story you have studied that takes place in an interesting time and place.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 2,
-    rows: [
-    { id: "q6-a-1", kind: "criterion", verbatim: "Name of novel or short story", marks: 1 },
-    { id: "q6-a-2", kind: "criterion", verbatim: "Name of author", marks: 1 },
-    ],
-  } as SecCard,
-  {
     ...base, kind: "rubric",
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, p.12 — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q6-b", topicId: "jc-english-1-1", conceptId: "jc-english-describe-interesting-about-time-place-novel",
-    section: "B", questionRef: "2026 OL Q6(b)",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, pp.12-13 — © State Examinations Commission.",
+    id: "jc-english-2026-ol-q6", topicId: "jc-english-1-1", conceptId: "jc-english-name-novel-short-story-studied-takes",
+    section: "B", questionRef: "2026 OL Q6(a)–(c)",
     stem: "Read parts (a), (b) and (c) before starting your answer.",
-    questionText: "Describe what is interesting about the time and place in which this novel or short story takes place.",
-    totalMarks: 8,
+    questionText: "(a) Name a novel or short story you have studied that takes place in an interesting time and place.\n(b) Describe what is interesting about the time and place in which this novel or short story takes place.\n(c) Imagine you had to live in the world of your chosen novel or short story. Explain why you would or would not like living in this world. Give reasons for your answer.",
+    totalMarks: 20,
     rubric: {
           "system": "french",
           "taskRequirements": [],
           "criteria": [
                 {
-                      "id": "impression",
+                      "id": "a-1",
+                      "label": "Name of novel or short story",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(a) Name a novel or short story you have studied that takes place in an interesting time and place."
+                      ]
+                },
+                {
+                      "id": "a-2",
+                      "label": "Name of author",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "b-impression",
                       "label": "Mark by impression Ex 8 marks.",
                       "maxMarks": 8,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8],
                       "guidance": [
+                            "(b) Describe what is interesting about the time and place in which this novel or short story takes place.",
                             "Expect candidates to clearly describe what was interesting about the time and place of the chosen novel or short story. Expect candidates to refer to the chosen novel or short story to support their response. Time and place need not be addressed equally. Reference to the general setting may be accepted. Reward clear focus, development of ideas and clear expression."
                       ],
                       "bands": [
@@ -880,34 +882,14 @@ export const CARDS: SecCard[] = [
                                   ]
                             }
                       ]
-                }
-          ],
-          "markingGuideNote": "",
-          "practiceNotes": [
-                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
-          ]
-    },
-  } as SecCard,
-  {
-    ...base, kind: "rubric",
-    year: 2026, level: "ordinary",
-    paperFileid: "JC002GLP000EV",
-    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, p.13 — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q6-c", topicId: "jc-english-1-1", conceptId: "jc-english-imagine-had-live-world-chosen-novel",
-    section: "B", questionRef: "2026 OL Q6(c)",
-    stem: "Read parts (a), (b) and (c) before starting your answer.",
-    questionText: "Imagine you had to live in the world of your chosen novel or short story. Explain why you would or would not like living in this world. Give reasons for your answer.",
-    totalMarks: 10,
-    rubric: {
-          "system": "french",
-          "taskRequirements": [],
-          "criteria": [
+                },
                 {
-                      "id": "impression",
+                      "id": "c-impression",
                       "label": "Mark by impression Ex 10 marks.",
                       "maxMarks": 10,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
                       "guidance": [
+                            "(c) Imagine you had to live in the world of your chosen novel or short story. Explain why you would or would not like living in this world. Give reasons for your answer.",
                             "Expect candidates to express whether or not they would like to live in the world of the novel or short story. They may express an opinion that is somewhere between the two. Candidates should explain their answer, giving two or more reasons to support their response. Reward clear focus, development of ideas and clear expression."
                       ],
                       "bands": [
@@ -949,6 +931,7 @@ export const CARDS: SecCard[] = [
           ],
           "markingGuideNote": "",
           "practiceNotes": [
+                "One card for the whole question: (b) and (c) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, and (b) and (c) each go in one band of their own grid.",
                 "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
           ]
     },
@@ -1280,40 +1263,42 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
-    year: 2026, level: "ordinary",
-    paperFileid: "JC002GLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q9-a", topicId: "jc-english-1-3", conceptId: "jc-english-name-poem-poet",
-    section: "C", questionRef: "2026 OL Q9(a)",
-    stem: "Choose a memorable poem that you have studied. You may not use the poem printed on this paper.",
-    questionText: "Name the poem and the poet.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 2,
-    rows: [
-    { id: "q9-a-1", kind: "criterion", verbatim: "Name of poem", marks: 1 },
-    { id: "q9-a-2", kind: "criterion", verbatim: "Name of poet", marks: 1 },
-    ],
-  } as SecCard,
-  {
     ...base, kind: "rubric",
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, pp.15-16 — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q9-b", topicId: "jc-english-1-3", conceptId: "jc-english-explain-poet-made-poem-memorable-answer",
-    section: "C", questionRef: "2026 OL Q9(b)",
+    id: "jc-english-2026-ol-q9", topicId: "jc-english-1-3", conceptId: "jc-english-name-poem-poet",
+    section: "C", questionRef: "2026 OL Q9(a)–(b)",
     stem: "Choose a memorable poem that you have studied. You may not use the poem printed on this paper.",
-    questionText: "Explain how the poet made this poem memorable. In your answer, you should refer to the theme and imagery in your chosen poem.",
-    totalMarks: 18,
+    questionText: "(a) Name the poem and the poet.\n(b) Explain how the poet made this poem memorable. In your answer, you should refer to the theme and imagery in your chosen poem.",
+    totalMarks: 20,
     rubric: {
           "system": "french",
           "taskRequirements": [],
           "criteria": [
                 {
-                      "id": "impression",
+                      "id": "a-1",
+                      "label": "Name of poem",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(a) Name the poem and the poet."
+                      ]
+                },
+                {
+                      "id": "a-2",
+                      "label": "Name of poet",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "b-impression",
                       "label": "Mark by impression Ex 18 marks.",
                       "maxMarks": 18,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],
                       "guidance": [
+                            "(b) Explain how the poet made this poem memorable. In your answer, you should refer to the theme and imagery in your chosen poem.",
                             "Expect candidates to clearly explain how the poet made the poem memorable. The candidates should make clear reference to the theme and imagery in the chosen poem in the course of their answer. Reward clear focus, development of ideas and clear expression."
                       ],
                       "bands": [
@@ -1357,6 +1342,7 @@ export const CARDS: SecCard[] = [
           ],
           "markingGuideNote": "",
           "practiceNotes": [
+                "One card for the whole question: (b) asks about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, and (b) goes in one band of its own grid.",
                 "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
           ]
     },
@@ -1793,40 +1779,44 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
-    year: 2026, level: "ordinary",
-    paperFileid: "JC002GLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q12-a", topicId: "jc-english-1-2", additionalTopicIds: ["jc-english-1-4"], conceptId: "jc-english-name-film-play-name-two-characters",
-    section: "D", questionRef: "2026 OL Q12(a)",
-    stem: "Read both parts of the question carefully before starting your answer. Choose a film or play you have studied and answer parts (a) and (b) below. You may not use the extract printed on pages 20 and 21.",
-    questionText: "Name the film or play. Name two characters who have an important relationship in your chosen film or play.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
-    rows: [
-    { id: "q12-a-1", kind: "criterion", verbatim: "Name of film or play", marks: 1 },
-    { id: "q12-a-2", kind: "criterion", verbatim: "Name of characters", marks: 2, contextNote: "(1 mark for each character)", permittedMarks: [0,1,2] },
-    ],
-  } as SecCard,
-  {
     ...base, kind: "rubric",
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, pp.20-21 — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q12-b", topicId: "jc-english-1-2", additionalTopicIds: ["jc-english-1-4"], conceptId: "jc-english-describe-was-important-relationship-chosen-film",
-    section: "D", questionRef: "2026 OL Q12(b)",
+    id: "jc-english-2026-ol-q12", topicId: "jc-english-1-2", additionalTopicIds: ["jc-english-1-4"], conceptId: "jc-english-name-film-play-name-two-characters",
+    section: "D", questionRef: "2026 OL Q12(a)–(b)",
     stem: "Read both parts of the question carefully before starting your answer. Choose a film or play you have studied and answer parts (a) and (b) below. You may not use the extract printed on pages 20 and 21.",
-    questionText: "Describe why this was an important relationship in your chosen film or play. Refer to the film or play to support your answer.",
-    totalMarks: 17,
+    questionText: "(a) Name the film or play. Name two characters who have an important relationship in your chosen film or play.\n(b) Describe why this was an important relationship in your chosen film or play. Refer to the film or play to support your answer.",
+    totalMarks: 20,
     rubric: {
           "system": "french",
           "taskRequirements": [],
           "criteria": [
                 {
-                      "id": "impression",
+                      "id": "a-1",
+                      "label": "Name of film or play",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(a) Name the film or play. Name two characters who have an important relationship in your chosen film or play."
+                      ]
+                },
+                {
+                      "id": "a-2",
+                      "label": "Name of characters",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "(1 mark for each character)"
+                      ]
+                },
+                {
+                      "id": "b-impression",
                       "label": "Mark by impression Ex 17 marks.",
                       "maxMarks": 17,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17],
                       "guidance": [
+                            "(b) Describe why this was an important relationship in your chosen film or play. Refer to the film or play to support your answer.",
                             "Expect candidates to describe why the relationship between the two characters was important in the film or play. Candidates should refer to their chosen film or play to support their answer. Reward clear focus, development of ideas and clear expression.",
                             "Indicative material:",
                             "• The relationship leads to conflict in the film or play making it more exciting.",
@@ -1874,6 +1864,7 @@ export const CARDS: SecCard[] = [
           ],
           "markingGuideNote": "",
           "practiceNotes": [
+                "One card for the whole question: (b) asks about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, and (b) goes in one band of its own grid.",
                 "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
           ]
     },

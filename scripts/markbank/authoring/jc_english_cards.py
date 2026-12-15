@@ -338,6 +338,10 @@ def build(year, crops_dir=None):
                                        'choices': card.get('questionChoices'), 'source': base.get('sourceMaterial'),
                                        'crop': crop_box(part, q, pages)})
                 question_tags.setdefault((level, q['n']), []).append(filing)
+        for n in cfg.get('joined', []):
+            # Alex, 15 Dec 2026 (jc/JC-LANE.md, "Which parts go on one card"): a part that cannot be answered
+            # without an earlier part goes on that part's card. Each part keeps its own marks and lines.
+            join_parts(cards, leaves_out, n, year, tok, refusals)
         for q in questions:
             if marks_by_q.get(q['n']) != q['marks']:
                 refusals.append(f'{year} {level} Q{q["n"]}: asks add to {marks_by_q.get(q["n"])}, paper prints {q["marks"]}')
@@ -353,6 +357,68 @@ def build(year, crops_dir=None):
             c['conceptId'] = f"{c['conceptId']}-{c['id'].rsplit('-', 2)[-2]}-{c['id'].rsplit('-', 1)[-1]}"
         seen[c['conceptId']] = c['id']
     return cards, leaves_out, refusals, question_tags
+
+
+JOIN_NOTE = ('One card for the whole question: {later} {verb} about what you name in (a). Mark each part on its own: '
+             'the names in (a) earn their own marks, and {grids} {go} in one band of {its} own grid.')
+
+
+def join_parts(cards, leaves_out, n, year, tok, refusals):
+    """Put every part of printed question n (this level) on one card: the parts that name the student's own text
+    in (a) and the parts that then write about it. Named rows become mark lines of the grid card; each graded part
+    keeps its own grid. The card cites the run of parts ("2026 OL Q6(a)–(c)"), which reconcile reads as each."""
+    prefix = f'{SUBJECT}-{year}-{tok}-q{n}-'
+    parts = [c for c in cards if c['id'].startswith(prefix)]
+    if len(parts) < 2:
+        refusals.append(f'{prefix}*: fewer than two parts to join')
+        return
+    labels = [c['id'][len(prefix):] for c in parts]
+    stems = {c.get('stem') for c in parts}
+    if len(stems) != 1:
+        refusals.append(f'{prefix}*: the parts print different instructions')
+        return
+    criteria, pages, notes, gates = [], [], [], []
+    for label, c in zip(labels, parts):
+        gates += [g for g in c.get('qa', {}).get('gates', []) if g not in gates]
+        # Each part's lines open with the part as the scheme reprints it ("(b) Describe what is interesting ..."),
+        # so the student sees which part a line or grid marks; the labels stay the scheme's own lines.
+        heading = f"({label}) {c['questionText']}"
+        if c['kind'] == 'question':
+            for i, r in enumerate(c['rows'], 1):
+                criteria.append({'id': f'{label}-{i}', 'label': r['verbatim'], 'maxMarks': r['marks'],
+                                 'permittedMarks': r.get('permittedMarks') or list(range(r['marks'] + 1)),
+                                 'guidance': ([heading] if i == 1 else []) + ([r['contextNote']] if r.get('contextNote') else [])})
+        else:
+            for k in c['rubric']['criteria']:
+                criteria.append(dict(k, id=f"{label}-{k['id']}", guidance=[heading] + k['guidance']))
+            notes += [x for x in c['rubric']['practiceNotes'] if x not in notes]
+            pages += [x for x in c.get('schemePages', []) if x not in pages]
+    graded = [l for l, c in zip(labels, parts) if c['kind'] == 'rubric']
+    later = ' and '.join(f'({l})' for l in labels[1:])
+    note = JOIN_NOTE.format(later=later, verb='ask' if len(labels) > 2 else 'asks',
+                            grids=' and '.join(f'({l})' for l in graded),
+                            go='goes' if len(graded) == 1 else 'each go', its='its' if len(graded) == 1 else 'their')
+    topics = [c['topicId'] for c in parts] + [t for c in parts for t in c.get('additionalTopicIds', [])]
+    topics = list(dict.fromkeys(topics))
+    first = parts[0]
+    joined = {k: v for k, v in first.items() if k not in ('rows', 'tariffModel', 'questionChoices', 'additionalTopicIds')}
+    joined.update({
+        'id': prefix[:-1], 'questionRef': f"{year} {tok.upper()} Q{n}({labels[0]})\u2013({labels[-1]})",
+        'questionText': '\n'.join(f"({l}) {c['questionText']}" for l, c in zip(labels, parts)),
+        'kind': 'rubric', 'totalMarks': sum(c['totalMarks'] for c in parts),
+        'rubric': {'system': 'french', 'taskRequirements': [], 'criteria': criteria, 'markingGuideNote': '',
+                   'practiceNotes': [note] + notes},
+        'schemePages': sorted(pages), 'topicId': topics[0],
+        'qa': dict(first.get('qa', {}), gates=gates + ['parts-joined']),
+    })
+    if topics[1:]:
+        joined['additionalTopicIds'] = topics[1:]
+    at = cards.index(first)
+    cards[:] = [c for c in cards if c not in parts]
+    cards.insert(at, joined)
+    for leaf in leaves_out:
+        if leaf['card'] in {c['id'] for c in parts}:
+            leaf['card'] = joined['id']
 
 
 def crop_box(part, q, pages):

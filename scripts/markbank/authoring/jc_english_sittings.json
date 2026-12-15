@@ -54,6 +54,7 @@
       },
       "pictures": {},
       "notCarried": {},
+      "joined": [6, 9, 12],
       "filing": {
         "q1-a": ["jc-english-1-6", null, "retrieves information from the poster"],
         "q1-b": ["jc-english-1-6", null, "retrieves information from the poster"],
