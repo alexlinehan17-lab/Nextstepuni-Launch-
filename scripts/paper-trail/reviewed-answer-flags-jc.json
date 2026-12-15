@@ -2,6 +2,94 @@
  "scope": "Junior Cycle answer maps checked by eye against the rendered paper and scheme, paper by paper (answers lane). Storage delivery: upload each map before release.",
  "papers": [
   {
+   "subjectId": "jc-applied-technology",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC125CLP000EV.pdf",
+   "schemeFileid": "JC125CLP000EV.pdf",
+   "mapSha256": "adcaf6e22a56d18719d0c93bf8b687e600c1a87746947440fd91054b3e0adfd6",
+   "questionEntries": 4,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-applied-technology",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC125CLP000IV.pdf",
+   "schemeFileid": "JC125CLP000IV.pdf",
+   "mapSha256": "5481b7a8f60f67fb34abd7ca8e8f7975768512daef1704f7165dec9ba930be71",
+   "questionEntries": 4,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-business-studies",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC042CLP000EV.pdf",
+   "schemeFileid": "JC042CLP000EV.pdf",
+   "mapSha256": "2d2e4e5b37f6d1b59727d87493fe9c3e5e9918fefc89aada4ad49c88c751af17",
+   "questionEntries": 18,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-business-studies",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC042CLP000IV.pdf",
+   "schemeFileid": "JC042CLP000IV.pdf",
+   "mapSha256": "61a6afdec8adee3a48fc29a9235ed3cab1f374b5d25ff8f98e79754e8c70d877",
+   "questionEntries": 18,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-classics",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC106CLP000EV.pdf",
+   "schemeFileid": "JC106CLP000EV.pdf",
+   "mapSha256": "1767348c698aa4471b54af892b0f2f7ab0299900d0d192c8f721789fce107c55",
+   "questionEntries": 28,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-classics",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC106CLP000IV.pdf",
+   "schemeFileid": "JC106CLP000IV.pdf",
+   "mapSha256": "f5571a96548cad90e9ddabbb96d68a9e7680bf46a83ebb7750ad9bea4d9e54d7",
+   "questionEntries": 28,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-engineering",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC027CLP000EV.pdf",
+   "schemeFileid": "JC027CLP000EV.pdf",
+   "mapSha256": "31e74c1d67a23e665c35adad32315db7c76073cc2be648ebb70ca24a8e22f0e9",
+   "questionEntries": 4,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-engineering",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC027CLP000IV.pdf",
+   "schemeFileid": "JC027CLP000IV.pdf",
+   "mapSha256": "24f376bceb3c943d902553e50df554555826b758ae389efef6e97faf10b9a5c0",
+   "questionEntries": 4,
+   "delivery": "storage"
+  },
+  {
    "subjectId": "jc-english",
    "year": 2026,
    "level": "higher",
@@ -21,6 +109,204 @@
    "schemeFileid": "JC002GLP000EV.pdf",
    "mapSha256": "3cac69837ec73a1f61012edb514a3d776abb4c06c33c61111b8546e20de9dec6",
    "questionEntries": 12,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-french",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC010CLP000EV.pdf",
+   "schemeFileid": "JC010CLP000EV.pdf",
+   "mapSha256": "d10211eec791d195762062aebf2b0c22ba83c16ae90c8b7dd85550567bd5dcf6",
+   "questionEntries": 17,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-french",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC010CLP000IV.pdf",
+   "schemeFileid": "JC010CLP000IV.pdf",
+   "mapSha256": "278405cf334b53f7afaa65957c2d07292c52990c3ab6ed210a4d17077a355473",
+   "questionEntries": 17,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-geography",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC005CLP000EV.pdf",
+   "schemeFileid": "JC005CLP000EV.pdf",
+   "mapSha256": "59543f1a6457de762b6ebf3c93c0215e1b203388efb07d9235cd721cb2fe45ea",
+   "questionEntries": 10,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-geography",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC005CLP000IV.pdf",
+   "schemeFileid": "JC005CLP000IV.pdf",
+   "mapSha256": "2f5563f127f32907423db96fdfe3793c516c2a26372cba0190591dd80b270af8",
+   "questionEntries": 10,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-german",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC011CLP000EV.pdf",
+   "schemeFileid": "JC011CLP000EV.pdf",
+   "mapSha256": "c27241da9d6f7dde39b9b8ae1058de37b0bb2f982dae40322f02103d798f1967",
+   "questionEntries": 20,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-german",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC011CLP000IV.pdf",
+   "schemeFileid": "JC011CLP000IV.pdf",
+   "mapSha256": "71ea30daab1b0d89dbddb8afda6f8ed5c4db2768e0a7129d5bbed3bd5e7a8618",
+   "questionEntries": 20,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-graphics",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC137CLP000EV.pdf",
+   "schemeFileid": "JC137CLP000EV.pdf",
+   "mapSha256": "28810e6e984261632249f3bb00019b26e8ac7a83364934c1e9accc307e98eee0",
+   "questionEntries": 5,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-graphics",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC137CLP000IV.pdf",
+   "schemeFileid": "JC137CLP000IV.pdf",
+   "mapSha256": "8ad78f71825286a1e106f734558d57657e0a7dd7093de11e6e174964f6f4dfb0",
+   "questionEntries": 5,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-history",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC004CLP000EV.pdf",
+   "schemeFileid": "JC004CLP000EV.pdf",
+   "mapSha256": "ce8f258b1fc5c3deb163eacc57cc1298ef5836c51053e349fc2cf3c32a318915",
+   "questionEntries": 8,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-history",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC004CLP000IV.pdf",
+   "schemeFileid": "JC004CLP000IV.pdf",
+   "mapSha256": "a2d06384af49ab1651d578f047397174012741e90e1d4e90eff42adafca2e42f",
+   "questionEntries": 8,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-home-economics",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC052CLP000EV.pdf",
+   "schemeFileid": "JC052CLP000EV.pdf",
+   "mapSha256": "ffc5068463212de85822b805e8a57e217d1ff3734042a548dd4199c333159228",
+   "questionEntries": 13,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-home-economics",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC052CLP000IV.pdf",
+   "schemeFileid": "JC052CLP000IV.pdf",
+   "mapSha256": "9d3b6c13c2582ede0e18b7353ef0661429ed1460402ce97e1be79fd9c54aab17",
+   "questionEntries": 13,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-irish",
+   "year": 2026,
+   "level": "higher",
+   "lang": "iv",
+   "fileid": "JC001ALP000IV.pdf",
+   "schemeFileid": "JC001ALP000IV.pdf",
+   "mapSha256": "e6c9667e2fb60e2db8578bbd071d2e0badeb867da630edfa7c7e6f9114054300",
+   "questionEntries": 10,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-irish",
+   "year": 2026,
+   "level": "ordinary",
+   "lang": "iv",
+   "fileid": "JC001GLP000IV.pdf",
+   "schemeFileid": "JC001GLP000IV.pdf",
+   "mapSha256": "8c461d55dfad424117fddc0024ffa78bf74beec94599c197158f751343e28d08",
+   "questionEntries": 9,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-irish-t1",
+   "year": 2026,
+   "level": "higher",
+   "lang": "iv",
+   "fileid": "JC083ALP000IV.pdf",
+   "schemeFileid": "JC083ALP000IV.pdf",
+   "mapSha256": "738b8a514d7a7ab9e12b7f57e31ba1d671ed8ec6be4af0a55ca178b612cc255c",
+   "questionEntries": 10,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-irish-t1",
+   "year": 2026,
+   "level": "ordinary",
+   "lang": "iv",
+   "fileid": "JC083GLP000IV.pdf",
+   "schemeFileid": "JC083GLP000IV.pdf",
+   "mapSha256": "807f6e2780318a5dd5b33da5c8e80c13c6f0e7381317ff699acf19e227420f22",
+   "questionEntries": 10,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-italian",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC013CLP000EV.pdf",
+   "schemeFileid": "JC013CLP000EV.pdf",
+   "mapSha256": "d3d2d7a983f2c056218245653ac8db1c3e4415560bf242dee8d8c5487d9a3102",
+   "questionEntries": 18,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-italian",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC013CLP000IV.pdf",
+   "schemeFileid": "JC013CLP000IV.pdf",
+   "mapSha256": "4d0bbb86753e87c287e8d2482e30666c54be1a03c428994c7adc613e44a49dac",
+   "questionEntries": 18,
    "delivery": "storage"
   },
   {
@@ -65,6 +351,123 @@
    "schemeFileid": "JC003GLP000IV.pdf",
    "mapSha256": "83902a26fc99e8c33a98f12474c492364288182e1bffd75c1970a223fdfb83f0",
    "questionEntries": 13,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-music",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC046CLP000EV.pdf",
+   "schemeFileid": "JC046CLP000EV.pdf",
+   "mapSha256": "1cd4ed3e5c738b89457e7de36c7ca4da3cbcaf721198d1bf7e310e10517e6de6",
+   "questionEntries": 6,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-music",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC046CLP000IV.pdf",
+   "schemeFileid": "JC046CLP000IV.pdf",
+   "mapSha256": "e933cdddc6534f47c863e344cb112e78145688d8574d39fa8e3f40eee1772903",
+   "questionEntries": 6,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-religious-education",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC223CLP000EV.pdf",
+   "schemeFileid": "JC223CLP000EV.pdf",
+   "mapSha256": "f2afd3d9de58c96706407ebe77e62a8cf2d2963e05bf642910c0860373cc7ef4",
+   "questionEntries": 15,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-religious-education",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC223CLP000IV.pdf",
+   "schemeFileid": "JC223CLP000EV.pdf",
+   "mapSha256": "bc6ea9c89de6e66e84931d9f13ace9be8e01ee69122405db69922cb4a22a1fd2",
+   "questionEntries": 15,
+   "delivery": "storage",
+   "crossLang": {
+    "scheme": {
+     "f": "JC223CLP000EV.pdf",
+     "b": 393269
+    },
+    "note": "Irish paper with the matching English marking scheme."
+   }
+  },
+  {
+   "subjectId": "jc-science",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC057CLP000EV.pdf",
+   "schemeFileid": "JC057CLP000EV.pdf",
+   "mapSha256": "230fa928fb23d7fdf55e049dc502b4cb6ba7538c87bad34ce691150d7dffd745",
+   "questionEntries": 16,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-science",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC057CLP000IV.pdf",
+   "schemeFileid": "JC057CLP000IV.pdf",
+   "mapSha256": "8dc1e5b2433a34bc56ac8ec548d46e97b70314c0cdc7f321269340c7d668ef3d",
+   "questionEntries": 16,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-spanish",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC012CLP000EV.pdf",
+   "schemeFileid": "JC012CLP000EV.pdf",
+   "mapSha256": "6519cab7d7599afa8aa2cfb61736a5b1d210b2b676515648902f09455655e12e",
+   "questionEntries": 18,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-spanish",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC012CLP000IV.pdf",
+   "schemeFileid": "JC012CLP000IV.pdf",
+   "mapSha256": "cadaeb6b581e55cd9f9c285c9d8ec05135bff93fe5d8cf9a61c40f7fc3c69e9a",
+   "questionEntries": 18,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-wood-technology",
+   "year": 2026,
+   "level": "common",
+   "lang": "ev",
+   "fileid": "JC126CLP000EV.pdf",
+   "schemeFileid": "JC126CLP000EV.pdf",
+   "mapSha256": "2d8a635e02eee2dcc8afe722bf6193aba9b7e4052c0d1dc8b62f7e168a571b5f",
+   "questionEntries": 4,
+   "delivery": "storage"
+  },
+  {
+   "subjectId": "jc-wood-technology",
+   "year": 2026,
+   "level": "common",
+   "lang": "iv",
+   "fileid": "JC126CLP000IV.pdf",
+   "schemeFileid": "JC126CLP000IV.pdf",
+   "mapSha256": "ea84a564bdcdaeb32942b75434f9e828e432846cc2ff5a2f773d59a9ffa00016",
+   "questionEntries": 4,
    "delivery": "storage"
   }
  ]
