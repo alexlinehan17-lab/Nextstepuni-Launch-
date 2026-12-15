@@ -28,6 +28,7 @@ import {
 } from './frenchRubric';
 import { ClaimDirections, ClaimPart, ClaimRow, MarkStrip } from './ClaimRows';
 import './french-rubric.css';
+import { bandMarksLabel } from './bandMarks';
 
 /** A list marker on a lifted scheme line, for the fallback list only. */
 const MARKER = /^[•\-–−‑*∗➢]\s*/;
@@ -272,7 +273,7 @@ export default function FrenchRubricPanel({ card, scores, onScore }: {
           </p>
         </div>}
         {scale.bands?.map(band => <div key={band.label + band.marks[0]} className="mb-french-band">
-          <strong>{band.label} · {band.marks[0]}–{band.marks.at(-1)} marks</strong>
+          <strong>{band.label} · {bandMarksLabel(band.marks)}</strong>
           <ul>{band.guidance.map((text, index) => <li key={index} dir="auto">{text}</li>)}</ul>
         </div>)}
         <div className="mb-french-score">

@@ -1008,7 +1008,7 @@ const App: React.FC = () => {
 
       {user && canMountStudentChrome(user, userProgressReady) && !user.isAdmin && !isSchoolStaff(user.role) && (
         <>
-          <SiteGuide open={siteGuideOpen} onClose={() => setSiteGuideOpen(false)} onGo={handleGuideGo} />
+          <SiteGuide open={siteGuideOpen} onClose={() => setSiteGuideOpen(false)} onGo={handleGuideGo} curriculumLevel={user?.curriculumLevel} />
           <FeedbackModal open={feedbackOpen} onClose={() => setFeedbackOpen(false)} context={{ surface: viewState }} />
         </>
       )}
@@ -1016,7 +1016,7 @@ const App: React.FC = () => {
       {/* Global QoL overlays — ⌘K jump-to + "?" shortcut card (students only) */}
       {user && canMountStudentChrome(user, userProgressReady) && !user.isAdmin && !isSchoolStaff(user.role) && viewState !== 'onboarding' && (
         <>
-          <CommandPalette courses={studentCourses} />
+          <CommandPalette courses={studentCourses} curriculumLevel={user?.curriculumLevel} />
           <ShortcutsOverlay suppressQuestionKey={viewState === 'tree'} />
         </>
       )}

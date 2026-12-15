@@ -38,6 +38,26 @@ export const juniorToolOpen = (
   ? released.some(id => listening.includes(id))
   : released.length > 0);
 
+/** The practice tools that follow the student's cycle (juniorToolOpen). */
+const CYCLE_GATED_TOOL_IDS: ReadonlySet<string> = new Set(['mark-bank', 'topic-atlas', 'listening-studio']);
+
+/**
+ * Whether a tool is shut to this student: Mark Bank, Topic Atlas or Listening
+ * Studio for a junior student while juniorToolOpen says no (their decks would
+ * be the Leaving Cert's, matched by subject name). Every door to these tools
+ * asks this (the laptop sidebar, the command palette, the site guide, hand-offs
+ * from other screens), and the Launchpad sends any other way in (an old
+ * address, a remembered tool) to its own front page. Senior students: never.
+ */
+export const toolClosedForCycle = (
+  toolId: string | null | undefined,
+  curriculumLevel: string | null | undefined,
+  released: readonly string[] = JUNIOR_RELEASED_SUBJECT_IDS,
+  listening: readonly string[] = JUNIOR_LISTENING_SUBJECT_IDS,
+): boolean => curriculumLevel === 'junior'
+  && Boolean(toolId) && CYCLE_GATED_TOOL_IDS.has(toolId as string)
+  && !juniorToolOpen(toolId as 'mark-bank' | 'topic-atlas' | 'listening-studio', released, listening);
+
 /** Every Leaving Certificate deck, and a Junior Cycle deck once its subject is released. */
 export const isShownDeck = (subjectId: string): boolean =>
   !subjectId.startsWith('jc-') || JUNIOR_RELEASED_SUBJECT_IDS.includes(subjectId);

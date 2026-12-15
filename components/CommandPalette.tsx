@@ -19,6 +19,7 @@ import { useNavigation } from '../contexts/NavigationContext';
 import { type CourseData } from './Library';
 import { COLORS } from '../design/tokens';
 import { isLeavingTool } from './launchpad/leavingTools';
+import { toolClosedForCycle } from './MarkBank/juniorRelease';
 
 /** Launchpad tools, mirrored from InnovationZone's internal list.
  *  Keep titles in sync when a tool is added or renamed there. */
@@ -85,9 +86,11 @@ const KIND_CHIP: Record<EntryKind, { label: string; bg: string; color: string }>
 
 interface Props {
   courses: CourseData[];
+  /** The student's cycle: a tool shut to it (MarkBank/juniorRelease.ts toolClosedForCycle) is not offered. */
+  curriculumLevel?: string;
 }
 
-const CommandPalette: React.FC<Props> = ({ courses }) => {
+const CommandPalette: React.FC<Props> = ({ courses, curriculumLevel }) => {
   const nav = useNavigation();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
@@ -138,7 +141,7 @@ const CommandPalette: React.FC<Props> = ({ courses }) => {
       { kind: 'page', id: 'year-plans', title: 'Year Plans', go: () => nav.navigateToYearPlans() },
     ];
     // A tool that has left the app for now is not offered (leavingTools.ts).
-    const tools: PaletteEntry[] = Object.entries(TOOL_TITLES).filter(([id]) => !isLeavingTool(id)).map(([id, title]) => ({
+    const tools: PaletteEntry[] = Object.entries(TOOL_TITLES).filter(([id]) => !isLeavingTool(id)).filter(([id]) => !toolClosedForCycle(id, curriculumLevel)).map(([id, title]) => ({
       kind: 'tool' as const,
       id,
       title,
@@ -153,7 +156,7 @@ const CommandPalette: React.FC<Props> = ({ courses }) => {
       go: () => nav.navigateToModule(c.id),
     }));
     return [...pages, ...tools, ...modules];
-  }, [nav, courses]);
+  }, [nav, courses, curriculumLevel]);
 
   const results = useMemo(() => {
     const q = query.trim();
