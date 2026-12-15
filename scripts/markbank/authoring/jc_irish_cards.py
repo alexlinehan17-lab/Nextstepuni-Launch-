@@ -107,30 +107,63 @@ def descriptor_lines(cell):
     return out
 
 
-def scheme_grid(year, level, page):
-    """The Ard / Meán / Íseal grid the scheme prints on a page: header label, each band's marks and bullets."""
+def band_rows(rows, page, part=None):
+    """The Ard / Meán / Íseal rows of one extracted table. With part, a range cell that prints one range per
+    named piece ("Mothúchán (1) | 8 - 7 | Mothúchán (2) | 8 - 7", 2025 HL Q10(a)) gives only the range under
+    that name."""
+    bands = []
+    for r in rows:
+        vals = [c for c in r if c and c.strip()]
+        if not vals or vals[0].strip() not in ('Ard', 'Meán', 'Íseal'):
+            continue
+        if len(vals) != 3:
+            return None, f'p{page}: band row {vals[0].strip()} has {len(vals)} cells'
+        cell = vals[2]
+        if part:
+            lines = [x.strip() for x in cell.split('\n') if x.strip()]
+            if part not in lines or lines.index(part) + 1 >= len(lines):
+                return None, f'p{page}: no range under {part!r} in band {vals[0].strip()}'
+            cell = lines[lines.index(part) + 1]
+        marks = printed_range(cell)
+        if not marks:
+            return None, f'p{page}: band range {cell!r} not read'
+        printed = [flat(x) for x in re.split(r'[\n|]', cell) if x.strip()]
+        bands.append({'label': vals[0].strip(), 'marks': sorted(marks), 'printed': ([part] if part else []) + printed,
+                      'guidance': descriptor_lines(vals[1])})
+    return bands, None
+
+
+def scheme_grid(year, level, page, table=None, cont=None, part=None):
+    """The Ard / Meán / Íseal grid the scheme prints on a page: header label, each band's marks and bullets.
+    table picks one of the page's tables by its index (a page carrying two grids); cont names the page a grid runs
+    on to, whose first table carries its remaining bands with no header (2025 HL Q5(c): Ard on p12, Meán and
+    Íseal on p13); part picks one named range in each band's range cell."""
     doc = P.open_pdf(P.paper_path(year, level, 'markingschemes'))
-    for t in doc[page - 1].find_tables().tables:
+    tables = doc[page - 1].find_tables().tables
+    for t in ([tables[table]] if table is not None and table < len(tables) else [] if table is not None else tables):
         rows = [[c for c in r] for r in t.extract()]
         cells = [c for r in rows for c in r if c]
         if not any(c.strip() == 'Ard' for c in cells):
             continue
         header = next(r for r in rows if any(c and c.strip() not in ('',) for c in r))
         label = flat(next(c for c in header if c and c.strip()))
-        bands = []
-        for r in rows:
-            vals = [c for c in r if c and c.strip()]
-            if not vals or vals[0].strip() not in ('Ard', 'Meán', 'Íseal'):
-                continue
-            if len(vals) != 3:
-                return None, f'p{page}: band row {vals[0].strip()} has {len(vals)} cells'
-            marks = printed_range(vals[2])
-            if not marks:
-                return None, f'p{page}: band range {vals[2]!r} not read'
-            bands.append({'label': vals[0].strip(), 'marks': sorted(marks), 'printed': [flat(x) for x in re.split(r'[\n|]', vals[2]) if x.strip()],
-                          'guidance': descriptor_lines(vals[1])})
+        bands, err = band_rows(rows, page, part)
+        if err:
+            return None, err
+        if cont:
+            more = doc[cont - 1].find_tables().tables
+            rows2 = [[c for c in r] for r in more[0].extract()] if more else []
+            first = next((c.strip() for r in rows2[:1] for c in r if c and c.strip()), '')
+            if first not in ('Meán', 'Íseal'):
+                return None, f'p{cont}: the first table does not carry on the grid from p{page} ({first!r})'
+            extra, err = band_rows(rows2, cont, part)
+            if err:
+                return None, err
+            bands += extra
+        if [b['label'] for b in bands] != ['Ard', 'Meán', 'Íseal']:
+            return None, f'p{page}: bands read {[b["label"] for b in bands]}, not Ard, Meán, Íseal'
         return {'label': label, 'bands': bands}, None
-    return None, f'p{page}: no Ard / Meán / Íseal grid found'
+    return None, f'p{page}: no Ard / Meán / Íseal grid found' + (f' in table {table}' if table is not None else '')
 
 
 def build(year):
@@ -222,14 +255,28 @@ def build(year):
                         row['contextNote'] = r['note']
                     rows.append(row)
                 elif r['t'] == 'anyN':
+                    # options: one scheme line split at its slashes, or a list when the scheme prints each
+                    # answer on a line of its own (2025 HL Q4(c)); each piece is lifted on its own.
                     lifted(r['options'], level, 'scheme', f'{cid} options line')
-                    opts = [o.strip().rstrip('.').strip() for o in re.split(r'\s*/\s*', r['options'])]
+                    pieces = r['options'] if isinstance(r['options'], list) else re.split(r'\s*/\s*', r['options'])
+                    opts = [flat(o).rstrip('.').strip() for o in pieces]
                     opts = [o for o in opts if o]
                     group = {'claimMax': r['claim'], 'perOption': r['per'], 'options': opts}
                     if r.get('steps'):
                         group['perOptionSteps'] = r['steps']
-                    rows.append({'id': rid, 'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full',
-                                 'marks': None, 'group': group})
+                    if r.get('optionMarks'):
+                        # each answer's own printed mark, the full answer first ("= 10 marc", then the same
+                        # answer without its last words "= 5 mharc", 2025 HL Q4(g)); optionOf names the
+                        # answer a partial credits, so the two are never paid together.
+                        group['optionMarks'] = r['optionMarks']
+                        group['optionOf'] = r['optionOf']
+                    row = {'id': rid, 'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full',
+                           'marks': None, 'group': group}
+                    if r.get('note'):
+                        if not r.get('own'):
+                            lifted(r['note'], level, 'scheme', f'{cid} row note')
+                        row['contextNote'] = r['note']
+                    rows.append(row)
                 else:
                     refusals.append(f'{cid}: unknown row kind {r["t"]}')
             total = sum((sum(r['group'].get('perOptionSteps') or [r['group']['perOption']] * r['group']['claimMax'])
@@ -267,7 +314,7 @@ def build(year):
                         refusals.append(f'{cid}: {k["id"]} bands cover {spans}, not their lowest mark to {k["max"]} once')
                     crit['bands'] = bands
                 if grid:
-                    g, err = scheme_grid(year, level, grid['page'])
+                    g, err = scheme_grid(year, level, grid['page'], grid.get('table'), grid.get('cont'), grid.get('part'))
                     if err:
                         refusals.append(f'{cid}: {err}')
                         continue
@@ -295,12 +342,13 @@ def build(year):
                 criteria.append(crit)
             note = spec['notes'][c['note']] if c.get('note') else ''
             if note:
-                lifted(note, level, 'scheme', f'{cid} marking note')
+                # a list when the scheme numbers its sentences ("(2) Má tharlaíonn…", 2025): each lifted, joined
+                note = lifted(note, level, 'scheme', f'{cid} marking note')
             total = sum(k['maxMarks'] for k in criteria)
             card.update(kind='rubric', totalMarks=total,
                         rubric={'system': 'french', 'taskRequirements': [], 'criteria': criteria,
                                 'markingGuideNote': note, 'practiceNotes': c['practice']},
-                        schemePages=[c['schemePage']])
+                        schemePages=c['schemePage'] if isinstance(c['schemePage'], list) else [c['schemePage']])
             if len(parts) > 1:
                 joins.append((cid, c['joinReason']))
         if total != c['marks']:

@@ -513,19 +513,19 @@
     "refsHash": "419bed356bc8f2ce"
   },
   "jc-irish": {
-    "cards": 42,
-    "contentHash": "048898e7720472dd",
-    "coveragePct": 64.2,
-    "covered": 43,
+    "cards": 86,
+    "contentHash": "d9584f7edd6b8e91",
+    "coveragePct": 63.8,
+    "covered": 88,
     "excluded": 0,
-    "leaves": 67,
-    "open": 24,
+    "leaves": 138,
+    "open": 50,
     "orphans": 0,
     "papers": {
-      "count": 2,
-      "hash": "007e29bbb6eac8bc"
+      "count": 4,
+      "hash": "7ab1f086c4ce0d7c"
     },
-    "refsHash": "ce64cf215c39c29c"
+    "refsHash": "d8af2aa41bdeb33c"
   },
   "jc-mathematics": {
     "cards": 308,
