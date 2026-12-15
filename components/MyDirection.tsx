@@ -21,8 +21,9 @@ interface MyDirectionProps {
   northStar: NorthStar;
   onBack: () => void;
   onEditNorthStar: () => void;
-  onOpenFutureFinder: () => void;
-  onOpenPointsPassport: () => void;
+  /** Left out for a junior student, whose cycle the tool is shut to. */
+  onOpenFutureFinder?: () => void;
+  onOpenPointsPassport?: () => void;
 }
 
 const STATES: Array<{ id: DirectionItemState; label: string }> = [
@@ -106,13 +107,13 @@ const MyDirection: React.FC<MyDirectionProps> = ({
             </article>;
           })}</div>
         </section>
-        <section className="md-sec" aria-label="Next moves">
+        {(onOpenFutureFinder || onOpenPointsPassport) && <section className="md-sec" aria-label="Next moves">
           <p className="t-label md-label">Next moves</p>
           <div className="md-doors">
-            <PressBox className="md-door" onPress={onOpenFutureFinder}><Search className="md-door-icon" size={20} strokeWidth={1.75} aria-hidden="true" /><span className="md-door-words"><span className="t-row">Explore fitting routes</span><span className="t-meta">Turn interests into courses and pathways.</span></span><ChevronRight className="md-door-chev" size={20} strokeWidth={1.75} aria-hidden="true" /></PressBox>
-            <PressBox className="md-door" onPress={onOpenPointsPassport}><Check className="md-door-icon" size={20} strokeWidth={1.75} aria-hidden="true" /><span className="md-door-words"><span className="t-row">Check what is within reach</span><span className="t-meta">Connect targets to your projected points.</span></span><ChevronRight className="md-door-chev" size={20} strokeWidth={1.75} aria-hidden="true" /></PressBox>
+            {onOpenFutureFinder && <PressBox className="md-door" onPress={onOpenFutureFinder}><Search className="md-door-icon" size={20} strokeWidth={1.75} aria-hidden="true" /><span className="md-door-words"><span className="t-row">Explore fitting routes</span><span className="t-meta">Turn interests into courses and pathways.</span></span><ChevronRight className="md-door-chev" size={20} strokeWidth={1.75} aria-hidden="true" /></PressBox>}
+            {onOpenPointsPassport && <PressBox className="md-door" onPress={onOpenPointsPassport}><Check className="md-door-icon" size={20} strokeWidth={1.75} aria-hidden="true" /><span className="md-door-words"><span className="t-row">Check what is within reach</span><span className="t-meta">Connect targets to your projected points.</span></span><ChevronRight className="md-door-chev" size={20} strokeWidth={1.75} aria-hidden="true" /></PressBox>}
           </div>
-        </section>
+        </section>}
       </div>
     </main>
   );
