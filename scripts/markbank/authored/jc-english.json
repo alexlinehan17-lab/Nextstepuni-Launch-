@@ -13727,7 +13727,7 @@
   "questionRef": "2023 HL Q9",
   "topicId": "jc-english-2-3",
   "conceptId": "jc-english-rewrite-text-adding-capital-letters-commas",
-  "questionText": "Rewrite the following text, adding capital letters, commas, inverted commas, apostrophes and full stops correctly. You should create three lines of direct speech. tell me a story jane implored youre too old for stories her father sighed ill never be too old for stories jane insisted",
+  "questionText": "Rewrite the following text, adding capital letters, commas, inverted commas, apostrophes and full stops correctly. You should create three lines of direct speech.\n\ntell me a story jane implored youre too old for stories her father sighed ill never be too old for stories jane insisted",
   "kind": "rubric",
   "totalMarks": 5,
   "rubric": {

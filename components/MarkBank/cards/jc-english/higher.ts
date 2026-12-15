@@ -4159,7 +4159,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level, p.18 — © State Examinations Commission.",
     id: "jc-english-2023-hl-q9", topicId: "jc-english-2-3", conceptId: "jc-english-rewrite-text-adding-capital-letters-commas",
     section: "D", questionRef: "2023 HL Q9",
-    questionText: "Rewrite the following text, adding capital letters, commas, inverted commas, apostrophes and full stops correctly. You should create three lines of direct speech. tell me a story jane implored youre too old for stories her father sighed ill never be too old for stories jane insisted",
+    questionText: "Rewrite the following text, adding capital letters, commas, inverted commas, apostrophes and full stops correctly. You should create three lines of direct speech.\n\ntell me a story jane implored youre too old for stories her father sighed ill never be too old for stories jane insisted",
     totalMarks: 5,
     rubric: {
           "system": "french",
