@@ -485,7 +485,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q10-b-v", topicId: "physics-and-chemistry-8-3", conceptId: "2026-hl-q10-b-v",
     section: "II", questionRef: "2026 HL Q10(b)(v)",
-    stem: "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas. copper(II) sulfate dissociates in solution.",
+    stem: "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas. Identify the two ions formed when copper(II) sulfate dissociates in solution.",
     questionText: "Write a balanced chemical equation for the reaction occurring at the cathode.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -1143,14 +1143,15 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "exothermic", marks: 4 },
     { id: "r2", kind: "point", verbatim: "heat released / ∆H negative / reference to combustion", marks: 2 },
     ],
-    questionFigure: {
-          "candId": "physics-and-chemistry-2026-hl-q12-d-iii-paper",
-          "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2026-hl-q12-d-iii-paper.png",
-          "srcHash": "a51d10e3aa29580c709400b44030dd5e",
-          "alt": "The paper gives three formation reactions and their enthalpies: carbon plus oxygen to carbon dioxide, minus393.5 kilojoules per mole; hydrogen plus half oxygen to liquid water, minus285.8; eight hydrogen plus seven carbon to liquid heptane, minus223.9. It names heat of combustion of heptane and shows liquid heptane plus eleven oxygen giving seven carbon dioxide and eight liquid water. The preceding calculation instruction is omitted.",
-          "lettersVisible": [],
-          "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission",
-          "includesPrompt": false
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                15
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
     },
   } as SecCard,
   {
@@ -1381,6 +1382,16 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "anyN", verbatim: "transparent block / ray box / laser / pins / detail e.g. paper, ruler, protractor", marks: null, group: {"claimMax":2,"perOption":6,"options":["transparent block","ray box / laser / pins","detail e.g. paper, ruler, protractor"],"perOptionSteps":[6,3]} },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1449,7 +1460,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q3-b-iv", topicId: "physics-and-chemistry-5-2", conceptId: "2026-hl-q3-b-iv",
     section: "I", questionRef: "2026 HL Q3(b)(iv)",
-    stem: "In an experiment to verify Snell’s law, the angle of incidence i and the angle of refraction r for a ray of light as it passes from air into glass was measured and the following data collected. i (degrees) 30 40 50 60 70 80 r (degrees) 20 26 33 38 42 44",
+    stem: "In an experiment to verify Snell’s law, the angle of incidence i and the angle of refraction r for a ray of light as it passes from air into glass was measured and the following data collected. i (degrees) 30 40 50 60 70 80 r (degrees) 20 26 33 38 42 44 Draw a suitable graph to verify Snell’s law.",
     questionText: "Use your graph to determine the refractive index of the material.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -1933,7 +1944,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q5-b-v", topicId: "physics-and-chemistry-1-0", conceptId: "2026-hl-q5-b-v",
     section: "I", questionRef: "2026 HL Q5(b)(v)",
-    stem: "A constant current was passed through a fixed mass of water, at room temperature, for varying lengths of time t. The temperature of the water θ was recorded after each time interval as shown in the table below. t (s) 0 10 20 40 60 80 100 θ (°C) 15.9 17.2 18.4 20.5 23.2 25.6 28.0",
+    stem: "A constant current was passed through a fixed mass of water, at room temperature, for varying lengths of time t. The temperature of the water θ was recorded after each time interval as shown in the table below. t (s) 0 10 20 40 60 80 100 θ (°C) 15.9 17.2 18.4 20.5 23.2 25.6 28.0 Draw a graph, on graph paper, to show the relationship between t and θ.",
     questionText: "Use your graph to determine the time taken to increase the temperature of the water by 11 °C.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -2191,7 +2202,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q6-b-iii", topicId: "physics-and-chemistry-7-6", conceptId: "2026-hl-q6-b-iii",
     section: "I", questionRef: "2026 HL Q6(b)(iii)",
-    stem: "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21",
+    stem: "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21 Draw a graph, on graph paper, to represent this data.",
     questionText: "Use your graph to estimate the half-life of Tl–201.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -2478,7 +2489,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q6-d-v", topicId: "physics-and-chemistry-5-5", conceptId: "2026-hl-q6-d-v",
     section: "I", questionRef: "2026 HL Q6(d)(v)",
-    stem: "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below.",
+    stem: "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below. Calculate the wavelength of the light.",
     questionText: "Calculate the energy of a photon of this wavelength.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -3163,7 +3174,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q9-c-ii", topicId: "physics-and-chemistry-8-2", conceptId: "2026-hl-q9-c-ii",
     section: "II", questionRef: "2026 HL Q9(c)(ii)",
-    stem: "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+    stem: "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³ Calculate the average volume (titre) of NaOH needed to neutralise the C₂H₅COOH.",
     questionText: "Calculate the number of moles of NaOH in the average titre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -3191,9 +3202,10 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the concentration of the dilute C₂H₅COOH solution in moles per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.00333 × 16.65 // (Mₐ ×25)/1", marks: 5 },
-    { id: "r2", kind: "point", verbatim: "÷ 1000 // (0.2 ×16.65)/1", marks: 2 },
-    { id: "r3", kind: "point", verbatim: "0.1332 (M) / 0.13", marks: 2, contextNote: "[award 3 marks if formula given with no other calculations]" },
+    { id: "r1", kind: "point", verbatim: "0.00333 × 16.65 // (Mₐ ×25)/1", marks: 5, contextNote: "The scheme prints 0.00333 × 16.65 ÷ 1000 and gives 0.1332 M. Both are retained as printed.", route: "worked calculation" },
+    { id: "r2", kind: "point", verbatim: "÷ 1000 // (0.2 ×16.65)/1", marks: 2, route: "worked calculation" },
+    { id: "r3", kind: "point", verbatim: "0.1332 (M) / 0.13", marks: 2, contextNote: "[award 3 marks if formula given with no other calculations]", route: "worked calculation" },
+    { id: "r4", kind: "criterion", verbatim: "[award 3 marks if formula given with no other calculations]", marks: 3, permittedMarks: [0,3], route: "formula only", alone: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3238,7 +3250,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Higher Level — © State Examinations Commission.",
     id: "pc-2026-hl-q9-c-v", topicId: "physics-and-chemistry-8-2", conceptId: "2026-hl-q9-c-v",
     section: "II", questionRef: "2026 HL Q9(c)(v)",
-    stem: "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³. 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+    stem: "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). Describe how a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³. 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
     questionText: "Calculate the concentration of the original C₂H₅COOH solution in grams per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -3545,7 +3557,7 @@ export const CARDS: SecCard[] = [
     questionText: "Arrange the following list of metals in order of their increasing ability to act as oxidising agents. Al Ag Cu Mg Zn Na",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Na Mg Al Zn Cu Ag", marks: 6, contextNote: "[award 3 marks if reversed] [ award 3 marks if first and last correct]" },
+    { id: "r1", kind: "criterion", verbatim: "Na Mg Al Zn Cu Ag", marks: 6, contextNote: "[award 3 marks if reversed] [ award 3 marks if first and last correct]", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3961,7 +3973,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2025-hl-q11-b-i-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q11-b-i-paper.png",
-          "srcHash": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
+          "srcHash": "c64041ba03d62f60e5c543502c30ae52",
           "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
@@ -3994,7 +4006,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2025-hl-q11-b-ii-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q11-b-ii-paper.png",
-          "srcHash": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
+          "srcHash": "c64041ba03d62f60e5c543502c30ae52",
           "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
@@ -4064,7 +4076,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2025-hl-q11-b-iv-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q11-b-iv-paper.png",
-          "srcHash": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
+          "srcHash": "c64041ba03d62f60e5c543502c30ae52",
           "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission",
@@ -4911,7 +4923,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q4-a-iv", topicId: "physics-and-chemistry-1-3", conceptId: "2025-hl-q4-a-iv",
     section: "I", questionRef: "2025 HL Q4(a)(iv)",
-    stem: "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07",
+    stem: "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a suitable graph on graph paper showing the relationship between the pressure and volume of a gas.",
     questionText: "Explain how your graph verifies Boyle’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -4935,7 +4947,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q4-a-v", topicId: "physics-and-chemistry-1-3", conceptId: "2025-hl-q4-a-v",
     section: "I", questionRef: "2025 HL Q4(a)(v)",
-    stem: "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07",
+    stem: "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a suitable graph on graph paper showing the relationship between the pressure and volume of a gas.",
     questionText: "Use the slope of the graph to find temperature, T.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -5144,7 +5156,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q5-a-v", topicId: "physics-and-chemistry-6-11", conceptId: "2025-hl-q5-a-v",
     section: "I", questionRef: "2025 HL Q5(a)(v)",
-    stem: "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8",
+    stem: "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 Plot a graph, on graph paper, of R versus V.",
     questionText: "Explain how your graph verifies Ohm’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -5168,7 +5180,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q5-a-vi", topicId: "physics-and-chemistry-6-11", conceptId: "2025-hl-q5-a-vi",
     section: "I", questionRef: "2025 HL Q5(a)(vi)",
-    stem: "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8",
+    stem: "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 Plot a graph, on graph paper, of R versus V.",
     questionText: "Use your graph to find the constant current, I, flowing in each resistor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -5502,7 +5514,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Higher Level — © State Examinations Commission.",
     id: "pc-2025-hl-q6-b-v", topicId: "physics-and-chemistry-7-2", conceptId: "2025-hl-q6-b-v",
     section: "I", questionRef: "2025 HL Q6(b)(v)",
-    stem: "The image below shows a series of different types of radiation arranged in order of increasing wavelength. Under certain conditions photons cause electrons to be released from the surface of a metal.",
     questionText: "Explain the underlined term.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [

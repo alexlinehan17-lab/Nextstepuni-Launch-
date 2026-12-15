@@ -849,7 +849,7 @@
   "conceptId": "2026-hl-q10-b-v",
   "section": "II",
   "questionRef": "2026 HL Q10(b)(v)",
-  "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas. copper(II) sulfate dissociates in solution.",
+  "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas. Identify the two ions formed when copper(II) sulfate dissociates in solution.",
   "questionText": "Write a balanced chemical equation for the reaction occurring at the cathode.",
   "tariffModel": {
    "kind": "fixed"
@@ -1960,8 +1960,16 @@
   ],
   "year": 2026,
   "level": "higher",
-  "questionFigureKey": "physics-and-chemistry-2026-hl-q12-d-iii-paper",
-  "questionFigureIncludesPrompt": false
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    15
+   ],
+   "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2026-hl-q2-a-i",
@@ -2422,7 +2430,17 @@
    }
   ],
   "year": 2026,
-  "level": "higher"
+  "level": "higher",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    4
+   ],
+   "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2026-hl-q3-b-ii",
@@ -2518,7 +2536,7 @@
   "conceptId": "2026-hl-q3-b-iv",
   "section": "I",
   "questionRef": "2026 HL Q3(b)(iv)",
-  "stem": "In an experiment to verify Snell’s law, the angle of incidence i and the angle of refraction r for a ray of light as it passes from air into glass was measured and the following data collected. i (degrees) 30 40 50 60 70 80 r (degrees) 20 26 33 38 42 44",
+  "stem": "In an experiment to verify Snell’s law, the angle of incidence i and the angle of refraction r for a ray of light as it passes from air into glass was measured and the following data collected. i (degrees) 30 40 50 60 70 80 r (degrees) 20 26 33 38 42 44 Draw a suitable graph to verify Snell’s law.",
   "questionText": "Use your graph to determine the refractive index of the material.",
   "tariffModel": {
    "kind": "fixed"
@@ -3347,7 +3365,7 @@
   "conceptId": "2026-hl-q5-b-v",
   "section": "I",
   "questionRef": "2026 HL Q5(b)(v)",
-  "stem": "A constant current was passed through a fixed mass of water, at room temperature, for varying lengths of time t. The temperature of the water θ was recorded after each time interval as shown in the table below. t (s) 0 10 20 40 60 80 100 θ (°C) 15.9 17.2 18.4 20.5 23.2 25.6 28.0",
+  "stem": "A constant current was passed through a fixed mass of water, at room temperature, for varying lengths of time t. The temperature of the water θ was recorded after each time interval as shown in the table below. t (s) 0 10 20 40 60 80 100 θ (°C) 15.9 17.2 18.4 20.5 23.2 25.6 28.0 Draw a graph, on graph paper, to show the relationship between t and θ.",
   "questionText": "Use your graph to determine the time taken to increase the temperature of the water by 11 °C.",
   "tariffModel": {
    "kind": "fixed"
@@ -3790,7 +3808,7 @@
   "conceptId": "2026-hl-q6-b-iii",
   "section": "I",
   "questionRef": "2026 HL Q6(b)(iii)",
-  "stem": "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21",
+  "stem": "The table shows the radioactive decay of a sample of Thallium–201 measured over a 240-hour period. time (hours) 0 40 80 120 160 200 240 mass (mg) 2 1.37 0.94 0.64 0.44 0.25 0.21 Draw a graph, on graph paper, to represent this data.",
   "questionText": "Use your graph to estimate the half-life of Tl–201.",
   "tariffModel": {
    "kind": "fixed"
@@ -4265,7 +4283,7 @@
   "conceptId": "2026-hl-q6-d-v",
   "section": "I",
   "questionRef": "2026 HL Q6(d)(v)",
-  "stem": "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below.",
+  "stem": "Monochromatic light falls on a pair of Young’s slits 0.015 mm apart producing an interference pattern on a screen as shown in the diagram below. Calculate the wavelength of the light.",
   "questionText": "Calculate the energy of a photon of this wavelength.",
   "tariffModel": {
    "kind": "fixed"
@@ -5523,7 +5541,7 @@
   "conceptId": "2026-hl-q9-c-ii",
   "section": "II",
   "questionRef": "2026 HL Q9(c)(ii)",
-  "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+  "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³ Calculate the average volume (titre) of NaOH needed to neutralise the C₂H₅COOH.",
   "questionText": "Calculate the number of moles of NaOH in the average titre.",
   "tariffModel": {
    "kind": "fixed"
@@ -5568,20 +5586,36 @@
     "id": "r1",
     "kind": "point",
     "verbatim": "0.00333 × 16.65 // (Mₐ ×25)/1",
-    "marks": 5
+    "marks": 5,
+    "contextNote": "The scheme prints 0.00333 × 16.65 ÷ 1000 and gives 0.1332 M. Both are retained as printed.",
+    "route": "worked calculation"
    },
    {
     "id": "r2",
     "kind": "point",
     "verbatim": "÷ 1000 // (0.2 ×16.65)/1",
-    "marks": 2
+    "marks": 2,
+    "route": "worked calculation"
    },
    {
     "id": "r3",
     "kind": "point",
     "verbatim": "0.1332 (M) / 0.13",
     "marks": 2,
-    "contextNote": "[award 3 marks if formula given with no other calculations]"
+    "contextNote": "[award 3 marks if formula given with no other calculations]",
+    "route": "worked calculation"
+   },
+   {
+    "id": "r4",
+    "kind": "criterion",
+    "verbatim": "[award 3 marks if formula given with no other calculations]",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     3
+    ],
+    "alone": true,
+    "route": "formula only"
    }
   ],
   "year": 2026,
@@ -5644,7 +5678,7 @@
   "conceptId": "2026-hl-q9-c-v",
   "section": "II",
   "questionRef": "2026 HL Q9(c)(v)",
-  "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³. 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+  "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). Describe how a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³. 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
   "questionText": "Calculate the concentration of the original C₂H₅COOH solution in grams per litre.",
   "tariffModel": {
    "kind": "fixed"
@@ -5692,10 +5726,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "joule / J",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -5716,10 +5755,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "265 × 9.8 = 2597 N",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -5740,10 +5784,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "vector quantities have a direction",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -5764,10 +5813,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "a = 8.5/18 = 0.472 m s ⁻²",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -5788,10 +5842,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "660 + 273 = 933 K",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -5812,10 +5871,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "diagram to show: at least one wave spreading out from the slit",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -5850,7 +5914,12 @@
     "verbatim": "The scheme prints no answer for this part.",
     "marks": 6,
     "unprinted": true,
-    "contextNote": "[accept partial answer for 3] The scheme prints only \"any correct example\" for this part."
+    "contextNote": "[accept partial answer for 3] The scheme prints only \"any correct example\" for this part.",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -5910,10 +5979,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "magnification",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3] The scheme's line reads \"any correct use e.g. magnification\"."
+    "contextNote": "[accept partial answer for 3] The scheme's line reads \"any correct use e.g. magnification\".",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -5934,10 +6008,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "10 ÷ 2 = 5 (cm)",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -5958,10 +6037,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "leaf collapses",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -6018,10 +6102,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "330 + 330 = 660",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -6042,10 +6131,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "photoelectric effect",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -6066,10 +6160,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "diagram to show magnet, field lines and correct direction",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -6119,10 +6218,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "Geiger counter",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -6157,7 +6261,20 @@
       4,
       2
      ]
-    }
+    },
+    "route": "named processes"
+   },
+   {
+    "id": "r2",
+    "kind": "criterion",
+    "verbatim": "[accept partial answer for 3]",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     3
+    ],
+    "alone": true,
+    "route": "partial answer"
    }
   ],
   "year": 2026,
@@ -6470,6 +6587,18 @@
     "marks": 3,
     "contextNote": "[3 marks if correct colours reversed]",
     "route": "methyl-orange"
+   },
+   {
+    "id": "r5",
+    "kind": "criterion",
+    "verbatim": "[3 marks if correct colours reversed]",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     3
+    ],
+    "alone": true,
+    "route": "colours reversed"
    }
   ],
   "year": 2026,
@@ -6503,20 +6632,35 @@
     "id": "r1",
     "kind": "point",
     "verbatim": "(19.8)(1.6)/1",
-    "marks": 3
+    "marks": 3,
+    "route": "worked calculation"
    },
    {
     "id": "r2",
     "kind": "point",
     "verbatim": "(20.0)(M2)/1",
-    "marks": 3
+    "marks": 3,
+    "route": "worked calculation"
    },
    {
     "id": "r3",
     "kind": "point",
     "verbatim": "≈1.6 (M)",
     "marks": 3,
-    "contextNote": "[correct formula only…. max 6 marks]"
+    "contextNote": "[correct formula only…. max 6 marks]",
+    "route": "worked calculation"
+   },
+   {
+    "id": "r4",
+    "kind": "criterion",
+    "verbatim": "[correct formula only…. max 6 marks]",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     6
+    ],
+    "alone": true,
+    "route": "formula only"
    }
   ],
   "year": 2026,
@@ -6606,10 +6750,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "correct structure",
     "marks": 6,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -6914,10 +7063,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "acidic oxide / causes acid rain",
     "marks": 6,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -7143,10 +7297,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "24.31 g /24",
     "marks": 6,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -7178,10 +7337,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "120 ÷ 24.31 =4.94",
     "marks": 6,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -7409,10 +7573,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "correct diagram",
     "marks": 6,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -7444,10 +7613,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "hydrogen bonding/van der waals / dipole-dipole",
     "marks": 6,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -7469,10 +7643,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "rate of change of displacement / speed in a given direction / s ÷ t",
     "marks": 5,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     5
+    ]
    }
   ],
   "year": 2026,
@@ -7530,10 +7709,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "5.6 × 120 = 672 m",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -7822,10 +8006,15 @@
    },
    {
     "id": "r3",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "C = refracted",
     "marks": 3,
-    "contextNote": "[reflected instead of refracted -1]"
+    "contextNote": "[reflected instead of refracted -1]",
+    "permittedMarks": [
+     0,
+     2,
+     3
+    ]
    }
   ],
   "year": 2026,
@@ -7996,14 +8185,28 @@
     "id": "r1",
     "kind": "point",
     "verbatim": "ray emerging through F",
-    "marks": 3
+    "marks": 3,
+    "route": "drawn rays"
    },
    {
     "id": "r2",
     "kind": "point",
     "verbatim": "ray emerging parallel",
     "marks": 3,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "route": "drawn rays"
+   },
+   {
+    "id": "r3",
+    "kind": "criterion",
+    "verbatim": "[accept partial answer for 3]",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     3
+    ],
+    "alone": true,
+    "route": "partial answer"
    }
   ],
   "year": 2026,
@@ -8175,14 +8378,27 @@
     "id": "r1",
     "kind": "point",
     "verbatim": "place unmarked thermometer in crushed ice and water",
-    "marks": 2
+    "marks": 2,
+    "route": "written method"
    },
    {
     "id": "r2",
     "kind": "point",
     "verbatim": "place unmarked thermometer in the boiling water",
     "marks": 2,
-    "contextNote": "[Note: full marks may be awarded for a suitable labelled diagram]"
+    "contextNote": "[Note: full marks may be awarded for a suitable labelled diagram]",
+    "route": "written method"
+   },
+   {
+    "id": "r3",
+    "kind": "criterion",
+    "verbatim": "[Note: full marks may be awarded for a suitable labelled diagram]",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     4
+    ],
+    "route": "labelled diagram"
    }
   ],
   "year": 2026,
@@ -8456,7 +8672,7 @@
   "conceptId": "2026-ol-q5-a-iv",
   "section": "I",
   "questionRef": "2026 OL Q5(a)(iv)",
-  "stem": "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode. For the remainder of each day (21 hours) the television is in standby mode.",
+  "stem": "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode. Calculate the number of kilowatt hours (kW h) consumed by the television when used for 3 hours each day. For the remainder of each day (21 hours) the television is in standby mode.",
   "questionText": "Calculate the total number of kilowatt hours (kW h) consumed by the television in one day.",
   "tariffModel": {
    "kind": "fixed"
@@ -8549,7 +8765,17 @@
    }
   ],
   "year": 2026,
-  "level": "ordinary"
+  "level": "ordinary",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    6
+   ],
+   "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2026-ol-q5-b-ii",
@@ -8858,10 +9084,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "reverses direction( over time ) / suitable diagram",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -8883,10 +9114,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "voltage induced by a moving magnet",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -9098,10 +9334,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "time for half the nuclei in a sample to decay",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -9441,10 +9682,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "2.5 × 22.4 = 56L",
     "marks": 6,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -9500,10 +9746,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "1.5 × 10⁵ × 6 × 10²³ = 9 × 10²⁸",
     "marks": 6,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -9596,14 +9847,28 @@
     "id": "r1",
     "kind": "point",
     "verbatim": "pH = –log(0.018) / pH = –log(H⁺)",
-    "marks": 4
+    "marks": 4,
+    "route": "worked calculation"
    },
    {
     "id": "r2",
     "kind": "point",
     "verbatim": "= 1.7",
     "marks": 2,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "route": "worked calculation"
+   },
+   {
+    "id": "r3",
+    "kind": "criterion",
+    "verbatim": "[3 marks for partial answer]",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     3
+    ],
+    "alone": true,
+    "route": "partial answer"
    }
   ],
   "year": 2026,
@@ -9653,10 +9918,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "potassium_copper_zinc",
     "marks": 6,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -9687,10 +9957,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "6",
     "marks": 6,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -9744,10 +10019,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "food flavouring etc.",
     "marks": 6,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -10316,10 +10596,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "proton donor",
     "marks": 6,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -10476,10 +10761,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ - water acts as an acid H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺ - water acts as a base",
     "marks": 6,
-    "contextNote": "[3 marks for partial answer]"
+    "contextNote": "[3 marks for partial answer]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2026,
@@ -11052,10 +11342,19 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "Na Mg Al Zn Cu Ag",
     "marks": 6,
-    "contextNote": "[award 3 marks if reversed] [ award 3 marks if first and last correct]"
+    "contextNote": "[award 3 marks if reversed] [ award 3 marks if first and last correct]",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -13370,7 +13669,7 @@
   "conceptId": "2025-hl-q4-a-iv",
   "section": "I",
   "questionRef": "2025 HL Q4(a)(iv)",
-  "stem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07",
+  "stem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a suitable graph on graph paper showing the relationship between the pressure and volume of a gas.",
   "questionText": "Explain how your graph verifies Boyle’s law.",
   "tariffModel": {
    "kind": "fixed"
@@ -13404,7 +13703,7 @@
   "conceptId": "2025-hl-q4-a-v",
   "section": "I",
   "questionRef": "2025 HL Q4(a)(v)",
-  "stem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07",
+  "stem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a suitable graph on graph paper showing the relationship between the pressure and volume of a gas.",
   "questionText": "Use the slope of the graph to find temperature, T.",
   "tariffModel": {
    "kind": "fixed"
@@ -13751,7 +14050,7 @@
   "conceptId": "2025-hl-q5-a-v",
   "section": "I",
   "questionRef": "2025 HL Q5(a)(v)",
-  "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8",
+  "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 Plot a graph, on graph paper, of R versus V.",
   "questionText": "Explain how your graph verifies Ohm’s law.",
   "tariffModel": {
    "kind": "fixed"
@@ -13785,7 +14084,7 @@
   "conceptId": "2025-hl-q5-a-vi",
   "section": "I",
   "questionRef": "2025 HL Q5(a)(vi)",
-  "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8",
+  "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 Plot a graph, on graph paper, of R versus V.",
   "questionText": "Use your graph to find the constant current, I, flowing in each resistor.",
   "tariffModel": {
    "kind": "fixed"
@@ -14333,7 +14632,6 @@
   "conceptId": "2025-hl-q6-b-v",
   "section": "I",
   "questionRef": "2025 HL Q6(b)(v)",
-  "stem": "The image below shows a series of different types of radiation arranged in order of increasing wavelength. Under certain conditions photons cause electrons to be released from the surface of a metal.",
   "questionText": "Explain the underlined term.",
   "tariffModel": {
    "kind": "fixed"
@@ -16260,10 +16558,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "5 × 9.8 = 49 (N)",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -16284,10 +16587,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "150 × 3.5 = 525 (J)",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -16337,10 +16645,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "for every action there is an equal and opposite reaction",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -16361,10 +16674,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "0 (°C)",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -16385,10 +16703,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "physical property that changes measurable with temperature",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -16409,10 +16732,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "bending of light as it travels from one medium to another",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -16433,10 +16761,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "convex / converging",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -16467,10 +16800,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "fibre optics/ mirage etc.",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -16491,10 +16829,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "wavelength / λ",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -16525,10 +16868,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "direction of vibration perpendicular (parallel) to the direction of motion",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -16553,7 +16901,12 @@
     "verbatim": "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.",
     "marks": 6,
     "ask": true,
-    "contextNote": "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\"."
+    "contextNote": "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\".",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -16611,10 +16964,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "change the voltage (of alternating current)",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -16658,10 +17016,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "16+16 = 32 (µF)",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -16727,10 +17090,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "fission: splitting of a large nucleus (to release energy) / fusion: joining of two smaller nuclei (to release energy)",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -17082,20 +17450,36 @@
     "id": "r1",
     "kind": "point",
     "verbatim": "(19.4 × M)/1",
-    "marks": 3
+    "marks": 3,
+    "contextNote": "The paper assigns 0.18 M to hydrochloric acid, while the scheme places M with 19.4 and 0.18 with 25 in its substitution. The printed substitution and 0.23 M result are retained here.",
+    "route": "worked calculation"
    },
    {
     "id": "r2",
     "kind": "point",
     "verbatim": "(25 × 0.18)/1",
-    "marks": 3
+    "marks": 3,
+    "route": "worked calculation"
    },
    {
     "id": "r3",
     "kind": "point",
     "verbatim": "0.23 M",
     "marks": 3,
-    "contextNote": "The scheme adds \"[award 4 marks for formula if not other marks awarded]\"."
+    "contextNote": "The scheme adds \"[award 4 marks for formula if not other marks awarded]\".",
+    "route": "worked calculation"
+   },
+   {
+    "id": "r4",
+    "kind": "criterion",
+    "verbatim": "[award 4 marks for formula if not other marks awarded]",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     4
+    ],
+    "alone": true,
+    "route": "formula only"
    }
   ],
   "year": 2025,
@@ -17127,24 +17511,19 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "evaporation / distillation",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
-  "level": "ordinary",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "OFFICIAL QUESTION PAGE",
-   "title": "Official question page",
-   "pages": [
-    12
-   ],
-   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-  }
+  "level": "ordinary"
  },
  {
   "id": "pc-2025-ol-q11-a-i",
@@ -17276,10 +17655,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "contains at least one carbon – carbon double (triple) bond",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -17589,7 +17973,7 @@
    {
     "id": "r1",
     "kind": "anyN",
-    "verbatim": "A number of electrons in a single neutral atom of hydrogen one / B total number of electrons in a 1s², 2s², 2p³ configuration seven / C number of electrons present in the triple bond in ethyne (C₂H₂) six / number of lone pairs of electrons on the central atom of a BF₃ zero / E total number of hydrogen atoms around carbon in methane four / total number of types of sub-atomic particles in an atom of three / G number of electrons present in a molecule of hydrogen (H₂) two",
+    "verbatim": "A number of electrons in a single neutral atom of hydrogen one / B total number of electrons in a 1s², 2s², 2p³ configuration seven / C number of electrons present in the triple bond in ethyne (C₂H₂) six / D number of lone pairs of electrons on the central atom of a BF₃ molecule zero / E total number of hydrogen atoms around carbon in methane four / F total number of types of sub-atomic particles in an atom of helium (He) three / G number of electrons present in a molecule of hydrogen (H₂) two",
     "marks": null,
     "group": {
      "claimMax": 7,
@@ -17598,9 +17982,9 @@
       "A number of electrons in a single neutral atom of hydrogen one",
       "B total number of electrons in a 1s², 2s², 2p³ configuration seven",
       "C number of electrons present in the triple bond in ethyne (C₂H₂) six",
-      "number of lone pairs of electrons on the central atom of a BF₃ zero",
+      "D number of lone pairs of electrons on the central atom of a BF₃ molecule zero",
       "E total number of hydrogen atoms around carbon in methane four",
-      "total number of types of sub-atomic particles in an atom of three",
+      "F total number of types of sub-atomic particles in an atom of helium (He) three",
       "G number of electrons present in a molecule of hydrogen (H₂) two"
      ],
      "perOptionSteps": [
@@ -17965,7 +18349,7 @@
   "conceptId": "2025-ol-q2-b-i",
   "section": "I",
   "questionRef": "2025 OL Q2(b)(i)",
-  "stem": "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+  "stem": "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
   "questionText": "Calculate the average acceleration of the athlete.",
   "tariffModel": {
    "kind": "fixed"
@@ -17986,7 +18370,17 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary"
+  "level": "ordinary",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    3
+   ],
+   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2025-ol-q2-b-ii",
@@ -17995,7 +18389,7 @@
   "conceptId": "2025-ol-q2-b-ii",
   "section": "I",
   "questionRef": "2025 OL Q2(b)(ii)",
-  "stem": "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+  "stem": "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
   "questionText": "Calculate the force produced by the athlete during the acceleration.",
   "tariffModel": {
    "kind": "fixed"
@@ -18016,7 +18410,17 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary"
+  "level": "ordinary",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    3
+   ],
+   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2025-ol-q2-b-iii",
@@ -18025,7 +18429,7 @@
   "conceptId": "2025-ol-q2-b-iii",
   "section": "I",
   "questionRef": "2025 OL Q2(b)(iii)",
-  "stem": "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+  "stem": "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
   "questionText": "Calculate the change in kinetic energy of the athlete during the acceleration.",
   "tariffModel": {
    "kind": "fixed"
@@ -18046,7 +18450,17 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary"
+  "level": "ordinary",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    3
+   ],
+   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2025-ol-q2-c-i",
@@ -18120,7 +18534,20 @@
       "use accurate timer",
       "smooth sphere etc."
      ]
-    }
+    },
+    "route": "named precaution"
+   },
+   {
+    "id": "r2",
+    "kind": "criterion",
+    "verbatim": "[accept partial answer for 3]",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     3
+    ],
+    "alone": true,
+    "route": "partial answer"
    }
   ],
   "year": 2025,
@@ -18600,7 +19027,7 @@
   "conceptId": "2025-ol-q4-b-iii",
   "section": "I",
   "questionRef": "2025 OL Q4(b)(iii)",
-  "stem": "The following data were recorded during an experiment to investigate the relationship between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume (Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160",
+  "stem": "The following data were recorded during an experiment to investigate the relationship between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume (Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160 Draw a graph, on graph paper, of pressure (y‐axis) against volume (x‐axis).",
   "questionText": "Use your graph to estimate the pressure of this gas when it occupies a volume of 3.5 litres.",
   "tariffModel": {
    "kind": "fixed"
@@ -18609,10 +19036,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "value from graph ≈ 260 kPa",
     "marks": 9,
-    "contextNote": "(max 3 marks awarded if graph not used)"
+    "contextNote": "(max 3 marks awarded if graph not used)",
+    "permittedMarks": [
+     0,
+     3,
+     9
+    ]
    }
   ],
   "year": 2025,
@@ -18787,7 +19219,7 @@
   "conceptId": "2025-ol-q5-a-iv",
   "section": "I",
   "questionRef": "2025 OL Q5(a)(iv)",
-  "stem": "The image shows a pair of point charges. The force between the two‐point charges is 0.40 N.",
+  "stem": "The force between the two‐point charges is 0.40 N.",
   "questionText": "What will happen to the size of the force if the distance between the charges is doubled?",
   "tariffModel": {
    "kind": "fixed"
@@ -18973,10 +19405,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "5 + 10 = 15 Ω",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -19008,10 +19445,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "12/15 = 0.8 A",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -19043,10 +19485,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "12 × 0.8 = 9.6 W",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -19383,10 +19830,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "150000/60 = 2500 W",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -19666,7 +20118,17 @@
    }
   ],
   "year": 2025,
-  "level": "ordinary"
+  "level": "ordinary",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OFFICIAL QUESTION PAGE",
+   "title": "Official question page",
+   "pages": [
+    8
+   ],
+   "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+   "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+  }
  },
  {
   "id": "pc-2025-ol-q6-d-iv",
@@ -19757,10 +20219,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "s",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -19915,7 +20382,20 @@
       "carboxylic acids",
       "DNA etc."
      ]
-    }
+    },
+    "route": "named substance"
+   },
+   {
+    "id": "r2",
+    "kind": "criterion",
+    "verbatim": "[accept partial answer for 3]",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     3
+    ],
+    "alone": true,
+    "route": "partial answer"
    }
   ],
   "year": 2025,
@@ -19976,10 +20456,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "0.25 × 6.0 × 10²³ = 1.5 × 10²³",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -20034,10 +20519,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "can behave as both an acid and a base",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -20062,7 +20552,12 @@
     "verbatim": "Draw the structural formula of C₃H₆ (propene).",
     "marks": 6,
     "ask": true,
-    "contextNote": "The scheme draws the structure and prices it \"(6)\"."
+    "contextNote": "The scheme draws the structure and prices it \"(6)\". [accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -20084,10 +20579,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "–log₁₀(0.1) = 1",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -20108,10 +20608,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "Cu₂O",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -20161,10 +20666,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "heat change for a reaction depends only on initial and final states",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -20185,10 +20695,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "food flavouring/ food preservation/making esters",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -20209,10 +20724,15 @@
   "rows": [
    {
     "id": "r1",
-    "kind": "point",
+    "kind": "criterion",
     "verbatim": "ethanol, C₂H₅OH",
     "marks": 6,
-    "contextNote": "[accept partial answer for 3]"
+    "contextNote": "[accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,
@@ -20237,7 +20757,12 @@
     "verbatim": "Copy the structural formula of ethanal (acetaldehyde) and circle the exact location of the carbonyl group.",
     "marks": 6,
     "ask": true,
-    "contextNote": "The scheme draws the structure with the group circled, priced \"(6)\"."
+    "contextNote": "The scheme draws the structure with the group circled, priced \"(6)\". [accept partial answer for 3]",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
    }
   ],
   "year": 2025,

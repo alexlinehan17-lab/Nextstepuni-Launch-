@@ -15640,7 +15640,7 @@
  },
  "physics-and-chemistry-2025-hl-q11-b-i-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q11-b-i-paper.png",
-  "md5": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
+  "md5": "c64041ba03d62f60e5c543502c30ae52",
   "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
   "lettersVisible": [
    "A",
@@ -15655,15 +15655,15 @@
   "sourceDocument": "LC023ALP000EV.pdf",
   "sourcePage": 13,
   "sourceRect": [
-   85,
+   83,
    436,
-   502,
-   476
+   504,
+   482
   ]
  },
  "physics-and-chemistry-2025-hl-q11-b-ii-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q11-b-ii-paper.png",
-  "md5": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
+  "md5": "c64041ba03d62f60e5c543502c30ae52",
   "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
   "lettersVisible": [
    "A",
@@ -15677,10 +15677,10 @@
   "sourceDocument": "LC023ALP000EV.pdf",
   "sourcePage": 13,
   "sourceRect": [
-   85,
+   83,
    436,
-   502,
-   476
+   504,
+   482
   ]
  },
  "physics-and-chemistry-2025-hl-q11-b-ii-scheme": {
@@ -15705,7 +15705,7 @@
  },
  "physics-and-chemistry-2025-hl-q11-b-iv-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q11-b-iv-paper.png",
-  "md5": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
+  "md5": "c64041ba03d62f60e5c543502c30ae52",
   "alt": "The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.",
   "lettersVisible": [
    "Z"
@@ -15718,10 +15718,10 @@
   "sourceDocument": "LC023ALP000EV.pdf",
   "sourcePage": 13,
   "sourceRect": [
-   85,
+   83,
    436,
-   502,
-   476
+   504,
+   482
   ]
  },
  "physics-and-chemistry-2025-hl-q4-a-iii-scheme": {
@@ -16188,25 +16188,6 @@
    236,
    546,
    366
-  ]
- },
- "physics-and-chemistry-2026-hl-q12-d-iii-paper": {
-  "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2026-hl-q12-d-iii-paper.png",
-  "md5": "a51d10e3aa29580c709400b44030dd5e",
-  "alt": "The paper gives three formation reactions and their enthalpies: carbon plus oxygen to carbon dioxide, minus393.5 kilojoules per mole; hydrogen plus half oxygen to liquid water, minus285.8; eight hydrogen plus seven carbon to liquid heptane, minus223.9. It names heat of combustion of heptane and shows liquid heptane plus eleven oxygen giving seven carbon dioxide and eight liquid water. The preceding calculation instruction is omitted.",
-  "lettersVisible": [],
-  "labelMeanings": [],
-  "questionRef": "2026 HL Q12(d)(iii)",
-  "year": 2026,
-  "level": "higher",
-  "attribution": "SEC Leaving Certificate Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission",
-  "sourceDocument": "LC023ALP000EV.pdf",
-  "sourcePage": 15,
-  "sourceRect": [
-   111,
-   80,
-   532,
-   221
   ]
  },
  "physics-and-chemistry-2026-hl-q3-b-ii-scheme": {

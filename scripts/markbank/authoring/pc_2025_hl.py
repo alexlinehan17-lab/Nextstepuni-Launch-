@@ -461,3 +461,125 @@ LEDGER.setdefault('Q9(c)(iv)', {}).update({'rows': [['pt', 0, 6], ['pt', 1, 2], 
  'topic': 'physics-and-chemistry-8-2',
  'glue': False,
  'keepStem': True})
+
+# Isolated reviewed source/scoring preview; never merge this preview branch.
+LEDGER.setdefault('Q10(a)(ii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 1, 2, 3, 4, 5, 6]}]]})
+LEDGER.setdefault('Q11(a)(iii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-4'})
+LEDGER.setdefault('Q11(a)(iv)', {}).update({'stem': ['The ethene collected is passed through a solution of acidified KMnO₄.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-8-4'})
+LEDGER.setdefault('Q11(a)(v)', {}).update({'stem': ['The ethene collected is passed through a solution of acidified KMnO₄.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-8-4'})
+LEDGER.setdefault('Q11(a)(vi)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-4'})
+LEDGER.setdefault('Q11(b)(i)', {}).update({'qfigure': {'page': 13,
+             'rect': [83, 436, 504, 482],
+             'alt': 'The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, '
+                    'by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.',
+             'labels': [['A', 'the box after the hydration arrow', True],
+                        ['B', 'the box after the oxidation arrow', True],
+                        ['Z', 'the arrow from B to ethanoic acid', False]]}})
+LEDGER.setdefault('Q11(b)(ii)', {}).update({'qfigure': {'page': 13,
+             'rect': [83, 436, 504, 482],
+             'alt': 'The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, '
+                    'by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.',
+             'labels': [['A', 'the box after the hydration arrow', True],
+                        ['B', 'the box after the oxidation arrow', True]]},
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-4',
+ 'picturePage': 13})
+LEDGER.setdefault('Q11(b)(iii)', {}).update({'stem': ['The reaction scheme shows how ethene can be converted to ethanoic acid.',
+          'the structures of molecules A and B, showing all the atoms and bonds.'],
+ 'topic': 'physics-and-chemistry-8-4'})
+LEDGER.setdefault('Q11(b)(iv)', {}).update({'qfigure': {'page': 13,
+             'rect': [83, 436, 504, 482],
+             'alt': 'The reaction scheme of Q11(b): ethene, by hydration, to a box labelled A; A, '
+                    'by oxidation, to a box labelled B; B, by a step labelled Z, to ethanoic acid.',
+             'labels': [['Z', 'the arrow from B to ethanoic acid', True]]}})
+LEDGER.setdefault('Q12(c)(i)', {}).update({'stem': ['PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the '
+          'equation: PCl₃ + 3H₂O → H₃PO₃ + 3X'],
+ 'question': 'Identify compound X?',
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-5',
+ 'glue': False,
+ 'keepStem': True})
+LEDGER.setdefault('Q4(a)(iv)', {}).update({'stem': ["An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a "
+          'temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 '
+          '5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a '
+          'suitable graph on graph paper showing the relationship between the pressure and volume '
+          'of a gas.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-1-3',
+ 'keepStem': True,
+ 'glue': False})
+LEDGER.setdefault('Q4(a)(v)', {}).update({'stem': ["An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a "
+          'temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 '
+          '5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a '
+          'suitable graph on graph paper showing the relationship between the pressure and volume '
+          'of a gas.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-1-3',
+ 'keepStem': True,
+ 'glue': False})
+LEDGER.setdefault('Q5(a)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-6-11'})
+LEDGER.setdefault('Q5(a)(v)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
+          'resistors with resistance R. The potential difference, V, across each resistor was '
+          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
+          '4.8 Plot a graph, on graph paper, of R versus V.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-11',
+ 'keepStem': True,
+ 'glue': False})
+LEDGER.setdefault('Q5(a)(vi)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
+          'resistors with resistance R. The potential difference, V, across each resistor was '
+          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
+          '4.8 Plot a graph, on graph paper, of R versus V.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-11',
+ 'keepStem': True,
+ 'glue': False})
+LEDGER.setdefault('Q5(a)(vii)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
+          'resistors with resistance R. The potential difference, V, across each resistor was '
+          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
+          '4.8',
+          'One of the data points is inconsistent with the other data points.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-11'})
+LEDGER.setdefault('Q5(a)(viii)', {}).update({'stem': ['Using the circuit shown below, a constant current, I, was passed through different '
+          'resistors with resistance R. The potential difference, V, across each resistor was '
+          'measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 '
+          '4.8',
+          'One of the data points is inconsistent with the other data points.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-11'})
+LEDGER.setdefault('Q6(a)(v)', {}).update({'stem': ['Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream '
+          'and a scan is carried out to detect the gamma rays emitted.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-7-6'})
+LEDGER.setdefault('Q6(a)(vi)', {}).update({'stem': ['Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream '
+          'and a scan is carried out to detect the gamma rays emitted.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-7-6'})
+LEDGER.setdefault('Q6(b)(ii)', {}).update({'stem': [], 'picture': False})
+LEDGER.setdefault('Q6(b)(v)', {}).update({'picture': True, 'picturePage': 7, 'stem': [], 'glue': False})
+LEDGER.setdefault('Q6(b)(vi)', {}).update({'stem': ['Under certain conditions photons cause electrons to be released from the surface of a '
+          'metal.'],
+ 'picture': False})
+LEDGER.setdefault('Q6(b)(vii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-3-0'})
+LEDGER.setdefault('Q6(b)(viii)', {}).update({'stem': ['a UV photon with a wavelength of 2.54 × 10⁻⁹ m.'], 'picture': False})
+LEDGER.setdefault('Q6(c)(i)', {}).update({'stem': [], 'picture': False})
+LEDGER.setdefault('Q6(c)(vi)', {}).update({'stem': ['The Right-Hand Rule can be used to determine the direction of the current in a '
+          'conductor as shown.'],
+ 'picture': True})
+LEDGER.setdefault('Q6(c)(vii)', {}).update({'stem': ['The Right-Hand Rule can be used to determine the direction of the current in a '
+          'conductor as shown.'],
+ 'picture': True})
+LEDGER.setdefault('Q9(c)(iv)', {}).update({'stem': ['The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and '
+          'making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was '
+          'required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the '
+          'following balanced equation: MHCO₃ + HCl → MCl + H₂O + CO₂'],
+ 'question': 'Identify the element M.',
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-2',
+ 'glue': False,
+ 'keepStem': True})

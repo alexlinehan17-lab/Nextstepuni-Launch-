@@ -308,3 +308,201 @@ LEDGER.setdefault('Q9(b)(v)', {}).update({'rows': [['pt', 0, 6], ['pt', 1, 6]],
           'water. The image on the right shows an apparatus that can be used to carry out '
           'electrolysis of acidified water using inert electrodes.'],
  'topic': 'physics-and-chemistry-8-3'})
+
+# Isolated reviewed source/scoring preview; never merge this preview branch.
+LEDGER.setdefault('Q1(a)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(b)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(d)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(e)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(f)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(g)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(h)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(j)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(k)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(l)', {}).update({'picture': False,
+ 'topic': 'physics-and-chemistry-5-5',
+ 'rows': [['ask',
+           6,
+           {'note': 'The scheme answers with a sketch, priced "(6)" and "[accept partial answer '
+                    'for 3]".',
+            'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(n)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(p)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(r)', {}).update({'rows': [['pt', [0, 1], 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q10(b)(iv)', {}).update({'stem': ['Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B '
+          'in preparation for a titration. A',
+          'burette was prepared and filled with a solution of hydrochloric acid (HCl).',
+          'A white tile was placed under B and a few drops of another solution Z added.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-2'})
+LEDGER.setdefault('Q10(b)(v)', {}).update({'stem': ['Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B '
+          'in preparation for a titration. A',
+          'burette was prepared and filled with a solution of hydrochloric acid (HCl).',
+          'A white tile was placed under B and a few drops of another solution Z added.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-2'})
+LEDGER.setdefault('Q10(c)(iii)', {}).update({'stem': ['Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B '
+          'in preparation for a titration.',
+          'The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide '
+          '(KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette '
+          'containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 '
+          'cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³ The volume of 0.18 M hydrochloric acid used in '
+          'Titration 2 neutralised 25 cm³ of the potassium hydroxide solution.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-2',
+ 'rows': [['pt',
+           1,
+           3,
+           {'route': 'worked calculation',
+            'note': 'The paper assigns 0.18 M to hydrochloric acid, while the scheme places M with '
+                    '19.4 and 0.18 with 25 in its substitution. The printed substitution and 0.23 '
+                    'M result are retained here.'}],
+          ['pt', 2, 3, {'route': 'worked calculation'}],
+          ['pt',
+           3,
+           3,
+           {'piece': 1,
+            'sep': '[',
+            'note': 'The scheme adds "[award 4 marks for formula if not other marks awarded]".',
+            'route': 'worked calculation'}],
+          ['region',
+           18,
+           [[198, 156, 484, 173]],
+           4,
+           {'route': 'formula only', 'alone': True, 'permittedMarks': [0, 4]}]]})
+LEDGER.setdefault('Q10(c)(iv)', {}).update({'stem': ['The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide '
+          '(KOH) is: HCl + KOH → KCl + H₂O'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-8-2',
+ 'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q11(b)(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q12(a)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
+LEDGER.setdefault('Q12(a)(iii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
+LEDGER.setdefault('Q12(a)(iv)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
+LEDGER.setdefault('Q12(b)(i)', {}).update({'rows': [['any',
+           [0,
+            1,
+            2,
+            {'page': 20,
+             'region': [[88, 431, 104, 448],
+                        [117, 423, 426, 439.3],
+                        [117, 438.8, 171, 455],
+                        [469, 423, 500, 440]]},
+            7,
+            {'page': 20,
+             'region': [[89, 493, 104, 510],
+                        [117, 485, 412, 501.3],
+                        [117, 500.8, 184, 517],
+                        [466, 485, 503, 502]]},
+            11],
+           7,
+           [6, 5, 2, 2, 2, 2, 2]]]})
+LEDGER.setdefault('Q2(a)(iv)', {}).update({'stem': [],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-0-9',
+ 'qfigure': {'page': 3,
+             'rect': [83, 97, 406, 151],
+             'alt': 'The examination paper states that kinetic energy can be calculated using the '
+                    'equation below and prints K.E. = one half m v squared, with a proper stacked '
+                    'one-half fraction.'}})
+LEDGER.setdefault('Q2(b)(i)', {}).update({'stem': ['The diagram below shows an athlete of mass 68 kg taking part in a long jump.',
+          "During the run towards the point labelled 'jump' the athlete accelerates from a "
+          'constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-0-2',
+ 'picturePage': 3})
+LEDGER.setdefault('Q2(b)(ii)', {}).update({'stem': ['The diagram below shows an athlete of mass 68 kg taking part in a long jump.',
+          "During the run towards the point labelled 'jump' the athlete accelerates from a "
+          'constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-0-2',
+ 'picturePage': 3})
+LEDGER.setdefault('Q2(b)(iii)', {}).update({'stem': ['The diagram below shows an athlete of mass 68 kg taking part in a long jump.',
+          "During the run towards the point labelled 'jump' the athlete accelerates from a "
+          'constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-0-9',
+ 'picturePage': 3})
+LEDGER.setdefault('Q2(c)(ii)', {}).update({'rows': [['any', [0], 1, [6], {'sep': '//', 'route': 'named precaution'}],
+          ['region',
+           7,
+           [[407, 666.7, 543, 681]],
+           3,
+           {'route': 'partial answer', 'alone': True, 'permittedMarks': [0, 3]}]]})
+LEDGER.setdefault('Q3(a)(i)', {}).update({'stem': ['plane mirror.'], 'picture': True, 'topic': 'physics-and-chemistry-5-0'})
+LEDGER.setdefault('Q3(a)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-5-0'})
+LEDGER.setdefault('Q4(b)(iii)', {}).update({'stem': ['The following data were recorded during an experiment to investigate the relationship '
+          'between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume '
+          '(Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160',
+          'Draw a graph, on graph paper, of pressure (y‐axis) against volume (x‐axis).'],
+ 'keepStem': True,
+ 'rows': [['pt', 0, 9, {'note': 0, 'permittedMarks': [0, 3, 9]}]]})
+LEDGER.setdefault('Q5(a)(iv)', {}).update({'stem': ['The force between the two‐point charges is 0.40 N.'], 'picture': False})
+LEDGER.setdefault('Q5(b)(i)', {}).update({'stem': ["The following terms are used in stating Ohm's law: potential difference (voltage)",
+          'constant conductor current'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-11',
+ 'keepStem': True})
+LEDGER.setdefault('Q5(b)(iv)', {}).update({'stem': [], 'picture': True, 'topic': 'physics-and-chemistry-6-11'})
+LEDGER.setdefault('Q5(b)(v)', {}).update({'stem': ['The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-11',
+ 'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q5(b)(vi)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q5(b)(vii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q6(a)(v)', {}).update({'stem': ['Paint can A of mass 9.0 kg slides towards paint can B of mass 6.0 kg. Both cans are '
+          'moving in the same direction along a smooth floor. A has an initial velocity of 0.55 m '
+          's⁻¹ and B has an initial velocity of 0.35 m s⁻¹. The velocity of A after the collision '
+          'is 0.45 m s⁻¹.',
+          'After the cans collide they continue to move in the same direction.'],
+ 'topic': 'physics-and-chemistry-0-3'})
+LEDGER.setdefault('Q6(b)(iii)', {}).update({'stem': ['An air fryer uses the heating effect of an electric current to prepare a range of '
+          'foods. The table below indicates the electrical energy converted over a six‐minute '
+          'period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 '
+          '900'],
+ 'topic': 'physics-and-chemistry-6-8'})
+LEDGER.setdefault('Q6(b)(iv)', {}).update({'stem': ['An air fryer uses the heating effect of an electric current to prepare a range of '
+          'foods. The table below indicates the electrical energy converted over a six‐minute '
+          'period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 '
+          '900'],
+ 'topic': 'physics-and-chemistry-6-8',
+ 'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q6(d)(iii)', {}).update({'stem': ['The image shows the path of positively charged alpha‐particles, emitted by a '
+          'radioactive substance, as they pass through a pair of oppositely charged plates.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-7-6',
+ 'picturePage': 8})
+LEDGER.setdefault('Q7(a)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q7(f)', {}).update({'rows': [['any', [0], 1, [6], {'sep': ',', 'route': 'named substance'}],
+          ['region',
+           13,
+           [[395.7585754394531, 319.31988525390625, 542.8328857421875, 334.31988525390625]],
+           3,
+           {'route': 'partial answer', 'permittedMarks': [0, 3], 'alone': True}]]})
+LEDGER.setdefault('Q7(h)', {}).update({'rows': [['pt', 1, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q7(j)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q7(k)', {}).update({'rows': [['ask',
+           6,
+           {'note': 'The scheme draws the structure and prices it "(6)". [accept partial answer '
+                    'for 3]',
+            'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q7(l)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q7(m)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q7(o)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q7(p)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q7(q)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q7(r)', {}).update({'rows': [['ask',
+           6,
+           {'note': 'The scheme draws the structure with the group circled, priced "(6)". [accept '
+                    'partial answer for 3]',
+            'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q9(b)(ii)', {}).update({'stem': ['Both oxidation and reduction occur during the process of the electrolysis of acidified '
+          'water.'],
+ 'question': 'Suggest a suitable material for use as the inert electrodes.',
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-8-3'})
+LEDGER.setdefault('Q9(b)(v)', {}).update({'stem': ['Both oxidation and reduction occur during the process of the electrolysis of acidified '
+          'water. The image on the right shows an apparatus that can be used to carry out '
+          'electrolysis of acidified water using inert electrodes.'],
+ 'topic': 'physics-and-chemistry-8-3'})

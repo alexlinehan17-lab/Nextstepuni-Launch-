@@ -37,7 +37,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the SI unit of energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "joule / J", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "joule / J", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -50,7 +50,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the weight of a tiger with a mass of 265 kg. [acceleration due to gravity, g = 9.8 m s⁻²]",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "265 × 9.8 = 2597 N", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "265 × 9.8 = 2597 N", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -63,7 +63,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one difference between a scalar and a vector quantity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "vector quantities have a direction", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "vector quantities have a direction", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -76,7 +76,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the acceleration of an object of mass 18 kg when a force of 8.5 N is applied.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a = 8.5/18 = 0.472 m s ⁻²", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "a = 8.5/18 = 0.472 m s ⁻²", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -89,7 +89,7 @@ export const CARDS: SecCard[] = [
     questionText: "Pure aluminium metal melts at 660 °C. Convert this temperature to its value on the Kelvin scale.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "660 + 273 = 933 K", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "660 + 273 = 933 K", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -102,7 +102,7 @@ export const CARDS: SecCard[] = [
     questionText: "The wavefronts shown diffract as they pass through the gap. Copy and complete the diagram to show this wave undergoing diffraction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diagram to show: at least one wave spreading out from the slit", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "diagram to show: at least one wave spreading out from the slit", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -125,7 +125,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one example of a longitudinal wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints only \"any correct example\" for this part.", unprinted: true },
+    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints only \"any correct example\" for this part.", permittedMarks: [0,3,6], unprinted: true },
     ],
   } as SecCard,
   {
@@ -151,7 +151,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one common use for a concave mirror.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "magnification", marks: 6, contextNote: "[accept partial answer for 3] The scheme's line reads \"any correct use e.g. magnification\"." },
+    { id: "r1", kind: "criterion", verbatim: "magnification", marks: 6, contextNote: "[accept partial answer for 3] The scheme's line reads \"any correct use e.g. magnification\".", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -164,7 +164,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the focal length of a concave mirror with a radius of curvature of 10 cm.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "10 ÷ 2 = 5 (cm)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "10 ÷ 2 = 5 (cm)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -177,7 +177,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is observed as a negatively-charged rod approaches the cap of a positively charged electroscope?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "leaf collapses", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "leaf collapses", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -203,7 +203,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the effective resistance of two 330 Ω resistors connected in series.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "330 + 330 = 660", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "330 + 330 = 660", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -216,7 +216,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the phenomenon that results in the release of electrons from the surface of a metal when light of a suitable frequency falls on it.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "photoelectric effect", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "photoelectric effect", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -229,7 +229,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch the magnetic field around a bar magnet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diagram to show magnet, field lines and correct direction", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "diagram to show magnet, field lines and correct direction", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -256,7 +256,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a device used to detect nuclear radiation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Geiger counter", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "Geiger counter", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -269,7 +269,8 @@ export const CARDS: SecCard[] = [
     questionText: "State two types of nuclear reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "fission / fusion", marks: null, group: {"claimMax":2,"perOption":4,"options":["fission","fusion"],"perOptionSteps":[4,2]} },
+    { id: "r1", kind: "anyN", verbatim: "fission / fusion", marks: null, route: "named processes", group: {"claimMax":2,"perOption":4,"options":["fission","fusion"],"perOptionSteps":[4,2]} },
+    { id: "r2", kind: "criterion", verbatim: "[accept partial answer for 3]", marks: 3, permittedMarks: [0,3], route: "partial answer", alone: true },
     ],
   } as SecCard,
   {
@@ -443,6 +444,7 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "point", verbatim: "to colourless", marks: 3, contextNote: "[3 marks if correct colours reversed]", route: "phenolphthalein" },
     { id: "r3", kind: "point", verbatim: "yellow or orange", marks: 3, route: "methyl-orange" },
     { id: "r4", kind: "point", verbatim: "pink or red", marks: 3, contextNote: "[3 marks if correct colours reversed]", route: "methyl-orange" },
+    { id: "r5", kind: "criterion", verbatim: "[3 marks if correct colours reversed]", marks: 3, permittedMarks: [0,3], route: "colours reversed", alone: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -466,9 +468,10 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the concentration of the NaOH solution in moles per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(19.8)(1.6)/1", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(20.0)(M2)/1", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "≈1.6 (M)", marks: 3, contextNote: "[correct formula only…. max 6 marks]" },
+    { id: "r1", kind: "point", verbatim: "(19.8)(1.6)/1", marks: 3, route: "worked calculation" },
+    { id: "r2", kind: "point", verbatim: "(20.0)(M2)/1", marks: 3, route: "worked calculation" },
+    { id: "r3", kind: "point", verbatim: "≈1.6 (M)", marks: 3, contextNote: "[correct formula only…. max 6 marks]", route: "worked calculation" },
+    { id: "r4", kind: "criterion", verbatim: "[correct formula only…. max 6 marks]", marks: 6, permittedMarks: [0,6], route: "formula only", alone: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -530,7 +533,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw the molecular structure of ethanol showing all atoms and all bonds.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "correct structure", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "correct structure", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -719,7 +722,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why should the amount of SO₂ released into the atmosphere be limited?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "acidic oxide / causes acid rain", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "acidic oxide / causes acid rain", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -867,7 +870,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the mass of one mole of magnesium.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "24.31 g /24", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "24.31 g /24", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -891,7 +894,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many moles of magnesium atoms are present in 120 g of the metal?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "120 ÷ 24.31 =4.94", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "120 ÷ 24.31 =4.94", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1031,7 +1034,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram of a H₂O molecule showing the arrangement of bonding pairs and lone pairs of electrons.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "correct diagram", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "correct diagram", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1055,7 +1058,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of intermolecular forces exist between molecules of water in its solid state?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "hydrogen bonding/van der waals / dipole-dipole", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "hydrogen bonding/van der waals / dipole-dipole", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1069,7 +1072,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the meant by velocity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "rate of change of displacement / speed in a given direction / s ÷ t", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "rate of change of displacement / speed in a given direction / s ÷ t", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -1099,7 +1102,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the maximum distance travelled in the 2 minute interval.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "5.6 × 120 = 672 m", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "5.6 × 120 = 672 m", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1259,7 +1262,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "A = incident", marks: 3 },
     { id: "r2", kind: "point", verbatim: "B = normal /perpendicular", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "C = refracted", marks: 3, contextNote: "[reflected instead of refracted -1]" },
+    { id: "r3", kind: "criterion", verbatim: "C = refracted", marks: 3, contextNote: "[reflected instead of refracted -1]", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1370,8 +1373,9 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete the diagram to show the paths of the rays of light after they strike the converging lens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ray emerging through F", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "ray emerging parallel", marks: 3, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "point", verbatim: "ray emerging through F", marks: 3, route: "drawn rays" },
+    { id: "r2", kind: "point", verbatim: "ray emerging parallel", marks: 3, contextNote: "[accept partial answer for 3]", route: "drawn rays" },
+    { id: "r3", kind: "criterion", verbatim: "[accept partial answer for 3]", marks: 3, permittedMarks: [0,3], route: "partial answer", alone: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1468,8 +1472,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe an experiment to locate these fixed points on an unmarked laboratory thermometer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "place unmarked thermometer in crushed ice and water", marks: 2 },
-    { id: "r2", kind: "point", verbatim: "place unmarked thermometer in the boiling water", marks: 2, contextNote: "[Note: full marks may be awarded for a suitable labelled diagram]" },
+    { id: "r1", kind: "point", verbatim: "place unmarked thermometer in crushed ice and water", marks: 2, route: "written method" },
+    { id: "r2", kind: "point", verbatim: "place unmarked thermometer in the boiling water", marks: 2, contextNote: "[Note: full marks may be awarded for a suitable labelled diagram]", route: "written method" },
+    { id: "r3", kind: "criterion", verbatim: "[Note: full marks may be awarded for a suitable labelled diagram]", marks: 4, permittedMarks: [0,4], route: "labelled diagram" },
     ],
   } as SecCard,
   {
@@ -1614,7 +1619,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2026 Ordinary Level — © State Examinations Commission.",
     id: "pc-2026-ol-q5-a-iv", topicId: "physics-and-chemistry-6-12", conceptId: "2026-ol-q5-a-iv",
     section: "I", questionRef: "2026 OL Q5(a)(iv)",
-    stem: "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode. For the remainder of each day (21 hours) the television is in standby mode.",
+    stem: "A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in standby mode. Calculate the number of kilowatt hours (kW h) consumed by the television when used for 3 hours each day. For the remainder of each day (21 hours) the television is in standby mode.",
     questionText: "Calculate the total number of kilowatt hours (kW h) consumed by the television in one day.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -1650,6 +1655,16 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "anyN", verbatim: "two / product / inversely / square / distance", marks: null, group: {"claimMax":5,"perOption":7,"options":["two","product","inversely","square","distance"],"perOptionSteps":[7,2,2,2,2]} },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1848,7 +1863,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by a.c. voltage?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "reverses direction( over time ) / suitable diagram", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "reverses direction( over time ) / suitable diagram", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1862,7 +1877,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the term electromagnetic induction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "voltage induced by a moving magnet", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "voltage induced by a moving magnet", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1977,7 +1992,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the half-life of a radioactive isotope?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "time for half the nuclei in a sample to decay", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "time for half the nuclei in a sample to decay", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2144,7 +2159,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the volume occupied by 2.5 moles of argon gas at s.t.p. [molar volume at s.t.p. = 22.4 litres]",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "2.5 × 22.4 = 56L", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "2.5 × 22.4 = 56L", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2172,7 +2187,7 @@ export const CARDS: SecCard[] = [
     questionText: "A hot air balloon contains 1.5 × 10⁵ moles of nitrogen gas. How many molecules of nitrogen does it contain? [Avogadro constant = 6 × 10²³ mol⁻¹]",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1.5 × 10⁵ × 6 × 10²³ = 9 × 10²⁸", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "1.5 × 10⁵ × 6 × 10²³ = 9 × 10²⁸", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2224,8 +2239,9 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the pH of 0.018 M solution of nitric acid (HNO₃).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "pH = –log(0.018) / pH = –log(H⁺)", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "= 1.7", marks: 2, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "point", verbatim: "pH = –log(0.018) / pH = –log(H⁺)", marks: 4, route: "worked calculation" },
+    { id: "r2", kind: "point", verbatim: "= 1.7", marks: 2, contextNote: "[3 marks for partial answer]", route: "worked calculation" },
+    { id: "r3", kind: "criterion", verbatim: "[3 marks for partial answer]", marks: 3, permittedMarks: [0,3], route: "partial answer", alone: true },
     ],
   } as SecCard,
   {
@@ -2252,7 +2268,7 @@ export const CARDS: SecCard[] = [
     questionText: "List the following elements in their order in the electrochemical series.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "potassium_copper_zinc", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "potassium_copper_zinc", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2275,7 +2291,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many electrons are present in the triple bond between the two carbon atoms in ethyne (C₂H₂)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "6", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "6", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2311,7 +2327,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use for ethanoic acid.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "food flavouring etc.", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "food flavouring etc.", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2651,7 +2667,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is an acid according to the Brønsted-Lowry theory?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "proton donor", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "proton donor", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2750,7 +2766,7 @@ export const CARDS: SecCard[] = [
     questionText: "How do the equations show that water is amphoteric?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ - water acts as an acid H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺ - water acts as a base", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ - water acts as an acid H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺ - water acts as a base", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2773,7 +2789,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the weight of a small dog with a mass of 5 kg. [acceleration due to gravity, g = 9.8 m s⁻²]",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "5 × 9.8 = 49 (N)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "5 × 9.8 = 49 (N)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2786,7 +2802,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the work done when a force of 150 N moves an object 3.5 m in the direction of the force.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "150 × 3.5 = 525 (J)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "150 × 3.5 = 525 (J)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2813,7 +2829,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Newton’s third law of motion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "for every action there is an equal and opposite reaction", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "for every action there is an equal and opposite reaction", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2826,7 +2842,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the lower fixed point on the Celsius temperature scale.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0 (°C)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "0 (°C)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2839,7 +2855,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by a thermometric property?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "physical property that changes measurable with temperature", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "physical property that changes measurable with temperature", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2852,7 +2868,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by refraction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "bending of light as it travels from one medium to another", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "bending of light as it travels from one medium to another", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2865,7 +2881,7 @@ export const CARDS: SecCard[] = [
     questionText: "The image on the right shows parallel light rays passing through a glass lens. State the name of this type of lens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "convex / converging", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "convex / converging", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2888,7 +2904,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one application of total internal reflection.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "fibre optics/ mirage etc.", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "fibre optics/ mirage etc.", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2901,7 +2917,7 @@ export const CARDS: SecCard[] = [
     questionText: "What term is given to the distance marked X on the waveform shown?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "wavelength / λ", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "wavelength / λ", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2924,7 +2940,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one difference between a transverse wave and a longitudinal wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "direction of vibration perpendicular (parallel) to the direction of motion", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "direction of vibration perpendicular (parallel) to the direction of motion", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2937,7 +2953,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.", marks: 6, contextNote: "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\".", ask: true },
+    { id: "r1", kind: "criterion", verbatim: "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.", marks: 6, contextNote: "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\".", permittedMarks: [0,3,6], ask: true },
     ],
     figure: {
           "candId": "physics-and-chemistry-2025-ol-q1-l-scheme",
@@ -2972,7 +2988,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the purpose of a transformer?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "change the voltage (of alternating current)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "change the voltage (of alternating current)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2998,7 +3014,7 @@ export const CARDS: SecCard[] = [
     questionText: "Two 16 µF capacitors connected in parallel are shown. Calculate the effective capacitance of the combined capacitors.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "16+16 = 32 (µF)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "16+16 = 32 (µF)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3036,7 +3052,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one difference between nuclear fission and nuclear fusion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "fission: splitting of a large nucleus (to release energy) / fusion: joining of two smaller nuclei (to release energy)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "fission: splitting of a large nucleus (to release energy) / fusion: joining of two smaller nuclei (to release energy)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3260,9 +3276,10 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the concentration of the potassium hydroxide solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(19.4 × M)/1", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(25 × 0.18)/1", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "0.23 M", marks: 3, contextNote: "The scheme adds \"[award 4 marks for formula if not other marks awarded]\"." },
+    { id: "r1", kind: "point", verbatim: "(19.4 × M)/1", marks: 3, contextNote: "The paper assigns 0.18 M to hydrochloric acid, while the scheme places M with 19.4 and 0.18 with 25 in its substitution. The printed substitution and 0.23 M result are retained here.", route: "worked calculation" },
+    { id: "r2", kind: "point", verbatim: "(25 × 0.18)/1", marks: 3, route: "worked calculation" },
+    { id: "r3", kind: "point", verbatim: "0.23 M", marks: 3, contextNote: "The scheme adds \"[award 4 marks for formula if not other marks awarded]\".", route: "worked calculation" },
+    { id: "r4", kind: "criterion", verbatim: "[award 4 marks for formula if not other marks awarded]", marks: 4, permittedMarks: [0,4], route: "formula only", alone: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3286,18 +3303,8 @@ export const CARDS: SecCard[] = [
     questionText: "Name a technique that can be used to separate the salt, KCl, from the water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "evaporation / distillation", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "evaporation / distillation", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-                12
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3385,7 +3392,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the term unsaturated?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "contains at least one carbon – carbon double (triple) bond", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "contains at least one carbon – carbon double (triple) bond", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3566,7 +3573,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your answerbook match each term to its description (A, B, C, etc.) in the table.",
     tariffModel: {"kind":"fixed"}, totalMarks: 21,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "A number of electrons in a single neutral atom of hydrogen one / B total number of electrons in a 1s², 2s², 2p³ configuration seven / C number of electrons present in the triple bond in ethyne (C₂H₂) six / number of lone pairs of electrons on the central atom of a BF₃ zero / E total number of hydrogen atoms around carbon in methane four / total number of types of sub-atomic particles in an atom of three / G number of electrons present in a molecule of hydrogen (H₂) two", marks: null, group: {"claimMax":7,"perOption":6,"options":["A number of electrons in a single neutral atom of hydrogen one","B total number of electrons in a 1s², 2s², 2p³ configuration seven","C number of electrons present in the triple bond in ethyne (C₂H₂) six","number of lone pairs of electrons on the central atom of a BF₃ zero","E total number of hydrogen atoms around carbon in methane four","total number of types of sub-atomic particles in an atom of three","G number of electrons present in a molecule of hydrogen (H₂) two"],"perOptionSteps":[6,5,2,2,2,2,2]} },
+    { id: "r1", kind: "anyN", verbatim: "A number of electrons in a single neutral atom of hydrogen one / B total number of electrons in a 1s², 2s², 2p³ configuration seven / C number of electrons present in the triple bond in ethyne (C₂H₂) six / D number of lone pairs of electrons on the central atom of a BF₃ molecule zero / E total number of hydrogen atoms around carbon in methane four / F total number of types of sub-atomic particles in an atom of helium (He) three / G number of electrons present in a molecule of hydrogen (H₂) two", marks: null, group: {"claimMax":7,"perOption":6,"options":["A number of electrons in a single neutral atom of hydrogen one","B total number of electrons in a 1s², 2s², 2p³ configuration seven","C number of electrons present in the triple bond in ethyne (C₂H₂) six","D number of lone pairs of electrons on the central atom of a BF₃ molecule zero","E total number of hydrogen atoms around carbon in methane four","F total number of types of sub-atomic particles in an atom of helium (He) three","G number of electrons present in a molecule of hydrogen (H₂) two"],"perOptionSteps":[6,5,2,2,2,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3813,13 +3820,23 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q2-b-i", topicId: "physics-and-chemistry-0-2", conceptId: "2025-ol-q2-b-i",
     section: "I", questionRef: "2025 OL Q2(b)(i)",
-    stem: "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+    stem: "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
     questionText: "Calculate the average acceleration of the athlete.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
     { id: "r1", kind: "point", verbatim: "7.6 - 6", marks: 8 },
     { id: "r2", kind: "point", verbatim: "÷ 2 s = 0.6 ms⁻¹", marks: 8 },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3828,13 +3845,23 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q2-b-ii", topicId: "physics-and-chemistry-0-2", conceptId: "2025-ol-q2-b-ii",
     section: "I", questionRef: "2025 OL Q2(b)(ii)",
-    stem: "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+    stem: "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
     questionText: "Calculate the force produced by the athlete during the acceleration.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "68 × 0.6", marks: 2 },
     { id: "r2", kind: "point", verbatim: "40.8 N", marks: 2 },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3843,13 +3870,23 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q2-b-iii", topicId: "physics-and-chemistry-0-9", conceptId: "2025-ol-q2-b-iii",
     section: "I", questionRef: "2025 OL Q2(b)(iii)",
-    stem: "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+    stem: "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
     questionText: "Calculate the change in kinetic energy of the athlete during the acceleration.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "r1", kind: "point", verbatim: "KE(final) - KE(initial) / ½(68)(7.3)² - / ½(68)(6.1)²", marks: 2 },
     { id: "r2", kind: "point", verbatim: "546.72 J", marks: 2 },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                3
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3884,7 +3921,8 @@ export const CARDS: SecCard[] = [
     questionText: "State one precaution to ensure an accurate result.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "avoid parallax error / use accurate timer / smooth sphere etc.", marks: null, group: {"claimMax":1,"perOption":6,"options":["avoid parallax error","use accurate timer","smooth sphere etc."]} },
+    { id: "r1", kind: "anyN", verbatim: "avoid parallax error / use accurate timer / smooth sphere etc.", marks: null, route: "named precaution", group: {"claimMax":1,"perOption":6,"options":["avoid parallax error","use accurate timer","smooth sphere etc."]} },
+    { id: "r2", kind: "criterion", verbatim: "[accept partial answer for 3]", marks: 3, permittedMarks: [0,3], route: "partial answer", alone: true },
     ],
   } as SecCard,
   {
@@ -4175,11 +4213,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q4-b-iii", topicId: "physics-and-chemistry-1-3", conceptId: "2025-ol-q4-b-iii",
     section: "I", questionRef: "2025 OL Q4(b)(iii)",
-    stem: "The following data were recorded during an experiment to investigate the relationship between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume (Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160",
+    stem: "The following data were recorded during an experiment to investigate the relationship between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume (Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160 Draw a graph, on graph paper, of pressure (y‐axis) against volume (x‐axis).",
     questionText: "Use your graph to estimate the pressure of this gas when it occupies a volume of 3.5 litres.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "value from graph ≈ 260 kPa", marks: 9, contextNote: "(max 3 marks awarded if graph not used)" },
+    { id: "r1", kind: "criterion", verbatim: "value from graph ≈ 260 kPa", marks: 9, contextNote: "(max 3 marks awarded if graph not used)", permittedMarks: [0,3,9] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4291,7 +4329,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2025 Ordinary Level — © State Examinations Commission.",
     id: "pc-2025-ol-q5-a-iv", topicId: "physics-and-chemistry-6-4", conceptId: "2025-ol-q5-a-iv",
     section: "I", questionRef: "2025 OL Q5(a)(iv)",
-    stem: "The image shows a pair of point charges. The force between the two‐point charges is 0.40 N.",
+    stem: "The force between the two‐point charges is 0.40 N.",
     questionText: "What will happen to the size of the force if the distance between the charges is doubled?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -4407,7 +4445,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the combined resistance of the two resistors.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "5 + 10 = 15 Ω", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "5 + 10 = 15 Ω", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4431,7 +4469,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the current in the circuit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "12/15 = 0.8 A", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "12/15 = 0.8 A", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4455,7 +4493,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the power generated in the circuit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "12 × 0.8 = 9.6 W", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "12 × 0.8 = 9.6 W", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4667,7 +4705,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the power rating (wattage) of this air fryer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "150000/60 = 2500 W", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "150000/60 = 2500 W", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4816,6 +4854,16 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "lead, aluminium, etc.", marks: 6 },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -4876,7 +4924,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of atomic orbital is shown on the right?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "s", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "s", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4951,7 +4999,8 @@ export const CARDS: SecCard[] = [
     questionText: "State an example of a substance that contains hydrogen bonds.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "water / ammonia / alcohols / carboxylic acids / DNA etc.", marks: null, group: {"claimMax":1,"perOption":6,"options":["water","ammonia","alcohols","carboxylic acids","DNA etc."]} },
+    { id: "r1", kind: "anyN", verbatim: "water / ammonia / alcohols / carboxylic acids / DNA etc.", marks: null, route: "named substance", group: {"claimMax":1,"perOption":6,"options":["water","ammonia","alcohols","carboxylic acids","DNA etc."]} },
+    { id: "r2", kind: "criterion", verbatim: "[accept partial answer for 3]", marks: 3, permittedMarks: [0,3], route: "partial answer", alone: true },
     ],
   } as SecCard,
   {
@@ -4988,7 +5037,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many molecules of oxygen are in 0.25 moles of oxygen gas (O₂)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.25 × 6.0 × 10²³ = 1.5 × 10²³", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "0.25 × 6.0 × 10²³ = 1.5 × 10²³", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5024,7 +5073,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by an amphoteric substance?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "can behave as both an acid and a base", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "can behave as both an acid and a base", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5037,7 +5086,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw the structural formula of C₃H₆ (propene).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "Draw the structural formula of C₃H₆ (propene).", marks: 6, contextNote: "The scheme draws the structure and prices it \"(6)\".", ask: true },
+    { id: "r1", kind: "criterion", verbatim: "Draw the structural formula of C₃H₆ (propene).", marks: 6, contextNote: "The scheme draws the structure and prices it \"(6)\". [accept partial answer for 3]", permittedMarks: [0,3,6], ask: true },
     ],
     figure: {
           "candId": "physics-and-chemistry-2025-ol-q7-k-scheme",
@@ -5059,7 +5108,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the pH of 0.1 M solution of nitric acid (HNO₃).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "–log₁₀(0.1) = 1", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "–log₁₀(0.1) = 1", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5072,7 +5121,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the chemical formula of copper(I) oxide.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Cu₂O", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "Cu₂O", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5099,7 +5148,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Hess’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat change for a reaction depends only on initial and final states", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "heat change for a reaction depends only on initial and final states", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5112,7 +5161,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use for ethanoic (acetic) acid.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "food flavouring/ food preservation/making esters", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "food flavouring/ food preservation/making esters", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5125,7 +5174,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which alcohol can undergo dehydration to form ethene (C₂H₄)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ethanol, C₂H₅OH", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "ethanol, C₂H₅OH", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5138,7 +5187,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the structural formula of ethanal (acetaldehyde) and circle the exact location of the carbonyl group.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "Copy the structural formula of ethanal (acetaldehyde) and circle the exact location of the carbonyl group.", marks: 6, contextNote: "The scheme draws the structure with the group circled, priced \"(6)\".", ask: true },
+    { id: "r1", kind: "criterion", verbatim: "Copy the structural formula of ethanal (acetaldehyde) and circle the exact location of the carbonyl group.", marks: 6, contextNote: "The scheme draws the structure with the group circled, priced \"(6)\". [accept partial answer for 3]", permittedMarks: [0,3,6], ask: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",

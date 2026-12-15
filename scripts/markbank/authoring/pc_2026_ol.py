@@ -197,3 +197,145 @@ LEDGER.setdefault('Q9(a)(iii)', {}).update({'rows': [['pt',
  'topic': 'physics-and-chemistry-8-3',
  'glue': False,
  'keepStem': True})
+
+# Isolated reviewed source/scoring preview; never merge this preview branch.
+LEDGER.setdefault('Q1(a)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(b)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(c)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(d)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(e)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(f)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(g)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(j)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(k)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(m)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(n)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(o)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(q)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q1(r)', {}).update({'rows': [['any', [0], 2, [4, 2], {'sep': ',', 'route': 'named processes'}],
+          ['region',
+           6,
+           [[453, 191, 523, 205], [55, 204.5, 120, 218.5]],
+           3,
+           {'route': 'partial answer', 'permittedMarks': [0, 3], 'alone': True}]]})
+LEDGER.setdefault('Q10(a)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-2'})
+LEDGER.setdefault('Q10(c)(ii)', {}).update({'rows': [['pt', 0, 3, {'piece': 1, 'sep': '//', 'route': 'phenolphthalein'}],
+          ['pt', 1, 3, {'piece': 1, 'sep': '//', 'route': 'phenolphthalein', 'note': 0}],
+          ['pt', 0, 3, {'piece': 2, 'sep': '//', 'route': 'methyl-orange'}],
+          ['pt', 1, 3, {'piece': 2, 'sep': '//', 'route': 'methyl-orange', 'note': 0}],
+          ['region',
+           17,
+           [[373.73602294921875, 536.0234375, 540.087646484375, 550.00341796875]],
+           3,
+           {'route': 'colours reversed', 'permittedMarks': [0, 3], 'alone': True}]]})
+LEDGER.setdefault('Q10(c)(iii)', {}).update({'rows': [['pt', 0, 3, {'route': 'worked calculation'}],
+          ['pt', 1, 3, {'route': 'worked calculation'}],
+          ['pt', 2, 3, {'note': 0, 'route': 'worked calculation'}],
+          ['region',
+           17,
+           [[111.89920043945312, 617.7440185546875, 291.4927062988281, 631.7239990234375]],
+           6,
+           {'route': 'formula only', 'permittedMarks': [0, 6], 'alone': True}]]})
+LEDGER.setdefault('Q11(a)(ii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q11(b)(iv)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q12(a)(iv)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
+LEDGER.setdefault('Q12(a)(v)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-2'})
+LEDGER.setdefault('Q12(b)(ii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q12(b)(iii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q12(c)(iv)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q12(c)(v)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q2(a)(i)', {}).update({'rows': [['pt', 0, 5, {'note': 0, 'permittedMarks': [0, 3, 5]}]]})
+LEDGER.setdefault('Q2(a)(iii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q2(b)(v)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-0-2'})
+LEDGER.setdefault('Q3(a)(i)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-5-2'})
+LEDGER.setdefault('Q3(a)(ii)', {}).update({'rows': [['pt', 0, 3], ['pt', 1, 3], ['pt', 2, 3, {'note': 0, 'permittedMarks': [0, 2, 3]}]]})
+LEDGER.setdefault('Q3(b)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-5-3'})
+LEDGER.setdefault('Q3(c)(i)', {}).update({'rows': [['pt', 0, 3, {'route': 'drawn rays'}],
+          ['pt', 1, 3, {'note': 0, 'route': 'drawn rays'}],
+          ['region',
+           8,
+           [[408.0032653808594, 484.9542541503906, 542.6513671875, 498.9342346191406]],
+           3,
+           {'route': 'partial answer', 'permittedMarks': [0, 3], 'alone': True}]]})
+LEDGER.setdefault('Q3(c)(ii)', {}).update({'stem': ['A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of '
+          'the lens.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-5-4'})
+LEDGER.setdefault('Q3(c)(iii)', {}).update({'stem': ['A converging lens has focal length f of 2 cm. An object u is placed 6 cm in front of '
+          'the lens.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-5-4'})
+LEDGER.setdefault('Q4(a)(iv)', {}).update({'rows': [['pt', 0, 2, {'route': 'written method'}],
+          ['pt', 1, 2, {'note': 0, 'route': 'written method'}],
+          ['region',
+           9,
+           [[111.90139770507812, 292.65936279296875, 419.545654296875, 306.63934326171875]],
+           4,
+           {'route': 'labelled diagram', 'permittedMarks': [0, 4]}]]})
+LEDGER.setdefault('Q4(b)(iv)', {}).update({'stem': ['Some laboratory thermometers contain the liquid metal mercury (Hg).'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-1-2'})
+LEDGER.setdefault('Q5(a)(iv)', {}).update({'stem': ['A mains powered television is rated at 0.091 kW when in use and 0.0005 kW when in '
+          'standby mode.',
+          'Calculate the number of kilowatt hours (kW h) consumed by the television when used for '
+          '3 hours each day.',
+          'For the remainder of each day (21 hours) the television is in standby mode.'],
+ 'picture': False})
+LEDGER.setdefault('Q5(b)(i)', {}).update({'stem': ['The following terms are used in expressing Coulomb’s law of electrical forces: distance '
+          'inversely product square two'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-8',
+ 'keepStem': True,
+ 'picturePage': 6})
+LEDGER.setdefault('Q5(b)(ii)', {}).update({'stem': ['The diagram shows the plates of a charged parallel-plate capacitor.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-7'})
+LEDGER.setdefault('Q5(b)(iii)', {}).update({'stem': ['The diagram shows the plates of a charged parallel-plate capacitor.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-6-7'})
+LEDGER.setdefault('Q5(b)(iv)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-6-7'})
+LEDGER.setdefault('Q6(b)(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q6(b)(ii)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q6(b)(v)', {}).update({'picture': False, 'topic': 'physics-and-chemistry-6-18'})
+LEDGER.setdefault('Q6(c)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-1-3'})
+LEDGER.setdefault('Q6(d)(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q6(d)(v)', {}).update({'stem': ['During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-7-6'})
+LEDGER.setdefault('Q6(d)(vi)', {}).update({'stem': ['During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted.'],
+ 'picture': False,
+ 'topic': 'physics-and-chemistry-7-6'})
+LEDGER.setdefault('Q7(g)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q7(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q7(l)', {}).update({'picture': False,
+ 'question': 'Balance the following equation: FeCl₂ + Cl₂ → FeCl₃',
+ 'topic': 'physics-and-chemistry-8-5'})
+LEDGER.setdefault('Q7(m)', {}).update({'rows': [['pt', 0, 4, {'route': 'worked calculation'}],
+          ['pt', 1, 2, {'note': 0, 'route': 'worked calculation'}],
+          ['region',
+           13,
+           [[409.2574462890625, 556.603759765625, 542.6043090820312, 570.583740234375]],
+           3,
+           {'route': 'partial answer', 'permittedMarks': [0, 3], 'alone': True}]]})
+LEDGER.setdefault('Q7(o)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q7(p)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q7(r)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q8(a)(iii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-0'})
+LEDGER.setdefault('Q8(a)(v)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-0'})
+LEDGER.setdefault('Q8(b)(i)', {}).update({'stem': ['You should use the information found on pages 79, 80 and 81 of the Formulae and Tables '
+          'booklet when answering this question.',
+          'The type of bonding in a compound is related to the electronegativity values of the '
+          'elements it contains.'],
+ 'picture': True,
+ 'topic': 'physics-and-chemistry-8-0'})
+LEDGER.setdefault('Q8(b)(ii)', {}).update({'stem': [], 'picture': False})
+LEDGER.setdefault('Q8(b)(iii)', {}).update({'stem': ['The arrangement of ions in a crystal of lithium chloride is shown.'], 'picture': True})
+LEDGER.setdefault('Q9(a)(iii)', {}).update({'stem': ['Steam (H₂O) reacts with magnesium (Mg) according to the following equation H₂O + Mg → '
+          'MgO + X'],
+ 'question': 'Identify substance X.',
+ 'topic': 'physics-and-chemistry-8-3',
+ 'glue': False,
+ 'keepStem': True})
+LEDGER.setdefault('Q9(b)(i)', {}).update({'rows': [['pt', 0, 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
+LEDGER.setdefault('Q9(b)(vi)', {}).update({'rows': [['pt', [0, 1], 6, {'note': 0, 'permittedMarks': [0, 3, 6]}]]})
