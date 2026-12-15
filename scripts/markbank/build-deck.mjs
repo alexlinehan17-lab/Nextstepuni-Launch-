@@ -1204,6 +1204,26 @@ function repairText(text) {
 /** Decks whose language is written in Cyrillic: a Cyrillic letter in them is real. */
 const CYRILLIC_DECKS = new Set(['bulgarian', 'ukrainian', 'russian']);
 
+/** Tick-box parts that share one mark keep their own options (`partChoices`): every lettered part of the question
+ *  is named once, in order, and its options are exactly the last lines of that part. Junior Cycle decks only. */
+function partChoicesFault(card) {
+  if (!card.partChoices) return null;
+  if (!isJuniorDeck(SUBJECT_ID)) return 'partChoices belongs to Junior Cycle decks';
+  if (card.questionChoices) return 'a card has questionChoices or partChoices, never both';
+  const lines = card.questionText.split('\n');
+  const starts = lines.map((line, at) => ({ part: /^\(([a-z])\) /.exec(line)?.[1], at })).filter(x => x.part);
+  if (!starts.length || starts[0].at !== 0 || starts.map(x => x.part).join() !== card.partChoices.map(x => x.part).join()) {
+    return 'partChoices does not name every lettered part of the question, in order';
+  }
+  for (const [i, { part, options }] of card.partChoices.entries()) {
+    const own = lines.slice(starts[i].at, starts[i + 1]?.at ?? lines.length);
+    if (!(options?.length >= 2) || own.length <= options.length || own.slice(-options.length).some((line, k) => line !== options[k])) {
+      return `part (${part})'s options are not the last lines of that part`;
+    }
+  }
+  return null;
+}
+
 /* Every string on the card, not a list of the fields that were mangled the
  * last time someone looked. Naming them missed contextNote, which is where the
  * business deck kept its "the word set as GiOen is often" asides -- text that
@@ -2015,6 +2035,8 @@ for (const c of cards) {
     const fault = spanishGridFault(c, scheme, schemeFor(SUBJECT_ID, c, { cells: true }),
       schemeFor(SUBJECT_ID, c, { ranges: true }));
     if (fault) { dropped.push(`${c.id}: ${fault}`); continue; }
+    const badParts = partChoicesFault(c);
+    if (badParts) { dropped.push(`${c.id}: ${badParts}`); continue; }
     const source = c.sourceMaterial;
     if (source?.sourceLabel) {
       const sourceFileid = deferredCard(SUBJECT_ID, c)
@@ -2076,7 +2098,7 @@ for (const c of cards) {
     schemeCitation: ${q(`Marking grid quoted from the SEC marking scheme, ${SUBJECT.title} ${c.year} ${LEVEL_WORD[c.level] ?? 'Higher'} Level${deferredCard(SUBJECT_ID, c) ? ', deferred examination' : ''}, ${pages} — © State Examinations Commission.`)},
     id: ${q(c.id)}, topicId: ${q(c.topicId)},${isJuniorDeck(SUBJECT_ID) && c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
-    questionText: ${q(c.questionText)},
+    questionText: ${q(c.questionText)},${c.partChoices ? `\n    partChoices: ${JSON.stringify(c.partChoices)},` : ''}
     totalMarks: ${c.totalMarks},
     rubric: ${JSON.stringify(c.rubric, null, 6).replace(/\[\s*(\d+(?:,\s*\d+)*)\s*\]/g, (_m, list) => `[${list.split(/,\s*/).join(',')}]`).replace(/\n/g, '\n    ')},${source ? `\n    sourceMaterial: ${JSON.stringify(source, null, 6).replace(/\n/g, '\n    ')},` : ''}${gridQuestionFigure ? `\n    questionFigure: ${JSON.stringify(gridQuestionFigure, null, 6).replace(/\n/g, '\n    ')},` : ''}${gridFigure ? `\n    figure: ${JSON.stringify(gridFigure)},` : ''}
   } as SecCard,` });

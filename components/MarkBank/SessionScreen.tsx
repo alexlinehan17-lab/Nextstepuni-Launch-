@@ -130,6 +130,7 @@ import LanguageRubricPanel from './LanguageRubricPanel';
 import { languageMarks, languageCreditAriaLabel, languageCreditCondition, type LanguageScoreId } from './languageScoring';
 import ReligiousEducationRubricPanel, { religiousEducationMarks, type ReligiousEducationScoreId } from './ReligiousEducationRubricPanel';
 import FrenchQuestionChoices from './FrenchQuestionChoices';
+import PartQuestionChoices from './PartQuestionChoices';
 import { frenchMarks, rubricLanguage, type FrenchScoreId } from './frenchRubric';
 import HistoryEssayPanel from './HistoryEssayPanel';
 import { historyEssayMarks, historyEssayPlacementComplete, type HistoryEssayScoreId } from './historyEssayScoring';
@@ -3491,6 +3492,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                 {sourceReaders}
                 <ListeningQuestionSet cards={listeningCards} />
               </>
+            ) : assessmentCard.partChoices ? (
+              <PartQuestionChoices key={assessmentCard.id} text={assessmentCard.questionText} parts={assessmentCard.partChoices}
+                renderText={text => <QuestionText text={text} />} />
             ) : (assessmentCard.subjectId === 'french' || assessmentCard.subjectId === 'jc-english') && assessmentCard.questionChoices ? <>
               <QuestionText text={assessmentCard.subjectId === 'french' ? assessmentCard.questionText.split('\n')[0]
                 : textBeforeChoices(assessmentCard.questionText, assessmentCard.questionChoices)} />
