@@ -621,6 +621,10 @@ export interface SecCardBase extends CardBase {
   practiceFocus?: string;
   /** Printed MCQ options, in paper order; no answer key is included here. */
   questionChoices?: string[];
+  /** The printed options of each part, for one question whose tick-box parts share one mark
+   *  (Junior Cycle English 2024 Ordinary Q1). In paper order; no answer key is included here.
+   *  Each part's options are also the last lines of that part in `questionText`. */
+  partChoices?: { part: string; options: string[] }[];
   /** The tariff printed on the paper. Row marks must reconcile against this. */
   totalMarks: number;
   schemeCitation: string;
