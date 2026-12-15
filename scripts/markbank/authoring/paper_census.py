@@ -4290,6 +4290,27 @@ def census_jc_english(subject, year, level):
     return set(texts), texts, [paper_path(year, full)], total
 
 
+def census_jc_irish(subject, year, level):
+    """Junior Cycle Irish (T2): the Irish lane's reader, jc_irish_paper.py.
+
+    It walks every page of the paper and keys each printed ask by its question
+    and part letter, (n, letter or None, None), listening (Roinn A, Questions
+    1-3) included: those parts stay open until their recordings are hosted.
+    Checked by eye against both 2026 papers: Higher 31 asks, Ordinary 36. The
+    checksum is the sum of the question totals the paper prints (270 at both
+    levels in 2026).
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from jc_irish_paper import paper_path, summary              # noqa: E402
+    full = {'hl': 'higher', 'ol': 'ordinary'}[level]
+    s = summary(year, full)
+    texts = {(leaf['q'], leaf['label'], None): leaf['text'] for leaf in s['leaves']}
+    if len(texts) != len(s['leaves']):
+        raise AssertionError(f'jc-irish {year} {level}: two printed asks share one key')
+    total = sum(q['marks'] or 0 for q in s['questions'])
+    return set(texts), texts, [paper_path(year, full)], total
+
+
 def census_history(subject, year, level, field):
     """History: its own reader, for the reasons hist_paper.py gives.
 
@@ -4909,6 +4930,9 @@ def _census_subject(subject):
                 elif cfg.get('walker') == 'jce':
                     parts, texts, files, jce_total = census_jc_english(
                         subject, year, level)
+                elif cfg.get('walker') == 'jci':
+                    parts, texts, files, jce_total = census_jc_irish(
+                        subject, year, level)
                 elif cfg.get('walker') == 'lcvp':
                     parts, texts, files, marks, _stems = census_lcvp(
                         subject, year, level)
@@ -5108,7 +5132,7 @@ def _census_subject(subject):
             elif cfg.get('walker') == 're':
                 total = re_cover_marks(files[0])
                 marks = {(None, 0): total} if total else {}
-            elif cfg.get('walker') == 'jce':
+            elif cfg.get('walker') in ('jce', 'jci'):
                 marks = {(None, 0): jce_total}
             elif subject == 'physics' and year == 2022:
                 # Both official 2022 papers print Section B as 224 marks and
