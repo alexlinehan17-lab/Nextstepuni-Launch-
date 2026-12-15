@@ -28,6 +28,231 @@ const base = {
 
 export const CARDS: SecCard[] = [
   {
+    ...base, kind: "rubric",
+    year: 2026, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, p.5 — © State Examinations Commission.",
+    id: "jc-english-2026-ol-q1-a", topicId: "jc-english-1-6", conceptId: "jc-english-according-poster-food-red-fox-eat",
+    section: "A", questionRef: "2026 OL Q1(a)",
+    questionText: "According to the poster, what food does a red fox eat?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "According to the poster, a red fox eats ‘mice, birds, voles, berries, acorns and plants.’",
+                            "Candidates are expected to respond with the full range of foodstuffs, ‘mice, birds, voles, berries, acorns and plants’ for full marks."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section A",
+          "title": "Red Fox Facts",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8773
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, p.5 — © State Examinations Commission.",
+    id: "jc-english-2026-ol-q1-b", topicId: "jc-english-1-6", conceptId: "jc-english-according-poster-where-red-fox-live",
+    section: "A", questionRef: "2026 OL Q1(b)",
+    questionText: "According to the poster, where does a red fox live?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "According to the poster, a red fox can ‘live in dens underground or in a cosy hollow above ground.’ The red fox also ‘can live in the countryside and in urban areas near houses.’",
+                            "Candidates may reference either ‘the countryside and in urban areas near houses,’ or ‘dens underground or in a cosy hollow above ground’ or both for full marks."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section A",
+          "title": "Red Fox Facts",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8773
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, pp.5-6 — © State Examinations Commission.",
+    id: "jc-english-2026-ol-q1-c", topicId: "jc-english-1-6", conceptId: "jc-english-opinion-makes-red-fox-good-survivor",
+    section: "A", questionRef: "2026 OL Q1(c)",
+    questionText: "In your opinion, what makes the red fox a good survivor? Explain your answer with reference to the poster.",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "Expect candidates to express their opinion on what makes the red fox a good survivor. Expect candidates to focus their response on the information provided in the poster. A basic survival advantage and explanation is sufficient. Reward clear focus, development of ideas and clear expression.",
+                            "Indicative material:",
+                            "• They can eat a variety of food so they are not limited in the foods on which they can survive.",
+                            "• They can live in a variety of places so they will be able to find shelter more easily.",
+                            "• They can run very fast which means that they can evade predators and catch prey.",
+                            "• They have lots of cubs which increases their chance of survival.",
+                            "• They grow more fur in the autumn and winter allowing them to survive better in colder conditions.",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section A",
+          "title": "Red Fox Facts",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8773
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
     ...base, kind: "question",
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
@@ -66,7 +291,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, pp.6-7 — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q2-2", topicId: "jc-english-2-1", conceptId: "jc-english-look-carefully-poster-red-fox-facts-scenes",
+    id: "jc-english-2026-ol-q2-2", topicId: "jc-english-2-1", additionalTopicIds: ["jc-english-1-4"], conceptId: "jc-english-look-carefully-poster-red-fox-facts-scenes",
     section: "A", questionRef: "2026 OL Q2 — scenes",
     questionText: "Look carefully at the poster “Red Fox Facts”, on page 3. You have been asked to make a short film about the life of a red fox.\n• Give your film a name.\n• Describe two scenes from your film. You should refer to storyline and sound for each scene.",
     totalMarks: 18,
@@ -333,6 +558,78 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "q3-e-1", kind: "point", verbatim: "wanted", marks: 2 },
     ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "The Diary of Master Abraham Stoker",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0739,
+                            0.1565,
+                            0.9257,
+                            0.8652
+                      ]
+                }
+          ],
+          "attribution": "Alan Nolan. Molly Malone & Bram Stoker in The Riddle of the Disappearing Dickens. Dublin: The O’Brien Press. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "jc-english-2026-ol-q4-a", topicId: "jc-english-1-0", conceptId: "jc-english-bram-going-travel-holyhead",
+    section: "B", questionRef: "2026 OL Q4(a)",
+    questionText: "How is Bram going to travel to Holyhead?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "Expect candidates to clearly state how Bram will travel to Holyhead. Candidates must make reference to travelling by carriage and by steamboat to Holyhead for full marks."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
     sourceMaterial: {
           "kind": "source-text",
           "label": "Section B",
@@ -814,6 +1111,152 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "q7-e-1", kind: "point", verbatim: "simile", marks: 2 },
     ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "Leaves",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.0739,
+                            0.1713,
+                            0.9257,
+                            0.695
+                      ]
+                }
+          ],
+          "attribution": "Elsie N. Brady, “Leaves”. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, p.15 — © State Examinations Commission.",
+    id: "jc-english-2026-ol-q8-a", topicId: "jc-english-1-3", conceptId: "jc-english-picture-poet-give-leaves-stanza",
+    section: "C", questionRef: "2026 OL Q8(a)",
+    stem: "Look carefully again at the poem, “Leaves”, on page 15. Answer the questions below.",
+    questionText: "What picture does the poet give us of the leaves in stanza 1?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "Expect candidates to focus their description on the leaves in stanza 1: falling quietly to the ground, resting there like a luxurious carpet, carefree, sleeping peacefully, colourful, sun-drenched, etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "Leaves",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.0739,
+                            0.1713,
+                            0.9257,
+                            0.695
+                      ]
+                }
+          ],
+          "attribution": "Elsie N. Brady, “Leaves”. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, p.15 — © State Examinations Commission.",
+    id: "jc-english-2026-ol-q8-b", topicId: "jc-english-1-3", conceptId: "jc-english-journey-leaves-stanza",
+    section: "C", questionRef: "2026 OL Q8(b)",
+    stem: "Look carefully again at the poem, “Leaves”, on page 15. Answer the questions below.",
+    questionText: "What journey do the leaves go on in stanza 2?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "Expect candidates to focus their description on the journey the leaves make in stanza 2: flying wildly in the air, twisting, turning, dropping exhausted to the earth, waiting for snow/winter, etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
     sourceMaterial: {
           "kind": "source-text",
           "label": "Section C",
@@ -1369,7 +1812,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Ordinary Level, pp.20-21 — © State Examinations Commission.",
-    id: "jc-english-2026-ol-q12-b", topicId: "jc-english-1-2", conceptId: "jc-english-describe-was-important-relationship-chosen-film",
+    id: "jc-english-2026-ol-q12-b", topicId: "jc-english-1-2", additionalTopicIds: ["jc-english-1-4"], conceptId: "jc-english-describe-was-important-relationship-chosen-film",
     section: "D", questionRef: "2026 OL Q12(b)",
     stem: "Read both parts of the question carefully before starting your answer. Choose a film or play you have studied and answer parts (a) and (b) below. You may not use the extract printed on pages 20 and 21.",
     questionText: "Describe why this was an important relationship in your chosen film or play. Refer to the film or play to support your answer.",

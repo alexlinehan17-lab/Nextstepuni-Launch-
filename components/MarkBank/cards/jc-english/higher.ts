@@ -1163,7 +1163,7 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "higher",
     paperFileid: "JC002ALP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2026 Higher Level, pp.20-21 — © State Examinations Commission.",
-    id: "jc-english-2026-hl-q9", topicId: "jc-english-1-6", conceptId: "jc-english-imagine-youth-group-been-invited-local",
+    id: "jc-english-2026-hl-q9", topicId: "jc-english-1-6", additionalTopicIds: ["jc-english-2-0"], conceptId: "jc-english-imagine-youth-group-been-invited-local",
     section: "D", questionRef: "2026 HL Q9",
     questionText: "Imagine your youth group has been invited by the local county council to select one of the posters below as part of a campaign to promote the participation of women, particularly girls, in sport. Write an email to your county council in which you:\n• identify your chosen poster\n• outline why you think your chosen poster is the better option. In your response you should refer to both the content and the visual aspects of the poster\n• suggest a slogan for your campaign to accompany your chosen poster\n• explain why you think that this slogan would be effective.",
     totalMarks: 20,
