@@ -83,6 +83,12 @@ sign-in (Alex, 7 Dec 2026): on the phone `AccountCard` drops the card for the sh
 main button in that footer, tied to its form by `form="auth-…-form"`, instead of beside Back. The words, checks and
 handlers are the same on both; `test/signInPhone.test.tsx` holds the phone frame and that the iPad and web keep the card.
 
+**`usePhone`** (the same file) is a phone in the app or in its browser: the phone design, less iPads and other tablets.
+The Launchpad's list asks it (Alex, 15 Dec 2026, "B is the best"): `components/launchpad/PhoneLaunchpad.tsx` sorts the
+tools under three headings (`PHONE_TOOL_SECTIONS`) with Mark Bank leading, and the search sits in the bar and opens full
+screen. **A new tool needs** a heading and short words there, and its drawing's edges in `DRAWING_EDGES`
+(`ToolMasthead.tsx`) so `ToolArtwork fit` sizes it like its neighbours. An iPad and a laptop keep `LaunchpadToolCard`.
+
 ---
 
 ## 2. The frame of a screen — bars, pages, tools, things that come up over

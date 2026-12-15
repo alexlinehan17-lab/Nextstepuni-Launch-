@@ -61,6 +61,9 @@ export interface TopBarProps {
    *  title, the name sits at the left beside the leave control and the control stays centred
    *  between two equal zones (the paper viewer on a laptop: Paper or Scheme in the middle). */
   center?: ReactNode;
+  /** A search field filling the bar beside the leave control (the Launchpad's full-screen search), with no name.
+   *  The row is 64px, so the field keeps its air. */
+  field?: ReactNode;
   /** A second row inside the bar, under the name (the paper viewer on a phone: Paper or
    *  Scheme beside its Answers switch). */
   below?: ReactNode;
@@ -71,7 +74,7 @@ export interface TopBarProps {
   className?: string;
 }
 
-export function TopBar({ leave, title, over, placeLabel, art, action, lead, center, below, tool = false, ruled = false, className = '', ...rest }: TopBarProps & { 'data-student-page-header'?: boolean }) {
+export function TopBar({ leave, title, over, placeLabel, art, action, lead, center, field, below, tool = false, ruled = false, className = '', ...rest }: TopBarProps & { 'data-student-page-header'?: boolean }) {
   const LeaveGlyph = leave?.kind === 'close' ? X : ChevronLeft;
   const split = Boolean(title && center);
   const start = (
@@ -93,7 +96,7 @@ export function TopBar({ leave, title, over, placeLabel, art, action, lead, cent
   const end = typeof art === 'string' ? <ThemeArtwork className="ui-bar-art" src={art} transparentBackground alt="" />
     : art ? <span className="ui-bar-art" aria-hidden="true">{art}</span> : action ?? null;
   return (
-    <header {...rest} className={`ui-part ui-bar frame-bar${tool ? ' ui-bar--tool' : ''}${ruled ? ' ui-bar--ruled' : ''}${art ? ' ui-bar--art' : ''}${split ? ' ui-bar--split' : ''}${below ? ' ui-bar--below' : ''} ${className}`.trim()}>
+    <header {...rest} className={`ui-part ui-bar frame-bar${tool ? ' ui-bar--tool' : ''}${ruled ? ' ui-bar--ruled' : ''}${art ? ' ui-bar--art' : ''}${split ? ' ui-bar--split' : ''}${below ? ' ui-bar--below' : ''}${field ? ' ui-bar--field' : ''} ${className}`.trim()}>
       {split ? (
         <div className="ui-bar-row">
           <span className="ui-bar-zone">{start}{name}</span>
@@ -103,8 +106,10 @@ export function TopBar({ leave, title, over, placeLabel, art, action, lead, cent
       ) : (
         <div className="ui-bar-row">
           {start}
-          {name ?? (center ? <span className="ui-bar-mid ui-bar-mid--control">{center}</span> : null)}
-          <span className="ui-bar-slot ui-bar-slot--end">{end}</span>
+          {field ? <div className="ui-bar-field">{field}</div> : <>
+            {name ?? (center ? <span className="ui-bar-mid ui-bar-mid--control">{center}</span> : null)}
+            <span className="ui-bar-slot ui-bar-slot--end">{end}</span>
+          </>}
         </div>
       )}
       {below ? <div className="ui-bar-below">{below}</div> : null}
