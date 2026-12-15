@@ -8,8 +8,7 @@
  */
 import { useState } from 'react';
 import { Check, ChevronRight } from 'lucide-react';
-import type { GamificationState, WeeklyGoal } from '../../../gamificationConfig';
-import type { AchievementDefinition } from '../../../achievementData';
+import type { AchievementDefinition, GamificationState, WeeklyGoal } from '../../../gamificationConfig';
 import type { StreakData } from '../../../hooks/useStreak';
 import type { WeeklyChallengeState } from '../../../hooks/useWeeklyChallenge';
 import type { StudySessionRecord } from '../../../utils/strategyRegistry';

@@ -19,9 +19,9 @@ import { Sheet } from './ui/Sheet';
 import { ToolArtwork } from './launchpad/ToolMasthead';
 import './phone-my-direction.css';
 
-/** How many of the four marks each place has reached. "Not for me" is off the ladder. */
+/** How many of the four marks each place has reached. "Not for me" is off the ladder; an achieved idea has climbed it. */
 const REACHED: Record<DirectionItemState, number> = {
-  curious: 1, exploring: 2, 'serious-option': 3, 'current-target': 4, 'not-for-me': 0,
+  curious: 1, exploring: 2, 'serious-option': 3, 'current-target': 4, achieved: 4, 'not-for-me': 0,
 };
 
 interface Props {
@@ -53,7 +53,7 @@ export default function PhoneMyDirection({ quote, loaded, items, labels, states,
           <ul className="mdp-ideas">{items.map(item => {
             const card = labels.get(item.id);
             if (!card) return null;
-            const place = states.find(state => state.id === item.state)?.label ?? '';
+            const place = states.find(state => state.id === item.state)?.label ?? (item.state === 'achieved' ? 'Achieved' : '');
             const picture = VISION_CARD_ART[item.id];
             return <li key={item.id}>
               <PressBox className="mdp-idea" label={`${card.label}: ${place}. Change`} onPress={() => { setIdea(item.id); setOpen(true); }}>

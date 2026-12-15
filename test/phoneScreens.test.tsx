@@ -22,6 +22,7 @@ vi.mock('@/contexts/ProgressContext', () => ({ useProgress: () => ({ rawProgress
 vi.mock('@/hooks/useMobileAppDesign', () => ({ useMobileAppDesign: () => device.mobile }));
 
 import MyDirection from '@/components/MyDirection';
+import PhoneMyDirection from '@/components/PhoneMyDirection';
 import { loadAllAtlasModels } from '@/components/PaperTrail/atlasModel';
 import ReviseByTopic from '@/components/PaperTrail/ReviseByTopic';
 import { topicsForSubject } from '@/components/PaperTrail/topics';
@@ -126,6 +127,12 @@ describe('My Direction on a phone', () => {
     expect(screen.getByRole('button', { name: 'Having Real Choices: Curious. Change', hidden: true })).toBeInTheDocument();
   });
 
+  test('an idea the student has achieved says so, with every mark reached', () => {
+    const items = [{ id: 'freedom', state: 'achieved' as const }];
+    render(<PhoneMyDirection quote="Keep my options open" loaded items={items} labels={new Map([['freedom', { label: 'Having Real Choices' }]])} states={[{ id: 'curious', label: 'Curious' }]} onState={vi.fn()} onBack={vi.fn()} onEditNorthStar={vi.fn()} />);
+    expect(screen.getByRole('button', { name: 'Having Real Choices: Achieved. Change' })).toBeInTheDocument();
+  });
+
   test('an iPad keeps today’s page, with the choices laid out', () => {
     at(820);
     draw();
@@ -137,7 +144,7 @@ describe('Topic Atlas on a phone', () => {
   const subjects = [{ id: 'accounting', label: 'Accounting' }, { id: 'geography', label: 'Geography' }, { id: 'japanese', label: 'Japanese' }];
   const named = (id: string) => subjects.find(subject => subject.id === id)?.label ?? id;
   const draw = () => render(<ReviseByTopic subjects={subjects} mineIds={['accounting', 'geography']} subjectLabel={named} initialSubjectId="accounting" onOpenQuestion={vi.fn()} onBack={vi.fn()} />);
-  const asked = (id: string, level: string | null) => topicMap(id, topicsForSubject(id), level, 'alpha').orderedByStrand.flatMap(entry => entry.ordered).reduce((sum, topic) => sum + topic.count, 0);
+  const asked = (id: string, level: string | null) => topicMap(id, topicsForSubject(id), level, 'reference').orderedByStrand.flatMap(entry => entry.ordered).reduce((sum, topic) => sum + topic.count, 0);
 
   test('one button holds the subject and the level, and the total is that level’s alone', () => {
     draw();

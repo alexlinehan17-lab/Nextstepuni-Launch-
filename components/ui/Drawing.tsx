@@ -38,7 +38,7 @@ export function Drawing({ src, size, maxWidth = Infinity, maxHeight = Infinity, 
 }
 
 /** A subject's Star Crew character, or its first two letters where it has none. */
-export function SubjectDrawing({ subject, ...fit }: DrawingFit & { subject: string; className?: string }) {
+export function SubjectDrawing({ subject, ...fit }: DrawingFit & { subject: string; className?: string; eager?: boolean }) {
   const artwork = getSubjectStarCrew(subject);
   if (artwork) return <Drawing src={artwork.src} {...fit} />;
   return <span className={`ui-drawing-letters t-row ${fit.className ?? ''}`.trim()} aria-hidden="true">{subject.trim().slice(0, 2).toLocaleUpperCase()}</span>;
