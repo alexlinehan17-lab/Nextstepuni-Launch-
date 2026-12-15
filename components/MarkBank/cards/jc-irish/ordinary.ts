@@ -968,4 +968,977 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The pictures this question asks about, as the examination printed them."
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q4-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-cuir-iul-fior-breagach-habairti-leanas",
+    section: "B", questionRef: "2025 OL Q4(a)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cuir in iúl cé acu fíor nó bréagach atá na habairtí seo a leanas.\nCuir tic (✓) sa bhosca ceart.\n(i) Is ceolchoirm do scoláirí a bheidh ar siúl sa scoil.\n(ii) Beidh an rang cócaireachta ar siúl i mí an Mheithimh.\n(iii) Is féidir foghlaim conas pancóga a dhéanamh.\n(iv) Beidh an rang cócaireachta ar siúl i halla na scoile.\n(v) Tá táille €15 ar an rang cócaireachta.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q4-a-1", kind: "point", verbatim: "Bréagach", marks: 2, contextNote: "(i) Is ceolchoirm do scoláirí a bheidh ar siúl sa scoil." },
+    { id: "q4-a-2", kind: "point", verbatim: "Bréagach", marks: 2, contextNote: "(ii) Beidh an rang cócaireachta ar siúl i mí an Mheithimh." },
+    { id: "q4-a-3", kind: "point", verbatim: "Fíor", marks: 2, contextNote: "(iii) Is féidir foghlaim conas pancóga a dhéanamh." },
+    { id: "q4-a-4", kind: "point", verbatim: "Bréagach", marks: 2, contextNote: "(iv) Beidh an rang cócaireachta ar siúl i halla na scoile." },
+    { id: "q4-a-5", kind: "point", verbatim: "Fíor", marks: 2, contextNote: "(v) Tá táille €15 ar an rang cócaireachta." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Rang Cócaireachta",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0857,
+                            0.1627,
+                            0.9207,
+                            0.5154
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 6: www.allrecipes.com, www.appitizersaddiction.com. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q4-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-cheannoidh-scoil-airgead-bhaileofar",
+    section: "B", questionRef: "2025 OL Q4(b)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cad a cheannóidh an scoil leis an airgead a bhaileofar?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q4-b-1", kind: "point", verbatim: "Ríomhairí nua", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Rang Cócaireachta",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0857,
+                            0.1627,
+                            0.9207,
+                            0.5154
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 6: www.allrecipes.com, www.appitizersaddiction.com. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q4-c", topicId: "jc-irish-0-1", conceptId: "jc-irish-feidir-tuilleadh-eolais-fhail",
+    section: "B", questionRef: "2025 OL Q4(c)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Conas is féidir tuilleadh eolais a fháil?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q4-c-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":5,"options":["Glaoch a chur ar an scoil","077 2967301","Instagram","Facebook","X"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Rang Cócaireachta",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0857,
+                            0.1627,
+                            0.9207,
+                            0.5154
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 6: www.allrecipes.com, www.appitizersaddiction.com. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level, p.11 — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q5", topicId: "jc-irish-0-3", conceptId: "jc-irish-leigh-fogra-scriobh-teachtaireacht-chuig-cara",
+    section: "B", questionRef: "2025 OL Q5",
+    questionText: "Léigh an fógra seo.\nScríobh teachtaireacht chuig cara leat ag insint dó/di faoin gceolchoirm agus tabhair cuireadh dó/di teacht leat chuig an gceolchoirm.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "teachtaireacht",
+                      "label": "Leibhéal na bhfreagraí",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [17,18,19,20],
+                                  "guidance": [
+                                        "Is léir go bhfuil cuireadh á thabhairt ag an iarrthóir sa teachtaireacht atá bunaithe ar an bhfógra thuas",
+                                        "4 phointe luaite",
+                                        "Tuiscint shoiléir léirithe",
+                                        "Tagairtí maithe don bhFógra",
+                                        "Smaointe forbartha go maith",
+                                        "Cumas maith maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [10,11,12,13,14,15,16],
+                                  "guidance": [
+                                        "Scríbhneoireacht mheasartha: stór focal measartha",
+                                        "2-4 phointe luaite",
+                                        "Tuiscint reásúnta léirithe",
+                                        "Tagairtí loma don bhFógra",
+                                        "Smaointe laga",
+                                        "Cumas measartha maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9],
+                                  "guidance": [
+                                        "1-4 phointe luaite",
+                                        "Iarracht ar achoimre ar na pointí",
+                                        "Eolas bearnach nó míchruinn nó lochtach",
+                                        "Cumas lag maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the grid it prints: pick the one band that fits your whole message, then a mark inside it."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Fógra",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0941,
+                            0.1128,
+                            0.9022,
+                            0.3599
+                      ]
+                }
+          ],
+          "attribution": "An íomhá ar leathanach 7: www.dublincentral.ie. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q6-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-sort-aite-luaite-bpostaer-cuir-tic",
+    section: "B", questionRef: "2025 OL Q6(a)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén sórt áite atá luaite ar an bpóstaer thuas?\nCuir tic (✓) leis an bhfreagra ceart.\nPictiúrlann\nSiopa beag áitiúil\nIonad siopadóireachta nua",
+    questionChoices: ["Pictiúrlann","Siopa beag áitiúil","Ionad siopadóireachta nua"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-a-1", kind: "point", verbatim: "Ionad siopadóireachta nua", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Ionad Siopadóireachta Nua",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0823,
+                            0.1105,
+                            0.9156,
+                            0.5879
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.irishindependent.ie, www.freepik.com. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q6-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-mbeidh-ionad-siopadoireachta-nua-oscailt-cuir",
+    section: "B", questionRef: "2025 OL Q6(b)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén lá a mbeidh an t-ionad siopadóireachta nua ag oscailt?\nCuir tic (✓) leis an bhfreagra ceart.\nDé hAoine\nDé Sathairn\nDé Domhnaigh",
+    questionChoices: ["Dé hAoine","Dé Sathairn","Dé Domhnaigh"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-b-1", kind: "point", verbatim: "Dé Sathairn", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Ionad Siopadóireachta Nua",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0823,
+                            0.1105,
+                            0.9156,
+                            0.5879
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.irishindependent.ie, www.freepik.com. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q6-c", topicId: "jc-irish-0-1", conceptId: "jc-irish-mhead-siopa-ionad-siopadoireachta-nua-cuir",
+    section: "B", questionRef: "2025 OL Q6(c)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cé mhéad siopa atá san ionad siopadóireachta nua?\nCuir tic (✓) leis an bhfreagra ceart.\n8\n52\n1600",
+    questionChoices: ["8","52","1600"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-c-1", kind: "point", verbatim: "52", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Ionad Siopadóireachta Nua",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0823,
+                            0.1105,
+                            0.9156,
+                            0.5879
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.irishindependent.ie, www.freepik.com. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q6-d", topicId: "jc-irish-0-1", conceptId: "jc-irish-iad-siopai-bhfuil-foin-riomhairi-uaireadoiri",
+    section: "B", questionRef: "2025 OL Q6(d)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cad iad na siopaí a bhfuil fóin, ríomhairí agus uaireadóirí cliste ar fáil iontu?\nCuir tic (✓) leis an bhfreagra ceart.\nSna siopaí faisin\nSna siopaí teicneolaíochta\nSna siopaí sláinte agus áilleachta",
+    questionChoices: ["Sna siopaí faisin","Sna siopaí teicneolaíochta","Sna siopaí sláinte agus áilleachta"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-d-1", kind: "point", verbatim: "Sna siopaí teicneolaíochta", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Ionad Siopadóireachta Nua",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0823,
+                            0.1105,
+                            0.9156,
+                            0.5879
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.irishindependent.ie, www.freepik.com. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q6-e", topicId: "jc-irish-0-1", conceptId: "jc-irish-luaigh-saghas-bia-fail-bialanna",
+    section: "B", questionRef: "2025 OL Q6(e)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Luaigh saghas amháin bia atá ar fáil sna bialanna.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-e-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":3,"options":["Painíní","píotsa","ceapairí","dinnéir bhlasta","dinnéar"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Ionad Siopadóireachta Nua",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0823,
+                            0.1105,
+                            0.9156,
+                            0.5879
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.irishindependent.ie, www.freepik.com. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q6-f", topicId: "jc-irish-0-1", conceptId: "jc-irish-praghas-phairceail",
+    section: "B", questionRef: "2025 OL Q6(f)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén praghas atá ar pháirceáil?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-f-1", kind: "point", verbatim: "Saor in aisce", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Ionad Siopadóireachta Nua",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0823,
+                            0.1105,
+                            0.9156,
+                            0.5879
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.irishindependent.ie, www.freepik.com. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q6-g", topicId: "jc-irish-0-1", conceptId: "jc-irish-iad-huaireanta-oscailte-domhnach",
+    section: "B", questionRef: "2025 OL Q6(g)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cad iad na huaireanta oscailte ar an Domhnach?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-g-1", kind: "point", verbatim: "10.00 a.m. - 6.00 p.m.", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Ionad Siopadóireachta Nua",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0823,
+                            0.1105,
+                            0.9156,
+                            0.5879
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.irishindependent.ie, www.freepik.com. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q6-h", topicId: "jc-irish-0-1", conceptId: "jc-irish-luaigh-bealach-feidir-tuilleadh-eolais-fhail",
+    section: "B", questionRef: "2025 OL Q6(h)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Luaigh bealach amháin ar féidir tuilleadh eolais a fháil.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-h-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":3,"options":["01 6443323","Instagram","Facebook","X"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Ionad Siopadóireachta Nua",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0823,
+                            0.1105,
+                            0.9156,
+                            0.5879
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.irishindependent.ie, www.freepik.com. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q6-i", topicId: "jc-irish-0-1", additionalTopicIds: ["jc-irish-0-3"], conceptId: "jc-irish-mhaith-dul-siopadoireacht-ionad-siopadoireachta-nua",
+    section: "B", questionRef: "2025 OL Q6(i)",
+    questionText: "Ar mhaith leat féin dul ag siopadóireacht san ionad siopadóireachta nua? Tabhair cúis amháin le do fhreagra.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q6-i-1", kind: "point", verbatim: "Freagra: Ba mhaith / níor mhaith", marks: 3 },
+    { id: "q6-i-2", kind: "point", verbatim: "Fáth: Fáth ar bith ciallmhar", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Ionad Siopadóireachta Nua",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0823,
+                            0.1105,
+                            0.9156,
+                            0.5879
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.irishindependent.ie, www.freepik.com. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q7-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-bhliain-thosaigh-the-sunday-game-teilifis",
+    section: "B", questionRef: "2025 OL Q7(a)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén bhliain a thosaigh The Sunday Game ar an teilifís? (Alt 1)\nCuir tic (✓) leis an bhfreagra ceart.\n1979\n1997\n1998",
+    questionChoices: ["1979","1997","1998"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-a-1", kind: "point", verbatim: "1979", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Joanne Cantwell ar The Sunday Game",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1152,
+                            0.919,
+                            0.6318
+                      ]
+                }
+          ],
+          "attribution": "An íomhá ar leathanach 10: www.irishindependent.ie. An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q7-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-sport-bhionn-the-sunday-game-alt",
+    section: "B", questionRef: "2025 OL Q7(b)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén dá spórt a bhíonn ar The Sunday Game? (Alt 1)\nCuir tic (✓) leis an bhfreagra ceart.\nPeil agus iománaíocht\nSacar agus rugbaí\nCispheil agus haca",
+    questionChoices: ["Peil agus iománaíocht","Sacar agus rugbaí","Cispheil agus haca"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-b-1", kind: "point", verbatim: "Peil agus iománaíocht", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Joanne Cantwell ar The Sunday Game",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1152,
+                            0.919,
+                            0.6318
+                      ]
+                }
+          ],
+          "attribution": "An íomhá ar leathanach 10: www.irishindependent.ie. An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q7-c", topicId: "jc-irish-0-1", conceptId: "jc-irish-sport-fhearr-joanne-cantwell-alt",
+    section: "B", questionRef: "2025 OL Q7(c)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén spórt ab fhearr le Joanne Cantwell? (Alt 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-c-1", kind: "point", verbatim: "An pheil", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Joanne Cantwell ar The Sunday Game",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1152,
+                            0.919,
+                            0.6318
+                      ]
+                }
+          ],
+          "attribution": "An íomhá ar leathanach 10: www.irishindependent.ie. An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q7-d", topicId: "jc-irish-0-1", conceptId: "jc-irish-bhliain-ainmniodh-joanne-imreoir-bliana-alt",
+    section: "B", questionRef: "2025 OL Q7(d)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén bhliain a ainmníodh Joanne mar Imreoir Óg na Bliana? (Alt 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-d-1", kind: "point", verbatim: "1997", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Joanne Cantwell ar The Sunday Game",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1152,
+                            0.919,
+                            0.6318
+                      ]
+                }
+          ],
+          "attribution": "An íomhá ar leathanach 10: www.irishindependent.ie. An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q7-e", topicId: "jc-irish-0-1", conceptId: "jc-irish-cursa-rinne-joanne-cantwell-ollscoil-chathair",
+    section: "B", questionRef: "2025 OL Q7(e)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén cúrsa a rinne Joanne Cantwell in Ollscoil Chathair Bhaile Átha Cliath? (Alt 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-e-1", kind: "point", verbatim: "Iriseoireacht", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Joanne Cantwell ar The Sunday Game",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1152,
+                            0.919,
+                            0.6318
+                      ]
+                }
+          ],
+          "attribution": "An íomhá ar leathanach 10: www.irishindependent.ie. An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q7-f", topicId: "jc-irish-0-1", conceptId: "jc-irish-ainmnigh-clar-teilifise-chuir-joanne-lathair",
+    section: "B", questionRef: "2025 OL Q7(f)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Ainmnigh clár teilifíse amháin a chuir Joanne i láthair ar TV3. (Alt 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-f-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":9,"options":["Nuachta","Sports Tonight"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Joanne Cantwell ar The Sunday Game",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1152,
+                            0.919,
+                            0.6318
+                      ]
+                }
+          ],
+          "attribution": "An íomhá ar leathanach 10: www.irishindependent.ie. An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q7-g", topicId: "jc-irish-0-1", conceptId: "jc-irish-luaigh-post-spoirt-bhi-joanne-teilifis",
+    section: "B", questionRef: "2025 OL Q7(g)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Luaigh post spóirt amháin a bhí ag Joanne ar an teilifís. (Alt 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-g-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The scheme also prints “Abairt a 5”, the fifth sentence of paragraph 4: the sentence about the UEFA Champions League, already listed.", group: {"claimMax":1,"perOption":9,"options":["Tuairisceoir taobhlíne ar an gclár The Sunday Game","tuairisceoir ar an gclár Premier Soccer Saturday","chuir sí Sraith Curadh UEFA i láthair","Abairt a 5"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Joanne Cantwell ar The Sunday Game",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1152,
+                            0.919,
+                            0.6318
+                      ]
+                }
+          ],
+          "attribution": "An íomhá ar leathanach 10: www.irishindependent.ie. An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q7-h", topicId: "jc-irish-0-1", conceptId: "jc-irish-duine-roghnaiodh-chun-the-sunday-game",
+    section: "B", questionRef: "2025 OL Q7(h)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén duine a roghnaíodh chun The Sunday Game a chur i láthair sa bhliain 2019? (Alt 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q7-h-1", kind: "point", verbatim: "Joanne Cantwell", marks: 9 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Joanne Cantwell ar The Sunday Game",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1152,
+                            0.919,
+                            0.6318
+                      ]
+                }
+          ],
+          "attribution": "An íomhá ar leathanach 10: www.irishindependent.ie. An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q7-i", topicId: "jc-irish-0-3", conceptId: "jc-irish-beidh-imeacht-spoirt-siul-luath-scoil",
+    section: "B", questionRef: "2025 OL Q7(i)",
+    questionText: "Beidh Imeacht Spóirt ar siúl go luath i do scoil. Scríobh amach fógra/póstaer sa spás thíos faoin imeacht spóirt sin. Scríobh faoi na pointí seo a leanas:\n• dáta, lá agus am\n• áit\n• na daoine a bheidh i láthair\n• an saghas spóirt\n• duais\n• pointe ar bith eile",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q7-i-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "The scheme gives 2 marks for each point you write about, up to four points: 2 + 2 + 2 + 2 = 8 marks.", group: {"claimMax":4,"perOption":2,"options":["dáta, lá agus am","áit","daoine a bheidh i láthair","an saghas spóirt","duais","pointe ar bith eile"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q8-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-leigh-habairti-meaitseail-iad-pictiuir-scriobh",
+    section: "B", questionRef: "2025 OL Q8(a)",
+    questionText: "Léigh na habairtí seo (1-6). Meaitseáil iad leis na pictiúir thíos.\nScríobh an uimhir cheart faoi gach pictiúr. Tá an chéad cheann déanta mar shampla duit.\n(1) Codlaíonn daoine air seo.\n(2) Tá ceann acu seo ar fáil i mbeagnach gach oifig.\n(3) Bíonn daoine ag caint lena chéile ar an ngléas seo.\n(4) Téann daoine ag snámh anseo.\n(5) Taistealaíonn daoine ó thír go tír ar an rud seo.\n(6) Bíonn a lán acu seo á dtiomáint ar na bóithre.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "q8-a-1", kind: "point", verbatim: "Abairt: 5", marks: 3, contextNote: "Top row, middle picture." },
+    { id: "q8-a-2", kind: "point", verbatim: "Abairt: 6", marks: 3, contextNote: "Top row, right-hand picture." },
+    { id: "q8-a-3", kind: "point", verbatim: "Abairt: 3", marks: 3, contextNote: "Bottom row, left-hand picture." },
+    { id: "q8-a-4", kind: "point", verbatim: "Abairt: 1", marks: 3, contextNote: "Bottom row, middle picture." },
+    { id: "q8-a-5", kind: "point", verbatim: "Abairt: 4", marks: 3, contextNote: "Bottom row, right-hand picture." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Ceist 8",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.0806,
+                            0.3207,
+                            0.919,
+                            0.8147
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 12: www.britannica.com, www.skynews.com, www.hyundaiireland.com. www.lifewire.com, www.ezlivingfurniture.ie, www.aqualublin.pl. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q8-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-scriobh-sios-ainm-rud-feiceail-ngach",
+    section: "B", questionRef: "2025 OL Q8(b)",
+    questionText: "Scríobh síos an t-ainm atá ar an rud atá le feiceáil i ngach pictiúr thíos. Tá an chéad cheann déanta mar shampla duit.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q8-b-1", kind: "point", verbatim: "Rud: Eitleán", marks: 2, contextNote: "Top row, middle picture." },
+    { id: "q8-b-2", kind: "point", verbatim: "Rud: Carr", marks: 2, contextNote: "Top row, right-hand picture." },
+    { id: "q8-b-3", kind: "point", verbatim: "Rud: Fón", marks: 2, contextNote: "Bottom row, left-hand picture." },
+    { id: "q8-b-4", kind: "point", verbatim: "Rud: Leaba", marks: 2, contextNote: "Bottom row, middle picture." },
+    { id: "q8-b-5", kind: "point", verbatim: "Rud: Linn snámha", marks: 2, contextNote: "Bottom row, right-hand picture." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Ceist 8",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.0806,
+                            0.3207,
+                            0.919,
+                            0.8147
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 12: www.britannica.com, www.skynews.com, www.hyundaiireland.com. www.lifewire.com, www.ezlivingfurniture.ie, www.aqualublin.pl. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2025 Ordinary Level, p.17 — © State Examinations Commission.",
+    id: "jc-irish-2025-ol-q9", topicId: "jc-irish-0-3", conceptId: "jc-irish-tusa-duine-daoine-oga-feiceail-pictiuir",
+    section: "B", questionRef: "2025 OL Q9",
+    questionText: "Is tusa duine de na daoine óga atá le feiceáil sna pictiúir thíos. Scríobh síos an scéal atá léirithe sa tsraith pictiúr. Is tusa atá ag insint an scéil.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "sceal",
+                      "label": "Leibhéal na bhfreagraí",
+                      "maxMarks": 35,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35],
+                      "guidance": [
+                            "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [30,31,32,33,34,35],
+                                  "guidance": [
+                                        "Scríobhann an t-iarrthóir scéal bunaithe ar na híomhánna agus ar na pointí atá luaite.",
+                                        "Fócas maith / ábhar úrnua / smaointe cliste",
+                                        "5 phointe forbartha go maith",
+                                        "Soiléireacht agus léiriú cumasach / líofacht, éagsúlacht",
+                                        "Scríbhneoireacht eagraithe go maith",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán ard."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [18,19,20,21,22,23,24,25,26,27,28,29],
+                                  "guidance": [
+                                        "Cuid den fócas caillte / Ábhar cuí / smaointe reasúnta",
+                                        "Forbairt theoranta ar 3/5 phointe",
+                                        "Réasúnta soiléir ach lochtanna le sonrú",
+                                        "Scríbhneoireacht eagraithe de shaghas",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) in úsáid ar chaighdeán réasúnta."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "Ag streachailt leis an bhfócas, ní soiléir go tuigeadh an cheist",
+                                        "Iarracht forbairt a dhéanamh ar 1/5 phointe",
+                                        "Smaointe loma le fíor bheagán forbairt",
+                                        "Mí néata, mí eagraithe agus doiléir",
+                                        "Teanga theoranta bhriste",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán íseal",
+                                        "Stór focal theoranta le bearnaí móra agus botúin leanúnach."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this story on the grid it prints: pick the one band that fits your whole answer, then a mark inside it."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Ag dioscó le mo chara",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.0773,
+                            0.1259,
+                            0.9307,
+                            0.3658
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 13: Coimisiún na Scrúduithe Stáit. As printed in the SEC Junior Cycle Irish 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
 ];

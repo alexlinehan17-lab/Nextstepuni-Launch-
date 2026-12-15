@@ -18,19 +18,28 @@ const all = [...HIGHER, ...ORDINARY] as Card[];
 const sitting = (cards: Card[], year: number) => cards.filter(card => card.year === year);
 const question = (card: Card) => Number(/Q(\d+)/.exec(String(card.questionRef))![1]);
 
-describe('Junior Cycle Irish 2026', () => {
+// Per sitting: the cards at each level and the marks each Roinn B question prints on the paper.
+const SITTINGS = {
+  2026: { higher: 18, ordinary: 24, hlMarks: { 4: 65, 5: 40, 6: 50, 7: 10, 8: 25, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 20, 6: 30, 7: 80, 8: 25, 9: 35 } },
+  2025: { higher: 19, ordinary: 25, hlMarks: { 4: 65, 5: 40, 6: 50, 7: 10, 8: 25, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 20, 6: 30, 7: 80, 8: 25, 9: 35 } },
+} as const;
+
+describe('Junior Cycle Irish', () => {
   it('cards every Roinn B part at both levels and no listening part yet', () => {
-    expect(sitting(HIGHER as Card[], 2026)).toHaveLength(18);
-    expect(sitting(ORDINARY as Card[], 2026)).toHaveLength(24);
-    for (const card of sitting(all, 2026)) {
+    for (const [year, want] of Object.entries(SITTINGS)) {
+      expect(sitting(HIGHER as Card[], Number(year)), year).toHaveLength(want.higher);
+      expect(sitting(ORDINARY as Card[], Number(year)), year).toHaveLength(want.ordinary);
+    }
+    expect([...new Set(all.map(card => card.year))].sort()).toEqual([2025, 2026]);
+    for (const card of all) {
       expect(card.section, card.id).toBe('B');
       expect(question(card), card.id).toBeGreaterThanOrEqual(4);
     }
   });
 
   it('opens each card on its own Irish-version paper', () => {
-    for (const card of sitting(HIGHER as Card[], 2026)) expect(card.paperFileid, card.id).toBe('JC001ALP000IV');
-    for (const card of sitting(ORDINARY as Card[], 2026)) expect(card.paperFileid, card.id).toBe('JC001GLP000IV');
+    for (const card of HIGHER as Card[]) expect(card.paperFileid, card.id).toBe('JC001ALP000IV');
+    for (const card of ORDINARY as Card[]) expect(card.paperFileid, card.id).toBe('JC001GLP000IV');
   });
 
   it('adds up, question by question, to the marks the paper prints for Roinn B', () => {
@@ -38,8 +47,10 @@ describe('Junior Cycle Irish 2026', () => {
       sum[question(card)] = (sum[question(card)] ?? 0) + Number(card.totalMarks);
       return sum;
     }, {});
-    expect(byQuestion(sitting(HIGHER as Card[], 2026))).toEqual({ 4: 65, 5: 40, 6: 50, 7: 10, 8: 25, 9: 10, 10: 25 });
-    expect(byQuestion(sitting(ORDINARY as Card[], 2026))).toEqual({ 4: 20, 5: 20, 6: 30, 7: 80, 8: 25, 9: 35 });
+    for (const [year, want] of Object.entries(SITTINGS)) {
+      expect(byQuestion(sitting(HIGHER as Card[], Number(year))), year).toEqual(want.hlMarks);
+      expect(byQuestion(sitting(ORDINARY as Card[], Number(year))), year).toEqual(want.olMarks);
+    }
   });
 
   it('keeps Higher Q5(a) and (b) on one card, each with its own marks', () => {
@@ -48,6 +59,12 @@ describe('Junior Cycle Irish 2026', () => {
     const criteria = (joined.rubric as { criteria: Criterion[] }).criteria;
     expect(criteria.map(c => [c.id, c.maxMarks])).toEqual([['teideal', 1], ['udar', 1], ['a', 10], ['b-tuairim', 2], ['b-forbairt', 6]]);
     expect(all.some(card => /^jc-irish-2026-hl-q5-[ab]$/.test(card.id))).toBe(false);
+    // 2025: (b) asks how you feel about the event described in (a).
+    const joined2025 = all.find(card => card.id === 'jc-irish-2025-hl-q5-ab')!;
+    expect(joined2025.questionRef).toBe('2025 HL Q5(a)–(b)');
+    expect((joined2025.rubric as { criteria: Criterion[] }).criteria.map(c => [c.id, c.maxMarks]))
+      .toEqual([['teideal', 1], ['udar', 1], ['a', 14], ['b-mothuchan', 2], ['b-forbairt', 4]]);
+    expect(all.some(card => /^jc-irish-2025-hl-q5-[ab]$/.test(card.id))).toBe(false);
   });
 
   it('marks every grid in whole marks from 0 to its maximum, the criteria adding to the card', () => {
@@ -65,13 +82,27 @@ describe('Junior Cycle Irish 2026', () => {
         if (covered[0] > 0) lowest[`${card.id} ${c.id}`] = covered[0];
       }
     }
-    // The four 2026 Higher grids whose lowest printed band starts above 0 are drawn as bands (desk, 15 Dec 2026).
+    // The Higher grids whose lowest printed band starts above 0 are drawn as bands (desk, 15 Dec 2026).
     expect(lowest).toEqual({
       'jc-irish-2026-hl-q5-ab b-forbairt': 1,
       'jc-irish-2026-hl-q6 blag': 5,
       'jc-irish-2026-hl-q9-b cuis': 1,
       'jc-irish-2026-hl-q10-b miniu': 2,
+      'jc-irish-2025-hl-q5-ab a': 3,
+      'jc-irish-2025-hl-q5-ab b-forbairt': 1,
+      'jc-irish-2025-hl-q5-c c': 3,
+      'jc-irish-2025-hl-q5-d fath': 1,
+      'jc-irish-2025-hl-q6 alt': 5,
+      'jc-irish-2025-hl-q8-a a': 4,
+      'jc-irish-2025-hl-q8-b cuis': 1,
+      'jc-irish-2025-hl-q9-b cuis': 1,
+      'jc-irish-2025-hl-q10-a mothuchan-1': 2,
+      'jc-irish-2025-hl-q10-a mothuchan-2': 2,
+      'jc-irish-2025-hl-q10-b fath': 1,
     });
+    // 2025 Q5(c): the grid runs on to the next scheme page; it is read as one grid.
+    const runOn = (all.find(c => c.id === 'jc-irish-2025-hl-q5-c')!.rubric as { criteria: Criterion[] }).criteria[0];
+    expect(runOn.bands!.map(b => [b.label, b.marks[0], b.marks[b.marks.length - 1]])).toEqual([['Ard', 11, 12], ['Meán', 8, 10], ['Íseal', 3, 7]]);
     const forbairt = (all.find(c => c.id === 'jc-irish-2026-hl-q5-ab')!.rubric as { criteria: Criterion[] }).criteria
       .find(c => c.id === 'b-forbairt')!;
     expect(forbairt.bands!.map(b => [b.label, b.marks])).toEqual([
@@ -85,11 +116,21 @@ describe('Junior Cycle Irish 2026', () => {
     expect(all.find(card => card.id === 'jc-irish-2026-ol-q6-a')!.questionChoices)
       .toEqual(['19 Meitheamh 2026', '20 Meitheamh 2026', '21 Meitheamh 2026']);
     expect(all.find(card => card.id === 'jc-irish-2026-ol-q7-a')!.questionChoices).toEqual(['1992', '1997', '1996']);
+    const gaps2025 = all.find(card => card.id === 'jc-irish-2025-hl-q7-a')!;
+    expect((gaps2025.rows as { verbatim: string }[]).map(row => row.verbatim)).toEqual(['ach', 'amhrán', 'Béarla', 'uirthi', 'i']);
+    expect(all.find(card => card.id === 'jc-irish-2025-ol-q7-b')!.questionChoices)
+      .toEqual(['Peil agus iománaíocht', 'Sacar agus rugbaí', 'Cispheil agus haca']);
+  });
+
+  it('gives a shortened answer the smaller mark the scheme prints for it', () => {
+    const row = (all.find(card => card.id === 'jc-irish-2025-hl-q4-g')!.rows as { group: Record<string, unknown> }[])[0];
+    expect(row.group.optionMarks).toEqual([10, 5]);
+    expect(row.group.optionOf).toEqual([null, 0]);
   });
 
   it('draws on the card the pictures a question asks about', () => {
     expect(Object.keys(PICTURES.cards).sort())
-      .toEqual(['jc-irish-2026-hl-q6', 'jc-irish-2026-ol-q8-a', 'jc-irish-2026-ol-q8-b', 'jc-irish-2026-ol-q9']);
+      .toEqual(['2025', '2026'].flatMap(year => ['hl-q6', 'ol-q8-a', 'ol-q8-b', 'ol-q9'].map(id => `jc-irish-${year}-${id}`)));
   });
 
   it('files every card under a Junior Cycle Irish topic', () => {
