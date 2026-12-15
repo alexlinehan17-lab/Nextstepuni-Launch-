@@ -1,0 +1,873 @@
+{
+  "pc-2026-hl-q11-b-ii": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Classifies benzene bromination as an organic substitution reaction.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper13.png",
+        "sha256": "c42e204c02ee5083d8adb06fd6b82214c516c8a193065023dc79d9a1938256b2",
+        "physicalPage": 13,
+        "personallyViewed": true
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2026-hl-q11-b-iii": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Identifies the catalyst for aromatic bromination.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper13.png",
+        "sha256": "c42e204c02ee5083d8adb06fd6b82214c516c8a193065023dc79d9a1938256b2",
+        "physicalPage": 13,
+        "personallyViewed": true
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2026-hl-q11-c-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes and balances the chemical equation producing ethyne.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper13.png",
+        "sha256": "c42e204c02ee5083d8adb06fd6b82214c516c8a193065023dc79d9a1938256b2",
+        "physicalPage": 13,
+        "personallyViewed": true
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2026-hl-q11-d-i": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Selects a catalyst for hydrogenating ethyne to ethene.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper13.png",
+        "sha256": "c42e204c02ee5083d8adb06fd6b82214c516c8a193065023dc79d9a1938256b2",
+        "physicalPage": 13,
+        "personallyViewed": true
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2026-hl-q11-d-ii": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Identifies the hydrocarbon intermediate in an organic reaction sequence.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper13.png",
+        "sha256": "c42e204c02ee5083d8adb06fd6b82214c516c8a193065023dc79d9a1938256b2",
+        "physicalPage": 13,
+        "personallyViewed": true
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2026-hl-q11-d-iii": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Classifies hydration of ethene as an addition reaction.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper13.png",
+        "sha256": "c42e204c02ee5083d8adb06fd6b82214c516c8a193065023dc79d9a1938256b2",
+        "physicalPage": 13,
+        "personallyViewed": true
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2026-hl-q7-j-i": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Identifies covalent bonding within a methane molecule.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2026-hl-q7-j-ii": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Identifies forces between methane molecules.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2026-hl-q7-p": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Names reagent and conditions for methane chlorination.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2026-hl-q7-q": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws the two structural isomers of butane.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2026-hl-q7-q-scheme.png",
+        "sha256": "e411163bfeaef06e3c4292645bd2d18e64c3ac43b3e4b6470109a6822768e487",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 15,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2026-ol-q7-p": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Counts electrons shared in a triple covalent bond.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2026-ol-q7-q": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Locates the hydroxyl functional group in phenol.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2026-ol-q7-r": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Recalls an application of the organic compound ethanoic acid.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2025-hl-q11-a-vi": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes and balances ethene's combustion equation.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2025-hl-q11-c-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes and balances the acid and hydroxide reaction equation.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2025-hl-q7-q": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes and balances methane's monochlorination equation.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-hl-q7-q-scheme.png",
+        "sha256": "39b6f431a6e2f127adb7bdfc9c3d747f29eadd7e687136543824857721090092",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 17,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2025-ol-q11-a-iii": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws the structural formula of the named alkane.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-ol-q11-a-iii-scheme.png",
+        "sha256": "84bef299d88ee6d5d1ddb3ef8dffc4bc2ebb4cc79d905eb1bf862d8d95324425",
+        "sourceDocument": "LC023GLP000EV.pdf",
+        "physicalPage": 19,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2025-ol-q7-k": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws the structural formula of propene.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-ol-q7-k-scheme.png",
+        "sha256": "d8274d6fc31a93ac48e39a4c15116c1e3743a7799ae4bf2e4059a8ff4abfbcf0",
+        "sourceDocument": "LC023GLP000EV.pdf",
+        "physicalPage": 13,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2025-ol-q7-r": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Identifies the carbonyl functional group in ethanal.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2025-ol-q7-r-scheme.png",
+        "sha256": "0dea0221ea1725c0b7b081d2326d1a97d2261b31150d3976de739cb4358051a8",
+        "sourceDocument": "LC023GLP000EV.pdf",
+        "physicalPage": 14,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2024-hl-q11-a-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Expresses the compound's composition as a molecular formula.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2024-hl-q11-b-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes and balances the ethyne preparation equation.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2024-hl-q7-r": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Translates an organic compound's systematic name into its structure.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2024-ol-q11-a-ii": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws a structural formula for butane.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2024-ol-q11-a-ii-scheme.png",
+        "sha256": "b713b5b825813cb112287ff163a344d7fdcc17dead01f02cc1a1b96167f91afb",
+        "sourceDocument": "LC023GLP000EV.pdf",
+        "physicalPage": 25,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2024-ol-q7-p": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "Counts electrons shared in a triple covalent bond.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2024-ol-q7-q": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Names the alcohol represented by its structural formula.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2023-hl-q11-a-iii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes a balanced equation for the specified dehydration reaction.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2023-hl-q7-o": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Counts constituent atoms to give toluene's molecular formula.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q7-o-paper.png",
+        "sha256": "8069b6c833cacd772c3c2f320a33818021f39fc169f6f684c34497ef591c5015",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 7,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2023-hl-q7-q": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Recalls the aldehyde identification test using Fehling's reagent.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2023-hl-q7-r": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws two structural isomers sharing the formula C4H10.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2023-hl-q7-r-scheme.png",
+        "sha256": "e19016d93a5a5369da0ab8fb6b8e3ba00d576bb7617bd3f206f1064a3bed9aab",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 23,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2023-ol-q7-l": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Completes products and balances an ethyne combustion equation.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2023-ol-q7-q": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Selects compounds containing the hydroxyl functional group.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2023-ol-q7-r": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Identifies an example of the ketone functional family.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2022-hl-q11-b-iv": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes and balances ethanol's dehydration equation.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2022-hl-q11-c-i": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes and balances the first methane chlorination equation.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2022-hl-q7-p": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Names an alcohol isomer sharing the ether's molecular formula.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2022-ol-q7-o": {
+    "headings": [
+      "c-oxidation-and-reduction"
+    ],
+    "reason": "Identifies hydrogen loss during oxidation of ethanol to ethanal.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2021-hl-q7-q": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Demonstrates structural isomerism of an aldehyde and a ketone.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2021-ol-q11-c-2": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws the structural formula of propene.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2021-ol-q11-c-2-scheme.png",
+        "sha256": "02947b0f6327f56e4fdb9e1af366c1d0171ddf5f21e92c361ac6fd6f71a4d1ce",
+        "sourceDocument": "LC023GLP000EV.pdf",
+        "physicalPage": 25,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2021-ol-q11-d-2": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Calculates reaction energy from molar enthalpy and amount reacted.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2019-hl-q7-l": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes and balances the complete combustion equation for ethyne.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2019-ol-q11-7": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Gives chemical formulae for the complete combustion products.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2019-ol-q12-c-i-ii": {
+    "headings": [
+      "c-bonding-and-molecular-theory"
+    ],
+    "reason": "States molecular bond angles from electron-pair geometry.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2018-hl-q11-c-i": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws benzene's structure from the identified organic reaction scheme.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q11-c-i-scheme.png",
+        "sha256": "542ec9e2b253517ff5d6604c3decb2f381716c0f24c1dd0994925473fe511ddd",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 27,
+        "viewBasis": "Direct original crop view"
+      },
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q11-c-i-paper.png",
+        "sha256": "98739b8a7f59db8d452375de1b20d6593c07125b179bc1928693fa0742af4b85",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 10,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2018-hl-q11-d-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes and balances combustion of the identified ethyne reactant.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q11-d-ii-paper.png",
+        "sha256": "98739b8a7f59db8d452375de1b20d6593c07125b179bc1928693fa0742af4b85",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 10,
+        "viewBasis": "Byte-identical image hash to the directly viewed alias"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2018-hl-q11-d-ii-2": {
+    "headings": [
+      "c-thermochemistry"
+    ],
+    "reason": "Applies combustion heat to welding and cutting metal.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q11-d-ii-2-paper.png",
+        "sha256": "98739b8a7f59db8d452375de1b20d6593c07125b179bc1928693fa0742af4b85",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 10,
+        "viewBasis": "Byte-identical image hash to the directly viewed alias"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2018-hl-q7-m": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Names reagent and conditions for methane chlorination.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2018-hl-q7-n-i": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Locates the methyl group within an organic structure.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q7-n-i-scheme.png",
+        "sha256": "33a70fd3602ff651e95ed808c8d231b40cae785de774394506a9efddb547c50d",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 20,
+        "viewBasis": "Direct original crop view"
+      },
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q7-n-i-paper.png",
+        "sha256": "af091570a11f98d23660425572bf907d52574ad2f860a4433ee13a01da1616d1",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 7,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2018-hl-q7-n-ii": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Names the boxed carbonyl group in an organic structure.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q7-n-ii-paper.png",
+        "sha256": "af091570a11f98d23660425572bf907d52574ad2f860a4433ee13a01da1616d1",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 7,
+        "viewBasis": "Byte-identical image hash to the directly viewed alias"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2018-hl-q7-o": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Matches an organic compound's name and structure to C4H8.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-hl-q7-o-scheme.png",
+        "sha256": "34de2861aad551c1e122d9f96ae4233fea8ec95b6bfe257eda7571dee51b824a",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 20,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2018-ol-q11": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Gives the molecular formula of the named compound butane.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2018-ol-q11-2": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws a structural formula of butane.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2018-ol-q11-2-scheme.png",
+        "sha256": "b170d44b58cec52d15169e1fe34095ba92960dd3d77929c90002582ccf72cc54",
+        "sourceDocument": "LC023GLP000EV.pdf",
+        "physicalPage": 20,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2018-ol-q11-7": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Completes and balances the ketone's combustion equation.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2018-ol-q11-8": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Names the ketone used in nail polish remover.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2017-hl-q7-n-i": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Locates the carbonyl functional group in vanillin.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q7-n-i-scheme.png",
+        "sha256": "ccee7e5a4d3545dee11a91b0ee9a02d86b25fddb39a56ab42740dcebdd025005",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 21,
+        "viewBasis": "Direct original crop view"
+      },
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q7-n-i-paper.png",
+        "sha256": "a84778ddd0091eab7566e76c0ca72b47ed7ac972de8c1e4f89905c1013d1cae1",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 7,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2017-hl-q7-n-ii": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Counts the displayed atoms to give vanillin's molecular formula.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q7-n-ii-paper.png",
+        "sha256": "a84778ddd0091eab7566e76c0ca72b47ed7ac972de8c1e4f89905c1013d1cae1",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 7,
+        "viewBasis": "Byte-identical image hash to the directly viewed alias"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2017-hl-q7-o": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes and balances benzene's complete combustion equation.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-hl-q7-o-scheme.png",
+        "sha256": "b27aa3a276baae52c8a274d7d4c0024659e87e797a9d05e6c2ff855e069e8130",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 21,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2017-ol-q7-o": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Locates ethanol's hydroxyl functional group.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q7-o-scheme.png",
+        "sha256": "4f3244a0e4f2be8daf624cb2e3d52ff362acaf268a565ac334ee9d8839e6da12",
+        "sourceDocument": "LC023GLP000EV.pdf",
+        "physicalPage": 20,
+        "viewBasis": "Direct original crop view"
+      },
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2017-ol-q7-o-paper.png",
+        "sha256": "1e60cc6f6beb7a6f8d2a69437750879da86b7ed3b4735e4e9f52f1fa7953bc07",
+        "sourceDocument": "LC023GLP000EV.pdf",
+        "physicalPage": 7,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2016-hl-q11-b-i": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws structures of an alcohol and a carboxylic acid.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-hl-q11-b-i-scheme.png",
+        "sha256": "de247ce79b071e15e14cdb984b73670f54c4028f7f56b2c39cd193fa7cd187bf",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 27,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2016-hl-q7-m": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Names reagent and conditions for methane chlorination.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2016-hl-q7-n": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Counts constituent atoms to give aspirin's molecular formula.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2016-ol-q7-o": {
+    "headings": [
+      "c-acids-and-bases"
+    ],
+    "reason": "Identifies the hydrogen that a carboxylic acid can donate.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q7-o-scheme.png",
+        "sha256": "b65a80206e3bed886c30a94c114fb71fb8be429afd61520afe0cfdad4bcbe3ad",
+        "sourceDocument": "LC023GLP000EV.pdf",
+        "physicalPage": 19,
+        "viewBasis": "Direct original crop view"
+      },
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2016-ol-q7-o-paper.png",
+        "sha256": "6ae44cf1d573dcaf3aa12cf15ffc4ddd5a68bbe7e4ba4912fd253ed0426aa0bb",
+        "sourceDocument": "LC023GLP000EV.pdf",
+        "physicalPage": 7,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2015-hl-q11-a-v-2": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Names and draws members of two chosen organic homologous families.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-hl-q11-a-v-2-scheme.png",
+        "sha256": "e949fad12ee0d5845f3fb63f9bcc0315f4583d553c44d8f03ed4e770d8513717",
+        "sourceDocument": "LC023ALP000EV.pdf",
+        "physicalPage": 26,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2015-hl-q7-n": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Identifies products of photochemical methane chlorination.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2015-ol-q7-n": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws ethanol's structural formula.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2015-ol-q7-n-scheme.png",
+        "sha256": "da2393e65768694650660a859018f2a73fba4649df25ff92b3267f0120bdb837",
+        "sourceDocument": "LC023GLP000EV.pdf",
+        "physicalPage": 18,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2014-hl-q11-e": {
+    "headings": [
+      "c-chemical-equations"
+    ],
+    "reason": "Writes products and balances the complete combustion of ethene.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  },
+  "pc-2014-ol-q11-5": {
+    "headings": [
+      "c-organic-chemistry"
+    ],
+    "reason": "Draws ethene's structural formula.",
+    "reader": "Existing Codex coordinator /root; independent second reading, not the Physics and Chemistry first reader",
+    "evidence": [
+      {
+        "path": "/Users/alexlinehan/nsu-design-work/physics-chemistry/public/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2014-ol-q11-5-scheme.png",
+        "sha256": "7c02ba824c1d6822f1534ecc743ce4e88356cbc0b413b467b34c58caf8c8a95f",
+        "sourceDocument": "LC023GLP000EV.pdf",
+        "physicalPage": 22,
+        "viewBasis": "Direct original crop view"
+      }
+    ],
+    "textEvidence": "Own question, supplied stem and published-answer text in organic-second-reading-input.json; SHA256 69739d25dbfbe0f8cee2101c59096cfc0cdae5d3a048c63243ffe5ce33af7f07"
+  }
+}

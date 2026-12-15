@@ -273,3 +273,24 @@ LEDGER['Q4(a)']['split'][2]['stem']=['the Celsius scale']
 LEDGER['Q5(b)']['split'][2]['stem']=['a moving-coil galvanometer']
 LEDGER['Q8(a)']['split'][2]['stem']=['In terms of atomic structure, what is meant by']
 LEDGER['Q8(a)(vi)']['split'][1]['stem']=['a flame test on a salt of potassium']
+
+# 15 December 2026: all144 deferred asks read for curriculum/Atlas filing.
+LEDGER.setdefault('Q1(d)', {})['topic'] = 'physics-and-chemistry-1-3'
+LEDGER.setdefault('Q1(l)', {})['topic'] = 'physics-and-chemistry-6-2'
+LEDGER.setdefault('Q2(iii)', {})['topic'] = 'physics-and-chemistry-0-2'
+LEDGER.setdefault('Q2(v)', {})['topic'] = 'physics-and-chemistry-0-0'
+LEDGER.setdefault('Q5(c)', {})['topic'] = 'physics-and-chemistry-6-11'
+LEDGER.setdefault('Q7(f)', {})['topic'] = 'physics-and-chemistry-8-1'
+LEDGER.setdefault('Q7(g)', {})['topic'] = 'physics-and-chemistry-8-1'
+LEDGER.setdefault('Q7(p)', {})['topic'] = 'physics-and-chemistry-8-4'
+LEDGER.setdefault('Q9(a)(ii)', {})['topic'] = 'physics-and-chemistry-8-3'
+LEDGER.setdefault('Q9(a)(iii)', {})['topic'] = 'physics-and-chemistry-8-3'
+LEDGER.setdefault('Q11(d)(i)', {})['topic'] = 'physics-and-chemistry-8-4'
+LEDGER.setdefault('Q11(d)(ii)', {})['topic'] = 'physics-and-chemistry-8-4'
+LEDGER['Q5(a)']['split'][1]['topic'] = 'physics-and-chemistry-6-11'
+LEDGER['Q5(a)']['split'][2]['topic'] = 'physics-and-chemistry-6-11'
+LEDGER['Q5(b)']['split'][2]['topic'] = 'physics-and-chemistry-6-15'
+LEDGER['Q6(a)(iii)']['split'][1]['topic'] = 'physics-and-chemistry-5-9'
+LEDGER['Q6(b)']['split'][2]['topic'] = 'physics-and-chemistry-6-5'
+LEDGER['Q12(a)']['split'][2]['topic'] = 'physics-and-chemistry-8-1'
+LEDGER['Q12(a)']['split'][3]['topic'] = 'physics-and-chemistry-8-1'

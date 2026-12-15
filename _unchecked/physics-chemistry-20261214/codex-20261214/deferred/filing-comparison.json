@@ -1,0 +1,152 @@
+{
+  "pc-2022-hl-deferred-q11-c-2": {
+    "automatic": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "reviewed": [
+      [
+        "physics-and-chemistry-common-c-organic-chemistry"
+      ],
+      "r1"
+    ],
+    "observation": "Balances hydrogen addition to the identified organic compound ethyne."
+  },
+  "pc-2022-hl-deferred-q2-2": {
+    "automatic": [
+      [
+        "physics-and-chemistry-common-p-acceleration"
+      ],
+      "r1"
+    ],
+    "reviewed": [
+      [
+        "physics-and-chemistry-common-p-force-mass-momentum"
+      ],
+      "r1"
+    ],
+    "observation": "The laboratory task verifies the force-acceleration proportionality of Newton second law; use Force, Mass, Momentum."
+  },
+  "pc-2022-hl-deferred-q7-p": {
+    "automatic": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "reviewed": [
+      [
+        "physics-and-chemistry-common-c-organic-chemistry"
+      ],
+      "r1"
+    ],
+    "observation": "The distinguishing aldehyde/ketone test is organic chemistry."
+  },
+  "pc-2022-hl-deferred-q7-r": {
+    "automatic": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "reviewed": [
+      [
+        "physics-and-chemistry-common-c-organic-chemistry"
+      ],
+      "r1"
+    ],
+    "observation": "Names the branched alkane shown in Figure11: methylpropane/isobutane."
+  },
+  "pc-2022-hl-deferred-q8-b-i": {
+    "automatic": [
+      [
+        "physics-and-chemistry-common-c-the-elements"
+      ],
+      "xa"
+    ],
+    "reviewed": [
+      [
+        "physics-and-chemistry-common-c-atomic-theory"
+      ],
+      "r1"
+    ],
+    "observation": "Explains shrinking atomic radius across the period through increasing nuclear charge."
+  },
+  "pc-2022-hl-deferred-q8-b-ii": {
+    "automatic": [
+      [
+        "physics-and-chemistry-common-c-the-elements"
+      ],
+      "xa"
+    ],
+    "reviewed": [
+      [
+        "physics-and-chemistry-common-c-atomic-theory"
+      ],
+      "r1"
+    ],
+    "observation": "Explains the neon-to-sodium ionisation-energy decrease through shell size and screening."
+  },
+  "pc-2022-hl-deferred-q9-a-ii": {
+    "automatic": [
+      [
+        "physics-and-chemistry-common-c-oxides"
+      ],
+      "r1"
+    ],
+    "reviewed": [
+      [
+        "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+      ],
+      "r1"
+    ],
+    "observation": "Sanding prepares metals for the activity-series displacement experiment."
+  },
+  "pc-2022-hl-deferred-q9-a-iii": {
+    "automatic": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "reviewed": [
+      [
+        "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+      ],
+      "r1"
+    ],
+    "observation": "The balanced equation describes the activity-series displacement experiment."
+  },
+  "pc-2022-hl-deferred-q9-b-iii": {
+    "automatic": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "reviewed": [
+      [
+        "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+      ],
+      "r1"
+    ],
+    "observation": "Writes the lead-ion reduction half-equation at an electrolysis electrode."
+  },
+  "pc-2022-hl-deferred-q9-b-iv": {
+    "automatic": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "reviewed": [
+      [
+        "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+      ],
+      "r1"
+    ],
+    "observation": "Calculates lead deposited from current and time by Faraday electrolysis quantities."
+  }
+}

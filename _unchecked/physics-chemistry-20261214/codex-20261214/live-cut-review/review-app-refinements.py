@@ -31,5 +31,13 @@ receipt = {'card': cid, 'source': str(source),
            'image': str(image), 'imageSha256': hashlib.sha256(image.read_bytes()).hexdigest(),
            'status': 'Source render and ink-boundary check passed; personal visual review owed',
            'scope': 'Only the Q11(b)(ii) question figure; retain all text, rows, marks and labels.'}
+siblings = ['pc-2025-hl-q11-b-i', cid, 'pc-2025-hl-q11-b-iv']
+old_hashes = {}
+for sibling in siblings:
+    original = Path(cutsnap.ROOT) / 'public' / cutsnap.cards()[sibling]['questionFigure']['src'].lstrip('/')
+    old_hashes[sibling] = hashlib.md5(original.read_bytes()).hexdigest()
+assert set(old_hashes.values()) == {'cf1ea3bdb6a537f6538ea4f6c4e69cfd'}
+receipt.update(cards=siblings, originalImageMd5=old_hashes,
+               scope='The three byte-identical Q11(b)(i)/(ii)/(iv) question figures share this source-boundary defect. Expand all three rectangles; preserve their separate labels, text, rows and marks. Each still needs actual app acceptance.')
 (out / 'question-figure-receipt.json').write_text(json.dumps(receipt, indent=2) + '\n')
 print('Both source-stack proposals and the expanded reaction figure passed boundary checks.')

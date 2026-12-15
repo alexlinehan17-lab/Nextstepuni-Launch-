@@ -4,6 +4,26 @@
   "deviceThemeViews": 208,
   "coversAllFigureCards": 28,
   "allReviewedCutCards": 12,
-  "sourceCardsSha256": "ccb41184068fb15f3cd722e08cd816485c9b36a68047df887fd3baa32c68c730",
-  "pending": "Refresh if Alex indicator decision changes card IDs; copy samples and run only after canonical deferred generation."
+  "sourceCardsSha256": "0b6d538a2aa36d31522530b7f6d1f77f8671e277fe2406c084282a33fd90fcc8",
+  "pending": "Refresh if Alex indicator decision changes card IDs; copy samples and run only after canonical deferred generation.",
+  "targetedInteractionsStillOwed": [
+    {
+      "card": "pc-2022-hl-deferred-q3-vii",
+      "action": "Select90-degree partial route, claim it, and verify3of9/Shaky; switch to180-degree route and verify9of9, with no cross-route addition. Capture phone/laptop in both themes."
+    },
+    {
+      "card": "pc-2022-hl-deferred-q12-b",
+      "action": "Select three distinct answers for18, then a fourth for19, then all seven for22; confirm visible total and no duplicated-option credit."
+    },
+    {
+      "card": "pc-2022-hl-deferred-q1-c",
+      "action": "Verify visible selectable awards0,3,5,6 correspond to the source partial-credit note."
+    },
+    {
+      "card": "pc-2022-hl-deferred-q10-b-i / q10-b-ii",
+      "action": "Wait for Alex indicator-card decision; review resulting controls and exact-source reversed-pair concession before release."
+    }
+  ],
+  "previousSourceCardsSha256": "ccb41184068fb15f3cd722e08cd816485c9b36a68047df887fd3baa32c68c730",
+  "sourceHashUpdateReason": "19topicId-only draft repairs proved exact for all other card fields and all33figure bytes; capture targets/presentation unchanged."
 }

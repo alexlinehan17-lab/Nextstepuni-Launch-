@@ -1,0 +1,6 @@
+{
+  "scope": "Changed question presentation: source context, question figures, printed question crops, source-page links and phone/laptop/light/dark layout.",
+  "acceptance": "Personal question-view observations are in pairs.json; no final release claim.",
+  "scoring": "Live repair rows, tariffs, marks and answer figures are preserved. Their exact invariance and ordinary release checks are separate gates.",
+  "additionalReview": "The deferred batch has new scoring controls and requires its dedicated scorer tests and UI interactions."
+}

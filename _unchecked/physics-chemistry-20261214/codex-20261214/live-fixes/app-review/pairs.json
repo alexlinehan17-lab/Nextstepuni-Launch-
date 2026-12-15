@@ -494,5 +494,501 @@
     ],
     "status": "Revise source crop before final app acceptance",
     "finding": "Dark confirms the same fragmented part(ii) context and tiny own part(iii) ask observed in light. Proposed complete reference and tighter own-ask regions require source and app reinspection."
+  },
+  "PCLIVEPREVIEW-pc-2025-hl-q12-c-i": {
+    "card": "pc-2025-hl-q12-c-i",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-hl-q12-c-i.jpg",
+    "pairSha256": "b4fd3a7d082a21ac5106ea9f89899e9b3eee20a98d4591db7b6b8f4bd136ffbf",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q12-c-i-laptop-question.png",
+        "sha256": "bbe677b447fb39340cda840a4e6b5622642972df7c74a6a0565d681b056985be",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "354f1c1f3bf5a4630e9a8e9b1b8c34ad9ff1b897ea5955de4b38fb4b8db0a4c0"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q12-c-i-phone-question.png",
+        "sha256": "d8053fef1c4ad7c91a11fb0f3fdb2c4b79c873937ccd0ff1df8727426d61792b",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "c4f119c82ea60cf185651312f455dfcb4362ea08bc372292a95ab167940f3ea2"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "PCl3 hydrolysis context, full balanced equation and own identify-X ask remain clear in both light layouts; three marks intact."
+  },
+  "PCLIVEPREVIEW-pc-2025-hl-q3-b-i": {
+    "card": "pc-2025-hl-q3-b-i",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-hl-q3-b-i.jpg",
+    "pairSha256": "ebf9d0a9de6e28a85333d4bc4f114fb27e0ba3e07bc7d3b336f09c735e1ed14a",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q3-b-i-laptop-question.png",
+        "sha256": "18a08f368644d028c32d010c6ed84fbdd3d26f20aae5b04d60e094d81de3af1d",
+        "pixels": [
+          2560,
+          1796
+        ],
+        "logSha256": "3908121a2d6bf4da88f32af5c3cc9fbc3bd6b1b6573cb6ee5fb49b1ef55ec999"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q3-b-i-phone-question.png",
+        "sha256": "d9147192c9b0b3703463a83a16041da1029a34c898d209af9c6bd6ee0fb26881",
+        "pixels": [
+          780,
+          1958
+        ],
+        "logSha256": "984ff199fb334dc6e7b51ff9e4bfa7c1bfc658beea474b5600fc771a454b7aaf"
+      }
+    ],
+    "status": "Revise source context/crop before final app acceptance",
+    "finding": "Complete graph, axes, context, own ask and answerbook note are present. Own ask/note too small on phone; separate tight source regions from the unchanged graph for readable question lettering."
+  },
+  "PCLIVEPREVIEW-pc-2025-hl-q4-a-iv": {
+    "card": "pc-2025-hl-q4-a-iv",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-hl-q4-a-iv.jpg",
+    "pairSha256": "db356c6abb369246e86567f0ed53738dfb6b6e92d04868e0222ed9e3d860494d",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q4-a-iv-laptop-question.png",
+        "sha256": "abf2cb8af5870f4c4fe47247323ed563428674d7537d138e5c419888554fe4c3",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "0432fb795ebf181ec62fd59c1dd573e3db3742e4f500c73cfe4288a9ba59829c"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q4-a-iv-phone-question.png",
+        "sha256": "1e0227df24eccc4ef70bd53b6f5f9346ae5fc4d859d30c9936c6d253d3e670b5",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "60d1cbe4ca291b9892e2dbb4e690bf7ea9aed739067882e4733ba7bcf3adc79b"
+      }
+    ],
+    "status": "Revise source context/crop before final app acceptance",
+    "finding": "Own ask and pressure/volume data are too small on phone. Original unchanged table crop ends at193.32pt before its bottom border at194.10..195.06pt. Add the complete printed preceding graph-drawing instruction and fit table/own ask separately."
+  },
+  "PCLIVEPREVIEW-pc-2025-hl-q4-a-v": {
+    "card": "pc-2025-hl-q4-a-v",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-hl-q4-a-v.jpg",
+    "pairSha256": "6084aa3f95b9600e4829ca3cc0a0c711c60c8d1ef2a5e103b715714dafd7eedf",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q4-a-v-laptop-question.png",
+        "sha256": "1e0d4c359c20b9a6104c5f2dc86a87ce92158042b035d7245363541a5e7f0845",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "50ac3fb7245095bb55457996cf2031d65523d2e36d9fcef4ca1a8615266a9d28"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q4-a-v-phone-question.png",
+        "sha256": "4216b96509497af129049b8f0dc1321e7f8ac7fd1b51a4fb1d2e8bf8053567ca",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "32e26dbda6ef91a4ebd7e490c1c32aa9fa0efd0471e0bce847d81f1ee86d5891"
+      }
+    ],
+    "status": "Revise source context before final app acceptance",
+    "finding": "Data table and own slope/temperature ask are clear. Include the printed preceding graph-drawing instruction needed by the reference to the graph; no scoring change."
+  },
+  "PCLIVEPREVIEW-pc-2025-hl-q5-a-i": {
+    "card": "pc-2025-hl-q5-a-i",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-hl-q5-a-i.jpg",
+    "pairSha256": "8f78aeb2fb23f1ab7653f7cbd03ed06740705835f352fabf3cf697b7f175ce4f",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q5-a-i-laptop-question.png",
+        "sha256": "073b35584e8e96ccecb4d0003e9475e3a1f38766e11caffd3e797391f190ad09",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "42849884d90841cd4adadfba7d8587a75b345989a778b7bca59bcbc107f212c8"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q5-a-i-phone-question.png",
+        "sha256": "ead30e43dd53899df856921adc13e34ba0e400ea63d395fbc10230bb96f8d046",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "fe79bb8c06edbc9416e9b9aed4a47cf8340212be4de6fe9ecae436ebdaaa0b99"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Complete own State Ohm law question and6marks clear in both light layouts; unrelated circuit and table removed."
+  },
+  "PCLIVEPREVIEW-pc-2025-hl-q5-a-iv": {
+    "card": "pc-2025-hl-q5-a-iv",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-hl-q5-a-iv.jpg",
+    "pairSha256": "23ef26fc11734feaec425b920525cfccf06b5cafbb38dd34b88f3898c068c626",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q5-a-iv-laptop-question.png",
+        "sha256": "b121fdf489942e841a742198d052322442910c4226d214c71b007766545931a0",
+        "pixels": [
+          2560,
+          1724
+        ],
+        "logSha256": "dd940d764726093321d5777b2a4d4373347822724b118aa479ce11bb890f2456"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q5-a-iv-phone-question.png",
+        "sha256": "e9e161a5cb750cd4f61b6ce12a1c82d4e9e6373af879bfd32114e2e1a7893d27",
+        "pixels": [
+          780,
+          1920
+        ],
+        "logSha256": "c18014fd58d44285f48508d5d98c34ed69fdc434f08d2b3f934166053ee8f1d0"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Complete circuit X/Y/Z/R, constant-current setup, all R/V values and full plot-R-versus-V ask remain legible on phone/laptop in light;12marks intact."
+  },
+  "PCLIVEPREVIEW-pc-2025-hl-q5-a-v": {
+    "card": "pc-2025-hl-q5-a-v",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-hl-q5-a-v.jpg",
+    "pairSha256": "fab7b053480aa9d6c2ca4977b0b1327dd594e98f3fbf87c0c4ab275fa65d3d34",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q5-a-v-laptop-question.png",
+        "sha256": "71feb311fb58c50e3cc8d9072812e95b3f432a99817c206ef5b29da50d39744c",
+        "pixels": [
+          2560,
+          1726
+        ],
+        "logSha256": "047dc6caa89748ccc0222ca17180633620ed0aec8f349ad23d07de85f52d6604"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q5-a-v-phone-question.png",
+        "sha256": "22592c57a7861e8c490094efebe4e9a2154b598f0a9df5d73041b381303ef5e6",
+        "pixels": [
+          780,
+          1920
+        ],
+        "logSha256": "c90ebb63d261471445998ece540f7f573493a8a59d77aeb0950e403b4f774580"
+      }
+    ],
+    "status": "Revise source context before final app acceptance",
+    "finding": "Circuit/table and own ask are clear. Add exact preceding Plot R versus V instruction because own ask refers to your graph; keep3marks."
+  },
+  "PCLIVEPREVIEW-pc-2025-hl-q5-a-vi": {
+    "card": "pc-2025-hl-q5-a-vi",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-hl-q5-a-vi.jpg",
+    "pairSha256": "1518830aba26ad5f455773da6c5f5e1a0a6b03b671542721dc606ad5f6a22a9a",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q5-a-vi-laptop-question.png",
+        "sha256": "6b6a168571ad93f9873c23ba5e67c80e13fa44c4469f0e667209c3bbd5239b99",
+        "pixels": [
+          2560,
+          1714
+        ],
+        "logSha256": "5b461d733d09e5a077a1c3db0d8e06217d4669f8e5c6ce2fbebe958f67e66f17"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q5-a-vi-phone-question.png",
+        "sha256": "249acb892b74a7d8a5ebfabb34df097f826d8d57aee7d2dcc56482eac93a7e66",
+        "pixels": [
+          780,
+          1904
+        ],
+        "logSha256": "209c78156585ded8f8bb78086535648931e93fc5b467df7fe69d1c0776adae4a"
+      }
+    ],
+    "status": "Revise source context before final app acceptance",
+    "finding": "Complete circuit/table and own constant-current calculation ask visible on both devices. Add exact preceding Plot R versus V instruction because the own ask depends on that graph; retain6marks."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q12-c-i": {
+    "card": "pc-2025-hl-q12-c-i",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q12-c-i.jpg",
+    "pairSha256": "e2596a38c6ac3f14d1df258170b5f3fd143001c151d5c491f6abcec63cc13edc",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q12-c-i-laptop-question.png",
+        "sha256": "621d77a1c6a4f661d0d4d4c2806aca9dd1ff3547bc844c7c8018ad5fb2490028",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "06e6c1d4324fc619d8834f2c2e76f83f7f1ee69dd290d10c4248c25a9b2068cf"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q12-c-i-phone-question.png",
+        "sha256": "a7b830ea9088b397f44c4c4a6f74c646c00d8bc62023b08326b439e00a026d9c",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "dd0e5fcce2101d6d9f4b3fa14f10627e42b9aa821ba854dfa3f337d6b0dcd530"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Complete PCl3 hydrolysis setup, equation and own identify-X ask are clear in both dark layouts;3marks and source link intact."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q3-b-i": {
+    "card": "pc-2025-hl-q3-b-i",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q3-b-i.jpg",
+    "pairSha256": "0b2de508dd0bdcb2ceb7aa4032e944843bfa963a2f1773aeac721d4c95de6a70",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q3-b-i-laptop-question.png",
+        "sha256": "4508fc0b2e2e8b59ae104b44cdfc823d2cd7033ccda5655fa3523d961bb779a2",
+        "pixels": [
+          2560,
+          1796
+        ],
+        "logSha256": "22289b3f6e63b22db7ceb9d1b087e0a5385b090ced5f735cbed7607f462c12de"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q3-b-i-phone-question.png",
+        "sha256": "951c1608f992bfeded07f22db1a427bfbafe73c3e586782324f28239d56672aa",
+        "pixels": [
+          780,
+          1958
+        ],
+        "logSha256": "184e05792bc5af34f532e7a4f8c3f68d07a4275fb95ee6dc944786ddb8a4a27d"
+      }
+    ],
+    "status": "Revise source context/crop before final app acceptance",
+    "finding": "Dark confirms complete graph/axes and answerbook note; own ask/note too small on phone. Tight separate source regions remain required."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q4-a-iv": {
+    "card": "pc-2025-hl-q4-a-iv",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q4-a-iv.jpg",
+    "pairSha256": "61245911024d7e110a4aaf6b14e687923e15b8f5ecd2b0d87bec1dca16ee4901",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q4-a-iv-laptop-question.png",
+        "sha256": "0079f3b7c1760b686d347e368aa8aaeac46512d4cb9b09f2576ec6ddcae4b8c9",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "774ff60c444cecaf0b66f8f1cfa4a166b90d1f05922265b80b994c656293a82c"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q4-a-iv-phone-question.png",
+        "sha256": "2d04d08fb18dbffc355ac308992ae7dc3338b31e792a7f84daf8c9f28ec8223f",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "1821755f9b86ea149b1240a3949959766789b8bcc0e1090f38384987f04170d4"
+      }
+    ],
+    "status": "Revise source context/crop before final app acceptance",
+    "finding": "Dark confirms original table bottom border is clipped and own ask/data too small. Include full graph-drawing reference and improved source regions."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q4-a-v": {
+    "card": "pc-2025-hl-q4-a-v",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q4-a-v.jpg",
+    "pairSha256": "5b3aee971ca6a6349147f933e3c7d2656c3e0359b93902e11488dae0950575b7",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q4-a-v-laptop-question.png",
+        "sha256": "dd910b50a5adbf6e1a8dc3c6e5236a16c29b81fc3c473e5ce78bdb0c39c01f31",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "c12240a956fa9e60f5759097feb0b28db4c6f28f9ab5ceb78d013bf9ee32bdb1"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q4-a-v-phone-question.png",
+        "sha256": "68835df623600645b80cf88d8b8b686121c10604fee9b1333fdeaef873cd5019",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "28f87105a81dd753ff6e9c70b3ac36315bdecf11d2cb90b85a1c0a16ce59077e"
+      }
+    ],
+    "status": "Revise source context/crop before final app acceptance",
+    "finding": "Full table and own temperature calculation ask remain legible in dark; add preceding graph-drawing instruction before acceptance."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q5-a-i": {
+    "card": "pc-2025-hl-q5-a-i",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q5-a-i.jpg",
+    "pairSha256": "951bf6901194c279ecfae588126b1a165e861fab4d86fc9fdbb7ba2cfc8a429a",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q5-a-i-laptop-question.png",
+        "sha256": "5182a5f4c01166ad861571ed52c6d454ebea220adc208246f83dd17401929d8c",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "f1612af390fb47206c5b0352044d6ebfe1241891c0ce77e26c84bcc047fcd608"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q5-a-i-phone-question.png",
+        "sha256": "726f637f5234b221d057622b15f45c5f3c730073d40a85681ebb5196a2624b40",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "d528dfcde9468da9ac517f1d31a718d83cd7cac00c0872b8cf6c332664cef421"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Own State Ohm law ask and6marks clear in both dark layouts; unrelated circuit/table removed."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q5-a-iv": {
+    "card": "pc-2025-hl-q5-a-iv",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q5-a-iv.jpg",
+    "pairSha256": "73d53c75d6a67c2cdd44c1a3ab2b3fe2edfa0ff052fc5e88925a01da454811be",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q5-a-iv-laptop-question.png",
+        "sha256": "5cf295b130cde8e1d51ebc898b5cec6c68c5ac02406aa9a04b388707c7ee9857",
+        "pixels": [
+          2560,
+          1724
+        ],
+        "logSha256": "af90af8b808527862519e682adcaf825f547469633ea87d040df2b4205594ee5"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q5-a-iv-phone-question.png",
+        "sha256": "3ddc60c5bdb7fed18057e26afdd30c10966e3ba199a44e20df51b13fea24d1b5",
+        "pixels": [
+          780,
+          1920
+        ],
+        "logSha256": "29eb050818573375df0f35132fb20acfa832eb5d5bdf3011da1fcd29d61fb9f3"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Complete constant-current circuit X/Y/Z/R, full R/V table and own R-versus-V plotting question legible in both dark layouts;12marks retained."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q5-a-v": {
+    "card": "pc-2025-hl-q5-a-v",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q5-a-v.jpg",
+    "pairSha256": "0f004a382f493910b486faa22ad9485cd14f8d004bd50dedb85b9869b501d58f",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q5-a-v-laptop-question.png",
+        "sha256": "8cbf982cc340beaa7ca1b230cae4f873e62cb3a28207f23eb852da1b2b1c84f7",
+        "pixels": [
+          2560,
+          1726
+        ],
+        "logSha256": "6cd6f0d690bb15cc1d9ff4fc82506a2f8c72f91791a4e84582bfb38075aceabc"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q5-a-v-phone-question.png",
+        "sha256": "a0564f9edee6822683bafd4a504a814563d4d961a970c092f2cff42ab94a15d3",
+        "pixels": [
+          780,
+          1920
+        ],
+        "logSha256": "35f8862fc3fa5604442451a14e54654ef411b5def0543acd511f6517b1c78d5a"
+      }
+    ],
+    "status": "Revise source context before final app acceptance",
+    "finding": "Dark confirms complete circuit/table and own ask; add the preceding exact R-versus-V plotting instruction needed by the own graph reference. Published marks unchanged."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-hl-q5-a-vi": {
+    "card": "pc-2025-hl-q5-a-vi",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-hl-q5-a-vi.jpg",
+    "pairSha256": "5b8d63415e1ea1f1ab5c97b69ddbf6b5185330e29e76c44dbc6d97371378e857",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q5-a-vi-laptop-question.png",
+        "sha256": "d7400a97082c0ec31fa5063fb0f721b42ec38ff7dada6a6bb8ba6afb4b22b95b",
+        "pixels": [
+          2560,
+          1714
+        ],
+        "logSha256": "05adf0bafb1072961fef754f091f2828b4b4881289ad37bc7558edda548ed28a"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-hl-q5-a-vi-phone-question.png",
+        "sha256": "827b27e56ac60a0c7f4e128bb3af51355a99885a46523cafdb396e2030b19343",
+        "pixels": [
+          780,
+          1904
+        ],
+        "logSha256": "7fec192109fbc3b53b0aa535add705ad4adf64d957556e9263055cdb7938c411"
+      }
+    ],
+    "status": "Revise source context before final app acceptance",
+    "finding": "Dark confirms complete circuit/table and own ask; add the preceding exact R-versus-V plotting instruction needed by the own graph reference. Published marks unchanged."
   }
 }

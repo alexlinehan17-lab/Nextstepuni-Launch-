@@ -1,0 +1,24 @@
+{
+  "status": "Both rendered sheets personally inspected; all6source refinements accepted with0ink faults. Actual app acceptance still owed.",
+  "proposalSha256": "6d8222610cba27755c88c83ec88edb8a403ba71b6057d0127ed91a0ad4e453df",
+  "cards": [
+    "pc-2025-hl-q3-b-i",
+    "pc-2025-hl-q4-a-iii",
+    "pc-2025-hl-q4-a-iv",
+    "pc-2025-hl-q4-a-v",
+    "pc-2025-hl-q5-a-v",
+    "pc-2025-hl-q5-a-vi"
+  ],
+  "imageSha256": {
+    "sheet-01.png": "cd31edb78f6dd0bc23316dc9c5aefaef79dfb8dd027427c1c2f6ede092f4bb3c",
+    "sheet-02.png": "9886acf0d618ca1df7d542d8ee7ea6e6afedd8f77b74e8841766629119bf1aa8"
+  },
+  "observations": {
+    "pc-2025-hl-q3-b-i": "Complete graph, axes and setup; own ask and original bold answerbook note independently fitted with complete lettering.",
+    "pc-2025-hl-q4-a-iii": "Complete0.15molsetup, allP/Vvalues/units/table borders and full own graph instruction.",
+    "pc-2025-hl-q4-a-iv": "Same complete setup/table and full prior graph instruction; sole own explanation ask enlarged.",
+    "pc-2025-hl-q4-a-v": "Same complete setup/table and full prior graph instruction; own slope-to-temperature ask enlarged,42sectionmarks excluded.",
+    "pc-2025-hl-q5-a-v": "Complete circuit/table and exact priorR-versus-V instruction followed by own explanation ask.",
+    "pc-2025-hl-q5-a-vi": "Complete circuit/table and exact priorR-versus-V instruction followed by full current-calculation ask."
+  }
+}

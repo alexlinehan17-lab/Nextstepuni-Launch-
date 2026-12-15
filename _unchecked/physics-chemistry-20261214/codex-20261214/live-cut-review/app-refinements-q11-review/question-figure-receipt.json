@@ -1,0 +1,33 @@
+{
+  "card": "pc-2025-hl-q11-b-ii",
+  "source": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2025/LC023ALP000EV.pdf",
+  "sourceSha256": "023befb99ad2121d977a8db9754654361624bd7a850ccc551425c9ecb80619a1",
+  "page": 13,
+  "oldRect": [
+    85,
+    436,
+    502,
+    476
+  ],
+  "proposedRect": [
+    83,
+    436,
+    504,
+    482
+  ],
+  "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-q11-review/pc-2025-hl-q11-b-ii-question-figure.png",
+  "imageSha256": "2fea18a02079ae9f7ada7f99f07fb1575205830b1db126a7799c6c06b5dd2938",
+  "status": "Personally inspected and source-accepted with0 ink-boundary faults; all three actual app rechecks owed",
+  "scope": "The three byte-identical Q11(b)(i)/(ii)/(iv) question figures share this source-boundary defect. Expand all three rectangles; preserve their separate labels, text, rows and marks. Each still needs actual app acceptance.",
+  "cards": [
+    "pc-2025-hl-q11-b-i",
+    "pc-2025-hl-q11-b-ii",
+    "pc-2025-hl-q11-b-iv"
+  ],
+  "originalImageMd5": {
+    "pc-2025-hl-q11-b-i": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
+    "pc-2025-hl-q11-b-ii": "cf1ea3bdb6a537f6538ea4f6c4e69cfd",
+    "pc-2025-hl-q11-b-iv": "cf1ea3bdb6a537f6538ea4f6c4e69cfd"
+  },
+  "visualObservation": "All four reaction boxes now have complete bottom borders and white padding; all reaction labels, arrows and A/B/Z preserved. No adjacent question enters the crop."
+}

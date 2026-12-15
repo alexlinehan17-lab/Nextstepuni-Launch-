@@ -86,7 +86,7 @@
   {
     "id": "pc-2022-hl-deferred-q1-d",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-0-3",
+    "topicId": "physics-and-chemistry-1-3",
     "conceptId": "2022-hl-deferred-q1-d",
     "section": "I",
     "questionRef": "2022 HL Q1(d) — Deferred sitting",
@@ -356,7 +356,7 @@
   {
     "id": "pc-2022-hl-deferred-q1-l",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-2-3",
+    "topicId": "physics-and-chemistry-6-2",
     "conceptId": "2022-hl-deferred-q1-l",
     "section": "I",
     "questionRef": "2022 HL Q1(l) — Deferred sitting",
@@ -737,7 +737,7 @@
   {
     "id": "pc-2022-hl-deferred-q2-iii",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-0-1",
+    "topicId": "physics-and-chemistry-0-2",
     "conceptId": "2022-hl-deferred-q2-iii",
     "section": "I",
     "questionRef": "2022 HL Q2(iii) — Deferred sitting",
@@ -805,7 +805,7 @@
   {
     "id": "pc-2022-hl-deferred-q2-v",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-0-2",
+    "topicId": "physics-and-chemistry-0-0",
     "conceptId": "2022-hl-deferred-q2-v",
     "section": "I",
     "questionRef": "2022 HL Q2(v) — Deferred sitting",
@@ -1477,7 +1477,7 @@
   {
     "id": "pc-2022-hl-deferred-q5-a-2",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-6-6",
+    "topicId": "physics-and-chemistry-6-11",
     "conceptId": "2022-hl-deferred-q5-a-2",
     "section": "I",
     "questionRef": "2022 HL Q5(a) — Deferred sitting — State Ohm’s law",
@@ -1554,7 +1554,7 @@
   {
     "id": "pc-2022-hl-deferred-q5-a-3",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-6-6",
+    "topicId": "physics-and-chemistry-6-11",
     "conceptId": "2022-hl-deferred-q5-a-3",
     "section": "I",
     "questionRef": "2022 HL Q5(a) — Deferred sitting — Describe, with the aid of a circuit diagram",
@@ -1681,7 +1681,7 @@
   {
     "id": "pc-2022-hl-deferred-q5-b-3",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-6-8",
+    "topicId": "physics-and-chemistry-6-15",
     "conceptId": "2022-hl-deferred-q5-b-3",
     "section": "I",
     "questionRef": "2022 HL Q5(b) — Deferred sitting — Explain how it measures a small electric current",
@@ -1734,7 +1734,7 @@
   {
     "id": "pc-2022-hl-deferred-q5-c",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-6-15",
+    "topicId": "physics-and-chemistry-6-11",
     "conceptId": "2022-hl-deferred-q5-c",
     "section": "I",
     "questionRef": "2022 HL Q5(c) — Deferred sitting",
@@ -1875,7 +1875,7 @@
   {
     "id": "pc-2022-hl-deferred-q6-a",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-5-5",
+    "topicId": "physics-and-chemistry-5-9",
     "conceptId": "2022-hl-deferred-q6-a",
     "section": "I",
     "questionRef": "2022 HL Q6(a) — Deferred sitting — Calculate the range of frequencies of visible light",
@@ -1976,7 +1976,7 @@
   {
     "id": "pc-2022-hl-deferred-q6-b-3",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-6-7",
+    "topicId": "physics-and-chemistry-6-5",
     "conceptId": "2022-hl-deferred-q6-b-3",
     "section": "I",
     "questionRef": "2022 HL Q6(b) — Deferred sitting — Draw the electrical field pattern between the plates",
@@ -2595,7 +2595,7 @@
   {
     "id": "pc-2022-hl-deferred-q7-f",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-8-5",
+    "topicId": "physics-and-chemistry-8-1",
     "conceptId": "2022-hl-deferred-q7-f",
     "section": "II",
     "questionRef": "2022 HL Q7(f) — Deferred sitting",
@@ -2640,7 +2640,7 @@
   {
     "id": "pc-2022-hl-deferred-q7-g",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-8-0",
+    "topicId": "physics-and-chemistry-8-1",
     "conceptId": "2022-hl-deferred-q7-g",
     "section": "II",
     "questionRef": "2022 HL Q7(g) — Deferred sitting",
@@ -2917,7 +2917,7 @@
   {
     "id": "pc-2022-hl-deferred-q7-p",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-8-5",
+    "topicId": "physics-and-chemistry-8-4",
     "conceptId": "2022-hl-deferred-q7-p",
     "section": "II",
     "questionRef": "2022 HL Q7(p) — Deferred sitting",
@@ -3599,7 +3599,7 @@
   {
     "id": "pc-2022-hl-deferred-q9-a-ii",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-8-5",
+    "topicId": "physics-and-chemistry-8-3",
     "conceptId": "2022-hl-deferred-q9-a-ii",
     "section": "II",
     "questionRef": "2022 HL Q9(a)(ii) — Deferred sitting",
@@ -3623,7 +3623,7 @@
   {
     "id": "pc-2022-hl-deferred-q9-a-iii",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-8-5",
+    "topicId": "physics-and-chemistry-8-3",
     "conceptId": "2022-hl-deferred-q9-a-iii",
     "section": "II",
     "questionRef": "2022 HL Q9(a)(iii) — Deferred sitting",
@@ -4474,7 +4474,7 @@
   {
     "id": "pc-2022-hl-deferred-q11-d-i",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-8-3",
+    "topicId": "physics-and-chemistry-8-4",
     "conceptId": "2022-hl-deferred-q11-d-i",
     "section": "II",
     "questionRef": "2022 HL Q11(d)(i) — Deferred sitting",
@@ -4546,7 +4546,7 @@
   {
     "id": "pc-2022-hl-deferred-q11-d-ii",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-8-3",
+    "topicId": "physics-and-chemistry-8-4",
     "conceptId": "2022-hl-deferred-q11-d-ii",
     "section": "II",
     "questionRef": "2022 HL Q11(d)(ii) — Deferred sitting",
@@ -4646,7 +4646,7 @@
   {
     "id": "pc-2022-hl-deferred-q12-a-3",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-8-5",
+    "topicId": "physics-and-chemistry-8-1",
     "conceptId": "2022-hl-deferred-q12-a-3",
     "section": "II",
     "questionRef": "2022 HL Q12(a) — Deferred sitting — What conclusion about the shape of the water",
@@ -4670,7 +4670,7 @@
   {
     "id": "pc-2022-hl-deferred-q12-a-4",
     "subjectId": "physics-and-chemistry",
-    "topicId": "physics-and-chemistry-8-5",
+    "topicId": "physics-and-chemistry-8-1",
     "conceptId": "2022-hl-deferred-q12-a-4",
     "section": "II",
     "questionRef": "2022 HL Q12(a) — Deferred sitting — Name one molecule which has a zero dipole",

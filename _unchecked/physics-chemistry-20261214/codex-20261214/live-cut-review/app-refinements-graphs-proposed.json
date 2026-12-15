@@ -1,0 +1,186 @@
+{
+  "pc-2025-hl-q3-b-i": {
+    "regions": [
+      [
+        4,
+        0.1394,
+        0.2482,
+        0.8719,
+        0.5926
+      ],
+      [
+        4,
+        0.1865,
+        0.6045,
+        0.7107,
+        0.6223
+      ],
+      [
+        4,
+        0.1865,
+        0.6223,
+        0.7695,
+        0.6425
+      ]
+    ],
+    "why": "Keep complete original introduction/graph/axes. Split own exact focal-length ask and required answerbook note into separately fitted tight source regions for phone readability."
+  },
+  "pc-2025-hl-q4-a-iii": {
+    "regions": [
+      [
+        5,
+        0.1394,
+        0.1152,
+        0.8131,
+        0.1544
+      ],
+      [
+        5,
+        0.2318,
+        0.1615,
+        0.7695,
+        0.2352
+      ],
+      [
+        5,
+        0.1865,
+        0.2387,
+        0.8199,
+        0.2767
+      ]
+    ],
+    "why": "Retain original Boyle-law setup and complete pressure/volume table including its bottom border at195.06pt. Preserve the full graph-drawing instruction; for later parts this supplies the necessary reference graph. Fit the sole own scored ask separately without section42marks."
+  },
+  "pc-2025-hl-q4-a-iv": {
+    "regions": [
+      [
+        5,
+        0.1394,
+        0.1152,
+        0.8131,
+        0.1544
+      ],
+      [
+        5,
+        0.2318,
+        0.1615,
+        0.7695,
+        0.2352
+      ],
+      [
+        5,
+        0.1865,
+        0.2387,
+        0.8199,
+        0.2767
+      ],
+      [
+        5,
+        0.1865,
+        0.2803,
+        0.5595,
+        0.3017
+      ]
+    ],
+    "why": "Retain original Boyle-law setup and complete pressure/volume table including its bottom border at195.06pt. Preserve the full graph-drawing instruction; for later parts this supplies the necessary reference graph. Fit the sole own scored ask separately without section42marks."
+  },
+  "pc-2025-hl-q4-a-v": {
+    "regions": [
+      [
+        5,
+        0.1394,
+        0.1152,
+        0.8131,
+        0.1544
+      ],
+      [
+        5,
+        0.2318,
+        0.1615,
+        0.7695,
+        0.2352
+      ],
+      [
+        5,
+        0.1865,
+        0.2387,
+        0.8199,
+        0.2767
+      ],
+      [
+        5,
+        0.1865,
+        0.3052,
+        0.6132,
+        0.3266
+      ]
+    ],
+    "why": "Retain original Boyle-law setup and complete pressure/volume table including its bottom border at195.06pt. Preserve the full graph-drawing instruction; for later parts this supplies the necessary reference graph. Fit the sole own scored ask separately without section42marks."
+  },
+  "pc-2025-hl-q5-a-v": {
+    "regions": [
+      [
+        6,
+        0.1344,
+        0.0641,
+        0.9072,
+        0.3029
+      ],
+      [
+        6,
+        0.1378,
+        0.4157,
+        0.882,
+        0.5154
+      ],
+      [
+        6,
+        0.1361,
+        0.527,
+        0.5578,
+        0.5499
+      ],
+      [
+        6,
+        0.1361,
+        0.5511,
+        0.5578,
+        0.5748
+      ]
+    ],
+    "why": "Preserve complete reviewed circuit, source setup and R/V table. Add the exact preceding Plot R versus V instruction as necessary reference for your graph/use the graph, then the own scored ask. Marks and published rows unchanged."
+  },
+  "pc-2025-hl-q5-a-vi": {
+    "regions": [
+      [
+        6,
+        0.1344,
+        0.0641,
+        0.9072,
+        0.3029
+      ],
+      [
+        6,
+        0.1378,
+        0.4157,
+        0.882,
+        0.5154
+      ],
+      [
+        6,
+        0.1361,
+        0.527,
+        0.5578,
+        0.5499
+      ],
+      [
+        6,
+        0.1361,
+        0.5748,
+        0.7829,
+        0.5998
+      ]
+    ],
+    "why": "Preserve complete reviewed circuit, source setup and R/V table. Add the exact preceding Plot R versus V instruction as necessary reference for your graph/use the graph, then the own scored ask. Marks and published rows unchanged."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pc-2025-hl-q11-b-ii": {
+    "size": "laptop",
+    "page": 13,
+    "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q11-b-ii-laptop-page.png",
+    "imageSha256": "5829bdba2d2b9b0f363f0df1443601ce1bda951317f9360f418a623974537bfd",
+    "status": "Personally visually checked",
+    "observation": "Correct2025Higherquestionpaper13; initial modal viewport shows upperQ11(a), withQ11(b)below on the same page.",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  },
+  "pc-2025-hl-q12-c-i": {
+    "size": "phone",
+    "page": 14,
+    "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-hl-q12-c-i-phone-page.png",
+    "imageSha256": "8ce903d3d0eb1decd73ea442e757db08b69d7b525ae059ca79ef65ac19f64e59",
+    "status": "Personally visually checked",
+    "observation": "Correct2025Higherquestionpaper14, completepage visible; sectionQ12(c),PCl3reaction andIdentifycompoundX are present.",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  }
+}

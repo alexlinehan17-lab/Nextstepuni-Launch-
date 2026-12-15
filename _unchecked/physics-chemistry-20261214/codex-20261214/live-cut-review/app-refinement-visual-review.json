@@ -1,8 +1,14 @@
 {
   "pc-2025-hl-q10-b-iv": {
-    "status": "Personally inspected source refinement; ink check and replacement app acceptance still owed",
+    "status": "Source visual and ink-boundary acceptance complete; replacement app acceptance owed",
     "observation": "Complete cells A/B, metal/electrolyte labels and source introduction retained. Own cathode question enlarged as its own complete source region with part marker; section24marks excluded.",
     "imageSha256": "3a376e2c82161c3005b806cc90f52c99cd1725d5eb75a206ca6561dbc1eda291",
     "proposalSha256": "19393e867adf1f5750a34b36af69f3253011da1ad0be1c93fb62250f181d672e"
+  },
+  "pc-2025-hl-q11-b-iii": {
+    "status": "Source visual and ink-boundary acceptance complete; replacement app acceptance owed",
+    "observation": "Complete reaction flow, complete printed part(ii) reference starting Draw, and full own part(iii) ask with its marker. No clipped letters or borders; own ask enlarged.",
+    "imageSha256": "94ed6ea34e86112d78e2f67bb66aa330e416fa4bf651fce93f280456ff59bc5c",
+    "proposalSha256": "f26bae5db4ccd705982225d1d698b3f7aee51894dada362c1ee0c1a6efcf580b"
   }
 }

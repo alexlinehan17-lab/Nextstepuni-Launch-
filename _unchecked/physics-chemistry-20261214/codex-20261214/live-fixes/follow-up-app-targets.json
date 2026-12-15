@@ -1,0 +1,15 @@
+{
+  "newCards": [
+    "pc-2025-hl-q4-a-iii",
+    "pc-2025-hl-q11-b-i",
+    "pc-2025-hl-q11-b-iv"
+  ],
+  "fullFutureCards": 144,
+  "fullFutureDeviceThemeViews": 576,
+  "currentImmutableRun": {
+    "cards": 137,
+    "commit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "changed": false
+  },
+  "pending": "Include newly fixed and all revised cards on next review commit; four booklet cases still held for shared access."
+}

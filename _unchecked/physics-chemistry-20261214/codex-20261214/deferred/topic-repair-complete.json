@@ -1,0 +1,15 @@
+{
+  "status": "Deferred draft topic repairs verified and applied in OUT only",
+  "cards": 144,
+  "marks": 964,
+  "coveredParts": 95,
+  "topicChanges": 19,
+  "allOtherCardFields": "exact",
+  "figures": 33,
+  "allFigureBytesAndMetadata": "exact",
+  "filingChoices": 144,
+  "differentFromAutomaticHeading": 10,
+  "sourceSha256": "58676fc335492249a4e49c27105c9d6dfbf25002a53328e9d9cafa2e45919565",
+  "cardsSha256": "0b6d538a2aa36d31522530b7f6d1f77f8671e277fe2406c084282a33fd90fcc8",
+  "pending": "App generation, full acceptance and Alex indicator decision remain owed."
+}

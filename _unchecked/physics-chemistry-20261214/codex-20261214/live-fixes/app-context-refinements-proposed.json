@@ -1,0 +1,56 @@
+{
+  "pc-2025-hl-q4-a-iv": {
+    "beforeStem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07",
+    "proposedStem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a suitable graph on graph paper showing the relationship between the pressure and volume of a gas.",
+    "sourcePaperPage": 5,
+    "referenceInstructionBounds": [
+      113.4,
+      203.5,
+      484.7,
+      230.2
+    ],
+    "why": "Own ask refers to the graph from part(iii); preserve its full printed instruction as context. Own ask, tariff and rows unchanged.",
+    "status": "Source proposal; canonical source-lift trial still owed"
+  },
+  "pc-2025-hl-q4-a-v": {
+    "beforeStem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07",
+    "proposedStem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07 Using the recorded data, draw a suitable graph on graph paper showing the relationship between the pressure and volume of a gas.",
+    "sourcePaperPage": 5,
+    "referenceInstructionBounds": [
+      113.4,
+      203.5,
+      484.7,
+      230.2
+    ],
+    "why": "Own ask refers to the graph from part(iii); preserve its full printed instruction as context. Own ask, tariff and rows unchanged.",
+    "status": "Source proposal; canonical source-lift trial still owed"
+  },
+  "pc-2025-hl-q5-a-v": {
+    "beforeStem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8",
+    "proposedStem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 Plot a graph, on graph paper, of R versus V.",
+    "sourcePaperPage": 6,
+    "referenceInstructionRegion": [
+      6,
+      0.1361,
+      0.527,
+      0.5578,
+      0.5499
+    ],
+    "why": "The own graph reference depends on the specified R-versus-V plot; include exact source instruction as context. Own ask, tariff and rows unchanged.",
+    "status": "Source proposal; canonical source-lift trial still owed"
+  },
+  "pc-2025-hl-q5-a-vi": {
+    "beforeStem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8",
+    "proposedStem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 Plot a graph, on graph paper, of R versus V.",
+    "sourcePaperPage": 6,
+    "referenceInstructionRegion": [
+      6,
+      0.1361,
+      0.527,
+      0.5578,
+      0.5499
+    ],
+    "why": "The own graph reference depends on the specified R-versus-V plot; include exact source instruction as context. Own ask, tariff and rows unchanged.",
+    "status": "Source proposal; canonical source-lift trial still owed"
+  }
+}

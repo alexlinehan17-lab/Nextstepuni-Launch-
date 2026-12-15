@@ -16,5 +16,50 @@
     "finding": "Actual original PNG ends on the bottom border of the reaction boxes. Expand only this card question figure from[85,436,502,476] to[83,436,504,482], preserving full diagram and text.",
     "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
     "sourceReview": "live-cut-review/app-refinements-q11-review/question-figure-receipt.json"
+  },
+  "pc-2025-hl-q3-b-i": {
+    "status": "Source refinement preparation owed; active preview unchanged",
+    "finding": "Complete graph, axes, context, own ask and answerbook note are present. Own ask/note too small on phone; separate tight source regions from the unchanged graph for readable question lettering.",
+    "observedPair": "PCLIVEPREVIEW-pc-2025-hl-q3-b-i",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  },
+  "pc-2025-hl-q4-a-iv": {
+    "status": "Source crop and exact context proposals prepared; active preview unchanged",
+    "finding": "Own ask and pressure/volume data are too small on phone. Original unchanged table crop ends at193.32pt before its bottom border at194.10..195.06pt. Add the complete printed preceding graph-drawing instruction and fit table/own ask separately.",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  },
+  "pc-2025-hl-q4-a-v": {
+    "status": "Source crop and exact context proposals prepared; active preview unchanged",
+    "finding": "Data table and own slope/temperature ask are clear. Include the printed preceding graph-drawing instruction needed by the reference to the graph; no scoring change.",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  },
+  "pc-2025-hl-q4-a-iii": {
+    "status": "Additional follow-up app capture required; not in current137-card run",
+    "finding": "Review the graph task alongside its two references using the same full source setup/table/instruction, including complete table border. Newly proposed crop needs source and app review.",
+    "newCaptureTarget": true
+  },
+  "pc-2025-hl-q5-a-v": {
+    "status": "Source reference-context proposal prepared; own app views remain to accept",
+    "finding": "Full circuit/table retained, but graph reference requires the printed preceding R-versus-V plotting instruction. No scoring change.",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "personallyObservedPair": "PCLIVEPREVIEW-pc-2025-hl-q5-a-v"
+  },
+  "pc-2025-hl-q5-a-vi": {
+    "status": "Source reference-context proposal prepared; own app views remain to accept",
+    "finding": "Full circuit/table retained, but graph reference requires the printed preceding R-versus-V plotting instruction. No scoring change.",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "personallyObservedPair": "PCLIVEPREVIEW-pc-2025-hl-q5-a-vi"
+  },
+  "pc-2025-hl-q11-b-i": {
+    "status": "Additional follow-up app capture required; not in current137-card run",
+    "finding": "Question figure bytes are identical to the visibly clipped Q11(b)(ii) figure. Apply the same reviewed source-boundary expansion, preserving this card labels/text/rows/marks.",
+    "newCaptureTarget": true,
+    "originalFigureMd5": "cf1ea3bdb6a537f6538ea4f6c4e69cfd"
+  },
+  "pc-2025-hl-q11-b-iv": {
+    "status": "Additional follow-up app capture required; not in current137-card run",
+    "finding": "Question figure bytes are identical to the visibly clipped Q11(b)(ii) figure. Apply the same reviewed source-boundary expansion, preserving this card labels/text/rows/marks.",
+    "newCaptureTarget": true,
+    "originalFigureMd5": "cf1ea3bdb6a537f6538ea4f6c4e69cfd"
   }
 }

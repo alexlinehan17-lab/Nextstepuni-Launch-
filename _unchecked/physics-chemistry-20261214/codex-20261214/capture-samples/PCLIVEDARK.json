@@ -987,6 +987,27 @@
       "card": "pc-2026-ol-q9-a-iii",
       "show": "question",
       "why": "source-bound text/context/attachment repair; Keep only complete steam/magnesium reaction including MgO+X and own identification ask; omit unrelated copper-oxide context and apparatus."
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2025-hl-q4-a-iii",
+      "show": "revealed",
+      "why": "Follow-up source table/frame consistency with graph-dependent parts(iv)/(v); complete bottom border and own graph instruction."
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2025-hl-q11-b-i",
+      "show": "revealed",
+      "why": "Same source reaction figure asQ11(b)(ii): restore complete bottom box borders, preserve own question and scoring."
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2025-hl-q11-b-iv",
+      "show": "revealed",
+      "why": "Same source reaction figure asQ11(b)(ii): restore complete bottom box borders, preserve own question and scoring."
     }
   ]
 }
