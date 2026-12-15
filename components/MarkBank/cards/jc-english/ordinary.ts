@@ -4898,4 +4898,1772 @@ export const CARDS: SecCard[] = [
           ]
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q1-a", topicId: "jc-english-1-3", conceptId: "jc-english-poet-uses-nouns-poem-identify-two",
+    section: "A", questionRef: "2023 OL Q1(a)",
+    questionText: "The poet uses nouns in this poem. Identify two nouns that the poet uses and write them below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q1-a-1", kind: "criterion", verbatim: "any two nouns identified in the poem", marks: 2, contextNote: "(1 + 1)", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Summer Goes",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.7929
+                      ]
+                }
+          ],
+          "attribution": "Hoban, Russell. “Summer Goes.” As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q1-b", topicId: "jc-english-1-3", conceptId: "jc-english-poet-uses-verbs-poem-identify-two",
+    section: "A", questionRef: "2023 OL Q1(b)",
+    questionText: "The poet uses verbs in this poem. Identify two verbs that the poet uses and write them below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q1-b-1", kind: "criterion", verbatim: "any verbs identified in the poem", marks: 2, contextNote: "(1 + 1)", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Summer Goes",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.7929
+                      ]
+                }
+          ],
+          "attribution": "Hoban, Russell. “Summer Goes.” As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q1-c", topicId: "jc-english-1-3", conceptId: "jc-english-poet-uses-rhyme-poem-write-out",
+    section: "A", questionRef: "2023 OL Q1(c)",
+    questionText: "The poet uses rhyme in this poem. Write out two lines from the poem that rhyme with each other.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q1-c-1", kind: "criterion", verbatim: "the selection of any two lines from the poem that rhyme with each other", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Summer Goes",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.7929
+                      ]
+                }
+          ],
+          "attribution": "Hoban, Russell. “Summer Goes.” As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q1-d", topicId: "jc-english-1-3", conceptId: "jc-english-poet-uses-simile-poem-write-out",
+    section: "A", questionRef: "2023 OL Q1(d)",
+    questionText: "The poet uses a simile in this poem. Write out the simile the poet uses.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q1-d-1", kind: "criterion", verbatim: "the identification of a simile in the poem", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Summer Goes",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.7929
+                      ]
+                }
+          ],
+          "attribution": "Hoban, Russell. “Summer Goes.” As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q1-e", topicId: "jc-english-1-3", conceptId: "jc-english-poet-uses-personification-poem-write-out",
+    section: "A", questionRef: "2023 OL Q1(e)",
+    questionText: "The poet uses personification in this poem. Write out one example from the poem.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q1-e-1", kind: "criterion", verbatim: "the identification of an example of personification in the poem", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Summer Goes",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.7929
+                      ]
+                }
+          ],
+          "attribution": "Hoban, Russell. “Summer Goes.” As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, pp.5-6 — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q2", topicId: "jc-english-1-3", conceptId: "jc-english-think-theme-message-poem-explain-answer",
+    section: "A", questionRef: "2023 OL Q2",
+    questionText: "What do you think the theme or message of this poem is? Explain your answer using evidence from the poem.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10 marks.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to suggest a theme or message based on their reading of the poem and to explain their answer with reference to the poem. Allow for a range of interpretations of the poem. Reward focus, development of ideas and clarity of expression.",
+                            "Indicative material:",
+                            "• The passing of time",
+                            "• The seasons",
+                            "• The joys of summer",
+                            "• How things aren’t as bad as we think",
+                            "• Regret",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate clearly outlines a theme present in the poem",
+                                        "• Develops ideas",
+                                        "• Supports with evidence from the poem",
+                                        "• Clear expression/well ordered",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [5,6,7,8],
+                                  "guidance": [
+                                        "• Suggests a theme – not entirely convincing – loses focus",
+                                        "• Some development",
+                                        "• Limited support",
+                                        "• Lapses in expression – control over writing",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "• Candidate does not clearly identify a theme – lapses into summary",
+                                        "• Little relevant development",
+                                        "• No support",
+                                        "• Poor expression and control over language",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Summer Goes",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.7929
+                      ]
+                }
+          ],
+          "attribution": "Hoban, Russell. “Summer Goes.” As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, pp.6-7 — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q3", topicId: "jc-english-2-1", conceptId: "jc-english-imagine-summer-over-night-before-back",
+    section: "A", questionRef: "2023 OL Q3",
+    questionText: "Imagine that summer is over and it is the night before you go back to school. Write a diary entry describing how you feel.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15 marks.",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to write a diary entry in the first person imagining that they are returning to school the following day now that summer is over. Expect candidates to express thoughts and feelings appropriate to the task. Allow for a variety of approaches to the task. Candidates may model their answers on aspects of the poem. Reward creativity, appropriate register and appropriate expression.",
+                            "Indicative material:",
+                            "• Memories of summer",
+                            "• Sense of regret",
+                            "• Anticipation of new school year",
+                            "• Sense of excitement",
+                            "• Meeting friends",
+                            "• Facing new challenges",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Writing in the first person, candidate expresses thoughts and feelings about going back to school in diary format",
+                                        "• Writing well structured",
+                                        "• Clear expression – strong sense of voice/register",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Diary entry – with some lapses and loss of focus",
+                                        "• Reasonably well structured",
+                                        "• Lapses in expression - some sense of register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, pp.7-9 — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q4", topicId: "jc-english-1-3", conceptId: "jc-english-choose-poem-studied-describes-either-memory",
+    section: "A", questionRef: "2023 OL Q4(a)–(d)",
+    stem: "Read all parts of this question carefully before starting your answer. You may not choose the poem printed on this paper.",
+    questionText: "(a) Choose a poem you have studied that describes either a memory or an event that is important for the poet.\n(b) State in one sentence what the important memory or event was.\n(c) Why was the memory or event important for the poet? Use the poem you have chosen to support your answer.\n(d) Identify two images from your chosen poem and explain why you think the poet used these images.",
+    totalMarks: 25,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-1",
+                      "label": "Title of poem",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(a) Choose a poem you have studied that describes either a memory or an event that is important for the poet."
+                      ]
+                },
+                {
+                      "id": "a-2",
+                      "label": "Name of poet",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "b-impression",
+                      "label": "Ex 3 marks.",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [
+                            "(b) State in one sentence what the important memory or event was.",
+                            "Reward clear focus and clear expression. Reward correct sentence construction."
+                      ]
+                },
+                {
+                      "id": "c-impression",
+                      "label": "Mark by impression Ex 10 marks.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(c) Why is the memory or event important for the poet? Use the poem you have chosen to support your answer.",
+                            "Expect candidates to outline why the memory or event is important for the poet. Candidates should support their views with evidence from their chosen poem. Candidates may not choose the poem printed on the paper. Allow for a range of views. Allow a liberal interpretation of ‘important’. Reward clear focus, development of ideas and clear expression."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate explains clearly why the memory or event is important for the poet",
+                                        "• Good use of supporting evidence from the poem",
+                                        "• Writing well structured",
+                                        "• Clear expression",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [5,6,7,8],
+                                  "guidance": [
+                                        "• Gives a reasonable explanation why the memory or event is important for the poet",
+                                        "• Some use of supporting evidence from the poem",
+                                        "• Reasonably well structured",
+                                        "• Lapses in expression",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Little or no supporting evidence from the poem",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "d-impression",
+                      "label": "Mark by impression Ex 10 marks.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(d) Identify two images from your chosen poem and explain why you think the poet used these images.",
+                            "Expect candidates to select two images from their chosen poem and to explain why they think the poet uses these images. Reward candidates who demonstrate an understanding of imagery and who can identify specific types of image. Other responses may only identify visual aspects of a poem without identifying the type of image. Reward engagement with language and evidence that the candidate appreciates why poets make language choices. Reward an appreciation of the link between meaning and language choice. Candidates may not treat their two chosen images equally.",
+                            "Indicative material:",
+                            "• Poet uses images to help you to visualise the event",
+                            "• Images to encapsulate the theme",
+                            "• Uses them to recreate the mood at the time",
+                            "• Uses them to make the moment memorable for the reader",
+                            "• Uses these images because of their associations",
+                            "• Uses these images because of the impact of the language used",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate clearly identifies two images from the poem and explains why the poet used them",
+                                        "• Good use of supporting evidence from the poem",
+                                        "• Writing well structured",
+                                        "• Clear expression",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [5,6,7,8],
+                                  "guidance": [
+                                        "• Gives a reasonable explanation as to why the poet uses chosen images",
+                                        "• Some use of supporting evidence from the poem",
+                                        "• Reasonably well structured",
+                                        "• Lapses in expression",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Little or no supporting evidence from the poem",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b), (c) and (d) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, (b) gets one mark out of 3, and (c) and (d) each go in one band of their own grid.",
+                "(b): The scheme marks this answer by impression, out of the marks it prints, and prints no grid of bands: give your whole answer one mark. Its indicative material is examples of what can earn credit, not a checklist.",
+                "(c) and (d): The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q5-a", topicId: "jc-english-1-0", conceptId: "jc-english-words-bold-appear-postcards-printed-page",
+    section: "B", questionRef: "2023 OL Q5(a)",
+    questionText: "The following words in bold appear in the postcards printed on page ten. In the case of each word, show what the word means, as it is used in the postcards, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nCompanions\npeople she dislikes\npeople she admires\npeople she is travelling with\npeople she has known for years",
+    questionChoices: ["people she dislikes","people she admires","people she is travelling with","people she has known for years"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q5-a-1", kind: "point", verbatim: "people she is travelling with", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "postcards written by a young girl to her grandmother",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0739,
+                            0.1343,
+                            0.9257,
+                            0.8886
+                      ]
+                }
+          ],
+          "attribution": "Brennan, A. (adapted). As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q5-b", topicId: "jc-english-1-0", conceptId: "jc-english-words-bold-appear-postcards-printed-page-q5-b",
+    section: "B", questionRef: "2023 OL Q5(b)",
+    questionText: "The following words in bold appear in the postcards printed on page ten. In the case of each word, show what the word means, as it is used in the postcards, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nHues\nshapes\ncolours\nsizes\ntastes",
+    questionChoices: ["shapes","colours","sizes","tastes"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q5-b-1", kind: "point", verbatim: "colours", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "postcards written by a young girl to her grandmother",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0739,
+                            0.1343,
+                            0.9257,
+                            0.8886
+                      ]
+                }
+          ],
+          "attribution": "Brennan, A. (adapted). As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q5-c", topicId: "jc-english-1-0", conceptId: "jc-english-words-bold-appear-postcards-printed-page-q5-c",
+    section: "B", questionRef: "2023 OL Q5(c)",
+    questionText: "The following words in bold appear in the postcards printed on page ten. In the case of each word, show what the word means, as it is used in the postcards, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nEscapades\nadventures\nescapes\naccidents\nmistakes",
+    questionChoices: ["adventures","escapes","accidents","mistakes"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q5-c-1", kind: "point", verbatim: "adventures", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "postcards written by a young girl to her grandmother",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0739,
+                            0.1343,
+                            0.9257,
+                            0.8886
+                      ]
+                }
+          ],
+          "attribution": "Brennan, A. (adapted). As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q5-d", topicId: "jc-english-1-0", conceptId: "jc-english-words-bold-appear-postcards-printed-page-q5-d",
+    section: "B", questionRef: "2023 OL Q5(d)",
+    questionText: "The following words in bold appear in the postcards printed on page ten. In the case of each word, show what the word means, as it is used in the postcards, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nReliving\ndoing the same thing\ndoing the wrong thing\ndoing the right thing\ndoing something different",
+    questionChoices: ["doing the same thing","doing the wrong thing","doing the right thing","doing something different"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q5-d-1", kind: "point", verbatim: "doing the same thing", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "postcards written by a young girl to her grandmother",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0739,
+                            0.1343,
+                            0.9257,
+                            0.8886
+                      ]
+                }
+          ],
+          "attribution": "Brennan, A. (adapted). As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q5-e", topicId: "jc-english-1-0", conceptId: "jc-english-words-bold-appear-postcards-printed-page-q5-e",
+    section: "B", questionRef: "2023 OL Q5(e)",
+    questionText: "The following words in bold appear in the postcards printed on page ten. In the case of each word, show what the word means, as it is used in the postcards, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nAchieve\nto forget\nto reach\nto give up\nto exceed",
+    questionChoices: ["to forget","to reach","to give up","to exceed"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q5-e-1", kind: "point", verbatim: "to reach", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "postcards written by a young girl to her grandmother",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0739,
+                            0.1343,
+                            0.9257,
+                            0.8886
+                      ]
+                }
+          ],
+          "attribution": "Brennan, A. (adapted). As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, p.11 — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q6", topicId: "jc-english-1-0", conceptId: "jc-english-think-aisling-enjoyed-time-brazil-much",
+    section: "B", questionRef: "2023 OL Q6",
+    questionText: "Why do you think Aisling enjoyed her time in Brazil so much? Explain your answer with reference to the postcards on page ten.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10 marks.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to give reasons why Aisling’s time spent in Brazil was enjoyable to her. Responses should be based on material found in the texts. However, candidates could introduce related generic material about the pleasures of travel. Expect candidates to explain why they think the aspects identified would make the experience enjoyable. Reward focus, development of ideas and clarity of expression.",
+                            "Indicative material:",
+                            "• Wonderful scenery",
+                            "• New experiences",
+                            "• Wildlife",
+                            "• Adventurous challenges",
+                            "• Different culture",
+                            "• Following in her grandmother’s footsteps",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate clearly explains why they think Aisling enjoyed her trip",
+                                        "• Good use of supporting material",
+                                        "• Writing well structured",
+                                        "• Clear expression",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [5,6,7,8],
+                                  "guidance": [
+                                        "• Gives a reasonable explanation as to why they think Aisling enjoyed her trip",
+                                        "• Some use of supporting evidence from the postcards",
+                                        "• Reasonably well structured",
+                                        "• Lapses in expression",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Little or no supporting evidence from the postcards",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "postcards written by a young girl to her grandmother",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0739,
+                            0.1343,
+                            0.9257,
+                            0.8886
+                      ]
+                }
+          ],
+          "attribution": "Brennan, A. (adapted). As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, p.12 — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q7", topicId: "jc-english-1-0", conceptId: "jc-english-evidence-there-postcards-page-ten-show",
+    section: "B", questionRef: "2023 OL Q7",
+    questionText: "What evidence is there in the postcards on page ten to show that Aisling has a strong relationship with her grandmother? Explain your answer.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10 marks.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to use the text to show that Aisling had a strong relationship with her grandmother. Candidates should develop their ideas. Reward clear focus, development of ideas and clear expression.",
+                            "Indicative material:",
+                            "• The fact she sends her so many postcards",
+                            "• The fact that she is following her grandmother’s footsteps",
+                            "• She takes her grandmother’s advice",
+                            "• The love and affection are evident",
+                            "• She says the grandmother encouraged her",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate clearly explains why they think Aisling had a strong relationship with her grandmother",
+                                        "• Good use of supporting material",
+                                        "• Writing well structured",
+                                        "• Clear expression",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [5,6,7,8],
+                                  "guidance": [
+                                        "• Gives a reasonable explanation as to why they think Aisling had a strong relationship with her grandmother",
+                                        "• Some use of supporting evidence from the postcards",
+                                        "• Reasonably well structured",
+                                        "• Lapses in expression",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Little or no supporting evidence from the postcards",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "postcards written by a young girl to her grandmother",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0739,
+                            0.1343,
+                            0.9257,
+                            0.8886
+                      ]
+                }
+          ],
+          "attribution": "Brennan, A. (adapted). As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, p.13 — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q8", topicId: "jc-english-2-1", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-aisling-says-grandmother-thank-always-encouraging",
+    section: "B", questionRef: "2023 OL Q8",
+    questionText: "Aisling says to her grandmother, “Thank you for always encouraging me to follow my dreams and achieve my goals.” Using one of the images A, B or C below, write a conversation where one of the people encourages the other to follow their dreams and to achieve their goals.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15 marks.",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Candidates should base their response on one of the pictures only. Expect candidates to write a conversation between the two people in their chosen picture in which one person encourages the other to follow their dreams and to achieve their goals. Expect a variety of responses to this task with various dreams and goals. Reward appropriate register – encouragement. Candidates may use more colloquial expression. Reward natural, free-flowing dialogue."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate writes a convincing conversation based on one of the pictures, where one person encourages the other",
+                                        "• Writing well structured",
+                                        "• Clear / lively/ convincing expression",
+                                        "• Good sense of appropriate register",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Writes a reasonably good conversation based on one of the pictures, where one person encourages the other",
+                                        "• Reasonably well structured",
+                                        "• Lapses in expression",
+                                        "• Some sense of appropriate register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• No sense of appropriate register",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images A, B and C",
+          "title": "images A, B or C",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.0739,
+                            0.1862,
+                            0.9257,
+                            0.5134
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, p.14 — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q9", topicId: "jc-english-2-0", additionalTopicIds: ["jc-english-2-1"], conceptId: "jc-english-imagine-visiting-exciting-place-write-short",
+    section: "B", questionRef: "2023 OL Q9",
+    questionText: "Imagine that you are visiting an exciting place. Write a short postcard to a friend or family member about the adventures you are having.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10 marks.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Candidates are not required to write at length with this task. Better attempts may be succinct whilst addressing the purpose of the task. Candidates may model their response on the earlier texts provided. Allow for a broad interpretation of ‘exciting place’. Reward use of appropriate register and tone."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate writes an interesting postcard to a friend or family member about their visit to an exciting place",
+                                        "• Writing well structured",
+                                        "• Clear / lively/ convincing expression",
+                                        "• Good sense of appropriate register",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [5,6,7,8],
+                                  "guidance": [
+                                        "• Candidate writes a postcard to a friend or family member about their visit to an exciting place",
+                                        "• Reasonably well structured",
+                                        "• Lapses in expression",
+                                        "• Some sense of appropriate register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• No sense of appropriate register",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, pp.15-17 — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q10", topicId: "jc-english-1-1", conceptId: "jc-english-choose-novel-studied",
+    section: "B", questionRef: "2023 OL Q10(a)–(d)",
+    stem: "Read all parts of this question carefully before starting your answer.",
+    questionText: "(a) Choose a novel you have studied.\n(b) Write a description of the place where the novel was set.\n(c) Choose a character from the novel. Explain how living in the place you have described affected your chosen character.\n(d) Would you like to live in this place with this character? Explain your answer.",
+    totalMarks: 25,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-1",
+                      "label": "title",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(a) Choose a novel you have studied."
+                      ]
+                },
+                {
+                      "id": "a-2",
+                      "label": "author",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "b-impression",
+                      "label": "Mark by impression Ex 7 marks.",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": [
+                            "(b) Write a description of the place where the novel was set.",
+                            "Expect candidates to write a description of the novel’s setting. Better responses will include not just the physical/factual aspects of the setting but also the mindsets, opinions, attitudes that prevail and help to shape the setting. Reward sustained focus, analysis and clear expression."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [7],
+                                  "guidance": [
+                                        "• Candidate writes a clear and detailed description of the chosen text’s setting",
+                                        "• Writing well structured",
+                                        "• Clear expression",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "• Description lacking in some areas",
+                                        "• Reasonably well structured",
+                                        "• Lapses in expression",
+                                        "• Some sense of appropriate register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• No sense of appropriate register",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "c-impression",
+                      "label": "Mark by impression Ex 8 marks.",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": [
+                            "(c) Choose a character from the novel. Explain how living in the place you have described, affected your chosen character.",
+                            "Expect candidates to clearly name their chosen character. In responding, candidates should explore the ways in which their chosen character’s life is influenced by the world that he/she lives in. Responses will vary depending on the text chosen. Reward focused, developed and well-expressed ideas.",
+                            "Indicative material:",
+                            "• Positive/negative influence",
+                            "• Positive/negative emotions",
+                            "• Creates challenges for character",
+                            "• Character does/does not overcome challenges",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "• Candidate clearly explains how character is affected by the place",
+                                        "• Ideas developed",
+                                        "• Writing well structured",
+                                        "• Clear expression",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "• Addresses the focus of the question to some extent",
+                                        "• Some development of ideas",
+                                        "• Reasonably well structured",
+                                        "• Lapses in expression",
+                                        "• Some sense of appropriate register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Little/no development",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• No sense of appropriate register",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "d-impression",
+                      "label": "Mark by impression Ex 8 marks.",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": [
+                            "(d) Would you like to live in this place with this character? Explain your answer.",
+                            "Candidates are free to respond that they would or would not like to live in this place with the character. They may identify reasons on both sides which is a valid response.",
+                            "Candidates may overlook the ‘with this character’ aspect of the question and focus solely on the place itself. Better responses will not. Reward focused and developed ideas, clearly expressed.",
+                            "Indicative material:",
+                            "• Not attractive due to negative attributes",
+                            "• Attractive due to positive attributes",
+                            "• Yes because of aspects relating to the chosen character and/or setting",
+                            "• No because of aspects relating to the chosen character and/or setting",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "• Candidate clearly explains why they would/would not like to live in place with chosen character",
+                                        "• Ideas developed",
+                                        "• Writing well structured",
+                                        "• Clear expression",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "• Addresses the focus of the question to some extent",
+                                        "• Some development of ideas",
+                                        "• Reasonably well structured",
+                                        "• Lapses in expression",
+                                        "• Some sense of appropriate register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Little/no development",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• No sense of appropriate register",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b), (c) and (d) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, and (b), (c) and (d) each go in one band of their own grid.",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q11-a", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-who-directed-film-apollo",
+    section: "C", questionRef: "2023 OL Q11(a)",
+    questionText: "Who directed the film Apollo 11?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q11-a-1", kind: "criterion", verbatim: "Todd Douglas Miller", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section C",
+          "title": "Apollo 11",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.0739,
+                            0.1403,
+                            0.9257,
+                            0.8688
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q11-b", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-who-became-household-names-after-apollo",
+    section: "C", questionRef: "2023 OL Q11(b)",
+    questionText: "Who became household names after the Apollo 11 mission?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q11-b-1", kind: "criterion", verbatim: "Neil Armstrong", marks: 1 },
+    { id: "q11-b-2", kind: "criterion", verbatim: "Buzz Aldrin", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section C",
+          "title": "Apollo 11",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.0739,
+                            0.1403,
+                            0.9257,
+                            0.8688
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q11-c", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-was-apollo-most-celebrated-mission-nasa",
+    section: "C", questionRef: "2023 OL Q11(c)",
+    questionText: "Why was Apollo 11 the most celebrated mission for NASA?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q11-c-1", kind: "criterion", verbatim: "first human mission to land on moon or words to that effect", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section C",
+          "title": "Apollo 11",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.0739,
+                            0.1403,
+                            0.9257,
+                            0.8688
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, p.18 — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q11-d", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-write-paragraph-describing-image-film-poster",
+    section: "C", questionRef: "2023 OL Q11(d)",
+    questionText: "Write a paragraph describing the image in the film poster on page twenty.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10 marks.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to describe the film poster. Reward evidence of good visual literacy skills. Reward analysis of light, colour, imagery, framing etc. Reward clear focus and expression."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate writes a detailed paragraph describing the film poster",
+                                        "• Writing well structured",
+                                        "• Clear expression",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [5,6,7,8],
+                                  "guidance": [
+                                        "• Paragraph lacks descriptive detail",
+                                        "• Reasonably well structured",
+                                        "• Lapses in expression",
+                                        "• Some sense of appropriate register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• No sense of appropriate register",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section C",
+          "title": "Apollo 11",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.0739,
+                            0.1403,
+                            0.9257,
+                            0.8688
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q12-a", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-name-film",
+    section: "C", questionRef: "2023 OL Q12(a)",
+    stem: "Look again at the film poster and information on page twenty. Answer the following questions by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+    questionText: "What is the name of the film?\nApollo Eleven\nApollo Seven\nApollo Two\nApollo Even",
+    questionChoices: ["Apollo Eleven","Apollo Seven","Apollo Two","Apollo Even"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q12-a-1", kind: "point", verbatim: "Apollo Eleven", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section C",
+          "title": "Apollo 11",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.0739,
+                            0.1403,
+                            0.9257,
+                            0.8688
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q12-b", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-did-each-reviewer-award-film",
+    section: "C", questionRef: "2023 OL Q12(b)",
+    stem: "Look again at the film poster and information on page twenty. Answer the following questions by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+    questionText: "What did each reviewer award the film?\ntwenty stars\neleven stars\nfive stars\ntwenty-five stars",
+    questionChoices: ["twenty stars","eleven stars","five stars","twenty-five stars"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q12-b-1", kind: "point", verbatim: "five stars", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section C",
+          "title": "Apollo 11",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.0739,
+                            0.1403,
+                            0.9257,
+                            0.8688
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q12-c", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-year-did-apollo-mission-take-place",
+    section: "C", questionRef: "2023 OL Q12(c)",
+    stem: "Look again at the film poster and information on page twenty. Answer the following questions by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+    questionText: "In what year did the Apollo 11 mission take place?\nnineteen ninety-six\nnineteen sixteen\nnineteen sixty-six\nnineteen sixty-nine",
+    questionChoices: ["nineteen ninety-six","nineteen sixteen","nineteen sixty-six","nineteen sixty-nine"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q12-c-1", kind: "point", verbatim: "nineteen sixty-nine", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section C",
+          "title": "Apollo 11",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.0739,
+                            0.1403,
+                            0.9257,
+                            0.8688
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q12-d", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-date-july-did-armstrong-aldrin-land",
+    section: "C", questionRef: "2023 OL Q12(d)",
+    stem: "Look again at the film poster and information on page twenty. Answer the following questions by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+    questionText: "On what date in July did Armstrong and Aldrin land on the moon?\nthe tenth\nthe twelfth\nthe twentieth\nthe twenty-first",
+    questionChoices: ["the tenth","the twelfth","the twentieth","the twenty-first"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q12-d-1", kind: "point", verbatim: "the twentieth", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section C",
+          "title": "Apollo 11",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.0739,
+                            0.1403,
+                            0.9257,
+                            0.8688
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q12-e", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-age-rating-film-apollo",
+    section: "C", questionRef: "2023 OL Q12(e)",
+    stem: "Look again at the film poster and information on page twenty. Answer the following questions by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+    questionText: "What is the age rating for the film Apollo 11?\ntwelve\neighteen\nfifteen\nnone",
+    questionChoices: ["twelve","eighteen","fifteen","none"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q12-e-1", kind: "point", verbatim: "twelve", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section C",
+          "title": "Apollo 11",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.0739,
+                            0.1403,
+                            0.9257,
+                            0.8688
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, p.20 — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q13-a", topicId: "jc-english-2-0", additionalTopicIds: ["jc-english-2-1"], conceptId: "jc-english-headline-report",
+    section: "C", questionRef: "2023 OL Q13(a)",
+    stem: "Imagine you are a newspaper reporter. Write a headline and the opening paragraph of a report about Armstrong and Aldrin landing on the moon.",
+    questionText: "Headline for report",
+    totalMarks: 2,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "Award 2 marks for candidate who attempts something more eye-catching.",
+                            "Award 1 mark for standard response."
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme prints a mark for each kind of answer: give your answer the one that fits it, or 0 if it fits neither."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section C",
+          "title": "Apollo 11",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.0739,
+                            0.1403,
+                            0.9257,
+                            0.8688
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, p.20 — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q13-b", topicId: "jc-english-2-0", additionalTopicIds: ["jc-english-2-1"], conceptId: "jc-english-opening-paragraph-report",
+    section: "C", questionRef: "2023 OL Q13(b)",
+    stem: "Imagine you are a newspaper reporter. Write a headline and the opening paragraph of a report about Armstrong and Aldrin landing on the moon.",
+    questionText: "Opening paragraph of report",
+    totalMarks: 8,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 8 marks",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "• Candidate writes lively opening paragraph for newspaper report",
+                                        "• Writing well structured",
+                                        "• Clear and lively expression",
+                                        "• Good sense of register",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "• Candidate writes reasonably good opening paragraph for newspaper report",
+                                        "• Reasonably well structured",
+                                        "• Lapses in expression",
+                                        "• Some sense of appropriate register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• No sense of appropriate register",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section C",
+          "title": "Apollo 11",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.0739,
+                            0.1403,
+                            0.9257,
+                            0.8688
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2023 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Ordinary Level, p.21 — © State Examinations Commission.",
+    id: "jc-english-2023-ol-q14", topicId: "jc-english-1-4", additionalTopicIds: ["jc-english-2-0"], conceptId: "jc-english-name-film-studied",
+    section: "C", questionRef: "2023 OL Q14(a)–(b)",
+    questionText: "(a) Name a film you have studied.\n(b) You have been asked to create a radio advertisement for your studied film. Your advertisement should promote the film by referring to three things that you think would encourage people to watch the film. Write the text of a script for the advertisement.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-1",
+                      "label": "title of film",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(a) Name a film you have studied."
+                      ]
+                },
+                {
+                      "id": "a-2",
+                      "label": "the director",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "b-impression",
+                      "label": "Mark by impression Ex 13 marks.",
+                      "maxMarks": 13,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13],
+                      "guidance": [
+                            "(b) You have been asked to create a radio advertisement for your studied film. Your advertisement should promote the film by referring to three things that you think would encourage people to watch the film. Write the text of a script for the advertisement.",
+                            "Expect candidates to write a script advertising the film they have studied by highlighting three aspects of the film that they think would encourage people to watch the film. Reward use of appropriate language and register. Reward use of language that attempts to be persuasive. Candidates may include both dialogue and sound effects. Candidates may approach the format of the task in a variety of ways. Reward originality, quality of ideas and expression.",
+                            "Indicative material: Responses could focus on:",
+                            "• Characters",
+                            "• Plot",
+                            "• Message/theme",
+                            "• Relationships",
+                            "• Music/effects could be described",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [12,13],
+                                  "guidance": [
+                                        "• Candidate writes script for radio advertisement that would encourage people to see the film",
+                                        "• Writing well structured",
+                                        "• Clear, lively, appealing expression",
+                                        "• Good sense of register – particularly persuasive language",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8,9,10,11],
+                                  "guidance": [
+                                        "• Candidate writes reasonably good script with some good aspects",
+                                        "• Reasonably well structured",
+                                        "• Lapses in expression",
+                                        "• Some sense of appropriate register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• No sense of appropriate register",
+                                        "• Poor spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b) asks about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, and (b) goes in one band of its own grid.",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
 ];

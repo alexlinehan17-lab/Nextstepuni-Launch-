@@ -275,5 +275,105 @@
         "q11-c": ["jc-english-1-3", null, "three images for a film version of a studied poem"]
       }
     }
+  },
+  "2023": {
+    "higher": {
+      "sources": {
+        "A": {"label": "Section A", "title": "writing tips for creating characters in stories", "ack": "by:Acuna", "kind": "source-text"},
+        "B": {"label": "Section B", "title": "An Apology", "ack": "by:McGough", "kind": "source-text"},
+        "C": {"label": "Section C", "title": "Hamlet", "ack": "by:Shakespeare", "kind": "source-text"}
+      },
+      "uses": {
+        "A": ["q1"],
+        "B": ["q3", "q4"],
+        "C": ["q6-a", "q6-b", "q6-c", "q6-d", "q6-e"]
+      },
+      "pictures": {
+        "q8": {"label": "Graphic", "title": "Man in Hole", "ack": "p.22", "above": 0},
+        "q10": {"label": "Picture A and Picture B", "title": "picture A or picture B", "ack": "p.24", "above": 0}
+      },
+      "notCarried": {
+        "q5-a": "The picture beside the question (page 12) decorates it; the question asks about a studied poem.",
+        "q5-b": "The picture beside the question (page 12) decorates it; the question asks about a studied poem."
+      },
+      "joined": [],
+      "filing": {
+        "q1": ["jc-english-1-4", "jc-english-1-0", "printed writing tips applied to characters in a studied film"],
+        "q2": ["jc-english-1-4", null, "striking visual images in a key moment of a studied film"],
+        "q3": ["jc-english-1-3", null, "retells the printed narrative poem from the woman’s perspective"],
+        "q4": ["jc-english-1-3", null, "the two most appealing images in the printed poem"],
+        "q5-a": ["jc-english-1-3", null, "what a studied narrative poem reveals about people"],
+        "q5-b": ["jc-english-1-3", null, "imagery telling the personal story in a studied poem"],
+        "q6-a": ["jc-english-1-0", null, "multiple-choice comprehension of the printed Hamlet extract"],
+        "q6-b": ["jc-english-1-0", null, "multiple-choice: what Hamlet intends, from printed lines"],
+        "q6-c": ["jc-english-1-0", null, "multiple-choice: best explanation of printed lines"],
+        "q6-d": ["jc-english-1-0", null, "meaning of Hamlet’s closing line in the printed extract"],
+        "q6-e": ["jc-english-1-0", "jc-english-1-2", "staging the printed extract’s ghost for a modern audience"],
+        "q7": ["jc-english-1-2", ["jc-english-1-1", "jc-english-2-0"], "talk on good storytelling in the studied play or a novel"],
+        "q8": ["jc-english-2-1", "jc-english-1-6", "plot summary shaped by the printed Man in Hole graphic"],
+        "q9": ["jc-english-2-3", null, "punctuating three lines of direct speech"],
+        "q10": ["jc-english-2-1", "jc-english-1-6", "opening paragraph of a story from a printed picture"]
+      }
+    },
+    "ordinary": {
+      "sources": {
+        "A": {"label": "Section A", "title": "Summer Goes", "ack": "by:Hoban", "kind": "source-text"},
+        "B": {"label": "Section B", "title": "postcards written by a young girl to her grandmother", "ack": "by:Brennan", "kind": "source-text"},
+        "C": {"label": "Section C", "title": "Apollo 11", "ack": "p.20", "ackKind": "image", "kind": "source-illustration"}
+      },
+      "uses": {
+        "A": ["q1-a", "q1-b", "q1-c", "q1-d", "q1-e", "q2"],
+        "B": ["q5-a", "q5-b", "q5-c", "q5-d", "q5-e", "q6", "q7"],
+        "C": ["q11-a", "q11-b", "q11-c", "q11-d", "q12-a", "q12-b", "q12-c", "q12-d", "q12-e", "q13-a", "q13-b"]
+      },
+      "pictures": {
+        "q8": {"label": "Images A, B and C", "title": "images A, B or C", "ack": "p.14", "above": 0}
+      },
+      "notCarried": {
+        "q3": "The picture under the question (page 6) decorates it; the question asks about the student’s own feelings.",
+        "q9": "The postcard drawn under the question (page 16) is the space to write in; the card asks for the postcard itself.",
+        "q14-b": "The cartoon beside the question (page 24) decorates it; the question asks about a studied film."
+      },
+      "joined": [4, 10, 14],
+      "filing": {
+        "q1-a": ["jc-english-1-3", null, "nouns in the printed poem"],
+        "q1-b": ["jc-english-1-3", null, "verbs in the printed poem"],
+        "q1-c": ["jc-english-1-3", null, "two rhyming lines from the printed poem"],
+        "q1-d": ["jc-english-1-3", null, "the simile in the printed poem"],
+        "q1-e": ["jc-english-1-3", null, "personification in the printed poem"],
+        "q2": ["jc-english-1-3", null, "theme or message of the printed poem, with evidence"],
+        "q3": ["jc-english-2-1", null, "diary entry: personal writing"],
+        "q4-a": ["jc-english-1-3", null, "names a studied poem about a memory or event"],
+        "q4-b": ["jc-english-1-3", null, "the important memory or event, in one sentence"],
+        "q4-c": ["jc-english-1-3", null, "why the memory or event mattered to the poet"],
+        "q4-d": ["jc-english-1-3", null, "two images from the studied poem and why"],
+        "q5-a": ["jc-english-1-0", null, "word meaning in the printed postcards"],
+        "q5-b": ["jc-english-1-0", null, "word meaning in the printed postcards"],
+        "q5-c": ["jc-english-1-0", null, "word meaning in the printed postcards"],
+        "q5-d": ["jc-english-1-0", null, "word meaning in the printed postcards"],
+        "q5-e": ["jc-english-1-0", null, "word meaning in the printed postcards"],
+        "q6": ["jc-english-1-0", null, "why Aisling enjoyed Brazil, from the printed postcards"],
+        "q7": ["jc-english-1-0", null, "evidence of Aisling’s bond with her grandmother, from the postcards"],
+        "q8": ["jc-english-2-1", "jc-english-1-6", "conversation about following dreams, from a printed image"],
+        "q9": ["jc-english-2-0", "jc-english-2-1", "postcard about adventures in an imagined exciting place"],
+        "q10-a": ["jc-english-1-1", null, "names a studied novel"],
+        "q10-b": ["jc-english-1-1", null, "description of the setting of a studied novel"],
+        "q10-c": ["jc-english-1-1", null, "the setting’s effect on a character in a studied novel"],
+        "q10-d": ["jc-english-1-1", null, "whether to live in the setting with the character"],
+        "q11-a": ["jc-english-1-0", "jc-english-1-6", "retrieves the director from the printed poster"],
+        "q11-b": ["jc-english-1-0", "jc-english-1-6", "retrieves who became household names, from the poster"],
+        "q11-c": ["jc-english-1-0", "jc-english-1-6", "why Apollo 11 was celebrated, from the printed information"],
+        "q11-d": ["jc-english-1-0", "jc-english-1-6", "describes the image in the printed film poster"],
+        "q12-a": ["jc-english-1-0", "jc-english-1-6", "retrieves a fact from the printed film poster"],
+        "q12-b": ["jc-english-1-0", "jc-english-1-6", "retrieves a fact from the printed film poster"],
+        "q12-c": ["jc-english-1-0", "jc-english-1-6", "retrieves a fact from the printed film poster"],
+        "q12-d": ["jc-english-1-0", "jc-english-1-6", "retrieves a fact from the printed film poster"],
+        "q12-e": ["jc-english-1-0", "jc-english-1-6", "retrieves a fact from the printed film poster"],
+        "q13-a": ["jc-english-2-0", "jc-english-2-1", "headline for a news report on the moon landing"],
+        "q13-b": ["jc-english-2-0", "jc-english-2-1", "opening paragraph of a news report on the moon landing"],
+        "q14-a": ["jc-english-1-4", null, "names a studied film"],
+        "q14-b": ["jc-english-1-4", "jc-english-2-0", "radio advertisement script for a studied film"]
+      }
+    }
   }
 }

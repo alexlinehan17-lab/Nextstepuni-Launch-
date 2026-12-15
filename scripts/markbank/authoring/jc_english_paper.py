@@ -54,7 +54,10 @@ FURNITURE = re.compile(
     r'^(Junior Cycle Final Examination \d{4}|English\s+[–-]\s+(Higher|Ordinary) [Ll]evel|\d{1,2}|'
     r'Additional writing space\..*|Optional Rough Work|Suggested time for Section [A-H]: \d+ minutes|'
     r'Answering space for this question continues on page \d+\.|Do not write on this page|'
-    r'This question continues on the next page\.?)$')
+    r'This question continues on the next page\.?|Answer space for part \([a-h]\))$')  # 2023 HL Q5's box label
+# 2023 HL Q8: "Starting with Step 1 below" and its first answer box opens "Step 1: It was an ordinary day for Alex
+# until…": the opening line the answer starts from. The empty "Step 2:" and "Step 3:" are box labels.
+STEP_PROMPT = re.compile(r'^Step \d+: \S.*$')
 
 
 def paper_path(year, level, kind='exampapers'):
@@ -209,16 +212,21 @@ def read(year, level):
         shapes = page_shapes(page)
         lines = []
         for line in page_lines(page, pno):
-            if FURNITURE.match(line.text) and (line.y0 > 740 or line.text.startswith(('Additional', 'Optional', 'Suggested', 'Answering', 'Do not', 'This question'))):
+            if FURNITURE.match(line.text) and (line.y0 > 740 or line.text.startswith(('Additional', 'Optional', 'Suggested', 'Answering', 'Do not', 'This question', 'Answer space'))):
                 continue
             if inside(line, shapes['boxes']) or inside(line, shapes['strips']):
-                if is_label(line) or any(is_label(k) and abs(k.y0 - line.y0) < 3 for k in lines[-1:]) and line.bold:
+                if STEP_PROMPT.match(line.text):
+                    lines.append(line)
+                elif is_label(line) or any(is_label(k) and abs(k.y0 - line.y0) < 3 for k in lines[-1:]) and line.bold:
                     # 2025 OL Q12(c) prints "(c)   Book Review" at the top of its own answer box.
                     lines.append(line)
                 continue
             if (len(line.text.split()) <= 4 and not line.text.endswith(('.', '?', '!')) and not line.text.startswith('•')
                     and any(0 <= b.y0 - line.y1 < 16 and b.x0 - 5 <= line.x0 <= b.x1 for b in shapes['boxes'])
-                    and not LABEL.match(line.text) and not QUESTION.match(line.text) and not MARKS.match(line.text)):
+                    and not LABEL.match(line.text) and not QUESTION.match(line.text) and not MARKS.match(line.text)
+                    and not any(LABEL.fullmatch(k.text) and is_label(k) and abs(k.y0 - line.y0) < 3 for k in lines[-1:])):
+                # (2023 OL Q13 prints "(a)   Headline for report" over its box: beside a part's letter, the words are
+                # the part's ask)
                 continue  # an answer area's printed label just above it ("Scene 1", "Title of film:")
             lines.append(line)
         pages.append({'no': pno, 'w': page.rect.width, 'h': page.rect.height, 'lines': lines, **shapes})
@@ -312,6 +320,9 @@ def census(year, level):
         # A plain line.
         if CAPTION.match(line.text):
             continue  # a picture's printed label; the crop carries it
+        if re.fullmatch(r'[A-E]', line.text) and any(
+                r.y0 - 4 <= line.y0 <= r.y1 and r.x0 - 12 <= line.x1 and line.x0 <= r.x1 + 12 for r in pg['images']):
+            continue  # 2023 OL Q8 letters its three pictures "A", "B", "C" beside each one: the crop carries them
         if owner is None:
             if current_source is None:
                 continue  # cover page, instructions page
@@ -321,9 +332,9 @@ def census(year, level):
             # Stem of the question (lines before its first letter), or the
             # whole ask when it has no letters. Its words are on its header's
             # page; a line on a later page before the next header is not it.
-            if pg['no'] != owner['page']:
+            if pg['no'] != owner['page'] and not STEP_PROMPT.match(line.text):
                 owner.setdefault('overflow', []).append(line)
-                continue
+                continue  # (2023 HL Q8's "Step 1: ..." opens its answer box on the next page: the ask's own line)
             if line.text.startswith('•'):
                 owner['bullets'].append(line.text)
             owner['stem'].append(line)

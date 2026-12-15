@@ -3256,4 +3256,1039 @@ export const CARDS: SecCard[] = [
           ]
     },
   } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level, pp.5-6 — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q1", topicId: "jc-english-1-4", additionalTopicIds: ["jc-english-1-0"], conceptId: "jc-english-choose-film-studied-choose-two-tips",
+    section: "A", questionRef: "2023 HL Q1",
+    questionText: "Choose a film you have studied.\n\nChoose two of the tips on page 3 that you think apply to characters in a film you have studied. With reference to your studied film, describe how these tips apply. In your answer you may refer to one character or more than one character.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 20 marks.",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Title of film:",
+                            "Director:",
+                            "Expect candidates to describe how any two of the tips featured apply to a character or characters in a film they have studied. Expect candidates to describe how the tips relate to the actions and experiences of characters chosen. Reward focused, clear, developed and well-expressed writing.",
+                            "Indicative material:",
+                            "• Character(s) show great determination to try to succeed but may not",
+                            "• Character(s) face obstacles which challenge characters and make audience relate to them",
+                            "• Character(s) hold strong views which make them interesting",
+                            "• Character(s) display emotions making them more credible",
+                            "• The ultimate fate of the character(s) is interesting – affecting audience’s view of them",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [18,19,20],
+                                  "guidance": [
+                                        "• Candidate clearly describes how two of the tips apply to a character or characters in their chosen film – maintains a focus on the application of their chosen tips",
+                                        "• Develops ideas in detail, using supporting evidence",
+                                        "• Clear and proficient expression",
+                                        "• Writing structured coherently",
+                                        "• Uses spelling and written punctuation proficiently."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "• Maintains focus on chosen tips in the main, loses focus at times",
+                                        "• Provides some development of ideas and some supporting evidence",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – losing some structure",
+                                        "• Uses spelling and written punctuation reasonably well."
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10],
+                                  "guidance": [
+                                        "• Struggles to focus on task, lapses into summary",
+                                        "• Provides little development of ideas, little or no support",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Writes with multiple errors of spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "writing tips for creating characters in stories",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1561,
+                            0.9257,
+                            0.821
+                      ]
+                }
+          ],
+          "attribution": "Acuna, Kirsten. 22 Storytelling Tips For Writers From A Pixar Storyboard Artist. As printed in the SEC Junior Cycle English 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level, pp.6-7 — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q2", topicId: "jc-english-1-4", conceptId: "jc-english-film-directors-often-create-key-moments",
+    section: "A", questionRef: "2023 HL Q2",
+    questionText: "Film directors often create key moments through the use of striking visual images. With reference to one or more key moment(s) from the film you have studied, explain how the director’s use of striking visual images makes your chosen moment(s) engaging for the viewer.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 20 marks.",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Expect candidates to analyse how key moments are made engaging for the audience through the use of striking visual imagery in the film they have studied. Allow for a liberal interpretation of ‘striking’. Candidates may refer to many different visual aspects of the film. Expect a variety of approaches to the task with some candidates offering in-depth analysis of a few key moments and others analysing numerous moments and treating them with less development. Judge each piece of work on its own merits. Reward candidates who show an awareness of how films tell their stories/add meaning, through images. Reward focus, clarity and well-expressed ideas.",
+                            "Indicative material:",
+                            "Striking visual imagery:",
+                            "• Adds to the dramatic quality of the moment",
+                            "• Can influence the audience’s response",
+                            "• Intensifies focus on a character / event / object of importance",
+                            "• Creates a particular mood",
+                            "• Can be of aesthetic quality",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [18,19,20],
+                                  "guidance": [
+                                        "• Candidate clearly explains how a key moment or moments in the film is/are made more engaging through the use of striking visual imagery – Maintains focus on task",
+                                        "• Ideas well developed",
+                                        "• Uses supportive evidence effectively",
+                                        "• Clear and proficient expression",
+                                        "• Writing coherently structured",
+                                        "• Uses spelling and written punctuation proficiently."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "• Addresses the task in the main with some loss of focus",
+                                        "• Provides some development of ideas and some supporting evidence",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – losing some structure",
+                                        "• Uses spelling and written punctuation reasonably well."
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10],
+                                  "guidance": [
+                                        "• Struggles to focus on task, lapses into summary",
+                                        "• Provides little development of ideas, little or no support",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Writes with multiple errors of spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level, pp.8-9 — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q3", topicId: "jc-english-1-3", conceptId: "jc-english-narrative-poem-hear-story-man-perspective",
+    section: "B", questionRef: "2023 HL Q3",
+    questionText: "In this narrative poem we hear the story from the man’s perspective. Tell the story from the woman’s perspective. Write in the first person.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10 marks.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to use details from the poem to tell the story of the events described from the perspective of the woman in the relationship. Reward evidence of an understanding of what has occurred. Reward attempts to engage with the woman’s emotional response to events. Reward focus, clarity and appropriate expression. Candidate should write in the first person. Expect a variety of approaches including highly creative ones. Candidates may have the woman talking to herself or addressing the poet.",
+                            "Indicative material:",
+                            "Candidate from the viewpoint of the woman:",
+                            "• Describes woman’s thoughts through the narrative of the poem",
+                            "• Responds to the decision taken by the poet",
+                            "• Describes woman’s feelings",
+                            "• Verbally attacks poet",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate gives an account of events from the woman’s perspective, convincingly entering the thought- process and feelings of the woman in the poem",
+                                        "• Insightful – based on the poem",
+                                        "• Clear and proficient expression",
+                                        "• Strong sense of register/voice",
+                                        "• Writing well organised",
+                                        "• Uses spelling and written punctuation proficiently."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [5,6,7,8],
+                                  "guidance": [
+                                        "• Gives an account from the woman’s perspective with some insight into her thoughts and feelings",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Some sense of register",
+                                        "• Writes in an organised manner at times – losing some structure",
+                                        "• Uses spelling and written punctuation reasonably well."
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "• Shows little evidence of understanding the task or the poem itself",
+                                        "• Few if any insights into the woman’s thoughts and feelings",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Writes with multiple errors of spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "An Apology",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.0739,
+                            0.1414,
+                            0.9257,
+                            0.6542
+                      ]
+                }
+          ],
+          "attribution": "McGough, Roger. An Apology. Collected Poems. London: Penguin Books, 2004. As printed in the SEC Junior Cycle English 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q4", topicId: "jc-english-1-3", conceptId: "jc-english-roger-mcgough-uses-vivid-imagery-poem",
+    section: "B", questionRef: "2023 HL Q4",
+    questionText: "Roger McGough uses vivid imagery in this poem. Identify the two images that appealed to you the most. Explain your choices with reference to the poem.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15 marks.",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to identify two images from the poem and to explain why their chosen images appealed to them most. Candidates are free to choose any images from the poem. Allow for a broad interpretation of ‘imagery’. Reward responses that are convincing and that demonstrate an awareness of how language techniques are employed by poets with effect. Reward focus, clarity, development of ideas and clear expression."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate explains clearly why two images from the poem appealed to them showing good insight – demonstrating a good understanding of impactful use of language in poetry",
+                                        "• Ideas well-developed",
+                                        "• Ideas well-supported",
+                                        "• Clear and proficient expression",
+                                        "• Writing well organised",
+                                        "• Uses spelling and written punctuation proficiently."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Explains why two images from the poem appealed to them showing some insight",
+                                        "• Some development of thought",
+                                        "• Some supportive evidence",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – losing some structure",
+                                        "• Uses spelling and written punctuation reasonably well."
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Struggles to understand the task – drifts into summary",
+                                        "• Few if any insights",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Writes with multiple errors of spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "An Apology",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.0739,
+                            0.1414,
+                            0.9257,
+                            0.6542
+                      ]
+                }
+          ],
+          "attribution": "McGough, Roger. An Apology. Collected Poems. London: Penguin Books, 2004. As printed in the SEC Junior Cycle English 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q5-a", topicId: "jc-english-1-3", conceptId: "jc-english-outline-happens-chosen-poem-explain-poem",
+    section: "B", questionRef: "2023 HL Q5(a)",
+    stem: "Read all parts of this question carefully before writing your answers in the appropriate spaces below. You may not use the poem printed on this paper when answering this question.\n\nNarrative poems often tell interesting personal stories. Choose a poem you have studied that tells a personal story.",
+    questionText: "Outline what happens in your chosen poem and explain what the poem reveals to you about people. Support your response using suitable quotation from the poem.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10 marks.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to outline what happens in their chosen poem and to explain what the poem reveals to them about people through the narrative in that poem. Reward candidates who address the term ‘reveals to you about people’ as opposed to candidates who merely summarise the poem. Reward candidates who explore the insights to be gained from the poem chosen. Reward candidates who support their response with quotation from the poem. Reward focus, clarity, coherence and well-expressed material."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate clearly outlines what happens in their chosen poem and explains what it reveals to them about people",
+                                        "• Clear and proficient expression",
+                                        "• Writing well organised",
+                                        "• Uses spelling and written punctuation proficiently."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [5,6,7,8],
+                                  "guidance": [
+                                        "• Some sense that their chosen poem reveals something about people",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – losing some structure",
+                                        "• Uses spelling and written punctuation reasonably well."
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "• Struggles to understand the task – drifts into summary",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Writes with multiple errors of spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level, pp.11-12 — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q5-b", topicId: "jc-english-1-3", conceptId: "jc-english-view-poet-use-imagery-effectively-tell",
+    section: "B", questionRef: "2023 HL Q5(b)",
+    stem: "Read all parts of this question carefully before writing your answers in the appropriate spaces below. You may not use the poem printed on this paper when answering this question.\n\nNarrative poems often tell interesting personal stories. Choose a poem you have studied that tells a personal story.",
+    questionText: "In your view, does the poet use imagery effectively to tell the personal story? Explain your answer using suitable quotation from the poem.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15 marks.",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to engage with the poet’s use of imagery in their chosen poem to tell the personal story. Candidates are free to argue that the poet’s use of imagery is or is not effective. In either case, reward well-developed and supported ideas. Reward focus, clarity, coherence and well-expressed material.",
+                            "Indicative material:",
+                            "• Imagery allowed reader to picture the scene",
+                            "• Imagery was powerful and dramatic",
+                            "• Imagery was emotive",
+                            "• Imagery created particular mood",
+                            "• Imagery encapsulated the theme",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate analyses whether the poet uses imagery effectively to tell the personal story",
+                                        "• Ideas well-developed",
+                                        "• Ideas supported",
+                                        "• Clear and proficient expression",
+                                        "• Writing well organised",
+                                        "• Uses spelling and written punctuation proficiently."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Some engagement with how effective the poet’s use of imagery is to tell a personal story",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – losing some structure",
+                                        "• Uses spelling and written punctuation reasonably well."
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Little if any engagement with how effective the poet’s use of imagery is to tell a personal story – lapses into summary",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence",
+                                        "• Writes with multiple errors of spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q6-a", topicId: "jc-english-1-0", conceptId: "jc-english-hamlet-father-was-describe-world-now",
+    section: "C", questionRef: "2023 HL Q6(a)",
+    stem: "In the case of parts (a) to (c), indicate the correct answer by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+    questionText: "If Hamlet’s father was to describe the world he now inhabits, how would Hamlet react?\nHamlet would be horrified.\nHamlet would be comforted.\nHamlet would want to join him.",
+    questionChoices: ["Hamlet would be horrified.","Hamlet would be comforted.","Hamlet would want to join him."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q6-a-1", kind: "point", verbatim: "Hamlet would be horrified.", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "Hamlet",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.0739,
+                            0.1489,
+                            0.9257,
+                            0.8511
+                      ]
+                }
+          ],
+          "attribution": "Shakespeare, William. Hamlet, Arden. London: Bloomsbury, 2016. As printed in the SEC Junior Cycle English 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q6-b", topicId: "jc-english-1-0", conceptId: "jc-english-according-lines-hamlet-intend-haste-know",
+    section: "C", questionRef: "2023 HL Q6(b)",
+    stem: "In the case of parts (a) to (c), indicate the correct answer by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+    questionText: "According to the following lines what does Hamlet intend to do:\nHaste me to know’t, that I, with wings as swift As meditation or the thoughts of love, May sweep to my revenge. (Lines 18 – 20)?\nHe will take action speedily.\nHe will think about his next move very carefully.\nHe will get away from this ghost as quickly as possible.",
+    questionChoices: ["He will take action speedily.","He will think about his next move very carefully.","He will get away from this ghost as quickly as possible."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q6-b-1", kind: "point", verbatim: "He will take action speedily.", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "Hamlet",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.0739,
+                            0.1489,
+                            0.9257,
+                            0.8511
+                      ]
+                }
+          ],
+          "attribution": "Shakespeare, William. Hamlet, Arden. London: Bloomsbury, 2016. As printed in the SEC Junior Cycle English 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q6-c", topicId: "jc-english-1-0", conceptId: "jc-english-best-explanation-lines-whole-ear-denmark",
+    section: "C", questionRef: "2023 HL Q6(c)",
+    stem: "In the case of parts (a) to (c), indicate the correct answer by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+    questionText: "Which one of the following is the best explanation of the lines:\nSo the whole ear of Denmark Is by a forged process of my death Rankly abused. (Lines 24 – 26)?\nHamlet’s father’s death is a hot topic of conversation in Denmark.\nThe people of Denmark are outraged by Hamlet’s father’s death.\nThe people of Denmark have been lied to about how Hamlet’s father died.",
+    questionChoices: ["Hamlet’s father’s death is a hot topic of conversation in Denmark.","The people of Denmark are outraged by Hamlet’s father’s death.","The people of Denmark have been lied to about how Hamlet’s father died."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q6-c-1", kind: "point", verbatim: "The people of Denmark have been lied to about how Hamlet’s father died.", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "Hamlet",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.0739,
+                            0.1489,
+                            0.9257,
+                            0.8511
+                      ]
+                }
+          ],
+          "attribution": "Shakespeare, William. Hamlet, Arden. London: Bloomsbury, 2016. As printed in the SEC Junior Cycle English 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level, pp.13-14 — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q6-d", topicId: "jc-english-1-0", conceptId: "jc-english-explain-think-hamlet-means-when-says",
+    section: "C", questionRef: "2023 HL Q6(d)",
+    questionText: "Explain what you think Hamlet means when he says: ‘O my prophetic soul! My uncle?’ at the end of the extract.",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 6 marks using the table below.",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Expect candidates essentially to explain the fact that Hamlet’s uncle has been accused of murdering his father. They may in addition refer to the fact that this has consequences for Hamlet himself. They may suggest that Hamlet is asserting that this was something he foresaw or predicted. They may reference Hamlet’s shock at the news."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Very good attempt",
+                                  "marks": [6],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [4,5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [1,2,3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "Hamlet",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.0739,
+                            0.1489,
+                            0.9257,
+                            0.8511
+                      ]
+                }
+          ],
+          "attribution": "Shakespeare, William. Hamlet, Arden. London: Bloomsbury, 2016. As printed in the SEC Junior Cycle English 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level, p.14 — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q6-e", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-2"], conceptId: "jc-english-portraying-ghosts-stage-challenging-theatre-directors",
+    section: "C", questionRef: "2023 HL Q6(e)",
+    questionText: "Portraying ghosts on stage is challenging for theatre directors. Describe one way a ghost could be represented effectively on stage for a modern audience.",
+    totalMarks: 8,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 8 marks.",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": [
+                            "Expect candidates to describe one approach to presenting a ghost on stage. Suggestions should address the effectiveness of the approach proposed in relation to how it is received by a modern audience. Candidates are free to base their answer on the extract on the paper or provide a more generic presentation of a ghost. Reward evidence of knowledge of stagecraft.",
+                            "Indicative material:",
+                            "• Use of lighting",
+                            "• Use of sound effects",
+                            "• Use of other visual effects",
+                            "• Use of make up",
+                            "• Combinations of above",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Very good attempt",
+                                  "marks": [7,8],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [4,5,6],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [1,2,3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "Hamlet",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.0739,
+                            0.1489,
+                            0.9257,
+                            0.8511
+                      ]
+                }
+          ],
+          "attribution": "Shakespeare, William. Hamlet, Arden. London: Bloomsbury, 2016. As printed in the SEC Junior Cycle English 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level, pp.14-16 — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q7", topicId: "jc-english-1-2", additionalTopicIds: ["jc-english-1-1","jc-english-2-0"], conceptId: "jc-english-study-english-junior-cycle-been-asked",
+    section: "C", questionRef: "2023 HL Q7",
+    questionText: "Following your study of English for Junior Cycle, you have been asked to give a talk to a group of young readers about:\nThe Art of Good Storytelling. Write the text of the talk you would deliver, discussing at least three aspects of the art of good storytelling in either the prescribed Shakespearean play or one of the novels that you have studied.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark",
+                      "maxMarks": 35,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35],
+                      "guidance": [
+                            "Expect candidates to maintain focus on their studied material discussing the three aspects of good storytelling they have identified. The answer may be framed as a talk. Candidates must refer to either the Shakespearean play or a novel they have studied. Expect a variety of approaches; candidates are free to engage with any three elements that could enhance the telling of a story. Better candidates could engage with the notion of storytelling as an art. Candidates are free to critique aspects of storytelling in their chosen novel or play. Reward focus, clarity, the development of ideas and the use of a register appropriate to a talk to a group of young readers.",
+                            "Where a candidate misinterprets the direction that they must refer to ‘either the Shakespearean play or a novel they have studied’ and uses the unstudied extract on ‘Hamlet’ or a text that is not on the prescribed list of Shakespearian plays or prescribed novels, refer the issue to your advisor.",
+                            "Indicative material:",
+                            "Good storytelling may incorporate",
+                            "• Creating good characters",
+                            "• Exploring interesting themes",
+                            "• Exploring/developing interesting relationships",
+                            "• Realism/fantasy",
+                            "• Creating interesting settings, relationships",
+                            "• Interesting staging",
+                            "• Creating mood/atmosphere",
+                            "• Creating work of aesthetic quality",
+                            "• Inspiring real emotions in characters and readers/audience",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [32,33,34,35],
+                                  "guidance": [
+                                        "• Candidate successfully analyses the art of good storytelling through an exploration of aspects of the studied text",
+                                        "• Candidate frames the answer as a talk to a group of young readers",
+                                        "• Develops ideas in detail, using supporting evidence from the studied text",
+                                        "• Clear and proficient expression",
+                                        "• Writing structured coherently with good awareness of the structure of a talk",
+                                        "• Uses spelling and written punctuation proficiently."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [19,20,21,22,23,24,25,26,27,28,29,30,31],
+                                  "guidance": [
+                                        "• Maintains focus on the task in the main, loses focus at times",
+                                        "• Provides some development of ideas and some supporting evidence",
+                                        "• Has reasonably good expression, with some lapses",
+                                        "• Writes in an organised manner at times – losing some structure, some awareness of the structure of a talk",
+                                        "• Uses spelling and written punctuation reasonably well."
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],
+                                  "guidance": [
+                                        "• Struggles to focus on task, lapses into summary",
+                                        "• Provides little development of ideas, little or no support",
+                                        "• Has poor expression, with many lapses",
+                                        "• Writes with little structure or coherence, no awareness of the structure of a talk",
+                                        "• Writes with multiple errors of spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level, p.17 — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q8", topicId: "jc-english-2-1", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-all-well-written-stories-shape-structure",
+    section: "D", questionRef: "2023 HL Q8",
+    questionText: "All well-written stories have a shape or structure. One popular shape for a story is called the Man in Hole shape. Study the graphic image below which illustrates the three steps that a typical Man in Hole story takes. Complete the task that follows.\n\nStarting with Step 1 below, outline a plot summary for a story using the three steps presented in the Man in Hole graphic above.\n\nStep 1: It was an ordinary day for Alex until…",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10 marks.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to give a brief outline of a story, using the given opening line, which follows the structure of the ‘man in hole’ story arc. In effect something bad must happen followed by a change in circumstance (possibly a light bulb moment) that leaves the character better off than at the start. Reward when a response demonstrates a clear understanding of the story structure. Candidates’ responses do not need to be long and should not be an attempt to tell a story in detail. Reward clarity and focus."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate’s attempt shows a clear understanding of the Man in Hole story structure and the narrative follows the arc",
+                                        "• Expression is concise and clear",
+                                        "• Uses spelling and written punctuation proficiently."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [5,6,7,8],
+                                  "guidance": [
+                                        "• Shows a partial understanding of the task",
+                                        "• Some flaws of expression",
+                                        "• Uses spelling and written punctuation reasonably well."
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "• Shows little or no understanding of the task",
+                                        "• Expression flawed",
+                                        "• Writes with multiple errors of spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Graphic",
+          "title": "Man in Hole",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.0739,
+                            0.214,
+                            0.9257,
+                            0.5675
+                      ]
+                }
+          ],
+          "attribution": "Man in Hole (adapted from). As printed in the SEC Junior Cycle English 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level, p.18 — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q9", topicId: "jc-english-2-3", conceptId: "jc-english-rewrite-text-adding-capital-letters-commas",
+    section: "D", questionRef: "2023 HL Q9",
+    questionText: "Rewrite the following text, adding capital letters, commas, inverted commas, apostrophes and full stops correctly. You should create three lines of direct speech. tell me a story jane implored youre too old for stories her father sighed ill never be too old for stories jane insisted",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,4,5],
+                      "guidance": [
+                            "Candidates should demonstrate an understanding of the correct use of each of the punctuation marks. It is not necessary for a candidate to produce a perfect response to be awarded full marks."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Very Good Attempt, 3 or fewer errors",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Good Attempt 4-5 errors",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable Attempt 6-7 errors",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor Attempt 8-9 errors",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt Of No Merit 10 + errors",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2023 Higher Level, pp.18-19 — © State Examinations Commission.",
+    id: "jc-english-2023-hl-q10", topicId: "jc-english-2-1", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-choose-either-picture-picture-imagine-chosen",
+    section: "D", questionRef: "2023 HL Q10",
+    questionText: "Choose either picture A or picture B below. Imagine that your chosen picture shows a character in a short story you are writing. Write the opening paragraph for that story in which you make this character either a villain or a hero. You may include dialogue in your paragraph.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 20 marks.",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Expect candidates to choose either picture A or picture B and to write an opening paragraph including the chosen character, the content of which suggests that he or she is either a hero or a villain. Accept a broad interpretation of hero or villain. The suggestion could be explicit or implicit. The candidate is not asked to write a story but allow broad interpretation of an opening for a story. Reward creative use of descriptive language. Reward evidence of understanding of elements of storytelling. Reward candidates who show understanding of the importance of making the opening of a story engaging."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [18,19,20],
+                                  "guidance": [
+                                        "• Candidate convincingly introduces a character in an opening paragraph for a short story, with the suggestion that he/she is a hero or a villain",
+                                        "• Candidate writes engagingly – adding aspects of writing that would encourage a reader to read on",
+                                        "• Uses descriptive language effectively",
+                                        "• High standard of expression",
+                                        "• Uses spelling and written punctuation proficiently."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "• Candidate introduces a character in an opening paragraph for a short story, with some suggestion that he/she is a hero or a villain",
+                                        "• Some engaging aspects",
+                                        "• Some use of descriptive language",
+                                        "• Uses spelling and written punctuation reasonably well."
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10],
+                                  "guidance": [
+                                        "• Shows little understanding of the task",
+                                        "• Writing with little engagement",
+                                        "• Few if any descriptive elements",
+                                        "• Writes with multiple errors of spelling and written punctuation."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Picture A and Picture B",
+          "title": "picture A or picture B",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.0739,
+                            0.1637,
+                            0.9257,
+                            0.3606
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
 ];
