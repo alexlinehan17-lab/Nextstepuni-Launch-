@@ -270,7 +270,12 @@ def build(year):
                         # answer a partial credits, so the two are never paid together.
                         group['optionMarks'] = r['optionMarks']
                         group['optionOf'] = r['optionOf']
-                    row = {'id': rid, 'kind': 'anyN', 'verbatim': 'The answers the scheme accepts in full',
+                    # label: the scheme's own heading for this group ("Gerry Mór:", 2024 HL Q4(b)). The card shows
+                    # a group's verbatim ABOVE its options; a note shows after them, where it reads as the next
+                    # group's heading.
+                    if r.get('label'):
+                        lifted(r['label'], level, 'scheme', f'{cid} group label')
+                    row = {'id': rid, 'kind': 'anyN', 'verbatim': r.get('label') or 'The answers the scheme accepts in full',
                            'marks': None, 'group': group}
                     if r.get('note'):
                         if not r.get('own'):

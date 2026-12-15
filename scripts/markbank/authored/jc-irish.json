@@ -6963,7 +6963,7 @@
    {
     "id": "q4-b-1",
     "kind": "anyN",
-    "verbatim": "The answers the scheme accepts in full",
+    "verbatim": "Gerry Mór:",
     "marks": null,
     "group": {
      "claimMax": 1,
@@ -6974,13 +6974,12 @@
       "tá beirt mhac aige",
       "is athair é"
      ]
-    },
-    "contextNote": "Gerry Mór:"
+    }
    },
    {
     "id": "q4-b-2",
     "kind": "anyN",
-    "verbatim": "The answers the scheme accepts in full",
+    "verbatim": "Gerry Óg:",
     "marks": null,
     "group": {
      "claimMax": 1,
@@ -6990,8 +6989,7 @@
       "chaith sé 36 bliain ag obair leis na hainmhithe sa zú",
       "bhíodh Gerry Óg le feiceáil go minic ag caint faoi chaomhnú na n-ainmhithe ar an sraithchlár teilifíse The Zoo ar RTÉ"
      ]
-    },
-    "contextNote": "Gerry Óg:"
+    }
    }
   ],
   "qa": {
@@ -7173,8 +7171,7 @@
     "id": "q4-e-1",
     "kind": "point",
     "verbatim": "D’fhan an goraille Grace, sa teach le Gerry Mór Creighton ar feadh bliana.",
-    "marks": 7,
-    "contextNote": "1:"
+    "marks": 7
    },
    {
     "id": "q4-e-2",
@@ -7192,8 +7189,7 @@
       "bhí órang-útan sa teach ar feadh tamaill",
       "chodail an Órang-Útan sa chófra te"
      ]
-    },
-    "contextNote": "2:"
+    }
    }
   ],
   "qa": {
