@@ -105,37 +105,37 @@
     "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
   },
   "pc-2025-ol-q12-b-i": {
-    "status": "Source-bound refinement proposed; source rendering/trial pending25445; revised app views required",
+    "status": "Source crop personally accepted with zero boundary faults; combined generation and revised app views owed",
     "finding": "All seven matching descriptions, table borders and numeric word bank are present, but the phone table and own instruction are too small. Prepare source-bound readability refinement and inspect replacement app views; no acceptance claimed.",
     "sourceProposal": "Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-athlete-table-proposed.json"
   },
   "pc-2025-ol-q2-b-i": {
-    "status": "Source-bound refinement proposed; source rendering/trial pending25445; revised app views required",
+    "status": "Source crop personally accepted with zero boundary faults; combined generation and revised app views owed",
     "finding": "Personally viewed: clear numeric data and own ask, but shortened original lead-in and missing labelled jump diagram. Original paper3 inspected; restore exact two full sentences and full diagram for all three parts, preserve published rows/totals; replacement app views owed.",
     "sourceProposal": "Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-athlete-table-proposed.json"
   },
   "pc-2025-ol-q2-b-ii": {
-    "status": "Source-bound refinement proposed; source rendering/trial pending25445; revised app views required",
+    "status": "Source crop personally accepted with zero boundary faults; combined generation and revised app views owed",
     "finding": "Personally viewed: clear numeric data and own ask, but shortened original lead-in and missing labelled jump diagram. Original paper3 inspected; restore exact two full sentences and full diagram for all three parts, preserve published rows/totals; replacement app views owed.",
     "sourceProposal": "Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-athlete-table-proposed.json"
   },
   "pc-2025-ol-q2-b-iii": {
-    "status": "Source-bound refinement proposed; source rendering/trial pending25445; revised app views required",
+    "status": "Source crop personally accepted with zero boundary faults; combined generation and revised app views owed",
     "finding": "Personally viewed: clear numeric data and own ask, but shortened original lead-in and missing labelled jump diagram. Original paper3 inspected; restore exact two full sentences and full diagram for all three parts, preserve published rows/totals; replacement app views owed.",
     "sourceProposal": "Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-athlete-table-proposed.json"
   },
   "pc-2025-ol-q3-a-iii": {
-    "status": "Source geometry proposed; boundary/render acceptance and revised app views owed",
+    "status": "Source crop personally accepted with zero boundary faults; combined generation and revised app views owed",
     "finding": "Actual phone view shrinks the shared plane-mirror lead-in because its region includes blank width across the page. Tighten this complete two-line lead-in only; preserve existing full own ask and incident-ray diagram/subtotal mask.",
     "proposal": "Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-mirror-proposed.json"
   },
   "pc-2025-ol-q3-c-ii": {
-    "status": "Source geometry/context trial13974 queued; app review owed",
+    "status": "Source crop personally accepted with zero boundary faults; combined generation and revised app views owed",
     "finding": "Full mirror/axis question present but unnecessarily tiny on phone; tighten complete context, P/C/F mirror diagram and own Y/virtual-image ask independently.",
     "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-mirror-proposed.json"
   },
   "pc-2025-ol-q4-b-iii": {
-    "status": "Source geometry/context trial13974 queued; app review owed",
+    "status": "Source crop personally accepted with zero boundary faults; combined generation and revised app views owed",
     "finding": "The phone table, context and own 3.5-litre ask are tiny; card says Use your graph without the complete earlier graph instruction. Compare source and restore required plotting context, preserve table and exact own ask.",
     "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-mirror-proposed.json"
   },
@@ -144,8 +144,13 @@
     "finding": "Remove only the complete dangling sentence The image shows a pair of point charges. The original force sentence and complete distance-doubling ask are sufficient for this magnitude question. Plus/minus drawing pertains to the earlier attraction/field asks and contains no missing numerical data for this part. IDs/rows/marks and picture removal unchanged."
   },
   "pc-2025-ol-q5-b-i": {
-    "status": "Source crop prepared and queued43132; boundary/source/app acceptance still owed",
+    "status": "Source crop personally accepted with zero boundary faults; combined generation and revised app views owed",
     "finding": "All words are present, but original four-choice word bank and dotted completion statement have been flattened into prose with printed content behind a page button. Prepare complete original prompt/word-bank/statement crop and review inline presentation; no scoring change.",
     "proposal": "Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-ohms-proposed.json"
+  },
+  "pc-2025-ol-q5-b-v": {
+    "status": "One source introductory sentence refinement prepared; source/app acceptance owed",
+    "finding": "Actual phone view shrinks the shared circuit introductory sentence because its source region includes page-wide whitespace. Split the exact sentence only at the gap after resistor; keep existing own ask and complete5\u03a9/10\u03a9/12V circuit unchanged.",
+    "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-resistance-proposed.json"
   }
 }

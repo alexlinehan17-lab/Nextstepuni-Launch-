@@ -1,0 +1,945 @@
+{
+  "status": "Concrete source-owner request; no shared code changes or accepted control implementation",
+  "cards": {
+    "pc-2025-hl-q3-c-ii": {
+      "decision": {
+        "image": "2025-hl-scheme9.png",
+        "status": "Published whole-card cap requires compatible control support",
+        "published": "Three drawing rows5+2+2, total9; maximum5 if a convex lens is used.",
+        "repairScope": "Preserve three rows and total9; represent the whole-card conditional cap without assigning that cap separately to individual rows. Shared control contract must be checked before authoring.",
+        "sourceImageSha256": "baa68eb7376d76f7ec9055459e63042bee53cf6217476a5ddc4f3b33fbd6b548",
+        "sourceUnit": "2025 HL Q3(c)(ii)"
+      },
+      "sourceUnit": {
+        "questionRef": "2025 HL Q3(c)(ii)",
+        "pages": [
+          9
+        ],
+        "reprint": [
+          [
+            9,
+            "Draw a ray diagram to show the formation of a virtual image by a concave lens."
+          ]
+        ],
+        "tariff": null,
+        "answers": [
+          {
+            "text": "rays approaching a lens",
+            "cell": "(5)",
+            "note": false,
+            "page": 9,
+            "bbox": [
+              113.4000244140625,
+              140.939697265625,
+              233.00047302246094,
+              152.939697265625
+            ]
+          },
+          {
+            "text": "rays refracted correctly by lens",
+            "cell": "(2)",
+            "note": false,
+            "page": 9,
+            "bbox": [
+              113.4000244140625,
+              154.919677734375,
+              269.61492919921875,
+              166.919677734375
+            ]
+          },
+          {
+            "text": "intersection of ray to form virtual image",
+            "cell": "(2)",
+            "note": false,
+            "page": 9,
+            "bbox": [
+              113.4000244140625,
+              168.899658203125,
+              315.802734375,
+              180.899658203125
+            ]
+          },
+          {
+            "text": "[allow a maximum of 5 marks if convex lens used]",
+            "cell": null,
+            "note": true,
+            "page": 9,
+            "bbox": [
+              113.4000244140625,
+              182.93963623046875,
+              363.7920227050781,
+              194.93963623046875
+            ]
+          }
+        ],
+        "currentRows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "rays approaching a lens",
+            "marks": 5,
+            "contextNote": "[allow a maximum of 5 marks if convex lens used]"
+          },
+          {
+            "id": "r2",
+            "kind": "point",
+            "verbatim": "rays refracted correctly by lens",
+            "marks": 2
+          },
+          {
+            "id": "r3",
+            "kind": "point",
+            "verbatim": "intersection of ray to form virtual image",
+            "marks": 2
+          }
+        ],
+        "totalMarks": 9,
+        "status": "Original source image and actual controls await personal review"
+      },
+      "currentCard": {
+        "id": "pc-2025-hl-q3-c-ii",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-5-4",
+        "conceptId": "2025-hl-q3-c-ii",
+        "section": "I",
+        "questionRef": "2025 HL Q3(c)(ii)",
+        "stem": "An object is placed 20 cm from a concave lens of focal length 5 cm.",
+        "questionText": "Draw a ray diagram to show the formation of a virtual image by a concave lens.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 9,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "rays approaching a lens",
+            "marks": 5,
+            "contextNote": "[allow a maximum of 5 marks if convex lens used]"
+          },
+          {
+            "id": "r2",
+            "kind": "point",
+            "verbatim": "rays refracted correctly by lens",
+            "marks": 2
+          },
+          {
+            "id": "r3",
+            "kind": "point",
+            "verbatim": "intersection of ray to form virtual image",
+            "marks": 2
+          }
+        ],
+        "year": 2025,
+        "level": "higher",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            4
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    },
+    "pc-2025-ol-q4-b-ii": {
+      "decision": {
+        "image": "2025-ol-scheme9.png",
+        "status": "Published whole-card cap requires compatible control support",
+        "published": "Axis3+six points6×1+best-fit line6,total15; maximum9 without graph paper.",
+        "repairScope": "Retain all three rows and six individual point increments. Add whole-card conditional cap9, never cap each row independently.",
+        "sourceImageSha256": "6671d2dadac697fd4a705368cef7c6dddf2f5cd331e6c7fe33da145338b364d7",
+        "sourceUnit": "2025 OL Q4(b)(ii)",
+        "conditionalCap": 9
+      },
+      "sourceUnit": {
+        "questionRef": "2025 OL Q4(b)(ii)",
+        "pages": [
+          9
+        ],
+        "reprint": [
+          [
+            9,
+            "Draw a graph, on graph paper, of pressure (y-axis) against volume (x-axis)."
+          ]
+        ],
+        "tariff": null,
+        "answers": [
+          {
+            "text": "label axis",
+            "cell": "(3)",
+            "note": false,
+            "page": 9,
+            "bbox": [
+              113.39999389648438,
+              310.8597412109375,
+              162.34201049804688,
+              322.8597412109375
+            ]
+          },
+          {
+            "text": "six points plotted correctly",
+            "cell": "(6 × 1)",
+            "note": false,
+            "page": 9,
+            "bbox": [
+              113.39999389648438,
+              325.499755859375,
+              249.17880249023438,
+              337.499755859375
+            ]
+          },
+          {
+            "text": "line of best fit",
+            "cell": "(6)",
+            "note": false,
+            "page": 9,
+            "bbox": [
+              113.39999389648438,
+              340.19976806640625,
+              188.0147705078125,
+              352.19976806640625
+            ]
+          },
+          {
+            "text": "(max 9 marks to be awarded if graph paper not used)",
+            "cell": null,
+            "note": true,
+            "page": 9,
+            "bbox": [
+              113.39999389648438,
+              354.83978271484375,
+              381.6780090332031,
+              366.83978271484375
+            ]
+          },
+          {
+            "text": "1000",
+            "cell": null,
+            "note": false,
+            "page": 9,
+            "bbox": [
+              221.75999450683594,
+              373.88824462890625,
+              240.00660705566406,
+              382.88824462890625
+            ]
+          },
+          {
+            "text": "800",
+            "cell": null,
+            "note": false,
+            "page": 9,
+            "bbox": [
+              226.32029724121094,
+              393.74853515625,
+              240.00570678710938,
+              402.74853515625
+            ]
+          },
+          {
+            "text": "600",
+            "cell": null,
+            "note": false,
+            "page": 9,
+            "bbox": [
+              226.32029724121094,
+              413.60882568359375,
+              240.00570678710938,
+              422.60882568359375
+            ]
+          },
+          {
+            "text": "400",
+            "cell": null,
+            "note": false,
+            "page": 9,
+            "bbox": [
+              226.32029724121094,
+              433.4691162109375,
+              240.00570678710938,
+              442.4691162109375
+            ]
+          },
+          {
+            "text": "Pressure (kPa)",
+            "cell": null,
+            "note": false,
+            "page": 9,
+            "bbox": [
+              208.5449981689453,
+              398.68670654296875,
+              218.56500244140625,
+              456.7796936035156
+            ]
+          },
+          {
+            "text": "200",
+            "cell": null,
+            "note": false,
+            "page": 9,
+            "bbox": [
+              226.32029724121094,
+              453.32940673828125,
+              240.00570678710938,
+              462.32940673828125
+            ]
+          },
+          {
+            "text": "0",
+            "cell": null,
+            "note": false,
+            "page": 9,
+            "bbox": [
+              235.44000244140625,
+              473.189697265625,
+              240.0030059814453,
+              482.189697265625
+            ]
+          },
+          {
+            "text": "0 2 4 6 8",
+            "cell": null,
+            "note": false,
+            "page": 9,
+            "bbox": [
+              246.05999755859375,
+              484.887939453125,
+              446.28924560546875,
+              493.887939453125
+            ]
+          },
+          {
+            "text": "Volume (L)",
+            "cell": null,
+            "note": false,
+            "page": 9,
+            "bbox": [
+              324.1199951171875,
+              499.064697265625,
+              368.1167907714844,
+              509.084716796875
+            ]
+          }
+        ],
+        "currentRows": [
+          {
+            "id": "r1",
+            "kind": "criterion",
+            "verbatim": "label axis",
+            "marks": 3
+          },
+          {
+            "id": "r2",
+            "kind": "criterion",
+            "verbatim": "six points plotted correctly",
+            "marks": 6,
+            "contextNote": "The scheme prices the six points \"(6 × 1)\", and \"(max 9 marks to be awarded if graph paper not used)\"."
+          },
+          {
+            "id": "r3",
+            "kind": "criterion",
+            "verbatim": "line of best fit",
+            "marks": 6
+          }
+        ],
+        "totalMarks": 15,
+        "status": "Original source image and actual controls await personal review"
+      },
+      "currentCard": {
+        "id": "pc-2025-ol-q4-b-ii",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-1-3",
+        "conceptId": "2025-ol-q4-b-ii",
+        "section": "I",
+        "questionRef": "2025 OL Q4(b)(ii)",
+        "stem": "The following data were recorded during an experiment to investigate the relationship between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume (Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160",
+        "questionText": "Draw a graph, on graph paper, of pressure (y‐axis) against volume (x‐axis).",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 15,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "criterion",
+            "verbatim": "label axis",
+            "marks": 3
+          },
+          {
+            "id": "r2",
+            "kind": "criterion",
+            "verbatim": "six points plotted correctly",
+            "marks": 6,
+            "contextNote": "The scheme prices the six points \"(6 × 1)\", and \"(max 9 marks to be awarded if graph paper not used)\"."
+          },
+          {
+            "id": "r3",
+            "kind": "criterion",
+            "verbatim": "line of best fit",
+            "marks": 6
+          }
+        ],
+        "year": 2025,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            5
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    },
+    "pc-2025-ol-q6-b-ii": {
+      "decision": {
+        "image": "2025-ol-scheme11.png",
+        "status": "Published whole-card cap requires compatible control support",
+        "published": "Axis3+six points6+straight line3,total12; maximum6 without graph paper.",
+        "repairScope": "Retain all three published rows and total12; add whole-card conditional cap6, never per-row6.",
+        "sourceImageSha256": "058ab5c324c2fd894c81648a2ee683daae9ae317d53a8190e1916454a6fbecb9",
+        "sourceUnit": "2025 OL Q6(b)(ii)",
+        "conditionalCap": 6
+      },
+      "sourceUnit": {
+        "questionRef": "2025 OL Q6(b)(ii)",
+        "pages": [
+          11
+        ],
+        "reprint": [
+          [
+            11,
+            "Draw a graph, on graph paper, of energy (y-axis) against time (x-axis)."
+          ],
+          [
+            11,
+            "1000"
+          ]
+        ],
+        "tariff": null,
+        "answers": [
+          {
+            "text": "800 label axis",
+            "cell": "(3)",
+            "note": false,
+            "page": 11,
+            "bbox": [
+              140.28028869628906,
+              502.9034729003906,
+              395.8573913574219,
+              514.7106323242188
+            ]
+          },
+          {
+            "text": "six points plotted correctly",
+            "cell": "(6)",
+            "note": false,
+            "page": 11,
+            "bbox": [
+              351.001220703125,
+              516.343017578125,
+              475.49090576171875,
+              527.322998046875
+            ]
+          },
+          {
+            "text": "600",
+            "cell": null,
+            "note": false,
+            "page": 11,
+            "bbox": [
+              140.28028869628906,
+              523.1103515625,
+              153.9656982421875,
+              532.1103515625
+            ]
+          },
+          {
+            "text": "straight line",
+            "cell": "(3)",
+            "note": false,
+            "page": 11,
+            "bbox": [
+              351.001220703125,
+              529.782470703125,
+              408.00189208984375,
+              540.762451171875
+            ]
+          },
+          {
+            "text": "400",
+            "cell": null,
+            "note": false,
+            "page": 11,
+            "bbox": [
+              140.28028869628906,
+              540.510009765625,
+              153.9656982421875,
+              549.510009765625
+            ]
+          },
+          {
+            "text": "(max 6 marks to be awarded if graph",
+            "cell": null,
+            "note": false,
+            "page": 11,
+            "bbox": [
+              351.001220703125,
+              543.2220458984375,
+              522.3895263671875,
+              554.2020263671875
+            ]
+          },
+          {
+            "text": "Energy (kJ)",
+            "cell": null,
+            "note": false,
+            "page": 11,
+            "bbox": [
+              122.5050048828125,
+              514.0538330078125,
+              132.52500915527344,
+              557.9996337890625
+            ]
+          },
+          {
+            "text": "200 paper not used)",
+            "cell": null,
+            "note": false,
+            "page": 11,
+            "bbox": [
+              140.28028869628906,
+              556.6614990234375,
+              425.3675231933594,
+              567.6414794921875
+            ]
+          },
+          {
+            "text": "0",
+            "cell": null,
+            "note": false,
+            "page": 11,
+            "bbox": [
+              149.39999389648438,
+              575.3696899414062,
+              153.96299743652344,
+              584.3696899414062
+            ]
+          },
+          {
+            "text": "0 2 4 6 8",
+            "cell": null,
+            "note": false,
+            "page": 11,
+            "bbox": [
+              160.01998901367188,
+              587.0706176757812,
+              330.24957275390625,
+              596.0706176757812
+            ]
+          },
+          {
+            "text": "Time (minutes)",
+            "cell": null,
+            "note": false,
+            "page": 11,
+            "bbox": [
+              208.3800048828125,
+              599.4447021484375,
+              269.9278869628906,
+              609.4647216796875
+            ]
+          }
+        ],
+        "currentRows": [
+          {
+            "id": "r1",
+            "kind": "criterion",
+            "verbatim": "label axis",
+            "marks": 3
+          },
+          {
+            "id": "r2",
+            "kind": "criterion",
+            "verbatim": "six points plotted correctly",
+            "marks": 6
+          },
+          {
+            "id": "r3",
+            "kind": "criterion",
+            "verbatim": "straight line",
+            "marks": 3,
+            "contextNote": "The scheme adds \"(max 6 marks to be awarded if graph paper not used)\"."
+          }
+        ],
+        "totalMarks": 12,
+        "status": "Original source image and actual controls await personal review"
+      },
+      "currentCard": {
+        "id": "pc-2025-ol-q6-b-ii",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-6-8",
+        "conceptId": "2025-ol-q6-b-ii",
+        "section": "I",
+        "questionRef": "2025 OL Q6(b)(ii)",
+        "stem": "An air fryer uses the heating effect of an electric current to prepare a range of foods. The table below indicates the electrical energy converted over a six‐minute period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 900",
+        "questionText": "Draw a graph, on graph paper, of energy (y‐axis) against time (x‐axis).",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 12,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "criterion",
+            "verbatim": "label axis",
+            "marks": 3
+          },
+          {
+            "id": "r2",
+            "kind": "criterion",
+            "verbatim": "six points plotted correctly",
+            "marks": 6
+          },
+          {
+            "id": "r3",
+            "kind": "criterion",
+            "verbatim": "straight line",
+            "marks": 3,
+            "contextNote": "The scheme adds \"(max 6 marks to be awarded if graph paper not used)\"."
+          }
+        ],
+        "year": 2025,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            7
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    },
+    "pc-2026-ol-q2-b-i": {
+      "decision": {
+        "image": "2026-ol-scheme7.png",
+        "status": "Source cap scope needs independent check before authoring",
+        "published": "Axis5+points6×1+line3,total14; note max3×1 if not on graph paper.",
+        "repairScope": "The3×1 form appears to modify the six plotted-point increments, while placement follows the graph rows. Preserve all rows/total; ask shared owner to confirm scope from original page before implementing a row or whole-card cap. Regardless, plotted points need0–6 individual increments.",
+        "sourceImageSha256": "58360f446da932d2e2aad2465415a8ab668b3b810662d6fded0517123531e378",
+        "sourceUnit": "2026 OL Q2(b)(i)",
+        "scopePending": true,
+        "pointRow": "r2",
+        "pointAwards": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "sourceUnit": {
+        "questionRef": "2026 OL Q2(b)(i)",
+        "pages": [
+          7
+        ],
+        "reprint": [
+          [
+            7,
+            "Draw a graph on graph paper of velocity (y-axis) against time (x-axis)."
+          ]
+        ],
+        "tariff": null,
+        "answers": [
+          {
+            "text": "labelled axis",
+            "cell": "[5]",
+            "note": false,
+            "page": 7,
+            "bbox": [
+              113.39898681640625,
+              373.2434997558594,
+              174.9857940673828,
+              384.2234802246094
+            ]
+          },
+          {
+            "text": "points plotted",
+            "cell": "[6 × 1]",
+            "note": false,
+            "page": 7,
+            "bbox": [
+              113.39898681640625,
+              387.6437683105469,
+              183.14283752441406,
+              398.6237487792969
+            ]
+          },
+          {
+            "text": "line",
+            "cell": "[3]",
+            "note": false,
+            "page": 7,
+            "bbox": [
+              113.39898681640625,
+              402.10333251953125,
+              132.78086853027344,
+              413.08331298828125
+            ]
+          },
+          {
+            "text": "[max 3x1 if not on graph paper]",
+            "cell": null,
+            "note": true,
+            "page": 7,
+            "bbox": [
+              113.39895629882812,
+              416.50360107421875,
+              541.1051025390625,
+              427.48358154296875
+            ]
+          }
+        ],
+        "currentRows": [
+          {
+            "id": "r1",
+            "kind": "criterion",
+            "verbatim": "labelled axis",
+            "marks": 5
+          },
+          {
+            "id": "r2",
+            "kind": "criterion",
+            "verbatim": "points plotted",
+            "marks": 6,
+            "contextNote": "The scheme prices this graph \"[6 × 1]\" for the six points, and \"[max 3x1 if not on graph paper]\"."
+          },
+          {
+            "id": "r3",
+            "kind": "criterion",
+            "verbatim": "line",
+            "marks": 3
+          }
+        ],
+        "totalMarks": 14,
+        "status": "Original source image and actual controls await personal review"
+      },
+      "currentCard": {
+        "id": "pc-2026-ol-q2-b-i",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-0-0",
+        "conceptId": "2026-ol-q2-b-i",
+        "section": "I",
+        "questionRef": "2026 OL Q2(b)(i)",
+        "stem": "The table shows the velocity of an e-scooter at constant time intervals along a road. Time (s) 0.0 0.5 1.0 1.5 2.0 2.5 Velocity (m s⁻¹) 0.0 0.8 1.6 2.4 3.2 4.0",
+        "questionText": "Draw a graph on graph paper of velocity (y-axis) against time (x-axis).",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 14,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "criterion",
+            "verbatim": "labelled axis",
+            "marks": 5
+          },
+          {
+            "id": "r2",
+            "kind": "criterion",
+            "verbatim": "points plotted",
+            "marks": 6,
+            "contextNote": "The scheme prices this graph \"[6 × 1]\" for the six points, and \"[max 3x1 if not on graph paper]\"."
+          },
+          {
+            "id": "r3",
+            "kind": "criterion",
+            "verbatim": "line",
+            "marks": 3
+          }
+        ],
+        "year": 2026,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            3
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    },
+    "pc-2026-ol-q4-b-i": {
+      "decision": {
+        "image": "2026-ol-scheme9.png",
+        "status": "Source cap scope needs independent check before authoring",
+        "published": "Axis6+points6×1+line3,total15; note max3×1 if not on graph paper.",
+        "repairScope": "The3×1 form appears to modify the six plotted-point increments, while placement follows the graph rows. Preserve all rows/total; ask shared owner to confirm scope from original page before implementing a row or whole-card cap. Regardless, plotted points need0–6 individual increments.",
+        "sourceImageSha256": "a5331a4b00e6a9e3c6d9225539ecc18efddcfe3851bace5b39dded04ff6f27c6",
+        "sourceUnit": "2026 OL Q4(b)(i)",
+        "scopePending": true,
+        "pointRow": "r2",
+        "pointAwards": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "sourceUnit": {
+        "questionRef": "2026 OL Q4(b)(i)",
+        "pages": [
+          9
+        ],
+        "reprint": [
+          [
+            9,
+            "Draw a graph on graph paper of length (y-axis) against temperature (x-axis)."
+          ]
+        ],
+        "tariff": null,
+        "answers": [
+          {
+            "text": "axis labelled correctly",
+            "cell": "[6]",
+            "note": false,
+            "page": 9,
+            "bbox": [
+              113.4024658203125,
+              453.81622314453125,
+              215.12217712402344,
+              464.79620361328125
+            ]
+          },
+          {
+            "text": "6 points plotted correctly",
+            "cell": "[6x1]",
+            "note": false,
+            "page": 9,
+            "bbox": [
+              113.4024658203125,
+              467.2557373046875,
+              231.36386108398438,
+              478.2357177734375
+            ]
+          },
+          {
+            "text": "line of best fit",
+            "cell": "[3]",
+            "note": false,
+            "page": 9,
+            "bbox": [
+              113.4024658203125,
+              480.69525146484375,
+              179.31423950195312,
+              491.67523193359375
+            ]
+          },
+          {
+            "text": "[max 3x1 if not on graph paper]",
+            "cell": null,
+            "note": true,
+            "page": 9,
+            "bbox": [
+              113.4024658203125,
+              494.134765625,
+              260.29449462890625,
+              505.11474609375
+            ]
+          }
+        ],
+        "currentRows": [
+          {
+            "id": "r1",
+            "kind": "criterion",
+            "verbatim": "axis labelled correctly",
+            "marks": 6
+          },
+          {
+            "id": "r2",
+            "kind": "criterion",
+            "verbatim": "6 points plotted correctly",
+            "marks": 6,
+            "contextNote": "The scheme prices this graph \"[6 × 1]\" for the six points, and \"[max 3x1 if not on graph paper]\"."
+          },
+          {
+            "id": "r3",
+            "kind": "criterion",
+            "verbatim": "line of best fit",
+            "marks": 3
+          }
+        ],
+        "totalMarks": 15,
+        "status": "Original source image and actual controls await personal review"
+      },
+      "currentCard": {
+        "id": "pc-2026-ol-q4-b-i",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-1-2",
+        "conceptId": "2026-ol-q4-b-i",
+        "section": "I",
+        "questionRef": "2026 OL Q4(b)(i)",
+        "stem": "The following table shows the data obtained in an experiment to establish the calibration curve of a thermometer. Temperature (°C) 0 20 40 60 80 100 Length (mm) 20 48 76 104 132 160",
+        "questionText": "Draw a graph on graph paper of length (y-axis) against temperature (x-axis).",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 15,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "criterion",
+            "verbatim": "axis labelled correctly",
+            "marks": 6
+          },
+          {
+            "id": "r2",
+            "kind": "criterion",
+            "verbatim": "6 points plotted correctly",
+            "marks": 6,
+            "contextNote": "The scheme prices this graph \"[6 × 1]\" for the six points, and \"[max 3x1 if not on graph paper]\"."
+          },
+          {
+            "id": "r3",
+            "kind": "criterion",
+            "verbatim": "line of best fit",
+            "marks": 3
+          }
+        ],
+        "year": 2026,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            5
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    }
+  },
+  "currentSharedContract": {
+    "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/utils/markBankConditionalMarks.mjs",
+    "sha256": "5a6eac6d378163d8ee7979bfea54f801e58d8a829d85fc988c1881753cc8b9ba"
+  },
+  "limits": "Existing coordinator/shared owner only; no new helper, SEC access, owner data edits or repeated successful check. These live-fix gates do not change PR6/PR7 filing work."
+}

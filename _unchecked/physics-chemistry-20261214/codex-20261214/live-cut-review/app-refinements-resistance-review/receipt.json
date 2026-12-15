@@ -1,0 +1,10 @@
+{
+  "status": "Personally inspected and source accepted; exact whole circuit sentence, own ask and labelled circuit;0 boundary faults; revised app views owed",
+  "proposalSha256": "f884fbc4727186d53f30bbe406302592745153c323e1917243907a3a9e5cbdaf",
+  "cards": [
+    "pc-2025-ol-q5-b-v"
+  ],
+  "imageSha256": {
+    "sheet-01.png": "4d35fc75190f93662f79be7350216510414a8a6bf9bddb3f8432ed476c523ce4"
+  }
+}

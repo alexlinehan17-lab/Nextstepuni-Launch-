@@ -1,0 +1,14 @@
+{
+  "status": "Source personally compared; canonical trial and final app views pending",
+  "sourcePdf": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2025/LC023GLP000EV.pdf",
+  "sourceSha256": "7b5587ad910c76625645b0e2bc4eaebd0643c1a1874ebfac4aafaa1024bb683c",
+  "sourceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper8.png",
+  "sourceImageSha256": "7194c3b27e5cf3d9e47a9565e959c25e0d763566cf280b9f27c878494c13be0a",
+  "ledgerOverrides": {
+    "Q6(d)(iii)": {
+      "picture": true,
+      "picturePage": 8
+    }
+  },
+  "card": "pc-2025-ol-q6-d-iii"
+}

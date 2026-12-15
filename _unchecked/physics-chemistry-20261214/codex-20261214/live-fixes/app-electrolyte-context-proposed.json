@@ -1,0 +1,51 @@
+{
+  "status": "Original source personally compared; canonical trial and actual app views owed",
+  "card": "pc-2026-hl-q10-b-v",
+  "before": {
+    "id": "pc-2026-hl-q10-b-v",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2026-hl-q10-b-v",
+    "section": "II",
+    "questionRef": "2026 HL Q10(b)(v)",
+    "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas. copper(II) sulfate dissociates in solution.",
+    "questionText": "Write a balanced chemical equation for the reaction occurring at the cathode.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "Cu²⁺ + 2e⁻ → Cu",
+        "marks": 6,
+        "contextNote": "The scheme prices this equation \"[3×1+3]\"."
+      }
+    ],
+    "year": 2026,
+    "level": "higher",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        12
+      ],
+      "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "sourcePdf": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/paper-trail-corpus/exampapers/2026/LC023ALP000EV.pdf",
+  "sourceSha256": "4c9dca90a7ac0b7bb463fa7d3415e2c9d6049165d5cb9bc3e2c3088591ed4d49",
+  "sourceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper12.png",
+  "sourceImageSha256": "8e8e9ce623d98c8c17e70177b6d478d11deacd5d3f638eb3d36481291ce2c7a8",
+  "ledgerOverrides": {
+    "Q10(b)(v)": {
+      "stem": [
+        "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
+        "Identify the two ions formed when copper(II) sulfate dissociates in solution."
+      ]
+    }
+  }
+}

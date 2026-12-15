@@ -17954,7 +17954,7 @@
     "conceptId": "2025-ol-q2-b-i",
     "section": "I",
     "questionRef": "2025 OL Q2(b)(i)",
-    "stem": "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+    "stem": "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
     "questionText": "Calculate the average acceleration of the athlete.",
     "tariffModel": {
       "kind": "fixed"
@@ -17975,7 +17975,17 @@
       }
     ],
     "year": 2025,
-    "level": "ordinary"
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        3
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
   },
   {
     "id": "pc-2025-ol-q2-b-ii",
@@ -17984,7 +17994,7 @@
     "conceptId": "2025-ol-q2-b-ii",
     "section": "I",
     "questionRef": "2025 OL Q2(b)(ii)",
-    "stem": "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+    "stem": "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
     "questionText": "Calculate the force produced by the athlete during the acceleration.",
     "tariffModel": {
       "kind": "fixed"
@@ -18005,7 +18015,17 @@
       }
     ],
     "year": 2025,
-    "level": "ordinary"
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        3
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
   },
   {
     "id": "pc-2025-ol-q2-b-iii",
@@ -18014,7 +18034,7 @@
     "conceptId": "2025-ol-q2-b-iii",
     "section": "I",
     "questionRef": "2025 OL Q2(b)(iii)",
-    "stem": "an athlete of mass 68 kg taking part in a long jump. the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
+    "stem": "The diagram below shows an athlete of mass 68 kg taking part in a long jump. During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.",
     "questionText": "Calculate the change in kinetic energy of the athlete during the acceleration.",
     "tariffModel": {
       "kind": "fixed"
@@ -18035,7 +18055,17 @@
       }
     ],
     "year": 2025,
-    "level": "ordinary"
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        3
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
   },
   {
     "id": "pc-2025-ol-q2-c-i",
@@ -18589,7 +18619,7 @@
     "conceptId": "2025-ol-q4-b-iii",
     "section": "I",
     "questionRef": "2025 OL Q4(b)(iii)",
-    "stem": "The following data were recorded during an experiment to investigate the relationship between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume (Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160",
+    "stem": "The following data were recorded during an experiment to investigate the relationship between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume (Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160 Draw a graph, on graph paper, of pressure (y‐axis) against volume (x‐axis).",
     "questionText": "Use your graph to estimate the pressure of this gas when it occupies a volume of 3.5 litres.",
     "tariffModel": {
       "kind": "fixed"
@@ -18776,7 +18806,7 @@
     "conceptId": "2025-ol-q5-a-iv",
     "section": "I",
     "questionRef": "2025 OL Q5(a)(iv)",
-    "stem": "The image shows a pair of point charges. The force between the two‐point charges is 0.40 N.",
+    "stem": "The force between the two‐point charges is 0.40 N.",
     "questionText": "What will happen to the size of the force if the distance between the charges is doubled?",
     "tariffModel": {
       "kind": "fixed"
@@ -19655,7 +19685,17 @@
       }
     ],
     "year": 2025,
-    "level": "ordinary"
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        8
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
   },
   {
     "id": "pc-2025-ol-q6-d-iv",

@@ -1,5 +1,5 @@
 {
-  "status": "Ink-boundary checks passed; personal source-render inspection owed",
+  "status": "Source ink-boundary and personal render review accepted; final app views still owed",
   "proposalSha256": "15af8397b3956b8dceaacd5e20b071ef44553ca68bb4d03080c6515792c6e178",
   "cards": [
     "pc-2025-ol-q2-b-i",
@@ -10,5 +10,6 @@
   "imageSha256": {
     "sheet-01.png": "4e24c6ccaacd3d11f6e42be9a95e32cfb6c6e598f2375fb23e48c74e8d9a1034",
     "sheet-02.png": "426da8202de1b205ebfbbe5d874b438bbd6b700dc7e330d3b745262fe8a51126"
-  }
+  },
+  "personalObservation": "Both source sheets personally viewed: full seven-row matching table, every numeric choice, exact complete long-jump sentences/diagram/labels and each own ask; no clipped glyph, line or border."
 }

@@ -1,5 +1,5 @@
 {
-  "status": "Complete original solution-table image personally inspected; two current option descriptions are truncated",
+  "status": "Revised after failed canonical comparison: retain five already-correct source lines; lift only D/F as separate letter, each printed description line, and answer cells. Original table personally inspected.",
   "card": "pc-2025-ol-q12-b-i",
   "before": {
     "id": "pc-2025-ol-q12-b-i",
@@ -69,167 +69,69 @@
         [
           "any",
           [
+            0,
+            1,
+            2,
             {
               "page": 20,
               "region": [
                 [
-                  87,
-                  352,
+                  88,
+                  431,
                   104,
-                  369
+                  448
                 ],
                 [
-                  120,
-                  352,
+                  117,
+                  423,
+                  426,
+                  439.3
+                ],
+                [
+                  117,
+                  438.8,
+                  171,
+                  455
+                ],
+                [
                   469,
-                  369
-                ],
-                [
-                  474,
-                  352,
-                  509,
-                  369
+                  423,
+                  500,
+                  440
                 ]
               ]
             },
+            7,
             {
               "page": 20,
               "region": [
                 [
-                  87,
-                  375,
+                  89,
+                  493,
                   104,
-                  393
+                  510
                 ],
                 [
-                  120,
-                  375,
-                  469,
-                  393
-                ],
-                [
-                  474,
-                  375,
-                  509,
-                  393
-                ]
-              ]
-            },
-            {
-              "page": 20,
-              "region": [
-                [
-                  87,
-                  399,
-                  104,
-                  417
-                ],
-                [
-                  120,
-                  399,
-                  469,
-                  417
-                ],
-                [
-                  474,
-                  399,
-                  509,
-                  417
-                ]
-              ]
-            },
-            {
-              "page": 20,
-              "region": [
-                [
-                  87,
-                  422,
-                  104,
-                  456
-                ],
-                [
-                  120,
-                  422,
-                  469,
-                  456
-                ],
-                [
-                  474,
-                  422,
-                  509,
-                  456
-                ]
-              ]
-            },
-            {
-              "page": 20,
-              "region": [
-                [
-                  87,
-                  461,
-                  104,
-                  479
-                ],
-                [
-                  120,
-                  461,
-                  469,
-                  479
-                ],
-                [
-                  474,
-                  461,
-                  509,
-                  479
-                ]
-              ]
-            },
-            {
-              "page": 20,
-              "region": [
-                [
-                  87,
+                  117,
                   485,
-                  104,
-                  518
+                  412,
+                  501.3
                 ],
                 [
-                  120,
-                  485,
-                  469,
-                  518
+                  117,
+                  500.8,
+                  184,
+                  517
                 ],
                 [
-                  474,
+                  466,
                   485,
-                  509,
-                  518
+                  503,
+                  502
                 ]
               ]
             },
-            {
-              "page": 20,
-              "region": [
-                [
-                  87,
-                  523,
-                  104,
-                  541
-                ],
-                [
-                  120,
-                  523,
-                  469,
-                  541
-                ],
-                [
-                  474,
-                  523,
-                  509,
-                  541
-                ]
-              ]
-            }
+            11
           ],
           7,
           [

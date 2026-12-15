@@ -1547,7 +1547,7 @@
       }
     ],
     "status": "Accepted on actual preview app at laptop and phone sizes",
-    "finding": "Self-contained frequency calculation shows the exact2.54\u00d710\u207b\u2079m wavelength and superscript clearly. Light theme personally inspected; dark still owed."
+    "finding": "Self-contained frequency calculation shows the exact2.54×10⁻⁹m wavelength and superscript clearly. Light theme personally inspected; dark still owed."
   },
   "PCLIVEPREVIEW-pc-2025-hl-q6-b-viii": {
     "card": "pc-2025-hl-q6-b-viii",
@@ -1733,7 +1733,7 @@
       }
     ],
     "status": "Accepted on actual preview app at laptop and phone sizes",
-    "finding": "All required2.0g/250cm\u00b3/19.2cm\u00b3/0.104M/25.0cm\u00b3 data and complete MHCO\u2083+HCl reaction are retained once, with legible subscripts and own M-identification ask. Light theme personally inspected; dark still owed. Official-page control present; page content acceptance is a separate check."
+    "finding": "All required2.0g/250cm³/19.2cm³/0.104M/25.0cm³ data and complete MHCO₃+HCl reaction are retained once, with legible subscripts and own M-identification ask. Light theme personally inspected; dark still owed. Official-page control present; page content acceptance is a separate check."
   },
   "PCLIVEPREVIEWDARK-pc-2025-hl-q6-b-vi": {
     "card": "pc-2025-hl-q6-b-vi",
@@ -1795,7 +1795,7 @@
       }
     ],
     "status": "Accepted on actual preview app at laptop and phone sizes",
-    "finding": "Dark theme personally inspected: Self-contained frequency calculation shows the exact2.54\u00d710\u207b\u2079m wavelength and superscript clearly. Text contrast and controls are clear."
+    "finding": "Dark theme personally inspected: Self-contained frequency calculation shows the exact2.54×10⁻⁹m wavelength and superscript clearly. Text contrast and controls are clear."
   },
   "PCLIVEPREVIEWDARK-pc-2025-hl-q6-b-viii": {
     "card": "pc-2025-hl-q6-b-viii",
@@ -3066,7 +3066,7 @@
       }
     ],
     "status": "Revision required after actual preview inspection",
-    "finding": "Complete reflected-ray ask and original diagram readable, but shared The diagram shows\u2026plane mirror lead-in is unnecessarily tiny on phone. Tighten only that source region, retaining exact full context and diagram; replacement views owed."
+    "finding": "Complete reflected-ray ask and original diagram readable, but shared The diagram shows…plane mirror lead-in is unnecessarily tiny on phone. Tighten only that source region, retaining exact full context and diagram; replacement views owed."
   },
   "PCLIVEPREVIEW-pc-2025-ol-q3-b-ii": {
     "card": "pc-2025-ol-q3-b-ii",
@@ -3439,5 +3439,1681 @@
     ],
     "status": "Revision required after original source comparison",
     "finding": "Dark view personally inspected; same source finding as light: Remove only the complete dangling sentence The image shows a pair of point charges. The original force sentence and complete distance-doubling ask are sufficient for this magnitude question. Plus/minus drawing pertains to the earlier attraction/field asks and contains no missing numerical data for this part. IDs/rows/marks and picture removal unchanged."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q5-b-iv": {
+    "card": "pc-2025-ol-q5-b-iv",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q5-b-iv.jpg",
+    "pairSha256": "98c847488058df4487bf19b50f9ef6cbb907d24aadd0b18ab2463387441dbbec",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q5-b-iv-laptop-question.png",
+        "sha256": "6020b9525656da70e85ce85b7bd5d0f5d604fa09f6febf4fa5c63f2663e117c4",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "f1302249733468c1c50384d3118ae3582bcb5fc80355ed18fadc1b340bf7a02e"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q5-b-iv-phone-question.png",
+        "sha256": "e03223dff60ba7ce1992c1f5f08e098690a57f9d0b82c23946a13906a99a1803",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "5eee1e34769e7e862ccc5871869a3e5c3f27066d7603845af33cf31671839fb7"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Complete standalone electrical-current SI-unit question and3-mark header readable on both devices; no diagram is needed to answer. Light reviewed."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q5-b-v": {
+    "card": "pc-2025-ol-q5-b-v",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q5-b-v.jpg",
+    "pairSha256": "2136bb4ad357c8bafbcd38e4e9bc78a0745893d846a8f905313e6d6d3938d54c",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q5-b-v-laptop-question.png",
+        "sha256": "081100310076057a4f69486fb53b113c2af677d7d646b79b5355961261e2df65",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "3e004cfa1d76db868ae8d61ae502f52fc5623a6565de19575a10cccd9f8c48a9"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q5-b-v-phone-question.png",
+        "sha256": "5d7c0d0c645fca2e00fe8d8f9604567aaa322a4fdb0ccbc89aa7264bae19bb3f",
+        "pixels": [
+          780,
+          1884
+        ],
+        "logSha256": "d9392c2aba5dcb98c5ce2b599686ac04da8445b8ab2d818eecb74c94e83021bd"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Complete circuit and own resistance ask are readable; the shared5Ω/10Ω/12V introductory line is unnecessarily tiny on phone. Tighten this source line and check the same source region in parts vi/vii; preserve all circuit labels."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q5-b-i": {
+    "card": "pc-2025-ol-q5-b-i",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q5-b-i.jpg",
+    "pairSha256": "0413abf8f68b7215ecc220eb38ac52d2e5fac04c5efc1e898cfa7000538beb3c",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q5-b-i-laptop-question.png",
+        "sha256": "f6929f5f3c05adac4b52d5cb7f2138f1d9005ad75a95fc3b05ced30fe24463e2",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "1fbe1b7b626018128fccb5cd50a9f2d633b25b8f2dc499c855849992fc0ab627"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q5-b-i-phone-question.png",
+        "sha256": "ad6e42fbbcc565433ddd5a6d33eefecff5b5b8bfce867cdd67408b829229cf2c",
+        "pixels": [
+          780,
+          1728
+        ],
+        "logSha256": "d2fcac95c9008bf467017e08acfceaa297c4c51f542b104a2b52cc097c9f125b"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Dark view confirms flattened word bank/blank statement. Exact full inline source crop personally accepted separately; new app views still owed."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q6-a-v": {
+    "card": "pc-2025-ol-q6-a-v",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q6-a-v.jpg",
+    "pairSha256": "444b8c13a2754bd8ba30207b4b26da0dac11c27867cedcf61b1e1ed8f41580fc",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q6-a-v-laptop-question.png",
+        "sha256": "b46c5f2ce4fdb083664fd2bf978d73a1c658f1d32b75093b05ac5072d7048ffe",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "40f0248b29d4913fd859496a5d9cce8c308d07b2363926b8fd5408f43445616a"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q6-a-v-phone-question.png",
+        "sha256": "a52bf995b414187bb5c7a7dc3b2ff928b46e7aed14453fe6e25bced82d7ddb00",
+        "pixels": [
+          780,
+          1824
+        ],
+        "logSha256": "25db740bddcfe412af0d85ed4a8fca0f414d01da26a6cea677ad7b3f23658582"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Light view personally inspected. Complete two masses, initial velocities, post-collision A velocity and shared direction are readable with the exact momentum ask."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q6-b-ii": {
+    "card": "pc-2025-ol-q6-b-ii",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q6-b-ii.jpg",
+    "pairSha256": "658be9c036cfd07a1c57694666393acecd170b31b0b45b23ad6231e31c538352",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q6-b-ii-laptop-question.png",
+        "sha256": "d067ecda6a9e4f17912a725ea4a580bfd7d7f5f24c8b9a0226dd36bf2dbfb9f8",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "a78c08a1c8e3a4193c0f562eac699d72c38062785bbe14dec1cc09cfb0e4f82d"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q6-b-ii-phone-question.png",
+        "sha256": "55f933205455e70f3511ac9ef87db10714917afc95d92cadc604443f6b1c34c9",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "94e17ac84ba033f630dfe03626a3dd95459a316ceac840fcbcf79f7f01b6b5cf"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Light view personally inspected. Full table, context and plotting instruction are present but too small on phone. Tighten source pieces while preserving all values and exact own instruction."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q6-b-iii": {
+    "card": "pc-2025-ol-q6-b-iii",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q6-b-iii.jpg",
+    "pairSha256": "e76f3e4b66a9dc06ac1bcdaad9587d46073c982a1f6f2e9727b6889474da9d8d",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q6-b-iii-laptop-question.png",
+        "sha256": "a8db37c3e4cf6cb29d9b4d847d4e46b9bf2d47fae477b87260e9a91e53f54065",
+        "pixels": [
+          2560,
+          1652
+        ],
+        "logSha256": "b70a09e6e2a539f5e806432dcb45ce7eb8700683986dc0657cd25d5aedd2d813"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q6-b-iii-phone-question.png",
+        "sha256": "110b7138cdfbeeac458a433fc7b8143583d79ce43e64ee7b46215ca33818d7cb",
+        "pixels": [
+          780,
+          1956
+        ],
+        "logSha256": "25bdfc24178d8e56eb0fa4e2414c447ad624750024397cfe173372a46221e640"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Light view personally inspected. Irrelevant answer-any-two/33-mark rubric and large air-fryer photograph crowd the table and own ask; source text is too small on phone. Prepare complete required context/table/own ask from the original page."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q6-b-iv": {
+    "card": "pc-2025-ol-q6-b-iv",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q6-b-iv.jpg",
+    "pairSha256": "f57fd0e76fb479c24835fb70c422bdd275f67d41699b560cf4817ad5779f63e0",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q6-b-iv-laptop-question.png",
+        "sha256": "e406c46e0e463263328518537cd6a840eae4145361b6a5f124426d29184404f7",
+        "pixels": [
+          2560,
+          1652
+        ],
+        "logSha256": "1c812c362604b798110517fbf498979abef925ddddaa458ad825ca93be002937"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q6-b-iv-phone-question.png",
+        "sha256": "e8d7fb9e873820ea2a631ca319d3e7b4cb708ebb72c6e9d1392bd30f68cd2e8d",
+        "pixels": [
+          780,
+          1956
+        ],
+        "logSha256": "904596c541ba4c45551aba3ae6c758a4952cea6e659f12e90a506e6383eb8d52"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Light view personally inspected. Irrelevant answer-any-two rubric and section subtotal33 remain; large air-fryer photograph crowds tiny context/table/own power ask on phone. Preserve exact required source words/data and remove unrelated rubric/subtotal."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q6-d-iii": {
+    "card": "pc-2025-ol-q6-d-iii",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q6-d-iii.jpg",
+    "pairSha256": "3a885529fcd0467da48c470e6224ca1bd3d446e47a4d8869339b83e0d0f49c8b",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q6-d-iii-laptop-question.png",
+        "sha256": "80b70689d5d01fffbdc9bc6f65528abace419fc89e1118a9fa1e4ffbb139c2e4",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "2b319af3168dc38ce48df720ec13c7bd1e9ddc1c6df4c6479635e6cee2685792"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q6-d-iii-phone-question.png",
+        "sha256": "c78ec8194bcdd71d66f6adfc6e659a946dbd83616613d1acc56efec1f7a03a9b",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "45659921ac20a11f48f46bf53e1f5c2257c57d5e49e90c37f11f2b2d39fcb9c3"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Light view personally inspected. Readable question still says The image shows despite removed image. Compare original housing/radioactive-source diagram and preserve complete relevant context; source decision pending."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q7-a": {
+    "card": "pc-2025-ol-q7-a",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q7-a.jpg",
+    "pairSha256": "48eda508a8fc8bb55098b4da28082932329159a07ec04ace721de9fe74c7e02d",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q7-a-laptop-question.png",
+        "sha256": "b76d5cd8c9fbaa1d5b6ae0199cff3515f84942cc0ec4b75ec51298019f803509",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "89d6945fa0988ccb86d8b401ac4211088c91a7413800401ac733fc3eb3c2daa4"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q7-a-phone-question.png",
+        "sha256": "8ec495b2d37163a91865337d97cebec9b65a2ae863067d51c4e613df169d6543",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "f8db55b9496f2de372fc3af095bc27c64b0b6a11d0b7f6725e2ba27edbd7fd38"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Light view personally inspected. Complete orbital image is visible but own question is unnecessarily tiny on phone. Tighten its exact source region and retain whole orbital image."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q9-b-ii": {
+    "card": "pc-2025-ol-q9-b-ii",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q9-b-ii.jpg",
+    "pairSha256": "44d53b92380d83fb453014120e78c0f4a3316860a6e7a47b240b532eea3cf44e",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q9-b-ii-laptop-question.png",
+        "sha256": "4d4831a050e7e539d215f4dc85753fa17fa47420b4f32db0e55c8d018cf79feb",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "32101b952dd14fba61721edd311ebe3fbff447f317c0d3e74a64d77285eb34e5"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q9-b-ii-phone-question.png",
+        "sha256": "aba9d0f3fe3fe9cb86f208806177e8fff8eb9d101a159a69e06c050ddb2ed478",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "2bf55f3c5d47cc89956f43c331d324f1e6d7fd86ac6471dba24bd77025fba5d3"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Complete electrolysis context and inert-electrode own ask readable on both devices; no diagram needed for this part. Light reviewed."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q9-b-iv": {
+    "card": "pc-2025-ol-q9-b-iv",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q9-b-iv.jpg",
+    "pairSha256": "213bf188ccdad7e13a4af3eacebc35a2b77fe305e9243db7625c9d31df319068",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q9-b-iv-laptop-question.png",
+        "sha256": "4f508581c9e930fc44440e1b9be3184b16e7049c0ed986e4a323f9e935d54e28",
+        "pixels": [
+          2560,
+          2182
+        ],
+        "logSha256": "476cdd96ca63566d5c498ab4259e8af5c1df5fbad68b4e9aebdc044a3dffcdd3"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q9-b-iv-phone-question.png",
+        "sha256": "5f2831446a349258b2fe724a4c4b253a238a3fc1d5a1eff4b01591efccc83db0",
+        "pixels": [
+          780,
+          2494
+        ],
+        "logSha256": "dfeb4ba669745c668fd7bad45b1e2d7e0ef2307f83d4c479ef96ffecf0f9d166"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Complete labelled A/B electrolysis apparatus retained; phone own Name gases ask and context are too small. Tighten exact text regions while preserving entire diagram."
+  },
+  "PCLIVEPREVIEW-pc-2025-ol-q9-b-v": {
+    "card": "pc-2025-ol-q9-b-v",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2025-ol-q9-b-v.jpg",
+    "pairSha256": "425894f0872d25e542e84c047940ee57bc6d9d02ea3aadd83cd5da7565723622",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q9-b-v-laptop-question.png",
+        "sha256": "00ef995bb992e661862191da0602df8e781070bda176e6f61631444800841ef6",
+        "pixels": [
+          2560,
+          2358
+        ],
+        "logSha256": "ac3af3de31ccb808abe11aecb3089a4d0e08ef68555912264b0257adc099b799"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2025-ol-q9-b-v-phone-question.png",
+        "sha256": "e178797fef330c18f5484728339250469f1fbdc4c0a043e5658d125fbc7686fb",
+        "pixels": [
+          780,
+          2778
+        ],
+        "logSha256": "95a9a0d5f435ec40c86c270e84dc364926ea5473fb8b8ad3803ffbc46032fa71"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Typed source context/own test ask duplicate the picture stack, whose printed context omits the complete image-reference sentence. Preserve that full original sentence in the stack, tighten own ask and trim unused bottom space; allow normal printedWords de-duplication only when complete."
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q1-m": {
+    "card": "pc-2026-hl-q1-m",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q1-m.jpg",
+    "pairSha256": "9e11558eb9c87457cca1cc766fa157d39a4559d1285aa7be93831d178fa12fbd",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q1-m-laptop-question.png",
+        "sha256": "746ad3055995b4a92f4768a3190f7bdf7d39a7515e037d73b0252851a424cbad",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "ace7b4f45f274b89628f1ae8eac83cc7c75b458188dd384655525ff600c01fa6"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q1-m-phone-question.png",
+        "sha256": "5c88ad9f0cea3e1eda1afb4ec84ab2ecc09313f14bf6eb31e0f37e670e4b26b8",
+        "pixels": [
+          780,
+          1806
+        ],
+        "logSha256": "3f276ba89f7654b5e07f3f664813eda83d9220dcd0768a2393935dbb04e7f069"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Full wire/current arrow diagram retained; exact field-lines instruction is too small on phone. Tighten its complete original source lines."
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q10-b-i": {
+    "card": "pc-2026-hl-q10-b-i",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q10-b-i.jpg",
+    "pairSha256": "863d6a5710e8bd05ed8691a35951c4f9ac77b8d571388239cd0f135d3dbaec1c",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q10-b-i-laptop-question.png",
+        "sha256": "d68dfc5aa4e811c834f27e5f3006059c3a3a414c10696b25ac586de018c5603e",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "23b3d03d62b8a683a227ab3efec2664aa12552c9f20a70fb52fdd25099a54e47"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q10-b-i-phone-question.png",
+        "sha256": "be093dc459573d3733e0b1b94134bc4593d3498a6283d8e0152564445b7047a3",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "9e06344b7516e680d6545116091978b6691e5b858cc92a343f71627315235000"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Complete standalone Faraday law ask and6-mark header readable on both devices. Light reviewed."
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q10-b-ii": {
+    "card": "pc-2026-hl-q10-b-ii",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q10-b-ii.jpg",
+    "pairSha256": "bbfe5cf0b998da30cb15befb1b08a3bd0e7fb6708951fb4dc1d76089f525fd2c",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q10-b-ii-laptop-question.png",
+        "sha256": "18c6e5954a8d14d63abea5d3a97fff28a0408bfcd59ebfeb97e45f4caef1df50",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "9ffe5d555c98b36f67ba1717fd1f5d2d6164228f2dff2c5762a59ae1e2e0c5f2"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q10-b-ii-phone-question.png",
+        "sha256": "715ca1d45461ce380dafcd885a4671d6d6bb8c5776b1889dddbdb9270430e837",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "c4d8b3cc34841512fe553423243bce6f1a49b22db4b5b6f80c3eee7cb4b7f011"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Complete standalone electrolysis energy-conversion ask and6-mark header readable on both devices. Light reviewed."
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q10-b-iii": {
+    "card": "pc-2026-hl-q10-b-iii",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q10-b-iii.jpg",
+    "pairSha256": "c2e932c283089452b1f7b2854c5ec98f49dfea97babe1b7c01270e967495f537",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q10-b-iii-laptop-question.png",
+        "sha256": "1654718b40558af4e55e10595fed46bf46c8106741a3ef2f0ff2e487c697aab6",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "38ee1d605b731f606b826f84c5d83395743d10a2e5a09957eeed9ac34bdac064"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q10-b-iii-phone-question.png",
+        "sha256": "c0752ad72157684c43177d4b10516924599dd152267cdb562f6a4903ebf99365",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "2d98cf5db89425cb7e3c83aa77edc8bcb1951e22e8ab6f423aa93a6a933cc7bf"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Complete copper(II) sulfate ion-identification ask and6-mark header readable on both devices. Light reviewed."
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q10-b-v": {
+    "card": "pc-2026-hl-q10-b-v",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q10-b-v.jpg",
+    "pairSha256": "d0006a556dbafd7f99e73e3f93f1d8acb119517d7aaceed0170bd099e30c89e2",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q10-b-v-laptop-question.png",
+        "sha256": "c0274f7066c06df65f1f51d6d91fd1dde7fdc4fdb62f0618db2fee4a1aa794b5",
+        "pixels": [
+          2560,
+          2242
+        ],
+        "logSha256": "489caf89d9c8aad34992d10feecd5c76768082d5b790642ca0b9a8b327b44941"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q10-b-v-phone-question.png",
+        "sha256": "e3ec27a8060304fd40195831002be0e62b60932188e5b5d2560b1d541efcf7ce",
+        "pixels": [
+          780,
+          2540
+        ],
+        "logSha256": "eb148cd36233e7ca5d5448b9dc636a582430fc05fe01910e6a6d5e213bde99b0"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Complete X/Y electrolysis diagram retained. The source stack uses the trailing fragment copper(II) sulfate dissociates in solution from an earlier question; compare original and preserve its complete sentence as needed context. Own cathode-equation ask is also too small on phone."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q5-b-iv": {
+    "card": "pc-2025-ol-q5-b-iv",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q5-b-iv.jpg",
+    "pairSha256": "77285d29a75256e6a94c922d79b3c87119c311af42d26da809f70d7aa04f00db",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q5-b-iv-laptop-question.png",
+        "sha256": "f8baf1e4facf800a19115ca824497faec7a36746d03134b742e78e5ceb9541d2",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "9e46d209f2f79ee1af80fda7efc693812c243a06761d4e22db2623c21ab5d4cb"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q5-b-iv-phone-question.png",
+        "sha256": "75953f9d8c619ef19b012fda08e2e746c8fc771e86544802e998fc9b80b39337",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "8d1e0ea29b6c0570594df46a9e54e099f38dfbfb941489be0f90cd73352cabd7"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Dark laptop and phone views personally inspected; same presentation finding as light: Complete standalone electrical-current SI-unit question and3-mark header readable on both devices; no diagram is needed to answer. Light reviewed."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q5-b-v": {
+    "card": "pc-2025-ol-q5-b-v",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q5-b-v.jpg",
+    "pairSha256": "602d97298bdeaf4c36045e31ddabb6b634b93c3e1488c4c2ea46dcb32f39ad2a",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q5-b-v-laptop-question.png",
+        "sha256": "c31c966ce4437cb6d81d1153b48b6e41bf6c676789aca72d64c795ace5a16570",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "9b22a714fd628a1564fa98ef3c0f3cc58ba8874a58984e9c7e36381d72cdadf3"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q5-b-v-phone-question.png",
+        "sha256": "6c645f67a0b69a575bc7c1aec87a632ae959431be70f9f557b08f94cafa094a3",
+        "pixels": [
+          780,
+          1884
+        ],
+        "logSha256": "ee3742d5a18022d398b98b28ecdd1f4977846c0a83f63656412df4da6272ecce"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Dark laptop and phone views personally inspected; same presentation finding as light: Complete circuit and own resistance ask are readable; the shared5Ω/10Ω/12V introductory line is unnecessarily tiny on phone. Tighten this source line and check the same source region in parts vi/vii; preserve all circuit labels."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q6-a-v": {
+    "card": "pc-2025-ol-q6-a-v",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q6-a-v.jpg",
+    "pairSha256": "14fddfa6431e7b2e7b2e3f0e022a0099d099def581c9878737f45931c9c2267a",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q6-a-v-laptop-question.png",
+        "sha256": "c5627844b82a57e56aa8d5905dc533440bcdbb492febfce331d975cc7bda0ccc",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "c86cbf25a4090061bf148e84b3512ee1ccb8f56e9fd70be8264e9332ae2294b5"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q6-a-v-phone-question.png",
+        "sha256": "8124d8d4cf9be97a3ee97845e2c8fb741aaed325f456725bf0de043c4ba090bb",
+        "pixels": [
+          780,
+          1824
+        ],
+        "logSha256": "c07e835394841fd29505cba3016ff66115783ca7d1be01fceb5fddd7ca87dbe4"
+      }
+    ],
+    "status": "Accepted on actual preview app at laptop and phone sizes",
+    "finding": "Dark laptop and phone views personally inspected; same presentation finding as light: Light view personally inspected. Complete two masses, initial velocities, post-collision A velocity and shared direction are readable with the exact momentum ask."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q6-b-ii": {
+    "card": "pc-2025-ol-q6-b-ii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q6-b-ii.jpg",
+    "pairSha256": "0d5c3a0a9056309076966fdac490b0d1b525240e40886c4a37cee98018ce9c97",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q6-b-ii-laptop-question.png",
+        "sha256": "8cc9612f21fcdc26001e75156d347902195e5c97d85ace744e51cb068842301b",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "7028ebc316c88be9e07d179e8c39d53c98f4ffe3d827c3a61a683da8f7b0873f"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q6-b-ii-phone-question.png",
+        "sha256": "880f9ee3150ec83b1c3e1f93134a1db6e6ae32dc2d47eafec55de0328fd8180c",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "feba42e5ede8a95bb7a0f05cb4b8982b7b7688dfe58aeed15bb8d967f4305790"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Dark laptop and phone views personally inspected; same presentation finding as light: Light view personally inspected. Full table, context and plotting instruction are present but too small on phone. Tighten source pieces while preserving all values and exact own instruction."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q6-b-iii": {
+    "card": "pc-2025-ol-q6-b-iii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q6-b-iii.jpg",
+    "pairSha256": "091c3dea751b8a3f15bc0329cc9965dddb9deb1edab7d4a8fa59ddb5b35d2ae9",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q6-b-iii-laptop-question.png",
+        "sha256": "b4d79f24cb4ed39f2f89316e8e55737c0af36127546a245e58f8177613543fd1",
+        "pixels": [
+          2560,
+          1652
+        ],
+        "logSha256": "d860591c4a32809e24ac59b0e79afad48c77855c03f8fd5b88cd30fc6b3bf1d6"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q6-b-iii-phone-question.png",
+        "sha256": "61b20e053eeb9b0cf10074d3f35b81a8d49b899da8103bc0107b6f522834cd25",
+        "pixels": [
+          780,
+          1956
+        ],
+        "logSha256": "839ee99e92f7dd3382c967b285096c43be0a689d6e0681ace3737aa41a9461d3"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Dark laptop and phone views personally inspected; same presentation finding as light: Light view personally inspected. Irrelevant answer-any-two/33-mark rubric and large air-fryer photograph crowd the table and own ask; source text is too small on phone. Prepare complete required context/table/own ask from the original page."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q6-b-iv": {
+    "card": "pc-2025-ol-q6-b-iv",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q6-b-iv.jpg",
+    "pairSha256": "3caa16108c492ce823e4c9039a3887f7e755791beb8c9ededd809356ba6089f9",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q6-b-iv-laptop-question.png",
+        "sha256": "2027779ce9235e8d571de609c42a91539a1d5f30a0a38961b49a03c5eb017973",
+        "pixels": [
+          2560,
+          1652
+        ],
+        "logSha256": "8812ea7e26b2858f2b06c8f634863e6148500834c072438edf1918c781844309"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q6-b-iv-phone-question.png",
+        "sha256": "e3314f12a563a8f81eb75007908728e74432664e2dc35e4a1a7ccc02037ba44e",
+        "pixels": [
+          780,
+          1956
+        ],
+        "logSha256": "1229b02bd799504bc0c61e28ff2e3b21458f6102721aaeabdd59a8bb4140a8a3"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Dark laptop and phone views personally inspected; same presentation finding as light: Light view personally inspected. Irrelevant answer-any-two rubric and section subtotal33 remain; large air-fryer photograph crowds tiny context/table/own power ask on phone. Preserve exact required source words/data and remove unrelated rubric/subtotal."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q6-d-iii": {
+    "card": "pc-2025-ol-q6-d-iii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q6-d-iii.jpg",
+    "pairSha256": "e57ee6ba153664451551b103a003b666857ffae31a79ea8939ed9604171b548f",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q6-d-iii-laptop-question.png",
+        "sha256": "d18a862172d56cc9d020bb67ef8859753e857bed6a98fb9b5b955e4e76f64aa3",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "bfbaa13fdb5b52574a8697d7546adabff323141a3e66838f54452d96623d72d4"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q6-d-iii-phone-question.png",
+        "sha256": "6a8e07a3b3244ed0d86b904573001ead36f9b543e09aeca47697ba74b33ee2f8",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "47036f4772c446be9c325e8adb33913879dbb4d4e1881bd757279dfb522fc9a4"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Dark laptop and phone views personally inspected; same presentation finding as light: Light view personally inspected. Readable question still says The image shows despite removed image. Compare original housing/radioactive-source diagram and preserve complete relevant context; source decision pending."
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q7-a": {
+    "card": "pc-2025-ol-q7-a",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q7-a.jpg",
+    "pairSha256": "5a4e2af9344a5a49988a2697d035dceee7edd92fabbe23e77e9372183a1fd69a",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q7-a-laptop-question.png",
+        "sha256": "e868d27048e5c7616880f234929826401d0ffed6092dd6490c4529ecd9c674f6",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "e38346a07ffa26b8d7c441f9b8de50895f0989142a4b557065fd3c9c297c1ff9"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q7-a-phone-question.png",
+        "sha256": "656a582fc3e1182e1dfdccd5bc80397d6315c6c84d09209d85018051426fbeca",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "b717bbfef9414eeaa6773bea85060ea278a9fd85fa0060caafb9a2f59a4abea3"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Dark laptop and phone views personally inspected; same presentation finding as light: Light view personally inspected. Complete orbital image is visible but own question is unnecessarily tiny on phone. Tighten its exact source region and retain whole orbital image."
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q10-b-vii": {
+    "card": "pc-2026-hl-q10-b-vii",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q10-b-vii.jpg",
+    "pairSha256": "627616c95a56f2cc6b2afee401edd1be7156456ed2ed70fb3e95461b53a31176",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q10-b-vii-laptop-question.png",
+        "sha256": "cd851eabe6007fba3a3f230d46f3db7eee65a842b0459305121775e813f35424",
+        "pixels": [
+          2560,
+          2180
+        ],
+        "logSha256": "a19a985290f5d5efca4d5c9cdb3aa8c5429549726f628d576ad6861772d412b3"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q10-b-vii-phone-question.png",
+        "sha256": "728905b6f7278922526ad54342b4d26a95ca42db3919f8690cc4726cc6a86347",
+        "pixels": [
+          780,
+          2482
+        ],
+        "logSha256": "4b79b5b137b73321f7a88fd3cc39da8df65eb497138230fed87186a74cd27bfe"
+      }
+    ],
+    "status": "Revision required after actual preview inspection",
+    "finding": "Light laptop/phone view personally inspected. Full X/Y apparatus and introduction retained, but exact blue-colour observation and own Explain instruction are much too small on phone. Tighten those complete source lines; preserve the diagram and all original words."
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q11-a-ii": {
+    "card": "pc-2026-hl-q11-a-ii",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q11-a-ii.jpg",
+    "pairSha256": "2c1b11a24f063d963c1c07935d6704a8e315ac0605f69b5b298a590200448406",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-a-ii-laptop-question.png",
+        "sha256": "880b8a84d198f7685e44f05ec92b63fd3dd96abd4933b3ac530bf539fd895bda",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "8f583f94e656b9e49807d2f9c9317aed67cebfb33f8de4d7580e29b2782ea4c8"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-a-ii-phone-question.png",
+        "sha256": "af9b43d686e7d85a866333b00584cd242dfbe269ad3de096d0a200bc3a04b542",
+        "pixels": [
+          780,
+          1748
+        ],
+        "logSha256": "cfd90d4e9cdaa47da58973030290655724830bb7e794006615f6bcf3ef7a31ce"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q11-c-ii": {
+    "card": "pc-2026-hl-q11-c-ii",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q11-c-ii.jpg",
+    "pairSha256": "9eb1d0a71b194b517188e6e069ae17e3074f6396ae60a1a9279a30d4fc303f4d",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-c-ii-laptop-question.png",
+        "sha256": "0ebae490249379f152682c77cb9d7728b58dd30faf75df7ae0ee95afd0a38e7c",
+        "pixels": [
+          2560,
+          1724
+        ],
+        "logSha256": "d71cfa2792343e27e08c3f3284f391441169774b5752f6e1bb8b394df53630f5"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-c-ii-phone-question.png",
+        "sha256": "2cdc16c395592cc2b54d1f8dbdc529ddc8acbb783330e324e0211f0af66643ec",
+        "pixels": [
+          780,
+          2086
+        ],
+        "logSha256": "6c037bc5b4f48f55170156242adee5f3002c79847c9557da878d359da8c44c4f"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q11-c-iii": {
+    "card": "pc-2026-hl-q11-c-iii",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q11-c-iii.jpg",
+    "pairSha256": "796dca824aaf15655d7a160dd4666cbc6599c737cee0ca41a5617f50c063251f",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-c-iii-laptop-question.png",
+        "sha256": "395f2a6bfbefab6a6f24e5214d563d495497bdbdd5bb63e51105df13c661b0c6",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "0ca693ea1390865ea30f3a1c9559a4012195e98fb72d69777f02b00ffc76ff78"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-c-iii-phone-question.png",
+        "sha256": "9d8bffcad003f39a83f68016904cb91befe887021c48843c2e5e2cd902f36cb6",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "8a168913e078a4afafb688339b393d6d7db9fde82b1438caeef7eb748d68cccf"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q11-c-iv": {
+    "card": "pc-2026-hl-q11-c-iv",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q11-c-iv.jpg",
+    "pairSha256": "715bcd245c36812bd1413525a89ab6c4b4de4ade22b6d26dc24d27e9a1a2cc4e",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-c-iv-laptop-question.png",
+        "sha256": "7165ef2c62a9fe31a02a4655a2c64d6578268a9c2ef7e5f981b406626358ca62",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "43d880d0588d6ce69eb27e4e98d3f8479e3ea968ff990ad684e8f59a22e40b53"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-c-iv-phone-question.png",
+        "sha256": "8fd6379944ca8286a9b51a6f043f1d7be8cf5503cb2db33ca167919f255c02b0",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "8f4509aa77eb7523dd73dbe6e20d6ff3255118ce253de9b852c17adf1a0ef54c"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q11-c-v": {
+    "card": "pc-2026-hl-q11-c-v",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q11-c-v.jpg",
+    "pairSha256": "f19245a8f994e703154957d85766a051f76b59fbd9ee21e541f4ab54175b9465",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-c-v-laptop-question.png",
+        "sha256": "33fc3ebb7b365aa90773de367908b3be290451f58d340db6ae7ef5e41b01dfe7",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "b25e24877a640b07ff1e1f369a258aa8ae163c28af05133fd10622b7a19b4209"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-c-v-phone-question.png",
+        "sha256": "a2d811a5cfab38c10885738c55524af90fc1bef30a33e670efae24965ab0d09e",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "af5b7b90a2be5fe6f3f9680bde12b0aa3b3978828e2ce15b051821c9988b3e71"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q11-d-iv": {
+    "card": "pc-2026-hl-q11-d-iv",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q11-d-iv.jpg",
+    "pairSha256": "ea69c5ddef3c8d52021cb77f8b22c5ad14dcc9a75d522509f6e402d186dbd1c5",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-d-iv-laptop-question.png",
+        "sha256": "0fcacf30dcb3d3660885a1ede1c68eaf325568fdd0f76e42e511dd5bde2969d7",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "2b6e6dbb31abb43e31e22d68e5aeae0e7cdcf3e144a00095dd3176a68b78b4ae"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-d-iv-phone-question.png",
+        "sha256": "096e19d20425e85f0b778f87eebec8f11f1d9d31e0c5418e9cbd0a7161c61763",
+        "pixels": [
+          780,
+          1770
+        ],
+        "logSha256": "1e57cc8783e7e8badfd356013599ada90f1430404b4464549d9ba4bb4d40a874"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q11-d-v": {
+    "card": "pc-2026-hl-q11-d-v",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q11-d-v.jpg",
+    "pairSha256": "dab080bfd7b36661efd8a3ecd14c5a801fd2c269fb16ef299be86e0c4de5811f",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-d-v-laptop-question.png",
+        "sha256": "407ba64c3dbb4935cf5ec5e9ce96950efc65ad4f6b3ca49ed6854250490c9384",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "68e78716914e371ae4736394d9919c607b06593dcff2f0fb038acfbdb224e3ca"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q11-d-v-phone-question.png",
+        "sha256": "f84c2970c832a91bb573e916a459381d18f5cd4519ac6d9871a7f06f43ed9f72",
+        "pixels": [
+          780,
+          1746
+        ],
+        "logSha256": "4bcc3d11e385a097244856946d2c3084a979b25a7a494824bc3a769a9ba5cfd4"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q12-d-iii": {
+    "card": "pc-2026-hl-q12-d-iii",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q12-d-iii.jpg",
+    "pairSha256": "dfb396ab37cc18dae2fa043548706de2123bbd4d9e4a2069163f790565635dd3",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q12-d-iii-laptop-question.png",
+        "sha256": "20e39fe2c06dbd2d5fdc41b419edcb9e718ea6e0b8289474d061a0cb7d86e883",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "f7869678d1686b46bd5622550ddffb6ecef9ee4d44ed0e107a3b37322c16f432"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q12-d-iii-phone-question.png",
+        "sha256": "539e0f28faddcf2509fe72f91c8fe52720572bc6f405b3d21820b8f82f3ca98c",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "878bbf8e88a74e88e268fc1f444167a77548f9e90228e9a59a96608032667616"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q2-a-i": {
+    "card": "pc-2026-hl-q2-a-i",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q2-a-i.jpg",
+    "pairSha256": "39ed7a4f6b0e4fc1e4832c0a9e5625f3275585b26ae739d080a0d48e51b9c076",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q2-a-i-laptop-question.png",
+        "sha256": "b8321df7f6aad5eb1cb1972d4a233ddafc5c8849e82ba15db27eb2d5f028679e",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "dbe12087c841645bf782b0b44682a015bffc49f65e82c4b86e85cfc310f3626d"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q2-a-i-phone-question.png",
+        "sha256": "232300901546271d126b6c3f1312e66fd2d9cb1008df6416bff64fed09d0dcd8",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "ae30b46514005d820dad5e739e406531f84aeb3def550fe8b41967b35694d7d3"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q3-b-i": {
+    "card": "pc-2026-hl-q3-b-i",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q3-b-i.jpg",
+    "pairSha256": "292e9d99791e95f37cc4e63984363659953543b683bdd7ead45bd7d1a3492cc8",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q3-b-i-laptop-question.png",
+        "sha256": "34890b9fe49fe98231638923a2bc867b5295b450f005a1a633dcc42467d1c799",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "07ea133602fd55aa9794348ddd6bd6bf2d36e1caf27560050feb9308b8b58cc5"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q3-b-i-phone-question.png",
+        "sha256": "45094e5749f61e268c10d6cd54bc93fa9a13160d1fec0885ad88775e0a65397e",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "c28565df68e65b2089dc39cd0aa14f659aa8d26c886d5e071f7171954626424b"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q3-b-iv": {
+    "card": "pc-2026-hl-q3-b-iv",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q3-b-iv.jpg",
+    "pairSha256": "e19a389f1546787e5d2221da960f56b22b39b1fa440e9875513ab13152f85e8a",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q3-b-iv-laptop-question.png",
+        "sha256": "c5653fc45c3fc05bc175aa15f22691acb63fbe48b28bc93bab3977d1113c950b",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "ab9f7b8ed62a0547cddbff67b205c05ad2c7cd1ce50918a5b5e85ff944b420c1"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q3-b-iv-phone-question.png",
+        "sha256": "91df367c522c49b883adbb4ead2428b21e34d04587dfabb41b4e2929d636c6d5",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "6e9af6100df5779abd9f003b937d05246c5a8b6e4eb56b17bdbf2d28f5b2f6f6"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q3-c-iv": {
+    "card": "pc-2026-hl-q3-c-iv",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q3-c-iv.jpg",
+    "pairSha256": "47e6183c571edbbb98791b9a1013b18af63e2d62f6bf113fc9f4cf1c688f222c",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q3-c-iv-laptop-question.png",
+        "sha256": "82bb450a67953e9343aa4f0e0c448d29b2afcda89c575de1639a6aaaee26e9d5",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "64141d233c88f179a4054f8bf6d4a63e4fe91eae0ffd37f81cf2d9f14cc2cc64"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q3-c-iv-phone-question.png",
+        "sha256": "5c2c15382fdb2799ba13be5c9250e5fe2eb2d73f16393840e44e2f675d085886",
+        "pixels": [
+          780,
+          1834
+        ],
+        "logSha256": "88d5330d55d4981c77591382f554d6f4a25a670660b76892e7fe83d64dec752a"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEW-pc-2026-hl-q4-b-iv": {
+    "card": "pc-2026-hl-q4-b-iv",
+    "package": "PCLIVEPREVIEW",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEW-pc-2026-hl-q4-b-iv.jpg",
+    "pairSha256": "890220748fafe237d0911fc6594c790b83e6a90474f71d9e047a6efdd12a41f0",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q4-b-iv-laptop-question.png",
+        "sha256": "c7a0cfeb5ad1e8e0473979ce5571b1b39877c51edfaeb9f3833bc0aa7d68276c",
+        "pixels": [
+          2560,
+          1952
+        ],
+        "logSha256": "f1eb1ca248b6e3751b6ee18c627c5d9345c531fbe85119c3761fd0b3ce52316f"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEW/after/pcfix/pc-2026-hl-q4-b-iv-phone-question.png",
+        "sha256": "706e343312b781008e752cf2f590df0aab2c22a4091881f005eb3d8816db4076",
+        "pixels": [
+          780,
+          2496
+        ],
+        "logSha256": "e939cf17b4b287b1ba94634d4a72d36da1db5d53b7c182af5bbcf2a973c239af"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q9-b-ii": {
+    "card": "pc-2025-ol-q9-b-ii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q9-b-ii.jpg",
+    "pairSha256": "07ba3dbf843f91c463e1f9f7a8e3b9c0ba6a81d19f1a84595d2141771b12875c",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q9-b-ii-laptop-question.png",
+        "sha256": "fc6f285bedacf8b920fdaf367121ded432713cbbeea2945bf4faba1ac8542b91",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "49a25c007ab0706e7407d28dd7af43d415374b821d416f2da2b0561c3ae24572"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q9-b-ii-phone-question.png",
+        "sha256": "182fba6f70004b899fa61dd81595a0e2e185eaf3fd9d092458deea42e6c0eab7",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "22f54345da48a0e50f32e3ccb5d85a8013e007aedc491044af7f89bc851a2542"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q9-b-iv": {
+    "card": "pc-2025-ol-q9-b-iv",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q9-b-iv.jpg",
+    "pairSha256": "d2ede7bcbcc33b951f83e1774c0d2cef329a70d0240d032aa2805af1196e9db8",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q9-b-iv-laptop-question.png",
+        "sha256": "0df9a7f1a817f822813d3b0525afceb2f9c6a7ce4861da59652daca18602de55",
+        "pixels": [
+          2560,
+          2182
+        ],
+        "logSha256": "d8125efdca6046d1aec7e8dcc9883e3111dd9a557ac2524ed13ef0a28b090ac6"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q9-b-iv-phone-question.png",
+        "sha256": "76e003acd8144d8315de1a2cf12e5a530b967877df14345a0540ee751def1c03",
+        "pixels": [
+          780,
+          2494
+        ],
+        "logSha256": "0194501d9c360e0f98e232145001b3458c2b881b0100610c38bd290463f66124"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2025-ol-q9-b-v": {
+    "card": "pc-2025-ol-q9-b-v",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2025-ol-q9-b-v.jpg",
+    "pairSha256": "4f817efd1dfb30a6f05232f3e5e6e3e7f9798ccdf811358251e47647e13a08af",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q9-b-v-laptop-question.png",
+        "sha256": "6eeb88839023b15d2baa6c91bec2cf79cccc3f068caedf814907d1784b407dd5",
+        "pixels": [
+          2560,
+          2358
+        ],
+        "logSha256": "9915e5bfb0ec5d50baf1e830bae2b7c1f1b5ccc37d54490321461c106baf8685"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2025-ol-q9-b-v-phone-question.png",
+        "sha256": "fb0c4ae68fd612c7be71423611e1776f74693bc104efb6eafb11723104ef0ada",
+        "pixels": [
+          780,
+          2778
+        ],
+        "logSha256": "c977e97a0ccd948e6a493ab0188e69fd5b7a8703f843b0ebbe21ea1ecb14c2d4"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2026-hl-q1-m": {
+    "card": "pc-2026-hl-q1-m",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2026-hl-q1-m.jpg",
+    "pairSha256": "28b2896c597014de1649c2a35c548c2358d38d6b279df704fb2d7e296a6b79f2",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q1-m-laptop-question.png",
+        "sha256": "10c932bd5d6edecaeab07c95911b3c9e6dad0b0bcf1cc42e2dec57ab69bf1508",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "08423e990e117d737805a5c11f0cea697a44ea689142fef595c27f3d7ac821b0"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q1-m-phone-question.png",
+        "sha256": "dadf30de64cd614e4a4ea1808d182a760a615c295758306cfd1014bdf57e7616",
+        "pixels": [
+          780,
+          1806
+        ],
+        "logSha256": "e9b3329b489444431658834f6be77fa5153a962b9fe398f32a7bbe3ae4702a3f"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2026-hl-q10-b-i": {
+    "card": "pc-2026-hl-q10-b-i",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2026-hl-q10-b-i.jpg",
+    "pairSha256": "7952d782e2c53223517e3c10462936cc36318fa31165a1dc6e8c5df8bf720fc1",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q10-b-i-laptop-question.png",
+        "sha256": "0febf45f96971c4c95fec9b2d05e8142aa3e7cd0c5ddfd0eb5440b875ff86641",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "9388f6246d903bc2485365cb62ce6007d8b23be986f42778ea6406dfc182d3b8"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q10-b-i-phone-question.png",
+        "sha256": "d98c606f2819d6e6722dbfe302e852d270aba586b057f040bb3a06996035a3db",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "d3931b757db0e9ccebf33368c1b655829df8c89b95b590c5fcb3f1616c047592"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2026-hl-q10-b-ii": {
+    "card": "pc-2026-hl-q10-b-ii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2026-hl-q10-b-ii.jpg",
+    "pairSha256": "7f3a5dd84cb0bb161d470973438a9f8be256cf6f4a4ec0128b7cd830e2a3efa7",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q10-b-ii-laptop-question.png",
+        "sha256": "38a9ae56d19a62e99f21d7831ce22476e55fcc00c9fa952e21a312376d365563",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "a97241b1bec44268cc56604ab2f5ba36c5f260f838fe1d3e5031d70c70cc0152"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q10-b-ii-phone-question.png",
+        "sha256": "c9ee80590461dab47a24935e55e825c59da0b9dae36f3f3eaf18e9fccf8d187a",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "d965e172b6758f3560e606de2cd555c11f7c4471aec32c0a4801f5be2ea9478e"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2026-hl-q10-b-iii": {
+    "card": "pc-2026-hl-q10-b-iii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2026-hl-q10-b-iii.jpg",
+    "pairSha256": "a2b8a9de1b46592951f3e115ff3a9f89135d910e9b11b7077fdda44384719cb1",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q10-b-iii-laptop-question.png",
+        "sha256": "511e2a6048b564f4a4ebcb55463a59ba0c5e285e8ac8506fe7ce320e206c0ac3",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "e5e6e1304410371822f7c52d47ba98db1ea9eaf642179a2eff49dcd6c157deb0"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q10-b-iii-phone-question.png",
+        "sha256": "091316a27078fc98a23514e2bbaa0e21aaf94799d46a9689e6e6282385eb395a",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "cc5b5c56259b9fa1f9a61efd81e729d0f4310f431e7c83b94b41d33ec8e80ab8"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2026-hl-q10-b-v": {
+    "card": "pc-2026-hl-q10-b-v",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2026-hl-q10-b-v.jpg",
+    "pairSha256": "768d926f9bdb312ee0092e195a385f3d2997d99e00a855e34bedb2f12b986fb5",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q10-b-v-laptop-question.png",
+        "sha256": "32d8ea4d965a8997d1d02a1721e94da3f10d6c6bebce18f75a6640ac8411ad12",
+        "pixels": [
+          2560,
+          2242
+        ],
+        "logSha256": "89ca9bfe6a424373b3c411cf861784412410d6a8d7ae42039110845082ccbeaa"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q10-b-v-phone-question.png",
+        "sha256": "b5edb8092db84977b08b4135b21af53c3237ded740bd84b062ea0bbb1f53ebe2",
+        "pixels": [
+          780,
+          2540
+        ],
+        "logSha256": "968481a539c0a4d490e24b19ef8c25d996c1786fc23a423d19bf6e1d292fa239"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2026-hl-q10-b-vii": {
+    "card": "pc-2026-hl-q10-b-vii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2026-hl-q10-b-vii.jpg",
+    "pairSha256": "6d91e754e661feb803e37fbebd78f221716745bac1dcaeb3ab7c30606c6ddfea",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q10-b-vii-laptop-question.png",
+        "sha256": "d139708429654166b60d55b2145f8d5729434c2400904e2510eaf02a81ad2a90",
+        "pixels": [
+          2560,
+          2180
+        ],
+        "logSha256": "e649b65c1302b8f7d0450fab057c84220bc42b1e7090913cdf2be2aa52d8e301"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q10-b-vii-phone-question.png",
+        "sha256": "6980f7fd37e3dce14e0bbe4b61c00b3ad56cb591c98eec755bea576d3eeb2a41",
+        "pixels": [
+          780,
+          2482
+        ],
+        "logSha256": "424010300355ce58f71d329cd22a843c7fb588020b811be46c68ffdd9229835e"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2026-hl-q11-a-ii": {
+    "card": "pc-2026-hl-q11-a-ii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2026-hl-q11-a-ii.jpg",
+    "pairSha256": "0463b1faf572da018fcab0c30e863e49ef4d1510a73906c66cd36d94d33b6f7d",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-a-ii-laptop-question.png",
+        "sha256": "8f2026c7f83b321522c34031053fde29a1aad0d7701d4e589d01ba9b8941c227",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "45743440bf76751a44873b7b156becd66f3a914ca988e9d1c33b5766caa11328"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-a-ii-phone-question.png",
+        "sha256": "054c4888fd274737d5fb9f6f31368f658c2e5c57fe1331fb46615ca802bf0272",
+        "pixels": [
+          780,
+          1748
+        ],
+        "logSha256": "6e1c2a60f354c535665664149a7960113640c4e249d23d91c11a4d909426eb65"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2026-hl-q11-c-ii": {
+    "card": "pc-2026-hl-q11-c-ii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2026-hl-q11-c-ii.jpg",
+    "pairSha256": "3d9924e3804c94826f1ec2c54d6fe214cb255f420d68336e8efc3caf07a3dba5",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-c-ii-laptop-question.png",
+        "sha256": "b220d5f45085314cc139cfaf36c2e654c1f6ef3f99d4896eb3f8996663bf77a8",
+        "pixels": [
+          2560,
+          1724
+        ],
+        "logSha256": "8e387bc65057be1d9d31c39a296e1c23f2291efd1e5a38d364577d59a4b6029f"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-c-ii-phone-question.png",
+        "sha256": "c5341c46ad80cf1ab08c87f32429e6faa849c6a454724d8f92c045d7b29e7a32",
+        "pixels": [
+          780,
+          2086
+        ],
+        "logSha256": "1dfafef67bef232cd26375783309e9183b761e5f9cecff4c9bb0617941ebd98d"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2026-hl-q11-c-iii": {
+    "card": "pc-2026-hl-q11-c-iii",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2026-hl-q11-c-iii.jpg",
+    "pairSha256": "f74a3009f45f8152dc718f946f6503996776b3d93a05544c5f8685459e7712df",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-c-iii-laptop-question.png",
+        "sha256": "bf73bd090c0d91ec51e0203441fd3be8d2c0eb87c07b8fbfa14c76fd6b5b0b93",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "0657a83ad65f18987fffa4249b2222b0a00300d825f3f6dfb58eb22772e5922a"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-c-iii-phone-question.png",
+        "sha256": "7093c49ed98c535a3486087aa0f06fea837e69bb419de8cdeefbee589cfb933e",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "36f788f5a9c558c54c0c7e9700df0aac7f748b6acfc7f947884b5c7e77d09d9d"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2026-hl-q11-c-iv": {
+    "card": "pc-2026-hl-q11-c-iv",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2026-hl-q11-c-iv.jpg",
+    "pairSha256": "d6ebbe0e23f34907019ab7ded9104d0748f0b861d0b5e99cd8eab0b94682a397",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-c-iv-laptop-question.png",
+        "sha256": "3f74f21cdc59f6d4a39461e3b3160d3475bfad524d4bdc0076e2123bb2879b92",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "f31f0a252b8cc21f85d3026f784ef6a569799ca82edfaed79963d6d1194b66c7"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-c-iv-phone-question.png",
+        "sha256": "d7ba48eb4fa6732100bfd39efb051a610874b2a88ab7f328261bb98214c6cbd4",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "68d79d4e0e73e681b5785a9713046f9ce063a8f6d3817054f2a380d9388fd8e8"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2026-hl-q11-c-v": {
+    "card": "pc-2026-hl-q11-c-v",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2026-hl-q11-c-v.jpg",
+    "pairSha256": "0b069752c8124b2323bb9b4035ece3366094ac0a25bb1f02d51e90ed735e126a",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-c-v-laptop-question.png",
+        "sha256": "0a2b1457bac2d1ee019e95361a7e8196cc259024a5f0b44bb48005c6e1a2a2f9",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "41b84f2ec72f3bcb14c196b6cf5365aa150bcae5fae6f23305b907bf00695b63"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-c-v-phone-question.png",
+        "sha256": "341c93dfa6d740dbad0ded6e21ebe14d73a2792348b1377b65264c49f52450e6",
+        "pixels": [
+          780,
+          1688
+        ],
+        "logSha256": "d0416bf0a1aae3a300ad398c5efd47ae9cc8ca1f64ad697e3fb5c194d326a454"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2026-hl-q11-d-iv": {
+    "card": "pc-2026-hl-q11-d-iv",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2026-hl-q11-d-iv.jpg",
+    "pairSha256": "3f37c020cf52fa3a280a52b3003a96167d3092fdcad1594437215740cd2a618f",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-d-iv-laptop-question.png",
+        "sha256": "c45fd2f107ddd501050e11e826135a547a2804e6549c9f5cadf099d9d0424245",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "ab7dd93480b64a53a32fc10858981da34d160a47e877222b713879adaabff5c9"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-d-iv-phone-question.png",
+        "sha256": "ce932278c7dce71c4d462b50dfe7a81573ddb8f35be951e112414158ffdf985f",
+        "pixels": [
+          780,
+          1770
+        ],
+        "logSha256": "d70719dfbc6bcbd4f93d07ed40ada35336c3dc92ce79c15358336147bee97e8f"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
+  },
+  "PCLIVEPREVIEWDARK-pc-2026-hl-q11-d-v": {
+    "card": "pc-2026-hl-q11-d-v",
+    "package": "PCLIVEPREVIEWDARK",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "pair": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/app-review/PCLIVEPREVIEWDARK-pc-2026-hl-q11-d-v.jpg",
+    "pairSha256": "a67113f5be85bdb099e84081ef7be4700aff12adfe6c2fe84a0e804b01fd5c1c",
+    "captures": [
+      {
+        "size": "laptop",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-d-v-laptop-question.png",
+        "sha256": "cd2f477c47ca776058face1c05be07ecc3b4a01e7eb5bdc4abcbc066a56c9cb7",
+        "pixels": [
+          2560,
+          1600
+        ],
+        "logSha256": "e447ffac561602e5b06818c5f3b58907559dd5464babe7e4893985b457d6410d"
+      },
+      {
+        "size": "phone",
+        "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PCLIVEPREVIEWDARK/after/pcfix/pc-2026-hl-q11-d-v-phone-question.png",
+        "sha256": "e112ba9abbf4e441b37a149d7806d2be5c187e58c92a567c5b49d702c980eccf",
+        "pixels": [
+          780,
+          1746
+        ],
+        "logSha256": "4c5c30f8c1afcd6a683770ea6811003cea0819a8d89f2b490dc56388bbb338cf"
+      }
+    ],
+    "status": "Awaiting personal visual inspection"
   }
 }

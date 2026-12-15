@@ -5,8 +5,12 @@
     "app-refinement-trial.json": "490c2a74a1d5de8681033b3d5173266ffa8f3670a52a882332557f854c13d607",
     "app-photons-refinement-trial.json": "cd8950e97e8e070f116c0885e8e6e96ded75bcadf917be2ce5e55ed97c4ea3c4",
     "booklet-authoring-trial.json": "8428c3e1daa4e384ed2755edec5353bb28b9dbe3f11cee57a613d7fbb2f2971c",
-    "live-final-expected-cards.json": "1fe069d8ff562654ddc1b66c9dc23f37374bc083f3bb6170a66dd19c87e8a334",
-    "app-titration-picture-removal-trial.json": "69726a214d03f5a79adc2c958d7cf25497268c226c541238fd789eb767fa1b17"
+    "live-final-expected-cards.json": "2eb98f55b2314f0939b145836e9013a4b10e87f93f4fdd8d4f43b6a0a294f60a",
+    "app-titration-picture-removal-trial.json": "69726a214d03f5a79adc2c958d7cf25497268c226c541238fd789eb767fa1b17",
+    "app-athlete-context-trial.json": "73ab3ed1c28ddfa80f9e2d2dafefca5d15f811d43106e86bde594a5c95d84ed7",
+    "app-pressure-graph-context-trial.json": "ac31aec1e2e90ed2af88390b870eed81a31f2977d96c18ce4db8e96a4e46658f",
+    "app-point-charge-context-trial.json": "ca0a80b5c1c84f05fbf99f918d520d9dcf5e087c8a3b6f5640be599d4e628910",
+    "app-housing-picture-trial.json": "481556185976c2364f7fb8b747c7f2e2cb1e144a6d6d9e48327c9c1a5f27ed0d"
   },
   "ledgerBaselines": {
     "scripts/markbank/authoring/pc_2025_hl.py": {
@@ -15,7 +19,7 @@
     },
     "scripts/markbank/authoring/pc_2025_ol.py": {
       "sha256": "1b7928d270fd8fc6cc46d4afe195a675cea337789f7d7b88c255c86bd5c2f294",
-      "changedLedgerEntries": 24
+      "changedLedgerEntries": 25
     },
     "scripts/markbank/authoring/pc_2026_hl.py": {
       "sha256": "14c7880f9c2a8521972628624c755d0827408d938babf4d6021fb909140e5028",
@@ -26,10 +30,10 @@
       "changedLedgerEntries": 28
     }
   },
-  "changedLedgerEntries": 106,
-  "expectedCardChanges": 104,
+  "changedLedgerEntries": 107,
+  "expectedCardChanges": 102,
   "scoringFieldsUnchanged": true,
-  "overridesSha256": "810cb3596d167573f496552ed640251cbba69310e1a5082f70d07adefcb5ccca",
-  "patchSha256": "68804b0b9d32d22dfafe0deabd15efbdd78f6f6e01b65d12cd19c1ff156e65c9",
-  "limits": "Replaces the earlier live-repair-ledgers.patch; do not apply both. Reader-live-repairs and reader-booklet-attachment remain separate tiny insertions rebased onto the final reader. Original61/app13 source refinements compose64cuts;42removals and3figure bounds remain separately source-bound. Two prospective scoring repairs are not in this source-only patch. Active preview unchanged."
+  "overridesSha256": "da8cfb5e6550c12531906a4a2332f1d532b5e0832c2c65d1e3cd556e1773fd3b",
+  "patchSha256": "03737060724310e4f5b3ffa4d2fd680661a128f56390b9973918c49a47638124",
+  "limits": "Replaces the earlier live-repair-ledgers.patch; do not apply both. Reader-live-repairs and reader-booklet-attachment remain separate tiny insertions rebased onto the final reader. Original61/app27 source refinements compose71cuts;39removals and3figure bounds remain separately source-bound. Scoring/complete-row-text repairs are not in this source-only patch. Active preview unchanged."
 }

@@ -1,0 +1,1090 @@
+{
+  "status": "Personal source decisions only; proposed controls require canonical/scorer/app/release gates",
+  "cards": {
+    "pc-2025-hl-q3-c-ii": {
+      "image": "2025-hl-scheme9.png",
+      "status": "Published whole-card cap requires compatible control support",
+      "published": "Three drawing rows5+2+2, total9; maximum5 if a convex lens is used.",
+      "repairScope": "Preserve three rows and total9; represent the whole-card conditional cap without assigning that cap separately to individual rows. Shared control contract must be checked before authoring.",
+      "sourceImageSha256": "baa68eb7376d76f7ec9055459e63042bee53cf6217476a5ddc4f3b33fbd6b548",
+      "sourceUnit": "2025 HL Q3(c)(ii)"
+    },
+    "pc-2025-hl-q9-c-iv": {
+      "image": "2025-hl-scheme20.png",
+      "status": "Existing priced calculation rows represent the condition; no additional award proposed",
+      "published": "Published rows6+2+2 total10; note says calculations required for9 marks.",
+      "repairScope": "Keep printed10 total and9-mark note exactly. Existing rows require substitution and calculated M before the identification; do not invent a separate9-mark option.",
+      "sourceImageSha256": "f91cc9762b7d62875d6b252be30fa6c06763b54a6f1beda6bf89758e17d31e3b",
+      "sourceUnit": "2025 HL Q9(c)(iv)"
+    },
+    "pc-2025-hl-q10-a-ii": {
+      "image": "2025-hl-scheme21.png",
+      "status": "Missing selectable published awards confirmed from original source",
+      "published": "Six-position metal ordering is priced6×1; notes award3 for reverse order or correct first/last.",
+      "repairScope": "Retain r1 identity, exact sequence and both notes; source permits scalar0–6 for6×1, including the two explicit3-mark conditions. Do not restrict the control to0/3/6 and lose the other published one-mark increments.",
+      "sourceImageSha256": "abc439e88b3c9f5e2b4b5a6a769fa95b43c633efb88a65eabd37b97a7b347b57",
+      "sourceUnit": "2025 HL Q10(a)(ii)",
+      "permittedMarks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q1-a": {
+      "image": "2025-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "fab82afc75c075397c86c4d27b80d95482263fc167642b9b91f213d7fab36c99",
+      "sourceUnit": "2025 OL Q1(a)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q1-b": {
+      "image": "2025-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "fab82afc75c075397c86c4d27b80d95482263fc167642b9b91f213d7fab36c99",
+      "sourceUnit": "2025 OL Q1(b)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q1-d": {
+      "image": "2025-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "fab82afc75c075397c86c4d27b80d95482263fc167642b9b91f213d7fab36c99",
+      "sourceUnit": "2025 OL Q1(d)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q1-e": {
+      "image": "2025-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "fab82afc75c075397c86c4d27b80d95482263fc167642b9b91f213d7fab36c99",
+      "sourceUnit": "2025 OL Q1(e)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q1-f": {
+      "image": "2025-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "fab82afc75c075397c86c4d27b80d95482263fc167642b9b91f213d7fab36c99",
+      "sourceUnit": "2025 OL Q1(f)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q1-g": {
+      "image": "2025-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "fab82afc75c075397c86c4d27b80d95482263fc167642b9b91f213d7fab36c99",
+      "sourceUnit": "2025 OL Q1(g)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q1-h": {
+      "image": "2025-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "fab82afc75c075397c86c4d27b80d95482263fc167642b9b91f213d7fab36c99",
+      "sourceUnit": "2025 OL Q1(h)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q1-i": {
+      "image": "2025-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "fab82afc75c075397c86c4d27b80d95482263fc167642b9b91f213d7fab36c99",
+      "sourceUnit": "2025 OL Q1(i)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q1-j": {
+      "image": "2025-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "fab82afc75c075397c86c4d27b80d95482263fc167642b9b91f213d7fab36c99",
+      "sourceUnit": "2025 OL Q1(j)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q1-k": {
+      "image": "2025-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "fab82afc75c075397c86c4d27b80d95482263fc167642b9b91f213d7fab36c99",
+      "sourceUnit": "2025 OL Q1(k)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q1-l": {
+      "image": "2025-ol-scheme6.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "b64df086a319cd8268ac5a936ae9af3e3d87c7f59717464adb083630a21cb0d3",
+      "sourceUnit": "2025 OL Q1(l)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1",
+      "controlEvidence": "Current criterion has no permittedMarks and therefore uses the binary claim path; kind criterion alone does not provide partial-credit controls."
+    },
+    "pc-2025-ol-q1-n": {
+      "image": "2025-ol-scheme6.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "b64df086a319cd8268ac5a936ae9af3e3d87c7f59717464adb083630a21cb0d3",
+      "sourceUnit": "2025 OL Q1(n)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q1-p": {
+      "image": "2025-ol-scheme6.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "b64df086a319cd8268ac5a936ae9af3e3d87c7f59717464adb083630a21cb0d3",
+      "sourceUnit": "2025 OL Q1(p)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q1-r": {
+      "image": "2025-ol-scheme6.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; use a criterion with permittedMarks[0,3,6]. Preserve original solution sketch for Q1(l).",
+      "sourceImageSha256": "b64df086a319cd8268ac5a936ae9af3e3d87c7f59717464adb083630a21cb0d3",
+      "sourceUnit": "2025 OL Q1(r)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q5-b-v": {
+      "image": "2025-ol-scheme10.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark calculation with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact calculation/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "3397d7464737a05017c2f5b9a88d61742b5db7663ed32eb865cf00cf264a12d5",
+      "sourceUnit": "2025 OL Q5(b)(v)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q5-b-vi": {
+      "image": "2025-ol-scheme10.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark calculation with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact calculation/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "3397d7464737a05017c2f5b9a88d61742b5db7663ed32eb865cf00cf264a12d5",
+      "sourceUnit": "2025 OL Q5(b)(vi)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q5-b-vii": {
+      "image": "2025-ol-scheme10.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark calculation with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact calculation/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "3397d7464737a05017c2f5b9a88d61742b5db7663ed32eb865cf00cf264a12d5",
+      "sourceUnit": "2025 OL Q5(b)(vii)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q6-b-iv": {
+      "image": "2025-ol-scheme11.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "Power150000/60=2500W priced6; explicit partial3.",
+      "repairScope": "Preserve exact printed calculation/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "058ab5c324c2fd894c81648a2ee683daae9ae317d53a8190e1916454a6fbecb9",
+      "sourceUnit": "2025 OL Q6(b)(iv)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q4-b-ii": {
+      "image": "2025-ol-scheme9.png",
+      "status": "Published whole-card cap requires compatible control support",
+      "published": "Axis3+six points6×1+best-fit line6,total15; maximum9 without graph paper.",
+      "repairScope": "Retain all three rows and six individual point increments. Add whole-card conditional cap9, never cap each row independently.",
+      "sourceImageSha256": "6671d2dadac697fd4a705368cef7c6dddf2f5cd331e6c7fe33da145338b364d7",
+      "sourceUnit": "2025 OL Q4(b)(ii)",
+      "conditionalCap": 9
+    },
+    "pc-2025-ol-q6-b-ii": {
+      "image": "2025-ol-scheme11.png",
+      "status": "Published whole-card cap requires compatible control support",
+      "published": "Axis3+six points6+straight line3,total12; maximum6 without graph paper.",
+      "repairScope": "Retain all three published rows and total12; add whole-card conditional cap6, never per-row6.",
+      "sourceImageSha256": "058ab5c324c2fd894c81648a2ee683daae9ae317d53a8190e1916454a6fbecb9",
+      "sourceUnit": "2025 OL Q6(b)(ii)",
+      "conditionalCap": 6
+    },
+    "pc-2025-ol-q4-b-iii": {
+      "image": "2025-ol-scheme9.png",
+      "status": "Missing selectable published conditional award confirmed",
+      "published": "Value from graph approximately260kPa priced9; maximum3 if graph not used.",
+      "repairScope": "Preserve exact answer and condition. Criterion offers published0/3/9;3 is specifically the no-graph maximum, not unconditional credit. Do not invent intermediate priced awards.",
+      "sourceImageSha256": "6671d2dadac697fd4a705368cef7c6dddf2f5cd331e6c7fe33da145338b364d7",
+      "sourceUnit": "2025 OL Q4(b)(iii)",
+      "permittedMarks": [
+        0,
+        3,
+        9
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q2-b-i": {
+      "image": "2025-ol-scheme7.png",
+      "status": "Published numerical inconsistency recorded; no scoring repair approved",
+      "published": "Paper/reprint uses6.1→7.3m/s over2s. Scheme working prints7.6−6 then0.6ms⁻¹; force prints68×0.6 and40.8N. Grouped8+8+2+2+2 tariff retained.",
+      "repairScope": "Preserve published wording/numbers and existing identity/total. No new partial control is stated for these asks. A source-fact note may identify the mismatch without replacing scheme working; do not silently reinterpret the grouped tariff.",
+      "sourceImageSha256": "043c7094547497b94fa7dbd7b560929a6cefd50135fb8caf607e8902e0cc7be7",
+      "sourceUnit": "2025 OL Q2(b)(i)"
+    },
+    "pc-2025-ol-q2-b-ii": {
+      "image": "2025-ol-scheme7.png",
+      "status": "Published numerical inconsistency recorded; no scoring repair approved",
+      "published": "Paper/reprint uses6.1→7.3m/s over2s. Scheme working prints7.6−6 then0.6ms⁻¹; force prints68×0.6 and40.8N. Grouped8+8+2+2+2 tariff retained.",
+      "repairScope": "Preserve published wording/numbers and existing identity/total. No new partial control is stated for these asks. A source-fact note may identify the mismatch without replacing scheme working; do not silently reinterpret the grouped tariff.",
+      "sourceImageSha256": "043c7094547497b94fa7dbd7b560929a6cefd50135fb8caf607e8902e0cc7be7",
+      "sourceUnit": "2025 OL Q2(b)(ii)"
+    },
+    "pc-2025-ol-q7-a": {
+      "image": "2025-ol-scheme13.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "8e0a206ae95ff17b24be5a3d05dc19fc57baef4445477bebaa9078abcda36468",
+      "sourceUnit": "2025 OL Q7(a)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q7-h": {
+      "image": "2025-ol-scheme13.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "8e0a206ae95ff17b24be5a3d05dc19fc57baef4445477bebaa9078abcda36468",
+      "sourceUnit": "2025 OL Q7(h)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q7-j": {
+      "image": "2025-ol-scheme13.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "8e0a206ae95ff17b24be5a3d05dc19fc57baef4445477bebaa9078abcda36468",
+      "sourceUnit": "2025 OL Q7(j)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q7-l": {
+      "image": "2025-ol-scheme13.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "8e0a206ae95ff17b24be5a3d05dc19fc57baef4445477bebaa9078abcda36468",
+      "sourceUnit": "2025 OL Q7(l)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q7-m": {
+      "image": "2025-ol-scheme13.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "8e0a206ae95ff17b24be5a3d05dc19fc57baef4445477bebaa9078abcda36468",
+      "sourceUnit": "2025 OL Q7(m)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q7-o": {
+      "image": "2025-ol-scheme14.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "ece83a166c57d2bda884f185fe4ac70db01ac1f78de1e75af27e60a0a9902301",
+      "sourceUnit": "2025 OL Q7(o)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q7-p": {
+      "image": "2025-ol-scheme14.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "ece83a166c57d2bda884f185fe4ac70db01ac1f78de1e75af27e60a0a9902301",
+      "sourceUnit": "2025 OL Q7(p)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q7-q": {
+      "image": "2025-ol-scheme14.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "ece83a166c57d2bda884f185fe4ac70db01ac1f78de1e75af27e60a0a9902301",
+      "sourceUnit": "2025 OL Q7(q)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2025-ol-q11-b-i": {
+      "image": "2025-ol-scheme19.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "Unsaturation definition priced6; explicit partial3.",
+      "repairScope": "Preserve exact source definition/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "e6f5ba624e54d8810fdd6426a56b9c5011de6734618edda61a2115a3a3b20364",
+      "sourceUnit": "2025 OL Q11(b)(i)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-hl-q9-c-iii": {
+      "image": "2026-hl-scheme18.png",
+      "status": "Missing published formula-only alternative confirmed",
+      "published": "Worked calculation5+2+2,total9; award3 if formula given with no other calculations.",
+      "repairScope": "Preserve all three existing priced rows and printed numerical inconsistency. Add mutually exclusive formula-only3 route under the printed no-other-calculations condition; never add3 to earned calculation credit.",
+      "sourceImageSha256": "897199e9d54220910be4253ebd7fe43f886fc420d33651387a2b0884082f74b4",
+      "sourceUnit": "2026 HL Q9(c)(iii)",
+      "formulaOnly": 3
+    },
+    "pc-2026-ol-q1-a": {
+      "image": "2026-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "6f7ad0c145619c3c4bd3d34a8f7e532869604b5cb5ec09035da30b090a9ba458",
+      "sourceUnit": "2026 OL Q1(a)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q1-b": {
+      "image": "2026-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "6f7ad0c145619c3c4bd3d34a8f7e532869604b5cb5ec09035da30b090a9ba458",
+      "sourceUnit": "2026 OL Q1(b)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q1-c": {
+      "image": "2026-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "6f7ad0c145619c3c4bd3d34a8f7e532869604b5cb5ec09035da30b090a9ba458",
+      "sourceUnit": "2026 OL Q1(c)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q1-d": {
+      "image": "2026-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "6f7ad0c145619c3c4bd3d34a8f7e532869604b5cb5ec09035da30b090a9ba458",
+      "sourceUnit": "2026 OL Q1(d)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q1-e": {
+      "image": "2026-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "6f7ad0c145619c3c4bd3d34a8f7e532869604b5cb5ec09035da30b090a9ba458",
+      "sourceUnit": "2026 OL Q1(e)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q1-f": {
+      "image": "2026-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "6f7ad0c145619c3c4bd3d34a8f7e532869604b5cb5ec09035da30b090a9ba458",
+      "sourceUnit": "2026 OL Q1(f)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q1-g": {
+      "image": "2026-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6]. Preserve unprinted/open-answer treatment; no invented example.",
+      "sourceImageSha256": "6f7ad0c145619c3c4bd3d34a8f7e532869604b5cb5ec09035da30b090a9ba458",
+      "sourceUnit": "2026 OL Q1(g)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1",
+      "controlEvidence": "Current criterion has no permittedMarks and therefore uses the binary claim path; kind criterion alone does not provide partial-credit controls."
+    },
+    "pc-2026-ol-q1-i": {
+      "image": "2026-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "6f7ad0c145619c3c4bd3d34a8f7e532869604b5cb5ec09035da30b090a9ba458",
+      "sourceUnit": "2026 OL Q1(i)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q1-j": {
+      "image": "2026-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "6f7ad0c145619c3c4bd3d34a8f7e532869604b5cb5ec09035da30b090a9ba458",
+      "sourceUnit": "2026 OL Q1(j)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q1-k": {
+      "image": "2026-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "6f7ad0c145619c3c4bd3d34a8f7e532869604b5cb5ec09035da30b090a9ba458",
+      "sourceUnit": "2026 OL Q1(k)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q1-m": {
+      "image": "2026-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "6f7ad0c145619c3c4bd3d34a8f7e532869604b5cb5ec09035da30b090a9ba458",
+      "sourceUnit": "2026 OL Q1(m)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q1-n": {
+      "image": "2026-ol-scheme5.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "6f7ad0c145619c3c4bd3d34a8f7e532869604b5cb5ec09035da30b090a9ba458",
+      "sourceUnit": "2026 OL Q1(n)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q1-o": {
+      "image": "2026-ol-scheme6.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "877fc9133fc0f7409c1ca05cc6b3fc4afbbcf74a74eb5ac556c55acc037fa765",
+      "sourceUnit": "2026 OL Q1(o)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q1-q": {
+      "image": "2026-ol-scheme6.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit accept partial answer for3.",
+      "repairScope": "Preserve r1, exact answer/note and total6; criterion permittedMarks[0,3,6].",
+      "sourceImageSha256": "877fc9133fc0f7409c1ca05cc6b3fc4afbbcf74a74eb5ac556c55acc037fa765",
+      "sourceUnit": "2026 OL Q1(q)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q2-a-iii": {
+      "image": "2026-ol-scheme7.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "58360f446da932d2e2aad2465415a8ab668b3b810662d6fded0517123531e378",
+      "sourceUnit": "2026 OL Q2(a)(iii)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q6-b-i": {
+      "image": "2026-ol-scheme11.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "5f62ca883737ff5118feda7af993ad12e1b6d545079a684c76c3bffb63a2179f",
+      "sourceUnit": "2026 OL Q6(b)(i)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q6-b-ii": {
+      "image": "2026-ol-scheme11.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "5f62ca883737ff5118feda7af993ad12e1b6d545079a684c76c3bffb63a2179f",
+      "sourceUnit": "2026 OL Q6(b)(ii)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q6-d-i": {
+      "image": "2026-ol-scheme12.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "38115373f7bff76fef07e471aac6bf305dce38deeebe30ea057dbecddf4382cc",
+      "sourceUnit": "2026 OL Q6(d)(i)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q7-g": {
+      "image": "2026-ol-scheme13.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "91918c6572ee859ea8a54176651dd00d29653364fc685d34500f3ed4513d8aa1",
+      "sourceUnit": "2026 OL Q7(g)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q7-i": {
+      "image": "2026-ol-scheme13.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "91918c6572ee859ea8a54176651dd00d29653364fc685d34500f3ed4513d8aa1",
+      "sourceUnit": "2026 OL Q7(i)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q7-o": {
+      "image": "2026-ol-scheme13.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "91918c6572ee859ea8a54176651dd00d29653364fc685d34500f3ed4513d8aa1",
+      "sourceUnit": "2026 OL Q7(o)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q7-p": {
+      "image": "2026-ol-scheme14.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "b2eea34fa51fd0833cc6fe58d34fb66f481460574e76e4401ae39b008c987d0a",
+      "sourceUnit": "2026 OL Q7(p)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q7-r": {
+      "image": "2026-ol-scheme14.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "b2eea34fa51fd0833cc6fe58d34fb66f481460574e76e4401ae39b008c987d0a",
+      "sourceUnit": "2026 OL Q7(r)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q9-b-i": {
+      "image": "2026-ol-scheme16.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "59727371a41129393300432016b6fefa64d8d0ccbb447156a7f9910145041025",
+      "sourceUnit": "2026 OL Q9(b)(i)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q9-b-vi": {
+      "image": "2026-ol-scheme16.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "59727371a41129393300432016b6fefa64d8d0ccbb447156a7f9910145041025",
+      "sourceUnit": "2026 OL Q9(b)(vi)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q11-a-ii": {
+      "image": "2026-ol-scheme18.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "19287140d8f3c21dad75c55713da00ed6685a6abcb5453f59c6d9b889cf2eae9",
+      "sourceUnit": "2026 OL Q11(a)(ii)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q11-b-iv": {
+      "image": "2026-ol-scheme18.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "19287140d8f3c21dad75c55713da00ed6685a6abcb5453f59c6d9b889cf2eae9",
+      "sourceUnit": "2026 OL Q11(b)(iv)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q12-b-ii": {
+      "image": "2026-ol-scheme19.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "31a83b145f78b6cdb8240a491e51371f5dacbebef6771151b05fd2b334a2b794",
+      "sourceUnit": "2026 OL Q12(b)(ii)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q12-b-iii": {
+      "image": "2026-ol-scheme19.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "31a83b145f78b6cdb8240a491e51371f5dacbebef6771151b05fd2b334a2b794",
+      "sourceUnit": "2026 OL Q12(b)(iii)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q12-c-iv": {
+      "image": "2026-ol-scheme20.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "ae7a68c9da3aa597d513731be873057214ba8bb8481beb83d21796253f08bbd1",
+      "sourceUnit": "2026 OL Q12(c)(iv)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q12-c-v": {
+      "image": "2026-ol-scheme20.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "One6-mark answer with explicit partial3.",
+      "repairScope": "Preserve r1, complete original answer/note and total6; criterion permittedMarks[0,3,6]. No replacement of published scientific answers.",
+      "sourceImageSha256": "ae7a68c9da3aa597d513731be873057214ba8bb8481beb83d21796253f08bbd1",
+      "sourceUnit": "2026 OL Q12(c)(v)",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q2-a-i": {
+      "image": "2026-ol-scheme7.png",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "Velocity definition priced5, explicit partial3.",
+      "repairScope": "Preserve complete definition and total5; criterion permittedMarks[0,3,5].",
+      "sourceImageSha256": "58360f446da932d2e2aad2465415a8ab668b3b810662d6fded0517123531e378",
+      "sourceUnit": "2026 OL Q2(a)(i)",
+      "permittedMarks": [
+        0,
+        3,
+        5
+      ],
+      "row": "r1"
+    },
+    "pc-2026-ol-q2-b-i": {
+      "image": "2026-ol-scheme7.png",
+      "status": "Source cap scope needs independent check before authoring",
+      "published": "Axis5+points6×1+line3,total14; note max3×1 if not on graph paper.",
+      "repairScope": "The3×1 form appears to modify the six plotted-point increments, while placement follows the graph rows. Preserve all rows/total; ask shared owner to confirm scope from original page before implementing a row or whole-card cap. Regardless, plotted points need0–6 individual increments.",
+      "sourceImageSha256": "58360f446da932d2e2aad2465415a8ab668b3b810662d6fded0517123531e378",
+      "sourceUnit": "2026 OL Q2(b)(i)",
+      "scopePending": true,
+      "pointRow": "r2",
+      "pointAwards": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "pc-2026-ol-q4-b-i": {
+      "image": "2026-ol-scheme9.png",
+      "status": "Source cap scope needs independent check before authoring",
+      "published": "Axis6+points6×1+line3,total15; note max3×1 if not on graph paper.",
+      "repairScope": "The3×1 form appears to modify the six plotted-point increments, while placement follows the graph rows. Preserve all rows/total; ask shared owner to confirm scope from original page before implementing a row or whole-card cap. Regardless, plotted points need0–6 individual increments.",
+      "sourceImageSha256": "a5331a4b00e6a9e3c6d9225539ecc18efddcfe3851bace5b39dded04ff6f27c6",
+      "sourceUnit": "2026 OL Q4(b)(i)",
+      "scopePending": true,
+      "pointRow": "r2",
+      "pointAwards": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "pc-2026-ol-q3-c-i": {
+      "image": "2026-ol-scheme8.png",
+      "status": "Whole-answer partial alternative needs explicit route",
+      "published": "Two rays3+3,total6; accept partial answer for3.",
+      "repairScope": "Retain both original ray rows. One fully correct ray already earns3; allow a separate whole-answer partial3 without asserting a fully correct ray or adding it to regular credit. Preserve labelled source figure.",
+      "sourceImageSha256": "13f0e38f0f086df16fdcb2a52cddf439c3b1736c7a2637f7b10256417ffea079",
+      "sourceUnit": "2026 OL Q3(c)(i)",
+      "partialRoute": 3
+    },
+    "pc-2026-ol-q4-a-iv": {
+      "image": "2026-ol-scheme9.png",
+      "status": "Published full-credit diagram alternative needs explicit route",
+      "published": "Two written steps2+2,total4; full marks may be awarded for suitable labelled diagram.",
+      "repairScope": "Preserve the two written steps and total4. Add one mutually exclusive suitable-labelled-diagram route4 lifted from the original note; never add diagram4 to written marks.",
+      "sourceImageSha256": "a5331a4b00e6a9e3c6d9225539ecc18efddcfe3851bace5b39dded04ff6f27c6",
+      "sourceUnit": "2026 OL Q4(a)(iv)",
+      "fullAlternative": 4
+    },
+    "pc-2026-ol-q7-m": {
+      "image": "2026-ol-scheme13.png",
+      "status": "Whole-answer partial alternative needs explicit route",
+      "published": "Formula4+result2,total6; partial answer3.",
+      "repairScope": "Preserve both priced rows. Offer a mutually exclusive whole-answer partial3 with its exact note; do not attach3 to the2-mark result row or add3 to regular credit.",
+      "sourceImageSha256": "91918c6572ee859ea8a54176651dd00d29653364fc685d34500f3ed4513d8aa1",
+      "sourceUnit": "2026 OL Q7(m)",
+      "partialRoute": 3
+    },
+    "pc-2026-ol-q10-c-iii": {
+      "image": "2026-ol-scheme17.png",
+      "status": "Missing published formula-only alternative confirmed",
+      "published": "Worked calculation3+3+3,total9; correct formula only maximum6.",
+      "repairScope": "Preserve three existing rows and total9. Add a mutually exclusive formula-only6 route with the exact source condition; never add6 to calculation credit.",
+      "sourceImageSha256": "3398f6642b98fee262150d74acd9d90e19bc8c9ccf18fa9f933f4a084096e85a",
+      "sourceUnit": "2026 OL Q10(c)(iii)",
+      "formulaOnly": 6
+    },
+    "pc-2025-ol-q10-c-iii": {
+      "status": "Previously source-confirmed repair; canonical in-memory trial passed",
+      "sourceUnit": "2025 OL Q10(c)(iii)",
+      "priorReceipt": "live-fixes/live-titration-scoring-trial.json",
+      "priorReceiptSha256": "9325b2ae48c5a06ac69d45e0cc7045051b483854b9337ccec50c2fdce525d4f8",
+      "repairScope": "Preserve original personally viewed source proof and exact successful trial; final compiled deck and actual app controls still owed. This record does not claim that a differently rendered packet image was newly inspected."
+    },
+    "pc-2025-ol-q10-c-iv": {
+      "status": "Previously source-confirmed repair; canonical in-memory trial passed",
+      "sourceUnit": "2025 OL Q10(c)(iv)",
+      "priorReceipt": "live-fixes/live-titration-scoring-trial.json",
+      "priorReceiptSha256": "9325b2ae48c5a06ac69d45e0cc7045051b483854b9337ccec50c2fdce525d4f8",
+      "repairScope": "Preserve original personally viewed source proof and exact successful trial; final compiled deck and actual app controls still owed. This record does not claim that a differently rendered packet image was newly inspected."
+    },
+    "pc-2025-ol-q12-b-i": {
+      "status": "Previously source-confirmed repair; canonical in-memory trial passed",
+      "sourceUnit": "2025 OL Q12(b)(i)",
+      "priorReceipt": "live-fixes/app-matching-table-rows-trial.json",
+      "priorReceiptSha256": "a9a24f222dffcb80996875b95bd333a156a556880740b31a4effbcc4b468e18a",
+      "repairScope": "Preserve original personally viewed source proof and exact successful trial; final compiled deck and actual app controls still owed. This record does not claim that a differently rendered packet image was newly inspected."
+    },
+    "pc-2025-ol-q7-k": {
+      "image": "2025-ol-scheme13.png",
+      "sourceImageSha256": "8e0a206ae95ff17b24be5a3d05dc19fc57baef4445477bebaa9078abcda36468",
+      "sourceUnit": "2025 OL Q7(k)",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "Original complete drawing is6 marks; accept partial answer for3.",
+      "repairScope": "Preserve original solution drawing and ask row; append exact printed partial note and permit0/3/6.",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1",
+      "appendSourceNote": "[accept partial answer for 3]"
+    },
+    "pc-2025-ol-q7-r": {
+      "image": "2025-ol-scheme14.png",
+      "sourceImageSha256": "ece83a166c57d2bda884f185fe4ac70db01ac1f78de1e75af27e60a0a9902301",
+      "sourceUnit": "2025 OL Q7(r)",
+      "status": "Missing selectable published partial award confirmed",
+      "published": "Original complete drawing is6 marks; accept partial answer for3.",
+      "repairScope": "Preserve original solution drawing and ask row; append exact printed partial note and permit0/3/6.",
+      "permittedMarks": [
+        0,
+        3,
+        6
+      ],
+      "row": "r1",
+      "appendSourceNote": "[accept partial answer for 3]"
+    },
+    "pc-2025-ol-q7-f": {
+      "image": "2025-ol-scheme13.png",
+      "sourceImageSha256": "8e0a206ae95ff17b24be5a3d05dc19fc57baef4445477bebaa9078abcda36468",
+      "sourceUnit": "2025 OL Q7(f)",
+      "status": "Whole-answer partial alternative needs explicit route",
+      "published": "Existing named menu reaches6; original note accepts partial answer for3.",
+      "repairScope": "Preserve named menu, original selected-answer tariff and total6. Add a mutually exclusive whole-answer partial3 using exact source words; do not price every menu option at3 or add3 to menu credit. Nuclear-reaction note wraps between opposite margins; preserve its complete phrase.",
+      "partialRoute": 3
+    },
+    "pc-2026-ol-q1-r": {
+      "image": "2026-ol-scheme6.png",
+      "sourceImageSha256": "877fc9133fc0f7409c1ca05cc6b3fc4afbbcf74a74eb5ac556c55acc037fa765",
+      "sourceUnit": "2026 OL Q1(r)",
+      "status": "Whole-answer partial alternative needs explicit route",
+      "published": "Existing named menu reaches6; original note accepts partial answer for3.",
+      "repairScope": "Preserve named menu, original selected-answer tariff and total6. Add a mutually exclusive whole-answer partial3 using exact source words; do not price every menu option at3 or add3 to menu credit. Nuclear-reaction note wraps between opposite margins; preserve its complete phrase.",
+      "partialRoute": 3
+    },
+    "pc-2026-ol-q3-a-ii": {
+      "image": "2026-ol-scheme8.png",
+      "sourceImageSha256": "13f0e38f0f086df16fdcb2a52cddf439c3b1736c7a2637f7b10256417ffea079",
+      "sourceUnit": "2026 OL Q3(a)(ii)",
+      "status": "Additional source condition confirmed; canonical trial still owed",
+      "published": "A3+B3+C3,total9; reflected instead of refracted loses1 from C only.",
+      "repairScope": "Preserve A/B rows exactly. C row becomes criterion0/2/3 with original deduction note; no whole-card deduction or unrelated mark change.",
+      "permittedMarks": [
+        0,
+        2,
+        3
+      ],
+      "row": "r3"
+    },
+    "pc-2026-ol-q10-c-ii": {
+      "image": "2026-ol-scheme17.png",
+      "sourceImageSha256": "3398f6642b98fee262150d74acd9d90e19bc8c9ccf18fa9f933f4a084096e85a",
+      "sourceUnit": "2026 OL Q10(c)(ii)",
+      "status": "Additional source condition confirmed; canonical trial still owed",
+      "published": "Two separate indicator colour routes3+3 each,total6; correct colours reversed receive3.",
+      "repairScope": "Preserve both complete colour routes and their row IDs. Add one mutually exclusive reversed-colours3 route using exact source words; do not combine colours across indicators or add3 to full-route marks.",
+      "partialRoute": 3
+    }
+  }
+}

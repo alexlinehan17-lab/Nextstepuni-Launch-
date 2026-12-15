@@ -1,0 +1,1191 @@
+{
+  "status": "Canonical in-memory trial accepted;63 exact scalar controls;577 other cards and all totals unchanged",
+  "planSha256": "1c2089c9ddb067fa417b0561e697f759ff029678a513de48f83fdba5f158a49b",
+  "readerBaseSha256": "cfe1c773a1837306b8f6f790c89fb18c6bfa7197a2e4d18e121726cd9b5ce4d1",
+  "cards": 640,
+  "censuses": {
+    "2025-hl": {
+      "cards": 173,
+      "coveredParts": 172,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    },
+    "2025-ol": {
+      "cards": 147,
+      "coveredParts": 147,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    },
+    "2026-hl": {
+      "cards": 172,
+      "coveredParts": 183,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    },
+    "2026-ol": {
+      "cards": 148,
+      "coveredParts": 149,
+      "missing": [],
+      "badTotals": [],
+      "problems": []
+    }
+  },
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "ledgerOverrides": {
+    "2025-hl": {
+      "Q10(a)(ii)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "2025-ol": {
+      "Q1(a)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(b)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(d)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(e)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(f)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(g)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(h)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(i)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(j)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(k)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(l)": {
+        "rows": [
+          [
+            "ask",
+            6,
+            {
+              "note": "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\".",
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(n)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(p)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(r)": {
+        "rows": [
+          [
+            "pt",
+            [
+              0,
+              1
+            ],
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q5(b)(v)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q5(b)(vi)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q5(b)(vii)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q6(b)(iv)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q4(b)(iii)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            9,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                9
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(a)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(h)": {
+        "rows": [
+          [
+            "pt",
+            1,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(j)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(l)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(m)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(o)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(p)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(q)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q11(b)(i)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(k)": {
+        "rows": [
+          [
+            "ask",
+            6,
+            {
+              "note": "The scheme draws the structure and prices it \"(6)\". [accept partial answer for 3]",
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(r)": {
+        "rows": [
+          [
+            "ask",
+            6,
+            {
+              "note": "The scheme draws the structure with the group circled, priced \"(6)\". [accept partial answer for 3]",
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "2026-ol": {
+      "Q1(a)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(b)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(c)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(d)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(e)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(f)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(g)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(i)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(j)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(k)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(m)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(n)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(o)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q1(q)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q2(a)(iii)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q6(b)(i)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q6(b)(ii)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q6(d)(i)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(g)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(i)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(o)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(p)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q7(r)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q9(b)(i)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q9(b)(vi)": {
+        "rows": [
+          [
+            "pt",
+            [
+              0,
+              1
+            ],
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q11(a)(ii)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q11(b)(iv)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q12(b)(ii)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q12(b)(iii)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q12(c)(iv)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q12(c)(v)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            6,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                6
+              ]
+            }
+          ]
+        ]
+      },
+      "Q2(a)(i)": {
+        "rows": [
+          [
+            "pt",
+            0,
+            5,
+            {
+              "note": 0,
+              "permittedMarks": [
+                0,
+                3,
+                5
+              ]
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "changedCards": [
+    "pc-2025-hl-q10-a-ii",
+    "pc-2025-ol-q1-a",
+    "pc-2025-ol-q1-b",
+    "pc-2025-ol-q1-d",
+    "pc-2025-ol-q1-e",
+    "pc-2025-ol-q1-f",
+    "pc-2025-ol-q1-g",
+    "pc-2025-ol-q1-h",
+    "pc-2025-ol-q1-i",
+    "pc-2025-ol-q1-j",
+    "pc-2025-ol-q1-k",
+    "pc-2025-ol-q1-l",
+    "pc-2025-ol-q1-n",
+    "pc-2025-ol-q1-p",
+    "pc-2025-ol-q1-r",
+    "pc-2025-ol-q11-b-i",
+    "pc-2025-ol-q4-b-iii",
+    "pc-2025-ol-q5-b-v",
+    "pc-2025-ol-q5-b-vi",
+    "pc-2025-ol-q5-b-vii",
+    "pc-2025-ol-q6-b-iv",
+    "pc-2025-ol-q7-a",
+    "pc-2025-ol-q7-h",
+    "pc-2025-ol-q7-j",
+    "pc-2025-ol-q7-k",
+    "pc-2025-ol-q7-l",
+    "pc-2025-ol-q7-m",
+    "pc-2025-ol-q7-o",
+    "pc-2025-ol-q7-p",
+    "pc-2025-ol-q7-q",
+    "pc-2025-ol-q7-r",
+    "pc-2026-ol-q1-a",
+    "pc-2026-ol-q1-b",
+    "pc-2026-ol-q1-c",
+    "pc-2026-ol-q1-d",
+    "pc-2026-ol-q1-e",
+    "pc-2026-ol-q1-f",
+    "pc-2026-ol-q1-g",
+    "pc-2026-ol-q1-i",
+    "pc-2026-ol-q1-j",
+    "pc-2026-ol-q1-k",
+    "pc-2026-ol-q1-m",
+    "pc-2026-ol-q1-n",
+    "pc-2026-ol-q1-o",
+    "pc-2026-ol-q1-q",
+    "pc-2026-ol-q11-a-ii",
+    "pc-2026-ol-q11-b-iv",
+    "pc-2026-ol-q12-b-ii",
+    "pc-2026-ol-q12-b-iii",
+    "pc-2026-ol-q12-c-iv",
+    "pc-2026-ol-q12-c-v",
+    "pc-2026-ol-q2-a-i",
+    "pc-2026-ol-q2-a-iii",
+    "pc-2026-ol-q6-b-i",
+    "pc-2026-ol-q6-b-ii",
+    "pc-2026-ol-q6-d-i",
+    "pc-2026-ol-q7-g",
+    "pc-2026-ol-q7-i",
+    "pc-2026-ol-q7-o",
+    "pc-2026-ol-q7-p",
+    "pc-2026-ol-q7-r",
+    "pc-2026-ol-q9-b-i",
+    "pc-2026-ol-q9-b-vi"
+  ],
+  "limits": "Canonical in-memory trial only. Rebase exact source guards onto final post-deferred reader; compose with titration controls, never replace that reader. Actual scorer, compiled deck, app and release gates remain."
+}

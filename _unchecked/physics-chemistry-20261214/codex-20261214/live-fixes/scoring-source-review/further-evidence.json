@@ -1,0 +1,189 @@
+{
+  "status": "Original pages prepared; no new scoring approval or source mutation",
+  "candidateInventorySha256": "195cefff9ed83ef8bb7e7930a30cb08a0ff117f09ba60229db9bc472422fd8ec",
+  "sourcePdfs": {
+    "2026-ol": {
+      "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/examiner-reports/physics-and-chemistry/schemes/2026-ol.pdf",
+      "sha256": "ae71c87dd25a5dc628a31079139e03286e5893672e6fcc8b4787d8d9a29b979f"
+    }
+  },
+  "sourceImages": {
+    "2026-ol-scheme8.png": "13f0e38f0f086df16fdcb2a52cddf439c3b1736c7a2637f7b10256417ffea079",
+    "2026-ol-scheme17.png": "3398f6642b98fee262150d74acd9d90e19bc8c9ccf18fa9f933f4a084096e85a"
+  },
+  "units": {
+    "pc-2026-ol-q10-c-ii": {
+      "questionRef": "2026 OL Q10(c)(ii)",
+      "pages": [
+        17
+      ],
+      "reprint": [
+        [
+          17,
+          "State the colour change observed at the end point."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "pink // yellow or orange",
+          "cell": "[3]",
+          "note": false,
+          "page": 17,
+          "bbox": [
+            113.39926147460938,
+            509.6837158203125,
+            233.27122497558594,
+            520.6636962890625
+          ]
+        },
+        {
+          "text": "to colourless// pink or red",
+          "cell": "[3]",
+          "note": false,
+          "page": 17,
+          "bbox": [
+            113.39926147460938,
+            524.083984375,
+            235.98439025878906,
+            535.06396484375
+          ]
+        },
+        {
+          "text": "[3 marks if correct colours reversed]",
+          "cell": null,
+          "note": true,
+          "page": 17,
+          "bbox": [
+            375.23602294921875,
+            537.5234375,
+            538.587646484375,
+            548.50341796875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "pink",
+          "marks": 3,
+          "route": "phenolphthalein"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "to colourless",
+          "marks": 3,
+          "contextNote": "[3 marks if correct colours reversed]",
+          "route": "phenolphthalein"
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "yellow or orange",
+          "marks": 3,
+          "route": "methyl-orange"
+        },
+        {
+          "id": "r4",
+          "kind": "point",
+          "verbatim": "pink or red",
+          "marks": 3,
+          "contextNote": "[3 marks if correct colours reversed]",
+          "route": "methyl-orange"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original page personally viewed; precise row semantics and final controls require review"
+    },
+    "pc-2026-ol-q3-a-ii": {
+      "questionRef": "2026 OL Q3(a)(ii)",
+      "pages": [
+        8
+      ],
+      "reprint": [
+        [
+          8,
+          "Identify A, B and C."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "A = incident",
+          "cell": "[3]",
+          "note": false,
+          "page": 8,
+          "bbox": [
+            113.40028381347656,
+            111.94297790527344,
+            170.0585174560547,
+            122.92298126220703
+          ]
+        },
+        {
+          "text": "B = normal /perpendicular",
+          "cell": "[3]",
+          "note": false,
+          "page": 8,
+          "bbox": [
+            113.4002685546875,
+            125.38249206542969,
+            236.42245483398438,
+            136.36248779296875
+          ]
+        },
+        {
+          "text": "C = refracted",
+          "cell": "[3]",
+          "note": false,
+          "page": 8,
+          "bbox": [
+            113.4002685546875,
+            138.82200622558594,
+            176.7799835205078,
+            149.802001953125
+          ]
+        },
+        {
+          "text": "[reflected instead of refracted -1]",
+          "cell": null,
+          "note": true,
+          "page": 8,
+          "bbox": [
+            386.399658203125,
+            152.20225524902344,
+            541.0447387695312,
+            163.1822509765625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "A = incident",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "B = normal /perpendicular",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "C = refracted",
+          "marks": 3,
+          "contextNote": "[reflected instead of refracted -1]"
+        }
+      ],
+      "totalMarks": 9,
+      "status": "Original page personally viewed; precise row semantics and final controls require review"
+    }
+  },
+  "problems": [],
+  "limits": "This packet is evidence only. Read each printed condition and its scope before changing controls. Retain all identities and published totals. Previously confirmed titration/table repairs retain their existing receipts."
+}

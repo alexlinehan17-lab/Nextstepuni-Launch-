@@ -1,20 +1,23 @@
 {
   "status": "Source preparation only; final canonical generation, shared cutter fix, complete revised app views and all release gates required",
   "cards": 640,
-  "changedFromOriginal": 104,
-  "unchangedFromOriginal": 536,
+  "changedFromOriginal": 102,
+  "unchangedFromOriginal": 538,
   "bookletAttachmentCards": [
     "pc-2026-ol-q8-a-i",
     "pc-2026-ol-q8-a-ii",
     "pc-2026-ol-q8-a-vi",
     "pc-2026-ol-q8-b-i"
   ],
-  "expectedCardsSha256": "1fe069d8ff562654ddc1b66c9dc23f37374bc083f3bb6170a66dd19c87e8a334",
+  "expectedCardsSha256": "2eb98f55b2314f0939b145836e9013a4b10e87f93f4fdd8d4f43b6a0a294f60a",
   "bookletAuthoringTrialSha256": "8428c3e1daa4e384ed2755edec5353bb28b9dbe3f11cee57a613d7fbb2f2971c",
   "sharedSupportCommit": "6c0533a2b0adafd539b83c910383e1697a6e0edc",
   "activePreview": "unchanged859a",
-  "combinedHandCuts": 64,
-  "combinedPictureRemovals": 42,
+  "combinedHandCuts": 71,
+  "combinedPictureRemovals": 39,
   "pictureRemovalTrialSha256": "69726a214d03f5a79adc2c958d7cf25497268c226c541238fd789eb767fa1b17",
-  "scoringScope": "All published rows/totals remain exact in this expectation. Two newly confirmed partial-award repairs are still separate proposals."
+  "scoringScope": "All rows/totals remain exact in this source-only expectation; successful titration/table trials and newly audited controls are separate, unapplied work.",
+  "sourceRefinementStacks": 27,
+  "latestContextCompositionSha256": "839d4c537fb9d08716a4387ea559712f35fea1ce66a0bbff5bfab74053acaaae",
+  "housingAttachmentTrialSha256": "481556185976c2364f7fb8b747c7f2e2cb1e144a6d6d9e48327c9c1a5f27ed0d"
 }

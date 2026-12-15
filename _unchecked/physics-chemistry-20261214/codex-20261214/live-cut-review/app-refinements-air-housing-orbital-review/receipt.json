@@ -1,0 +1,15 @@
+{
+  "status": "All5 source stacks personally inspected and accepted; full source words/table/diagram/borders retained;0 boundary faults; revised app views owed",
+  "proposalSha256": "55eafce9f67d77852a38374274fb48bb93d3773945c7f4055dd81f8550e72ea6",
+  "cards": [
+    "pc-2025-ol-q6-b-ii",
+    "pc-2025-ol-q6-b-iii",
+    "pc-2025-ol-q6-b-iv",
+    "pc-2025-ol-q6-d-iii",
+    "pc-2025-ol-q7-a"
+  ],
+  "imageSha256": {
+    "sheet-01.png": "029a2ad448efe26ccff42eaf84e51bf0c89d8fc42076ba8edc10e8baa6d7c3c2",
+    "sheet-02.png": "3c6555f3db6d79470574257f18f4d2a34668dd8c09509cf3333e19db8e122753"
+  }
+}

@@ -18,7 +18,9 @@ norm = lambda value: json.loads(json.dumps(value))
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 inputs = ['ledger-lift-trial.json', 'app-refinement-trial.json',
           'app-photons-refinement-trial.json', 'booklet-authoring-trial.json',
-          'live-final-expected-cards.json', 'app-titration-picture-removal-trial.json']
+          'live-final-expected-cards.json', 'app-titration-picture-removal-trial.json',
+          'app-athlete-context-trial.json', 'app-pressure-graph-context-trial.json',
+          'app-point-charge-context-trial.json', 'app-housing-picture-trial.json']
 lift = read(O / inputs[0])
 assert not lift['misses']
 overrides = copy.deepcopy(lift['overrides'])
@@ -26,13 +28,14 @@ graphs = read(O / inputs[1])
 photons = read(O / inputs[2])
 booklet = read(O / inputs[3])
 picture = read(O / inputs[5])
-for result in (graphs, photons, booklet, picture):
+extras = [read(O / name) for name in inputs[6:]]
+for result in (graphs, photons, booklet, picture, *extras):
     assert 'accepted' in result['status'].lower(), result['status']
     assert not result['differences'] and not result['censusMissing'] and not result['badTotals'] and not result['problems']
 for sitting, extra in [('2025-hl', graphs['ledgerOverrides']),
                        ('2025-hl', photons['ledgerOverride']),
                        ('2025-ol', picture['ledgerOverrides']),
-                       ('2026-ol', booklet['ledgerOverrides'])]:
+                       ('2026-ol', booklet['ledgerOverrides'])] + [('2025-ol', result['ledgerOverrides']) for result in extras]:
     for label, delta in extra.items():
         overrides.setdefault(sitting, {}).setdefault(label, {}).update(copy.deepcopy(delta))
 
@@ -78,7 +81,7 @@ for card in expected:
         assert card[key] == prior[key], (card['id'], key)
     if card != prior:
         changed.append(card['id'])
-assert len(changed) == 104
+assert len(changed) == 102
 out = O / 'live-final-ledger-overrides.json'
 out.write_text(json.dumps(minimal, ensure_ascii=False, indent=2) + '\n')
 patch = O / 'live-final-ledgers.patch'
@@ -88,6 +91,6 @@ receipt = {'status': 'Source patch prepared only; shared support, final generati
            'ledgerBaselines': baselines, 'changedLedgerEntries': sum(map(len, minimal.values())),
            'expectedCardChanges': len(changed), 'scoringFieldsUnchanged': True,
            'overridesSha256': sha(out), 'patchSha256': sha(patch),
-           'limits': 'Replaces the earlier live-repair-ledgers.patch; do not apply both. Reader-live-repairs and reader-booklet-attachment remain separate tiny insertions rebased onto the final reader. Original61/app13 source refinements compose64cuts;42removals and3figure bounds remain separately source-bound. Two prospective scoring repairs are not in this source-only patch. Active preview unchanged.'}
+           'limits': 'Replaces the earlier live-repair-ledgers.patch; do not apply both. Reader-live-repairs and reader-booklet-attachment remain separate tiny insertions rebased onto the final reader. Original61/app27 source refinements compose71cuts;39removals and3figure bounds remain separately source-bound. Scoring/complete-row-text repairs are not in this source-only patch. Active preview unchanged.'}
 (O / 'live-final-ledger-preparation.json').write_text(json.dumps(receipt, indent=2) + '\n')
 print(json.dumps(receipt, indent=2))

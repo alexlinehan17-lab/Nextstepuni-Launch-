@@ -1,0 +1,262 @@
+{
+  "status": "Original pages prepared; no new scoring approval or source mutation",
+  "candidateInventorySha256": "195cefff9ed83ef8bb7e7930a30cb08a0ff117f09ba60229db9bc472422fd8ec",
+  "sourcePdfs": {
+    "2025-ol": {
+      "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/examiner-reports/physics-and-chemistry/schemes/2025-ol.pdf",
+      "sha256": "ee3f9e7ecd9764667dc099c3dd131e95d03a5af6872e9f9acdc88ab6836ef7df"
+    },
+    "2026-ol": {
+      "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/examiner-reports/physics-and-chemistry/schemes/2026-ol.pdf",
+      "sha256": "ae71c87dd25a5dc628a31079139e03286e5893672e6fcc8b4787d8d9a29b979f"
+    }
+  },
+  "sourceImages": {
+    "2025-ol-scheme13.png": "8e0a206ae95ff17b24be5a3d05dc19fc57baef4445477bebaa9078abcda36468",
+    "2025-ol-scheme14.png": "ece83a166c57d2bda884f185fe4ac70db01ac1f78de1e75af27e60a0a9902301",
+    "2026-ol-scheme6.png": "877fc9133fc0f7409c1ca05cc6b3fc4afbbcf74a74eb5ac556c55acc037fa765"
+  },
+  "units": {
+    "pc-2025-ol-q7-f": {
+      "questionRef": "2025 OL Q7(f)",
+      "pages": [
+        13
+      ],
+      "reprint": [
+        [
+          13,
+          "State an example of a substance that contains hydrogen bonds."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "water, ammonia, alcohols, carboxylic acids, DNA etc.",
+          "cell": "(any one) (6)",
+          "note": false,
+          "page": 13,
+          "bbox": [
+            85.07888793945312,
+            303.17987060546875,
+            353.2054138183594,
+            315.17987060546875
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 13,
+          "bbox": [
+            397.2585754394531,
+            320.81988525390625,
+            541.3328857421875,
+            332.81988525390625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "water / ammonia / alcohols / carboxylic acids / DNA etc.",
+          "marks": null,
+          "group": {
+            "claimMax": 1,
+            "perOption": 6,
+            "options": [
+              "water",
+              "ammonia",
+              "alcohols",
+              "carboxylic acids",
+              "DNA etc."
+            ]
+          }
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original page personally viewed; precise row semantics and final controls require review"
+    },
+    "pc-2025-ol-q7-k": {
+      "questionRef": "2025 OL Q7(k)",
+      "pages": [
+        13
+      ],
+      "reprint": [
+        [
+          13,
+          "Draw the structural formula of C₃H₆ (propene)."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "",
+          "cell": "(6)",
+          "note": false,
+          "page": 13,
+          "bbox": [
+            525.060302734375,
+            607.4995727539062,
+            525.060302734375,
+            607.4995727539062
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 13,
+          "bbox": [
+            397.25970458984375,
+            625.07958984375,
+            541.3340454101562,
+            637.07958984375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Draw the structural formula of C₃H₆ (propene).",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme draws the structure and prices it \"(6)\"."
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original page personally viewed; precise row semantics and final controls require review"
+    },
+    "pc-2025-ol-q7-r": {
+      "questionRef": "2025 OL Q7(r)",
+      "pages": [
+        14
+      ],
+      "reprint": [
+        [
+          14,
+          "Copy the structural formula of ethanal (acetaldehyde) and circle the exact location of the"
+        ],
+        [
+          14,
+          "carbonyl group."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "",
+          "cell": "(6)",
+          "note": false,
+          "page": 14,
+          "bbox": [
+            113.39990234375,
+            339.95977783203125,
+            113.39990234375,
+            339.95977783203125
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 14,
+          "bbox": [
+            397.2603454589844,
+            357.6597900390625,
+            541.3346557617188,
+            369.6597900390625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Copy the structural formula of ethanal (acetaldehyde) and circle the exact location of the carbonyl group.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme draws the structure with the group circled, priced \"(6)\"."
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original page personally viewed; precise row semantics and final controls require review"
+    },
+    "pc-2026-ol-q1-r": {
+      "questionRef": "2026 OL Q1(r)",
+      "pages": [
+        6
+      ],
+      "reprint": [
+        [
+          6,
+          "State two types of nuclear reaction."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "fission, fusion",
+          "cell": "[4+2]",
+          "note": false,
+          "page": 6,
+          "bbox": [
+            85.07998657226562,
+            179.08128356933594,
+            150.65032958984375,
+            190.061279296875
+          ]
+        },
+        {
+          "text": "[accept partial",
+          "cell": null,
+          "note": true,
+          "page": 6,
+          "bbox": [
+            56.699981689453125,
+            192.5207977294922,
+            523.4351196289062,
+            203.50079345703125
+          ]
+        },
+        {
+          "text": "answer for 3]",
+          "cell": null,
+          "note": false,
+          "page": 6,
+          "bbox": [
+            56.699981689453125,
+            205.96031188964844,
+            119.8415756225586,
+            216.9403076171875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "fission / fusion",
+          "marks": null,
+          "group": {
+            "claimMax": 2,
+            "perOption": 4,
+            "options": [
+              "fission",
+              "fusion"
+            ],
+            "perOptionSteps": [
+              4,
+              2
+            ]
+          }
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original page personally viewed; precise row semantics and final controls require review"
+    }
+  },
+  "problems": [],
+  "limits": "This packet is evidence only. Read each printed condition and its scope before changing controls. Retain all identities and published totals. Previously confirmed titration/table repairs retain their existing receipts."
+}

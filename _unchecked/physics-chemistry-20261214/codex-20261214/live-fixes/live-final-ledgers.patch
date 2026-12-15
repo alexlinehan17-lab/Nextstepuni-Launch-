@@ -128,7 +128,7 @@
 + 'keepStem': True})
 --- a/scripts/markbank/authoring/pc_2025_ol.py
 +++ b/scripts/markbank/authoring/pc_2025_ol.py
-@@ -176,3 +176,101 @@
+@@ -176,3 +176,108 @@
  # 8 Dec 2026 (coordinator): the reprinted "(Avogadro's constant = ...)" line is question data, not working; since
  # the reader reads a bracketed line with "=" as working, the row is named.
  LEDGER['Q7(h)'] = {**LEDGER.get('Q7(h)', {}), 'rows': [('pt', 1, 6, {'note': 0})]}
@@ -172,26 +172,32 @@
 +             'alt': 'The examination paper states that kinetic energy can be calculated using the '
 +                    'equation below and prints K.E. = one half m v squared, with a proper stacked '
 +                    'one-half fraction.'}})
-+LEDGER.setdefault('Q2(b)(i)', {}).update({'stem': ['an athlete of mass 68 kg taking part in a long jump.',
-+          'the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 '
-+          'seconds.'],
-+ 'picture': False,
-+ 'topic': 'physics-and-chemistry-0-2'})
-+LEDGER.setdefault('Q2(b)(ii)', {}).update({'stem': ['an athlete of mass 68 kg taking part in a long jump.',
-+          'the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 '
-+          'seconds.'],
-+ 'picture': False,
-+ 'topic': 'physics-and-chemistry-0-2'})
-+LEDGER.setdefault('Q2(b)(iii)', {}).update({'stem': ['an athlete of mass 68 kg taking part in a long jump.',
-+          'the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 '
-+          'seconds.'],
-+ 'picture': False,
-+ 'topic': 'physics-and-chemistry-0-9'})
++LEDGER.setdefault('Q2(b)(i)', {}).update({'stem': ['The diagram below shows an athlete of mass 68 kg taking part in a long jump.',
++          "During the run towards the point labelled 'jump' the athlete accelerates from a "
++          'constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-0-2',
++ 'picturePage': 3})
++LEDGER.setdefault('Q2(b)(ii)', {}).update({'stem': ['The diagram below shows an athlete of mass 68 kg taking part in a long jump.',
++          "During the run towards the point labelled 'jump' the athlete accelerates from a "
++          'constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-0-2',
++ 'picturePage': 3})
++LEDGER.setdefault('Q2(b)(iii)', {}).update({'stem': ['The diagram below shows an athlete of mass 68 kg taking part in a long jump.',
++          "During the run towards the point labelled 'jump' the athlete accelerates from a "
++          'constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds.'],
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-0-9',
++ 'picturePage': 3})
 +LEDGER.setdefault('Q3(a)(i)', {}).update({'stem': ['plane mirror.'], 'picture': True, 'topic': 'physics-and-chemistry-5-0'})
 +LEDGER.setdefault('Q3(a)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-5-0'})
-+LEDGER.setdefault('Q5(a)(iv)', {}).update({'stem': ['The image shows a pair of point charges.',
-+          'The force between the two‐point charges is 0.40 N.'],
-+ 'picture': False})
++LEDGER.setdefault('Q4(b)(iii)', {}).update({'stem': ['The following data were recorded during an experiment to investigate the relationship '
++          'between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume '
++          '(Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160',
++          'Draw a graph, on graph paper, of pressure (y‐axis) against volume (x‐axis).'],
++ 'keepStem': True})
++LEDGER.setdefault('Q5(a)(iv)', {}).update({'stem': ['The force between the two‐point charges is 0.40 N.'], 'picture': False})
 +LEDGER.setdefault('Q5(b)(i)', {}).update({'stem': ["The following terms are used in stating Ohm's law: potential difference (voltage)",
 +          'constant conductor current'],
 + 'picture': True,
@@ -219,8 +225,9 @@
 + 'topic': 'physics-and-chemistry-6-8'})
 +LEDGER.setdefault('Q6(d)(iii)', {}).update({'stem': ['The image shows the path of positively charged alpha‐particles, emitted by a '
 +          'radioactive substance, as they pass through a pair of oppositely charged plates.'],
-+ 'picture': False,
-+ 'topic': 'physics-and-chemistry-7-6'})
++ 'picture': True,
++ 'topic': 'physics-and-chemistry-7-6',
++ 'picturePage': 8})
 +LEDGER.setdefault('Q9(b)(ii)', {}).update({'stem': ['Both oxidation and reduction occur during the process of the electrolysis of acidified '
 +          'water.'],
 + 'question': 'Suggest a suitable material for use as the inert electrodes.',

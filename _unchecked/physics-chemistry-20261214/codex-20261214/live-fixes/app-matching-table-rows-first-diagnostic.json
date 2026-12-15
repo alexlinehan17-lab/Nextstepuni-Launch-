@@ -1,0 +1,312 @@
+{
+  "status": "Diagnostic",
+  "cards": 147,
+  "coveredParts": 147,
+  "added": [],
+  "missingCards": [],
+  "differences": {
+    "pc-2025-ol-q12-b-i": {
+      "expected": {
+        "id": "pc-2025-ol-q12-b-i",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-8-0",
+        "conceptId": "2025-ol-q12-b-i",
+        "section": "II",
+        "questionRef": "2025 OL Q12(b)(i)",
+        "stem": "Consider the following descriptions of quantities in various areas in chemistry:",
+        "questionText": "In your answerbook match each term to its description (A, B, C, etc.) in the table.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 21,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "anyN",
+            "verbatim": "A number of electrons in a single neutral atom of hydrogen one / B total number of electrons in a 1s², 2s², 2p³ configuration seven / C number of electrons present in the triple bond in ethyne (C₂H₂) six / D number of lone pairs of electrons on the central atom of a BF₃ molecule zero / E total number of hydrogen atoms around carbon in methane four / F total number of types of sub-atomic particles in an atom of helium (He) three / G number of electrons present in a molecule of hydrogen (H₂) two",
+            "marks": null,
+            "group": {
+              "claimMax": 7,
+              "perOption": 6,
+              "options": [
+                "A number of electrons in a single neutral atom of hydrogen one",
+                "B total number of electrons in a 1s², 2s², 2p³ configuration seven",
+                "C number of electrons present in the triple bond in ethyne (C₂H₂) six",
+                "D number of lone pairs of electrons on the central atom of a BF₃ molecule zero",
+                "E total number of hydrogen atoms around carbon in methane four",
+                "F total number of types of sub-atomic particles in an atom of helium (He) three",
+                "G number of electrons present in a molecule of hydrogen (H₂) two"
+              ],
+              "perOptionSteps": [
+                6,
+                5,
+                2,
+                2,
+                2,
+                2,
+                2
+              ]
+            }
+          }
+        ],
+        "year": 2025,
+        "level": "ordinary",
+        "figureKey": "physics-and-chemistry-2025-ol-q12-b-i-scheme",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            14
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "actual": {
+        "id": "pc-2025-ol-q12-b-i",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-8-0",
+        "conceptId": "2025-ol-q12-b-i",
+        "section": "II",
+        "questionRef": "2025 OL Q12(b)(i)",
+        "stem": "Consider the following descriptions of quantities in various areas in chemistry:",
+        "questionText": "In your answerbook match each term to its description (A, B, C, etc.) in the table.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 21,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "anyN",
+            "verbatim": "A number of electrons in a single neutral atom of hydrogen one / B total number of electrons in a 1s², 2s², 2p³ configuration s even / C number of electrons present in the triple bond in ethyne (C₂H₂) six / D number of lone pairs of electrons on the central atom of a BFmolecule ³ zero / E total number of hydrogen atoms around carbon in methane four / F helium (He) total number of types of sub-atomic particles in an atom of hree / G number of electrons present in a molecule of hydrogen (H₂) two",
+            "marks": null,
+            "group": {
+              "claimMax": 7,
+              "perOption": 6,
+              "options": [
+                "A number of electrons in a single neutral atom of hydrogen one",
+                "B total number of electrons in a 1s², 2s², 2p³ configuration s even",
+                "C number of electrons present in the triple bond in ethyne (C₂H₂) six",
+                "D number of lone pairs of electrons on the central atom of a BFmolecule ³ zero",
+                "E total number of hydrogen atoms around carbon in methane four",
+                "F helium (He) total number of types of sub-atomic particles in an atom of hree",
+                "G number of electrons present in a molecule of hydrogen (H₂) two"
+              ],
+              "perOptionSteps": [
+                6,
+                5,
+                2,
+                2,
+                2,
+                2,
+                2
+              ]
+            }
+          }
+        ],
+        "year": 2025,
+        "level": "ordinary",
+        "figureKey": "physics-and-chemistry-2025-ol-q12-b-i-scheme",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            14
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    }
+  },
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q12(b)(i)": {
+      "rows": [
+        [
+          "any",
+          [
+            {
+              "page": 20,
+              "region": [
+                [
+                  87,
+                  352,
+                  104,
+                  369
+                ],
+                [
+                  120,
+                  352,
+                  469,
+                  369
+                ],
+                [
+                  474,
+                  352,
+                  509,
+                  369
+                ]
+              ]
+            },
+            {
+              "page": 20,
+              "region": [
+                [
+                  87,
+                  375,
+                  104,
+                  393
+                ],
+                [
+                  120,
+                  375,
+                  469,
+                  393
+                ],
+                [
+                  474,
+                  375,
+                  509,
+                  393
+                ]
+              ]
+            },
+            {
+              "page": 20,
+              "region": [
+                [
+                  87,
+                  399,
+                  104,
+                  417
+                ],
+                [
+                  120,
+                  399,
+                  469,
+                  417
+                ],
+                [
+                  474,
+                  399,
+                  509,
+                  417
+                ]
+              ]
+            },
+            {
+              "page": 20,
+              "region": [
+                [
+                  87,
+                  422,
+                  104,
+                  456
+                ],
+                [
+                  120,
+                  422,
+                  469,
+                  456
+                ],
+                [
+                  474,
+                  422,
+                  509,
+                  456
+                ]
+              ]
+            },
+            {
+              "page": 20,
+              "region": [
+                [
+                  87,
+                  461,
+                  104,
+                  479
+                ],
+                [
+                  120,
+                  461,
+                  469,
+                  479
+                ],
+                [
+                  474,
+                  461,
+                  509,
+                  479
+                ]
+              ]
+            },
+            {
+              "page": 20,
+              "region": [
+                [
+                  87,
+                  485,
+                  104,
+                  518
+                ],
+                [
+                  120,
+                  485,
+                  469,
+                  518
+                ],
+                [
+                  474,
+                  485,
+                  509,
+                  518
+                ]
+              ]
+            },
+            {
+              "page": 20,
+              "region": [
+                [
+                  87,
+                  523,
+                  104,
+                  541
+                ],
+                [
+                  120,
+                  523,
+                  469,
+                  541
+                ],
+                [
+                  474,
+                  523,
+                  509,
+                  541
+                ]
+              ]
+            }
+          ],
+          7,
+          [
+            6,
+            5,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        ]
+      ]
+    }
+  },
+  "changedCard": "pc-2025-ol-q12-b-i",
+  "changedField": "Two complete source-table descriptions in existing seven-option row only; tariff/total21 and146 other cards exact"
+}

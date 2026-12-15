@@ -1,0 +1,21 @@
+{
+  "status": "Canonical in-memory trial accepted; original housing source attachment restored; all other fields exact; active preview unchanged",
+  "cards": 147,
+  "coveredParts": 147,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q6(d)(iii)": {
+      "picture": true,
+      "picturePage": 8
+    }
+  },
+  "changedCards": [
+    "pc-2025-ol-q6-d-iii"
+  ],
+  "changedFields": "One original source-page attachment restored;146 other cards and all stems/rows/totals exact"
+}

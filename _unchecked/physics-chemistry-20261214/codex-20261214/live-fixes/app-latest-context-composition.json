@@ -1,0 +1,33 @@
+{
+  "status": "Canonical individual source trials accepted and composed; complete combined generation and revised app views required",
+  "sourceTrialHashes": {
+    "app-athlete-context-trial.json": "73ab3ed1c28ddfa80f9e2d2dafefca5d15f811d43106e86bde594a5c95d84ed7",
+    "app-pressure-graph-context-trial.json": "ac31aec1e2e90ed2af88390b870eed81a31f2977d96c18ce4db8e96a4e46658f",
+    "app-point-charge-context-trial.json": "ca0a80b5c1c84f05fbf99f918d520d9dcf5e087c8a3b6f5640be599d4e628910"
+  },
+  "changedContextCards": [
+    "pc-2025-ol-q2-b-i",
+    "pc-2025-ol-q2-b-ii",
+    "pc-2025-ol-q2-b-iii",
+    "pc-2025-ol-q4-b-iii",
+    "pc-2025-ol-q5-a-iv"
+  ],
+  "expectedFiles": {
+    "app-refined-expected-live-cards.json": {
+      "changedFromOriginal": 99,
+      "sha256": "ae519187ddca8d66538284052c645a686d7680db61deb56d18b86767ba99ff80"
+    },
+    "live-final-expected-cards.json": {
+      "changedFromOriginal": 102,
+      "sha256": "e071b13cdbe6e353365c98c3952f8c6154351fe478fc7a50b8f12483c00248b3"
+    }
+  },
+  "combinedHandCuts": 68,
+  "sourceRefinementStacks": 21,
+  "withdrewPictureRemovals": [
+    "pc-2025-ol-q2-b-i",
+    "pc-2025-ol-q2-b-ii",
+    "pc-2025-ol-q2-b-iii"
+  ],
+  "scoringScope": "Existing rows and total marks remain exact in these source-only expectations; scoring repairs are separate pending integration"
+}

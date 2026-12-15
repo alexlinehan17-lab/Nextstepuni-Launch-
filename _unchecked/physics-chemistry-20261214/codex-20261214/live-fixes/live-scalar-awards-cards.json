@@ -1,0 +1,2037 @@
+{
+  "pc-2025-hl-q10-a-ii": {
+    "id": "pc-2025-hl-q10-a-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2025-hl-q10-a-ii",
+    "section": "II",
+    "questionRef": "2025 HL Q10(a)(ii)",
+    "questionText": "Arrange the following list of metals in order of their increasing ability to act as oxidising agents. Al Ag Cu Mg Zn Na",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "Na Mg Al Zn Cu Ag",
+        "marks": 6,
+        "contextNote": "[award 3 marks if reversed] [ award 3 marks if first and last correct]",
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "higher",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        12
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2025-ol-q1-a": {
+    "id": "pc-2025-ol-q1-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-4",
+    "conceptId": "2025-ol-q1-a",
+    "section": "I",
+    "questionRef": "2025 OL Q1(a)",
+    "questionText": "Calculate the weight of a small dog with a mass of 5 kg. [acceleration due to gravity, g = 9.8 m s⁻²]",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "5 × 9.8 = 49 (N)",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q1-b": {
+    "id": "pc-2025-ol-q1-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-8",
+    "conceptId": "2025-ol-q1-b",
+    "section": "I",
+    "questionRef": "2025 OL Q1(b)",
+    "questionText": "Calculate the work done when a force of 150 N moves an object 3.5 m in the direction of the force.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "150 × 3.5 = 525 (J)",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q1-d": {
+    "id": "pc-2025-ol-q1-d",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-2",
+    "conceptId": "2025-ol-q1-d",
+    "section": "I",
+    "questionRef": "2025 OL Q1(d)",
+    "questionText": "State Newton’s third law of motion.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "for every action there is an equal and opposite reaction",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q1-e": {
+    "id": "pc-2025-ol-q1-e",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-2",
+    "conceptId": "2025-ol-q1-e",
+    "section": "I",
+    "questionRef": "2025 OL Q1(e)",
+    "questionText": "State the lower fixed point on the Celsius temperature scale.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "0 (°C)",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q1-f": {
+    "id": "pc-2025-ol-q1-f",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-1",
+    "conceptId": "2025-ol-q1-f",
+    "section": "I",
+    "questionRef": "2025 OL Q1(f)",
+    "questionText": "What is meant by a thermometric property?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "physical property that changes measurable with temperature",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q1-g": {
+    "id": "pc-2025-ol-q1-g",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-2",
+    "conceptId": "2025-ol-q1-g",
+    "section": "I",
+    "questionRef": "2025 OL Q1(g)",
+    "questionText": "What is meant by refraction?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "bending of light as it travels from one medium to another",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q1-h": {
+    "id": "pc-2025-ol-q1-h",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-4",
+    "conceptId": "2025-ol-q1-h",
+    "section": "I",
+    "questionRef": "2025 OL Q1(h)",
+    "questionText": "The image on the right shows parallel light rays passing through a glass lens. State the name of this type of lens.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "convex / converging",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        2
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2025-ol-q1-i": {
+    "id": "pc-2025-ol-q1-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-3",
+    "conceptId": "2025-ol-q1-i",
+    "section": "I",
+    "questionRef": "2025 OL Q1(i)",
+    "questionText": "State one application of total internal reflection.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "fibre optics/ mirage etc.",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q1-j": {
+    "id": "pc-2025-ol-q1-j",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-3-0",
+    "conceptId": "2025-ol-q1-j",
+    "section": "I",
+    "questionRef": "2025 OL Q1(j)",
+    "questionText": "What term is given to the distance marked X on the waveform shown?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "wavelength / λ",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        2
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2025-ol-q1-k": {
+    "id": "pc-2025-ol-q1-k",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-3-0",
+    "conceptId": "2025-ol-q1-k",
+    "section": "I",
+    "questionRef": "2025 OL Q1(k)",
+    "questionText": "State one difference between a transverse wave and a longitudinal wave.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "direction of vibration perpendicular (parallel) to the direction of motion",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q1-l": {
+    "id": "pc-2025-ol-q1-l",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-5",
+    "conceptId": "2025-ol-q1-l",
+    "section": "I",
+    "questionRef": "2025 OL Q1(l)",
+    "questionText": "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.",
+        "marks": 6,
+        "ask": true,
+        "contextNote": "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\".",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "figureKey": "physics-and-chemistry-2025-ol-q1-l-scheme"
+  },
+  "pc-2025-ol-q1-n": {
+    "id": "pc-2025-ol-q1-n",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-18",
+    "conceptId": "2025-ol-q1-n",
+    "section": "I",
+    "questionRef": "2025 OL Q1(n)",
+    "questionText": "What is the purpose of a transformer?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "change the voltage (of alternating current)",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q1-p": {
+    "id": "pc-2025-ol-q1-p",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-7",
+    "conceptId": "2025-ol-q1-p",
+    "section": "I",
+    "questionRef": "2025 OL Q1(p)",
+    "questionText": "Two 16 µF capacitors connected in parallel are shown. Calculate the effective capacitance of the combined capacitors.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "16+16 = 32 (µF)",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        2
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2025-ol-q1-r": {
+    "id": "pc-2025-ol-q1-r",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-7",
+    "conceptId": "2025-ol-q1-r",
+    "section": "I",
+    "questionRef": "2025 OL Q1(r)",
+    "questionText": "State one difference between nuclear fission and nuclear fusion.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "fission: splitting of a large nucleus (to release energy) / fusion: joining of two smaller nuclei (to release energy)",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q11-b-i": {
+    "id": "pc-2025-ol-q11-b-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2025-ol-q11-b-i",
+    "section": "II",
+    "questionRef": "2025 OL Q11(b)(i)",
+    "questionText": "What is meant by the term unsaturated?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "contains at least one carbon – carbon double (triple) bond",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q4-b-iii": {
+    "id": "pc-2025-ol-q4-b-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-3",
+    "conceptId": "2025-ol-q4-b-iii",
+    "section": "I",
+    "questionRef": "2025 OL Q4(b)(iii)",
+    "stem": "The following data were recorded during an experiment to investigate the relationship between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume (Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160",
+    "questionText": "Use your graph to estimate the pressure of this gas when it occupies a volume of 3.5 litres.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "value from graph ≈ 260 kPa",
+        "marks": 9,
+        "contextNote": "(max 3 marks awarded if graph not used)",
+        "permittedMarks": [
+          0,
+          3,
+          9
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        5
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2025-ol-q5-b-v": {
+    "id": "pc-2025-ol-q5-b-v",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-11",
+    "conceptId": "2025-ol-q5-b-v",
+    "section": "I",
+    "questionRef": "2025 OL Q5(b)(v)",
+    "stem": "The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply.",
+    "questionText": "Calculate the combined resistance of the two resistors.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "5 + 10 = 15 Ω",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        6
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2025-ol-q5-b-vi": {
+    "id": "pc-2025-ol-q5-b-vi",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-11",
+    "conceptId": "2025-ol-q5-b-vi",
+    "section": "I",
+    "questionRef": "2025 OL Q5(b)(vi)",
+    "stem": "The following terms are used in stating Ohm's law: potential difference constant conductor current The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply.",
+    "questionText": "Calculate the current in the circuit.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "12/15 = 0.8 A",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        6
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2025-ol-q5-b-vii": {
+    "id": "pc-2025-ol-q5-b-vii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-11",
+    "conceptId": "2025-ol-q5-b-vii",
+    "section": "I",
+    "questionRef": "2025 OL Q5(b)(vii)",
+    "stem": "The following terms are used in stating Ohm's law: potential difference constant conductor current The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply.",
+    "questionText": "Calculate the power generated in the circuit.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "12 × 0.8 = 9.6 W",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        6
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2025-ol-q6-b-iv": {
+    "id": "pc-2025-ol-q6-b-iv",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-8",
+    "conceptId": "2025-ol-q6-b-iv",
+    "section": "I",
+    "questionRef": "2025 OL Q6(b)(iv)",
+    "stem": "An air fryer uses the heating effect of an electric current to prepare a range of foods. The table below indicates the electrical energy converted over a six‐minute period by an air fryer. Time (minutes) 0 1 2 3 4 5 6 Energy (kJ) 0 150 300 450 600 750 900",
+    "questionText": "Calculate the power rating (wattage) of this air fryer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "150000/60 = 2500 W",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        7
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2025-ol-q7-a": {
+    "id": "pc-2025-ol-q7-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2025-ol-q7-a",
+    "section": "II",
+    "questionRef": "2025 OL Q7(a)",
+    "questionText": "What type of atomic orbital is shown on the right?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "s",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2025-ol-q7-h": {
+    "id": "pc-2025-ol-q7-h",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2025-ol-q7-h",
+    "section": "II",
+    "questionRef": "2025 OL Q7(h)",
+    "questionText": "How many molecules of oxygen are in 0.25 moles of oxygen gas (O₂)?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "0.25 × 6.0 × 10²³ = 1.5 × 10²³",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q7-j": {
+    "id": "pc-2025-ol-q7-j",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2025-ol-q7-j",
+    "section": "II",
+    "questionRef": "2025 OL Q7(j)",
+    "questionText": "What is meant by an amphoteric substance?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "can behave as both an acid and a base",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q7-k": {
+    "id": "pc-2025-ol-q7-k",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2025-ol-q7-k",
+    "section": "II",
+    "questionRef": "2025 OL Q7(k)",
+    "questionText": "Draw the structural formula of C₃H₆ (propene).",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "Draw the structural formula of C₃H₆ (propene).",
+        "marks": 6,
+        "ask": true,
+        "contextNote": "The scheme draws the structure and prices it \"(6)\". [accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "figureKey": "physics-and-chemistry-2025-ol-q7-k-scheme"
+  },
+  "pc-2025-ol-q7-l": {
+    "id": "pc-2025-ol-q7-l",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2025-ol-q7-l",
+    "section": "II",
+    "questionRef": "2025 OL Q7(l)",
+    "questionText": "Calculate the pH of 0.1 M solution of nitric acid (HNO₃).",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "–log₁₀(0.1) = 1",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q7-m": {
+    "id": "pc-2025-ol-q7-m",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2025-ol-q7-m",
+    "section": "II",
+    "questionRef": "2025 OL Q7(m)",
+    "questionText": "State the chemical formula of copper(I) oxide.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "Cu₂O",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q7-o": {
+    "id": "pc-2025-ol-q7-o",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2025-ol-q7-o",
+    "section": "II",
+    "questionRef": "2025 OL Q7(o)",
+    "questionText": "State Hess’s law.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "heat change for a reaction depends only on initial and final states",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q7-p": {
+    "id": "pc-2025-ol-q7-p",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2025-ol-q7-p",
+    "section": "II",
+    "questionRef": "2025 OL Q7(p)",
+    "questionText": "State one use for ethanoic (acetic) acid.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "food flavouring/ food preservation/making esters",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q7-q": {
+    "id": "pc-2025-ol-q7-q",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2025-ol-q7-q",
+    "section": "II",
+    "questionRef": "2025 OL Q7(q)",
+    "questionText": "Which alcohol can undergo dehydration to form ethene (C₂H₄)?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "ethanol, C₂H₅OH",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "pc-2025-ol-q7-r": {
+    "id": "pc-2025-ol-q7-r",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2025-ol-q7-r",
+    "section": "II",
+    "questionRef": "2025 OL Q7(r)",
+    "questionText": "Copy the structural formula of ethanal (acetaldehyde) and circle the exact location of the carbonyl group.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "Copy the structural formula of ethanal (acetaldehyde) and circle the exact location of the carbonyl group.",
+        "marks": 6,
+        "ask": true,
+        "contextNote": "The scheme draws the structure with the group circled, priced \"(6)\". [accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "figureKey": "physics-and-chemistry-2025-ol-q7-r-scheme",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2026-ol-q1-a": {
+    "id": "pc-2026-ol-q1-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-9",
+    "conceptId": "2026-ol-q1-a",
+    "section": "I",
+    "questionRef": "2026 OL Q1(a)",
+    "questionText": "State the SI unit of energy.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "joule / J",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q1-b": {
+    "id": "pc-2026-ol-q1-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-4",
+    "conceptId": "2026-ol-q1-b",
+    "section": "I",
+    "questionRef": "2026 OL Q1(b)",
+    "questionText": "Calculate the weight of a tiger with a mass of 265 kg. [acceleration due to gravity, g = 9.8 m s⁻²]",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "265 × 9.8 = 2597 N",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q1-c": {
+    "id": "pc-2026-ol-q1-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-1",
+    "conceptId": "2026-ol-q1-c",
+    "section": "I",
+    "questionRef": "2026 OL Q1(c)",
+    "questionText": "State one difference between a scalar and a vector quantity.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "vector quantities have a direction",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q1-d": {
+    "id": "pc-2026-ol-q1-d",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-2",
+    "conceptId": "2026-ol-q1-d",
+    "section": "I",
+    "questionRef": "2026 OL Q1(d)",
+    "questionText": "Calculate the acceleration of an object of mass 18 kg when a force of 8.5 N is applied.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "a = 8.5/18 = 0.472 m s ⁻²",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q1-e": {
+    "id": "pc-2026-ol-q1-e",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-2",
+    "conceptId": "2026-ol-q1-e",
+    "section": "I",
+    "questionRef": "2026 OL Q1(e)",
+    "questionText": "Pure aluminium metal melts at 660 °C. Convert this temperature to its value on the Kelvin scale.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "660 + 273 = 933 K",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q1-f": {
+    "id": "pc-2026-ol-q1-f",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-5",
+    "conceptId": "2026-ol-q1-f",
+    "section": "I",
+    "questionRef": "2026 OL Q1(f)",
+    "questionText": "The wavefronts shown diffract as they pass through the gap. Copy and complete the diagram to show this wave undergoing diffraction.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "diagram to show: at least one wave spreading out from the slit",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        2
+      ],
+      "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2026-ol-q1-g": {
+    "id": "pc-2026-ol-q1-g",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-3-0",
+    "conceptId": "2026-ol-q1-g",
+    "section": "I",
+    "questionRef": "2026 OL Q1(g)",
+    "questionText": "State one example of a longitudinal wave.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "The scheme prints no answer for this part.",
+        "marks": 6,
+        "unprinted": true,
+        "contextNote": "[accept partial answer for 3] The scheme prints only \"any correct example\" for this part.",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q1-i": {
+    "id": "pc-2026-ol-q1-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-1",
+    "conceptId": "2026-ol-q1-i",
+    "section": "I",
+    "questionRef": "2026 OL Q1(i)",
+    "questionText": "State one common use for a concave mirror.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "magnification",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3] The scheme's line reads \"any correct use e.g. magnification\".",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q1-j": {
+    "id": "pc-2026-ol-q1-j",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-1",
+    "conceptId": "2026-ol-q1-j",
+    "section": "I",
+    "questionRef": "2026 OL Q1(j)",
+    "questionText": "Calculate the focal length of a concave mirror with a radius of curvature of 10 cm.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "10 ÷ 2 = 5 (cm)",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q1-k": {
+    "id": "pc-2026-ol-q1-k",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-3",
+    "conceptId": "2026-ol-q1-k",
+    "section": "I",
+    "questionRef": "2026 OL Q1(k)",
+    "questionText": "What is observed as a negatively-charged rod approaches the cap of a positively charged electroscope?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "leaf collapses",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q1-m": {
+    "id": "pc-2026-ol-q1-m",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-11",
+    "conceptId": "2026-ol-q1-m",
+    "section": "I",
+    "questionRef": "2026 OL Q1(m)",
+    "questionText": "Calculate the effective resistance of two 330 Ω resistors connected in series.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "330 + 330 = 660",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q1-n": {
+    "id": "pc-2026-ol-q1-n",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-2",
+    "conceptId": "2026-ol-q1-n",
+    "section": "I",
+    "questionRef": "2026 OL Q1(n)",
+    "questionText": "Name the phenomenon that results in the release of electrons from the surface of a metal when light of a suitable frequency falls on it.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "photoelectric effect",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q1-o": {
+    "id": "pc-2026-ol-q1-o",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-14",
+    "conceptId": "2026-ol-q1-o",
+    "section": "I",
+    "questionRef": "2026 OL Q1(o)",
+    "questionText": "Sketch the magnetic field around a bar magnet.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "diagram to show magnet, field lines and correct direction",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q1-q": {
+    "id": "pc-2026-ol-q1-q",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-6",
+    "conceptId": "2026-ol-q1-q",
+    "section": "I",
+    "questionRef": "2026 OL Q1(q)",
+    "questionText": "Name a device used to detect nuclear radiation.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "Geiger counter",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q11-a-ii": {
+    "id": "pc-2026-ol-q11-a-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2026-ol-q11-a-ii",
+    "section": "II",
+    "questionRef": "2026 OL Q11(a)(ii)",
+    "stem": "Ethanol (C₂H₅OH) is the second member of its homologous series.",
+    "questionText": "Draw the molecular structure of ethanol showing all atoms and all bonds.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "correct structure",
+        "marks": 6,
+        "contextNote": "[3 marks for partial answer]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q11-b-iv": {
+    "id": "pc-2026-ol-q11-b-iv",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2026-ol-q11-b-iv",
+    "section": "II",
+    "questionRef": "2026 OL Q11(b)(iv)",
+    "stem": "The combustion of sulfur can be described using the following balanced chemical equation: S + O₂ → SO₂ ΔH = –297 kJ mol⁻¹",
+    "questionText": "Why should the amount of SO₂ released into the atmosphere be limited?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "acidic oxide / causes acid rain",
+        "marks": 6,
+        "contextNote": "[3 marks for partial answer]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        13
+      ],
+      "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2026-ol-q12-b-ii": {
+    "id": "pc-2026-ol-q12-b-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2026-ol-q12-b-ii",
+    "section": "II",
+    "questionRef": "2026 OL Q12(b)(ii)",
+    "stem": "Magnesium (Mg) metal reacts with sulfuric acid (H₂SO₄) according to the following balanced chemical equation: Mg + H₂SO₄ → MgSO₄ + H₂",
+    "questionText": "State the mass of one mole of magnesium.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "24.31 g /24",
+        "marks": 6,
+        "contextNote": "[3 marks for partial answer]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        14
+      ],
+      "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2026-ol-q12-b-iii": {
+    "id": "pc-2026-ol-q12-b-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2026-ol-q12-b-iii",
+    "section": "II",
+    "questionRef": "2026 OL Q12(b)(iii)",
+    "stem": "Magnesium (Mg) metal reacts with sulfuric acid (H₂SO₄) according to the following balanced chemical equation: Mg + H₂SO₄ → MgSO₄ + H₂",
+    "questionText": "How many moles of magnesium atoms are present in 120 g of the metal?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "120 ÷ 24.31 =4.94",
+        "marks": 6,
+        "contextNote": "[3 marks for partial answer]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        14
+      ],
+      "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2026-ol-q12-c-iv": {
+    "id": "pc-2026-ol-q12-c-iv",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2026-ol-q12-c-iv",
+    "section": "II",
+    "questionRef": "2026 OL Q12(c)(iv)",
+    "stem": "Some chemical elements react with oxygen to form stable compounds known as oxides.",
+    "questionText": "Draw a diagram of a H₂O molecule showing the arrangement of bonding pairs and lone pairs of electrons.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "correct diagram",
+        "marks": 6,
+        "contextNote": "[3 marks for partial answer]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        15
+      ],
+      "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2026-ol-q12-c-v": {
+    "id": "pc-2026-ol-q12-c-v",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2026-ol-q12-c-v",
+    "section": "II",
+    "questionRef": "2026 OL Q12(c)(v)",
+    "stem": "Some chemical elements react with oxygen to form stable compounds known as oxides.",
+    "questionText": "What type of intermolecular forces exist between molecules of water in its solid state?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "hydrogen bonding/van der waals / dipole-dipole",
+        "marks": 6,
+        "contextNote": "[3 marks for partial answer]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q2-a-i": {
+    "id": "pc-2026-ol-q2-a-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-0",
+    "conceptId": "2026-ol-q2-a-i",
+    "section": "I",
+    "questionRef": "2026 OL Q2(a)(i)",
+    "stem": "A rider on an e-scooter maintains the maximum legal velocity of 20 kilometres per hour for 2 minutes on a road.",
+    "questionText": "What is the meant by velocity?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 5,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "rate of change of displacement / speed in a given direction / s ÷ t",
+        "marks": 5,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          5
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q2-a-iii": {
+    "id": "pc-2026-ol-q2-a-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-0",
+    "conceptId": "2026-ol-q2-a-iii",
+    "section": "I",
+    "questionRef": "2026 OL Q2(a)(iii)",
+    "stem": "A rider on an e-scooter maintains the maximum legal velocity of 20 kilometres per hour for 2 minutes on a road.",
+    "questionText": "Calculate the maximum distance travelled in the 2 minute interval.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "5.6 × 120 = 672 m",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q6-b-i": {
+    "id": "pc-2026-ol-q6-b-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-17",
+    "conceptId": "2026-ol-q6-b-i",
+    "section": "I",
+    "questionRef": "2026 OL Q6(b)(i)",
+    "stem": "An electrical transformer is based on the principle of electromagnetic induction and is used with a.c. voltage sources.",
+    "questionText": "What is meant by a.c. voltage?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "reverses direction( over time ) / suitable diagram",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q6-b-ii": {
+    "id": "pc-2026-ol-q6-b-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-16",
+    "conceptId": "2026-ol-q6-b-ii",
+    "section": "I",
+    "questionRef": "2026 OL Q6(b)(ii)",
+    "stem": "An electrical transformer is based on the principle of electromagnetic induction and is used with a.c. voltage sources.",
+    "questionText": "Explain the term electromagnetic induction.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "voltage induced by a moving magnet",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q6-d-i": {
+    "id": "pc-2026-ol-q6-d-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-6",
+    "conceptId": "2026-ol-q6-d-i",
+    "section": "I",
+    "questionRef": "2026 OL Q6(d)(i)",
+    "stem": "In 1977 the Voyager 2 space probe was launched on an initial trajectory to pass Uranus and Neptune and in 2026 continues to send back data from interstellar space. Voyager 2 is powered using the energy released during the decay of plutonium-238 which is a radioactive isotope with a half-life of 88 years.",
+    "questionText": "What is meant by the half-life of a radioactive isotope?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "time for half the nuclei in a sample to decay",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q7-g": {
+    "id": "pc-2026-ol-q7-g",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2026-ol-q7-g",
+    "section": "II",
+    "questionRef": "2026 OL Q7(g)",
+    "questionText": "Calculate the volume occupied by 2.5 moles of argon gas at s.t.p. [molar volume at s.t.p. = 22.4 litres]",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "2.5 × 22.4 = 56L",
+        "marks": 6,
+        "contextNote": "[3 marks for partial answer]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q7-i": {
+    "id": "pc-2026-ol-q7-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2026-ol-q7-i",
+    "section": "II",
+    "questionRef": "2026 OL Q7(i)",
+    "questionText": "A hot air balloon contains 1.5 × 10⁵ moles of nitrogen gas. How many molecules of nitrogen does it contain? [Avogadro constant = 6 × 10²³ mol⁻¹]",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "1.5 × 10⁵ × 6 × 10²³ = 9 × 10²⁸",
+        "marks": 6,
+        "contextNote": "[3 marks for partial answer]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q7-o": {
+    "id": "pc-2026-ol-q7-o",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2026-ol-q7-o",
+    "section": "II",
+    "questionRef": "2026 OL Q7(o)",
+    "questionText": "List the following elements in their order in the electrochemical series.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "potassium_copper_zinc",
+        "marks": 6,
+        "contextNote": "[3 marks for partial answer]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        9
+      ],
+      "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2026-ol-q7-p": {
+    "id": "pc-2026-ol-q7-p",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2026-ol-q7-p",
+    "section": "II",
+    "questionRef": "2026 OL Q7(p)",
+    "questionText": "How many electrons are present in the triple bond between the two carbon atoms in ethyne (C₂H₂)?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "6",
+        "marks": 6,
+        "contextNote": "[3 marks for partial answer]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q7-r": {
+    "id": "pc-2026-ol-q7-r",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2026-ol-q7-r",
+    "section": "II",
+    "questionRef": "2026 OL Q7(r)",
+    "questionText": "State one use for ethanoic acid.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "food flavouring etc.",
+        "marks": 6,
+        "contextNote": "[3 marks for partial answer]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q9-b-i": {
+    "id": "pc-2026-ol-q9-b-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2026-ol-q9-b-i",
+    "section": "II",
+    "questionRef": "2026 OL Q9(b)(i)",
+    "questionText": "What is an acid according to the Brønsted-Lowry theory?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "proton donor",
+        "marks": 6,
+        "contextNote": "[3 marks for partial answer]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary"
+  },
+  "pc-2026-ol-q9-b-vi": {
+    "id": "pc-2026-ol-q9-b-vi",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2026-ol-q9-b-vi",
+    "section": "II",
+    "questionRef": "2026 OL Q9(b)(vi)",
+    "stem": "The two given reactions in part (b) show the amphoteric nature of water.",
+    "questionText": "How do the equations show that water is amphoteric?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ - water acts as an acid H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺ - water acts as a base",
+        "marks": 6,
+        "contextNote": "[3 marks for partial answer]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2026,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        11
+      ],
+      "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  }
+}

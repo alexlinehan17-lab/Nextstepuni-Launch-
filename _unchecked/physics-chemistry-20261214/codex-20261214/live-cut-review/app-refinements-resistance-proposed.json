@@ -1,0 +1,35 @@
+{
+  "pc-2025-ol-q5-b-v": {
+    "regions": [
+      [
+        6,
+        0.139444,
+        0.413302,
+        0.509056,
+        0.434679
+      ],
+      [
+        6,
+        0.509056,
+        0.413302,
+        0.764423,
+        0.434679
+      ],
+      [
+        6,
+        0.0359,
+        0.511,
+        0.6465,
+        0.5526
+      ],
+      [
+        6,
+        0.6499,
+        0.4774,
+        0.9083,
+        0.5974
+      ]
+    ],
+    "why": "Actual phone view shrinks the shared circuit introductory sentence because its source region includes page-wide whitespace. Split the exact sentence only at the gap after resistor; keep existing own ask and complete5\u03a9/10\u03a9/12V circuit unchanged."
+  }
+}
