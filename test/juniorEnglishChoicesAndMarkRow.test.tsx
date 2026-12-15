@@ -66,6 +66,13 @@ describe('the mark row of a marking grid', () => {
     expect(screen.getByRole('group', { name: 'Content mark' })).toBeInTheDocument();
   });
 
+  it('reads "Your mark" when the scheme leaves the full stop off', () => {
+    const sentence = 'Mark by impression Ex 16 marks';
+    render(<FrenchRubricPanel card={grid([criterion(sentence, 16)])} scores={{}} onScore={() => undefined} />);
+    expect(screen.getByText('Your mark')).toBeInTheDocument();
+    expect(screen.queryByText(`${sentence} mark`)).not.toBeInTheDocument();
+  });
+
   it('reads "Your mark" on both scene grids of the joined 2026 Ordinary Q2 card', () => {
     const card = JC_ENGLISH_ORDINARY.find(c => c.id === 'jc-english-2026-ol-q2')! as Grid;
     expect(card.totalMarks).toBe(20);

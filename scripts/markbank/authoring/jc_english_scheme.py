@@ -40,12 +40,14 @@ import fitz
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import jc_english_paper as P  # noqa: E402
 
-QHEAD = re.compile(r'^Question\s+(\d+)(?:\s+\((\d+)\s*marks?\))?$')
+QHEAD = re.compile(r'^Question\s+(\d+)(?:\s+\((\d+)\s*[Mm]arks?\))?$')  # 2025 HL Q8: "(15 Marks)"
 AWARD_EACH = re.compile(r'(?:Award (\d+) marks? for each correct answer|Each correct answer marks? x (\d+))')
-NAME_ROW = re.compile(r'^(Name of .+?)\s+x\s*(\d+)\s*marks?\b\s*(.*)$')
-IMPRESSION = re.compile(r'^Mark\b.*?\bEx\s*(\d+)\s*marks?\b.*$')
+# "Name of film x 2 marks"; 2025 OL also prices "Name a play you have studied x 1 mark", "Title of novel x 1 mark",
+# "Author x 1 mark" and "Heading x 2 marks".
+NAME_ROW = re.compile(r'^((?:Name|Title) .+?|Author|Heading)\s+x\s*(\d+)\s*marks?\b\s*(.*)$')
+IMPRESSION = re.compile(r'^Mark\b.*?\bEx\s*(\d+)(?:\s*marks?\b.*)?$')  # 2025 OL Q9: "Mark by impression Ex 15"
 TABLE_CUE = re.compile(r'^(Award in accordance with following table:|Mark .*in line with the table below\.?)$')
-INDICATIVE = re.compile(r'^Indicative (material|responses):$')
+INDICATIVE = re.compile(r'^(Indicative (material|responses)|References may be made to):$')  # 2025 HL Q10: "References may be made to:"
 RANGE = re.compile(r'^(\d+)\s*[-–]\s*(\d+)$')
 LEVEL = re.compile(r'^(High|Medium|Middle|Low)$')
 DIGITS = re.compile(r'^\d+$')
@@ -75,8 +77,17 @@ def scheme_lines(year, level):
     pages, appendix = [], None
     for pno in range(1, doc.page_count + 1):
         page = doc[pno - 1]
-        lines = [l for l in P.page_lines(page, pno)
-                 if not (l.y0 > 760 and (P.FURNITURE.match(l.text) or l.text.startswith('Junior Cycle')))]
+        lines = []
+        for l in P.page_lines(page, pno):
+            if l.y0 > 760 and (P.FURNITURE.match(l.text) or l.text.startswith('Junior Cycle')):
+                continue
+            if lines and re.match(r'^x\s*\d+\s*marks?$', l.text) and abs(lines[-1].y0 - l.y0) < 3:
+                # 2025 OL Q12 sets "Author" and its "x 1 mark" as two runs on one line
+                prev = lines[-1]
+                lines[-1] = P.Line(pno, (prev.x0, prev.y0, l.x1, prev.y1), prev.text + ' ' + l.text, prev.bold and l.bold,
+                                   prev.lead_bold)
+                continue
+            lines.append(l)
         for l in lines:
             if l.text.startswith('Appendix') and appendix is None:
                 appendix = pno
@@ -110,7 +121,11 @@ def blocks(year, level):
                 heads[q]['marks'] = int(mk.group(1))
                 continue
             lab = P.LABEL.match(l.text)
-            if lab and l.lead_bold and l.x0 < 80:
+            # 2025 OL sets some labels in regular weight ("(a) How long can a chimpanzee live for?" at x 74.7, Q2's
+            # "(a)" at x 85): a regular label counts only as the question's next letter, so prose that opens "(b)"
+            # mid-block cannot start a part.
+            nxt = 'a' if key is None else chr(ord(key[1]) + 1)
+            if lab and l.x0 < 90 and (l.lead_bold and l.x0 < 80 or lab.group(1) == nxt):
                 key = (q, lab.group(1))
                 out[key] = []
                 if lab.group(2):
@@ -120,17 +135,36 @@ def blocks(year, level):
     return doc, pages, appendix, heads, qlevel, out
 
 
+def wraps(last, l):
+    """A sentence carried on to the next printed line: it starts in lower case and the line above stops mid-sentence
+    (2025 OL Q11(b) "... and it" / "sounds exciting, etc."; 2025 HL Q10 "Absence of date and" over a wide line gap)."""
+    return l.text[:1].islower() and not last.text.startswith('•') and not re.search(r'[.:;!?]$', last.text.rstrip())
+
+
 def paragraphs(lines):
     paras, cur, last = [], [], None
+    cuts = {}  # paragraph index -> line positions where it carried on over a page or a gap
     for l in lines:
-        if last is not None and (l.page != last.page or l.y0 - last.y1 > 8):
-            paras.append(cur)
-            cur = []
+        if last is not None and (l.page != last.page or l.y0 - last.y1 > 8 or l.text.startswith('•')):
+            if wraps(last, l):
+                cuts.setdefault(len(paras), []).append(len(cur))
+            else:
+                # each bullet its own paragraph (2025 OL Q8(a) prints its answers as a bullet list)
+                paras.append(cur)
+                cur = []
         cur.append(l)
         last = l
     if cur:
         paras.append(cur)
-    return [' '.join(x.text for x in p) for p in paras]
+    out = []
+    for i, p in enumerate(paras):
+        text = ' '.join(x.text for x in p)
+        if i in cuts:
+            # the scheme's flat text has the page's furniture between the two halves: each half is lifted
+            edges = [0] + cuts[i] + [len(p)]
+            JOINED[text] = [' '.join(x.text for x in p[a:b]) for a, b in zip(edges, edges[1:])]
+        out.append(text)
+    return out
 
 
 JOINED = {}  # a joined bullet -> the printed lines it was joined from (for the lift check)
@@ -140,7 +174,11 @@ def bullets(lines):
     """Bullet lines with their wrapped continuations joined; other lines kept as they are."""
     out = []
     for l in lines:
-        if l.text.startswith('•') or not out or not out[-1][1].startswith('•') or l.x0 <= out[-1][0].x0 + 2:
+        if out and not out[-1][1].startswith('•') and wraps(out[-1][0], l):
+            out[-1][0] = l
+            out[-1][1] += ' ' + l.text
+            out[-1][2].append(l.text)
+        elif l.text.startswith('•') or not out or not out[-1][1].startswith('•') or l.x0 <= out[-1][0].x0 + 2:
             out.append([l, l.text, [l.text]])
         else:
             out[-1][1] += ' ' + l.text
@@ -193,6 +231,10 @@ def quality_grid(lines):
         lo = lev.y0 - 4
         hi = levels[i + 1].y0 - 4 if i + 1 < len(levels) and levels[i + 1].page == lev.page else 10_000
         desc = [l for l in grid if l.page == lev.page and lo <= l.y0 < hi and 140 < l.x0 < 400]
+        nxt = levels[i + 1] if i + 1 < len(levels) else None
+        if nxt is not None and nxt.page == lev.page + 1:
+            # the band runs on at the top of the next page, down to the next band's name (2025 HL Q4's Medium band)
+            desc += [l for l in grid if l.page == nxt.page and l.y0 < nxt.y0 - 4 and 140 < l.x0 < 400]
         rng = min(ranges, key=lambda r: abs(r.y0 - lev.y0))
         a, b = (int(x) for x in RANGE.match(rng.text).groups())
         bands.append({'label': lev.text, 'printed': rng.text, 'marks': list(range(min(a, b), max(a, b) + 1)),
@@ -248,6 +290,7 @@ def read_block(lines, paper_leaf, page_ticks):
     # 3. line by line
     mode = 'prose'
     prose, ind = [], []
+    last_echo = None
     res['prose_started'] = False
     grid_at = min(((l.page, l.y0) for l in lines if id(l) in used and res['bands'] and not res['tick']), default=None)
     for l in lines:
@@ -259,8 +302,24 @@ def read_block(lines, paper_leaf, page_ticks):
             continue  # a tick whose option sits on the line beside it (already read)
         bare = lambda t: re.sub(r"[ '\"]", '', norm(t))  # noqa: E731  quotes may differ: reported by echoMatches
         asked = bare(paper_leaf['text'] + ' ' + ' '.join(paper_leaf.get('stem') or []))
-        if len(bare(l.text)) > 3 and bare(l.text) in asked and mode == 'prose':
+        follows_echo = last_echo is not None and l.page == last_echo.page and 0 <= l.y0 - last_echo.y1 < 8
+        if bare(l.text) in asked and mode == 'prose' and (len(bare(l.text)) > (40 if res['prose_started'] else 3)
+                                                          or follows_echo):
+            # once the scheme's own prose has begun, a short line that ends on the question's words ("letter.", 2025
+            # OL Q7) is the end of the scheme's sentence, not a reprint; a whole reprinted line still is (OL Q12)
             res['echo'].append(l.text)  # the scheme's reprint of the ask, bold or not
+            last_echo = l
+            continue
+        m = NAME_ROW.match(l.text)
+        if m:
+            # before the bold rules: 2025 OL prints "(a) Name of poem x 1 mark" on its label's line, read as bold
+            res['nameRows'].append({'verbatim': m.group(1).strip(), 'marks': int(m.group(2)), 'note': m.group(3).strip(),
+                                    'line': l.text})
+            continue
+        if IMPRESSION.match(l.text) and l.bold and mode != 'indicative':
+            # 2025 OL Q9 sets its whole impression line in bold
+            res['impression'] = {'text': l.text, 'ex': int(IMPRESSION.match(l.text).group(1))}
+            mode = 'after-mark'
             continue
         if l.bold and mode == 'indicative':
             ind.append(l)  # a sub-heading inside the indicative list ("The Good", "Poster A")
@@ -276,11 +335,6 @@ def read_block(lines, paper_leaf, page_ticks):
             res['awardEach'] = int(m.group(1) or m.group(2))
             mode = 'prose'
             continue
-        m = NAME_ROW.match(l.text)
-        if m:
-            res['nameRows'].append({'verbatim': m.group(1).strip(), 'marks': int(m.group(2)), 'note': m.group(3).strip(),
-                                    'line': l.text})
-            continue
         if IMPRESSION.match(l.text) or TABLE_CUE.match(l.text):
             if IMPRESSION.match(l.text):
                 res['impression'] = {'text': l.text, 'ex': int(IMPRESSION.match(l.text).group(1))}
@@ -292,8 +346,13 @@ def read_block(lines, paper_leaf, page_ticks):
             continue
         if mode == 'indicative':
             ind.append(l)
-        elif l.text.startswith('•') and mode != 'indicative':
-            # bullets outside an indicative list: the paper's own task bullets reprinted
+        elif l.text.startswith('•') and mode != 'indicative' and (
+                bare(l.text.lstrip('• ')) in asked
+                or not res['prose_started'] and last_echo is not None and last_echo.text.startswith('•')):
+            # (a bullet after a reprinted bullet is the reprint's next bullet, worded apart from the paper's: 2025
+            # HL Q9 "aim to get reposts" where the paper prints "get reposts")
+            # bullets outside an indicative list that the paper prints: its own task bullets reprinted. Others are
+            # the scheme's answers (2025 OL Q8(a) "• 'A sound of thunder'") and stand as its prose.
             res['echo'].append(l.text)
         else:
             prose.append(l)
@@ -315,10 +374,15 @@ def read(year, level, census=None):
         qs = next(q for q in census['questions'] if q['n'] == leaf['q'])
         leaf = dict(leaf, stem=[qs['stem']] if qs.get('stem') else [])
         own = out.get(key) if leaf['label'] else qlevel.get(leaf['q'])
+        unlabelled = own is None and leaf['label'] == 'a' and (leaf['q'], 'b') in out
+        if unlabelled:
+            # 2025 OL Q12 prints part (a)'s rows ("Title of novel x 1 mark", "Author x 1 mark") under the question
+            # head with no "(a)": what stands before "(b)" is (a)'s.
+            own = qlevel.get(leaf['q'])
         if own is None:
             raise SystemExit(f'scheme prints no block for Q{leaf["q"]}({leaf["label"]})')
         res = read_block(own, leaf, ticks)
-        if leaf['label']:
+        if leaf['label'] and not unlabelled:
             # what the question level prints applies to every part that lacks its own
             ql = read_block(qlevel.get(leaf['q'], []), dict(leaf, options=[]), [])
             for k in ('awardEach', 'impression', 'bands', 'gridHead'):
@@ -341,8 +405,8 @@ def kind(a):
         return 'tick'
     if a['nameRows'] and not a['bands']:
         return 'named'
-    if a['bands']:
-        return 'band'
+    if a['bands'] or a['impression']:
+        return 'band'  # 2025 HL Q2 and OL Q6(b) mark by impression with no grid: a plain 0 to Ex mark
     return 'UNREAD'
 
 
@@ -358,7 +422,7 @@ def main():
         lab = f"Q{a['q']}" + (f"({a['label']})" if a['label'] else '')
         detail = (f"tick={a['tick']!r} each={a['awardEach']}" if k == 'tick' else
                   f"rows={[(r['verbatim'], r['marks']) for r in a['nameRows']]}" if k == 'named' else
-                  f"ex={a['impression'] and a['impression']['ex']} bands={[(b['label'], b['printed']) for b in a['bands']]}"
+                  f"ex={a['impression'] and a['impression']['ex']} bands={[(b['label'], b['printed']) for b in a['bands'] or []]}"
                   + (f" rows={[(r['verbatim'], r['marks']) for r in a['nameRows']]}" if a['nameRows'] else '')
                   if k == 'band' else 'NOTHING READ')
         print(f"  {lab:8} {k:6} p{a['pages']} echo={'ok' if a['echoMatches'] else 'DIFF'} prose={len(a['prose'])} "

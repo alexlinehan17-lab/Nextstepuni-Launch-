@@ -1843,4 +1843,1777 @@ export const CARDS: SecCard[] = [
           ]
     },
   } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, p.5 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q1-a", topicId: "jc-english-1-0", conceptId: "jc-english-long-can-chimpanzee-live",
+    section: "A", questionRef: "2025 OL Q1(a)",
+    questionText: "How long can a chimpanzee live for?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "They can live for up to 40-50 years in the wild, and more than 60 years in zoos.",
+                            "Candidates are expected to respond with both age ranges, ‘Up to 40-50 years in the wild, and more than 60 years in zoos’ for full marks."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Fast Facts Chimpanzees",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8677
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3177
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, p.5 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q1-b", topicId: "jc-english-1-0", conceptId: "jc-english-helps-chimpanzees-climb-trees",
+    section: "A", questionRef: "2025 OL Q1(b)",
+    questionText: "What helps chimpanzees climb trees?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "Chimpanzees have long arms, hands, and fingers, which help them climb trees.",
+                            "Candidates may present a different sentence but must include the following:",
+                            "‘have long arms, hands, and fingers’"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Fast Facts Chimpanzees",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8677
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3177
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q2-a", topicId: "jc-english-1-0", conceptId: "jc-english-habitats-used-article-page",
+    section: "A", questionRef: "2025 OL Q2(a)",
+    stem: "Look carefully at the article, Fast Facts Chimpanzees. Answer the questions below. Choose the correct answer, as they are used in the article, by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+    questionText: "What are habitats, as used in the article on page 3?\nLiving place\nCave\nTreetop",
+    questionChoices: ["Living place","Cave","Treetop"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q2-a-1", kind: "point", verbatim: "Living place", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Fast Facts Chimpanzees",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8677
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3177
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q2-b", topicId: "jc-english-1-0", conceptId: "jc-english-meaning-word-mainly-used-article-page",
+    section: "A", questionRef: "2025 OL Q2(b)",
+    stem: "Look carefully at the article, Fast Facts Chimpanzees. Answer the questions below. Choose the correct answer, as they are used in the article, by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+    questionText: "What is the meaning of the word mainly, as used in the article on page 3?\nMaybe\nMostly\nMight",
+    questionChoices: ["Maybe","Mostly","Might"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q2-b-1", kind: "point", verbatim: "Mostly", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Fast Facts Chimpanzees",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8677
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3177
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q2-c", topicId: "jc-english-1-0", conceptId: "jc-english-word-recognise-mean-used-article-page",
+    section: "A", questionRef: "2025 OL Q2(c)",
+    stem: "Look carefully at the article, Fast Facts Chimpanzees. Answer the questions below. Choose the correct answer, as they are used in the article, by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+    questionText: "What does the word recognise mean, as used in the article on page 4?\nIdentify\nRemember\nRemind",
+    questionChoices: ["Identify","Remember","Remind"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q2-c-1", kind: "point", verbatim: "Identify", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Fast Facts Chimpanzees",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8677
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3177
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q2-d", topicId: "jc-english-1-0", conceptId: "jc-english-word-reassure-mean-used-article-page",
+    section: "A", questionRef: "2025 OL Q2(d)",
+    stem: "Look carefully at the article, Fast Facts Chimpanzees. Answer the questions below. Choose the correct answer, as they are used in the article, by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+    questionText: "What does the word reassure mean, as used in the article on page 4?\nTell\nTalk\nComfort",
+    questionChoices: ["Tell","Talk","Comfort"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q2-d-1", kind: "point", verbatim: "Comfort", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Fast Facts Chimpanzees",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8677
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3177
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q2-e", topicId: "jc-english-1-0", conceptId: "jc-english-meaning-predators-used-article-page",
+    section: "A", questionRef: "2025 OL Q2(e)",
+    stem: "Look carefully at the article, Fast Facts Chimpanzees. Answer the questions below. Choose the correct answer, as they are used in the article, by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+    questionText: "What is the meaning of predators, as used in the article on page 4?\nFriends\nAncestors\nEnemies",
+    questionChoices: ["Friends","Ancestors","Enemies"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q2-e-1", kind: "point", verbatim: "Enemies", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Fast Facts Chimpanzees",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8677
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3177
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, pp.6-7 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q3", topicId: "jc-english-1-0", conceptId: "jc-english-look-carefully-article-fast-facts-chimpanzees",
+    section: "A", questionRef: "2025 OL Q3",
+    questionText: "Look carefully at the article Fast Facts Chimpanzees. From your reading of this article, do you think that chimpanzees are clever animals? Give reasons for your answer.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10 marks.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to express whether or not they think that chimpanzees are clever animals. They may express an opinion that is somewhere between the two. Expect candidates to focus their response on the information provided in the article. Reward clear focus, development of ideas and clear expression. Expect candidates to refer to the text to support their response.",
+                            "Indicative material:",
+                            "• Chimpanzees can use tools.",
+                            "• They can recognise themselves in a mirror.",
+                            "• They can show affection to reassure or calm down another chimpanzee.",
+                            "• They share the same ancestry as humans.",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate states their opinion and explains clearly why they think that chimpanzees are clever or not",
+                                        "• Good use of supporting evidence from the text",
+                                        "• Writing well-structured",
+                                        "• Clear expression",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Gives a reasonably clear explanation why they think that chimpanzees are clever or not",
+                                        "• Some use of supporting evidence from the text",
+                                        "• Reasonably well-structured",
+                                        "• Lapses in expression",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Little or no supporting evidence from the text",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Fast Facts Chimpanzees",
+          "pages": [
+                3,
+                4
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1518,
+                            0.9257,
+                            0.8677
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3177
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q4-a", topicId: "jc-english-1-3", conceptId: "jc-english-look-carefully-poem-tiger-zoo-page",
+    section: "B", questionRef: "2025 OL Q4(a)",
+    questionText: "Look carefully at the poem, A Tiger in the Zoo, on page 7. Answer the questions below. Choose the correct answer, as they are used in the poem, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nStalks\nSits\nSkips\nStrides",
+    questionChoices: ["Sits","Skips","Strides"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q4-a-1", kind: "point", verbatim: "Strides", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "A Tiger in the Zoo",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0739,
+                            0.1431,
+                            0.9257,
+                            0.8477
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q4-b", topicId: "jc-english-1-3", conceptId: "jc-english-look-carefully-poem-tiger-zoo-page-q4-b",
+    section: "B", questionRef: "2025 OL Q4(b)",
+    questionText: "Look carefully at the poem, A Tiger in the Zoo, on page 7. Answer the questions below. Choose the correct answer, as they are used in the poem, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nRage\nAttack\nAnger\nAnnoy",
+    questionChoices: ["Attack","Anger","Annoy"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q4-b-1", kind: "point", verbatim: "Anger", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "A Tiger in the Zoo",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0739,
+                            0.1431,
+                            0.9257,
+                            0.8477
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q4-c", topicId: "jc-english-1-3", conceptId: "jc-english-look-carefully-poem-tiger-zoo-page-q4-c",
+    section: "B", questionRef: "2025 OL Q4(c)",
+    questionText: "Look carefully at the poem, A Tiger in the Zoo, on page 7. Answer the questions below. Choose the correct answer, as they are used in the poem, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nLurking\nLying in wait\nLying down\nLying beside",
+    questionChoices: ["Lying in wait","Lying down","Lying beside"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q4-c-1", kind: "point", verbatim: "Lying in wait", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "A Tiger in the Zoo",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0739,
+                            0.1431,
+                            0.9257,
+                            0.8477
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q4-d", topicId: "jc-english-1-3", conceptId: "jc-english-look-carefully-poem-tiger-zoo-page-q4-d",
+    section: "B", questionRef: "2025 OL Q4(d)",
+    questionText: "Look carefully at the poem, A Tiger in the Zoo, on page 7. Answer the questions below. Choose the correct answer, as they are used in the poem, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nSnarling\nGrowling\nGrabbing\nGrowing",
+    questionChoices: ["Growling","Grabbing","Growing"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q4-d-1", kind: "point", verbatim: "Growling", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "A Tiger in the Zoo",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0739,
+                            0.1431,
+                            0.9257,
+                            0.8477
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q4-e", topicId: "jc-english-1-3", conceptId: "jc-english-look-carefully-poem-tiger-zoo-page-q4-e",
+    section: "B", questionRef: "2025 OL Q4(e)",
+    questionText: "Look carefully at the poem, A Tiger in the Zoo, on page 7. Answer the questions below. Choose the correct answer, as they are used in the poem, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nIgnoring\nTaking care of\nTaking no notice of\nTaking risks",
+    questionChoices: ["Taking care of","Taking no notice of","Taking risks"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q4-e-1", kind: "point", verbatim: "Taking no notice of", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "A Tiger in the Zoo",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0739,
+                            0.1431,
+                            0.9257,
+                            0.8477
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q5-a", topicId: "jc-english-1-3", conceptId: "jc-english-impression-get-tiger-stanzas",
+    section: "B", questionRef: "2025 OL Q5(a)",
+    questionText: "What impression do we get of the tiger in Stanzas 1 and 4?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "Expect candidates to focus their description on the tiger in the cage, pacing, vivid stripes and full of quiet anger (stanza 1) and the tiger locked away, ignoring visitors (stanza 4).",
+                            "Candidates are free to provide their own interpretation of these two stanzas, maintaining a focus on the image of a tiger locked away."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "A Tiger in the Zoo",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0739,
+                            0.1431,
+                            0.9257,
+                            0.8477
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q5-b", topicId: "jc-english-1-3", conceptId: "jc-english-impression-get-tiger-stanzas-q5-b",
+    section: "B", questionRef: "2025 OL Q5(b)",
+    questionText: "What impression do we get of the tiger in Stanzas 2 and 3?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "Expect candidates to focus their description on the tiger as a free animal, lurking in the grass, stalking prey (stanza 2) and the tiger snarling, terrorising, and baring his fangs and teeth (stanza 3).",
+                            "Candidates are free to provide their own interpretation of these two stanzas, maintaining a focus on the tiger as he should be in the wild."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "A Tiger in the Zoo",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0739,
+                            0.1431,
+                            0.9257,
+                            0.8477
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q5-c", topicId: "jc-english-1-3", conceptId: "jc-english-think-tiger-thinking-about-stanza",
+    section: "B", questionRef: "2025 OL Q5(c)",
+    questionText: "What do you think the tiger is thinking about in Stanza 5?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "Expect candidates to provide for the thoughts that the tiger may have at night, listening to the cars and staring at the stars. Allow for a broad range of responses to this question. Reward imaginative and insightful responses."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "A Tiger in the Zoo",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0739,
+                            0.1431,
+                            0.9257,
+                            0.8477
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, p.10 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q6", topicId: "jc-english-1-3", conceptId: "jc-english-name-poem-poet",
+    section: "B", questionRef: "2025 OL Q6(a)–(c)",
+    stem: "Think about a poem you have studied that explored an important theme. You may not use the poem printed on this paper.",
+    questionText: "(a) Name the poem and the poet.\n(b) What was the important theme in this poem?\n(c) Describe one image the poet used to show this important theme.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-1",
+                      "label": "Name of poem",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "a-2",
+                      "label": "Name of poet",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "b-impression",
+                      "label": "Mark by impression Ex 3 marks.",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [
+                            "(b) What was the important theme in this poem?",
+                            "Expect candidates to clearly state the theme of their chosen poem."
+                      ]
+                },
+                {
+                      "id": "c-impression",
+                      "label": "Mark by impression Ex 10 marks.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(c) Describe one image the poet used to show this important theme.",
+                            "Expect candidates to describe an image used in the poem that clearly links to the stated theme in part (b)."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate provides a clear description of one image that demonstrates a strong link to the stated theme in part (b)",
+                                        "• Makes specific reference to the chosen poem",
+                                        "• Writing well-structured",
+                                        "• Clear expression",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Gives a reasonable description of the image, image links somewhat to the stated theme in part (b)",
+                                        "• Makes some reference to the chosen poem",
+                                        "• Reasonably well-structured",
+                                        "• Lapses in expression",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Makes little or no reference to the chosen poem",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b) and (c) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, (b) gets one mark out of 3, and (c) goes in one band of its own grid.",
+                "(b): The scheme marks this answer by impression, out of the marks it prints, and prints no grid of bands: give your whole answer one mark. Its indicative material is examples of what can earn credit, not a checklist.",
+                "(c): The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q7", topicId: "jc-english-1-3", additionalTopicIds: ["jc-english-2-0"], conceptId: "jc-english-look-carefully-again-poem-tiger-zoo",
+    section: "B", questionRef: "2025 OL Q7",
+    questionText: "Look carefully again at the poem, A Tiger in the Zoo, on page 7. Imagine you have visited this zoo and have seen this tiger. Write a letter to the zoo describing your thoughts and feelings about the tiger’s life in the zoo.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 20 marks",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Candidates are required to write a letter, which may be formal or informal. Conventions of letter writing should be followed. Candidates may present a wide variety of thoughts and feelings in this letter.",
+                            "Indicative material:",
+                            "• Expresses opinions on life in the zoo for animals",
+                            "• May disagree with keeping animals in the zoo",
+                            "• The focus of the letter should be the tiger’s life, however, candidates may expand the topic beyond the tiger",
+                            "• Personal observations and feelings about animals in captivity",
+                            "• Etc.",
+                            "Reward developed responses where the candidate articulates opinions, thoughts and feelings and includes reference to the life of the tiger in the zoo."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [18,19,20],
+                                  "guidance": [
+                                        "• Candidate provides a well- developed letter",
+                                        "• Articulates their thoughts, feelings, and opinions and includes reference to the tiger’s life in the zoo",
+                                        "• Writing well-structured",
+                                        "• Clear expression",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "• Letter somewhat developed",
+                                        "• Some articulation of their thoughts, feelings, and opinions, some reference to the tiger’s life in the zoo",
+                                        "• Reasonably well-structured",
+                                        "• Lapses in expression",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Little or no articulation of thoughts, feelings, and opinions, little or no reference to the tiger’s life in the zoo.",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "A Tiger in the Zoo",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0739,
+                            0.1431,
+                            0.9257,
+                            0.8477
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, p.13 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q8-a", topicId: "jc-english-1-0", conceptId: "jc-english-could-heard-jungle",
+    section: "C", questionRef: "2025 OL Q8(a)",
+    questionText: "What could be heard in the jungle?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "• ‘Sounds like music and flying tents’",
+                            "• ‘Twitterings, rustlings, murmurs, and sighs’",
+                            "• ‘A sound of thunder’",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "A Sound of Thunder",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.0739,
+                            0.1343,
+                            0.9257,
+                            0.8733
+                      ]
+                }
+          ],
+          "attribution": "A Sound of Thunder, HarperCollins Publishers, Inc. Copyright ©2005 Ray Bradbury ISBN: 0060785691. As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, p.13 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q8-b", topicId: "jc-english-1-0", conceptId: "jc-english-did-all-sounds-suddenly-stop",
+    section: "C", questionRef: "2025 OL Q8(b)",
+    questionText: "Why did all the sounds suddenly stop?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "The Tyrannosaurus had arrived.",
+                            "‘Out of the mist, one hundred yards away, came Tyrannosaurus Rex.’"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "A Sound of Thunder",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.0739,
+                            0.1343,
+                            0.9257,
+                            0.8733
+                      ]
+                }
+          ],
+          "attribution": "A Sound of Thunder, HarperCollins Publishers, Inc. Copyright ©2005 Ray Bradbury ISBN: 0060785691. As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, p.13 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q8-c", topicId: "jc-english-1-0", conceptId: "jc-english-travis-order-everyone-leave",
+    section: "C", questionRef: "2025 OL Q8(c)",
+    questionText: "Why does Travis order everyone to leave?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "Indicative material:",
+                            "• He wanted everyone to leave because he was afraid of the Tyrannosaurus.",
+                            "• He was scared that the Tyrannosaurus would harm them.",
+                            "• He wanted everyone to get away before the Tyrannosaurus saw them.",
+                            "• Etc.",
+                            "Candidates may interpret the reason from the text using their own opinions and ideas."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "A Sound of Thunder",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.0739,
+                            0.1343,
+                            0.9257,
+                            0.8733
+                      ]
+                }
+          ],
+          "attribution": "A Sound of Thunder, HarperCollins Publishers, Inc. Copyright ©2005 Ray Bradbury ISBN: 0060785691. As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, p.14 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q9", topicId: "jc-english-2-0", additionalTopicIds: ["jc-english-2-1"], conceptId: "jc-english-imagine-eckels-returned-future-written-blog",
+    section: "C", questionRef: "2025 OL Q9",
+    questionText: "Imagine you are Eckels. You have returned to the future and have written a blog post about your visit. Write out the blog post, in which you describe your visit to the jungle.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to adopt the persona of Eckels. They should provide a developed response with a focus on a description of the events that took place in the jungle. Candidates may use the text as a reference point for the blog post but are free to include other events or details outside of the text. Reward engagement with the features of a blog: personal point of view, appropriate register and sense of audience."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate writes a blog post conveying details of events in the jungle. There should be some reference to time travel, either explicit or implied.",
+                                        "• Writing well-structured",
+                                        "• Clear/ lively/ convincing expression",
+                                        "• Good sense of appropriate register",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Writes a reasonably good account of events in the jungle. There may be some reference to time travel.",
+                                        "• Reasonably well-structured",
+                                        "• Lapses in expression",
+                                        "• Some sense of appropriate register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• No sense of appropriate register",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "A Sound of Thunder",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.0739,
+                            0.1343,
+                            0.9257,
+                            0.8733
+                      ]
+                }
+          ],
+          "attribution": "A Sound of Thunder, HarperCollins Publishers, Inc. Copyright ©2005 Ray Bradbury ISBN: 0060785691. As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, pp.15-17 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q10", topicId: "jc-english-1-2", conceptId: "jc-english-name-play-studied",
+    section: "C", questionRef: "2025 OL Q10(a)–(c)",
+    stem: "Read all parts of this question carefully before starting your answer.",
+    questionText: "(a) Name a play you have studied.\n(b) Describe a scene where a character had a difficult decision to make.\n(c) Do you think your chosen character made the right decision? Give reasons for your answer.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-1",
+                      "label": "Name a play you have studied",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(a) Name a play you have studied."
+                      ]
+                },
+                {
+                      "id": "a-2",
+                      "label": "Name of playwright",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "b-impression",
+                      "label": "Mark by impression Ex 13 marks.",
+                      "maxMarks": 13,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13],
+                      "guidance": [
+                            "(b) Describe a scene where a character had a difficult decision to make.",
+                            "Allow for a liberal interpretation of “scene”.",
+                            "Indicative material:",
+                            "• The scene chosen poses a dilemma for the character",
+                            "• The scene is a key event where the character is forced to make a choice",
+                            "• Decision may be positive or negative",
+                            "• Decision made by the character is central to the plot",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [12,13],
+                                  "guidance": [
+                                        "• Candidate describes a scene which highlights a difficult decision. The difficult decision is clearly indicated.",
+                                        "• Writing well-structured",
+                                        "• Clear/ lively/ convincing expression",
+                                        "• Good sense of appropriate register",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [8,9,10,11],
+                                  "guidance": [
+                                        "• Writes a reasonably good account of the scene but may not clearly indicate the difficult decision for the character",
+                                        "• Reasonably well-structured",
+                                        "• Lapses in expression",
+                                        "• Some sense of appropriate register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• No sense of appropriate register",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "c-impression",
+                      "label": "Mark by impression Ex 15 marks.",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "(c) Do you think your chosen character made the right decision? Give reasons for your answer.",
+                            "Indicative material:",
+                            "Character made the right decision:",
+                            "• It brought a positive outcome for the character.",
+                            "• It prevented something bad happening.",
+                            "• It made the character a better person.",
+                            "• Etc.",
+                            "Character made the wrong decision:",
+                            "• It caused something bad to happen to them or another character.",
+                            "• It changed the events of the play to make it less exciting.",
+                            "• The decision was not one the reader would have chosen.",
+                            "• Etc.",
+                            "Candidates may provide a response based on their own viewpoints and opinion of the play. Reward well-developed responses based on the events and characters in the play."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate provides a response which is well-developed and provides analysis and opinion as to the merits of the decision made by the character",
+                                        "• Response clearly based on events and characters in the play",
+                                        "• Writing well-structured",
+                                        "• Clear/ lively/ convincing expression",
+                                        "• Good sense of appropriate register",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Candidate provides a reasonable response with some analysis and opinion as to the merits of the decision made by the character",
+                                        "• Response somewhat based on events and characters in the play",
+                                        "• Reasonably well-structured",
+                                        "• Lapses in expression",
+                                        "• Some sense of appropriate register",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus",
+                                        "• Responds to a very limited extent/not at all based on events and characters in the play",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• No sense of appropriate register",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b) and (c) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, and (b) and (c) each go in one band of their own grid.",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, p.18 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q11-a", topicId: "jc-english-1-0", conceptId: "jc-english-reviewer-susan-harrison-praise-about-book",
+    section: "D", questionRef: "2025 OL Q11(a)",
+    questionText: "What does the reviewer, Susan Harrison, praise about the book Kensuke’s Kingdom?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "• Beautifully illustrated",
+                            "• Stylish, deceptively simple",
+                            "• Magical book that will effortlessly capture the heart and imagination of anyone who reads it",
+                            "• Etc.",
+                            "Candidates may provide alternative vocabulary in their response."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section D",
+          "title": "Kensuke’s Kingdom",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.0739,
+                            0.1589,
+                            0.9257,
+                            0.766
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, p.18 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q11-b", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-5"], conceptId: "jc-english-look-again-blurb-page-blurb-encourage",
+    section: "D", questionRef: "2025 OL Q11(b)",
+    questionText: "Look again at the blurb on page 19. Would this blurb encourage you to read this book? Give a reason for your answer.",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark Ex 5 marks in line with the table below.",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,3,5],
+                      "guidance": [
+                            "Indicative material:",
+                            "Yes, because it is about adventures, a mystery, there’s a battle for survival, a friendship and it sounds exciting, etc.",
+                            "No, it sounds boring because it is about a desert island, doesn’t sound interesting to me, etc.",
+                            "Candidates may respond positively or negatively or make suggestions about the blurb. Allow for a broad range of responses. Reward well-developed responses."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Good attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of no merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section D",
+          "title": "Kensuke’s Kingdom",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.0739,
+                            0.1589,
+                            0.9257,
+                            0.766
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2025 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2025 Ordinary Level, p.19 — © State Examinations Commission.",
+    id: "jc-english-2025-ol-q12", topicId: "jc-english-1-1", additionalTopicIds: ["jc-english-2-0"], conceptId: "jc-english-name-novel-author",
+    section: "D", questionRef: "2025 OL Q12(a)–(c)",
+    stem: "Think about a novel you have studied. Then answer the questions that follow.",
+    questionText: "(a) Name the novel and the author.\nYou have been asked to write a book review of your chosen novel. You should give your book review a heading.\n(b) Heading\n(c) Book Review",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-1",
+                      "label": "Title of novel",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "a-2",
+                      "label": "Author",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "b-1",
+                      "label": "Heading",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "(b) Heading"
+                      ]
+                },
+                {
+                      "id": "c-impression",
+                      "label": "Mark by impression Ex 16 marks",
+                      "maxMarks": 16,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+                      "guidance": [
+                            "(c) Book Review"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [15,16],
+                                  "guidance": [
+                                        "• Candidate provides a review with analysis and opinion of their chosen novel, written in a well-developed and coherent manner",
+                                        "• Good use of supporting material",
+                                        "• Writing well-structured",
+                                        "• Clear expression",
+                                        "• Proficient spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [9,10,11,12,13,14],
+                                  "guidance": [
+                                        "• Review may have elements of analysis and opinion, but lacks development",
+                                        "• Reasonably well-structured",
+                                        "• Some use of supporting material",
+                                        "• Lapses in expression",
+                                        "• Reasonable spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Doesn’t appear to understand task – drifts away from focus.",
+                                        "• Little or no supporting evidence from the novel",
+                                        "• Poorly structured",
+                                        "• Poor expression",
+                                        "• Poor spelling and written punctuation"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b) and (c) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, and (c) goes in one band of its own grid.",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
 ];

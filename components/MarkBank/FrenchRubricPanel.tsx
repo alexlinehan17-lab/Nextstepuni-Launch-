@@ -36,8 +36,9 @@ const MARKER = /^[•\-–−‑*∗➢]\s*/;
 const STRIP_MAX = 16;
 /** Some labels are the scheme's whole sentence ("Mark Ex 5 marks in line with the table
  *  below."). Those read "Your mark" on the row, and their accessible name is the sentence
- *  alone, without a trailing " mark". */
-const isSentence = (label: string) => label.trim().endsWith('.');
+ *  alone, without a trailing " mark". The scheme does not always print the full stop
+ *  ("Mark by impression Ex 16 marks"). */
+const isSentence = (label: string) => /(?:\.|\bEx \d+ marks?)$/.test(label.trim());
 const markName = (label: string) => isSentence(label) ? label : `${label} mark`;
 
 const answerCaption = (allocation: FrenchAllocation): string => {

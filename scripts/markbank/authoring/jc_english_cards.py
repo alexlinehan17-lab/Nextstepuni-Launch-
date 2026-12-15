@@ -69,9 +69,11 @@ def join_lines(lines, verse=False):
     out = ''
     for i, l in enumerate(lines):
         t = l.text
+        after_list = i and lines[i - 1].text.startswith('•') and not t.startswith('•') and l.x0 < lines[i - 1].x0 - 10
         if not out:
             out = t
-        elif t.startswith('•') or verse or out.endswith(('’', ':')) and t[:1].isupper():
+        elif t.startswith(('•', '- ')) or verse or out.endswith(('’', ':')) and t[:1].isupper() or after_list:
+            # a list item; or the instruction printed at the margin under a bullet list (2025 HL Q9 "Write the text ...")
             out += '\n' + t
         else:
             out += ' ' + t
@@ -93,19 +95,32 @@ def region(rect, w, h, pad=6):
             round(min(w, x1 + pad) / w, 4), round(min(h, y1 + pad) / h, 4)]
 
 
-def ack_for(paper_text_pages, key):
-    """The 'Texts' acknowledgement the paper prints for a page key ("p.8"), without its web address."""
-    texts = False
+ACK_HEADS = {'text': ('Texts', 'Text credits'), 'image': ('Images', 'Image credits')}
+
+
+def ack_for(paper_text_pages, key, kind='text'):
+    """The acknowledgement the paper prints for a page key ("p.8") under its Texts (or Images) heading, without
+    its web address. The papers print it three ways: "p.8, Name - https://..." (2026), "p.3 https://..." under
+    "Text credits" (2025 HL) and "Text page 13, Name" / "Image on page 15 https://..." (2025 OL). A line that is
+    only a web address gives that address, which the card leaves out."""
+    under = False
+    page = key.split('.', 1)[1].strip()
     for line in paper_text_pages:
-        if line.strip() == 'Texts':
-            texts = True  # the acknowledgements list Images first, then Texts: a text's source is under Texts
+        if line.strip() in ACK_HEADS['text'] + ACK_HEADS['image']:
+            under = line.strip() in ACK_HEADS[kind]
             continue
-        if not texts:
+        if not under:
             continue
-        m = re.match(r'^[Pp]\.\s*' + re.escape(key.split('.', 1)[1]) + r'\s*,\s*(.+)$', line)
+        m = re.match(r'^(?:[Pp]\.\s*|Text page\s+|Image on page\s+)' + re.escape(page) + r'(?!\d)(?:\s+and\s+\d+)?'
+                     r'\s*[,.]?\s*(.+)$', line.strip())
         if m:
             return re.split(r'\s+-\s+https?://|,\s*https?://|\s+https?://', m.group(1))[0].strip().rstrip(',')
     return None
+
+
+def credit(ack):
+    """The name an acknowledgement gives, or '' when it prints a web address only."""
+    return '' if ack is None or re.match(r'^(https?://|www\.)', ack) else ack.rstrip('.') + '. '
 
 
 def build(year, crops_dir=None):
@@ -138,17 +153,17 @@ def build(year, crops_dir=None):
             ack = ack_for(ack_lines, spec['ack'])
             if ack is None:
                 refusals.append(f'{address}: no acknowledgement printed for {spec["ack"]}')
-            elif ack.startswith('http'):
-                ack = ''  # the paper acknowledges this one by web address only (2026 OL p.3): no name to show
             regions = [{'p': r['p'], 'r': region((50, r['y0'] + 4, 545, r['y1']), r['w'], r['h'])} for r in src['regions']]  # 2 above: never the furniture line
             return {
                 'kind': spec['kind'], 'label': spec['label'], 'title': spec['title'],
                 'pages': [r['p'] for r in src['regions']], 'regions': regions,
-                'attribution': f'{ack.rstrip(".") + ". " if ack else ""}As printed in the SEC Junior Cycle English {year} {lw} Level paper — © State Examinations Commission.',
+                'attribution': f'{credit(ack)}As printed in the SEC Junior Cycle English {year} {lw} Level paper — © State Examinations Commission.',
                 'presentationNote': 'The printed material this question is about, exactly as the examination set it, cut where the questions begin.',
             }
 
         by_ask = {(a['q'], a['label']): a for a in scheme['asks']}
+        own_text = {}
+        scheme_doc = P.open_pdf(P.paper_path(year, level, 'markingschemes'))
         marks_by_q = {}
         for q in questions:
             letters = q['parts'] or [None]
@@ -164,6 +179,13 @@ def build(year, crops_dir=None):
                     verse = (part['text'][0] if part['text'] else '').startswith('‘')
                     text_lines = [P.Line(part['page'], (0, 0, 0, 0), t, False) for t in part['text']]
                     question_text = join_lines(text_lines, verse=verse)
+                    lead = part.get('lead', 0)
+                    if lead:
+                        # printed under the part before's answer area, above this part's label (2025 OL Q12(b)):
+                        # its own paragraph, then the part's own words
+                        LEADS[f'{SUBJECT}-{year}-{tok}-{address}'] = (join_lines(text_lines[:lead]),
+                                                                       join_lines(text_lines[lead:], verse=verse))
+                        question_text = '\n'.join(LEADS[f'{SUBJECT}-{year}-{tok}-{address}'])
                     stem = join_lines(q['stemLines']) if q['stemLines'] else None
                     pieces = [question_text] + ([stem] if stem else [])
                     if stem and any(len(' '.join(p_['text']).strip()) < 8 for p_ in q['parts']):
@@ -177,7 +199,9 @@ def build(year, crops_dir=None):
                     stem = None
                     pieces = [question_text]
                 for t in pieces:
-                    lifted(t, 'paper', cid)
+                    for para in t.split('\n') if part and part.get('lead') else [t]:
+                        lifted(para, 'paper', cid)
+                own_text[address] = question_text
                 base = {
                     'id': cid, 'subjectId': SUBJECT, 'year': year, 'level': level,
                     'section': q['section'], 'questionRef': ref,
@@ -186,6 +210,15 @@ def build(year, crops_dir=None):
                 }
                 if stem:
                     base['stem'] = stem
+                before = cfg.get('context', {}).get(address)
+                if before:
+                    # 2025 HL Q5 "Based on the same play, ..." builds on Question 4: the card prints Question 4
+                    # above its own question, as the paper does two pages before; only Question 5 is marked here
+                    heads = [f'Question {b[1:]}' for b in before] + [f"Question {q['n']}"]
+                    for h in heads:
+                        lifted(h, 'paper', f'{cid} context head')
+                    base['questionText'] = '\n\n'.join(f'{h}\n{t}' for h, t in
+                                                       zip(heads, [own_text[b] for b in before] + [question_text]))
                 filing = cfg['filing'].get(address)
                 if not filing:
                     refusals.append(f'{cid}: no filing')
@@ -197,16 +230,20 @@ def build(year, crops_dir=None):
                     if address in asks:
                         base['sourceMaterial'] = source_material(sec, cid)
                 pic = cfg['pictures'].get(address)
+                if pic and base.get('sourceMaterial'):
+                    # 2025 HL Q9 writes a post to go with the printed photograph, about the podcast Section D
+                    # prints: the photograph is the card's own, the interview stays one tap away beside it
+                    base['additionalSourceMaterials'] = [base.pop('sourceMaterial')]
                 if pic:
                     figs = (part or q).get('figures') or []
                     pg = pages[(part or q)['page'] - 1]
                     lifted(pic['title'].split(' and ')[0], 'paper', f'{cid} picture label')
-                    caption_top = min(f[1] for f in figs) - 22  # the printed "Poster A" labels sit just above
+                    caption_top = min(f[1] for f in figs) - pic.get('above', 22)  # the printed "Poster A" labels sit just above; a picture with no label above it (2025 HL Q9, Q10) is cut to itself; HL Q9 prints its words 3pt above the picture, so its cut starts inside the margin
                     box = (50, caption_top, 545, max(f[3] for f in figs))
                     base['sourceMaterial'] = {
                         'kind': 'source-illustration', 'label': pic['label'], 'title': pic['title'],
                         'pages': [pg['no']], 'regions': [{'p': pg['no'], 'r': region(box, pg['w'], pg['h'])}],
-                        'attribution': f"{ack_for(ack_lines, pic['ack'])}. As printed in the SEC Junior Cycle English {year} {lw} Level paper — © State Examinations Commission.",
+                        'attribution': f"{credit(ack_for(ack_lines, pic['ack']) or ack_for(ack_lines, pic['ack'], 'image'))}As printed in the SEC Junior Cycle English {year} {lw} Level paper — © State Examinations Commission.",
                         'presentationNote': 'The pictures this question asks about, as the examination printed them.',
                     }
                 pages_used = a['pages']
@@ -246,7 +283,8 @@ def build(year, crops_dir=None):
                     prose = [p for p in (a.get('questionProse') or []) + a['prose']] if a.get('inherited') else a['prose']
                     answer, guidance = [], []
                     for para in prose:
-                        lifted(para, 'scheme', f'{cid} guidance')
+                        for piece in S.JOINED.get(para, [para]):
+                            lifted(piece, 'scheme', f'{cid} guidance')
                         sentences = SENTENCE.split(para)
                         lead = []
                         while sentences and not DIRECTION.match(sentences[0]) and not guidance:
@@ -259,7 +297,7 @@ def build(year, crops_dir=None):
                     if imp:
                         lifted(imp, 'scheme', f'{cid} impression line')
                     bands = []
-                    for b in a['bands']:
+                    for b in a['bands'] or []:
                         for piece in S.JOINED.get(b['label'], [b['label']]):
                             lifted(piece, 'scheme', f'{cid} band')
                         lifted(b['printed'], 'scheme', f'{cid} band range')
@@ -271,11 +309,16 @@ def build(year, crops_dir=None):
                                 lifted(piece, 'scheme', f'{cid} descriptor')
                         band = {'label': b['label'], 'marks': b['marks'], 'guidance': desc}
                         bands.append(band)
-                    ex = max(m for b in bands for m in b['marks'])
-                    permitted = sorted({m for b in bands for m in b['marks']})
+                    if bands:
+                        ex = max(m for b in bands for m in b['marks'])
+                        permitted = sorted({m for b in bands for m in b['marks']})
+                    else:
+                        # "Mark by impression Ex 3 marks." and no grid (2025 OL Q6(b), HL Q2): any mark to Ex
+                        ex = a['impression']['ex']
+                        permitted = list(range(ex + 1))
                     gband = [{'label': b['label'], 'marks': b['marks'],
                               'guidance': list(b_desc)} for b, b_desc in
-                             zip(bands, [x.get('descriptor') or [] for x in a['bands']])]
+                             zip(bands, [x.get('descriptor') or [] for x in a['bands'] or []])]
                     lines = answer + guidance
                     if a['indicative']:
                         lifted(a.get('indicativeHead', ''), 'scheme', f'{cid} indicative head')
@@ -288,8 +331,42 @@ def build(year, crops_dir=None):
                            if table else
                            'The scheme marks this answer by impression: place your whole answer in one band of the grid it '
                            'prints. Its indicative material is examples of what can earn credit, not a checklist.')
+                    if not bands:
+                        own = ('The scheme marks this answer by impression, out of the marks it prints, and prints no '
+                               'grid of bands: give your whole answer one mark. Its indicative material is examples of '
+                               'what can earn credit, not a checklist.')
                     criteria = [{'id': 'impression', 'label': label_line, 'maxMarks': ex, 'permittedMarks': permitted,
-                                 'guidance': lines, 'bands': gband}]
+                                 'guidance': lines, **({'bands': gband} if bands else {})}]
+                    per = re.search(r'\bmarks per (\w+)\.?$', imp or '')
+                    if per and not bands:
+                        # "Mark by impression Ex 5 marks per term." (2025 HL Q2): the indicative material heads
+                        # each term with its own line ("Tone"), so each term is a line marked on its own
+                        groups, cur = [], None
+                        for line in a['indicative']:
+                            if not line.startswith('•'):
+                                cur = [line, []]
+                                groups.append(cur)
+                            elif cur is not None:
+                                cur[1].append(line)
+                        criteria = [{'id': f'{per.group(1)}-{i}', 'label': head, 'maxMarks': ex,
+                                     'permittedMarks': permitted,
+                                     'guidance': ((answer + guidance + [imp]) if i == 1 else []) + [a['indicativeHead']] + body}
+                                    for i, (head, body) in enumerate(groups, 1)]
+                        own = (f'The scheme marks each {per.group(1)} by impression, out of {ex}, and prints no grid of '
+                               f'bands: give each {per.group(1)} its own mark. Its indicative material is examples of '
+                               'what can earn credit, not a checklist.')
+                    app = re.search(r'See Appendix (\d+)', imp or '')
+                    if app:
+                        # "Mark by impression Ex 15 marks-See Appendix 3." (2025 HL Q7): mark on the grid as
+                        # printed; the appendix then raises the mark that year, and its lines go after the guidance
+                        extra_lines = appendix_lines(scheme_doc, int(app.group(1)))
+                        for t in extra_lines:
+                            for piece in re.split(r' — |(?<=:) ', t) if ' — ' in t else [t]:
+                                # a table row is its head cell and row cell read together: each cell is printed
+                                lifted(piece, 'scheme', f'{cid} appendix')
+                        criteria[0]['guidance'] = criteria[0]['guidance'] + extra_lines
+                        own += (f' For this question the scheme then applies its Appendix {app.group(1)}: its lines '
+                                'are at the end of the guidance.')
                     if imp and re.match(r'^Mark each (\w+) by impression', imp):
                         # "Mark each scene by impression Ex 9 marks." over the paper's "Scene 1" and "Scene 2"
                         # answer spaces: one grid per scene, each placed on its own.
@@ -339,9 +416,9 @@ def build(year, crops_dir=None):
                                        'crop': crop_box(part, q, pages)})
                 question_tags.setdefault((level, q['n']), []).append(filing)
         for n in cfg.get('joined', []):
-            # Alex, 15 Dec 2026 (jc/JC-LANE.md, "Which parts go on one card"): a part that cannot be answered
+            # Lane rule, 15 Dec 2026 (jc/JC-LANE.md, "Which parts go on one card"): a part that cannot be answered
             # without an earlier part goes on that part's card. Each part keeps its own marks and lines.
-            join_parts(cards, leaves_out, n, year, tok, refusals)
+            join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat)
         for q in questions:
             if marks_by_q.get(q['n']) != q['marks']:
                 refusals.append(f'{year} {level} Q{q["n"]}: asks add to {marks_by_q.get(q["n"])}, paper prints {q["marks"]}')
@@ -367,7 +444,56 @@ WHOLE_NOTE = ('One card for the whole question, as the paper prints it. Mark eac
               'its own marks, and the {rest} each go in one band of their own grid.')
 
 
-def join_parts(cards, leaves_out, n, year, tok, refusals):
+def appendix_lines(doc, n):
+    """The lines of the scheme's Appendix n, from its heading to the next appendix: each paragraph one line, and
+    its table one line per printed row, cells side by side ("For candidates awarded — Award", "1 or 2 marks — 11
+    marks"): the build traces a line with its punctuation removed, so a row's two cells must stay adjacent."""
+    lines, on = [], False
+    for i in range(doc.page_count):
+        for l in P.page_lines(doc[i], i + 1):
+            if re.match(r'^Appendix \d+\b', l.text):
+                if on:
+                    break
+                on = bool(re.match(rf'^Appendix {n}\b', l.text))
+            if on and not (l.y0 > 760 and P.FURNITURE.match(l.text)):
+                lines.append(l)
+        else:
+            continue
+        break
+    rows = []
+    for l in lines:
+        if rows and rows[-1][0].page == l.page and abs(rows[-1][0].y0 - l.y0) < 3:
+            rows[-1].append(l)
+        else:
+            rows.append([l])
+    out, para, head, prev = [], [], None, None
+    for r in rows:
+        if len(r) == 2:
+            if para:
+                out.append(' '.join(para))
+                para = []
+            if head is None:
+                head = (r[0].text, r[1].text)
+                out.append(f"{head[0].rstrip(':')} \u2014 {head[1].rstrip(':')}")
+            else:
+                out.append(f'{r[0].text} \u2014 {r[1].text}')
+            prev = r[-1]
+            continue
+        l = r[0]
+        if para and (l.page != prev.page or l.y0 - prev.y1 > 8):
+            out.append(' '.join(para))
+            para = []
+        para.append(l.text)
+        prev = l
+    if para:
+        out.append(' '.join(para))
+    return out
+
+
+LEADS = {}  # card id -> (the lead-in printed above the part's label, the part's own words)
+
+
+def join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat):
     """Put every part of printed question n (this level) on one card: the parts that name the student's own text
     in (a) and the parts that then write about it. Named rows become mark lines of the grid card; each graded part
     keeps its own grid. The card cites the run of parts ("2026 OL Q6(a)–(c)"), which reconcile reads as each."""
@@ -390,12 +516,15 @@ def join_parts(cards, leaves_out, n, year, tok, refusals):
         return
     if whole:
         labels = foci
-    criteria, pages, notes, gates = [], [], [], []
+    criteria, pages, notes, gates, own_notes = [], [], [], [], {}
     for label, c in zip(labels, parts):
         gates += [g for g in c.get('qa', {}).get('gates', []) if g not in gates]
         # Each part's lines open with the part as the scheme reprints it ("(b) Describe what is interesting ..."),
-        # so the student sees which part a line or grid marks; the labels stay the scheme's own lines.
-        heading = [] if whole else [f"({label}) {c['questionText']}"]
+        # so the student sees which part a line or grid marks; the labels stay the scheme's own lines. A part the
+        # scheme does not reprint (2025 OL Q6(a), Q12(a): only "Name of poem", "Name of poet") opens with its rows.
+        heading = [] if whole else [f"({label}) {LEADS.get(c['id'], (None, c['questionText']))[1]}"]
+        if heading and flat(heading[0]).rstrip('.?') not in scheme_flat:
+            heading = []
         if c['kind'] == 'question':
             for i, r in enumerate(c['rows'], 1):
                 criteria.append({'id': f'{label}-{i}', 'label': r['verbatim'], 'maxMarks': r['marks'],
@@ -404,13 +533,21 @@ def join_parts(cards, leaves_out, n, year, tok, refusals):
         else:
             for k in c['rubric']['criteria']:
                 criteria.append(dict(k, id=f"{label}-{k['id']}", guidance=heading + k['guidance']))
+            own_notes[label] = c['rubric']['practiceNotes']
             notes += [x for x in c['rubric']['practiceNotes'] if x not in notes]
             pages += [x for x in c.get('schemePages', []) if x not in pages]
-    graded = [l for l, c in zip(labels, parts) if c['kind'] == 'rubric']
+    if len({tuple(v) for v in own_notes.values()}) > 1:
+        # the graded parts are marked differently (2025 OL Q6: (b) has no grid, (c) has one): each note names its parts
+        notes = [' and '.join(f'({l})' for l, v in own_notes.items() if x in v) + ': ' + x for x in notes]
+    graded = [l for l, c in zip(labels, parts) if c['kind'] == 'rubric' and any(k.get('bands') for k in c['rubric']['criteria'])]
+    ungraded = [(l, c['totalMarks']) for l, c in zip(labels, parts) if c['kind'] == 'rubric' and l not in graded]
     later = ' and '.join(f'({l})' for l in labels[1:])
     note = JOIN_NOTE.format(later=later, verb='ask' if len(labels) > 2 else 'asks',
                             grids=' and '.join(f'({l})' for l in graded),
                             go='goes' if len(graded) == 1 else 'each go', its='its' if len(graded) == 1 else 'their')
+    if ungraded:
+        # a part the scheme marks by impression with no grid (2025 OL Q6(b), "Ex 3 marks")
+        note = note.replace(', and ', ', ' + ', '.join(f'({l}) gets one mark out of {m}' for l, m in ungraded) + ', and ', 1)
     if whole:
         note = WHOLE_NOTE.format(first=labels[0], rest=' and '.join(labels[1:]))
     topics = [c['topicId'] for c in parts] + [t for c in parts for t in c.get('additionalTopicIds', [])]
@@ -420,7 +557,9 @@ def join_parts(cards, leaves_out, n, year, tok, refusals):
     joined.update({
         'id': prefix[:-1],
         'questionRef': f"{year} {tok.upper()} Q{n}" if whole else f"{year} {tok.upper()} Q{n}({labels[0]})\u2013({labels[-1]})",
-        'questionText': first['questionText'] if whole else '\n'.join(f"({l}) {c['questionText']}" for l, c in zip(labels, parts)),
+        'questionText': first['questionText'] if whole else '\n'.join(
+            (LEADS[c['id']][0] + '\n' if c['id'] in LEADS else '') + f"({l}) {LEADS.get(c['id'], (None, c['questionText']))[1]}"
+            for l, c in zip(labels, parts)),
         'kind': 'rubric', 'totalMarks': sum(c['totalMarks'] for c in parts),
         'rubric': {'system': 'french', 'taskRequirements': [], 'criteria': criteria, 'markingGuideNote': '',
                    'practiceNotes': [note] + notes},
