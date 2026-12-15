@@ -1,0 +1,50 @@
+{
+  "cases": [
+    {
+      "id": "clas-2013-hl-t5i",
+      "tariffReconciles": true,
+      "sourceTraced": true,
+      "metadataAndGuidancePreserved": true,
+      "scoringChecked": true
+    },
+    {
+      "id": "clas-2010-hl-t2ii",
+      "tariffReconciles": true,
+      "sourceTraced": true,
+      "metadataAndGuidancePreserved": true,
+      "scoringChecked": true
+    },
+    {
+      "id": "clas-2010-hl-t8ivb",
+      "tariffReconciles": true,
+      "sourceTraced": true,
+      "metadataAndGuidancePreserved": true,
+      "scoringChecked": true
+    },
+    {
+      "id": "clas-2010-ol-t3iv",
+      "tariffReconciles": true,
+      "sourceTraced": true,
+      "metadataAndGuidancePreserved": true,
+      "scoringChecked": true
+    },
+    {
+      "id": "clas-2010-ol-t10iid",
+      "tariffReconciles": true,
+      "sourceTraced": true,
+      "metadataAndGuidancePreserved": true,
+      "scoringChecked": true
+    },
+    {
+      "id": "clas-2012-hl-t5ia",
+      "tariffReconciles": true,
+      "sourceTraced": true,
+      "metadataAndGuidancePreserved": true,
+      "scoringChecked": true
+    }
+  ],
+  "sourceGateAccepted": false,
+  "authoredWritten": false,
+  "visualAccepted": false,
+  "releaseReady": false
+}

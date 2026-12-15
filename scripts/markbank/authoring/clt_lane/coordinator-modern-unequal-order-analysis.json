@@ -1,0 +1,222 @@
+{
+  "reviewedAt": "2026-12-15 00:32 UTC",
+  "status": "source ordering analysis; not runtime or release acceptance",
+  "sourceImages": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2025-ol-remaining-scheme-p7.png",
+      "sha256": "e00bd9a895fd653dbc42c63289ab89dee8766f3e673fe9691bfc779fd40a0afc"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2026-ol-remaining-scheme-p8.png",
+      "sha256": "0d72fc8c3ba852a705ecba56b8ea212ecf02ee10960b5334656a8928f80d3a82"
+    }
+  ],
+  "cases": [
+    {
+      "ids": [
+        "clas-2025-ol-q3c"
+      ],
+      "levels": [
+        "none",
+        "partial or basic, as printed",
+        "full or partial/full, as printed"
+      ],
+      "higherAllocation": [
+        0,
+        4,
+        9
+      ],
+      "lowerAllocation": [
+        0,
+        1,
+        3
+      ],
+      "qualityStates": [
+        {
+          "firstResponseLevel": 0,
+          "secondResponseLevel": 0,
+          "firstHighSlot": 0,
+          "secondHighSlot": 0,
+          "bestPermittedOrder": 0
+        },
+        {
+          "firstResponseLevel": 0,
+          "secondResponseLevel": 1,
+          "firstHighSlot": 1,
+          "secondHighSlot": 4,
+          "bestPermittedOrder": 4
+        },
+        {
+          "firstResponseLevel": 0,
+          "secondResponseLevel": 2,
+          "firstHighSlot": 3,
+          "secondHighSlot": 9,
+          "bestPermittedOrder": 9
+        },
+        {
+          "firstResponseLevel": 1,
+          "secondResponseLevel": 0,
+          "firstHighSlot": 4,
+          "secondHighSlot": 1,
+          "bestPermittedOrder": 4
+        },
+        {
+          "firstResponseLevel": 1,
+          "secondResponseLevel": 1,
+          "firstHighSlot": 5,
+          "secondHighSlot": 5,
+          "bestPermittedOrder": 5
+        },
+        {
+          "firstResponseLevel": 1,
+          "secondResponseLevel": 2,
+          "firstHighSlot": 7,
+          "secondHighSlot": 10,
+          "bestPermittedOrder": 10
+        },
+        {
+          "firstResponseLevel": 2,
+          "secondResponseLevel": 0,
+          "firstHighSlot": 9,
+          "secondHighSlot": 3,
+          "bestPermittedOrder": 9
+        },
+        {
+          "firstResponseLevel": 2,
+          "secondResponseLevel": 1,
+          "firstHighSlot": 10,
+          "secondHighSlot": 7,
+          "bestPermittedOrder": 10
+        },
+        {
+          "firstResponseLevel": 2,
+          "secondResponseLevel": 2,
+          "firstHighSlot": 12,
+          "secondHighSlot": 12,
+          "bestPermittedOrder": 12
+        }
+      ],
+      "independentSlotTotals": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        9,
+        10,
+        12
+      ],
+      "bestOrderTotals": [
+        0,
+        4,
+        5,
+        9,
+        10,
+        12
+      ]
+    },
+    {
+      "ids": [
+        "clas-2026-ol-q5a",
+        "clas-2026-ol-q5b"
+      ],
+      "levels": [
+        "none",
+        "partial or basic, as printed",
+        "full or partial/full, as printed"
+      ],
+      "higherAllocation": [
+        0,
+        2,
+        6
+      ],
+      "lowerAllocation": [
+        0,
+        2,
+        4
+      ],
+      "qualityStates": [
+        {
+          "firstResponseLevel": 0,
+          "secondResponseLevel": 0,
+          "firstHighSlot": 0,
+          "secondHighSlot": 0,
+          "bestPermittedOrder": 0
+        },
+        {
+          "firstResponseLevel": 0,
+          "secondResponseLevel": 1,
+          "firstHighSlot": 2,
+          "secondHighSlot": 2,
+          "bestPermittedOrder": 2
+        },
+        {
+          "firstResponseLevel": 0,
+          "secondResponseLevel": 2,
+          "firstHighSlot": 4,
+          "secondHighSlot": 6,
+          "bestPermittedOrder": 6
+        },
+        {
+          "firstResponseLevel": 1,
+          "secondResponseLevel": 0,
+          "firstHighSlot": 2,
+          "secondHighSlot": 2,
+          "bestPermittedOrder": 2
+        },
+        {
+          "firstResponseLevel": 1,
+          "secondResponseLevel": 1,
+          "firstHighSlot": 4,
+          "secondHighSlot": 4,
+          "bestPermittedOrder": 4
+        },
+        {
+          "firstResponseLevel": 1,
+          "secondResponseLevel": 2,
+          "firstHighSlot": 6,
+          "secondHighSlot": 8,
+          "bestPermittedOrder": 8
+        },
+        {
+          "firstResponseLevel": 2,
+          "secondResponseLevel": 0,
+          "firstHighSlot": 6,
+          "secondHighSlot": 4,
+          "bestPermittedOrder": 6
+        },
+        {
+          "firstResponseLevel": 2,
+          "secondResponseLevel": 1,
+          "firstHighSlot": 8,
+          "secondHighSlot": 6,
+          "bestPermittedOrder": 8
+        },
+        {
+          "firstResponseLevel": 2,
+          "secondResponseLevel": 2,
+          "firstHighSlot": 10,
+          "secondHighSlot": 10,
+          "bestPermittedOrder": 10
+        }
+      ],
+      "independentSlotTotals": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "bestOrderTotals": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    }
+  ]
+}

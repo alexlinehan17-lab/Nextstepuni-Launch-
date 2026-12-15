@@ -10,7 +10,7 @@
     "questionRef": "2018 HL Topic 1(iv)",
     "questionText": "The historian Dionysus of Halicarnassus said that Thucydides should not have allowed himself to be “side tracked by his obsession with speeches”. (Introduction to Thucydides’ History of the Peloponnesian War) Do you agree with Dionysus about Thucydides’ use of speeches? Answer with reference to the prescribed text.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 20, Development; 20, Overall Evaluation; 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 20, Development; 20, Overall Evaluation; 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -109,7 +109,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -123,7 +123,7 @@
     "questionRef": "2018 HL Topic 2(iv)",
     "questionText": "What Alexander conducted was, “nothing short of a reign of terror”. (P. Cartledge) Do you agree with this statement about the latter half of Alexander’s campaign? Explain your answer with reference to the prescribed texts.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -222,7 +222,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -236,7 +236,7 @@
     "questionRef": "2018 HL Topic 3(i)",
     "questionText": "“Catullus is a poet of intense moods.” (E.A. Havelock) Discuss this view of Catullus with reference to the prescribed poems on your course.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 20, Development; 20, Overall Evaluation; 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 20, Development; 20, Overall Evaluation; 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -335,7 +335,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -349,7 +349,7 @@
     "questionRef": "2018 HL Topic 3(ii)",
     "questionText": "One of Caesar’s most striking characteristics was his willingness to take risks. From your reading of the prescribed texts, discuss this view of Julius Caesar.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 20, Development; 20, Overall Evaluation; 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 20, Development; 20, Overall Evaluation; 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -448,7 +448,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -462,7 +462,7 @@
     "questionRef": "2018 HL Topic 4(i)",
     "questionText": "From your reading of the prescribed texts, what is your view of the achievements of the Emperor Augustus?",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 20, Development; 20, Overall Evaluation; 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 20, Development; 20, Overall Evaluation; 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -561,7 +561,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -575,7 +575,7 @@
     "questionRef": "2018 HL Topic 4(ii) Q(a)",
     "questionText": "The treason trials exposed Tiberius’ worst qualities. Do you agree? Justify your answer with reference to the prescribed texts.",
     "totalMarks": 35,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 14, Development; 14, Overall Evaluation; 7.' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 14, Development; 14, Overall Evaluation; 7.' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -659,7 +659,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -673,7 +673,7 @@
     "questionRef": "2018 HL Topic 4(iii)",
     "questionText": "It is generally accepted that during his reign, Claudius was dominated by his wives and freedmen. Discuss this statement with reference to the prescribed material.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 20, Development; 20, Overall Evaluation; 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 20, Development; 20, Overall Evaluation; 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -772,7 +772,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -786,7 +786,7 @@
     "questionRef": "2018 HL Topic 4(iv)",
     "questionText": "Corbulo is regarded by most historians as the greatest general of his time. Give an account of Corbulo’s achievements.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 20, Development; 20, Overall Evaluation; 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement; 20, Development; 20, Overall Evaluation; 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -885,7 +885,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -899,7 +899,7 @@
     "questionRef": "2018 HL Topic 5(ii)",
     "questionText": "“These are new laws indeed by which Zeus tyrannically rules.” (The Chorus) Discuss the view that Zeus is the villain of Aeschylus’ Prometheus Bound.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -998,7 +998,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -1012,7 +1012,7 @@
     "questionRef": "2018 HL Topic 5(iii)",
     "questionText": "Discuss the view that, in Oedipus the King by Sophocles, Oedipus displays all the qualities of a great detective.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -1111,7 +1111,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -1125,7 +1125,7 @@
     "questionRef": "2018 HL Topic 6(i) Q(b)",
     "questionText": "Do you agree with the view that Dido was an innocent victim of Aeneas and the gods? Give reasons for your answer.",
     "totalMarks": 35,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 14; Development, 14; Overall Evaluation, 7. (35 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 14; Development, 14; Overall Evaluation, 7. (35 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "stem": "“Happy beyond words I should have been, if only the Trojan ships had never come to my shore!” (Dido‘s words before she dies in Virgil’s Aeneid Book 4)",
     "coversAsks": 1,
     "kind": "rubric",
@@ -1210,7 +1210,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -1224,7 +1224,7 @@
     "questionRef": "2018 HL Topic 6(ii)",
     "questionText": "In Homer’s Odyssey, Telemachus developed from being a shy and depressed young man into a confident and strong support for his father, Odysseus, in his battle with the Suitors. Trace this development and explain how it came about.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -1323,7 +1323,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -1337,7 +1337,7 @@
     "questionRef": "2018 HL Topic 6(iii)",
     "questionText": "Loyalty is the virtue most valued in Homer’s Odyssey and its absence is severely punished. Discuss this view with reference to the text.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -1436,7 +1436,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -1450,7 +1450,7 @@
     "questionRef": "2018 HL Topic 6(iv)",
     "questionText": "Compare the style of warfare in the Táin with the style of warfare in Virgil’s Aeneid.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -1549,7 +1549,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -1563,7 +1563,7 @@
     "questionRef": "2018 HL Topic 7(i)",
     "questionText": "“The detailed observation of nature was perfectly suited to Virgil’s talents.” (W.W. Briggs) Discuss this statement using the prescribed extracts from Virgil.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -1662,7 +1662,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -1676,7 +1676,7 @@
     "questionRef": "2018 HL Topic 7(ii)",
     "questionText": "From your reading of the prescribed poems, compare and contrast the attitudes of Propertius and Ovid towards women.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -1775,7 +1775,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -1789,7 +1789,7 @@
     "questionRef": "2018 HL Topic 7(iii)",
     "questionText": "One of the qualities we admire in Horace’s satires is his sense of humour. Discuss this statement supporting your answer with reference to The Bore, Journey to Brundisium and The Town Mouse and the Country Mouse.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -1888,7 +1888,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -1902,7 +1902,7 @@
     "questionRef": "2018 HL Topic 9(ii)",
     "questionText": "Though a devoted follower of Plato’s philosophy, Dion’s behaviour in Syracuse did not live up to that philosophy. Discuss this statement, supporting your answer with reference to Plutarch’s Life of Dion.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -2001,7 +2001,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question. The Engagement descriptor prints “20marks Development e.g.”; the controls use this question’s own printed maxima."
     }
   },
   {
@@ -2015,7 +2015,7 @@
     "questionRef": "2016 HL Topic 1(iv)",
     "questionText": "From your reading of The History of the Peloponnesian War, do you agree that Thucydides is a great historian? Give reasons for your answer.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -2051,7 +2051,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "development",
@@ -2080,7 +2088,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "overall-evaluation",
@@ -2099,10 +2115,18 @@
             9,
             10
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 10 - 9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -2116,7 +2140,7 @@
     "questionRef": "2016 HL Topic 2(i)",
     "questionText": "Before Alexander went east, it was already clear that he would have a remarkable career ahead of him. Discuss this view based on your reading of Arrian and Plutarch.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -2152,7 +2176,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "development",
@@ -2181,7 +2213,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "overall-evaluation",
@@ -2200,10 +2240,18 @@
             9,
             10
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 10 - 9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -2217,7 +2265,7 @@
     "questionRef": "2016 HL Topic 2(iii)",
     "questionText": "“If Alexander deserves fame as a general, then it is above all in his capacity as a besieger, and of all his sieges, Tyre was his masterpiece.” (Paul Cartledge) From your reading of Arrian, do you agree with this statement? Give reasons for your answer.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -2253,7 +2301,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "development",
@@ -2282,7 +2338,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "overall-evaluation",
@@ -2301,10 +2365,18 @@
             9,
             10
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 10 - 9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -2318,7 +2390,7 @@
     "questionRef": "2016 HL Topic 3(i) Q(b)",
     "questionText": "From your reading of the prescribed texts, what impression did you get of Catiline’s character?",
     "totalMarks": 25,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 10; Development, 10; Overall Evaluation, 5. (25 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 10; Development, 10; Overall Evaluation, 5. (25 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -2380,7 +2452,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -2394,7 +2466,7 @@
     "questionRef": "2016 HL Topic 3(ii)",
     "questionText": "According to Plutarch, Cicero thought that Julius Caesar was to be feared, “as one might fear the smiling surface of the sea”. Do you think that this is an accurate assessment of the character of Caesar? Give reasons for your answer.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -2430,7 +2502,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "development",
@@ -2459,7 +2539,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "overall-evaluation",
@@ -2478,10 +2566,18 @@
             9,
             10
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 10 - 9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -2495,7 +2591,7 @@
     "questionRef": "2016 HL Topic 3(iii) Q(a)",
     "questionText": "Analyse the main reasons for the breakdown of relations between Mark Antony and Cicero after the murder of Julius Caesar.",
     "totalMarks": 30,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 12; Development, 12; Overall Evaluation, 6. (30 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 12; Development, 12; Overall Evaluation, 6. (30 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -2523,7 +2619,15 @@
             11,
             12
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 12 - 10",
+            "B: 8",
+            "C: 7",
+            "D: 5",
+            "E: 4 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "development",
@@ -2544,7 +2648,15 @@
             11,
             12
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 12 - 10",
+            "B: 8",
+            "C: 7",
+            "D: 5",
+            "E: 4 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "overall-evaluation",
@@ -2559,10 +2671,19 @@
             5,
             6
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 6 - 5",
+            "B: 4",
+            "C: 3",
+            "D: ",
+            "E: 2 -0",
+            "The source prints no value in the D cell for this scale.",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -2576,7 +2697,7 @@
     "questionRef": "2016 HL Topic 3(iv) Q(b)",
     "questionText": "Discuss Catullus’s treatment of the theme of loss in his poetry.",
     "totalMarks": 20,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 8; Development, 8; Overall Evaluation, 4. (20 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 8; Development, 8; Overall Evaluation, 4. (20 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -2633,7 +2754,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -2647,7 +2768,7 @@
     "questionRef": "2016 HL Topic 4(i) Q(b)",
     "questionText": "Assess either the way Drusus dealt with the mutiny in Pannonia or the way Germanicus dealt with the mutiny in Germany.",
     "totalMarks": 20,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 8; Development, 8; Overall Evaluation, 4. (20 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 8; Development, 8; Overall Evaluation, 4. (20 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "stem": "At the beginning of the reign of Tiberius, mutinies broke out among the legions in Pannonia and in Germany.",
     "coversAsks": 1,
     "kind": "rubric",
@@ -2705,7 +2826,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -2719,7 +2840,7 @@
     "questionRef": "2016 HL Topic 4(ii) Q(a)",
     "questionText": "Discuss the role of Agrippina during the reigns of Claudius and Nero.",
     "totalMarks": 40,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -2796,7 +2917,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -2810,7 +2931,7 @@
     "questionRef": "2016 HL Topic 4(iii) Q(a)",
     "questionText": "Give an account of the rise and fall of Sejanus.",
     "totalMarks": 40,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -2887,7 +3008,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -2901,7 +3022,7 @@
     "questionRef": "2016 HL Topic 4(iv)",
     "questionText": "Based on your study of the prescribed texts of Tacitus and Suetonius, which of the two historians, Tacitus or Suetonius, do you prefer? Support your answer by reference to the texts.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -2937,7 +3058,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "development",
@@ -2966,7 +3095,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "overall-evaluation",
@@ -2985,10 +3122,18 @@
             9,
             10
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 10 - 9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -3002,7 +3147,7 @@
     "questionRef": "2016 HL Topic 5(i)",
     "questionText": "Analyse the different types of humour in Aristophanes’ play Frogs.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -3038,7 +3183,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "development",
@@ -3067,7 +3220,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "overall-evaluation",
@@ -3086,10 +3247,18 @@
             9,
             10
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 10 - 9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -3103,7 +3272,7 @@
     "questionRef": "2016 HL Topic 5(ii)",
     "questionText": "From your study of Euripides’ play Medea, what do you learn of the differing views of men and women towards marriage at that time? Support your answer with reference to the text.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -3139,7 +3308,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "development",
@@ -3168,7 +3345,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "overall-evaluation",
@@ -3187,10 +3372,18 @@
             9,
             10
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 10 - 9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -3204,7 +3397,7 @@
     "questionRef": "2016 HL Topic 5(iii)",
     "questionText": "In Aeschylus’ Prometheus Bound, Oceanus advises Prometheus to, “know yourself and take upon yourself new ways to suit the time.” Do you think that this is good advice for Prometheus? Support your answer with reference to the text.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -3240,7 +3433,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "development",
@@ -3269,7 +3470,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "overall-evaluation",
@@ -3288,10 +3497,18 @@
             9,
             10
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 10 - 9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -3305,7 +3522,7 @@
     "questionRef": "2016 HL Topic 5(iv)",
     "questionText": "Analyse the relationship between Oedipus and Creon in Sophocles’ tragedy, Oedipus the King.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -3341,7 +3558,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "development",
@@ -3370,7 +3595,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "overall-evaluation",
@@ -3389,10 +3622,18 @@
             9,
             10
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 10 - 9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -3406,7 +3647,7 @@
     "questionRef": "2016 HL Topic 6(ii) Q(a)",
     "questionText": "Discuss this statement, supporting your answer by reference to Virgil’s Aeneid.",
     "totalMarks": 40,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "stem": "Aeneas’s most admirable characteristic is his strong sense of duty.",
     "coversAsks": 1,
     "kind": "rubric",
@@ -3484,7 +3725,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -3498,7 +3739,7 @@
     "questionRef": "2016 HL Topic 6(iii) Q(b)",
     "questionText": "Virgil is renowned for his powerful descriptions of suffering and sadness. Discuss this view with reference to Book 2 of Virgil’s Aeneid.",
     "totalMarks": 40,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -3575,7 +3816,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -3589,7 +3830,7 @@
     "questionRef": "2016 HL Topic 6(iv)",
     "questionText": "In your opinion, how does the world of Homer’s Odyssey compare with the world portrayed in the Irish epic the Táin? Support your answer with reference to both texts.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -3625,7 +3866,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "development",
@@ -3654,7 +3903,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "overall-evaluation",
@@ -3673,10 +3930,18 @@
             9,
             10
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 10 - 9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -3690,7 +3955,7 @@
     "questionRef": "2016 HL Topic 7(i) Q(a)",
     "questionText": "From your reading of Virgil’s poems A Farmer’s Calendar and Rustic Happiness, what does Virgil find so attractive about rural life?",
     "totalMarks": 40,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -3767,7 +4032,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -3781,7 +4046,7 @@
     "questionRef": "2016 HL Topic 7(iii) Q(b)",
     "questionText": "From your reading of Class Warfare and Horatius on the Bridge, discuss the qualities that Livy admires about Rome in the distant past.",
     "totalMarks": 30,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 12; Development, 12; Overall Evaluation, 6. (30 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 12; Development, 12; Overall Evaluation, 6. (30 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -3809,7 +4074,15 @@
             11,
             12
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 12 - 10",
+            "B: 8",
+            "C: 7",
+            "D: 5",
+            "E: 4 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "development",
@@ -3830,7 +4103,15 @@
             11,
             12
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 12 - 10",
+            "B: 8",
+            "C: 7",
+            "D: 5",
+            "E: 4 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "overall-evaluation",
@@ -3845,10 +4126,19 @@
             5,
             6
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 6 - 5",
+            "B: 4",
+            "C: 3",
+            "D: ",
+            "E: 2 -0",
+            "The source prints no value in the D cell for this scale.",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -3862,7 +4152,7 @@
     "questionRef": "2016 HL Topic 7(iv)",
     "questionText": "“To Propertius, love is a like a war, to Ovid it is like a game.” Do you agree with this statement about the two poets? Answer with reference to the prescribed poems of Ovid and Propertius.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -3898,7 +4188,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "development",
@@ -3927,7 +4225,15 @@
             19,
             20
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 20 - 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         },
         {
           "id": "overall-evaluation",
@@ -3946,10 +4252,18 @@
             9,
             10
           ],
-          "guidance": []
+          "guidance": [
+            "Printed anchors — marking scheme, Appendix 1, page 31.",
+            "A: 10 - 9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3 - 0",
+            "These are the printed anchor values; the full range of marks remains available."
+          ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -3963,7 +4277,7 @@
     "questionRef": "2015 HL Topic 1(i) Q(a)",
     "questionText": "Outline the arguments used by Archidamus, King of Sparta, when he advised his subjects against a war with Athens.",
     "totalMarks": 35,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 14; Development, 14; Overall evaluation, 7. (35 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 14; Development, 14; Overall evaluation, 7. (35 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -4047,7 +4361,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -4061,7 +4375,7 @@
     "questionRef": "2015 HL Topic 1(ii) Q(a)",
     "questionText": "Nicias’ leadership of the Sicilian Expedition proved to be disastrous. Discuss this statement.",
     "totalMarks": 30,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 12; Development, 12; Overall evaluation, 6. (30 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 12; Development, 12; Overall evaluation, 6. (30 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -4140,7 +4454,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -4154,7 +4468,7 @@
     "questionRef": "2015 HL Topic 2(i)",
     "questionText": "From your reading of the prescribed texts, discuss the influence of Philip, Olympias and Aristotle on Alexander.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -4253,7 +4567,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -4267,7 +4581,7 @@
     "questionRef": "2015 HL Topic 2(iv)",
     "questionText": "“That his character and temper grew worse as his power grew greater seems clear.” (Plutarch) From your reading of Arrian and Plutarch, discuss this view of Alexander, with reference to the period from the Battle of Gaugamela in 331 BC to the time of his death in 323 BC.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -4366,7 +4680,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -4380,7 +4694,7 @@
     "questionRef": "2015 HL Topic 3(i) Q(b)",
     "questionText": "What does Sallust blame for the change from ‘the good old days’?",
     "totalMarks": 30,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 12; Development, 12; Overall evaluation, 6. (30 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 12; Development, 12; Overall evaluation, 6. (30 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "stem": "(a) Based on your reading of Sallust’s writings on your course, what was his attitude towards the Rome of his day?",
     "coversAsks": 1,
     "kind": "rubric",
@@ -4460,7 +4774,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -4474,7 +4788,7 @@
     "questionRef": "2015 HL Topic 3(ii)",
     "questionText": "Pompey deserved the title of ‘Pompey the Great’. Discuss this statement giving reasons for your answer.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -4573,7 +4887,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -4587,7 +4901,7 @@
     "questionRef": "2015 HL Topic 4(ii)",
     "questionText": "While presenting the facts, Tacitus interprets them in a way that is critical of Tiberius at every opportunity. Comment on this view, supporting your points by reference to the prescribed text.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -4686,7 +5000,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -4700,7 +5014,7 @@
     "questionRef": "2015 HL Topic 4(iii)",
     "questionText": "Despite being considered foolish and incompetent, even by his own mother, Claudius proved himself to be an able and good Emperor. Discuss this statement supporting your answer by reference to the biography of Claudius by Suetonius.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -4799,7 +5113,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -4813,7 +5127,7 @@
     "questionRef": "2015 HL Topic 5(i)",
     "questionText": "While Dionysus is presented as a ludicrous figure, he is engaged in a serious mission. Discuss this statement in relation to Aristophanes’ play Frogs.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -4912,7 +5226,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -4926,7 +5240,7 @@
     "questionRef": "2015 HL Topic 5(ii)",
     "questionText": "Parenthood is a central theme of Euripides’ play Medea. Discuss this statement supporting your answer with reference to the play.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -5025,7 +5339,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -5039,7 +5353,7 @@
     "questionRef": "2015 HL Topic 5(iii)",
     "questionText": "In Aeschylus’ Prometheus Bound, Oceanus says to Prometheus, “You are a far more prudent counsellor of others than you are of yourself.” Discuss this view of Prometheus supporting your answer with reference to the play.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -5138,7 +5452,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -5152,7 +5466,7 @@
     "questionRef": "2015 HL Topic 5(iv)",
     "questionText": "From your reading of Oedipus The King by Sophocles, discuss the view that although Oedipus has committed “crimes too huge for hanging”, he is still a heroic character.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -5251,7 +5565,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -5265,7 +5579,7 @@
     "questionRef": "2015 HL Topic 6(i)",
     "questionText": "Compare and contrast the character of Ferdia in the Táin with the character of Turnus in the Aeneid.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -5364,7 +5678,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -5378,7 +5692,7 @@
     "questionRef": "2015 HL Topic 6(ii)",
     "questionText": "Discuss the view that love and justice are central themes of Homer’s Odyssey. Support your answer with reference to the Odyssey.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -5477,7 +5791,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -5491,7 +5805,7 @@
     "questionRef": "2015 HL Topic 6(iii) Q(a)",
     "questionText": "Outline the role of Venus in Virgil’s Aeneid.",
     "totalMarks": 35,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 14; Development, 14; Overall evaluation, 7. (35 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 14; Development, 14; Overall evaluation, 7. (35 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -5575,7 +5889,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -5589,7 +5903,7 @@
     "questionRef": "2015 HL Topic 6(iv)",
     "questionText": "Odysseus shows all the qualities of a great action hero in Homer’s Odyssey. Discuss this view supporting your answer with reference to the text.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -5688,7 +6002,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -5702,7 +6016,7 @@
     "questionRef": "2015 HL Topic 7(ii)",
     "questionText": "\"We will always be fighting each other or else I will be fighting rivals over you: you at peace will never satisfy me.\" (Propertius) To what extent is this statement a true reflection of Propertius' relationship with Cynthia? Refer to the poems on your course in your answer.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -5801,7 +6115,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -5815,7 +6129,7 @@
     "questionRef": "2015 HL Topic 7(iii)",
     "questionText": "Livy highlights the virtues of courage and patriotism. Discuss this statement, supporting your answer with reference to the prescribed extracts from Livy's Histories.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -5914,7 +6228,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -5928,7 +6242,7 @@
     "questionRef": "2015 HL Topic 7(iv) Q(b)",
     "questionText": "One of the delights of Virgil’s poetry is his love of nature. Discuss this view, referring to the poems on your course.",
     "totalMarks": 35,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 14; Development, 14; Overall evaluation, 7. (35 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 14; Development, 14; Overall evaluation, 7. (35 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -6012,7 +6326,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -6026,7 +6340,7 @@
     "questionRef": "2015 HL Topic 9(iii)",
     "questionText": "Discuss Dion's failure to model his behaviour on Plato’s teachings, despite his devotion to the philosopher. Support your answer with reference to Plutarch’s Life of Dion.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -6125,7 +6439,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -6139,7 +6453,7 @@
     "questionRef": "2014 HL Topic 2(iv)",
     "questionText": "“The truth is that he was fighting mad and such was his passion for glory that he had not the strength of mind, when there was action afoot, to consider his own safety. The sheer pleasure of battle was irresistible.” (Arrian) Discuss this statement with reference to Alexander.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement – 20, Development – 20, Overall Evaluation – 10.' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement – 20, Development – 20, Overall Evaluation – 10.' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -6178,7 +6492,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -6211,7 +6532,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -6234,11 +6562,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -6252,7 +6587,7 @@
     "questionRef": "2014 HL Topic 4(ii)",
     "questionText": "“Soon Tiberius broke out in every sort of cruelty and never lacked for victims.” (Suetonius, The Twelve Caesars) From your reading of Suetonius, do you think that this is a fair judgement of Tiberius’ character throughout his reign?",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement – 20, Development – 20, Overall Evaluation – 10.' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement – 20, Development – 20, Overall Evaluation – 10.' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -6291,7 +6626,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -6324,7 +6666,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -6347,11 +6696,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -6365,7 +6721,7 @@
     "questionRef": "2014 HL Topic 5(i)",
     "questionText": "“Now you, free and in power, would be unbearable.” Discuss this assessment of Prometheus’ character by Hermes in the last scene of Prometheus Bound by Aeschylus.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement – 20, Development – 20, Overall Evaluation – 10.' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement – 20, Development – 20, Overall Evaluation – 10.' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -6404,7 +6760,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -6437,7 +6800,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -6460,11 +6830,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -6478,7 +6855,7 @@
     "questionRef": "2014 HL Topic 6(iii)",
     "questionText": "Compare the depiction of warfare in the Táin with the depiction of warfare in the Odyssey or the Aeneid.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement – 20, Development – 20, Overall Evaluation – 10.' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement – 20, Development – 20, Overall Evaluation – 10.' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -6517,7 +6894,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -6550,7 +6934,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -6573,11 +6964,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -6591,7 +6989,7 @@
     "questionRef": "2014 HL Topic 7(ii)",
     "questionText": "From your reading of the poems by Propertius on your course, what relevance does he have for today’s readers? Support your answer with reference to the prescribed poems.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement – 20, Development – 20, Overall Evaluation – 10.' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement – 20, Development – 20, Overall Evaluation – 10.' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -6630,7 +7028,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -6663,7 +7068,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -6686,11 +7098,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 29.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -6704,7 +7123,7 @@
     "questionRef": "2015 OL Topic 3(ii)",
     "questionText": "“As well as being a devoted lover, Catullus was also a good friend and a loving brother.” Show how the poems by Catullus on your course support this statement.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20. Development: 20. Overall Evaluation: 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20. Development: 20. Overall Evaluation: 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -6803,7 +7222,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub- question."
     }
   },
   {
@@ -6817,7 +7236,7 @@
     "questionRef": "2015 OL Topic 9(iii)",
     "questionText": "From your reading of Plato’s Republic, would you like to live in his ideal state? Give reasons for your answer.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20. Development: 20. Overall Evaluation: 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement: 20. Development: 20. Overall Evaluation: 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -6916,7 +7335,7 @@
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub- question."
     }
   },
   {
@@ -6930,7 +7349,7 @@
     "questionRef": "2017 HL Topic 1(i)",
     "questionText": "In Athens all important issues were decided by the citizens in the Assembly. From your reading of Thucydides do you think their democratic form of government helped or hindered the Athenians in their war against Sparta?",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -6969,7 +7388,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -7002,7 +7428,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -7025,11 +7458,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -7043,7 +7483,7 @@
     "questionRef": "2017 HL Topic 2(i) Q(a)",
     "questionText": "From your reading of Arrian and Plutarch, describe Alexander’s dealings with women.",
     "totalMarks": 40,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -7120,7 +7560,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -7134,7 +7574,7 @@
     "questionRef": "2017 HL Topic 2(iv)",
     "questionText": "“...in drink, too, he now tended to barbaric excess”. (Arrian, The Campaigns of Alexander) From your reading of Arrian and Plutarch, how big a part did Alexander’s drinking play in his life? Support your answer with reference to the texts.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -7173,7 +7613,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -7206,7 +7653,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -7229,11 +7683,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -7247,7 +7708,7 @@
     "questionRef": "2017 HL Topic 3(iv) Q(a)",
     "questionText": "In Right and Wrong, Cicero wrote “True law is Reason, right and natural, commanding people to fulfil their obligations and prohibiting and deterring them from doing wrong.” How does Cicero explain this statement?",
     "totalMarks": 40,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -7324,7 +7785,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -7338,7 +7799,7 @@
     "questionRef": "2017 HL Topic 4(iii)",
     "questionText": "When Claudius was young, his sister Livilla overheard someone predict that he would one day rule Rome. She prayed aloud that Rome “might be spared so cruel and undeserved a misfortune”. (Suetonius) From your reading of Suetonius, do you think that her fears were justified?",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -7377,7 +7838,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -7410,7 +7878,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -7433,11 +7908,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -7451,7 +7933,7 @@
     "questionRef": "2017 HL Topic 5(ii) Q(b)",
     "questionText": "Do you find Jason’s defence convincing? Give reasons for your answer.",
     "totalMarks": 30,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 12; Development, 12; Overall Evaluation, 6. (30 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 12; Development, 12; Overall Evaluation, 6. (30 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "stem": "(a) In the first encounter between Medea and Jason in Euripides’ Medea, what are Medea’s grievances against Jason?",
     "coversAsks": 1,
     "kind": "rubric",
@@ -7519,7 +8001,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -7533,7 +8015,7 @@
     "questionRef": "2017 HL Topic 5(iii)",
     "questionText": "From your reading of Frogs, what did you learn about life and politics in Athens at the time of Aristophanes?",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -7572,7 +8054,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -7605,7 +8094,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -7628,11 +8124,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -7646,7 +8149,7 @@
     "questionRef": "2017 HL Topic 6(i)",
     "questionText": "Would you agree that Virgil’s description of Aeneas’s visit to the Underworld is more moving and dramatic than Homer’s description of Odysseus’s visit to the Underworld? Explain your answer with reference to both texts.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -7685,7 +8188,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -7718,7 +8228,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -7741,11 +8258,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -7759,7 +8283,7 @@
     "questionRef": "2017 HL Topic 6(ii)",
     "questionText": "Critics of Aeneas have commented that he “lacks warmth of feeling and is exempt from ordinary human emotions”. (Camps) Discuss this statement, supporting your answer with reference to Virgil’s Aeneid.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -7798,7 +8322,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -7831,7 +8362,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -7854,11 +8392,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -7872,7 +8417,7 @@
     "questionRef": "2017 HL Topic 6(iii) Q(a)",
     "questionText": "Describe the practice of hospitality and gift‐giving as described by Homer in the Odyssey.",
     "totalMarks": 40,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -7949,7 +8494,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -7963,7 +8508,7 @@
     "questionRef": "2017 HL Topic 6(iv)",
     "questionText": "Compare the status and role of women in the Táin with the status and role of women in either Homer’s Odyssey or Virgil’s Aeneid.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -8002,7 +8547,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -8035,7 +8587,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -8058,11 +8617,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -8076,7 +8642,7 @@
     "questionRef": "2017 HL Topic 7(ii) Q(a)",
     "questionText": "From your reading of the poems by Horace on your course, describe his philosophy on life.",
     "totalMarks": 35,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 14; Development, 14; Overall Evaluation, 7. (35 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 14; Development, 14; Overall Evaluation, 7. (35 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -8148,7 +8714,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -8162,7 +8728,7 @@
     "questionRef": "2017 HL Topic 7(iii)",
     "questionText": "“Virgil’s compassion and sympathy for those who suffer is very moving.” Discuss this statement supporting your answer by reference to the extracts Orpheus and Eurydice and The Underworld.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -8201,7 +8767,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -8234,7 +8807,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -8257,11 +8837,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -8275,7 +8862,7 @@
     "questionRef": "2017 HL Topic 7(iv)",
     "questionText": "Ovid’s Baucis and Philemon is both an emotional love story and a deeply moral tale. Discuss this statement with reference to the poem.",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -8314,7 +8901,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -8347,7 +8941,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -8370,11 +8971,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -8388,7 +8996,7 @@
     "questionRef": "2017 HL Topic 9(iii) Q(a)",
     "questionText": "In Plato’s Republic, how does Socrates refute the claim by Adeimantus that philosophers “become, most of them, very odd birds, not to say thoroughly vicious... and useless as members of society”?",
     "totalMarks": 35,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 14; Development, 14; Overall Evaluation, 7. (35 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 14; Development, 14; Overall Evaluation, 7. (35 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -8460,7 +9068,7 @@
           "guidance": []
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   },
   {
@@ -8474,7 +9082,7 @@
     "questionRef": "2017 HL Topic 9(iv)",
     "questionText": "From your reading of Letter VII and Letter VIII, what is your opinion of Plato’s character and philosophy?",
     "totalMarks": 50,
-    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix anchors and source-gate acceptance remain pending.",
+    "notes": "clt_all.py: reference. The scheme prints 'Engagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)' for this part. Prepared candidate only; appendix scope/anchors follow the coordinator source decision; source-gate and app acceptance remain pending.",
     "coversAsks": 1,
     "kind": "rubric",
     "rubric": {
@@ -8513,7 +9121,14 @@
           "guidance": [
             "Engagement with the question",
             "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -8546,7 +9161,14 @@
           "guidance": [
             "The extent to which ideas are developed",
             "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
-            "40%"
+            "40%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 20 – 17",
+            "B: 14",
+            "C: 11",
+            "D: 8",
+            "E: 7-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         },
         {
@@ -8569,11 +9191,18 @@
           "guidance": [
             "The overall quality of the answer",
             "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
-            "20%"
+            "20%",
+            "Printed anchors — marking scheme, Appendix 1, page 34.",
+            "A: 10-9",
+            "B: 7",
+            "C: 6",
+            "D: 4",
+            "E: 3-0",
+            "These are the printed anchor values; the full range of marks remains available."
           ]
         }
       ],
-      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria."
+      "markingGuideNote": "Assess the complete response using the marking scheme’s named criteria. Examiners will make use of the full range of marks available for each question or sub-question."
     }
   }
 ]

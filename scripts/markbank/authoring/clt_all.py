@@ -44,6 +44,10 @@ The ledger: scripts/markbank/authoring/clt_ledger/<year>-<level>.json
 `rows` are checked: every row an exact run of the scheme's print for that part, and the marks adding up to the
 paper's. Nothing in a ledger can put words on a card that the scheme does not print.
 
+A reviewed `wordingNote` discloses a source typo or different instructions. Its
+`paperQuote` and `schemeQuote` must occur in this task's original sources and in
+its `text`; a `why` is required. It changes no answer wording or award.
+
 Never regenerates the authored file. `--write` replaces only the cards this pipeline made before (clt_ids.json) for
 the sittings named, and never touches an id that was live before it.
 """
@@ -647,6 +651,20 @@ class Sitting:
             if (not text or not d['entry'].get('why')
                     or re.sub(r'\s+', ' ', text) not in re.sub(r'\s+', ' ', printed)):
                 self.flag('context-untraced', label, 'answer context must quote this question’s original scheme guidance')
+                return None
+            context = '\n\n'.join(x for x in (context, text) if x)
+        if d['entry'].get('wordingNote'):
+            note = d['entry']['wordingNote']
+            paper_quote, scheme_quote, text = (note.get(key, '') for key in ('paperQuote', 'schemeQuote', 'text'))
+            normalized = lambda value: re.sub(r'\s+', ' ', value).strip()
+            printed_question = normalized(f'{clean_question(ask.stem)} {clean_question(ask.text)}')
+            printed_scheme = normalized(' '.join(t for _, t in unit.blocks)) if unit else ''
+            if (not all(isinstance(value, str) and value for value in (paper_quote, scheme_quote, text))
+                    or not d['entry'].get('why')
+                    or normalized(paper_quote) not in printed_question
+                    or normalized(scheme_quote) not in printed_scheme
+                    or paper_quote not in text or scheme_quote not in text):
+                self.flag('context-untraced', label, 'a wording note must quote this task’s paper and scheme')
                 return None
             context = '\n\n'.join(x for x in (context, text) if x)
         if context:

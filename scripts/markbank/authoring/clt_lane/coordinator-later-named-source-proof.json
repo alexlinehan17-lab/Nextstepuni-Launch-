@@ -1,0 +1,17 @@
+{
+  "pdfs": 6,
+  "descriptorCells": 45,
+  "anchorTables": 3,
+  "fullRangeInstructions": 6,
+  "faults": [],
+  "sourceEvidenceSha256": "e2055a94c71d5669167226e2c01a27580f9bcf39c9d362149f72ed7762c3de31",
+  "imagesViewed": [
+    "2018-hl-criteria-p36.png",
+    "2018-hl-criteria-p37.png",
+    "2017-hl-criteria-p34.png",
+    "2016-hl-criteria-p31.png",
+    "2015-hl-criteria-p21.png",
+    "2015-ol-criteria-p20.png",
+    "2014-hl-criteria-p29.png"
+  ]
+}

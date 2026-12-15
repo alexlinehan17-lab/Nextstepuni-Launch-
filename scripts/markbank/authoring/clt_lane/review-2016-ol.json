@@ -86,6 +86,19 @@
         ]
       ],
       "why": "The source prints4/3/3for the three names and one10-mark explanation. Its complete two-sentence factual explanation is retained as that one10-mark answer, with no arbitrary sentence prices."
+    },
+    "Topic 7(iv) (b)": {
+      "reference": true,
+      "sourceConflict": "Unscored practice: The paper asks “Summarise your chosen poem.” The marking scheme instead refers to “the candidate’s explanation of whether or not he/she enjoyed it”.",
+      "why": "The scheme assesses an enjoyment explanation, while the paper requests a summary. Do not score the different task."
+    },
+    "Topic 6(i) (a)": {
+      "wordingNote": {
+        "paperQuote": "Odysseus",
+        "schemeQuote": "Poseidon is an enemy of Oedipus",
+        "text": "The paper asks about Odysseus. The marking scheme’s opening sentence says “Poseidon is an enemy of Oedipus”; the rest of the answer refers to Odysseus."
+      },
+      "why": "Preserve the printed name error and the actual Odyssey explanation. No award changes."
     }
   },
   "contextDependencies": {

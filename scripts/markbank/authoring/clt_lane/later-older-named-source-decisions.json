@@ -1,0 +1,105 @@
+{
+  "cases": [
+    {
+      "id": "clas-2013-hl-t5i",
+      "allocations": [
+        [
+          "funny",
+          30
+        ],
+        [
+          "serious",
+          20
+        ]
+      ],
+      "notes": [
+        "Two points on each retained; no unprinted equal suballocation invented."
+      ]
+    },
+    {
+      "id": "clas-2010-hl-t2ii",
+      "allocations": [
+        [
+          "Preparations by Alexander and Darius for the battle",
+          15
+        ],
+        [
+          "The course of the battle",
+          25
+        ],
+        [
+          "The consequences of Alexander’s victory for his campaign to conquer the Persian Empire",
+          10
+        ]
+      ],
+      "notes": []
+    },
+    {
+      "id": "clas-2010-hl-t8ivb",
+      "allocations": [
+        [
+          "description",
+          15
+        ],
+        [
+          "why unusual",
+          10
+        ]
+      ],
+      "notes": [
+        "The printed overlap/inclusive instruction remains in full; no exclusive-answer requirement."
+      ]
+    },
+    {
+      "id": "clas-2010-ol-t3iv",
+      "allocations": [
+        [
+          "As a lover",
+          25
+        ],
+        [
+          "as a friend",
+          15
+        ],
+        [
+          "as a brother",
+          10
+        ]
+      ],
+      "notes": []
+    },
+    {
+      "id": "clas-2010-ol-t10iid",
+      "allocations": [
+        [
+          "variety",
+          15
+        ],
+        [
+          "depth",
+          10
+        ]
+      ],
+      "notes": []
+    },
+    {
+      "id": "clas-2012-hl-t5ia",
+      "facts": [
+        [
+          "danger",
+          "The whole premise of the play is that Athens is in terrible danger.",
+          5
+        ],
+        [
+          "politicians",
+          "The city’s politicians and leaders have failed to find a solution",
+          5
+        ]
+      ],
+      "impression": 15
+    }
+  ],
+  "sourceGateAccepted": false,
+  "authoredWritten": false,
+  "releaseReady": false
+}

@@ -6,7 +6,7 @@
     "mixed": 5,
     "sourceFormats": 3
   },
-  "sha256": "cb9bdb364400bd2178adb77b00c8e7c8c8b7cc697e40fa728214dbdd7904bd97",
+  "sha256": "d06d7010d541799652ce6fbcbda56299ab0a239d5b95af6da557afb0ba9879cc",
   "ids": [
     "clas-2018-hl-t1iv",
     "clas-2018-hl-t2iv",
@@ -58,5 +58,7 @@
   ],
   "sourceGateAccepted": false,
   "authoredWritten": false,
-  "releaseReady": false
+  "releaseReady": false,
+  "anchorGuidanceDecision": "coordinator-20261214/LATER-NAMED-SOURCE-DECISION.md",
+  "numericScoringUnchanged": true
 }

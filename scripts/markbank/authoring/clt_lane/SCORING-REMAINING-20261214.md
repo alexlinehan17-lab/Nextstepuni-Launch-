@@ -41,6 +41,10 @@ The gap from 799 live to 2,599 is 1,800: 1,530 parts in 2012–2020, 168 remaini
 - 2025 Higher 7(a)/(b): three strategies at 7+7+6, with the original partial bands and a whole-answer maximum of 14 when either military or political strategy is absent. Existing conditionalMarks refuses rows with parts and has no cap across their sum.
 - 2025 Higher 9(c): 6/4/2 whole-response awards; maximum 3 if Greek and Roman roles or practices are confused. This is one published condition. Existing conditionalMarks requires at least two requirements; inventing a second or requiring both cultures would change the question.
 - 2025 Ordinary 3(c): two response bands, 9/full and 4/partial plus 3/full and 1/partial, in any order. Exact PDF-cell evidence and a concrete criterion-parts candidate are in `newer-criterion-parts-source-proof.json` and `newer-criterion-parts-draft.json`. This is not accepted yet: confirm the source’s unequal-answer ordering and feasible totals before releasing.
-- 2026 Ordinary 5(a)/(b): two response allocations of 6+4, each allowing basic 2 and full 6 or 4, in any order. The complete guidance is in the review. No model answers are printed, and none have been supplied.
+- 2026 Ordinary 5(a)/(b): two response allocations of 6+4, each allowing basic 2 and the source’s “partial/full” 6 or 4, in any order. The complete guidance is in the review. No model answers are printed, and none have been supplied.
 
 These later cases do not replace the first 29 held cases. No shared utility or component was changed. The 2011 Ordinary scheme remains a coordinator retrieval dependency; this lane has made no SEC request.
+
+## Modern ordering settled for preparation
+
+See coordinator-20261214/MODERN-UNEQUAL-ORDER-DECISION.md. The three unequal-response contracts must be invariant under swapping the same assessed answers. Independent numeric slots can under-award; they remain unaccepted. Exact quality pairs/totals are in the coordinator’s modern-unequal-order-analysis.json. No source condition or model answer has been invented. The shared implementation remains the coordinator’s work after first29/#592.
