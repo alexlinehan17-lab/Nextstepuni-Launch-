@@ -1,0 +1,29 @@
+{
+  "withdrawnCandidates": {
+    "pc-2026-hl-q10-b-vi": {
+      "question": "What happens to these impurities during electrolysis.",
+      "reason": "The specific impurity or blue-solution observation is given in text; retain it and the copper purification context, without unrelated X/Y labels.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 12,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper12.png",
+          "sha256": "8e8e9ce623d98c8c17e70177b6d478d11deacd5d3f638eb3d36481291ce2c7a8"
+        }
+      ]
+    },
+    "pc-2026-hl-q10-b-vii": {
+      "question": "Explain this observation.",
+      "reason": "The specific impurity or blue-solution observation is given in text; retain it and the copper purification context, without unrelated X/Y labels.",
+      "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+      "sourcePages": [
+        {
+          "page": 12,
+          "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper12.png",
+          "sha256": "8e8e9ce623d98c8c17e70177b6d478d11deacd5d3f638eb3d36481291ce2c7a8"
+        }
+      ]
+    }
+  },
+  "reason": "Retain the source purification apparatus to support the impurities and persistent-colour explanations, with complete own lead-ins."
+}

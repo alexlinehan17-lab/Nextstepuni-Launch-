@@ -1,0 +1,110 @@
+[
+  {
+    "package": "PC6FIX",
+    "id": "pc-2012-hl-q8-d-2",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6FIX/after/pc/pc-2012-hl-q8-d-2-laptop-question.png",
+    "sha256": "62951d6ffdeb4589c7fceb1ce410aa50cd6c1889a57d194d8535183ee44ca32e",
+    "verdict": "accept"
+  },
+  {
+    "package": "PC6FIX",
+    "id": "pc-2012-hl-q8-d-2",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6FIX/after/pc/pc-2012-hl-q8-d-2-phone-question.png",
+    "sha256": "f23c28027e46d14e1802ff5fd3fd246c6081065efdafbba8f62eb56cfef80988",
+    "verdict": "accept"
+  },
+  {
+    "package": "PC6FIX",
+    "id": "pc-2012-hl-q8-d-3",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6FIX/after/pc/pc-2012-hl-q8-d-3-laptop-question.png",
+    "sha256": "89f3344f560b0b836a0f27e25c3b69ed1e198c0b79ad1daea22fe9f83afe883c",
+    "verdict": "accept"
+  },
+  {
+    "package": "PC6FIX",
+    "id": "pc-2012-hl-q8-d-3",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6FIX/after/pc/pc-2012-hl-q8-d-3-phone-question.png",
+    "sha256": "e52776311ca45befa2ad3ff0d19c33bf153b04660ec3ad6c3e0c66b05805e609",
+    "verdict": "accept"
+  },
+  {
+    "package": "PC6FIX",
+    "id": "pc-2012-ol-q4-b-3",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6FIX/after/pc/pc-2012-ol-q4-b-3-laptop-revealed.png",
+    "sha256": "17c98ba4439e6136648889ecca1f70f9a7b0810bd5b7c538e7e2bfa1c2e433b8",
+    "verdict": "accept"
+  },
+  {
+    "package": "PC6FIX",
+    "id": "pc-2012-ol-q4-b-3",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6FIX/after/pc/pc-2012-ol-q4-b-3-phone-revealed.png",
+    "sha256": "79e0fdff61f26e4895c571a709de7badef9442973ef53fe5046902997d5c2140",
+    "verdict": "accept"
+  },
+  {
+    "package": "PC6FIXDARK",
+    "id": "pc-2012-hl-q8-d-2",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6FIXDARK/after/pc/pc-2012-hl-q8-d-2-laptop-question.png",
+    "sha256": "ec337adb304e943ed1dd4d9c1c131ec97ccf173476c1ee7ea08e28e475cb3f18",
+    "verdict": "accept"
+  },
+  {
+    "package": "PC6FIXDARK",
+    "id": "pc-2012-hl-q8-d-2",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6FIXDARK/after/pc/pc-2012-hl-q8-d-2-phone-question.png",
+    "sha256": "84fa391821b76c24230899ce5b7a3f87a38b0a95fae98331a230f65fa4f9ddbf",
+    "verdict": "accept"
+  },
+  {
+    "package": "PC6FIXDARK",
+    "id": "pc-2012-hl-q8-d-3",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6FIXDARK/after/pc/pc-2012-hl-q8-d-3-laptop-question.png",
+    "sha256": "6aa87d70f6ed6d01627cf8b6e22af2e36f1490bba7004fd217a8c7d35580f4b9",
+    "verdict": "accept"
+  },
+  {
+    "package": "PC6FIXDARK",
+    "id": "pc-2012-hl-q8-d-3",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6FIXDARK/after/pc/pc-2012-hl-q8-d-3-phone-question.png",
+    "sha256": "5172f7fc49519d17cd8e8132ebecda4ae375b3927ee0fa197aa83464354cc39c",
+    "verdict": "accept"
+  },
+  {
+    "package": "PC6FIXDARK",
+    "id": "pc-2012-ol-q4-b-3",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6FIXDARK/after/pc/pc-2012-ol-q4-b-3-laptop-revealed.png",
+    "sha256": "459683be58d655846377d291c032804dd6c9bd9b4ad7da4fab3f3e1938de95ed",
+    "verdict": "accept"
+  },
+  {
+    "package": "PC6FIXDARK",
+    "id": "pc-2012-ol-q4-b-3",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6FIXDARK/after/pc/pc-2012-ol-q4-b-3-phone-revealed.png",
+    "sha256": "fcfa1856890085b4c7555457fd4014c051a309d6b598647bb2f66d19b43b93b8",
+    "verdict": "accept"
+  }
+]

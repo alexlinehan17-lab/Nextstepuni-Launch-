@@ -1,0 +1,2208 @@
+[
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-c-bonding-and-molecular-theory|2012 - Section 2 - Question 2 - Part g|LC023ALP000EV.pdf|Q2",
+    "asks": [
+      {
+        "id": "pc-2012-hl-q2",
+        "question": "Define kinetic energy,",
+        "headings": [
+          "P | Work, Energy, Power"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-2",
+        "question": "Define power.",
+        "headings": [
+          "P | Work, Energy, Power"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-3",
+        "question": "State Newton’s second law of motion.",
+        "headings": [
+          "P | Force, Mass, Momentum"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-4",
+        "question": "How is the unit of force, the newton, derived from Newton’s second law of motion?",
+        "headings": [
+          "P | Force, Mass, Momentum"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-5",
+        "question": "Draw a labelled diagram of a suitable apparatus.",
+        "headings": [
+          "P | Acceleration"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-6",
+        "question": "State what measurements were made and how the relationship between acceleration and the applied force was established.",
+        "headings": [
+          "P | Acceleration"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-7",
+        "question": "What energy conversion takes placed during braking?",
+        "headings": [
+          "P | Work, Energy, Power"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-i",
+        "question": "Calculate the acceleration of the car approaching the bend",
+        "headings": [
+          "P | Acceleration"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-ii",
+        "question": "Calculate the time spent braking",
+        "headings": [
+          "P | Acceleration"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-iii",
+        "question": "Calculate the force applied by the brakes",
+        "headings": [
+          "P | Force, Mass, Momentum"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-iv",
+        "question": "Calculate the power generated during braking.",
+        "headings": [
+          "P | Acceleration"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-c-electrochemistry-and-the-activity-series|2013 - Section 2 - Question 8 - Part E|LC023ALP000EV.pdf|Q8",
+    "asks": [
+      {
+        "id": "pc-2013-hl-q8-a",
+        "question": "Draw a dot and cross diagram to show how a sodium atom and a chlorine atom react to form sodium chloride.",
+        "headings": [
+          "C | Chlorides"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-a-2",
+        "question": "Describe the arrangement of ions within a crystal of sodium chloride.",
+        "headings": [
+          "C | Chlorides"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-b",
+        "question": "Use electronegativity values to predict the type of bonding that occurs in a water molecule.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-b-2",
+        "question": "Use electron pair repulsion theory to predict the shape of the water molecule.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-b-3",
+        "question": "State the bond angle in the water molecule.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-b-4",
+        "question": "Name the type of bonding that holds water molecules together in ice and that is broken when ice melts as shown in Figure 11.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-b-5",
+        "question": "Explain how this type of bond between water molecules is formed.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-c-i",
+        "question": "Explain why sodium chloride crystals are water soluble",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-c-ii",
+        "question": "Explain the conduction of electricity by aqueous sodium chloride solution.",
+        "headings": [
+          "C | Chlorides"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-d",
+        "question": "Name the category of crystal to which diamond belongs.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-d-2",
+        "question": "What particles occupy the lattice points in a diamond?",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-d-3",
+        "question": "Explain the hardness of diamond.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-c-electrochemistry-and-the-activity-series|2012 - Section 2 - Question 2 - Part g|LC023ALP000EV.pdf|Q2",
+    "asks": [
+      {
+        "id": "pc-2012-hl-q2",
+        "question": "Define kinetic energy,",
+        "headings": [
+          "P | Work, Energy, Power"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-2",
+        "question": "Define power.",
+        "headings": [
+          "P | Work, Energy, Power"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-3",
+        "question": "State Newton’s second law of motion.",
+        "headings": [
+          "P | Force, Mass, Momentum"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-4",
+        "question": "How is the unit of force, the newton, derived from Newton’s second law of motion?",
+        "headings": [
+          "P | Force, Mass, Momentum"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-5",
+        "question": "Draw a labelled diagram of a suitable apparatus.",
+        "headings": [
+          "P | Acceleration"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-6",
+        "question": "State what measurements were made and how the relationship between acceleration and the applied force was established.",
+        "headings": [
+          "P | Acceleration"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-7",
+        "question": "What energy conversion takes placed during braking?",
+        "headings": [
+          "P | Work, Energy, Power"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-i",
+        "question": "Calculate the acceleration of the car approaching the bend",
+        "headings": [
+          "P | Acceleration"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-ii",
+        "question": "Calculate the time spent braking",
+        "headings": [
+          "P | Acceleration"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-iii",
+        "question": "Calculate the force applied by the brakes",
+        "headings": [
+          "P | Force, Mass, Momentum"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q2-iv",
+        "question": "Calculate the power generated during braking.",
+        "headings": [
+          "P | Acceleration"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-c-the-elements|2013 - Section 2 - Question 7 - Part a|LC023ALP000EV.pdf|Q7",
+    "asks": [
+      {
+        "id": "pc-2013-hl-q7-a",
+        "question": "Identify the metal associated with (i) a yellow colour, (ii) a lilac colour, when metal salts are heated strongly in a Bunsen flame.",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-b",
+        "question": "Define the relative atomic mass of an element.",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-c",
+        "question": "What information about an electron in an atom is given by (i) the principal quantum number, (ii) the fourth quantum number?",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-d",
+        "question": "Give a reason why (i) the first ionisation energy values show a general increase, (ii) atomic radii decrease, across the periods in the periodic table of the elements.",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-e",
+        "question": "Explain, in terms of bonding, how metals can conduct electricity.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-f",
+        "question": "Select from the following the molecules that have a dipole moment. BF₃ CO₂ H₂O NH₃ BeH₂ CH₄",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-g",
+        "question": "The toxic chemical stibnite (antimony sulfide, Sb₂S₃) was used as an eye cosmetic in ancient times, as shown in Figure 8. Calculate the percentage by mass of the element antimony in stibnite.",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-h",
+        "question": "What is meant by the valency of an element?",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-i-i",
+        "question": "Identify the conjugate acid of H₂PO₄",
+        "headings": [
+          "C | Acids and Bases"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-i-ii",
+        "question": "Identify the conjugate base of HF.",
+        "headings": [
+          "C | Acids and Bases"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-j",
+        "question": "Give an example of (i) a basic oxide, (ii) an amphoteric oxide.",
+        "headings": [
+          "C | Oxides"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-k",
+        "question": "Define heat of solution.",
+        "headings": [
+          "C | Thermochemistry"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-l",
+        "question": "In connecting a Liebig condenser to a cold water tap, which nozzle A or B, as shown in Figure 9, should be used?",
+        "headings": [
+          "C | Organic Chemistry"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-m",
+        "question": "What is a functional group in organic chemistry?",
+        "headings": [
+          "C | Organic Chemistry"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-n",
+        "question": "Why is ultraviolet light essential if methane and chlorine are to react?",
+        "headings": [
+          "C | Organic Chemistry"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-o",
+        "question": "Draw the molecular structure of methyl ethanoate.",
+        "headings": [
+          "C | Organic Chemistry"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-c-the-elements|2013 - Section 2 - Question 7 - Part h|LC023ALP000EV.pdf|Q7",
+    "asks": [
+      {
+        "id": "pc-2013-hl-q7-a",
+        "question": "Identify the metal associated with (i) a yellow colour, (ii) a lilac colour, when metal salts are heated strongly in a Bunsen flame.",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-b",
+        "question": "Define the relative atomic mass of an element.",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-c",
+        "question": "What information about an electron in an atom is given by (i) the principal quantum number, (ii) the fourth quantum number?",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-d",
+        "question": "Give a reason why (i) the first ionisation energy values show a general increase, (ii) atomic radii decrease, across the periods in the periodic table of the elements.",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-e",
+        "question": "Explain, in terms of bonding, how metals can conduct electricity.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-f",
+        "question": "Select from the following the molecules that have a dipole moment. BF₃ CO₂ H₂O NH₃ BeH₂ CH₄",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-g",
+        "question": "The toxic chemical stibnite (antimony sulfide, Sb₂S₃) was used as an eye cosmetic in ancient times, as shown in Figure 8. Calculate the percentage by mass of the element antimony in stibnite.",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-h",
+        "question": "What is meant by the valency of an element?",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-i-i",
+        "question": "Identify the conjugate acid of H₂PO₄",
+        "headings": [
+          "C | Acids and Bases"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-i-ii",
+        "question": "Identify the conjugate base of HF.",
+        "headings": [
+          "C | Acids and Bases"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-j",
+        "question": "Give an example of (i) a basic oxide, (ii) an amphoteric oxide.",
+        "headings": [
+          "C | Oxides"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-k",
+        "question": "Define heat of solution.",
+        "headings": [
+          "C | Thermochemistry"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-l",
+        "question": "In connecting a Liebig condenser to a cold water tap, which nozzle A or B, as shown in Figure 9, should be used?",
+        "headings": [
+          "C | Organic Chemistry"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-m",
+        "question": "What is a functional group in organic chemistry?",
+        "headings": [
+          "C | Organic Chemistry"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-n",
+        "question": "Why is ultraviolet light essential if methane and chlorine are to react?",
+        "headings": [
+          "C | Organic Chemistry"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q7-o",
+        "question": "Draw the molecular structure of methyl ethanoate.",
+        "headings": [
+          "C | Organic Chemistry"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-c-the-elements|2013 - Section 2 - Question 8 - Part A,B,C,D|LC023ALP000EV.pdf|Q8",
+    "asks": [
+      {
+        "id": "pc-2013-hl-q8-a",
+        "question": "Draw a dot and cross diagram to show how a sodium atom and a chlorine atom react to form sodium chloride.",
+        "headings": [
+          "C | Chlorides"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-a-2",
+        "question": "Describe the arrangement of ions within a crystal of sodium chloride.",
+        "headings": [
+          "C | Chlorides"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-b",
+        "question": "Use electronegativity values to predict the type of bonding that occurs in a water molecule.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-b-2",
+        "question": "Use electron pair repulsion theory to predict the shape of the water molecule.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-b-3",
+        "question": "State the bond angle in the water molecule.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-b-4",
+        "question": "Name the type of bonding that holds water molecules together in ice and that is broken when ice melts as shown in Figure 11.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-b-5",
+        "question": "Explain how this type of bond between water molecules is formed.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-c-i",
+        "question": "Explain why sodium chloride crystals are water soluble",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-c-ii",
+        "question": "Explain the conduction of electricity by aqueous sodium chloride solution.",
+        "headings": [
+          "C | Chlorides"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-d",
+        "question": "Name the category of crystal to which diamond belongs.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-d-2",
+        "question": "What particles occupy the lattice points in a diamond?",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q8-d-3",
+        "question": "Explain the hardness of diamond.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-c-the-elements|2012 - Section 2 - Question 7 - Part e,i,k,l|LC023ALP000EV.pdf|Q7",
+    "asks": [
+      {
+        "id": "pc-2012-hl-q7-a-i",
+        "question": "How many neutrons, are there in the ⁹ ₄ Be²⁺ ion?",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-a-ii",
+        "question": "How many electrons, are there in the ⁹ ₄ Be²⁺ ion?",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-b",
+        "question": "Define the first ionisation energy of a mole of neutral gaseous atoms.",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-c",
+        "question": "The crystal structure of diamond is shown in Figure 10. Explain, in terms of bonding, why diamond is difficult to cut.",
+        "headings": [
+          "C | Bonding and Molecular Theory"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-d",
+        "question": "What do the terms E₂ and f represent in the equation E₂ – E₁ = hf?",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-e",
+        "question": "How many molecules are there in 672 cm³ of carbon monoxide gas when measured at STP?",
+        "headings": [
+          "C | Oxides"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-f",
+        "question": "Distinguish between an exothermic reaction and an endothermic reaction.",
+        "headings": [
+          "C | Thermochemistry"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-g",
+        "question": "Why does sodium chloride conduct electricity when in solution, but not in the solid state?",
+        "headings": [
+          "C | Chlorides"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-h",
+        "question": "Calculate the pH of a 0.05 M solution of potassium hydroxide.",
+        "headings": [
+          "C | Acids and Bases"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-i",
+        "question": "Write a balanced chemical equation for the vigorous reaction that occurs between sodium and water.",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-j",
+        "question": "Give a major use for (i) sulfur dioxide, (ii) hydrogen peroxide.",
+        "headings": [
+          "C | Oxides"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-k",
+        "question": "Balance this chemical equation: Fe₂O₃ + CO → Fe + CO₂",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-l",
+        "question": "Calculate the percentage of chlorine by mass in a rat poison containing barium chloride (BaCl₂).",
+        "headings": [
+          "C | Chlorides"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-m",
+        "question": "Draw the structure of an isomer of 2-methylpropane.",
+        "headings": [
+          "C | Organic Chemistry"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-n",
+        "question": "A mixture of one mole of methane and one mole of chlorine is exposed to sunlight. Write the equation for this reaction.",
+        "headings": [
+          "C | Organic Chemistry"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q7-o",
+        "question": "Draw the structure of the carbonyl group.",
+        "headings": [
+          "C | Organic Chemistry"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-c-the-elements|2012 - Section 2 - Question 10 - Part a,b,c|LC023ALP000EV.pdf|Q10",
+    "asks": [
+      {
+        "id": "pc-2012-hl-q10-a",
+        "question": "Why does magnesium metal not occur free in nature?",
+        "headings": [
+          "C | Electrochemistry and the Activity Series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-b",
+        "question": "Compare the reactivities of magnesium, silver and aluminium with water.",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c",
+        "question": "Define oxidation, in terms of electron transfer.",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c-2",
+        "question": "Identify the substance reduced,",
+        "headings": [
+          "C | Oxidation and Reduction"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c-3",
+        "question": "Define reduction, in terms of electron transfer.",
+        "headings": [
+          "C | Oxidation and Reduction"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c-4",
+        "question": "Identify the species that behaves as the reducing agent.",
+        "headings": [
+          "C | Oxidation and Reduction"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c-5",
+        "question": "How do pieces of magnesium metal, that are attached to underground pipes or underwater structures made of iron or steel, protect these objects from corrosion?",
+        "headings": [
+          "C | Electrochemistry and the Activity Series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d",
+        "question": "What is electrolysis?",
+        "headings": [
+          "C | Electrochemistry and the Activity Series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-2",
+        "question": "State Faraday’s first law of electrolysis.",
+        "headings": [
+          "C | Electrochemistry and the Activity Series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-3",
+        "question": "Write balanced equations for the reactions at the cathode and at the anode.",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-4",
+        "question": "Why must the magnesium chloride be molten?",
+        "headings": [
+          "C | Electrochemistry and the Activity Series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-i",
+        "question": "Calculate the charge that flows",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-ii",
+        "question": "Calculate the mass of magnesium produced.",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-c-the-elements|2012 - Section 2 - Question 10 - Part d|LC023ALP000EV.pdf|Q10",
+    "asks": [
+      {
+        "id": "pc-2012-hl-q10-a",
+        "question": "Why does magnesium metal not occur free in nature?",
+        "headings": [
+          "C | Electrochemistry and the Activity Series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-b",
+        "question": "Compare the reactivities of magnesium, silver and aluminium with water.",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c",
+        "question": "Define oxidation, in terms of electron transfer.",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c-2",
+        "question": "Identify the substance reduced,",
+        "headings": [
+          "C | Oxidation and Reduction"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c-3",
+        "question": "Define reduction, in terms of electron transfer.",
+        "headings": [
+          "C | Oxidation and Reduction"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c-4",
+        "question": "Identify the species that behaves as the reducing agent.",
+        "headings": [
+          "C | Oxidation and Reduction"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c-5",
+        "question": "How do pieces of magnesium metal, that are attached to underground pipes or underwater structures made of iron or steel, protect these objects from corrosion?",
+        "headings": [
+          "C | Electrochemistry and the Activity Series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d",
+        "question": "What is electrolysis?",
+        "headings": [
+          "C | Electrochemistry and the Activity Series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-2",
+        "question": "State Faraday’s first law of electrolysis.",
+        "headings": [
+          "C | Electrochemistry and the Activity Series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-3",
+        "question": "Write balanced equations for the reactions at the cathode and at the anode.",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-4",
+        "question": "Why must the magnesium chloride be molten?",
+        "headings": [
+          "C | Electrochemistry and the Activity Series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-i",
+        "question": "Calculate the charge that flows",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-ii",
+        "question": "Calculate the mass of magnesium produced.",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-c-the-elements|2012 - Section 2 - Question 12 - Part C|LC023ALP000EV.pdf|Q12",
+    "asks": [
+      {
+        "id": "pc-2012-hl-q12-a",
+        "question": "Identify the type of atomic orbital shown in Figure 15.",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-a-2",
+        "question": "Write the electron configuration (s, p) of an atom of phosphorus.",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-a-3",
+        "question": "How many atomic orbitals are occupied by electrons in an atom of phosphorus in its ground state?",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-a-i",
+        "question": "Define an atomic energy level,",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-a-ii",
+        "question": "Define an atomic orbital.",
+        "headings": [
+          "C | Atomic Theory"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-b",
+        "question": "Distinguish between a strong acid and a weak acid using this theory.",
+        "headings": [
+          "C | Acids and Bases"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-b-2",
+        "question": "Identify a conjugate pair and a species acting as a base in the following reaction.",
+        "headings": [
+          "C | Acids and Bases"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-b-i",
+        "question": "Define acid, according to Brønsted-Lowry theory.",
+        "headings": [
+          "C | Acids and Bases"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-b-ii",
+        "question": "Define conjugate pair, according to Brønsted-Lowry theory.",
+        "headings": [
+          "C | Acids and Bases"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-c",
+        "question": "Define the mole, the SI unit for the amount of a substance.",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-c-2",
+        "question": "What is meant by the term amphoteric?",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-c-i",
+        "question": "When 10.2 g of aluminium oxide reacted with hydrochloric acid, calculate the number of moles of aluminium oxide used",
+        "headings": [
+          "C | Oxides"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-c-ii",
+        "question": "When 10.2 g of aluminium oxide reacted with hydrochloric acid, calculate the number of moles of water formed",
+        "headings": [
+          "C | Chemical Equations"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-c-iii",
+        "question": "When 10.2 g of aluminium oxide reacted with hydrochloric acid, calculate the mass of aluminium chloride formed in this reaction.",
+        "headings": [
+          "C | Chlorides"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-d",
+        "question": "Define heat of combustion.",
+        "headings": [
+          "C | Thermochemistry"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-d-2",
+        "question": "Use Hess’s law and the heats of reaction listed below to calculate the heat change for this reaction.",
+        "headings": [
+          "C | Thermochemistry"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q12-d-3",
+        "question": "Name this compound.",
+        "headings": [
+          "C | Organic Chemistry"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-p-acceleration|2012 - Section 1 - Question 1 - Part a|LC023ALP000EV.pdf|Q1",
+    "asks": [
+      {
+        "id": "pc-2012-hl-q1-a",
+        "question": "Define displacement.",
+        "headings": [
+          "P | Speed, Displacement, Velocity"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-b",
+        "question": "State the principle of conservation of momentum.",
+        "headings": [
+          "P | Force, Mass, Momentum"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-c",
+        "question": "Calculate the work done when a crane lifts a 125 kg girder from the ground to a height of 50 m, as shown in Figure 1.",
+        "headings": [
+          "P | Work, Energy, Power"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-d",
+        "question": "When an image of an object is formed, what is meant by lateral inversion?",
+        "headings": [
+          "P | Reflection and Mirrors"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-e",
+        "question": "The dotted lines in Figure 2 represent light rays striking three different diamonds, whose shapes are classified as shallow cut, ideal and deep cut. What phenomenon occurs at (i) A, (ii) B?",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-f",
+        "question": "List two properties of ultraviolet radiation.",
+        "headings": [
+          "P | Light (Waves and Particles)"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-g",
+        "question": "What is the photoelectric effect?",
+        "headings": [
+          "P | Light (Waves and Particles)"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-h",
+        "question": "Give two examples of a thermometric property.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-i",
+        "question": "What do Xθ and X₁₀₀ represent?",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-j",
+        "question": "State two assumptions of the kinetic theory of gases.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-k",
+        "question": "Give one use for a capacitor.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-l",
+        "question": "A student is asked to charge an electroscope positively by induction. A negatively charged rod was brought near the cap of the electroscope as shown in Figure 3. What steps must be carried out to complete the process?",
+        "headings": [
+          "P | Conductors, Insulators and Electric Fields"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-m",
+        "question": "Calculate the energy produced when a current of 13 A flows through a piece of fuse wire of resistance 0.1 Ω and melts it in 0.2 s.",
+        "headings": [
+          "P | Current Electricity"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-n",
+        "question": "What is meant by mass-energy conservation in nuclear reactions?",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-o",
+        "question": "What conditions are required for a nuclear fusion reaction to occur?",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-p-current-electricity|2013 - Section 1 - Question 6 - Part c|LC023ALP000EV.pdf|Q6",
+    "asks": [
+      {
+        "id": "pc-2013-hl-q6-a",
+        "question": "Define weight.",
+        "headings": [
+          "P | Pressure, Moments, Gravity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-a-2",
+        "question": "What is the weight of a 0.2 kg apple?",
+        "headings": [
+          "P | Pressure, Moments, Gravity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-a-3",
+        "question": "Describe a laboratory experiment to measure the acceleration due to gravity, g.",
+        "headings": [
+          "P | Gravitation"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-a-4",
+        "question": "State Newton’s law of universal gravitation.",
+        "headings": [
+          "P | Gravitation"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-a-5",
+        "question": "Calculate the gravitational force between the 0.2 kg apple and the earth. The mass of the earth is 6.0 × 10²⁴ kg and its radius is 6.4 × 10⁶ m.",
+        "headings": [
+          "P | Gravitation"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b",
+        "question": "Define critical angle,",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-2",
+        "question": "Define total internal reflection.",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-3",
+        "question": "Copy the diagram into your answerbook and complete the pathway followed by ray B showing clearly where ray B emerges from the glass block.",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-i",
+        "question": "Calculate the refractive index of the glass",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-ii",
+        "question": "Calculate the critical angle for the glass",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-iii",
+        "question": "Calculate the speed of light in the glass.",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c",
+        "question": "Define capacitance.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c-2",
+        "question": "Describe an experiment to show how the capacitance of a parallel-plate capacitor depends on the common area of the plates.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c-3",
+        "question": "What charge was stored in the capacitor?",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c-4",
+        "question": "Draw the electric field pattern around a charged capacitor.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c-5",
+        "question": "When the switch was then moved to position C, the bulb glowed briefly. Explain.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-d",
+        "question": "Distinguish between nuclear fusion reactions and nuclear fission reactions.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-d-2",
+        "question": "Using the relevant data listed on page 83 of the Formulae and Tables booklet, calculate the energy released by this reaction when one helium–3 nucleus is produced.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-d-3",
+        "question": "Give one potential advantage that nuclear fusion would have over nuclear fission for energy production.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-d-4",
+        "question": "Give an example of an uncontrolled nuclear fusion reaction that has already been developed on earth.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-p-force-mass-momentum|2013 - Section 1 - Question 6 - Part a|LC023ALP000EV.pdf|Q6",
+    "asks": [
+      {
+        "id": "pc-2013-hl-q6-a",
+        "question": "Define weight.",
+        "headings": [
+          "P | Pressure, Moments, Gravity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-a-2",
+        "question": "What is the weight of a 0.2 kg apple?",
+        "headings": [
+          "P | Pressure, Moments, Gravity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-a-3",
+        "question": "Describe a laboratory experiment to measure the acceleration due to gravity, g.",
+        "headings": [
+          "P | Gravitation"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-a-4",
+        "question": "State Newton’s law of universal gravitation.",
+        "headings": [
+          "P | Gravitation"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-a-5",
+        "question": "Calculate the gravitational force between the 0.2 kg apple and the earth. The mass of the earth is 6.0 × 10²⁴ kg and its radius is 6.4 × 10⁶ m.",
+        "headings": [
+          "P | Gravitation"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b",
+        "question": "Define critical angle,",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-2",
+        "question": "Define total internal reflection.",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-3",
+        "question": "Copy the diagram into your answerbook and complete the pathway followed by ray B showing clearly where ray B emerges from the glass block.",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-i",
+        "question": "Calculate the refractive index of the glass",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-ii",
+        "question": "Calculate the critical angle for the glass",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-iii",
+        "question": "Calculate the speed of light in the glass.",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c",
+        "question": "Define capacitance.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c-2",
+        "question": "Describe an experiment to show how the capacitance of a parallel-plate capacitor depends on the common area of the plates.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c-3",
+        "question": "What charge was stored in the capacitor?",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c-4",
+        "question": "Draw the electric field pattern around a charged capacitor.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c-5",
+        "question": "When the switch was then moved to position C, the bulb glowed briefly. Explain.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-d",
+        "question": "Distinguish between nuclear fusion reactions and nuclear fission reactions.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-d-2",
+        "question": "Using the relevant data listed on page 83 of the Formulae and Tables booklet, calculate the energy released by this reaction when one helium–3 nucleus is produced.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-d-3",
+        "question": "Give one potential advantage that nuclear fusion would have over nuclear fission for energy production.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-d-4",
+        "question": "Give an example of an uncontrolled nuclear fusion reaction that has already been developed on earth.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-p-force-mass-momentum|2012 - Section 1 - Question 6 - Part a|LC023ALP000EV.pdf|Q6",
+    "asks": [
+      {
+        "id": "pc-2012-hl-q6-a",
+        "question": "State Newton’s law of gravitation.",
+        "headings": [
+          "P | Gravitation"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-a-2",
+        "question": "Describe an experiment to measure to acceleration due to gravity, g.",
+        "headings": [
+          "P | Gravitation"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-a-3",
+        "question": "Calculate the gravitational force between two objects, each of mass 5.0 kg, when the distance between them is 0.25 m on a horizontal table.",
+        "headings": [
+          "P | Gravitation"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-a-4",
+        "question": "Explain why this gravitational force does not cause the two spheres to move towards each other.",
+        "headings": [
+          "P | Gravitation"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-b",
+        "question": "What is meant by interference of waves?",
+        "headings": [
+          "P | Light (Waves and Particles)"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-b-2",
+        "question": "Distinguish between constructive interference and destructive interference.",
+        "headings": [
+          "P | Light (Waves and Particles)"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-b-3",
+        "question": "Describe, with the aid of a labelled diagram, how you would demonstrate an interference pattern, using a monochromatic light source.",
+        "headings": [
+          "P | Light (Waves and Particles)"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-b-4",
+        "question": "Calculate the energy of a photon of monochromatic light of wavelength 589 nm.",
+        "headings": [
+          "P | Light (Waves and Particles)"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-b-5",
+        "question": "Explain the underlined term.",
+        "headings": [
+          "P | Light (Waves and Particles)"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-c",
+        "question": "State Faraday’s law of electromagnetic induction.",
+        "headings": [
+          "P | Electromagnetic Induction, AC, DC, Transformers"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-c-2",
+        "question": "Describe, with the aid of a labelled diagram, how a transformer works.",
+        "headings": [
+          "P | Electromagnetic Induction, AC, DC, Transformers"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-c-3",
+        "question": "Give one way of reducing energy losses in a transformer.",
+        "headings": [
+          "P | Electromagnetic Induction, AC, DC, Transformers"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-c-4",
+        "question": "If the primary coil of the transformer has 46 turns, how many turns in the secondary coil?",
+        "headings": [
+          "P | Electromagnetic Induction, AC, DC, Transformers"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-c-i",
+        "question": "Describe the behaviour of the electrons in a conductor carrying a direct current (d.c.)",
+        "headings": [
+          "P | Electromagnetic Induction, AC, DC, Transformers"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-c-ii",
+        "question": "Describe the behaviour of the electrons in a conductor carrying an alternating current (a.c.).",
+        "headings": [
+          "P | Electromagnetic Induction, AC, DC, Transformers"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-d-i",
+        "question": "What is nuclear fission?",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-d-ii",
+        "question": "Give two properties of beta particles.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-d-iii",
+        "question": "Why is there concern about the release of these fission products into the environment?",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-d-iv",
+        "question": "Why is there more concern about the caesium–137 than the iodine–131?",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-d-v",
+        "question": "What fraction of the iodine–131, that leaked on a particular day, would remain 32 days later?",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q6-d-vi",
+        "question": "Write a nuclear equation for the decay of an iodine–131 nucleus when it emits a beta particle.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-p-light-waves-and-particles|2013 - Section 1 - Question 3|LC023ALP000EV.pdf|Q3",
+    "asks": [
+      {
+        "id": "pc-2013-hl-q3-a",
+        "question": "State the laws of reflection of light.",
+        "headings": [
+          "P | Reflection and Mirrors"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q3-b",
+        "question": "Distinguish between a real image and a virtual image, in terms of light rays.",
+        "headings": [
+          "P | Reflection and Mirrors"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q3-c",
+        "question": "Draw a ray diagram to show the formation of an image of an object by a convex mirror.",
+        "headings": [
+          "P | Reflection and Mirrors"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q3-d-i-vi",
+        "question": "A tall search pin was used to locate each image. (i) Sketch the arrangement of the apparatus. (ii) Explain why the images could not be located using a screen. (iii) How was the tall search pin used to find the image positions? (iv) What measurements were made in the experiment? (v) How were these measurements used to determine the focal length of the mirror? (vi) Mention one precaution taken to ensure an accurate result.",
+        "headings": [
+          "P | Reflection and Mirrors"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q3-e",
+        "question": "Give one advantage and one disadvantage of using a convex mirror instead of a plane mirror as the exterior door mirror on a car.",
+        "headings": [
+          "P | Reflection and Mirrors"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q3-f-i",
+        "question": "Calculate the image distance",
+        "headings": [
+          "P | Reflection and Mirrors"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q3-f-ii",
+        "question": "Calculate the magnification.",
+        "headings": [
+          "P | Reflection and Mirrors"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-p-light-waves-and-particles|2013 - Section 1 - Question 6 - Part b|LC023ALP000EV.pdf|Q6",
+    "asks": [
+      {
+        "id": "pc-2013-hl-q6-a",
+        "question": "Define weight.",
+        "headings": [
+          "P | Pressure, Moments, Gravity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-a-2",
+        "question": "What is the weight of a 0.2 kg apple?",
+        "headings": [
+          "P | Pressure, Moments, Gravity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-a-3",
+        "question": "Describe a laboratory experiment to measure the acceleration due to gravity, g.",
+        "headings": [
+          "P | Gravitation"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-a-4",
+        "question": "State Newton’s law of universal gravitation.",
+        "headings": [
+          "P | Gravitation"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-a-5",
+        "question": "Calculate the gravitational force between the 0.2 kg apple and the earth. The mass of the earth is 6.0 × 10²⁴ kg and its radius is 6.4 × 10⁶ m.",
+        "headings": [
+          "P | Gravitation"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b",
+        "question": "Define critical angle,",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-2",
+        "question": "Define total internal reflection.",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-3",
+        "question": "Copy the diagram into your answerbook and complete the pathway followed by ray B showing clearly where ray B emerges from the glass block.",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-i",
+        "question": "Calculate the refractive index of the glass",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-ii",
+        "question": "Calculate the critical angle for the glass",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-b-iii",
+        "question": "Calculate the speed of light in the glass.",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c",
+        "question": "Define capacitance.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c-2",
+        "question": "Describe an experiment to show how the capacitance of a parallel-plate capacitor depends on the common area of the plates.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c-3",
+        "question": "What charge was stored in the capacitor?",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c-4",
+        "question": "Draw the electric field pattern around a charged capacitor.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-c-5",
+        "question": "When the switch was then moved to position C, the bulb glowed briefly. Explain.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-d",
+        "question": "Distinguish between nuclear fusion reactions and nuclear fission reactions.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-d-2",
+        "question": "Using the relevant data listed on page 83 of the Formulae and Tables booklet, calculate the energy released by this reaction when one helium–3 nucleus is produced.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-d-3",
+        "question": "Give one potential advantage that nuclear fusion would have over nuclear fission for energy production.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q6-d-4",
+        "question": "Give an example of an uncontrolled nuclear fusion reaction that has already been developed on earth.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-p-pressure-moments-gravity|2013 - Section 1 - Question 4|LC023ALP000EV.pdf|Q4",
+    "asks": [
+      {
+        "id": "pc-2013-hl-q4-a",
+        "question": "State two of the assumptions of the kinetic theory of gases.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q4-a-2",
+        "question": "Define the ideal gas.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q4-a-3",
+        "question": "State two ways in which the behaviour of a real gas differs from the behaviour of the ideal gas.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q4-a-4",
+        "question": "Describe how you would demonstrate Brownian motion.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q4-b",
+        "question": "Sketch a labelled graph to show the relationship established by Charles.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q4-b-2",
+        "question": "How is the concept of absolute zero of temperature related to Charles’ law?",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q4-c",
+        "question": "Assuming that the atmospheric pressure remained constant at 1 ×10⁵ N m⁻², use Charles’ law to deduce the night-time temperature at ground level.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q4-c-2",
+        "question": "Calculate the number of moles of hydrogen gas in the balloon.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q4-c-3",
+        "question": "Calculate the pressure of the atmosphere at this height.",
+        "headings": [
+          "P | Heat"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-p-pressure-moments-gravity|2013 - Section 1 - Question 1 - Part h|LC023ALP000EV.pdf|Q1",
+    "asks": [
+      {
+        "id": "pc-2013-hl-q1-a",
+        "question": "State Newton’s third law of motion.",
+        "headings": [
+          "P | Force, Mass, Momentum"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-b",
+        "question": "Distinguish between a vector and a scalar.",
+        "headings": [
+          "P | Vectors and Scalars"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-c",
+        "question": "Define the unit of power, i.e. the watt.",
+        "headings": [
+          "P | Work, Energy, Power"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-d",
+        "question": "Identify the wave phenomena shown at A and at B in Figure 1.",
+        "headings": [
+          "P | Light (Waves and Particles)"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-e",
+        "question": "Describe what happens in the photoelectric effect.",
+        "headings": [
+          "P | Light (Waves and Particles)"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-f",
+        "question": "What is a transverse wave?",
+        "headings": [
+          "P | Light (Waves and Particles)"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-g",
+        "question": "Calculate the energy of a photon of ultraviolet radiation that has a frequency of 1.2 × 10¹⁵ Hz.",
+        "headings": [
+          "P | Light (Waves and Particles)"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-h",
+        "question": "State Boyle’s law.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-i",
+        "question": "What is a thermometric property? Give an example.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-j",
+        "question": "What is the purpose of the fuse in the plug shown in Figure 2?",
+        "headings": [
+          "P | Current Electricity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-k",
+        "question": "What is electromagnetic induction?",
+        "headings": [
+          "P | Electromagnetic Induction, AC, DC, Transformers"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-l",
+        "question": "State the principle on which the operation of the moving-coil galvanometer is based.",
+        "headings": [
+          "P | Current Electricity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-m",
+        "question": "Figure 3 represents an alternating current. Copy the diagram into your answerbook and label the axes.",
+        "headings": [
+          "P | Electromagnetic Induction, AC, DC, Transformers"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-n",
+        "question": "What is meant by radioactivity?",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2013-hl-q1-o",
+        "question": "Give two properties of a beta particle.",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-p-pressure-moments-gravity|2012 - Section 1 - Question 4|LC023ALP000EV.pdf|Q4",
+    "asks": [
+      {
+        "id": "pc-2012-hl-q4",
+        "question": "State Boyle’s law.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q4-2",
+        "question": "Describe, with the aid of a labelled diagram, an experiment to verify Boyle’s law.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q4-3",
+        "question": "Distinguish between a real gas and an ideal gas.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q4-4",
+        "question": "Under what conditions of (i) temperature, (ii) pressure, does a real gas behave like an ideal gas? Justify your answers.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q4-5",
+        "question": "Describe the significance of the point (X, 0) on the graph.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q4-i",
+        "question": "Using the value of P₁ and the data provided in Figure 6, calculate the number of moles of oxygen gas in the sample",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q4-ii",
+        "question": "Using the value of P₁ and the data provided in Figure 6, deduce the value of P₂",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q4-iii",
+        "question": "Using the value of P₁ and the data provided in Figure 6, state the value of X.",
+        "headings": [
+          "P | Heat"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-p-pressure-moments-gravity|2012 - Section 1 - Question 1 - Part j|LC023ALP000EV.pdf|Q1",
+    "asks": [
+      {
+        "id": "pc-2012-hl-q1-a",
+        "question": "Define displacement.",
+        "headings": [
+          "P | Speed, Displacement, Velocity"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-b",
+        "question": "State the principle of conservation of momentum.",
+        "headings": [
+          "P | Force, Mass, Momentum"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-c",
+        "question": "Calculate the work done when a crane lifts a 125 kg girder from the ground to a height of 50 m, as shown in Figure 1.",
+        "headings": [
+          "P | Work, Energy, Power"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-d",
+        "question": "When an image of an object is formed, what is meant by lateral inversion?",
+        "headings": [
+          "P | Reflection and Mirrors"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-e",
+        "question": "The dotted lines in Figure 2 represent light rays striking three different diamonds, whose shapes are classified as shallow cut, ideal and deep cut. What phenomenon occurs at (i) A, (ii) B?",
+        "headings": [
+          "P | Refraction and Lenses"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-f",
+        "question": "List two properties of ultraviolet radiation.",
+        "headings": [
+          "P | Light (Waves and Particles)"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-g",
+        "question": "What is the photoelectric effect?",
+        "headings": [
+          "P | Light (Waves and Particles)"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-h",
+        "question": "Give two examples of a thermometric property.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-i",
+        "question": "What do Xθ and X₁₀₀ represent?",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-j",
+        "question": "State two assumptions of the kinetic theory of gases.",
+        "headings": [
+          "P | Heat"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-k",
+        "question": "Give one use for a capacitor.",
+        "headings": [
+          "P | Capacitor and Capacitance"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-l",
+        "question": "A student is asked to charge an electroscope positively by induction. A negatively charged rod was brought near the cap of the electroscope as shown in Figure 3. What steps must be carried out to complete the process?",
+        "headings": [
+          "P | Conductors, Insulators and Electric Fields"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-m",
+        "question": "Calculate the energy produced when a current of 13 A flows through a piece of fuse wire of resistance 0.1 Ω and melts it in 0.2 s.",
+        "headings": [
+          "P | Current Electricity"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-n",
+        "question": "What is meant by mass-energy conservation in nuclear reactions?",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q1-o",
+        "question": "What conditions are required for a nuclear fusion reaction to occur?",
+        "headings": [
+          "P | Radioactivity"
+        ]
+      }
+    ]
+  },
+  {
+    "pin": "physics-and-chemistry|physics-and-chemistry-common-c-chemical-equations|2012 - Section 2 - Question 10 - Part a,b,c|LC023ALP000EV.pdf|Q10",
+    "review": "Q10(a)-(c) asks metal occurrence/reactivity, electron-transfer oxidation/reduction, identification of reduced species/reducing agent, and corrosion protection. There is no chemical-equation balancing ask in those parts; retain electrochemistry/activity-series and oxidation/reduction headings. Q10(d) electrode equations are also specifically electrochemistry.",
+    "asks": [
+      {
+        "id": "pc-2012-hl-q10-a",
+        "question": "Why does magnesium metal not occur free in nature?",
+        "headings": [
+          "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-b",
+        "question": "Compare the reactivities of magnesium, silver and aluminium with water.",
+        "headings": [
+          "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c",
+        "question": "Define oxidation, in terms of electron transfer.",
+        "headings": [
+          "physics-and-chemistry-common-c-oxidation-and-reduction"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c-2",
+        "question": "Identify the substance reduced,",
+        "headings": [
+          "physics-and-chemistry-common-c-oxidation-and-reduction"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c-3",
+        "question": "Define reduction, in terms of electron transfer.",
+        "headings": [
+          "physics-and-chemistry-common-c-oxidation-and-reduction"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c-4",
+        "question": "Identify the species that behaves as the reducing agent.",
+        "headings": [
+          "physics-and-chemistry-common-c-oxidation-and-reduction"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-c-5",
+        "question": "How do pieces of magnesium metal, that are attached to underground pipes or underwater structures made of iron or steel, protect these objects from corrosion?",
+        "headings": [
+          "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d",
+        "question": "What is electrolysis?",
+        "headings": [
+          "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-2",
+        "question": "State Faraday’s first law of electrolysis.",
+        "headings": [
+          "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-3",
+        "question": "Write balanced equations for the reactions at the cathode and at the anode.",
+        "headings": [
+          "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-4",
+        "question": "Why must the magnesium chloride be molten?",
+        "headings": [
+          "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-i",
+        "question": "Calculate the charge that flows",
+        "headings": [
+          "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+        ]
+      },
+      {
+        "id": "pc-2012-hl-q10-d-ii",
+        "question": "Calculate the mass of magnesium produced.",
+        "headings": [
+          "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,562 @@
+[
+  {
+    "package": "PC6",
+    "id": "pc-2013-hl-q4-c-3",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2013-hl-q4-c-3-laptop-revealed.png",
+    "sha256": "580a67fb71c0b0a960d13d82977998777b5c4ce78711fbb71545098451405bc4",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2013-hl-q4-c-3",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2013-hl-q4-c-3-phone-revealed.png",
+    "sha256": "7fa10faf01417ad559e1ba243cbdd1be44a62ad3a45514312425ba3a34d70a4a",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2013-hl-q7-i-i",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2013-hl-q7-i-i-laptop-question.png",
+    "sha256": "cee7217da31458daca7733f508a0ac68753957a08e6ce7bc217d27a33541e22d",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2013-hl-q7-i-i",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2013-hl-q7-i-i-phone-question.png",
+    "sha256": "8e1a59e97d057b7fa014e35bf6dd456bc42dc2007600993b485030c6956c1411",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2013-hl-q9-c",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2013-hl-q9-c-laptop-revealed.png",
+    "sha256": "3a0a2f80599e5ac5514b8361bb559dc1f5e765dea5c281009a30558088c6cf10",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2013-hl-q9-c",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2013-hl-q9-c-phone-revealed.png",
+    "sha256": "d4e923650c2b8025956cfab717916ae5bbf1477aac262b5c52f681be7af80036",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2013-ol-q3-5",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2013-ol-q3-5-laptop-revealed.png",
+    "sha256": "7fc4273695fa7476fb759a9e161ccbba0e641f602f8cab829256d07f166eed49",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2013-ol-q3-5",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2013-ol-q3-5-phone-revealed.png",
+    "sha256": "a6e7e4874a1ea5ab975fdd521c804eb364277a8a242cd00a13272262173b5510",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2013-ol-q10-vii",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2013-ol-q10-vii-laptop-revealed.png",
+    "sha256": "642dbac43e46295c3440ae9e1e3fd5ee2583cf609c3336a8b78457a39b1ce0e9",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2013-ol-q10-vii",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2013-ol-q10-vii-phone-revealed.png",
+    "sha256": "97dd4868f1b640790ed068b4c715578035384ec93d5026606d5a44e27cff7184",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-hl-q1-l",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-hl-q1-l-laptop-question.png",
+    "sha256": "4578b18d9aa0b4c61461b02b1f1c909f87e8526094c5c1928773b70205805e39",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-hl-q1-l",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-hl-q1-l-phone-question.png",
+    "sha256": "a8990e70013e7e41176214914c7d778b00e9aa513e22dcf5a3d842acbf5c6a5b",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-hl-q5-iii",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-hl-q5-iii-laptop-question.png",
+    "sha256": "4615548b1b195041c29f7e5b3f763628d7bf709defe6fb179f2ba2bcb1391c60",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-hl-q5-iii",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-hl-q5-iii-phone-question.png",
+    "sha256": "ad37081a6129f1c70e316baa13a479aba8b87dd917a5184930e924a1f1cb192e",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-hl-q8-d-2",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-hl-q8-d-2-laptop-question.png",
+    "sha256": "fdea3438f8847a1e3ecdd2d9b7500fec973b69087f480a2dc1cba77fcc859c37",
+    "verdict": "replace",
+    "note": "Prior Identify instruction remains in stem; replace with the already reviewed descriptive fragment."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-hl-q8-d-2",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-hl-q8-d-2-phone-question.png",
+    "sha256": "65ec9cfcb7781a4123f5b672c75c29c1aaee6e9e0faae154155607ce2d12e033",
+    "verdict": "replace",
+    "note": "Prior Identify instruction remains in stem; replace with the already reviewed descriptive fragment."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-ol-q4-b-3",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-ol-q4-b-3-laptop-revealed.png",
+    "sha256": "99b009d67bd30f9c0b6a49af317169bddd55b4e5fb5333ac23762c6c79b2ce3f",
+    "verdict": "replace",
+    "note": "Common observation appears under the second route; repeat the identical criterion in each exclusive route."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-ol-q4-b-3",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-ol-q4-b-3-phone-revealed.png",
+    "sha256": "5ebb3e70f110728372cfcc2d7eb1fae2c57dff3f98bd2539ec594088d18e872b",
+    "verdict": "replace",
+    "note": "Common observation appears under the second route; repeat the identical criterion in each exclusive route."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-ol-q7-k",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-ol-q7-k-laptop-revealed.png",
+    "sha256": "4a6b44ef9e7ea5a91c81cff81a554406ce2421d83040c43c8bc51185b462b878",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-ol-q7-k",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-ol-q7-k-phone-revealed.png",
+    "sha256": "edd76fa31b1a0e1bd313dd5c41adc8acd4a872705543c590ef8a408d05d76958",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-ol-q12-c-3",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-ol-q12-c-3-laptop-revealed.png",
+    "sha256": "a1d0d4153f8e733968483d3b57924da4ed9a17b87ade95d1f204c72a00cd128b",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-ol-q12-c-3",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-ol-q12-c-3-phone-revealed.png",
+    "sha256": "2efdab616c5fda09273d24588d599e75f265cee21f488201d9c0543d84dfe8b9",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-ol-q12-b-ii",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-ol-q12-b-ii-laptop-question.png",
+    "sha256": "a0db2a6c169db08eda97aeb848091dbcf0c17988fc5ea97059683b48c0ae1038",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-ol-q12-b-ii",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-ol-q12-b-ii-phone-question.png",
+    "sha256": "61edf457b5ff98d674d0a42e7690f18eef5da548fb94c61c0eb329c208219742",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-ol-q3-i",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-ol-q3-i-laptop-revealed.png",
+    "sha256": "3eaf4558f48f6d32b1e0787130d0b61b769fa43488a1bc96d1fa2570632db9ae",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-ol-q3-i",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-ol-q3-i-phone-revealed.png",
+    "sha256": "731697474d39d93d64bf29c69f8eff06ffe4382b87ec481a3e9a203fd4bb1b31",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-ol-q3-ii",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-ol-q3-ii-laptop-revealed.png",
+    "sha256": "afd0b089eeca95f0af4167a2bddd3f27b552f82c134b0597640514d73f8167bd",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6",
+    "id": "pc-2012-ol-q3-ii",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6/after/pc/pc-2012-ol-q3-ii-phone-revealed.png",
+    "sha256": "931b68cc3b62f000d5f8b63a81b49f6e352c7b365283c1d59aac44f1cd81454e",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2013-hl-q4-c-3",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2013-hl-q4-c-3-laptop-revealed.png",
+    "sha256": "5d7fa7452124f6dda8ec62341c9d67feee25eae60406a08011a82aafbf049a17",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2013-hl-q4-c-3",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2013-hl-q4-c-3-phone-revealed.png",
+    "sha256": "3d95d03afada892a5d65ae0285e6149e09bd1c5c9e6a10b48e9831b9529517cb",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2013-hl-q7-i-i",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2013-hl-q7-i-i-laptop-question.png",
+    "sha256": "dba1f0b3f7d6d1978923f053581071cc131759890d2994430218b2aeca888bee",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2013-hl-q7-i-i",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2013-hl-q7-i-i-phone-question.png",
+    "sha256": "c4078c7d314b257c3c724be17f63a93d4d5d4fbbba8fd91a1e8cf9ef28c60c54",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2013-hl-q9-c",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2013-hl-q9-c-laptop-revealed.png",
+    "sha256": "a9e94d98125cc59447af05208a60036c75a23e844859990add3fcd47a319caf3",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2013-hl-q9-c",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2013-hl-q9-c-phone-revealed.png",
+    "sha256": "94ef0274b381e96dcac833e1a39b1ff14cfee24ed655b82b04d3381b021f5834",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2013-ol-q3-5",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2013-ol-q3-5-laptop-revealed.png",
+    "sha256": "43de1d6de73e6d42eab08278f77b3d40c11dc383ca411873e70490de4660fde8",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2013-ol-q3-5",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2013-ol-q3-5-phone-revealed.png",
+    "sha256": "e43dc33a0c302771d718f5c765ce0d5596e4ba86e02cdcb075fdd65ebc929e60",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2013-ol-q10-vii",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2013-ol-q10-vii-laptop-revealed.png",
+    "sha256": "22bc7bd21a0927e9dcec5c1c928048dd90ba815f74031b4d1f75a9166bcf4b9b",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2013-ol-q10-vii",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2013-ol-q10-vii-phone-revealed.png",
+    "sha256": "30ed124c865780e6363b50a4f4ff3c46e4c24cbb50048faff03848681efd4210",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-hl-q1-l",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-hl-q1-l-laptop-question.png",
+    "sha256": "f7faa51ba5ef2b66a223435aa0ad1d1cbe77950125969f1df12de206d5c87cdc",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-hl-q1-l",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-hl-q1-l-phone-question.png",
+    "sha256": "a8628ea60ca03bc4fba2a13fc51a74bc925e7bdaea024adb66e7ec4a906a27b4",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-hl-q5-iii",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-hl-q5-iii-laptop-question.png",
+    "sha256": "e76ea711a05ef503f6f3e2560676d09e366c99f1c56a54dcdc8fd859f168e747",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-hl-q5-iii",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-hl-q5-iii-phone-question.png",
+    "sha256": "8cbf282ed9c0ed481185042a41d8eabfcddfb4feaaa54be7abd66cdf36d842f3",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-hl-q8-d-2",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-hl-q8-d-2-laptop-question.png",
+    "sha256": "a77e3cf86dc9e4fdb4d1fab5d5b81dfba6074adee153d9c33e7ea9c5f77333b4",
+    "verdict": "replace",
+    "note": "Prior Identify instruction remains in stem; replace with the already reviewed descriptive fragment."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-hl-q8-d-2",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-hl-q8-d-2-phone-question.png",
+    "sha256": "c6c12e1dae1b1ac0bab5a5e767bfb4cee17e32c982f6aad336218d809f9e85a9",
+    "verdict": "replace",
+    "note": "Prior Identify instruction remains in stem; replace with the already reviewed descriptive fragment."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-ol-q4-b-3",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-ol-q4-b-3-laptop-revealed.png",
+    "sha256": "fe1f6ffcbd9e64134eef64b14c2b597a331f68d184660fa77f6d3d1af5be2461",
+    "verdict": "replace",
+    "note": "Common observation appears under the second route; repeat the identical criterion in each exclusive route."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-ol-q4-b-3",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-ol-q4-b-3-phone-revealed.png",
+    "sha256": "bb2c039e803d9bb8f5923ff137f974b7d3d5567fae16abb32f514fdd55d8f8d7",
+    "verdict": "replace",
+    "note": "Common observation appears under the second route; repeat the identical criterion in each exclusive route."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-ol-q7-k",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-ol-q7-k-laptop-revealed.png",
+    "sha256": "7ee3352b0b363d87a9684225e5ba587a504bbce18705f12e9a63fcd124a91779",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-ol-q7-k",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-ol-q7-k-phone-revealed.png",
+    "sha256": "d89c52b325e9d6c53f3c5475470d44e26407ff39cc6e4711f3e1fbee6e2985a7",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-ol-q12-c-3",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-ol-q12-c-3-laptop-revealed.png",
+    "sha256": "75cc5d616811dcf5d22f0c2f964be4c86bf29672668daf7ee6f8f2d16063756d",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-ol-q12-c-3",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-ol-q12-c-3-phone-revealed.png",
+    "sha256": "9748c1dd35998addc6962dc180b02d89103a145c0432e073a65f2f5aadedbd60",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-ol-q12-b-ii",
+    "size": "laptop",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-ol-q12-b-ii-laptop-question.png",
+    "sha256": "b1aef2103b6d58fe9a7e46bc968df29532af072ea2047a6ae23a3cd933d724cd",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-ol-q12-b-ii",
+    "size": "phone",
+    "state": "question",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-ol-q12-b-ii-phone-question.png",
+    "sha256": "fcb582df23628a1d572c5c2b9d2676acb5e2c768b8272004b9e161b4b5afc8b8",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-ol-q3-i",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-ol-q3-i-laptop-revealed.png",
+    "sha256": "a17cc65bb86ff66e37f5540711355fa8a60a687755d8f70d78c620c60ba8b915",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-ol-q3-i",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-ol-q3-i-phone-revealed.png",
+    "sha256": "ba7bcb083d304b39f20195d58f8393dea97e383b492a19bfba945ecfde954782",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-ol-q3-ii",
+    "size": "laptop",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-ol-q3-ii-laptop-revealed.png",
+    "sha256": "19145c8e9ebedd8c34ed747c68671642a6171bd10f0752f558d259fae5d3c3d0",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  },
+  {
+    "package": "PC6DARK",
+    "id": "pc-2012-ol-q3-ii",
+    "size": "phone",
+    "state": "revealed",
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/tools/card-photos/shots/PC6DARK/after/pc/pc-2012-ol-q3-ii-phone-revealed.png",
+    "sha256": "de42491efb04c0226936f7f33538645f886bf0c0868ce22a3f839d60d0d741a0",
+    "verdict": "accept",
+    "note": "Own source content, diagrams and scoring legible in the current approved design."
+  }
+]

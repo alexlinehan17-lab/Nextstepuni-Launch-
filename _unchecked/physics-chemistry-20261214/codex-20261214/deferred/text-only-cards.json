@@ -1124,20 +1124,31 @@
         "id": "r1",
         "kind": "point",
         "verbatim": "ray enters normal to long side",
-        "marks": 3
+        "marks": 3,
+        "route": "180-degree path"
       },
       {
         "id": "r2",
         "kind": "point",
         "verbatim": "total internal reflection twice",
-        "marks": 3
+        "marks": 3,
+        "route": "180-degree path"
       },
       {
         "id": "r3",
         "kind": "point",
         "verbatim": "ray leaves normal to long side",
         "marks": 3,
-        "contextNote": "[Allow ray deflected by 90° by total internal reflection parallel to long side …3]"
+        "route": "180-degree path"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "ray deflected by 90° by total internal reflection parallel to long side",
+        "marks": 3,
+        "contextNote": "The scheme allows this alternative for 3 marks in all; it is not added to the 180-degree route.",
+        "alone": true,
+        "route": "90-degree partial"
       }
     ],
     "year": 2022,
@@ -1179,7 +1190,7 @@
     "conceptId": "2022-hl-deferred-q4-a-2",
     "section": "I",
     "questionRef": "2022 HL Q4(a) — Deferred sitting — Describe, with the aid of diagrams, how these",
-    "stem": "What are the two reference temperatures used to establish the Celsius scale of temperature?",
+    "stem": "the Celsius scale",
     "questionText": "Describe, with the aid of diagrams, how these reference temperatures can be achieved in the laboratory.",
     "tariffModel": {
       "kind": "fixed"
@@ -1209,7 +1220,7 @@
     "conceptId": "2022-hl-deferred-q4-a-3",
     "section": "I",
     "questionRef": "2022 HL Q4(a) — Deferred sitting — In addition to these reference temperatures, what are",
-    "stem": "What are the two reference temperatures used to establish the Celsius scale of temperature?",
+    "stem": "the Celsius scale",
     "questionText": "In addition to these reference temperatures, what are the other two requirements to measure temperature?",
     "tariffModel": {
       "kind": "fixed"
@@ -1653,7 +1664,7 @@
     "conceptId": "2022-hl-deferred-q5-b-3",
     "section": "I",
     "questionRef": "2022 HL Q5(b) — Deferred sitting — Explain how it measures a small electric current",
-    "stem": "Figure 6 shows the structure of a moving‐coil galvanometer.",
+    "stem": "a moving‐coil galvanometer.",
     "questionText": "Explain how it measures a small electric current.",
     "tariffModel": {
       "kind": "fixed"
@@ -3036,8 +3047,7 @@
     "conceptId": "2022-hl-deferred-q8-a-iii",
     "section": "II",
     "questionRef": "2022 HL Q8(a)(iii) — Deferred sitting",
-    "stem": "what is meant by of an electron in an atom?",
-    "questionText": "the ground state,",
+    "questionText": "In terms of atomic structure, what is meant by the ground state,",
     "tariffModel": {
       "kind": "fixed"
     },
@@ -3263,7 +3273,7 @@
     "conceptId": "2022-hl-deferred-q8-a-3",
     "section": "II",
     "questionRef": "2022 HL Q8(a) — Deferred sitting — What observation was made",
-    "stem": "Describe how a flame test on a salt of potassium was carried out.",
+    "stem": "a flame test on a salt of potassium",
     "questionText": "What observation was made?",
     "tariffModel": {
       "kind": "fixed"

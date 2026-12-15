@@ -1,0 +1,58 @@
+{
+  "pc-2013-hl-q5-c-2": {
+    "removePrefix": "Calculate the current in ",
+    "fields": [
+      "stem"
+    ]
+  },
+  "pc-2013-hl-q8-b-5": {
+    "removePrefix": "Name the type of ",
+    "stopBefore": " and that is broken",
+    "fields": [
+      "stem"
+    ]
+  },
+  "pc-2013-hl-q10-e-2": {
+    "removePrefix": "Give two ",
+    "fields": [
+      "stem"
+    ]
+  },
+  "pc-2013-ol-q5-a-ii-3": {
+    "removePrefix": "Draw a circuit diagram in which ",
+    "fields": [
+      "stem"
+    ]
+  },
+  "pc-2013-ol-q8-b-5": {
+    "removePrefix": "Name ",
+    "fields": [
+      "stem"
+    ]
+  },
+  "pc-2012-hl-q6-a-4": {
+    "removePrefix": "Calculate ",
+    "fields": [
+      "stem"
+    ]
+  },
+  "pc-2012-hl-q6-b-5": {
+    "removePrefix": "Calculate the energy of ",
+    "fields": [
+      "stem"
+    ],
+    "figure": "physics-and-chemistry-2012-hl-q6-b-5-paper",
+    "rect": [
+      189,
+      256,
+      441,
+      272
+    ]
+  },
+  "pc-2012-ol-q2-2": {
+    "removePrefix": "Describe ",
+    "fields": [
+      "stem"
+    ]
+  }
+}

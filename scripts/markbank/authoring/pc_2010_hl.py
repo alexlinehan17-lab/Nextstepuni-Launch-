@@ -793,13 +793,13 @@ LEDGER.update({'Q9(a)': {'split': [{'question': 'Define (i) a weak acid,',
                       'stem': ['What is the conjugate base of CH₃COOH?'],
                       'at': 'Q9(a)'}],
            'picture': False,
-           'topic': 'physics-and-chemistry-9-3'},
+           'topic': 'physics-and-chemistry-8-2'},
  'Q9(b)': {'split': [{'question': 'Define pH.', 'rows': [('pt', 0, 3)], 'stem': []},
                      {'question': 'Calculate the pH of the 0.12 M potassium hydroxide solution.',
                       'rows': [('pt', 1, 3), ('pt', 2, 3)],
                       'stem': []}],
            'picture': False,
-           'topic': 'physics-and-chemistry-9-3'},
+           'topic': 'physics-and-chemistry-8-2'},
  'Q9(d)': {'split': [{'question': 'What is an acid-base indicator?', 'rows': [('pt', 0, 6)], 'stem': []},
                      {'question': 'Name a suitable indicator for this titration.',
                       'rows': [('pt', 1, 3)],
@@ -823,7 +823,7 @@ LEDGER.update({'Q9(a)': {'split': [{'question': 'Define (i) a weak acid,',
                                'The balanced equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK '
                                '+ H₂O']}],
            'picture': False,
-           'topic': 'physics-and-chemistry-9-3'},
+           'topic': 'physics-and-chemistry-8-2'},
  'Q9(e)(i)': {'stem': ['Vinegar is an aqueous solution containing CH₃COOH, a weak acid. A solution of '
                        'diluted vinegar was titrated against 20.0 cm³ portions of a 0.12 M standard solution '
                        'of potassium hydroxide, which is a strong base, using a suitable indicator. One '
@@ -944,3 +944,21 @@ LEDGER.update({'Q9(a)': {'split': [{'question': 'Define (i) a weak acid,',
                            'at': 'Q12(b)'}],
                 'picture': False}})
 LEDGER['Q8(b)(iii)']['split'][2].update(stem=[_FIG13S],qfigure=_FIG13)
+
+# Final topic read: each ask's subject, not incidental vocabulary.
+for _label,_suffix in {'Q1(h)':'1-3','Q1(i)':'1-3','Q1(m)':'6-17','Q3(c)':'5-0','Q3(e)(ii)':'5-1'}.items():
+    LEDGER.setdefault(_label,{})['topic']='physics-and-chemistry-'+_suffix
+
+# Own-context continuation review: retain the source fragment, not its preceding instruction.
+_w=LEDGER['Q4(a)']['split'][2]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('What are '), ('Q4(a)',2,_w['stem'])
+_w['stem']=[_w['stem'][0][9:]]
+_w=LEDGER['Q9(a)']['split'][3]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('What is '), ('Q9(a)',3,_w['stem'])
+_w['stem']=[_w['stem'][0][8:]]
+_w=LEDGER['Q10(c)']['split'][2]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('What is observed when '), ('Q10(c)',2,_w['stem'])
+_w['stem']=[_w['stem'][0][22:]]
+_w=LEDGER['Q11(ii)']['split'][3]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('Name '), ('Q11(ii)',3,_w['stem'])
+_w['stem']=[_w['stem'][0][5:]]

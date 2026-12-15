@@ -1,0 +1,506 @@
+[
+  {
+    "id": "pc-2011-hl-q7-d-i",
+    "question": "What colour flame was observed when the salt used was potassium chloride,",
+    "current": "c-the-elements",
+    "reviewed": [
+      "c-atomic-theory",
+      "flame-test emission colour of potassium"
+    ]
+  },
+  {
+    "id": "pc-2011-hl-q7-d-ii",
+    "question": "What colour flame was observed when the salt used was sodium chloride?",
+    "current": "c-the-elements",
+    "reviewed": [
+      "c-atomic-theory",
+      "flame-test emission colour of sodium"
+    ]
+  },
+  {
+    "id": "pc-2011-hl-q7-i",
+    "question": "Sodium metal reacts vigorously in cold water. What are the products of this reaction?",
+    "current": "c-oxides",
+    "reviewed": [
+      "c-chemical-equations",
+      "identifies products of the sodium and water reaction"
+    ]
+  },
+  {
+    "id": "pc-2011-hl-q7-j",
+    "question": "Calculate the percentage of oxygen in silicon dioxide (SiO₂). [Si = 28; O = 16]",
+    "current": "c-oxides",
+    "reviewed": [
+      "c-chemical-equations",
+      "calculates percentage composition"
+    ]
+  },
+  {
+    "id": "pc-2011-hl-q7-n",
+    "question": "Draw the molecular structure of the compound 1-bromopropane, a solvent used in some liquid correction fluids like that shown in Figure 11.",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-organic-chemistry",
+      "draws the structure of 1-bromopropane"
+    ]
+  },
+  {
+    "id": "pc-2011-hl-q8-b",
+    "question": "Define electronegativity.",
+    "current": "c-atomic-theory",
+    "reviewed": [
+      "c-bonding-and-molecular-theory",
+      "defines electronegativity"
+    ]
+  },
+  {
+    "id": "pc-2011-hl-q8-b-2",
+    "question": "Give the name or formula of a compound made from two different elements of the first eighteen elements that has pure covalent bonding.",
+    "current": "c-the-elements",
+    "reviewed": [
+      "c-bonding-and-molecular-theory",
+      "identifies a compound with pure covalent bonding"
+    ]
+  },
+  {
+    "id": "pc-2011-hl-q8-c-2",
+    "question": "Explain the general increase across the period.",
+    "current": "c-the-elements",
+    "reviewed": [
+      "c-atomic-theory",
+      "explains the periodic increase in first ionisation energy"
+    ]
+  },
+  {
+    "id": "pc-2011-hl-q10-a-4",
+    "question": "What changes are observed as the reaction proceeds?",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-electrochemistry-and-the-activity-series",
+      "observes aluminium displacing copper from solution"
+    ]
+  },
+  {
+    "id": "pc-2011-hl-q10-b-2",
+    "question": "How does molten aluminium oxide conduct electricity?",
+    "current": "c-oxides",
+    "reviewed": [
+      "c-electrochemistry-and-the-activity-series",
+      "explains conduction in the molten electrolyte"
+    ]
+  },
+  {
+    "id": "pc-2011-hl-q11-e",
+    "question": "What are the products when one mole of chlorine and one mole of methane react at room temperature?",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-organic-chemistry",
+      "identifies products of methane chlorination"
+    ]
+  },
+  {
+    "id": "pc-2011-hl-q11-e-2",
+    "question": "What is the essential condition for this reaction to occur?",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-organic-chemistry",
+      "states the condition for methane chlorination"
+    ]
+  },
+  {
+    "id": "pc-2011-hl-q12-c-iii",
+    "question": "the volume of carbon dioxide exhaled when measured at standard temperature and pressure",
+    "current": "c-oxides",
+    "reviewed": [
+      "c-chemical-equations",
+      "calculates gas volume by reaction stoichiometry"
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q7-g",
+    "question": "Calculate the percentage of nitrogen by mass in ammonium chloride (NH₄Cl). [H = 1; N = 14; Cl = 35.5]",
+    "current": "c-chlorides",
+    "reviewed": [
+      "c-chemical-equations",
+      "calculates percentage composition"
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q7-m",
+    "question": "List the following elements in order of decreasing chemical activity: copper calcium iron",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-electrochemistry-and-the-activity-series",
+      "orders metals by chemical activity"
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q8-6",
+    "question": "Explain the underlined term.",
+    "current": "c-the-elements",
+    "reviewed": [
+      "c-atomic-theory",
+      "explains first ionisation energy, the underlined term"
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q8-8",
+    "question": "Explain why first ionisation energy values decrease down a group in the periodic table.",
+    "current": "c-the-elements",
+    "reviewed": [
+      "c-atomic-theory",
+      "explains the decrease in first ionisation energy down a group"
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q9-a",
+    "question": "Define oxidation in terms of electron transfer.",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-oxidation-and-reduction",
+      "defines oxidation by electron transfer"
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q9-a-4",
+    "question": "What would you see happening during this reaction?",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-oxidation-and-reduction",
+      "observes the source redox reaction"
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q9-b-2",
+    "question": "From these oxides, identify (i) an acidic oxide, (ii) a basic oxide.",
+    "current": "c-acids-and-bases",
+    "reviewed": [
+      "c-oxides",
+      "classifies acidic and basic oxides"
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q9-b-3",
+    "question": "How would you show that an oxide is acidic?",
+    "current": "c-acids-and-bases",
+    "reviewed": [
+      "c-oxides",
+      "tests the acidic character of an oxide"
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q11-3",
+    "question": "Sketch the structural formula of ethyne.",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-organic-chemistry",
+      "draws the structural formula of ethyne"
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q12-a-ii",
+    "question": "34.5 g of sodium was used in this reaction, calculate the mass of sodium chloride produced.",
+    "current": "c-chlorides",
+    "reviewed": [
+      "c-chemical-equations",
+      "calculates product mass by stoichiometry"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q2-vii",
+    "question": "Calculate the maximum height of the ball above the ground",
+    "current": "p-speed-displacement-velocity",
+    "reviewed": [
+      "p-acceleration",
+      "calculates projectile height under uniform gravitational acceleration"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q7-m",
+    "question": "Write a balanced chemical equation for the combustion of ethyne (C₂H₂) in excess oxygen.",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-organic-chemistry",
+      "writes the combustion reaction of ethyne"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q8-b-2",
+    "question": "Describe how to carry out a flame test on a salt of element 11.",
+    "current": "c-the-elements",
+    "reviewed": [
+      "c-atomic-theory",
+      "describes a flame test for an atomic emission colour"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q8-c-4",
+    "question": "What do the electron configurations of elements 21 to 30 have in common?",
+    "current": "c-the-elements",
+    "reviewed": [
+      "c-atomic-theory",
+      "compares transition-metal electron configurations"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q10-a-2",
+    "question": "Explain why everyday objects are rarely made of magnesium and never made of sodium.",
+    "current": "c-oxidation-and-reduction",
+    "reviewed": [
+      "c-electrochemistry-and-the-activity-series",
+      "explains why reactive metals are not used in everyday objects"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q10-b-i",
+    "question": "Define in terms of electron transfer oxidation,",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-oxidation-and-reduction",
+      "defines oxidation by electron transfer"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q10-c-i",
+    "question": "What is observed when small pieces of sodium, are added to cold water?",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-electrochemistry-and-the-activity-series",
+      "observes sodium reactivity with water"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q10-c-ii",
+    "question": "What is observed when small pieces of silver, are added to cold water?",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-electrochemistry-and-the-activity-series",
+      "observes silver reactivity with water"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q12-a",
+    "question": "Define electronegativity.",
+    "current": "c-atomic-theory",
+    "reviewed": [
+      "c-bonding-and-molecular-theory",
+      "defines electronegativity"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q12-a-2",
+    "question": "Explain the general increase in electronegativity values across a period in the periodic table.",
+    "current": "c-the-elements",
+    "reviewed": [
+      "c-atomic-theory",
+      "explains the periodic trend in electronegativity"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q12-a-i",
+    "question": "Use electronegativity values to predict the type of bond in the simplest compound of: magnesium and oxygen",
+    "current": "c-the-elements",
+    "reviewed": [
+      "c-bonding-and-molecular-theory",
+      "predicts bonding from electronegativity values"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q12-b",
+    "question": "Draw a diagram to show the bonding in a molecule of ammonia.",
+    "current": "c-hydrides",
+    "reviewed": [
+      "c-bonding-and-molecular-theory",
+      "draws bonding in ammonia"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q12-b-i-ii",
+    "question": "Use the electron pair repulsion theory to explain: (i) the shape of an ammonia molecule, (ii) the bond angle in an ammonia molecule.",
+    "current": "c-hydrides",
+    "reviewed": [
+      "c-bonding-and-molecular-theory",
+      "explains molecular shape and bond angle using electron pairs"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q12-b-2",
+    "question": "Does an ammonia molecule have a dipole moment? Justify your answer.",
+    "current": "c-hydrides",
+    "reviewed": [
+      "c-bonding-and-molecular-theory",
+      "explains molecular polarity"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q12-b-3",
+    "question": "Account for the difference in shape between an ammonia molecule and a boron trifluoride molecule.",
+    "current": "c-hydrides",
+    "reviewed": [
+      "c-bonding-and-molecular-theory",
+      "compares molecular shapes"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q12-c-i",
+    "question": "Calculate the number of moles of lithium peroxide in a 460 g air purifying cartridge",
+    "current": "c-oxides",
+    "reviewed": [
+      "c-chemical-equations",
+      "calculates amount of reactant"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q12-c-ii",
+    "question": "Calculate the volume of carbon dioxide absorbed by one cartridge, if measured at STP",
+    "current": "c-oxides",
+    "reviewed": [
+      "c-chemical-equations",
+      "calculates gas volume by stoichiometry"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q12-c-iii",
+    "question": "Calculate the mass of lithium carbonate waste formed when a cartridge is used up",
+    "current": "c-oxides",
+    "reviewed": [
+      "c-chemical-equations",
+      "calculates product mass by stoichiometry"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q12-c-iv",
+    "question": "Calculate the number of molecules of oxygen released when one cartridge is used up.",
+    "current": "c-oxides",
+    "reviewed": [
+      "c-chemical-equations",
+      "calculates molecule count by stoichiometry"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q12-d",
+    "question": "State Hess’s law.",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-thermochemistry",
+      "states Hess law"
+    ]
+  },
+  {
+    "id": "pc-2010-hl-q12-d-2",
+    "question": "Use Hess’s law and the heats of formation listed to calculate the heat produced in the preparation of ethyne.",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-thermochemistry",
+      "calculates heat of reaction using Hess law"
+    ]
+  },
+  {
+    "id": "pc-2010-ol-q7-a",
+    "question": "Figure 14 shows a sample of rock salt which contains the compound sodium chloride. What type of bonding exists in a crystal of sodium chloride?",
+    "current": "c-chlorides",
+    "reviewed": [
+      "c-bonding-and-molecular-theory",
+      "identifies bonding in an ionic crystal"
+    ]
+  },
+  {
+    "id": "pc-2010-ol-q7-e",
+    "question": "Give one reason why the element fluorine has a large electronegativity value.",
+    "current": "c-the-elements",
+    "reviewed": [
+      "c-bonding-and-molecular-theory",
+      "explains a high electronegativity value"
+    ]
+  },
+  {
+    "id": "pc-2010-ol-q7-f",
+    "question": "Calculate the percentage of carbon by mass in carbon monoxide (CO).",
+    "current": "c-oxides",
+    "reviewed": [
+      "c-chemical-equations",
+      "calculates percentage composition"
+    ]
+  },
+  {
+    "id": "pc-2010-ol-q7-k",
+    "question": "List the following metals in order of increasing activity: lead sodium silver",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-electrochemistry-and-the-activity-series",
+      "orders metals by chemical activity"
+    ]
+  },
+  {
+    "id": "pc-2010-ol-q9-b",
+    "question": "Give the name and chemical formula of the product formed in each reaction.",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-hydrides",
+      "identifies names and formulas of the hydrides of nitrogen, sulfur and chlorine"
+    ]
+  },
+  {
+    "id": "pc-2010-ol-q9-b-i",
+    "question": "Each one of the following elements reacts with hydrogen gas: nitrogen sulfur chlorine From these products, identify an acidic product,",
+    "current": "c-acids-and-bases",
+    "reviewed": [
+      "c-hydrides",
+      "identifies the acidic hydride among those products"
+    ]
+  },
+  {
+    "id": "pc-2010-ol-q9-b-ii",
+    "question": "From these products, identify a basic product.",
+    "current": "c-acids-and-bases",
+    "reviewed": [
+      "c-hydrides",
+      "identifies the basic hydride among those products"
+    ]
+  },
+  {
+    "id": "pc-2010-ol-q11-iv",
+    "question": "Describe the physical appearance, at room temperature, of sodium.",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-the-elements",
+      "describes sodium at room temperature"
+    ]
+  },
+  {
+    "id": "pc-2010-ol-q11-5",
+    "question": "How would you show that the gas produced in the above reaction is hydrogen?",
+    "current": "c-thermochemistry",
+    "reviewed": [
+      "c-the-elements",
+      "describes the test for hydrogen"
+    ]
+  },
+  {
+    "id": "pc-2010-ol-q11-v",
+    "question": "Calculate: the quantity of energy released when 1 mole of ethanol reacts with 1 mole of sodium",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-thermochemistry",
+      "calculates reaction energy per mole"
+    ]
+  },
+  {
+    "id": "pc-2010-ol-q12-a-3",
+    "question": "Describe a test to confirm that the gas produced is oxygen.",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-the-elements",
+      "describes the test for oxygen"
+    ]
+  },
+  {
+    "id": "pc-2010-ol-q12-c-3",
+    "question": "Describe how the colour of the solution in the beaker changes.",
+    "current": "c-chemical-equations",
+    "reviewed": [
+      "c-oxidation-and-reduction",
+      "describes the colour change in the redox reaction"
+    ]
+  }
+]

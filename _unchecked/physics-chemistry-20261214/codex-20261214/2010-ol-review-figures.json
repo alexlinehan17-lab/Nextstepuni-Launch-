@@ -1,0 +1,819 @@
+{
+  "physics-and-chemistry-2010-ol-q1-e-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q1-e-paper.png",
+    "md5": "336c6b5329456de957aba368a80d3153",
+    "alt": "Figure 2: a triangular prism with an upright face on the left and its point on the right. A ray with an arrow comes in level from the left through the upright face to the upper sloping face, near the point marked X, turns straight down to the lower sloping face, and turns again to leave level to the left through the upright face.",
+    "lettersVisible": [
+      "X"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q1(e)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 2,
+    "sourceRect": [
+      398,
+      294,
+      548,
+      394
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q1-g-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q1-g-paper.png",
+    "md5": "5575aff96f3f76037dcc6456508dec62",
+    "alt": "The paper's lines for Q1(g): Which one of the following types of radiation has the highest frequency? Four are listed: radio waves, blue light, ultraviolet light, red light.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q1(g)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 2,
+    "sourceRect": [
+      110,
+      402,
+      520,
+      440
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q1-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q1-i-paper.png",
+    "md5": "e17dc27533559645af9bb43278f4af13",
+    "alt": "The paper's line for Q1(i): In the equation for Coulomb's law, F = 1 over 4πε times q1 q2 over d squared, set as fractions, what does d represent?",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q1(i)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 2,
+    "sourceRect": [
+      110,
+      478,
+      474,
+      516
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q1-j-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q1-j-paper.png",
+    "md5": "4be250c87fdbfcb8244ba85f08f5d53a",
+    "alt": "Figure 3: two capacitors, each drawn as two short parallel plates and labelled 4 μF, one in the upper branch and one in the lower branch of a loop of wire; the branches meet at a dot on each side, and a wire leads away from the right-hand dot.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q1(j)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 2,
+    "sourceRect": [
+      416,
+      507,
+      576,
+      616
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q2-v-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q2-v-paper.png",
+    "md5": "aa1b5a05ac455b4447541a3d68fd188f",
+    "alt": "Figure 4: two drawings of bumper cars A and B on a level surface, A on the left of B. In the drawing marked before, an arrow above A points right, towards B, and is labelled 2 m s⁻¹; B has no arrow. In the drawing marked after, an arrow above A points right with no label and an arrow above B points right, labelled 1.5 m s⁻¹.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q2(v)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      100,
+      201,
+      500,
+      290
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q2-vi-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q2-vi-paper.png",
+    "md5": "aa1b5a05ac455b4447541a3d68fd188f",
+    "alt": "Figure 4: two drawings of bumper cars A and B on a level surface, A on the left of B. In the drawing marked before, an arrow above A points right, towards B, and is labelled 2 m s⁻¹; B has no arrow. In the drawing marked after, an arrow above A points right with no label and an arrow above B points right, labelled 1.5 m s⁻¹.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q2(vi)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      100,
+      201,
+      500,
+      290
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q2-vii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q2-vii-paper.png",
+    "md5": "aa1b5a05ac455b4447541a3d68fd188f",
+    "alt": "Figure 4: two drawings of bumper cars A and B on a level surface, A on the left of B. In the drawing marked before, an arrow above A points right, towards B, and is labelled 2 m s⁻¹; B has no arrow. In the drawing marked after, an arrow above A points right with no label and an arrow above B points right, labelled 1.5 m s⁻¹.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q2(vii) — the velocity of bumper car A after the",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      100,
+      201,
+      500,
+      290
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q2-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q2-2-paper.png",
+    "md5": "aa1b5a05ac455b4447541a3d68fd188f",
+    "alt": "Figure 4: two drawings of bumper cars A and B on a level surface, A on the left of B. In the drawing marked before, an arrow above A points right, towards B, and is labelled 2 m s⁻¹; B has no arrow. In the drawing marked after, an arrow above A points right with no label and an arrow above B points right, labelled 1.5 m s⁻¹.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q2 — Explain why the kinetic energy of bumper car",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      100,
+      201,
+      500,
+      290
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q3-paper.png",
+    "md5": "9b65369b4bb4bed2cbbe15a8f41cd5d4",
+    "alt": "The paper's sentence for Q3: Refraction occurs when light travels from one medium to another. The words Refraction and medium are underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q3 — Explain each of the underlined terms",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      82,
+      502,
+      420,
+      522
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q3-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q3-3-paper.png",
+    "md5": "ef58aab586903181576645bb8de53d5c",
+    "alt": "Figure 5: a beaker part-filled with a liquid labelled cooking oil. A ray with an arrow comes down from the upper left to the surface of the liquid and carries on, more steeply, down to the right inside the liquid. An upright dashed line is drawn through the point where the ray meets the surface; the angle between the ray and that line is marked 80º above the surface and 42º below it.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q3 — If the angle of refraction is 42º, calculate",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      385,
+      525,
+      520,
+      635
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q3-7-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q3-7-paper.png",
+    "md5": "75a0d177fc4721eb7128ed7d257b280e",
+    "alt": "Figure 6: a converging lens standing upright on a horizontal axis. An object, an upright arrow marked O, stands on the axis 10 cm to the left of the lens; a point F is marked on the axis between the object and the lens, 5 cm from the lens.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q3 — Copy and complete the diagram to show the",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      355,
+      709,
+      565,
+      813
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q3-8-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q3-8-paper.png",
+    "md5": "75a0d177fc4721eb7128ed7d257b280e",
+    "alt": "Figure 6: a converging lens standing upright on a horizontal axis. An object, an upright arrow marked O, stands on the axis 10 cm to the left of the lens; a point F is marked on the axis between the object and the lens, 5 cm from the lens.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q3 — Give two properties of the image observed",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      355,
+      709,
+      565,
+      813
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q4-b-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q4-b-2-paper.png",
+    "md5": "bfc5c43115dfc527fef98e65aa1418db",
+    "alt": "The paper's sentence for Q4(b): Figure 8 represents an ideal gas in a sealed balloon. The words ideal gas are underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q4(b) — What is meant by the underlined term",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      110,
+      284,
+      400,
+      303
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q5-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q5-paper.png",
+    "md5": "b65a2f9a41ad6b00149d6e9c31346285",
+    "alt": "Figure 9: two small circles side by side, the left one holding a plus sign and the right one a minus sign.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q5 — Copy the diagram and show the electric field",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      440,
+      484,
+      530,
+      527
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q6-b-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q6-b-paper.png",
+    "md5": "d42f4be04b86d1465a57c10f4aca061d",
+    "alt": "The paper’s sentence about Figure 11, with monochromatic underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q6(b) — Explain the underlined term",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      110,
+      358,
+      510,
+      378
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q6-b-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q6-b-3-paper.png",
+    "md5": "dba395ac0ee7873b07dde3e556b327f1",
+    "alt": "Figure 11: five straight parallel wavefronts approach a narrow gap in a barrier. An arrow shows the light travelling towards the gap.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q6(b) — Copy the diagram and show the path of",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      240,
+      420,
+      375,
+      597
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q6-b-4-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q6-b-4-paper.png",
+    "md5": "dba395ac0ee7873b07dde3e556b327f1",
+    "alt": "Figure 11: five straight parallel wavefronts approach a narrow gap in a barrier. An arrow shows the light travelling towards the gap.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q6(b) — Name the phenomenon which occurs at the gap",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      240,
+      420,
+      375,
+      597
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q6-b-5-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q6-b-5-paper.png",
+    "md5": "dba395ac0ee7873b07dde3e556b327f1",
+    "alt": "Figure 11: five straight parallel wavefronts approach a narrow gap in a barrier. An arrow shows the light travelling towards the gap.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q6(b) — Give two measurements which need to be taken",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      240,
+      420,
+      375,
+      597
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q6-c-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q6-c-i-paper.png",
+    "md5": "81693af9507c8e2a337be4409cd639ea",
+    "alt": "Figure 12: a battery, ammeter and two resistors marked 8 Ω and 12 Ω form a single series circuit.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q6(c)(i)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      170,
+      129,
+      423,
+      250
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q6-c-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q6-c-ii-paper.png",
+    "md5": "81693af9507c8e2a337be4409cd639ea",
+    "alt": "Figure 12: a battery, ammeter and two resistors marked 8 Ω and 12 Ω form a single series circuit.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q6(c)(ii)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      170,
+      129,
+      423,
+      250
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q6-c-iii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q6-c-iii-paper.png",
+    "md5": "81693af9507c8e2a337be4409cd639ea",
+    "alt": "Figure 12: a battery, ammeter and two resistors marked 8 Ω and 12 Ω form a single series circuit.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q6(c)(iii) — the voltage across the battery",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      170,
+      129,
+      423,
+      250
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q6-c-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q6-c-2-paper.png",
+    "md5": "81693af9507c8e2a337be4409cd639ea",
+    "alt": "Figure 12: a battery, ammeter and two resistors marked 8 Ω and 12 Ω form a single series circuit.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q6(c) — What does the ammeter read in this new",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      170,
+      129,
+      423,
+      250
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q6-d-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q6-d-paper.png",
+    "md5": "8187c22c3eaf35b43f2d9876fef010b2",
+    "alt": "The paper’s statement about radioactivity, with disintegration and nuclei underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q6(d) — Explain the underlined terms",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      110,
+      431,
+      480,
+      465
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q6-d-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q6-d-2-paper.png",
+    "md5": "ecf43a23b4119135e2f1d0a8105719eb",
+    "alt": "Figure 13: radiation leaves a shielded radioactive sample and passes between a positively charged plate above and a negatively charged plate below. X travels straight; Y bends towards the negative plate.",
+    "lettersVisible": [
+      "X",
+      "Y"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q6(d) — Name each one of the nuclear radiations, labelled",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      160,
+      530,
+      465,
+      680
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q6-d-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q6-d-3-paper.png",
+    "md5": "ecf43a23b4119135e2f1d0a8105719eb",
+    "alt": "Figure 13: radiation leaves a shielded radioactive sample and passes between a positively charged plate above and a negatively charged plate below. X travels straight; Y bends towards the negative plate.",
+    "lettersVisible": [
+      "X",
+      "Y"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q6(d) — Give the structure of Y",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      160,
+      530,
+      465,
+      680
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q8-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q8-paper.png",
+    "md5": "3c8d1da86dd7510860a3757d2e67b5d6",
+    "alt": "The paper’s sentence about boron, with compound and element underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q8 — Explain the underlined terms",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      82,
+      53,
+      505,
+      73
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q8-2-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q8-2-scheme.png",
+    "md5": "025ddb1c0490e21ecfc78fe87c6daa7d",
+    "alt": "The scheme’s completed table: boron-10 has atomic number 5, mass number 10 and 5 neutrons; boron-11 has atomic number 5, mass number 11 and 6 neutrons.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q8 — Copy the following table and complete it by",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 15,
+    "sourceRect": [
+      95,
+      307,
+      475,
+      406
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-ol-q8-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q8-2-paper.png",
+    "md5": "cc5da0a63b7d7b8104c8d9177ae13dbd",
+    "alt": "The paper’s blank boron table: columns Atom, Atomic number, Mass number, Number of neutrons; rows boron-10 and boron-11.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q8 — Copy the following table and complete it by",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      107,
+      145,
+      489,
+      247
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q8-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q8-3-paper.png",
+    "md5": "87d52d48c6e8363478597c645a8910b5",
+    "alt": "The paper asks what name is given to boron-10 and boron-11, both with atomic number 5.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q8 — What name is given to a set of",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      82,
+      265,
+      377,
+      289
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q8-4-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q8-4-paper.png",
+    "md5": "23b9734f1b81cc94878cda96c9828327",
+    "alt": "The paper’s sample consists of 20% boron-10 and 80% boron-11, both with atomic number 5.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q8 — Calculate the relative atomic mass of this sample",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      82,
+      297,
+      352,
+      322
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q9-a-2-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q9-a-2-scheme.png",
+    "md5": "f06999a045586e22a6949f0959e4a14b",
+    "alt": "The scheme’s acid answers HF / H₃O⁺ and base answers H₂O / F⁻.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q9(a) — Identify one acid and one base in the",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 16,
+    "sourceRect": [
+      55,
+      302,
+      145,
+      339
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-ol-q9-a-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q9-a-2-paper.png",
+    "md5": "4424b7bae649707c9d5997a3f619d24d",
+    "alt": "The paper’s instruction and equilibrium HF + H₂O ⇌ F⁻ + H₃O⁺.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q9(a) — Identify one acid and one base in the",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      110,
+      512,
+      395,
+      560
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q9-a-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q9-a-3-paper.png",
+    "md5": "7ac67e0fac80ac6384cca7bd50140680",
+    "alt": "The printed equilibrium: HF + H₂O ⇌ F⁻ + H₃O⁺.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q9(a) — Give one example of a conjugate acid-base pair",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      138,
+      532,
+      332,
+      559
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q10-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q10-paper.png",
+    "md5": "0a33ebfd58d3c7f1b453abe898a21c8a",
+    "alt": "The paper’s titration sentence, with standardise and solution underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q10",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      82,
+      53,
+      510,
+      73
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q10-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q10-i-paper.png",
+    "md5": "c3bf2c1a39406c1516de5f4f9e3fc0bb",
+    "alt": "Figure 15: apparatus A is a graduated tube with a tap, B has a central bulb marked 20 cm³, and C is a conical vessel.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q10(i)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      421,
+      72,
+      551,
+      280
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q10-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q10-ii-paper.png",
+    "md5": "c3bf2c1a39406c1516de5f4f9e3fc0bb",
+    "alt": "Figure 15: apparatus A is a graduated tube with a tap, B has a central bulb marked 20 cm³, and C is a conical vessel.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q10(ii)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      421,
+      72,
+      551,
+      280
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q10-iii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q10-iii-paper.png",
+    "md5": "c3bf2c1a39406c1516de5f4f9e3fc0bb",
+    "alt": "Figure 15: apparatus A is a graduated tube with a tap, B has a central bulb marked 20 cm³, and C is a conical vessel.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q10(iii)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      421,
+      72,
+      551,
+      280
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q10-vi-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q10-vi-scheme.png",
+    "md5": "cca6f4abada2783a95d8659829038e48",
+    "alt": "The scheme’s three calculation lines: acid quantity, base quantity, and 28.05 ÷ 20 = 1.4(025).",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q10(vi)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 17,
+    "sourceRect": [
+      56,
+      632,
+      190,
+      731
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-ol-q11-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q11-paper.png",
+    "md5": "7f85ff148c3c6e0015287ec88ab22fb5",
+    "alt": "The paper’s sentence about ethanol made by hydration of ethene; hydration is underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q11 — What is meant by the underlined term",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      82,
+      404,
+      438,
+      425
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q12-b-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q12-b-i-paper.png",
+    "md5": "a9ebdcb36e09c6ac32e3fa31398cbf8d",
+    "alt": "Figure 16: a heated flask contains solid A and liquid B, with a thistle funnel through its stopper; gas passes through liquid C and into an upright gas jar.",
+    "lettersVisible": [
+      "A",
+      "B",
+      "C"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q12(b)(i)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      418,
+      346,
+      580,
+      531
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q12-b-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q12-b-ii-paper.png",
+    "md5": "a9ebdcb36e09c6ac32e3fa31398cbf8d",
+    "alt": "Figure 16: a heated flask contains solid A and liquid B, with a thistle funnel through its stopper; gas passes through liquid C and into an upright gas jar.",
+    "lettersVisible": [
+      "A",
+      "B",
+      "C"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q12(b)(ii)",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      418,
+      346,
+      580,
+      531
+    ]
+  },
+  "physics-and-chemistry-2010-ol-q12-c-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-ol-q12-c-paper.png",
+    "md5": "bd46939702671fbb2016608c14a833ff",
+    "alt": "The paper’s sentence about a car battery, with Oxidation and reduction underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 OL Q12(c) — Define the underlined words in terms of electron",
+    "year": 2010,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      110,
+      553,
+      391,
+      573
+    ]
+  }
+}

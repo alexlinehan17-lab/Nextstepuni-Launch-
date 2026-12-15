@@ -1,0 +1,50 @@
+[
+  {
+    "id": "pc-2013-hl-q11-d",
+    "from": "physics-and-chemistry-common-c-chemical-equations",
+    "to": "c-organic-chemistry",
+    "question": "Identify liquid A and solid B and write a balanced equation for the reaction to prepare ethyne."
+  },
+  {
+    "id": "pc-2013-hl-q7-l",
+    "from": "physics-and-chemistry-common-c-chemical-equations",
+    "to": "c-organic-chemistry",
+    "question": "In connecting a Liebig condenser to a cold water tap, which nozzle A or B, as shown in Figure 9, should be used?"
+  },
+  {
+    "id": "pc-2013-hl-q7-n",
+    "from": "physics-and-chemistry-common-c-chemical-equations",
+    "to": "c-organic-chemistry",
+    "question": "Why is ultraviolet light essential if methane and chlorine are to react?"
+  },
+  {
+    "id": "pc-2013-hl-q7-o",
+    "from": "physics-and-chemistry-common-c-chemical-equations",
+    "to": "c-organic-chemistry",
+    "question": "Draw the molecular structure of methyl ethanoate."
+  },
+  {
+    "id": "pc-2013-ol-q7-o",
+    "from": "physics-and-chemistry-common-c-chemical-equations",
+    "to": "c-organic-chemistry",
+    "question": "What is the chemical formula of benzene?"
+  },
+  {
+    "id": "pc-2012-hl-q11-i",
+    "from": "physics-and-chemistry-common-c-chemical-equations",
+    "to": "c-organic-chemistry",
+    "question": "Name and draw the structural formula of CH₃COOC₂H₅ that can be used as a solvent to decaffeinate coffee or to remove nail polish."
+  },
+  {
+    "id": "pc-2012-hl-q7-n",
+    "from": "physics-and-chemistry-common-c-chemical-equations",
+    "to": "c-organic-chemistry",
+    "question": "A mixture of one mole of methane and one mole of chlorine is exposed to sunlight. Write the equation for this reaction."
+  },
+  {
+    "id": "pc-2012-ol-q11-iv",
+    "from": "physics-and-chemistry-common-c-chemical-equations",
+    "to": "c-organic-chemistry",
+    "question": "Sketch the structural formula of butane."
+  }
+]

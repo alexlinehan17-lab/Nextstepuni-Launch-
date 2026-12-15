@@ -1,0 +1,850 @@
+{
+  "physics-and-chemistry-2010-hl-q1-o-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q1-o-paper.png",
+    "md5": "3bb7b3b4d624ae573359fc3f9a031c16",
+    "alt": "The paper's reaction: hydrogen-2 (mass number 2, atomic number 1) + hydrogen-2 → helium-4 (mass number 4, atomic number 2) + energy.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q1(o)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 2,
+    "sourceRect": [
+      85,
+      741,
+      400,
+      765
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q2-ii-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q2-ii-scheme.png",
+    "md5": "4d87e8f02f82f364be101ec3f1ae6459",
+    "alt": "The marking scheme's answer for weight: product of mass // force, …3; and acceleration due to gravity // due to gravity, …3; or, in bold, (W =) mg, …6; [omit to explain m, g (–1)].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q2(ii) — weight",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      55,
+      143,
+      530,
+      222
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q2-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q2-scheme.png",
+    "md5": "db9c894e313dd507ab50e4b3c231ac47",
+    "alt": "The marking scheme's formula: F = G m1m2 over r² / F ∝ m1m2 over r² / F = G m1m2 over d² / F ∝ m1m2 over d², …6; [omit to explain symbols used F, m, G, r or d (–1)]; [W = mg or F = mg …3].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q2 — State Newton’s law of universal gravitation",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      55,
+      298,
+      530,
+      368
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q2-2-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q2-2-scheme.png",
+    "md5": "e7718a297f886a161ccfccd3ebdc2b15",
+    "alt": "The marking scheme's answer: g = Gm over r² / g = Gm over d², …5; where m is the mass (of the earth) and r is the radius (of the earth) or d is distance (from object to earth’s centre) (can allow same symbols explained above), …1.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q2 — What is the relationship between G, the gravitational",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      55,
+      408,
+      530,
+      479
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q2-4-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q2-4-scheme.png",
+    "md5": "05dc6b5c2f9eb3d65d09ea287727e4a0",
+    "alt": "The marking scheme's last line: use formula T = 2π times the square root of l over g / find slope from graph l versus T² // use formula s = ½gt² / find slope from graph s versus t², …3.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q2 — State what measurements were made and how a",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      55,
+      630,
+      530,
+      681
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q3-b-i-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q3-b-i-scheme.png",
+    "md5": "c357c2549bb88d87c60285790c447b07",
+    "alt": "The marking scheme's ray diagram: an upright object between a concave mirror and its focus, marked on the axis; one ray from the object's tip runs parallel to the axis and reflects through the focus, another strikes the mirror at the axis and reflects below it; dashed lines trace both back behind the mirror to a larger upright image.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q3(b)(i)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      170,
+      243,
+      400,
+      345
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q3-b-ii-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q3-b-ii-scheme.png",
+    "md5": "5a7ce3ff7dc130ba9c6ba3ea8d091871",
+    "alt": "The marking scheme's ray diagram: an upright object close to a converging lens, inside its focus; one ray from the object's tip runs parallel to the axis and bends through the focus marked on the far side, another passes straight through the centre of the lens; dashed lines trace both back to a larger upright image behind the object, on the same side of the lens.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q3(b)(ii)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      170,
+      438,
+      400,
+      540
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q3-d-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q3-d-scheme.png",
+    "md5": "8896b5a67728801e90ddf55c096a5bbd",
+    "alt": "The marking scheme's last line: use formula 1/f = 1/v + 1/u / use graph of 1/v versus 1/u / where pin and image are equidistant from mirror half this distance is the focal length, …3.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q3(d)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      55,
+      690,
+      530,
+      740
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q3-e-i-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q3-e-i-scheme.png",
+    "md5": "6620586c3c968fa759741290a7e6310f",
+    "alt": "The marking scheme's working: 1/f = 1/v + 1/u / 1/2.4 = 1/v + 1/2.0, …3; 1/2.4 − 1/2 = −1/12 ⇒ v = 12 cm, …3; [no unit or incorrect unit (–1)].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q3(e)(i)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      55,
+      94,
+      530,
+      176
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q3-e-ii-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q3-e-ii-scheme.png",
+    "md5": "d615409fb7cdebceb042b9d86a89e977",
+    "alt": "The marking scheme's working: m = v over u, …3; m = 12 over 2 = 6 (or –6), …3.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q3(e)(ii)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      55,
+      198,
+      530,
+      262
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q4-a-4-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q4-a-4-paper.png",
+    "md5": "85d83230bba85c3c13b51bfc34e61d1b",
+    "alt": "The paper's sentence for Q4(a): The lower reference point on the Kelvin scale is absolute zero. Explain the underlined term. The words \"absolute zero\" are underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q4(a) — Explain the underlined term",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      80,
+      139,
+      300,
+      185
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q4-b-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q4-b-3-paper.png",
+    "md5": "d199b467c32c3598327d9d3f45a8842b",
+    "alt": "The paper's table: P/kPa 101, 150, 175, 200, 225, 250; V/cm³ 20.0, 13.1, 11.2, 10.2, 8.8, 8.0.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q4(b) — Draw a suitable graph on graph paper to",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      110,
+      313,
+      480,
+      353
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q4-b-5-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q4-b-5-paper.png",
+    "md5": "d199b467c32c3598327d9d3f45a8842b",
+    "alt": "The paper's table: P/kPa 101, 150, 175, 200, 225, 250; V/cm³ 20.0, 13.1, 11.2, 10.2, 8.8, 8.0.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q4(b) — Use the slope of your graph to calculate",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      110,
+      313,
+      480,
+      353
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q5-i-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q5-i-scheme.png",
+    "md5": "0a0984eeeb9be758aba16176e54826b9",
+    "alt": "The marking scheme's working: 400 + 350 = 750 (Ω), …3; 1/R = 1/R1 + 1/R2 = 1/500 + 1/750, …3; R = 300 Ω, …3; [no unit or incorrect unit (–1)].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q5(i)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 12,
+    "sourceRect": [
+      55,
+      336,
+      550,
+      410
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q5-5-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q5-5-scheme.png",
+    "md5": "eca1b33cee1e8772c789ec28496e36fa",
+    "alt": "The marking scheme's working: ns over np = Vs over Vp, …3; ns over 1200 = 4.6 over 230 ⇒ ns = 24, …3.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q5 — Calculate the number of turns required in the",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 13,
+    "sourceRect": [
+      55,
+      272,
+      550,
+      348
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q6-a-2-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q6-a-2-scheme.png",
+    "md5": "c729c9b9e4b1337b758e6170ec7672f9",
+    "alt": "The marking scheme's lines for momentum: product of mass mv, …3; and velocity // explain m, v, …3; or mv; [omit to explain m, v (–1)].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q6(a) — Define momentum",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 14,
+    "sourceRect": [
+      55,
+      191,
+      550,
+      242
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q6-b-4-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q6-b-4-paper.png",
+    "md5": "8ba3d532f71cacf4c88b35727c9e3537",
+    "alt": "Figure 8: a wave drawn along a horizontal axis, four crests showing. A horizontal double-headed arrow marked X runs above the wave from over the first crest to over the trough that follows the third crest. A vertical double-headed arrow marked Y, at the fourth crest, runs from the level of the crest to the level of the troughs.",
+    "lettersVisible": [
+      "X",
+      "Y"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q6(b) — State the distance marked X in terms of",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      336,
+      210,
+      558,
+      264
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q6-b-7-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q6-b-7-scheme.png",
+    "md5": "3a86633d94d2ef3bd1a8a909bd45ba29",
+    "alt": "The marking scheme's drawing: the straight wavefronts reach the barrier, and beyond the gap four semicircular wavefronts spread out from it, one inside the next.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q6(b) — Plane transverse waves approach a gap in an",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 15,
+    "sourceRect": [
+      90,
+      444,
+      300,
+      558
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q6-b-7-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q6-b-7-paper.png",
+    "md5": "86bd98dd3f9a4e5a089c5500751f8c1e",
+    "alt": "Figure 9: seven straight, parallel, evenly spaced vertical lines, the wavefronts, to the left of a thick vertical barrier with a small gap at its middle.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q6(b) — Plane transverse waves approach a gap in an",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      405,
+      286,
+      548,
+      424
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q6-b-8-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q6-b-8-paper.png",
+    "md5": "86bd98dd3f9a4e5a089c5500751f8c1e",
+    "alt": "Figure 9: seven straight, parallel, evenly spaced vertical lines, the wavefronts, to the left of a thick vertical barrier with a small gap at its middle.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q6(b) — How does the outcome depend on the relationship",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      405,
+      286,
+      548,
+      424
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q6-c-i-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q6-c-i-scheme.png",
+    "md5": "06e053092a313dbf4747ed5d8118b7b7",
+    "alt": "The marking scheme's working: c = fλ or f = c over λ, …3; f = 3 × 10⁸ over 3.6 × 10⁻⁷ = 8.33 × 10¹⁴ Hz, …3; [no unit or incorrect unit (–1)].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q6(c)(i)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 16,
+    "sourceRect": [
+      55,
+      421,
+      550,
+      498
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q6-d-2-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q6-d-2-scheme.png",
+    "md5": "029f3ced690d010f7b0584c8b72a4e96",
+    "alt": "The marking scheme's equation: polonium-209 (atomic number 84) → lead-205 (atomic number 82) + helium-4 (atomic number 2); lead product, …3; alpha particle written as helium-4 (atomic number 2), …3; atomic masses balanced, …3; atomic numbers balanced, …3; [lead-205 (atomic number 82) …9].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q6(d) — Write a nuclear equation to represent the decay",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 17,
+    "sourceRect": [
+      55,
+      246,
+      550,
+      340
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q7-c-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q7-c-paper.png",
+    "md5": "a6efcbf1a9d58279f5694682c8c79131",
+    "alt": "Figure 10: three flat layers of carbon atoms, one above the other, each layer a sheet of joined hexagonal rings; dashed vertical lines run between the layers.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q7(c)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      438,
+      140,
+      556,
+      334
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q7-h-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q7-h-i-paper.png",
+    "md5": "233dcf1e8eaa955015293014c8031888",
+    "alt": "The paper's reaction: HNO3 + H2F2, a reversible arrow, H2NO3+ + HF2–.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q7(h)(i)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      100,
+      404,
+      380,
+      430
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q7-h-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q7-h-ii-paper.png",
+    "md5": "233dcf1e8eaa955015293014c8031888",
+    "alt": "The paper's reaction: HNO3 + H2F2, a reversible arrow, H2NO3+ + HF2–.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q7(h)(ii)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      100,
+      404,
+      380,
+      430
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q7-n-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q7-n-paper.png",
+    "md5": "178da65e28092c46075ac31d0a5b4a52",
+    "alt": "Figure 11: a ball-and-stick model. A central dark ball is joined to three other dark balls and to one small light ball; each of the three outer dark balls carries three small light balls.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q7(n)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      404,
+      500,
+      548,
+      620
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q7-o-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q7-o-paper.png",
+    "md5": "58827a537f913795672464ec739cf602",
+    "alt": "Figure 12: two structures. On the left, a benzene ring with an OH group attached. On the right, a carbon atom double-bonded to an oxygen atom above it, with a CH3 group on each side.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q7(o)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      200,
+      680,
+      460,
+      760
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q8-b-iii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q8-b-iii-paper.png",
+    "md5": "e1860a08ac290b7653f287146e25bf48",
+    "alt": "Figure 13: the outline of the first four rows of the periodic table, drawn as grey boxes. Some boxes carry a number: 1 at the top left, 11 at the left of the third row, 7 in the second row of the right-hand block, and 21 to 30 along the fourth row between the left and right blocks.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q8(b)(iii)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 7,
+    "sourceRect": [
+      95,
+      100,
+      510,
+      180
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q8-c-i-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q8-c-i-scheme.png",
+    "md5": "43d3a7a2339cc95901b3de58e8c47dc1",
+    "alt": "The marking scheme's s orbital: a circle, labelled \"sphere\".",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q8(c)(i)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 20,
+    "sourceRect": [
+      262,
+      598,
+      385,
+      677
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q8-c-ii-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q8-c-ii-scheme.png",
+    "md5": "2a05c2b22539f3987d209d780d1c834f",
+    "alt": "The marking scheme's p orbital: an upright figure of eight, two lobes meeting at a point, labelled \"one dumbell\".",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q8(c)(ii)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 20,
+    "sourceRect": [
+      360,
+      664,
+      470,
+      753
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q8-c-2-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q8-c-2-scheme.png",
+    "md5": "d7afc96caf41bc9245df4bf36f5fec9d",
+    "alt": "The marking scheme's configuration: 1s² 2s² 2px¹ 2py¹ 2pz¹, with x, y and z as subscripts, …3.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q8(c) — Give the electron configuration of the element 7",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 21,
+    "sourceRect": [
+      55,
+      76,
+      545,
+      92
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q8-c-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q8-c-2-paper.png",
+    "md5": "e1860a08ac290b7653f287146e25bf48",
+    "alt": "Figure 13: the outline of the first four rows of the periodic table, drawn as grey boxes. Some boxes carry a number: 1 at the top left, 11 at the left of the third row, 7 in the second row of the right-hand block, and 21 to 30 along the fourth row between the left and right blocks.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q8(c) — Give the electron configuration of the element 7",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 7,
+    "sourceRect": [
+      95,
+      100,
+      510,
+      180
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q8-c-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q8-c-3-paper.png",
+    "md5": "e1860a08ac290b7653f287146e25bf48",
+    "alt": "Figure 13: the outline of the first four rows of the periodic table, drawn as grey boxes. Some boxes carry a number: 1 at the top left, 11 at the left of the third row, 7 in the second row of the right-hand block, and 21 to 30 along the fourth row between the left and right blocks.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q8(c) — How many sublevels are occupied by these electrons",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 7,
+    "sourceRect": [
+      95,
+      100,
+      510,
+      180
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q8-c-4-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q8-c-4-paper.png",
+    "md5": "e1860a08ac290b7653f287146e25bf48",
+    "alt": "Figure 13: the outline of the first four rows of the periodic table, drawn as grey boxes. Some boxes carry a number: 1 at the top left, 11 at the left of the third row, 7 in the second row of the right-hand block, and 21 to 30 along the fourth row between the left and right blocks.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q8(c) — What do the electron configurations of elements 21",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 7,
+    "sourceRect": [
+      95,
+      100,
+      510,
+      180
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q11-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q11-scheme.png",
+    "md5": "bec937356585049f67651c3cebe832cc",
+    "alt": "The scheme draws the molecular structures of ethene, ethanol and ethanal, in that order, with 3 marks under each.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q11 — Draw the molecular structures of ethene, ethanol and",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 26,
+    "sourceRect": [
+      90,
+      187,
+      488,
+      301
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q11-3-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q11-3-scheme.png",
+    "md5": "b530623b828bc57f4e0f6624c0ee820d",
+    "alt": "The scheme draws propene, with a single bond from CH3 to CH and a double bond from CH to CH2.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q11 — Name and draw the molecular structure of the",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 26,
+    "sourceRect": [
+      92,
+      378,
+      173,
+      422
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q11-6-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q11-6-paper.png",
+    "md5": "835489d8cbc9d196d00dfccc68ba12ed",
+    "alt": "Figure 16: a flask containing ethanol and sulfuric acid, connected to a condenser and a receiving flask cooled by ice-water; reagent A enters from above.",
+    "lettersVisible": [
+      "A"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q11 — Name the orange-coloured reagent A",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      330,
+      565,
+      575,
+      785
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q11-7-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q11-7-paper.png",
+    "md5": "835489d8cbc9d196d00dfccc68ba12ed",
+    "alt": "Figure 16: a flask containing ethanol and sulfuric acid, connected to a condenser and a receiving flask cooled by ice-water; reagent A enters from above.",
+    "lettersVisible": [
+      "A"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q11 — Why is the ethanal distilled off as soon",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      330,
+      565,
+      575,
+      785
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q11-8-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q11-8-paper.png",
+    "md5": "835489d8cbc9d196d00dfccc68ba12ed",
+    "alt": "Figure 16: a flask containing ethanol and sulfuric acid, connected to a condenser and a receiving flask cooled by ice-water; reagent A enters from above.",
+    "lettersVisible": [
+      "A"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q11 — Why is the collecting flask cooled in ice-water",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      330,
+      565,
+      575,
+      785
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q12-c-i-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q12-c-i-scheme.png",
+    "md5": "7034b9fa891b0c1cbe6abc93c21486d3",
+    "alt": "The scheme calculates relative molecular mass 46, then 460 divided by 46 equals 10 moles.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q12(c)(i)",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 28,
+    "sourceRect": [
+      55,
+      156,
+      180,
+      200
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q12-d-2-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q12-d-2-scheme.png",
+    "md5": "327fc8bfe2c7f09b53531b00db54b44e",
+    "alt": "The five lines of the scheme’s Hess’s law calculation, including the reversed reactions and their sum, with marks 3, 3, 2, 2 and 2.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q12(d) — Use Hess’s law and the heats of formation",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 28,
+    "sourceRect": [
+      53,
+      582,
+      548,
+      696
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2010-hl-q12-d-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q12-d-2-paper.png",
+    "md5": "170943b41d3c7810facb9889d48c2fbf",
+    "alt": "The balanced equation for preparing ethyne, the instruction to calculate the heat produced, and the four published heats of formation.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q12(d) — Use Hess’s law and the heats of formation",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      80,
+      509,
+      565,
+      658
+    ]
+  },
+  "physics-and-chemistry-2010-hl-q12-d-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2010-hl-q12-d-3-paper.png",
+    "md5": "083cb6b7ba5eb6ee4a2888c52c874d87",
+    "alt": "Figure 17: water is added through a dropping funnel to solid in a flask; the gas passes through a delivery tube and is collected over water in an inverted tube.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2010 HL Q12(d) — Does the temperature inside the reaction flask increase",
+    "year": 2010,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2010 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      335,
+      665,
+      575,
+      795
+    ]
+  }
+}

@@ -20,4 +20,5 @@ LEDGER['Q9(a)']['split'][2]['rows']=[_region(16,[(71,226,155,248)],6),_region(16
 LEDGER['Q9(b)']['split'][1]['rows']=[_region(16,[(71,527,188,543)],3,route='whole coefficients',note='The scheme prices correct reactants and products …3.'),_region(16,[(190,527,315,543)],3,route='fractional coefficients',note='The scheme prices correct reactants and products …3.'),('crit',6,3)]
 LEDGER['Q10(vii)']['rows'][0]=_region(17,[(72,619,187,648)],3)
 '''
+extra += "\nLEDGER['Q2(ii)']['split'][3]['stem']=[_EXPT.removeprefix('Describe ')]\n"
 path.write_text(base+extra)

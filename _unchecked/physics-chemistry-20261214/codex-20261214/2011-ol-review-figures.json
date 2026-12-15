@@ -1,0 +1,1349 @@
+{
+  "physics-and-chemistry-2011-ol-q1-c-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q1-c-paper.png",
+    "md5": "77f59d98f0b5ec41d2da8a38b3e5a5ba",
+    "alt": "The paper's line for Q1(c): In the equation g = GM over d squared, set as a fraction, what does d represent?",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q1(c)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 2,
+    "sourceRect": [
+      98,
+      216,
+      345,
+      254
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q1-e-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q1-e-paper.png",
+    "md5": "d0c093cd2388d75c5242b6f8964ffa01",
+    "alt": "Figure 1: five parallel rays, each with an arrow, travel to the right and meet a tall lens drawn bulging outwards on both faces; after the lens the rays close in, cross at a point marked F and spread out again.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q1(e)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 2,
+    "sourceRect": [
+      392,
+      282,
+      545,
+      386
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q1-h-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q1-h-paper.png",
+    "md5": "9cffc5ac7c83db8b3e460ff086eed03b",
+    "alt": "Figure 2: two identical waves drawn one above the other, in step with each other; an arrow points from them to a single wave of the same wavelength and about twice the height.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q1(h)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 2,
+    "sourceRect": [
+      365,
+      430,
+      545,
+      502
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q1-m-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q1-m-scheme.png",
+    "md5": "d3aacbd9bbb027e27a81f89f7804d741",
+    "alt": "The marking scheme's working: 5 + 5 = 10 (μF), …6; then its note [1/5 + 1/5 = 2/5 …3 / 2.5 …5][5 × 5 = 25 (μF) or C = Q/V …3].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q1(m)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      40,
+      224,
+      548,
+      274
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q1-m-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q1-m-paper.png",
+    "md5": "a997fd00aef06e31fda91122f8037ba7",
+    "alt": "Figure 3: a circuit diagram of two capacitors, each marked 5 μF, in two branches one above the other, joined at each side to a single wire.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q1(m)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 2,
+    "sourceRect": [
+      433,
+      608,
+      548,
+      724
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q2-3-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q2-3-scheme.png",
+    "md5": "ada4416cd2f3aa1a1d414e36a7df20ae",
+    "alt": "The marking scheme's answer: weight down, (normal reaction) force upwards, (friction) force left, any two 2×3; [arrows sufficient][friction arrow can be at an angle but must be to left]. Below, its drawing of the stone: an arrow pointing up labelled Force from ice, an arrow pointing left labelled Force from ice, friction, and an arrow pointing down labelled Weight.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q2 — Draw a diagram showing two forces acting on",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      40,
+      639,
+      548,
+      800
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q2-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q2-3-paper.png",
+    "md5": "b983586af145fa5585985c50c1de50af",
+    "alt": "Figure 4: a photograph of a curling stone, a round flattened stone with a handle on top; above it an arrow labelled \"direction of motion\" points to the right.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q2 — Draw a diagram showing two forces acting on",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      441,
+      175,
+      555,
+      312
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q3-3-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q3-3-scheme.png",
+    "md5": "8520963c7c3d2bad0370cc717ed783dd",
+    "alt": "The marking scheme's Figure 5 completed: the ray of light travels level to the left and strikes the top mirror, is reflected straight down to the bottom mirror, and is reflected level to the left towards X; each part of the ray carries an arrow.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q3 — Copy Figure 5 into your answerbook and complete",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 7,
+    "sourceRect": [
+      398,
+      298,
+      522,
+      456
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q3-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q3-3-paper.png",
+    "md5": "46160bd87b0975f095d9e1a9f329ad03",
+    "alt": "Figure 5: two plane mirrors drawn as short slanted lines hatched on the back, one at the top and one at the bottom, facing each other, with the two long upright sides of the periscope between them. An arrow labelled \"light\" points to the left towards the top mirror; X is marked to the left of the bottom mirror.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q3 — Copy Figure 5 into your answerbook and complete",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      428,
+      436,
+      575,
+      602
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q3-4-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q3-4-scheme.png",
+    "md5": "9b4455f1c068322ca647d4097a82d34b",
+    "alt": "The marking scheme's working: 1/u + 1/v = 1/f / ray diagram attempt using scaled paper, …3; 1/12 + 1/v = 1/4 / one ray reflected correctly, …3; 1/v = 1/4 − 1/12 = 1/6 / second ray reflected correctly, …3; v = 6 (cm) / image located at 6 (cm) on scale, …3; [error in fractions, scale if image between F and 2F (–1)].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q3 — What is the distance of the image of",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 7,
+    "sourceRect": [
+      40,
+      526,
+      548,
+      647
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q3-4-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q3-4-paper.png",
+    "md5": "8fc5f48f1f86a24ae5fd3e897548f42c",
+    "alt": "Figure 6: a pin standing upright on a horizontal axis at the left; the axis runs to a concave mirror at the right, curving towards the pin and hatched on its back; a point marked F lies on the axis between them, nearer the mirror.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q3 — What is the distance of the image of",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      422,
+      628,
+      590,
+      722
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q3-6-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q3-6-scheme.png",
+    "md5": "10f1dbd0dfc79d9d89b0c17ae16b3326",
+    "alt": "The marking scheme's two tables, each with the columns Image in concave mirror and Image in Periscope. First, where candidate takes ‘this image’ to refer to the diagram or a real image: diminished, same size as object; real or can be formed on a screen or caused by actual intersection of light rays, virtual, or cannot be formed on a screen or caused by apparent intersection of light rays; inverted, upright or erect; laterally inverted, no lateral inversion; image not at infinity or close to mirror, image at infinity or far away; image and object are at different distances to the concave mirror, image and object are equidistant from the plane mirrors; image and object are in same horizontal plane, image and object in two different horizontal planes; any four …4×3. Or, where candidate takes this image to refer to their use of a concave mirror or a virtual image: magnified, same size as object; virtual (across both columns); erect (across both columns); image and object are at different distances to the concave mirror, image and object are equidistant from the plane mirrors; image not at infinity or close to mirror, image at infinity or far away; image and object are in same horizontal plane, image and object in two different horizontal planes; any four …4×3.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q3 — Give two differences between this image formed in",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      37,
+      104,
+      548,
+      472
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q4-9-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q4-9-paper.png",
+    "md5": "38e0dcccf05ec1bd3778af60b600813a",
+    "alt": "The paper's lines for Q4: A temperature θ on the Celsius scale is calculated using the equation: θ over 100 = (X subscript θ − X subscript 0) over (X subscript 100 − X subscript 0). What do the symbols (i) X subscript θ, (ii) X subscript 100, represent?",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q4 — What do the symbols (i) X, (ii) X",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      70,
+      206,
+      420,
+      283
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q5-a-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q5-a-paper.png",
+    "md5": "d88870a56f043ae9e3a6930e7bcb9607",
+    "alt": "The paper's sentence for Q5(a): Copper is a good electrical conductor. The words electrical conductor are underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q5(a) — Explain the underlined term",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      98,
+      301,
+      295,
+      321
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q5-a-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q5-a-2-paper.png",
+    "md5": "185cc4fe6c0548d53105540010cc5f0a",
+    "alt": "The paper's box of terms for Q5(a): potential difference, current, temperature, proportional.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q5(a) — Using these terms, copy and complete the following",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      98,
+      353,
+      510,
+      378
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q5-a-i-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q5-a-i-scheme.png",
+    "md5": "041d0611c506856f447b5f53e931c7ea",
+    "alt": "The marking scheme's working: R = R1 + R2, …3; = 3 + 3 = 6 (Ω), …3; [V = IR / R = V over I …3 but not if used in (ii)]; [1 over 3 + 1 over 3 = 2 over 3 …3 / 1.5 …5].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q5(a)(i)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      40,
+      412,
+      548,
+      500
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q5-a-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q5-a-i-paper.png",
+    "md5": "8ce7cb1b21762c73f2dcda9119b65087",
+    "alt": "Figure 7: a circuit diagram. A battery marked 12 V in the top wire, and in the bottom wire two lamps one after the other, each marked 3 Ω.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q5(a)(i)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      372,
+      434,
+      524,
+      531
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q5-a-ii-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q5-a-ii-scheme.png",
+    "md5": "00e179016831bb27a9e4934e7f6c63d2",
+    "alt": "The marking scheme's working: V = IR / I = V over R, …3; = 12 over 6 = 2.0 (A), …3.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q5(a)(ii) — the current in the circuit",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      40,
+      528,
+      548,
+      595
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q5-a-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q5-a-ii-paper.png",
+    "md5": "8ce7cb1b21762c73f2dcda9119b65087",
+    "alt": "Figure 7: a circuit diagram. A battery marked 12 V in the top wire, and in the bottom wire two lamps one after the other, each marked 3 Ω.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q5(a)(ii) — the current in the circuit",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      372,
+      434,
+      524,
+      531
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q5-a-ii-2-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q5-a-ii-2-scheme.png",
+    "md5": "94e8b52fd42804d0d8439e1a2bc8f131",
+    "alt": "The marking scheme's circuit: a wire from the left meets a junction and splits into two branches, one above the other, with one lamp in each; the branches join again at a junction on the right, where a wire leaves.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q5(a)(ii) — Draw a circuit diagram to show how to",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      48,
+      634,
+      170,
+      720
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q5-a-ii-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q5-a-ii-2-paper.png",
+    "md5": "8ce7cb1b21762c73f2dcda9119b65087",
+    "alt": "Figure 7: a circuit diagram. A battery marked 12 V in the top wire, and in the bottom wire two lamps one after the other, each marked 3 Ω.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q5(a)(ii) — Draw a circuit diagram to show how to",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      372,
+      434,
+      524,
+      531
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q5-b-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q5-b-paper.png",
+    "md5": "a367d5c6e874eededd7052248000cdcd",
+    "alt": "The paper's sentence for Q5(b), in quotation marks: “Many devices plugged into a mains supply use a transformer.”",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q5(b) — Name one device which uses a transformer",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      98,
+      569,
+      414,
+      588
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q5-b-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q5-b-2-paper.png",
+    "md5": "a367d5c6e874eededd7052248000cdcd",
+    "alt": "The paper's sentence for Q5(b), in quotation marks: “Many devices plugged into a mains supply use a transformer.”",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q5(b) — Give one difference between a mains supply and",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      98,
+      569,
+      414,
+      588
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q5-b-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q5-b-3-paper.png",
+    "md5": "bfeac8679e08a552398be5aa19e605ed",
+    "alt": "Figure 8: a transformer drawn as a square grey frame with a square hole. A is a line to the wire wound round the left-hand side of the frame, which has two leads; B is a line to the wire wound round the right-hand side, with fewer turns and two leads; C is a line to the grey frame at its lower right. The last word of the paper's sentence beside the figure, \"supply.\", shows at the lower left.",
+    "lettersVisible": [
+      "A",
+      "B",
+      "C"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q5(b) — Identify the parts labelled A, B and C",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      357,
+      626,
+      522,
+      722
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q5-b-4-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q5-b-4-scheme.png",
+    "md5": "50406a5eabfd8e806add324477e7a9a7",
+    "alt": "The marking scheme's working: Vp over Vs = Np over Ns / 345 over Vs = 230 over 30, …3; (Vs =) 45 (V), …3; [Vp over Vs = Ns over Np, (Vs =) 2 645 (V) (–1)].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q5(b) — If the output voltage is 30 V, calculate",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 11,
+    "sourceRect": [
+      40,
+      310,
+      548,
+      397
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q5-b-4-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q5-b-4-paper.png",
+    "md5": "bfeac8679e08a552398be5aa19e605ed",
+    "alt": "Figure 8: a transformer drawn as a square grey frame with a square hole. A is a line to the wire wound round the left-hand side of the frame, which has two leads; B is a line to the wire wound round the right-hand side, with fewer turns and two leads; C is a line to the grey frame at its lower right. The last word of the paper's sentence beside the figure, \"supply.\", shows at the lower left.",
+    "lettersVisible": [
+      "A",
+      "B",
+      "C"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q5(b) — If the output voltage is 30 V, calculate",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      357,
+      626,
+      522,
+      722
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q6-a-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q6-a-2-paper.png",
+    "md5": "b78bf0de8eaf89d1cf573a2c1cb5a9bb",
+    "alt": "Figure 9: a cartoon of a girl standing with her arms held out, and to her right a dog in the air leaping towards her; under the dog an arrow points left towards the girl, marked 2 m s⁻¹.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q6(a) — Why has the girl no momentum before she",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      160,
+      174,
+      382,
+      306
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q6-a-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q6-a-i-paper.png",
+    "md5": "b78bf0de8eaf89d1cf573a2c1cb5a9bb",
+    "alt": "Figure 9: a cartoon of a girl standing with her arms held out, and to her right a dog in the air leaping towards her; under the dog an arrow points left towards the girl, marked 2 m s⁻¹.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q6(a)(i)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      160,
+      174,
+      382,
+      306
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q6-a-ii-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q6-a-ii-scheme.png",
+    "md5": "2b59a4e81d2f01fb01e37d7e0ad8b99e",
+    "alt": "The marking scheme's lines for (ii): m1u1 + m2u2 = m1v1 + m2v2 / m1u1 + m2u2 = (m1 + m2)v or equivalent, …3; (m1u1 + m2u2 =) (30 × 0) + (12 × 2) = 24, …3; (m1v1 + m2v2 =) 30 v + 12 v (= 42 v) / (m1 + m2)v = (30 + 12) v (= 42 v), …3; v = 24/42 = 0.57 (0.57 – 0.6) (kg m s⁻¹).",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q6(a)(ii)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 12,
+    "sourceRect": [
+      40,
+      340,
+      548,
+      392
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q6-a-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q6-a-ii-paper.png",
+    "md5": "b78bf0de8eaf89d1cf573a2c1cb5a9bb",
+    "alt": "Figure 9: a cartoon of a girl standing with her arms held out, and to her right a dog in the air leaping towards her; under the dog an arrow points left towards the girl, marked 2 m s⁻¹.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q6(a)(ii)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      160,
+      174,
+      382,
+      306
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q6-b-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q6-b-paper.png",
+    "md5": "314457eace049adc3411dc0d42100b4e",
+    "alt": "Figure 10: a row of five boxes, from left to right: Microwaves, A, Light, B, X-rays.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q6(b) — Give one property common to all regions of",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      150,
+      526,
+      446,
+      632
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q6-b-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q6-b-i-paper.png",
+    "md5": "314457eace049adc3411dc0d42100b4e",
+    "alt": "Figure 10: a row of five boxes, from left to right: Microwaves, A, Light, B, X-rays.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q6(b)(i)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      150,
+      526,
+      446,
+      632
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q6-b-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q6-b-ii-paper.png",
+    "md5": "314457eace049adc3411dc0d42100b4e",
+    "alt": "Figure 10: a row of five boxes, from left to right: Microwaves, A, Light, B, X-rays.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q6(b)(ii) — B",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      150,
+      526,
+      446,
+      632
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q6-b-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q6-b-2-paper.png",
+    "md5": "314457eace049adc3411dc0d42100b4e",
+    "alt": "Figure 10: a row of five boxes, from left to right: Microwaves, A, Light, B, X-rays.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q6(b) — Give one use of the electromagnetic waves found",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      150,
+      526,
+      446,
+      632
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q6-b-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q6-b-3-paper.png",
+    "md5": "314457eace049adc3411dc0d42100b4e",
+    "alt": "Figure 10: a row of five boxes, from left to right: Microwaves, A, Light, B, X-rays.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q6(b) — Describe how you could detect the electromagnetic waves",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      150,
+      526,
+      446,
+      632
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q6-c-2-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q6-c-2-scheme.png",
+    "md5": "925e1839cfa809cf0d0196265c8430bd",
+    "alt": "The marking scheme's field pattern: a dark sphere marked plus on the left and one marked minus on the right; curved lines run from the plus sphere to the minus sphere, bulging above and below, with a straight line between them, and further lines run out from the plus sphere and in to the minus sphere; the arrows point away from the plus sphere and towards the minus sphere.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q6(c) — Copy the diagram and sketch the electric field",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 13,
+    "sourceRect": [
+      322,
+      184,
+      486,
+      304
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q6-c-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q6-c-2-paper.png",
+    "md5": "6213a9f3097723f8ea5b45fafb8059d2",
+    "alt": "Figure 11: two small circles side by side with a gap between them, a plus sign in the left one and a minus sign in the right one.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q6(c) — Copy the diagram and sketch the electric field",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      222,
+      136,
+      366,
+      200
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q6-d-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q6-d-paper.png",
+    "md5": "8cb8dc83c20b199785350e0b2ce841e8",
+    "alt": "The paper's sentence for Q6(d): All radioactive isotopes decay with a certain half-life and emit nuclear radiation. The words radioactive and half-life are underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q6(d) — Explain the underlined terms",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      98,
+      392,
+      496,
+      412
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q7-b-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q7-b-paper.png",
+    "md5": "5b3f24905d13bb186deede76ec8a958f",
+    "alt": "The paper's line for Q7(b): How many (i) protons, (ii) neutrons, are in an atom of B, written with mass number 11 and atomic number 5?",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q7(b)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 7,
+    "sourceRect": [
+      98,
+      176,
+      402,
+      199
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q7-l-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q7-l-scheme.png",
+    "md5": "699190096a80e93ad81fd06b91134989",
+    "alt": "The marking scheme's completed equation: Na2SO3 + 2HCl → 2NaCl + SO2 + H2O, with the 2 before HCl, the 2NaCl, the SO2 and the H2O in bold. Under it: 2 HCl …3, 2 NaCl …3, SO2 …3, any two…2×3.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q7(l)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 15,
+    "sourceRect": [
+      40,
+      218,
+      548,
+      291
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q7-l-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q7-l-paper.png",
+    "md5": "61ea09f001746818dafccdf02d4da135",
+    "alt": "The paper's equation for Q7(l): Na2SO3 + HCl, an arrow, NaCl + a blank line + H2O.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q7(l)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 7,
+    "sourceRect": [
+      110,
+      594,
+      410,
+      616
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q7-o-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q7-o-paper.png",
+    "md5": "9decfe3c01fae2d6d69b577f2d4727c0",
+    "alt": "Figure 12: a structure drawn as a hexagon with a circle inside it, and a line from its top corner to the letters OH.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q7(o)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 7,
+    "sourceRect": [
+      474,
+      592,
+      536,
+      686
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q8-4-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q8-4-scheme.png",
+    "md5": "2e65dcaac8295bca9e69756bc79aabec",
+    "alt": "The marking scheme's two drawings. On the left, in dots and crosses: an F with seven dots around it, a plus sign, an F with seven crosses around it, an arrow, and the two F side by side with one dot and one cross between them, each F keeping its other six. On the right, in shells: two fluorine atoms, each a nucleus marked F inside two rings of electrons, an arrow, and the two atoms with their outer rings overlapping and two electrons in the overlap.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q8 — Describe, with the aid of a diagram, how",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 16,
+    "sourceRect": [
+      40,
+      402,
+      548,
+      472
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q8-6-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q8-6-paper.png",
+    "md5": "fe8c0bcfd791d7ab3290d7e7c90f5742",
+    "alt": "The paper's sentence for Q8: Fluorine is the element with the highest first ionisation energy in its group. The words first ionisation energy are underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q8 — Explain the underlined term",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      70,
+      254,
+      440,
+      273
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q9-a-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q9-a-3-paper.png",
+    "md5": "697edb5ff6dcb089d3ff04c1a57239a6",
+    "alt": "The paper's reaction for Q9(a): CuSO4(aq) + Mg(s), an arrow, Cu(s) + MgSO4(aq).",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q9(a) — Identify the substance oxidised in the following reaction",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      125,
+      466,
+      380,
+      493
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q9-a-4-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q9-a-4-paper.png",
+    "md5": "697edb5ff6dcb089d3ff04c1a57239a6",
+    "alt": "The paper's reaction for Q9(a): CuSO4(aq) + Mg(s), an arrow, Cu(s) + MgSO4(aq).",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q9(a) — What would you see happening during this reaction",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      125,
+      466,
+      380,
+      493
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q9-a-5-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q9-a-5-paper.png",
+    "md5": "9784222ba8b33576bdae1efe5f6b2d2c",
+    "alt": "The paper's reaction for Q9(a): CuO + H2, an arrow, a blank + a blank.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q9(a) — Copy and complete the following reaction",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      125,
+      543,
+      305,
+      564
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q9-a-6-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q9-a-6-paper.png",
+    "md5": "9784222ba8b33576bdae1efe5f6b2d2c",
+    "alt": "The paper's reaction for Q9(a): CuO + H2, an arrow, a blank + a blank.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q9(a) — Identify the oxidising agent in this reaction",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      125,
+      543,
+      305,
+      564
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q10-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q10-paper.png",
+    "md5": "b8701e38a2436592b47a635ca0fc74e0",
+    "alt": "The paper's sentence for Q10: In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution. The words standard solution are underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q10",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      70,
+      54,
+      452,
+      89
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q10-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q10-i-paper.png",
+    "md5": "210582152c0e4615c543d2144400c93b",
+    "alt": "Figure 13: two upright pieces of glassware. A, on the left, is a narrow tube with a bulb at its middle and a mark on the stem above the bulb; B, on the right, is a longer tube with a scale down its side and a tap near its foot.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q10(i)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      462,
+      98,
+      552,
+      318
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q10-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q10-ii-paper.png",
+    "md5": "210582152c0e4615c543d2144400c93b",
+    "alt": "Figure 13: two upright pieces of glassware. A, on the left, is a narrow tube with a bulb at its middle and a mark on the stem above the bulb; B, on the right, is a longer tube with a scale down its side and a tap near its foot.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q10(ii)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      462,
+      98,
+      552,
+      318
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q10-iii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q10-iii-paper.png",
+    "md5": "210582152c0e4615c543d2144400c93b",
+    "alt": "Figure 13: two upright pieces of glassware. A, on the left, is a narrow tube with a bulb at its middle and a mark on the stem above the bulb; B, on the right, is a longer tube with a scale down its side and a tap near its foot.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q10(iii)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      462,
+      98,
+      552,
+      318
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q10-vii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q10-vii-paper.png",
+    "md5": "40a4a98ecb2cf4e44cd713ab15b566b1",
+    "alt": "The paper's equation for Q10(vii): HCl + KOH, an arrow, a blank + a blank.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q10(vii)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      150,
+      400,
+      380,
+      420
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q10-viii-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q10-viii-scheme.png",
+    "md5": "2ab1754b54a885e1b7aa93aca9baffc7",
+    "alt": "The marking scheme's working: V1M1 over n1 = V2M2 over n2 / 3.6, …3; 22.5 × 0.16 over 1 = 20.0 × M2 over 1 / 20 M2, …3; (M2 =) 0.18 (mole/l) (0.18 – 0.2 (mole/l)), …3; [correct formula, incorrect substitution …6 max].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q10(viii)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 19,
+    "sourceRect": [
+      40,
+      678,
+      548,
+      786
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q11-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q11-paper.png",
+    "md5": "cb1bb8afd0e470b223945a14bc76fc22",
+    "alt": "The paper's sentence for Q11: Ethyne (acetylene) (C2H2) is the first member of a homologous series of hydrocarbons. The words homologous series and the word hydrocarbons are underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q11 — Explain the underlined terms",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      70,
+      463,
+      500,
+      483
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q11-3-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q11-3-scheme.png",
+    "md5": "4bbdefdd8cc3d2c29a7542e3c9146263",
+    "alt": "The marking scheme's structure: HC, three parallel lines for a triple bond, CH.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q11 — Sketch the structural formula of ethyne",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 20,
+    "sourceRect": [
+      300,
+      256,
+      364,
+      280
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2011-ol-q11-6-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q11-6-paper.png",
+    "md5": "a7ec13d4076203a181b5d1441eb7eb12",
+    "alt": "Figure 14: a funnel with a tap, holding a liquid labelled X, fitted through a stopper into a conical flask; drops fall from the funnel on to a dark solid at the bottom of the flask, labelled Y.",
+    "lettersVisible": [
+      "X",
+      "Y"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q11 — Name the liquid X and the solid Y",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      478,
+      552,
+      560,
+      714
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q12-a-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q12-a-i-paper.png",
+    "md5": "53bbb812650d199e0261cbe60d76862a",
+    "alt": "The paper's lines for Q12(a): Sodium and chlorine react together to form sodium chloride as follows: 2Na + Cl2, an arrow, 2NaCl.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q12(a)(i)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      98,
+      125,
+      452,
+      171
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q12-a-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q12-a-ii-paper.png",
+    "md5": "53bbb812650d199e0261cbe60d76862a",
+    "alt": "The paper's lines for Q12(a): Sodium and chlorine react together to form sodium chloride as follows: 2Na + Cl2, an arrow, 2NaCl.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q12(a)(ii)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      98,
+      125,
+      452,
+      171
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q12-b-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q12-b-paper.png",
+    "md5": "92ba028f771c1ec04b62ad8b8069778b",
+    "alt": "Figure 15: a funnel with a bulb, holding a liquid labelled A, fitted through a stopper into a round flask, its stem reaching down to pieces of a solid labelled B at the bottom of the flask. A tube leads from the side of the flask's neck across and down into an upright gas jar on the right.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q12(b) — Name the liquid A and the solid B",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      408,
+      308,
+      562,
+      480
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q12-b-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q12-b-2-paper.png",
+    "md5": "92ba028f771c1ec04b62ad8b8069778b",
+    "alt": "Figure 15: a funnel with a bulb, holding a liquid labelled A, fitted through a stopper into a round flask, its stem reaching down to pieces of a solid labelled B at the bottom of the flask. A tube leads from the side of the flask's neck across and down into an upright gas jar on the right.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q12(b) — Describe a test to show when the gas",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      408,
+      308,
+      562,
+      480
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q12-c-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q12-c-2-paper.png",
+    "md5": "0323ae3c9037aa26bb9398bd4d7bed69",
+    "alt": "Figure 16: a container of liquid with two black rods standing up through its base, the left one labelled electrode, joined underneath to a battery. An upturned tube stands over each rod with bubbles rising in it: the tube labelled A, on the left, holds more gas above its liquid than the tube labelled B, on the right.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q12(c) — Name a suitable metal used for the electrodes",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      396,
+      500,
+      544,
+      704
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q12-c-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q12-c-3-paper.png",
+    "md5": "0323ae3c9037aa26bb9398bd4d7bed69",
+    "alt": "Figure 16: a container of liquid with two black rods standing up through its base, the left one labelled electrode, joined underneath to a battery. An upturned tube stands over each rod with bubbles rising in it: the tube labelled A, on the left, holds more gas above its liquid than the tube labelled B, on the right.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q12(c) — Why is a small amount of sulfuric acid",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      396,
+      500,
+      544,
+      704
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q12-c-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q12-c-i-paper.png",
+    "md5": "0323ae3c9037aa26bb9398bd4d7bed69",
+    "alt": "Figure 16: a container of liquid with two black rods standing up through its base, the left one labelled electrode, joined underneath to a battery. An upturned tube stands over each rod with bubbles rising in it: the tube labelled A, on the left, holds more gas above its liquid than the tube labelled B, on the right.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q12(c)(i)",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      396,
+      500,
+      544,
+      704
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q12-c-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q12-c-ii-paper.png",
+    "md5": "0323ae3c9037aa26bb9398bd4d7bed69",
+    "alt": "Figure 16: a container of liquid with two black rods standing up through its base, the left one labelled electrode, joined underneath to a battery. An upturned tube stands over each rod with bubbles rising in it: the tube labelled A, on the left, holds more gas above its liquid than the tube labelled B, on the right.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q12(c)(ii) — gas B",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      396,
+      500,
+      544,
+      704
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q12-c-4-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q12-c-4-paper.png",
+    "md5": "0323ae3c9037aa26bb9398bd4d7bed69",
+    "alt": "Figure 16: a container of liquid with two black rods standing up through its base, the left one labelled electrode, joined underneath to a battery. An upturned tube stands over each rod with bubbles rising in it: the tube labelled A, on the left, holds more gas above its liquid than the tube labelled B, on the right.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q12(c) — Describe a test to identify gas A",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      396,
+      500,
+      544,
+      704
+    ]
+  },
+  "physics-and-chemistry-2011-ol-q12-c-5-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2011-ol-q12-c-5-paper.png",
+    "md5": "0323ae3c9037aa26bb9398bd4d7bed69",
+    "alt": "Figure 16: a container of liquid with two black rods standing up through its base, the left one labelled electrode, joined underneath to a battery. An upturned tube stands over each rod with bubbles rising in it: the tube labelled A, on the left, holds more gas above its liquid than the tube labelled B, on the right.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2011 OL Q12(c) — Explain why one of the gases is produced",
+    "year": 2011,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2011 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      396,
+      500,
+      544,
+      704
+    ]
+  }
+}

@@ -1,0 +1,662 @@
+{
+  "status": "Original-stack inspection; no repaired stack accepted",
+  "sheets": {
+    "1": {
+      "sha256": "7468a2977d5fa79975b5c27c8a2cca35fe6a27ae3dd16e96efc058bd469ff6ea",
+      "findings": {
+        "pc-2025-hl-q1-e": "Remove exam header; keep drawing labels with the complete diagram.",
+        "pc-2025-hl-q3-b-i": "Graph absent except horizontal axis labels; restore full graph.",
+        "pc-2025-hl-q4-a-v": "Table shows only volume row; restore pressure row and full own calculation data.",
+        "pc-2025-hl-q5-a-i": "Unneeded circuit for definition.",
+        "pc-2025-hl-q5-a-v": "Own graph verification context needs measured R/V data.",
+        "pc-2025-hl-q5-a-vi": "Own graph slope task needs measured R/V data.",
+        "pc-2025-hl-q5-a-vii": "Missing R/V table needed to identify inconsistent point."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2025-hl-q1-e",
+        "pc-2025-hl-q3-b-i",
+        "pc-2025-hl-q4-a-iii",
+        "pc-2025-hl-q4-a-v",
+        "pc-2025-hl-q5-a-i",
+        "pc-2025-hl-q5-a-iv",
+        "pc-2025-hl-q5-a-v",
+        "pc-2025-hl-q5-a-vi",
+        "pc-2025-hl-q5-a-vii"
+      ]
+    },
+    "2": {
+      "sha256": "e40597b12862b8b9d9d2ccacaacd6ac4f231c03f82f0849f58c5f53f7ff7fbb3",
+      "findings": {
+        "pc-2025-hl-q5-a-viii": "Missing R/V table for inconsistency; retain explanatory context.",
+        "pc-2025-hl-q6-b-i": "Remove exam any-two instructions; retain spectrum.",
+        "pc-2025-hl-q6-b-iv": "Keep spectrum as wavelength-order evidence; remove exam instructions.",
+        "pc-2025-hl-q6-b-ii": "Unneeded spectrum for speed of X-rays.",
+        "pc-2025-hl-q6-b-vi": "Unneeded spectrum; retain photoelectric-effect context.",
+        "pc-2025-hl-q6-b-vii": "Unneeded spectrum; wavelength remains on own question.",
+        "pc-2025-hl-q6-b-viii": "Unneeded spectrum; restore preceding wavelength for photon energy.",
+        "pc-2025-hl-q6-c-i": "Unneeded coils for definition."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2025-hl-q5-a-viii",
+        "pc-2025-hl-q6-b-i",
+        "pc-2025-hl-q6-b-ii",
+        "pc-2025-hl-q6-b-iv",
+        "pc-2025-hl-q6-b-vi",
+        "pc-2025-hl-q6-b-vii",
+        "pc-2025-hl-q6-b-viii",
+        "pc-2025-hl-q6-c-i",
+        "pc-2025-hl-q6-c-ii",
+        "pc-2025-hl-q6-c-iii"
+      ]
+    },
+    "3": {
+      "sha256": "259091de23d767a6bdb4620867e545f0cca5444bd53d6bc769b398d40c6528b6",
+      "findings": {
+        "pc-2025-hl-q6-c-v": "Remove following right-hand-rule lead-in/diagram and section mark.",
+        "pc-2025-hl-q6-c-vi": "Remove unrelated coils; keep own hand with complete right-hand-rule lead-in and no section mark."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2025-hl-q6-c-iv",
+        "pc-2025-hl-q6-c-v",
+        "pc-2025-hl-q6-c-vi"
+      ]
+    },
+    "4": {
+      "sha256": "49f3ed7694224bd0235acb3f216da8f94b1101d1b37e1385c55a65979c1e5297",
+      "findings": {
+        "pc-2025-hl-q6-c-vii": "Remove unrelated coils; keep own hand with complete lead-in and no section mark.",
+        "pc-2025-hl-q10-b-iv": "Trim section mark; cell diagrams readable and needed.",
+        "pc-2025-hl-q11-a-iii": "Remove unnecessary apparatus, retain ethene-over-water context."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2025-hl-q6-c-vii",
+        "pc-2025-hl-q10-b-i",
+        "pc-2025-hl-q10-b-ii",
+        "pc-2025-hl-q10-b-iv",
+        "pc-2025-hl-q11-a-ii",
+        "pc-2025-hl-q11-a-iii"
+      ]
+    },
+    "5": {
+      "sha256": "4a2c56046fa20e0197a578335f11fbbdba6eb54ca539e4a064ea3621fc039db5",
+      "findings": {
+        "pc-2025-hl-q11-a-iv": "Unneeded apparatus; retain acidified KMnO4 observation context.",
+        "pc-2025-hl-q11-a-v": "Unneeded apparatus; retain acidified KMnO4 context.",
+        "pc-2025-hl-q11-a-vi": "Unneeded apparatus for ethene combustion.",
+        "pc-2025-hl-q11-b-iii": "Keep reaction flow; check precise preceding A/B molecule instruction is included.",
+        "pc-2025-ol-q1-h": "Remove question header and following waveform X arrow.",
+        "pc-2025-ol-q1-j": "Remove question header; waveform itself complete."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2025-hl-q11-a-iv",
+        "pc-2025-hl-q11-a-v",
+        "pc-2025-hl-q11-a-vi",
+        "pc-2025-hl-q11-b-iii",
+        "pc-2025-ol-q1-h",
+        "pc-2025-ol-q1-j"
+      ]
+    },
+    "6": {
+      "sha256": "be70480b3f882f047ad277f799e746cdc9791d7cd3f921f45958dec110f67da4",
+      "findings": {
+        "pc-2025-ol-q1-l": "Remove unrelated waveform and exam header entirely.",
+        "pc-2025-ol-q2-b-i": "Unneeded decorative athlete; retain all numeric data.",
+        "pc-2025-ol-q2-b-ii": "Unneeded decorative athlete; retain all numeric data.",
+        "pc-2025-ol-q2-b-iii": "Unneeded decorative athlete; retain all numeric data.",
+        "pc-2025-ol-q3-a-i": "Keep own underline context, remove unneeded ray diagram and section mark.",
+        "pc-2025-ol-q3-a-ii": "Unneeded mirror diagram and section mark; trim own context."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2025-ol-q1-l",
+        "pc-2025-ol-q2-b-i",
+        "pc-2025-ol-q2-b-ii",
+        "pc-2025-ol-q2-b-iii",
+        "pc-2025-ol-q3-a-i",
+        "pc-2025-ol-q3-a-ii"
+      ]
+    },
+    "7": {
+      "sha256": "8952bf7e7a9f100fdb8a4e7cc5ab3b4901007509172e0bc8a5ca3cd48e509668",
+      "findings": {
+        "pc-2025-ol-q3-a-iii": "Retain required ray diagram; trim section mark.",
+        "pc-2025-ol-q3-b-ii": "Remove duplicated mirror slice and sliver of preceding ask.",
+        "pc-2025-ol-q3-c-ii": "Trim section mark.",
+        "pc-2025-ol-q4-b-iii": "Trim section mark; full data table present."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2025-ol-q3-a-iii",
+        "pc-2025-ol-q3-b-ii",
+        "pc-2025-ol-q3-c-i",
+        "pc-2025-ol-q3-c-ii",
+        "pc-2025-ol-q4-b-ii",
+        "pc-2025-ol-q4-b-iii",
+        "pc-2025-ol-q5-a-i"
+      ]
+    },
+    "8": {
+      "sha256": "e0efdd694081ffbed5880b23abaeaf1bd4e3a48692cda9239778c66392cc719b",
+      "findings": {
+        "pc-2025-ol-q5-b-v": "Remove irrelevant Ohm-law word bank in text and cut; retain circuit/data.",
+        "pc-2025-ol-q6-b-ii": "Remove exam header and decorative air-fryer photograph; retain complete energy/time table and context.",
+        "pc-2025-ol-q7-a": "Remove exam header; retain orbital."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2025-ol-q5-a-ii",
+        "pc-2025-ol-q5-b-v",
+        "pc-2025-ol-q6-b-ii",
+        "pc-2025-ol-q7-a"
+      ]
+    },
+    "9": {
+      "sha256": "ec64d57b8973186c4ad6b5bc6eedfb510e4e86279592446da6a7793155daa714",
+      "findings": {
+        "pc-2025-ol-q9-b-ii": "Remove unnecessary electrolysis apparatus and duplicate slice.",
+        "pc-2025-ol-q9-b-iv": "Keep apparatus needed to name gases; trim section mark."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2025-ol-q9-b-ii",
+        "pc-2025-ol-q9-b-iv"
+      ]
+    },
+    "10": {
+      "sha256": "ae68c076c4ac54f3a3bf47165c61d249a98cbe966ea22f8c06e97e12c2947fdc",
+      "findings": {
+        "pc-2025-ol-q9-b-v": "Keep diagram identifying gas A; trim section mark.",
+        "pc-2025-ol-q12-a-i": "Remove exam header.",
+        "pc-2025-ol-q12-a-ii": "Unneeded apparatus for catalyst definition.",
+        "pc-2025-ol-q12-a-iii": "Unneeded apparatus for oxygen test.",
+        "pc-2025-ol-q12-a-iv": "Unneeded apparatus for oxygen use."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2025-ol-q9-b-v",
+        "pc-2025-ol-q12-a-i",
+        "pc-2025-ol-q12-a-ii",
+        "pc-2025-ol-q12-a-iii",
+        "pc-2025-ol-q12-a-iv"
+      ]
+    },
+    "11": {
+      "sha256": "e2c261fc8877d09891af0fc3e27e4f3338cfead83352c2ff5cb30f9c1da5ba60",
+      "findings": {
+        "pc-2025-ol-q12-b-i": "Remove exam header; table and complete word bank needed.",
+        "pc-2026-hl-q1-m": "Remove exam header; retain current direction diagram.",
+        "pc-2026-hl-q3-b-i": "Table unnecessary for apparatus drawing; retain experimental setup context.",
+        "pc-2026-hl-q3-b-iv": "Trim section mark; complete table present."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2025-ol-q12-b-i",
+        "pc-2026-hl-q1-m",
+        "pc-2026-hl-q3-b-i",
+        "pc-2026-hl-q3-b-ii",
+        "pc-2026-hl-q3-b-iii",
+        "pc-2026-hl-q3-b-iv"
+      ]
+    },
+    "12": {
+      "sha256": "b230b598c170aa4653fa5a43a137ba4f39c14355dbc6d253690bfd66748e8aec",
+      "findings": {
+        "pc-2026-hl-q3-c-iv": "Trim section mark; preserve complete refraction diagram ink.",
+        "pc-2026-hl-q4-c": "Trim section mark; joint card keeps all source-priced asks and graph.",
+        "pc-2026-hl-q5-b-v": "Trim section mark; complete table present."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-hl-q3-c-iv",
+        "pc-2026-hl-q4-c",
+        "pc-2026-hl-q5-b-i",
+        "pc-2026-hl-q5-b-ii",
+        "pc-2026-hl-q5-b-iii",
+        "pc-2026-hl-q5-b-iv",
+        "pc-2026-hl-q5-b-v",
+        "pc-2026-hl-q5-c-i",
+        "pc-2026-hl-q5-c-ii"
+      ]
+    },
+    "13": {
+      "sha256": "c90f236f8a9541faa48141b14788577dc487154dd013d47dece0577f9699ebb6",
+      "findings": {
+        "pc-2026-hl-q5-c-iii": "Trim section mark; complete own circuit retained.",
+        "pc-2026-hl-q6-b-ii": "Remove exam header; retain complete decay table."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-hl-q5-c-iii",
+        "pc-2026-hl-q6-b-ii",
+        "pc-2026-hl-q6-c-iii",
+        "pc-2026-hl-q6-d-iv"
+      ]
+    },
+    "14": {
+      "sha256": "0926507591ce41e364072cdb6c9ed9676ffaca48cfa2a20b4fcf7f00438dd515",
+      "findings": {
+        "pc-2026-hl-q9-b": "Remove clipped and duplicated decorative spray bottle, stray cm3 and section mark; retain complete indicator table and source acid/base context.",
+        "pc-2026-hl-q9-c-i": "Remove clipped bottle; retain titration data/units.",
+        "pc-2026-hl-q9-c-ii": "Remove clipped bottle and stray sliver; retain concentration and average-titre inputs.",
+        "pc-2026-hl-q9-c-iii": "Remove clipped bottle, restore full reaction/dilute-volume data.",
+        "pc-2026-hl-q9-c-iv": "Remove clipped bottle, restore full reaction/dilute-volume data."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-hl-q9-b",
+        "pc-2026-hl-q9-c-i",
+        "pc-2026-hl-q9-c-ii",
+        "pc-2026-hl-q9-c-iii",
+        "pc-2026-hl-q9-c-iv"
+      ]
+    },
+    "15": {
+      "sha256": "ca8bf9052d143ab15b726bf119fa1c4a78b7ad939fbc7f203515023c959c965b",
+      "findings": {
+        "pc-2026-hl-q9-c-v": "Remove clipped bottle/section mark and restore original dilution quantities for concentration.",
+        "pc-2026-hl-q10-b-i": "Unneeded copper apparatus for law definition."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-hl-q9-c-v",
+        "pc-2026-hl-q10-b-i"
+      ]
+    },
+    "16": {
+      "sha256": "4ba1806217a9a611f6dccc011280288ccf6aaa547d54d310ada0e9f1d7e41d7f",
+      "findings": {
+        "pc-2026-hl-q10-b-ii": "Unneeded copper apparatus for energy-conversion question.",
+        "pc-2026-hl-q10-b-iii": "Unneeded copper apparatus for sulfate ion dissociation."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-hl-q10-b-ii",
+        "pc-2026-hl-q10-b-iii"
+      ]
+    },
+    "17": {
+      "sha256": "f7d438f1bae810ed1e1949a96e0a83cffcd74f53967441cb54c954d210c0b17d",
+      "findings": {
+        "pc-2026-hl-q10-b-iv": "Keep setup required to identify electrode.",
+        "pc-2026-hl-q10-b-v": "Keep purification setup; make copper-sulfate electrolyte context explicit from preceding source."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-hl-q10-b-iv",
+        "pc-2026-hl-q10-b-v"
+      ]
+    },
+    "18": {
+      "sha256": "16280a922a8d843a31934b597fff0f61d22450612b4d3f6bd9acf85072bd178f",
+      "findings": {
+        "pc-2026-hl-q10-b-vi": "Retain purification setup with the complete silver/gold impurity lead-in. Withdraw proposed picture removal.",
+        "pc-2026-hl-q10-b-vii": "Retain purification setup and blue-colour observation; trim section mark. Withdraw proposed picture removal.",
+        "pc-2026-hl-q11-a-ii": "Restore whole A\u2013D table including missing A row, trim section mark.",
+        "pc-2026-hl-q11-c-ii": "Fix truncated lead-in ending using the; own preparation context needs actual source materials.",
+        "pc-2026-hl-q11-c-iii": "Remove broken and unnecessary printed setup crop, retain complete source term context."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-hl-q10-b-vi",
+        "pc-2026-hl-q10-b-vii",
+        "pc-2026-hl-q11-a-ii",
+        "pc-2026-hl-q11-c-ii",
+        "pc-2026-hl-q11-c-iii"
+      ]
+    },
+    "19": {
+      "sha256": "5d6f58e5683f59498b7a1064e4a5929500b6a575dd3f5c0463c4c0ef4a3ad9b2",
+      "findings": {
+        "pc-2026-hl-q11-c-iv": "Remove truncated preparation crop, retain own ethyne test context.",
+        "pc-2026-hl-q11-c-v": "Remove truncated preparation crop, retain own ethyne context.",
+        "pc-2026-hl-q11-d-iv": "Restore A\u2013D identity table for compounds B/C forming ester G.",
+        "pc-2026-hl-q11-d-v": "Restore ester lead-in and A\u2013D table, trim section mark."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-hl-q11-c-iv",
+        "pc-2026-hl-q11-c-v",
+        "pc-2026-hl-q11-d-i",
+        "pc-2026-hl-q11-d-ii",
+        "pc-2026-hl-q11-d-iii",
+        "pc-2026-hl-q11-d-iv",
+        "pc-2026-hl-q11-d-v"
+      ]
+    },
+    "20": {
+      "sha256": "c2710ace27270e8510b55b73b78e0c68b422b46ddc2c73ece688d45cbee79e20",
+      "findings": {
+        "pc-2026-ol-q1-f": "Remove neighbouring tiger and exam header; retain complete wavefront/gap diagram.",
+        "pc-2026-ol-q2-b-v": "Unneeded velocity table; retain e-scooter context.",
+        "pc-2026-ol-q3-a-i": "Unneeded ray diagram for refraction definition."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-ol-q1-f",
+        "pc-2026-ol-q2-b-i",
+        "pc-2026-ol-q2-b-ii",
+        "pc-2026-ol-q2-b-iii",
+        "pc-2026-ol-q2-b-iv",
+        "pc-2026-ol-q2-b-v",
+        "pc-2026-ol-q3-a-i",
+        "pc-2026-ol-q3-a-ii"
+      ]
+    },
+    "21": {
+      "sha256": "c7ad54706531175f0b6a9175c0f609fe9744b22d532ac31a2d97ad6d950c637b",
+      "findings": {
+        "pc-2026-ol-q3-a-iii": "Can remove diagram if all stated angles/data stay available as exact source text.",
+        "pc-2026-ol-q3-b-ii": "Unneeded fibre drawing; retain optical-fibre context.",
+        "pc-2026-ol-q3-c-ii": "Unneeded lens drawing; retain f and u numerical context.",
+        "pc-2026-ol-q3-c-iii": "Unneeded lens drawing; retain f and u numerical context.",
+        "pc-2026-ol-q4-b-iv": "Unneeded calibration table; retain mercury context."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-ol-q3-a-iii",
+        "pc-2026-ol-q3-b-i",
+        "pc-2026-ol-q3-b-ii",
+        "pc-2026-ol-q3-c-i",
+        "pc-2026-ol-q3-c-ii",
+        "pc-2026-ol-q3-c-iii",
+        "pc-2026-ol-q4-b-i",
+        "pc-2026-ol-q4-b-ii",
+        "pc-2026-ol-q4-b-iii",
+        "pc-2026-ol-q4-b-iv"
+      ]
+    },
+    "22": {
+      "sha256": "c8d364416214faa71998df5ebf80f2f1ceff6838342ddfa58d3bc1abf019ad7b",
+      "findings": {
+        "pc-2026-ol-q5-b-i": "Remove following capacitor diagram; retain every word-bank option and complete fill-in statement."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-ol-q5-b-i"
+      ]
+    },
+    "23": {
+      "sha256": "76243a006ab1983b65407e78acc2cb0a4773ba20904192cfd62a7aa306af028a",
+      "findings": {
+        "pc-2026-ol-q5-b-ii": "Remove unrelated Coulomb word bank; retain plate lead-in and diagram."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-ol-q5-b-ii"
+      ]
+    },
+    "24": {
+      "sha256": "d01727f7c5b92d66bee3524de3f9dc9acea6a94b977d3cb73608a1b16a6f89dd",
+      "findings": {
+        "pc-2026-ol-q5-b-iii": "Remove unrelated word bank, restore missing charged parallel-plate lead-in; keep own diagram."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-ol-q5-b-iii"
+      ]
+    },
+    "25": {
+      "sha256": "ec8c6b92f4842907987d3fb9fe63375f07ed47dcfc9238451c028c287bc9ab3e",
+      "findings": {
+        "pc-2026-ol-q5-b-iv": "Remove unrelated word bank and unneeded plates; complete capacitance question stands alone.",
+        "pc-2026-ol-q6-c-i": "Remove following kinetic-theory lead-in, retain full A\u2013H table and all eight terms.",
+        "pc-2026-ol-q6-c-ii": "Remove preceding table; retain kinetic-theory context.",
+        "pc-2026-ol-q8-a-i": "Keep table plus cited Formulae and Tables reference; external booklet data must be available to student."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-ol-q5-b-iv",
+        "pc-2026-ol-q6-c-i",
+        "pc-2026-ol-q6-c-ii",
+        "pc-2026-ol-q8-a-i"
+      ]
+    },
+    "26": {
+      "sha256": "c29de3b36e912608284d027ca1109871ab334dfd5f03cf07321402dc79ac011c",
+      "findings": {
+        "pc-2026-ol-q8-a-ii": "Retain own table; Formulae and Tables reference needs available underlying data.",
+        "pc-2026-ol-q8-a-iii": "Remove unneeded Li/Cl table for general group question.",
+        "pc-2026-ol-q8-a-v": "Remove unneeded Li/Cl table for definition.",
+        "pc-2026-ol-q8-a-vi": "Trim section mark; ensure needed ionisation-energy data available."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-ol-q8-a-ii",
+        "pc-2026-ol-q8-a-iii",
+        "pc-2026-ol-q8-a-iv",
+        "pc-2026-ol-q8-a-v",
+        "pc-2026-ol-q8-a-vi"
+      ]
+    },
+    "27": {
+      "sha256": "66873da4b8c15bf98d92a35342f8246737f0c3dd5c604b153d76e543b77514e1",
+      "findings": {
+        "pc-2026-ol-q8-b-i": "Remove following crystal diagram; restore own electronegativity data/reference.",
+        "pc-2026-ol-q8-b-ii": "Remove following crystal diagram; exact LiCl dot-cross ask remains."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-ol-q8-b-i",
+        "pc-2026-ol-q8-b-ii"
+      ]
+    },
+    "28": {
+      "sha256": "19e44774fdbbbb6ca5012dccdad3b4078a00915f8dd5bcd222158c7dd467fb1e",
+      "findings": {
+        "pc-2026-ol-q8-b-iii": "Keep crystal drawing and complete own lead-in; remove unrelated earlier heading if unnecessary.",
+        "pc-2026-ol-q9-a-ii": "Keep incomplete reaction and exact conditions; CuO apparatus can be removed from this equation task.",
+        "pc-2026-ol-q9-a-iii": "Remove unrelated CuO apparatus/lead-in; retain own magnesium/steam equation."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-ol-q8-b-iii",
+        "pc-2026-ol-q9-a-ii",
+        "pc-2026-ol-q9-a-iii"
+      ]
+    },
+    "29": {
+      "sha256": "d919f65f43a1b3d41c96ef965faf127ce9ce56151e9613693dca4db172662e20",
+      "findings": {
+        "pc-2026-ol-q10-a-i": "Remove unnecessary standard-solution bottle for definition."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-ol-q10-a-i"
+      ]
+    },
+    "30": {
+      "sha256": "eeb690407aeee6175208dfe2f45d2e0bb8b214e4eb846a49e7ec1076e26befd0",
+      "findings": {
+        "pc-2026-ol-q10-a-ii": "Retain label/pictogram; remove duplicated bottom bottle slice."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-ol-q10-a-ii"
+      ]
+    },
+    "31": {
+      "sha256": "bdb059ca08a5d0eef5e049a88614d5b5088b8483b1730ee57ddc40e34d217b5a",
+      "findings": {
+        "pc-2026-ol-q10-a-iii": "Retain hazard label as relevant PPE context; remove duplicate slice and section mark."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-ol-q10-a-iii",
+        "pc-2026-ol-q11-a-iv",
+        "pc-2026-ol-q11-a-v",
+        "pc-2026-ol-q11-a-vii"
+      ]
+    },
+    "32": {
+      "sha256": "00d01b49f7509a5712ee3b1d71e5ac67f39a48898601b1b3f0724f67182f95d8",
+      "findings": {
+        "pc-2026-ol-q12-a-iii": "Retain setup demonstrating gas collection; remove exam instructions.",
+        "pc-2026-ol-q12-a-iv": "Unneeded preparation apparatus for CO2 test.",
+        "pc-2026-ol-q12-a-v": "Unneeded preparation apparatus for acidic-gas test; remove exam instructions and section mark."
+      },
+      "otherVisibleStacks": "No additional geometry defect seen",
+      "cards": [
+        "pc-2026-ol-q12-a-iii",
+        "pc-2026-ol-q12-a-iv",
+        "pc-2026-ol-q12-a-v",
+        "pc-2026-ol-q12-c-i",
+        "pc-2026-ol-q12-c-ii"
+      ]
+    }
+  },
+  "all146StacksPersonallyInspected": true,
+  "repairStatus": "Preparation only: no production changes and no replacement accepted",
+  "reviewedIds": [
+    "pc-2025-hl-q1-e",
+    "pc-2025-hl-q10-b-i",
+    "pc-2025-hl-q10-b-ii",
+    "pc-2025-hl-q10-b-iv",
+    "pc-2025-hl-q11-a-ii",
+    "pc-2025-hl-q11-a-iii",
+    "pc-2025-hl-q11-a-iv",
+    "pc-2025-hl-q11-a-v",
+    "pc-2025-hl-q11-a-vi",
+    "pc-2025-hl-q11-b-iii",
+    "pc-2025-hl-q3-b-i",
+    "pc-2025-hl-q4-a-iii",
+    "pc-2025-hl-q4-a-v",
+    "pc-2025-hl-q5-a-i",
+    "pc-2025-hl-q5-a-iv",
+    "pc-2025-hl-q5-a-v",
+    "pc-2025-hl-q5-a-vi",
+    "pc-2025-hl-q5-a-vii",
+    "pc-2025-hl-q5-a-viii",
+    "pc-2025-hl-q6-b-i",
+    "pc-2025-hl-q6-b-ii",
+    "pc-2025-hl-q6-b-iv",
+    "pc-2025-hl-q6-b-vi",
+    "pc-2025-hl-q6-b-vii",
+    "pc-2025-hl-q6-b-viii",
+    "pc-2025-hl-q6-c-i",
+    "pc-2025-hl-q6-c-ii",
+    "pc-2025-hl-q6-c-iii",
+    "pc-2025-hl-q6-c-iv",
+    "pc-2025-hl-q6-c-v",
+    "pc-2025-hl-q6-c-vi",
+    "pc-2025-hl-q6-c-vii",
+    "pc-2025-ol-q1-h",
+    "pc-2025-ol-q1-j",
+    "pc-2025-ol-q1-l",
+    "pc-2025-ol-q12-a-i",
+    "pc-2025-ol-q12-a-ii",
+    "pc-2025-ol-q12-a-iii",
+    "pc-2025-ol-q12-a-iv",
+    "pc-2025-ol-q12-b-i",
+    "pc-2025-ol-q2-b-i",
+    "pc-2025-ol-q2-b-ii",
+    "pc-2025-ol-q2-b-iii",
+    "pc-2025-ol-q3-a-i",
+    "pc-2025-ol-q3-a-ii",
+    "pc-2025-ol-q3-a-iii",
+    "pc-2025-ol-q3-b-ii",
+    "pc-2025-ol-q3-c-i",
+    "pc-2025-ol-q3-c-ii",
+    "pc-2025-ol-q4-b-ii",
+    "pc-2025-ol-q4-b-iii",
+    "pc-2025-ol-q5-a-i",
+    "pc-2025-ol-q5-a-ii",
+    "pc-2025-ol-q5-b-v",
+    "pc-2025-ol-q6-b-ii",
+    "pc-2025-ol-q7-a",
+    "pc-2025-ol-q9-b-ii",
+    "pc-2025-ol-q9-b-iv",
+    "pc-2025-ol-q9-b-v",
+    "pc-2026-hl-q1-m",
+    "pc-2026-hl-q10-b-i",
+    "pc-2026-hl-q10-b-ii",
+    "pc-2026-hl-q10-b-iii",
+    "pc-2026-hl-q10-b-iv",
+    "pc-2026-hl-q10-b-v",
+    "pc-2026-hl-q10-b-vi",
+    "pc-2026-hl-q10-b-vii",
+    "pc-2026-hl-q11-a-ii",
+    "pc-2026-hl-q11-c-ii",
+    "pc-2026-hl-q11-c-iii",
+    "pc-2026-hl-q11-c-iv",
+    "pc-2026-hl-q11-c-v",
+    "pc-2026-hl-q11-d-i",
+    "pc-2026-hl-q11-d-ii",
+    "pc-2026-hl-q11-d-iii",
+    "pc-2026-hl-q11-d-iv",
+    "pc-2026-hl-q11-d-v",
+    "pc-2026-hl-q3-b-i",
+    "pc-2026-hl-q3-b-ii",
+    "pc-2026-hl-q3-b-iii",
+    "pc-2026-hl-q3-b-iv",
+    "pc-2026-hl-q3-c-iv",
+    "pc-2026-hl-q4-c",
+    "pc-2026-hl-q5-b-i",
+    "pc-2026-hl-q5-b-ii",
+    "pc-2026-hl-q5-b-iii",
+    "pc-2026-hl-q5-b-iv",
+    "pc-2026-hl-q5-b-v",
+    "pc-2026-hl-q5-c-i",
+    "pc-2026-hl-q5-c-ii",
+    "pc-2026-hl-q5-c-iii",
+    "pc-2026-hl-q6-b-ii",
+    "pc-2026-hl-q6-c-iii",
+    "pc-2026-hl-q6-d-iv",
+    "pc-2026-hl-q9-b",
+    "pc-2026-hl-q9-c-i",
+    "pc-2026-hl-q9-c-ii",
+    "pc-2026-hl-q9-c-iii",
+    "pc-2026-hl-q9-c-iv",
+    "pc-2026-hl-q9-c-v",
+    "pc-2026-ol-q1-f",
+    "pc-2026-ol-q10-a-i",
+    "pc-2026-ol-q10-a-ii",
+    "pc-2026-ol-q10-a-iii",
+    "pc-2026-ol-q11-a-iv",
+    "pc-2026-ol-q11-a-v",
+    "pc-2026-ol-q11-a-vii",
+    "pc-2026-ol-q12-a-iii",
+    "pc-2026-ol-q12-a-iv",
+    "pc-2026-ol-q12-a-v",
+    "pc-2026-ol-q12-c-i",
+    "pc-2026-ol-q12-c-ii",
+    "pc-2026-ol-q2-b-i",
+    "pc-2026-ol-q2-b-ii",
+    "pc-2026-ol-q2-b-iii",
+    "pc-2026-ol-q2-b-iv",
+    "pc-2026-ol-q2-b-v",
+    "pc-2026-ol-q3-a-i",
+    "pc-2026-ol-q3-a-ii",
+    "pc-2026-ol-q3-a-iii",
+    "pc-2026-ol-q3-b-i",
+    "pc-2026-ol-q3-b-ii",
+    "pc-2026-ol-q3-c-i",
+    "pc-2026-ol-q3-c-ii",
+    "pc-2026-ol-q3-c-iii",
+    "pc-2026-ol-q4-b-i",
+    "pc-2026-ol-q4-b-ii",
+    "pc-2026-ol-q4-b-iii",
+    "pc-2026-ol-q4-b-iv",
+    "pc-2026-ol-q5-b-i",
+    "pc-2026-ol-q5-b-ii",
+    "pc-2026-ol-q5-b-iii",
+    "pc-2026-ol-q5-b-iv",
+    "pc-2026-ol-q6-c-i",
+    "pc-2026-ol-q6-c-ii",
+    "pc-2026-ol-q8-a-i",
+    "pc-2026-ol-q8-a-ii",
+    "pc-2026-ol-q8-a-iii",
+    "pc-2026-ol-q8-a-iv",
+    "pc-2026-ol-q8-a-v",
+    "pc-2026-ol-q8-a-vi",
+    "pc-2026-ol-q8-b-i",
+    "pc-2026-ol-q8-b-ii",
+    "pc-2026-ol-q8-b-iii",
+    "pc-2026-ol-q9-a-ii",
+    "pc-2026-ol-q9-a-iii"
+  ]
+}

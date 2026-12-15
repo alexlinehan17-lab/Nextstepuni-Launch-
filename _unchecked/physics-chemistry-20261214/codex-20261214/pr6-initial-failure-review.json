@@ -1,0 +1,14 @@
+{
+  "actualDefect": "pc-2013-hl-q9-e: 7 rows; fix and rerun required",
+  "sparseAssetFailures": 37,
+  "missingFunctionsModules": 13,
+  "passing": [
+    "typecheck",
+    "lint"
+  ],
+  "logs": {
+    "pr6-subject-suite.log": "b2511e9e162c0eb75e205f8dfee81ae3fe588862f62fd2073bbd210498a22757",
+    "pr6-typecheck-test.log": "9b335b9fa97cbfab6f7d0afd7e793645479639c5e66bf26c05b1011182d05259"
+  },
+  "fullLatestHeadCIRequired": true
+}

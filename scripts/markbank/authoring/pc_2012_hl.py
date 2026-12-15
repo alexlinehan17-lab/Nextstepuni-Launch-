@@ -655,8 +655,16 @@ LEDGER['Q6(a)']['split'][2]['rows']=[_region(14,[(54,502,121,540)],3,route='form
 LEDGER['Q6(b)']['split'][3]['rows'][1]=_region(15,[(54,359,222,391)],3,route='f',note='[incorrect multiple (–1)]')
 LEDGER['Q6(c)(ii)']['split'][3]['rows']=[_region(16,[(54,667,102,704)],3),_region(16,[(54,702,160,737)],3,note='[inverted, 22 turns ….3]')]
 for _g in LEDGER['Q8(d)']['split'][1:]:
-    _g['stem']=[LEDGER['Q8(d)']['split'][0]['question']]
+    # Keep the source's description of the bonds without repeating the
+    # separately priced instruction to identify them.
+    _g['stem']=[LEDGER['Q8(d)']['split'][0]['question'].split('the type of ',1)[1]]
     _g['qfigure']=_FIG12
 LEDGER['Q9(f)(i)']['rows'][0]=_region(23,[(106,231,500,264)],3)
 LEDGER['Q9(g)']['rows'][0]=_region(23,[(83,426,151,459)],3,route='formula')
 LEDGER['Q12(b)']['split'][2]['stem']=['according to Brønsted-Lowry theory.']
+
+# Keep every given quantity, but remove a preceding calculation instruction.
+LEDGER['Q6(a)']['split'][3]['stem']=[LEDGER['Q6(a)']['split'][2]['question'].removeprefix('Calculate ')]
+_g=LEDGER['Q6(b)']['split'][4]
+_g['stem']=[LEDGER['Q6(b)']['split'][3]['question'].split('the energy of ',1)[1]]
+_g['qfigure']=dict(_g['qfigure'],rect=(189,256,441,272),alt='The printed photon context, with the words monochromatic light underlined; the preceding calculation instruction is omitted.')

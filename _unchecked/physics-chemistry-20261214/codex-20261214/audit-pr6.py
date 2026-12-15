@@ -25,7 +25,8 @@ for k in figs:
     f=catalog[k];p=R/'public'/f['src'].lstrip('/')
     assert p.exists() and hashlib.md5(p.read_bytes()).hexdigest()==f['md5'],(k,'figure bytes')
 choices=equal_old('scripts/markbank/pictures/page-choices.json')
-assert len(choices)==28 and choices<=added
+assert len(choices)==27 and choices<=added
+assert "pc-2013-hl-q8-b-5" not in choices
 def resolved(d):
     return {cid:[[v[0],[d['cuts'][i] for i in v[1]],
                   {p:d['previews'][i] for p,i in v[2].items()} if len(v)>2 else {}]

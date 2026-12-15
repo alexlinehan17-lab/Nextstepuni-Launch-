@@ -716,8 +716,8 @@
  },
  "physics-and-chemistry-2012-hl-q6-b-5-paper": {
   "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q6-b-5-paper.png",
-  "md5": "58f26816e21252a66beeb4dd2e136853",
-  "alt": "The paper's sentence for Q6(b): Calculate the energy of a photon of monochromatic light of wavelength 589 nm. The words \"monochromatic light\" are underlined.",
+  "md5": "af83abf2aa29894fd25ee10b6e9c9191",
+  "alt": "The printed photon context, with the words monochromatic light underlined; the preceding calculation instruction is omitted.",
   "lettersVisible": [],
   "labelMeanings": [],
   "questionRef": "2012 HL Q6(b) — Explain the underlined term",
@@ -727,9 +727,9 @@
   "sourceDocument": "LC023ALP000EV.pdf",
   "sourcePage": 5,
   "sourceRect": [
-   80,
+   189,
    256,
-   515,
+   441,
    272
   ]
  },

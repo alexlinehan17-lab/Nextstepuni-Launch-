@@ -10,7 +10,7 @@ if not (OUT/'pr6-final-filing-complete.json').exists():
 if not (OUT/'pr6-photo-corrections-complete.json').exists():
     r=subprocess.run([sys.executable,str(OUT/'pr6-photo-corrections.py')],cwd=ROOT)
     assert r.returncode==0,'App review corrections need attention'
-jobs=[('subject-suite',['npx','vitest','run','test/markBankDeck','test/markBankPicturesOnCard','test/markBankCoverage','test/atlasModelLink','test/atlasModelChecks','test/markBankServing','test/studyclixQuestionParity']),
+jobs=[('subject-suite',['npx','vitest','run','test/markBankDeck','test/markBankPicturesOnCard','test/markBankCoverage','test/atlasModelLink','test/atlasModelChecks','test/markBankServing','test/studyclixQuestionParity','test/physicsChemistry2012Brownian']),
       ('typecheck',['npm','run','typecheck']),('typecheck-test',['npm','run','typecheck:test']),('lint',['npm','run','lint'])]
 for name,args in jobs:
     if shutil.disk_usage(ROOT).free<8*1024**3:raise SystemExit(75)

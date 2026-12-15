@@ -1,0 +1,5166 @@
+[
+  {
+    "id": "pc-2012-hl-q1-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-0",
+    "conceptId": "2012-hl-q1-a",
+    "section": "I",
+    "questionRef": "2012 HL Q1(a)",
+    "questionText": "Define displacement.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "distance",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "in a given direction",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q1-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-3",
+    "conceptId": "2012-hl-q1-b",
+    "section": "I",
+    "questionRef": "2012 HL Q1(b)",
+    "questionText": "State the principle of conservation of momentum.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(in a system of colliding bodies) where no external force acts total momentum",
+        "marks": 3,
+        "route": "A"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "is constant",
+        "marks": 3,
+        "route": "A"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "(in a system of colliding bodies) where no external force acts the total momentum before a collision",
+        "marks": 3,
+        "route": "B"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "is equal to total momentum after",
+        "marks": 3,
+        "route": "B"
+      },
+      {
+        "id": "r5",
+        "kind": "point",
+        "verbatim": "(in a system of colliding bodies) where no external force acts m₁u₁ + m₂u₂ =",
+        "marks": 3,
+        "route": "C"
+      },
+      {
+        "id": "r6",
+        "kind": "point",
+        "verbatim": "m₁v₁ + m₂v₂ or (m₁ + m₂)v",
+        "marks": 3,
+        "contextNote": "[where no external force omitted …(–1)]",
+        "route": "C"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q1-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-8",
+    "conceptId": "2012-hl-q1-c",
+    "section": "I",
+    "questionRef": "2012 HL Q1(c)",
+    "questionText": "Calculate the work done when a crane lifts a 125 kg girder from the ground to a height of 50 m, as shown in Figure 1.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "W = F × s / W = mgh / W = mg = 1226.25 N (1226.25 – 1250 N)",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(W =) = 125 × 9.8 × 50 = 61250 (J) = 61.250 (kJ) (61250 -62500 J)",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        2
+      ],
+      "attribution": "SEC Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2012-hl-q1-d",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-0",
+    "conceptId": "2012-hl-q1-d",
+    "section": "I",
+    "questionRef": "2012 HL Q1(d)",
+    "questionText": "When an image of an object is formed, what is meant by lateral inversion?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "image appears reversed",
+        "marks": 5
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "from left to right",
+        "marks": 1,
+        "contextNote": "[diagram may be used to explain][example …3]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q1-e",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-3",
+    "conceptId": "2012-hl-q1-e",
+    "section": "I",
+    "questionRef": "2012 HL Q1(e)",
+    "questionText": "The dotted lines in Figure 2 represent light rays striking three different diamonds, whose shapes are classified as shallow cut, ideal and deep cut. What phenomenon occurs at (i) A, (ii) B?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "A: refraction / bending",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "B: total internal reflection",
+        "marks": 3,
+        "contextNote": "[accept dispersion for A]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        2
+      ],
+      "attribution": "SEC Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2012-hl-q1-f",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-9",
+    "conceptId": "2012-hl-q1-f",
+    "section": "I",
+    "questionRef": "2012 HL Q1(f)",
+    "questionText": "List two properties of ultraviolet radiation.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "causes fluorescence, / cannot travel through glass, / can travel through quartz, / higher frequency than visible light, / shorter wavelength than visible light, / electromagnetic radiation, / travels at 3 × 10⁸ m s⁻¹ / causes skin cancer or melanoma or sunburn or suntan, / invisible,",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 5,
+          "options": [
+            "causes fluorescence,",
+            "cannot travel through glass,",
+            "can travel through quartz,",
+            "higher frequency than visible light,",
+            "shorter wavelength than visible light,",
+            "electromagnetic radiation,",
+            "travels at 3 × 10⁸ m s⁻¹",
+            "causes skin cancer or melanoma or sunburn or suntan,",
+            "invisible,"
+          ],
+          "perOptionSteps": [
+            5,
+            1
+          ]
+        }
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q1-g",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-2",
+    "conceptId": "2012-hl-q1-g",
+    "section": "I",
+    "questionRef": "2012 HL Q1(g)",
+    "questionText": "What is the photoelectric effect?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "release of electrons from metal surface / release of electrons from zinc",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "when light or electromagnetic radiation of suitable frequency is incident on it / when ultra-violet light is incident on it",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q1-h",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-1",
+    "conceptId": "2012-hl-q1-h",
+    "section": "I",
+    "questionRef": "2012 HL Q1(h)",
+    "questionText": "Give two examples of a thermometric property.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "volume or height of liquid (in a column) / volume of gas (at constant pressure) / pressure of gas (at constant volume) / product of pressure and volume of a gas / emf (generated in a thermocouple) / resistance (of metal or thermocouple) / colour",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 5,
+          "options": [
+            "volume or height of liquid (in a column)",
+            "volume of gas (at constant pressure)",
+            "pressure of gas (at constant volume)",
+            "product of pressure and volume of a gas",
+            "emf (generated in a thermocouple)",
+            "resistance (of metal or thermocouple)",
+            "colour"
+          ],
+          "perOptionSteps": [
+            5,
+            1
+          ]
+        }
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q1-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-2",
+    "conceptId": "2012-hl-q1-i",
+    "section": "I",
+    "questionRef": "2012 HL Q1(i)",
+    "stem": "The equation used to define temperature θ on the Celsius scale is",
+    "questionText": "What do Xθ and X₁₀₀ represent?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "thermometric property value at temperature θ ºC",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(thermometric property value) at upper fixed point / boiling point (of water) at 100 ºC",
+        "marks": 3,
+        "contextNote": "[specific thermometric property may be referred to]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q1-i-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q1-j",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-3",
+    "conceptId": "2012-hl-q1-j",
+    "section": "I",
+    "questionRef": "2012 HL Q1(j)",
+    "questionText": "State two assumptions of the kinetic theory of gases.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "large number of particles or molecules / particles or molecules have negligible volume / in constant motion / in rapid motion / in random motion / in straight line motion / collide with one another / collide with walls of the container / collisions elastic or involve neither loss nor gain of energy / collision times of short duration / no interaction between particles or molecules except during collisions",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 5,
+          "options": [
+            "large number of particles or molecules",
+            "particles or molecules have negligible volume",
+            "in constant motion",
+            "in rapid motion",
+            "in random motion",
+            "in straight line motion",
+            "collide with one another",
+            "collide with walls of the container",
+            "collisions elastic or involve neither loss nor gain of energy",
+            "collision times of short duration",
+            "no interaction between particles or molecules except during collisions"
+          ],
+          "perOptionSteps": [
+            5,
+            1
+          ]
+        }
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q1-k",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-7",
+    "conceptId": "2012-hl-q1-k",
+    "section": "I",
+    "questionRef": "2012 HL Q1(k)",
+    "questionText": "Give one use for a capacitor.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "tuning radio or TV stations / flash bulb in a camera / timer switches / to separate ac from dc / rectification / smoothing direct current / to reduce interference in radio signal / to prevent sparking in an induction coil / to start a motor / to store charge",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "tuning radio or TV stations",
+            "flash bulb in a camera",
+            "timer switches",
+            "to separate ac from dc",
+            "rectification",
+            "smoothing direct current",
+            "to reduce interference in radio signal",
+            "to prevent sparking in an induction coil",
+            "to start a motor",
+            "to store charge"
+          ]
+        }
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q1-l",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-3",
+    "conceptId": "2012-hl-q1-l",
+    "section": "I",
+    "questionRef": "2012 HL Q1(l)",
+    "questionText": "A student is asked to charge an electroscope positively by induction. A negatively charged rod was brought near the cap of the electroscope as shown in Figure 3. What steps must be carried out to complete the process?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "touch cap with finger // earth cap / take away finger // for a moment / take away rod",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 3,
+          "options": [
+            "touch cap with finger // earth cap",
+            "take away finger // for a moment",
+            "take away rod"
+          ]
+        }
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        2
+      ],
+      "attribution": "SEC Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2012-hl-q1-m",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-12",
+    "conceptId": "2012-hl-q1-m",
+    "section": "I",
+    "questionRef": "2012 HL Q1(m)",
+    "questionText": "Calculate the energy produced when a current of 13 A flows through a piece of fuse wire of resistance 0.1 Ω and melts it in 0.2 s.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "heat energy = RI²t",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(heat energy =) 0.1× 13² × 0.2 = 3.38 (J)",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q1-n",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-7",
+    "conceptId": "2012-hl-q1-n",
+    "section": "I",
+    "questionRef": "2012 HL Q1(n)",
+    "questionText": "What is meant by mass-energy conservation in nuclear reactions?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "when a small amount of mass is destroyed / when mass is lost",
+        "marks": 3,
+        "route": "A"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "energy is released correspondingly or according to E = mc²",
+        "marks": 3,
+        "route": "A"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "mass-energy of products is equal",
+        "marks": 3,
+        "route": "B"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "to mass-energy of reactants",
+        "marks": 3,
+        "contextNote": "[E = mc only ....3]",
+        "route": "B"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q1-o",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-7",
+    "conceptId": "2012-hl-q1-o",
+    "section": "I",
+    "questionRef": "2012 HL Q1(o)",
+    "questionText": "What conditions are required for a nuclear fusion reaction to occur?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "(joining together of two) small nuclei or light nuclei / at very high temperatures / overcoming nuclear repulsive forces",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 5,
+          "options": [
+            "(joining together of two) small nuclei or light nuclei",
+            "at very high temperatures",
+            "overcoming nuclear repulsive forces"
+          ],
+          "perOptionSteps": [
+            5,
+            1
+          ]
+        },
+        "contextNote": "[‘energy required’ not sufficient]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-9",
+    "conceptId": "2012-hl-q2",
+    "section": "I",
+    "questionRef": "2012 HL Q2 — Define kinetic energy",
+    "questionText": "Define kinetic energy,",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "energy due to motion / (KE =)½mv²",
+        "marks": 6,
+        "contextNote": "[omit to explain m, v (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q2-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-0",
+    "conceptId": "2012-hl-q2-i",
+    "section": "I",
+    "questionRef": "2012 HL Q2(i)",
+    "stem": "The driver of a Formula 1 racing car of laden mass 640 kg was travelling at 75 m s⁻¹ along a straight, horizontal stretch of a racing circuit, as shown in Figure 4. The driver applied the brakes over the last 25 m to reduce the speed to 60 m s⁻¹ to negotiate the next bend of the circuit.",
+    "questionText": "Calculate the acceleration of the car approaching the bend",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "v² = u² + 2as / 3600 = 5625 + (2× a × 25)",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "a = – 40.5 m s⁻²",
+        "marks": 3,
+        "contextNote": "The scheme adds \"[allow positive or negative sign or 40.54]\" and \"[no unit or incorrect unit (–1)]\"."
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q2-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-10",
+    "conceptId": "2012-hl-q2-2",
+    "section": "I",
+    "questionRef": "2012 HL Q2 — Define power",
+    "questionText": "Define power.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "work done or energy used",
+        "marks": 3,
+        "route": "per unit time"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "per unit time",
+        "marks": 3,
+        "route": "per unit time"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "rate of",
+        "marks": 3,
+        "route": "rate"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "doing work / using energy",
+        "marks": 3,
+        "route": "rate"
+      },
+      {
+        "id": "r5",
+        "kind": "criterion",
+        "verbatim": "F × v",
+        "marks": 6,
+        "route": "F × v",
+        "contextNote": "[definition of Watt or (P) = VI …3] [omit to explain W or E, t or F, v or V, I (–1)] The scheme prices this answer in parts: 3 + 3.",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "p1",
+            "verbatim": "F ×",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "p2",
+            "verbatim": "v",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "id": "r6",
+        "kind": "criterion",
+        "verbatim": "W ÷ or E ÷ t",
+        "marks": 6,
+        "route": "W ÷ t",
+        "contextNote": "The scheme prices this answer in parts: 3 + 3.",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "p1",
+            "verbatim": "W ÷ or E ÷",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "p2",
+            "verbatim": "t",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q2-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-2",
+    "conceptId": "2012-hl-q2-3",
+    "section": "I",
+    "questionRef": "2012 HL Q2 — State Newton’s second law of motion",
+    "questionText": "State Newton’s second law of motion.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "rate of change of momentum is proportional",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "to applied force and in same direction",
+        "marks": 3,
+        "contextNote": "[F = ma …3, omit to explain F, m, a (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q2-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-2",
+    "conceptId": "2012-hl-q2-4",
+    "section": "I",
+    "questionRef": "2012 HL Q2 — How is the unit of force, the newton",
+    "questionText": "How is the unit of force, the newton, derived from Newton’s second law of motion?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "rate of change of momentum ∝ applied force / ((mv − mu)/t) ∝ F",
+        "marks": 3,
+        "route": "A"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "m × ((v − u)/t) ∝ F ⇒ (kma = F) ⇒ F = ma, (where k = 1 when units of force are newtons)",
+        "marks": 3,
+        "route": "A"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "F = m × a = m × ((v − u)/t)",
+        "marks": 3,
+        "route": "B"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "m × ((v − u)/t) = ((mv − mu)/t) = rate of change of momentum",
+        "marks": 3,
+        "contextNote": "[definition of a newton …3]",
+        "route": "B"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q2-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-2",
+    "conceptId": "2012-hl-q2-5",
+    "section": "I",
+    "questionRef": "2012 HL Q2 — Draw a labelled diagram of a suitable apparatus",
+    "stem": "A student carried out an experiment to show that the acceleration of an object is directly proportional to the force applied.",
+    "questionText": "Draw a labelled diagram of a suitable apparatus.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "trolley on sloped track or on a smooth frictionless horizontal track, e.g. air track",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "attached to weights or masses by string (passing over pulley) / attached to spring balance",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "timing using ticker tape timer, light gates, Fletchers trolley, timer, etc",
+        "marks": 3,
+        "contextNote": "The scheme adds \"[no labels (–3)]\" and \"[ticker tape instead of ticker (tape) timer (–1)]\"."
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q2-6",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-2",
+    "conceptId": "2012-hl-q2-6",
+    "section": "I",
+    "questionRef": "2012 HL Q2 — State what measurements were made and how the",
+    "stem": "A student carried out an experiment to show that the acceleration of an object is directly proportional to the force applied.",
+    "questionText": "State what measurements were made and how the relationship between acceleration and the applied force was established.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "initial distance, final distance and interval distance or interval time / time through two light gates, distance between gates / calculate acceleration / note applied force / read weights or get mass × g for each run / graph (of acceleration versus (applied) force) is a straight line through origin/ graph shows they are directly proportional / transfer weights from trolley to end of string (to keep mass accelerated constant)",
+        "marks": null,
+        "group": {
+          "claimMax": 3,
+          "perOption": 3,
+          "options": [
+            "initial distance, final distance and interval distance or interval time / time through two light gates, distance between gates / calculate acceleration",
+            "note applied force / read weights or get mass × g for each run",
+            "graph (of acceleration versus (applied) force) is a straight line through origin/ graph shows they are directly proportional",
+            "transfer weights from trolley to end of string (to keep mass accelerated constant)"
+          ]
+        },
+        "contextNote": "[dots instead of spaces (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q2-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-0",
+    "conceptId": "2012-hl-q2-ii",
+    "section": "I",
+    "questionRef": "2012 HL Q2(ii)",
+    "stem": "The driver of a Formula 1 racing car of laden mass 640 kg was travelling at 75 m s⁻¹ along a straight, horizontal stretch of a racing circuit, as shown in Figure 4. The driver applied the brakes over the last 25 m to reduce the speed to 60 m s⁻¹ to negotiate the next bend of the circuit.",
+    "questionText": "Calculate the time spent braking",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "v = u + at /t = ((v − u)/a)",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(t =) ((60 − 75)/(− 40.5)) = 0.37 s",
+        "marks": 3,
+        "contextNote": "[no unit or incorrect unit (–1)] [accept s = ½(v + u)t followed by v = u + at to give answers to (i) and (ii) in reverse order]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q2-ii-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q2-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-2",
+    "conceptId": "2012-hl-q2-iii",
+    "section": "I",
+    "questionRef": "2012 HL Q2(iii)",
+    "stem": "The driver of a Formula 1 racing car of laden mass 640 kg was travelling at 75 m s⁻¹ along a straight, horizontal stretch of a racing circuit, as shown in Figure 4. The driver applied the brakes over the last 25 m to reduce the speed to 60 m s⁻¹ to negotiate the next bend of the circuit.",
+    "questionText": "Calculate the force applied by the brakes",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "F = ma = 640 × (– 40.5) = – 25 920 N",
+        "marks": 3,
+        "contextNote": "The scheme adds \"[no unit or incorrect unit (–1)]\" and \"[allow positive or negative sign]\"."
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q2-iv",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-2",
+    "conceptId": "2012-hl-q2-iv",
+    "section": "I",
+    "questionRef": "2012 HL Q2(iv)",
+    "stem": "The driver of a Formula 1 racing car of laden mass 640 kg was travelling at 75 m s⁻¹ along a straight, horizontal stretch of a racing circuit, as shown in Figure 4. The driver applied the brakes over the last 25 m to reduce the speed to 60 m s⁻¹ to negotiate the next bend of the circuit.",
+    "questionText": "Calculate the power generated during braking.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "P = (W/t) = (F × s)/t / P = (W/t) = 1/2 (m(v² − u ² ))/t",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(P =) (25920 × 25)/0.37 / P = 1/2 (640(75² − 60² ))/0.37 = 1 751 351.35 W",
+        "marks": 3,
+        "contextNote": "[no unit or incorrect unit (–1)] [negative sign (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q2-iv-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q2-7",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-9",
+    "conceptId": "2012-hl-q2-7",
+    "section": "I",
+    "questionRef": "2012 HL Q2 — What energy conversion takes placed during braking",
+    "stem": "The driver of a Formula 1 racing car of laden mass 640 kg was travelling at 75 m s⁻¹ along a straight, horizontal stretch of a racing circuit, as shown in Figure 4. The driver applied the brakes over the last 25 m to reduce the speed to 60 m s⁻¹ to negotiate the next bend of the circuit.",
+    "questionText": "What energy conversion takes placed during braking?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "kinetic (energy) to sound or heat or vibration",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q3-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-2",
+    "conceptId": "2012-hl-q3-a",
+    "section": "I",
+    "questionRef": "2012 HL Q3(a)",
+    "questionText": "State the laws of refraction of light.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "the incident ray, the refracted ray and the normal",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "all lie in the same plane",
+        "marks": 3,
+        "contextNote": "[reflection instead of refraction (– 3)]"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "sine angle of incidence / sini // (ratio of) sine angle of incidence to sine angle of refraction / (sin i)/(sin r)",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "is proportional to sine angle of refraction / ∝ sinr // is constant or equal to refractive index or n or μ",
+        "marks": 3,
+        "contextNote": "[sines omitted (– 3), reflection instead of refraction (– 3)] [no need to explain i, r etc]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q3-a-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q3-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-4",
+    "conceptId": "2012-hl-q3-b",
+    "section": "I",
+    "questionRef": "2012 HL Q3(b)",
+    "questionText": "In terms of light rays, distinguish between a real image and a virtual image.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "real image formed by (actual) intersection of light rays / virtual image formed by apparent intersection of light rays",
+        "marks": 6,
+        "contextNote": "[real image inverted or can be formed on a screen / virtual image upright or cannot be formed on a screen …3]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q3-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-4",
+    "conceptId": "2012-hl-q3-c",
+    "section": "I",
+    "questionRef": "2012 HL Q3(c)",
+    "questionText": "Describe, with the aid of a labelled diagram, an experiment to measure the focal length of a convex (converging) lens.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 15,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "convex lens, ray box, screen // convex lens, pin and search pin // convex lens, pins or ray box and screen and plane mirror",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "correctly arranged in labelled diagram",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "move screen to locate sharply focussed image / find image by no parallax",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "measure object distance and image distance // measure u and v (if marked on diagram)",
+        "marks": 3
+      },
+      {
+        "id": "r5",
+        "kind": "point",
+        "verbatim": "use formula 1/f = 1/u + 1/v / use intercepts of graph of 1/u versus 1/v / where object and image reflected by plane mirror are equidistant from lens, this distance is focal length",
+        "marks": 3,
+        "contextNote": "[approximate method …6 max]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q3-c-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q3-d-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-4",
+    "conceptId": "2012-hl-q3-d-i",
+    "section": "I",
+    "questionRef": "2012 HL Q3(d)(i)",
+    "stem": "An object is placed 30 cm in front of a convex lens of focal length 12 cm.",
+    "questionText": "Calculate the distance of the image of this object from the lens",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "1/f = 1/u + 1/v , 1/12 = 1/30 + 1/v",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "1/v = 1/12 − 1/30 = 1/20 ⇒ v = 20 cm",
+        "marks": 3,
+        "contextNote": "[–20 cm (–1)] [no unit or incorrect unit (–1)]; [treat errors with fractions as mathematical slip]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q3-d-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-4",
+    "conceptId": "2012-hl-q3-d-ii",
+    "section": "I",
+    "questionRef": "2012 HL Q3(d)(ii)",
+    "stem": "An object is placed 30 cm in front of a convex lens of focal length 12 cm.",
+    "questionText": "Calculate the magnification of the image relative to the object.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "m = v/u",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "m = 20/30 or 0.67",
+        "marks": 3,
+        "contextNote": "[inverted m = 1.5 …3]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q3-d-ii-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q3-e",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-4",
+    "conceptId": "2012-hl-q3-e",
+    "section": "I",
+    "questionRef": "2012 HL Q3(e)",
+    "questionText": "Draw a diagram to show the formation of an image in a convex lens when it is used as a simple microscope (magnifying glass).",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "object shown inside focus labelled (on either side) of convex lens",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "one ray refracted correctly",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "ray(s) projected back to form upright magnified image on same side of lens as object",
+        "marks": 3,
+        "contextNote": "[concave lens with image drawn correctly using two rays …6]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q3-e-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q3-f",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-4",
+    "conceptId": "2012-hl-q3-f",
+    "section": "I",
+    "questionRef": "2012 HL Q3(f) — Copy the diagram into your answerbook and show",
+    "stem": "A compound microscope consists of two convex lenses A and B of focal lengths fA and fB, respectively. An object O is placed just outside the focus of the objective lens A and its image I is formed at the focus of the eyepiece lens B as shown in Figure 5.",
+    "questionText": "Copy the diagram into your answerbook and show the formation of the final image by the eyepiece lens B.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "one ray refracted correctly",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "two parallel rays",
+        "marks": 3,
+        "contextNote": "[objective lens acting like simple microscope (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q3-f-scheme",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q3-f-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q3-f-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-4",
+    "conceptId": "2012-hl-q3-f-2",
+    "section": "I",
+    "questionRef": "2012 HL Q3(f) — Describe the final image",
+    "stem": "A compound microscope consists of two convex lenses A and B of focal lengths fA and fB, respectively. An object O is placed just outside the focus of the objective lens A and its image I is formed at the focus of the eyepiece lens B as shown in Figure 5.",
+    "questionText": "Describe the final image.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "at infinity / magnified",
+        "marks": 6,
+        "route": "A"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "inverted / upright",
+        "marks": 3,
+        "route": "B"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "real / virtual",
+        "marks": 3,
+        "route": "B"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q3-f-2-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-3",
+    "conceptId": "2012-hl-q4",
+    "section": "I",
+    "questionRef": "2012 HL Q4 — State Boyle’s law",
+    "stem": "The gas laws describe the various relationships between the pressure, volume and temperature of a fixed mass of gas.",
+    "questionText": "State Boyle’s law.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "the pressure of a fixed mass of gas",
+        "marks": 3,
+        "route": "words"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "is inversely proportional to its volume at constant temperature",
+        "marks": 3,
+        "contextNote": "[at constant temperature omitted (–1)]",
+        "route": "words"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "P // PV // P₁V₁",
+        "marks": 3,
+        "route": "formula"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "∝ 1/V // is a constant // = P₂V₂",
+        "marks": 3,
+        "contextNote": "[omit to explain P and V (–1)] [at constant temperature omitted (–1)]",
+        "route": "formula"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q4-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-3",
+    "conceptId": "2012-hl-q4-2",
+    "section": "I",
+    "questionRef": "2012 HL Q4 — Describe, with the aid of a labelled diagram",
+    "questionText": "Describe, with the aid of a labelled diagram, an experiment to verify Boyle’s law.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 18,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "fixed volume of gas shown in diagram",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "scale to read volume shown in diagram",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "pressure gauge / device to read pressure drawn",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "record (one) pressure and (corresponding) volume",
+        "marks": 3
+      },
+      {
+        "id": "r5",
+        "kind": "point",
+        "verbatim": "repeat (for different pressures and volumes)",
+        "marks": 3
+      },
+      {
+        "id": "r6",
+        "kind": "point",
+        "verbatim": "PV = constant / graph of P versus 1/V straight line through the origin stated or shown in a diagram",
+        "marks": 3,
+        "contextNote": "[no diagram of apparatus, diagram of apparatus without labelling (–3)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q4-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-3",
+    "conceptId": "2012-hl-q4-3",
+    "section": "I",
+    "questionRef": "2012 HL Q4 — Distinguish between a real gas and an ideal",
+    "questionText": "Distinguish between a real gas and an ideal gas.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "an ideal gas obeys gas laws or Boyle’s law or satisfies kinetic theory assumptions",
+        "marks": 3,
+        "route": "ideal"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "at all temperatures and pressures",
+        "marks": 3,
+        "contextNote": "[temperature or pressure omitted (–1)]",
+        "route": "ideal"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "a real gas obeys gas laws or Boyle’s law or satisfies kinetic theory assumptions",
+        "marks": 3,
+        "route": "real"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "except at high pressure and low temperatures",
+        "marks": 3,
+        "contextNote": "[temperature or pressure omitted (–1)]",
+        "route": "real"
+      },
+      {
+        "id": "r5",
+        "kind": "anyN",
+        "verbatim": "molecules of a real gas have volume / particles or molecules of an ideal gas are point masses or have no volume / there are attractive forces between the molecules of a real gas / there are no forces between the particles or molecules of a ideal gas / real gases condense / ideal gasses never condense.",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 3,
+          "options": [
+            "molecules of a real gas have volume",
+            "particles or molecules of an ideal gas are point masses or have no volume",
+            "there are attractive forces between the molecules of a real gas",
+            "there are no forces between the particles or molecules of a ideal gas",
+            "real gases condense",
+            "ideal gasses never condense."
+          ]
+        },
+        "route": "differences"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q4-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-3",
+    "conceptId": "2012-hl-q4-4",
+    "section": "I",
+    "questionRef": "2012 HL Q4 — Under what conditions of (i) temperature, (ii) pressure",
+    "questionText": "Under what conditions of (i) temperature, (ii) pressure, does a real gas behave like an ideal gas? Justify your answers.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "high temperatures / low pressures",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 3,
+          "options": [
+            "high temperatures",
+            "low pressures"
+          ]
+        },
+        "contextNote": "The scheme gives (i) \"high temperatures …3\" and (ii) \"low pressures …3\"."
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(under these conditions) the real gas does not condense (to a liquid) or has minimal intermolecular attractive forces or the size of the molecules in negligible compared to the space in between",
+        "marks": 6
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q4-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-3",
+    "conceptId": "2012-hl-q4-i",
+    "section": "I",
+    "questionRef": "2012 HL Q4(i)",
+    "stem": "In Figure 6 the lines A and B show the experimental relationship between the volume V and the temperature θ on the Celsius scale for the same fixed mass of oxygen gas at two different pressures, P₁ = 4.04 × 10⁵ Pa and P₂, respectively. Line C represents the theoretical relationship between volume and temperature of a fixed mass of an ideal gas.",
+    "questionText": "Using the value of P₁ and the data provided in Figure 6, calculate the number of moles of oxygen gas in the sample",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "PV = nRT",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "4.04 × 10⁵ × 0.005 = n × 8.31 × 273 / 2.02 × 10⁵ × 0.01 = n × 8.31 × 273",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "(n =) 0.89",
+        "marks": 3,
+        "contextNote": "The scheme adds \"[any incorrect multiple of 0.89 (–3)]\" and \"[no substitution for R (–3)]\"."
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q4-i-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q4-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-3",
+    "conceptId": "2012-hl-q4-ii",
+    "section": "I",
+    "questionRef": "2012 HL Q4(ii)",
+    "stem": "In Figure 6 the lines A and B show the experimental relationship between the volume V and the temperature θ on the Celsius scale for the same fixed mass of oxygen gas at two different pressures, P₁ = 4.04 × 10⁵ Pa and P₂, respectively. Line C represents the theoretical relationship between volume and temperature of a fixed mass of an ideal gas.",
+    "questionText": "Using the value of P₁ and the data provided in Figure 6, deduce the value of P₂",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "P₁V₁ = P₂V₂ / 4.04 × 10⁵ × 0.005 = P₂ × 0.01",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "P₂ = 2.02 × 10⁵ Pa",
+        "marks": 3,
+        "contextNote": "[no unit or incorrect unit (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q4-ii-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q4-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-3",
+    "conceptId": "2012-hl-q4-iii",
+    "section": "I",
+    "questionRef": "2012 HL Q4(iii)",
+    "stem": "In Figure 6 the lines A and B show the experimental relationship between the volume V and the temperature θ on the Celsius scale for the same fixed mass of oxygen gas at two different pressures, P₁ = 4.04 × 10⁵ Pa and P₂, respectively. Line C represents the theoretical relationship between volume and temperature of a fixed mass of an ideal gas.",
+    "questionText": "Using the value of P₁ and the data provided in Figure 6, state the value of X.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "–273 °C or 0 K",
+        "marks": 3,
+        "contextNote": "[no unit or incorrect unit (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q4-iii-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q4-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-3",
+    "conceptId": "2012-hl-q4-5",
+    "section": "I",
+    "questionRef": "2012 HL Q4 — Describe the significance of the point (X, 0)",
+    "stem": "In Figure 6 the lines A and B show the experimental relationship between the volume V and the temperature θ on the Celsius scale for the same fixed mass of oxygen gas at two different pressures, P₁ = 4.04 × 10⁵ Pa and P₂, respectively. Line C represents the theoretical relationship between volume and temperature of a fixed mass of an ideal gas.",
+    "questionText": "Describe the significance of the point (X, 0) on the graph.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "temperature at which",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "ideal gas has no volume / real gas has minimal volume / the movement of the gas molecules is minimal or stopped",
+        "marks": 3,
+        "contextNote": "[absolute zero or the lowest temperature theoretically possible…3]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q4-5-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-11",
+    "conceptId": "2012-hl-q5",
+    "section": "I",
+    "questionRef": "2012 HL Q5 — State Ohm’s law",
+    "questionText": "State Ohm’s law.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "at constant temperature current is proportional to or I ∝",
+        "marks": 3,
+        "route": "I"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "potential difference or V",
+        "marks": 3,
+        "route": "I"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "at constant temperature potential difference is proportional to or V ∝",
+        "marks": 3,
+        "route": "V"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "current or I",
+        "marks": 3,
+        "route": "V"
+      },
+      {
+        "id": "r5",
+        "kind": "point",
+        "verbatim": "at constant temperature V =",
+        "marks": 3,
+        "route": "IR"
+      },
+      {
+        "id": "r6",
+        "kind": "point",
+        "verbatim": "IR",
+        "marks": 3,
+        "contextNote": "[omit at constant temperature (–1), omit to explain terms (–1)]",
+        "route": "IR"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q5-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-8",
+    "conceptId": "2012-hl-q5-2",
+    "section": "I",
+    "questionRef": "2012 HL Q5 — Define the ampere, the SI unit of current",
+    "questionText": "Define the ampere, the SI unit of current.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "two (infinitely) long parallel conductors / of negligible cross sectional area / one metre apart in a vacuum / exert a force of 2 × 10 ⁻⁷ newton per metre or 2 × 10⁻⁷ N m ⁻¹",
+        "marks": null,
+        "group": {
+          "claimMax": 3,
+          "perOption": 3,
+          "options": [
+            "two (infinitely) long parallel conductors",
+            "of negligible cross sectional area",
+            "one metre apart in a vacuum",
+            "exert a force of 2 × 10 ⁻⁷ newton per metre or 2 × 10⁻⁷ N m ⁻¹"
+          ]
+        }
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q5-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-11",
+    "conceptId": "2012-hl-q5-i",
+    "section": "I",
+    "questionRef": "2012 HL Q5(i)",
+    "stem": "The circuit shown in Figure 7 was used to investigate Ohm’s law for a metallic conductor. The current I through the conductor was measured for different values of the potential difference V across it. The following data were recorded. V/V 1.00 2.00 3.00 4.00 5.00 6.00 7.00 8.00 I/A 0.08 0.17 0.25 0.33 0.42 0.47 0.50 0.51",
+    "questionText": "Using the data, draw a suitable graph to show the relationship between potential difference V and current I for the conductor.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 15,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "axes labelled V and I or voltage or potential difference and current",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "criterion",
+        "verbatim": "suitable scales marked V and A or volts and amp(ere)s",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "criterion",
+        "verbatim": "six points plotted accurately",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "criterion",
+        "verbatim": "suitable straight line through first five points",
+        "marks": 3
+      },
+      {
+        "id": "r5",
+        "kind": "criterion",
+        "verbatim": "curve through last three or four points",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q5-i-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q5-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-11",
+    "conceptId": "2012-hl-q5-ii",
+    "section": "I",
+    "questionRef": "2012 HL Q5(ii)",
+    "stem": "The circuit shown in Figure 7 was used to investigate Ohm’s law for a metallic conductor. The current I through the conductor was measured for different values of the potential difference V across it. The following data were recorded. V/V 1.00 2.00 3.00 4.00 5.00 6.00 7.00 8.00 I/A 0.08 0.17 0.25 0.33 0.42 0.47 0.50 0.51",
+    "questionText": "Explain why the graph verifies Ohm’s law for this conductor at low currents (I < 0.4 A), but not at higher currents (I > 0.4 A).",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "straight line through the origin when I < 0.5 A or at low currents",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "curve when I > 0.4 A or at higher currents / current and voltage not proportional when I > 0.4 A or at higher currents",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q5-ii-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q5-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-11",
+    "conceptId": "2012-hl-q5-iii",
+    "section": "I",
+    "questionRef": "2012 HL Q5(iii)",
+    "stem": "The circuit shown in Figure 7 was used to investigate Ohm’s law for a metallic conductor. The current I through the conductor was measured for different values of the potential difference V across it. The following data were recorded. V/V 1.00 2.00 3.00 4.00 5.00 6.00 7.00 8.00 I/A 0.08 0.17 0.25 0.33 0.42 0.47 0.50 0.51",
+    "questionText": "Suggest a reason why the conductor only obeys Ohm’s law when the current I flowing through it is small.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "temperature constant / little or no heating effect / resistance constant",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q5-iv",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-11",
+    "conceptId": "2012-hl-q5-iv",
+    "section": "I",
+    "questionRef": "2012 HL Q5(iv)",
+    "stem": "The circuit shown in Figure 7 was used to investigate Ohm’s law for a metallic conductor. The current I through the conductor was measured for different values of the potential difference V across it. The following data were recorded. V/V 1.00 2.00 3.00 4.00 5.00 6.00 7.00 8.00 I/A 0.08 0.17 0.25 0.33 0.42 0.47 0.50 0.51",
+    "questionText": "Use your graph to calculate the resistance R of the metallic conductor at low currents.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "correct coordinates of two points marked on straight line part of graph /angle line makes with positive sense of x-axis",
+        "marks": 3,
+        "contextNote": "[points may include origin and original data points if line drawn goes through them, otherwise (–1) for each]"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "using slope formula or tan method R = 11.75 – 13.25 Ω",
+        "marks": 3,
+        "contextNote": "[R inverted (–3), find correct resistance from table or average instead of graph (–3)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q5-iv-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q5-v",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-15",
+    "conceptId": "2012-hl-q5-v",
+    "section": "I",
+    "questionRef": "2012 HL Q5(v)",
+    "stem": "Figure 8 shows a moving coil galvanometer.",
+    "questionText": "What is the principle of operation of a moving coil galvanometer?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "current carrying conductor",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "in a magnetic field",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "experiences a force",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q5-vi",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-15",
+    "conceptId": "2012-hl-q5-vi",
+    "section": "I",
+    "questionRef": "2012 HL Q5(vi)",
+    "stem": "Figure 8 shows a moving coil galvanometer.",
+    "questionText": "What is the purpose of the restoring spring?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "force from spring balances electromagnetic force / stops the rotation or opposes the rotation",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        4
+      ],
+      "attribution": "SEC Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2012-hl-q5-vii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-15",
+    "conceptId": "2012-hl-q5-vii",
+    "section": "I",
+    "questionRef": "2012 HL Q5(vii)",
+    "stem": "Figure 8 shows a moving coil galvanometer.",
+    "questionText": "Explain how a resistor, called a shunt, is used to convert a moving coil galvanometer to an ammeter.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(low) resistance",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "connected in parallel",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "causes (some or known proportion of) current to bypass galvanometer",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-4",
+    "conceptId": "2012-hl-q6-a",
+    "section": "I",
+    "questionRef": "2012 HL Q6(a) — State Newton’s law of gravitation",
+    "questionText": "State Newton’s law of gravitation.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "force between two (point) masses is proportional to the product of the (two) masses",
+        "marks": 3,
+        "route": "words"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(and) inversely proportional to the square of the distance between them",
+        "marks": 3,
+        "contextNote": "[square omitted (–3)][word product omitted (–1)][sum instead of product of masses (–3)]",
+        "route": "words"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "F ∝ Gm₁m₂/(d ²) / F = Gm₁m₂/(d ²)",
+        "marks": 6,
+        "contextNote": "[square omitted (–3)][sum instead of product of masses (–3)][omit to explain F, G, m, d (–1)] [relationship between g and G …3]",
+        "route": "formula"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q6-a-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q6-a-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-4",
+    "conceptId": "2012-hl-q6-a-2",
+    "section": "I",
+    "questionRef": "2012 HL Q6(a) — Describe an experiment to measure to acceleration due",
+    "questionText": "Describe an experiment to measure to acceleration due to gravity, g.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 18,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "string, bob // ball, trapdoor // any free falling object",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "point of suspension // electromagnet // light gates",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "arrangement correctly described or drawn",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "measure pendulum length, l // measure distance from electromagnet to trapdoor, s // measure distance between light gates, s",
+        "marks": 3
+      },
+      {
+        "id": "r5",
+        "kind": "point",
+        "verbatim": "time for n oscillations // time for fall, t // t₁ and t₂",
+        "marks": 3
+      },
+      {
+        "id": "r6",
+        "kind": "point",
+        "verbatim": "use formula T = 2π√(l/g) / find slope from graph of l versus T² // use formula s = ½gt² / find slope from graph of s versus t² // v² = u² + 2gs",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q6-a-2-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q6-a-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-4",
+    "conceptId": "2012-hl-q6-a-3",
+    "section": "I",
+    "questionRef": "2012 HL Q6(a) — Calculate the gravitational force between two objects, each",
+    "questionText": "Calculate the gravitational force between two objects, each of mass 5.0 kg, when the distance between them is 0.25 m on a horizontal table.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(F =) Gm₁m₂/(d ²)",
+        "marks": 3,
+        "route": "formula"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(F =) 2.7 × 10⁻⁸ N [2.668 × 10⁻⁸ – 2.7× 10⁻⁸]",
+        "marks": 3,
+        "contextNote": "[no unit or incorrect unit (–1)]",
+        "route": "formula"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "(6.67 ×10⁻¹¹ × 5× 5)/(0.25)²",
+        "marks": 3,
+        "route": "substitution"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "(F =) 2.7 × 10⁻⁸ N [2.668 × 10⁻⁸ – 2.7× 10⁻⁸]",
+        "marks": 3,
+        "contextNote": "[no unit or incorrect unit (–1)]",
+        "route": "substitution"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q6-a-3-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q6-a-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-4",
+    "conceptId": "2012-hl-q6-a-4",
+    "section": "I",
+    "questionRef": "2012 HL Q6(a) — Explain why this gravitational force does not cause",
+    "stem": "Calculate the gravitational force between two objects, each of mass 5.0 kg, when the distance between them is 0.25 m on a horizontal table.",
+    "questionText": "Explain why this gravitational force does not cause the two spheres to move towards each other.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "too small /friction too big / inertia",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-5",
+    "conceptId": "2012-hl-q6-b",
+    "section": "I",
+    "questionRef": "2012 HL Q6(b) — What is meant by interference of waves",
+    "questionText": "What is meant by interference of waves?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "interaction of waves / meeting of waves / addition of waves",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-b-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-5",
+    "conceptId": "2012-hl-q6-b-2",
+    "section": "I",
+    "questionRef": "2012 HL Q6(b) — Distinguish between constructive interference and destructive interference",
+    "questionText": "Distinguish between constructive interference and destructive interference.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "in constructive interference waves meet in phase or the amplitude of the new wave is greater than the amplitude of the original waves / in destructive interference the waves meet out of phase or the amplitude of the new wave is less than the amplitude of the original waves",
+        "marks": 6,
+        "contextNote": "[good labelled diagram acceptable]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-b-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-5",
+    "conceptId": "2012-hl-q6-b-3",
+    "section": "I",
+    "questionRef": "2012 HL Q6(b) — Describe, with the aid of a labelled diagram",
+    "questionText": "Describe, with the aid of a labelled diagram, how you would demonstrate an interference pattern, using a monochromatic light source.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "named monochromatic light source or laser, Young’s slits or diffraction grating, spectrometer or screen",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "correct arrangement",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "interference pattern or diffraction pattern described or drawn",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-b-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-2",
+    "conceptId": "2012-hl-q6-b-4",
+    "section": "I",
+    "questionRef": "2012 HL Q6(b) — Calculate the energy of a photon of monochromatic",
+    "questionText": "Calculate the energy of a photon of monochromatic light of wavelength 589 nm.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "c = fλ or f = c/λ",
+        "marks": 3,
+        "route": "f"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "f = (3×10⁸)/(589 ×10⁻⁹) = 5.09 × 10¹⁴ (Hz)",
+        "marks": 3,
+        "contextNote": "[incorrect multiple (–1)]",
+        "route": "f"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "E = hf",
+        "marks": 3,
+        "route": "f"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "E = 6.6 × 10⁻³⁴ × 5.09 × 10¹⁴ = 3.4 × 10⁻¹⁹ J",
+        "marks": 3,
+        "contextNote": "[no unit or incorrect unit (–1)]",
+        "route": "f"
+      },
+      {
+        "id": "r5",
+        "kind": "point",
+        "verbatim": "E = hc ÷ λ",
+        "marks": 6,
+        "route": "hc"
+      },
+      {
+        "id": "r6",
+        "kind": "point",
+        "verbatim": "E = 6.6 × 10⁻³⁴ × 3 × 10⁸ ÷ 589 × 10⁻⁹ = 3.4 × 10⁻¹⁹ J",
+        "marks": 6,
+        "route": "hc"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q6-b-4-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q6-b-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-5",
+    "conceptId": "2012-hl-q6-b-5",
+    "section": "I",
+    "questionRef": "2012 HL Q6(b) — Explain the underlined term",
+    "stem": "Calculate the energy of a photon of monochromatic light of wavelength 589 nm.",
+    "questionText": "Explain the underlined term.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(light of) one frequency or one wavelength or one colour",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q6-b-5-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q6-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-16",
+    "conceptId": "2012-hl-q6-c",
+    "section": "I",
+    "questionRef": "2012 HL Q6(c)",
+    "questionText": "State Faraday’s law of electromagnetic induction.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "emf (induced) is proportional to",
+        "marks": 3,
+        "route": "words"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "rate of change in magnetic flux",
+        "marks": 3,
+        "route": "words"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "E ∝ / E =",
+        "marks": 3,
+        "route": "formula"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "(−N ) dφ/dt",
+        "marks": 3,
+        "contextNote": "[omit to explain terms (–1)]",
+        "route": "formula"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-c-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-17",
+    "conceptId": "2012-hl-q6-c-i",
+    "section": "I",
+    "questionRef": "2012 HL Q6(c)(i)",
+    "questionText": "Describe the behaviour of the electrons in a conductor carrying a direct current (d.c.)",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "in direct current or electrons flow or move in one direction only",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-c-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-17",
+    "conceptId": "2012-hl-q6-c-ii",
+    "section": "I",
+    "questionRef": "2012 HL Q6(c)(ii)",
+    "questionText": "Describe the behaviour of the electrons in a conductor carrying an alternating current (a.c.).",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "in alternating current or electrons move to and fro or reverse direction or oscillate",
+        "marks": 3,
+        "contextNote": "The scheme adds \"[flow in two directions not acceptable]\" and \"[two correct sketches of current versus time for (i) and (ii) …3 but voltage versus time not acceptable]\"."
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-c-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-18",
+    "conceptId": "2012-hl-q6-c-2",
+    "section": "I",
+    "questionRef": "2012 HL Q6(c) — Describe, with the aid of a labelled diagram",
+    "questionText": "Describe, with the aid of a labelled diagram, how a transformer works.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "primary coil, secondary coil and iron core drawn",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "ac supply in either coil stated or in a label",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "electromagnetic induction / changing magnetic flux linking the two coils",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "output voltage is determined by ratio of turns in primary and secondary coils /voltage is stepped up or stepped down",
+        "marks": 3,
+        "contextNote": "[no diagram, unlabelled diagram (–3)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-c-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-18",
+    "conceptId": "2012-hl-q6-c-3",
+    "section": "I",
+    "questionRef": "2012 HL Q6(c) — Give one way of reducing energy losses in",
+    "questionText": "Give one way of reducing energy losses in a transformer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "laminate the core / use a soft iron core / use core easily magnetised or demagnetised / reduce eddy currents / use a suitable shaped core / use wires or coils of low resistance / use thick wires (on the low voltage side) / wind coils or wires tightly (around core)",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 3,
+          "options": [
+            "laminate the core",
+            "use a soft iron core",
+            "use core easily magnetised or demagnetised",
+            "reduce eddy currents",
+            "use a suitable shaped core",
+            "use wires or coils of low resistance",
+            "use thick wires (on the low voltage side)",
+            "wind coils or wires tightly (around core)"
+          ]
+        }
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-c-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-18",
+    "conceptId": "2012-hl-q6-c-4",
+    "section": "I",
+    "questionRef": "2012 HL Q6(c) — If the primary coil of the transformer has",
+    "stem": "In Ireland, the mains voltage is supplied at 230 V a.c. and in the United States of America the mains voltage is 110 V a.c. A travel voltage adaptor purchased in Ireland for use in the United States of America, shown in Figure 9, contains a transformer designed to change a 110 V supply to a 230 V supply.",
+    "questionText": "If the primary coil of the transformer has 46 turns, how many turns in the secondary coil?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "Vₚ/Vₛ = (N ₚ)/Nₛ",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "110/230 = 46/Nₛ ⇒ Nₛ= 96",
+        "marks": 3,
+        "contextNote": "[inverted, 22 turns ….3]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q6-c-4-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q6-d-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-7",
+    "conceptId": "2012-hl-q6-d-i",
+    "section": "I",
+    "questionRef": "2012 HL Q6(d)(i)",
+    "stem": "The Japanese nuclear accident in March 2011 released the radioisotopes iodine–131 and caesium–137, both beta particle emitters, into the environment. The half-life of iodine–131 is 8 days, the half-life of caesium–137 is 30 days. These leaked isotopes had been produced in the nuclear reactors by the nuclear fission of the uranium–235 fuel.",
+    "questionText": "What is nuclear fission?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "splitting of a large nucleus / splitting of a heavy nucleus",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "into (two) smaller nuclei",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-d-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-6",
+    "conceptId": "2012-hl-q6-d-ii",
+    "section": "I",
+    "questionRef": "2012 HL Q6(d)(ii)",
+    "stem": "The Japanese nuclear accident in March 2011 released the radioisotopes iodine–131 and caesium–137, both beta particle emitters, into the environment. The half-life of iodine–131 is 8 days, the half-life of caesium–137 is 30 days. These leaked isotopes had been produced in the nuclear reactors by the nuclear fission of the uranium–235 fuel.",
+    "questionText": "Give two properties of beta particles.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "negatively charged or charge of minus one / electrons / high speed particles / moderately penetrating / moderately ionising / deflected in an electric field / deflected in a magnetic field / negligible mass or very small mass or 1/1840 amu / speeds of 30 -70 % speed of light / stopped by a sheet of aluminium / stopped by a few meters of air",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 5,
+          "options": [
+            "negatively charged or charge of minus one",
+            "electrons",
+            "high speed particles",
+            "moderately penetrating",
+            "moderately ionising",
+            "deflected in an electric field",
+            "deflected in a magnetic field",
+            "negligible mass or very small mass or 1/1840 amu",
+            "speeds of 30 -70 % speed of light",
+            "stopped by a sheet of aluminium",
+            "stopped by a few meters of air"
+          ],
+          "perOptionSteps": [
+            5,
+            1
+          ]
+        }
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-d-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-8",
+    "conceptId": "2012-hl-q6-d-iii",
+    "section": "I",
+    "questionRef": "2012 HL Q6(d)(iii)",
+    "stem": "The Japanese nuclear accident in March 2011 released the radioisotopes iodine–131 and caesium–137, both beta particle emitters, into the environment. The half-life of iodine–131 is 8 days, the half-life of caesium–137 is 30 days. These leaked isotopes had been produced in the nuclear reactors by the nuclear fission of the uranium–235 fuel.",
+    "questionText": "Why is there concern about the release of these fission products into the environment?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "beta particles are harmful or damaging to health",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-d-iv",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-6",
+    "conceptId": "2012-hl-q6-d-iv",
+    "section": "I",
+    "questionRef": "2012 HL Q6(d)(iv)",
+    "stem": "The Japanese nuclear accident in March 2011 released the radioisotopes iodine–131 and caesium–137, both beta particle emitters, into the environment. The half-life of iodine–131 is 8 days, the half-life of caesium–137 is 30 days. These leaked isotopes had been produced in the nuclear reactors by the nuclear fission of the uranium–235 fuel.",
+    "questionText": "Why is there more concern about the caesium–137 than the iodine–131?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "caesium–137 has a longer half-life / iodine–131 has a shorter half-life / caesium–137 decays into (chemically) reactive barium / iodine–131 decays into (chemically) unreactive xenon / lasts longer",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-d-v",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-6",
+    "conceptId": "2012-hl-q6-d-v",
+    "section": "I",
+    "questionRef": "2012 HL Q6(d)(v)",
+    "stem": "The Japanese nuclear accident in March 2011 released the radioisotopes iodine–131 and caesium–137, both beta particle emitters, into the environment. The half-life of iodine–131 is 8 days, the half-life of caesium–137 is 30 days. These leaked isotopes had been produced in the nuclear reactors by the nuclear fission of the uranium–235 fuel.",
+    "questionText": "What fraction of the iodine–131, that leaked on a particular day, would remain 32 days later?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "4 half-lives",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "one sixteenth remaining",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q6-d-vi",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-6",
+    "conceptId": "2012-hl-q6-d-vi",
+    "section": "I",
+    "questionRef": "2012 HL Q6(d)(vi)",
+    "stem": "The Japanese nuclear accident in March 2011 released the radioisotopes iodine–131 and caesium–137, both beta particle emitters, into the environment. The half-life of iodine–131 is 8 days, the half-life of caesium–137 is 30 days. These leaked isotopes had been produced in the nuclear reactors by the nuclear fission of the uranium–235 fuel.",
+    "questionText": "Write a nuclear equation for the decay of an iodine–131 nucleus when it emits a beta particle.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "¹³¹₅₃ I",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "¹³¹₅₄ Xe",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "+ ₋⁰₁e as a product",
+        "marks": 3,
+        "contextNote": "The scheme also accepts the beta particle's symbol, shown below."
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q6-d-vi-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q7-a-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q7-a-i",
+    "section": "II",
+    "questionRef": "2012 HL Q7(a)(i)",
+    "questionText": "How many neutrons, are there in the ⁹ ₄ Be²⁺ ion?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "5",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q7-a-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q7-a-ii",
+    "section": "II",
+    "questionRef": "2012 HL Q7(a)(ii)",
+    "questionText": "How many electrons, are there in the ⁹ ₄ Be²⁺ ion?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "2",
+        "marks": 3,
+        "contextNote": "[reversed …3]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q7-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q7-b",
+    "section": "II",
+    "questionRef": "2012 HL Q7(b)",
+    "questionText": "Define the first ionisation energy of a mole of neutral gaseous atoms.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "minimum energy required to remove",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "outermost or most loosely bound electron(s) completely",
+        "marks": 3,
+        "contextNote": "[minimum omitted (–1), completely omitted (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q7-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2012-hl-q7-c",
+    "section": "II",
+    "questionRef": "2012 HL Q7(c)",
+    "questionText": "The crystal structure of diamond is shown in Figure 10. Explain, in terms of bonding, why diamond is difficult to cut.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(each carbon atom has) four",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(strong) covalent bonds (holding it in crystal)",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        6
+      ],
+      "attribution": "SEC Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  {
+    "id": "pc-2012-hl-q7-d",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q7-d",
+    "section": "II",
+    "questionRef": "2012 HL Q7(d)",
+    "questionText": "What do the terms E₂ and f represent in the equation E₂ – E₁ = hf?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "E₂: energy of excited state or higher energy level",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "f: frequency",
+        "marks": 3,
+        "contextNote": "[excited state or higher omitted (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q7-e",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q7-e",
+    "section": "II",
+    "questionRef": "2012 HL Q7(e)",
+    "questionText": "How many molecules are there in 672 cm³ of carbon monoxide gas when measured at STP?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "672 ÷ 22400 = 0.03 (moles)",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "0.03 × 6 × 10²³ = 1.8 × 10²² (molecules)",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q7-f",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q7-f",
+    "section": "II",
+    "questionRef": "2012 HL Q7(f)",
+    "questionText": "Distinguish between an exothermic reaction and an endothermic reaction.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "exothermic reaction gives out heat /endothermic reaction absorbs heat",
+        "marks": 6
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q7-g",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2012-hl-q7-g",
+    "section": "II",
+    "questionRef": "2012 HL Q7(g)",
+    "questionText": "Why does sodium chloride conduct electricity when in solution, but not in the solid state?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "ions",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "free to move in solution / not free to move in solid",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q7-h",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q7-h",
+    "section": "II",
+    "questionRef": "2012 HL Q7(h)",
+    "questionText": "Calculate the pH of a 0.05 M solution of potassium hydroxide.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(pOH =) –log₍₁₀₎[OH⁻] = –log₍₁₀₎[0.05] = 1.3",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "14 – 1.30 = 12.7",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q7-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q7-i",
+    "section": "II",
+    "questionRef": "2012 HL Q7(i)",
+    "questionText": "Write a balanced chemical equation for the vigorous reaction that occurs between sodium and water.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "2Na + 2H₂O → 2NaOH + H₂ / Na + H₂O → NaOH + ½H₂",
+        "marks": 3,
+        "contextNote": "The scheme gives these marks for \"NaOH product\"."
+      },
+      {
+        "id": "r2",
+        "kind": "criterion",
+        "verbatim": "H₂ product",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q7-j",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q7-j",
+    "section": "II",
+    "questionRef": "2012 HL Q7(j)",
+    "questionText": "Give a major use for (i) sulfur dioxide, (ii) hydrogen peroxide.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "food preservative, sulfuric acid manufacture, bleaching paper, etc / oxidising reagent, bleach, etc",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 5,
+          "options": [
+            "food preservative, sulfuric acid manufacture, bleaching paper, etc",
+            "oxidising reagent, bleach, etc"
+          ],
+          "perOptionSteps": [
+            5,
+            1
+          ]
+        },
+        "contextNote": "The scheme adds \"[acid rain for SO₂ …3]\"."
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q7-k",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q7-k",
+    "section": "II",
+    "questionRef": "2012 HL Q7(k)",
+    "questionText": "Balance this chemical equation: Fe₂O₃ + CO → Fe + CO₂",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+        "marks": 3,
+        "contextNote": "The scheme gives these marks for \"iron balanced\"."
+      },
+      {
+        "id": "r2",
+        "kind": "criterion",
+        "verbatim": "carbon and oxygen balanced",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q7-l",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q7-l",
+    "section": "II",
+    "questionRef": "2012 HL Q7(l)",
+    "questionText": "Calculate the percentage of chlorine by mass in a rat poison containing barium chloride (BaCl₂).",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(Mr) = 208",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "71/208 ×100 = 34.13 % (34%)",
+        "marks": 3,
+        "contextNote": "[atomic numbers used instead of mass numbers …3]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q7-m",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q7-m",
+    "section": "II",
+    "questionRef": "2012 HL Q7(m)",
+    "questionText": "Draw the structure of an isomer of 2-methylpropane.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "Draw the structure of an isomer of 2-methylpropane.",
+        "marks": 6,
+        "ask": true,
+        "contextNote": "The scheme draws the structure, shown below, and prices it …6. It adds \"[hydrogen atoms need not be explicitly shown but carbon atoms must]\" and \"[2-methylpropane …3]\"."
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q7-m-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q7-n",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q7-n",
+    "section": "II",
+    "questionRef": "2012 HL Q7(n)",
+    "questionText": "A mixture of one mole of methane and one mole of chlorine is exposed to sunlight. Write the equation for this reaction.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "CH₄ + Cl₂ → CH₃Cl + HCl",
+        "marks": 5,
+        "contextNote": "The scheme gives these marks for \"either product correct\"."
+      },
+      {
+        "id": "r2",
+        "kind": "criterion",
+        "verbatim": "second product and balanced",
+        "marks": 1,
+        "contextNote": "[accept higher substituted products if HCl is also produced]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q7-o",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q7-o",
+    "section": "II",
+    "questionRef": "2012 HL Q7(o)",
+    "stem": "When an organic compound and phenylhydrazine was heated gently in a test tube as shown in Figure 11, an orange precipitate appeared. This result confirms the presence of a carbonyl group in the organic compound.",
+    "questionText": "Draw the structure of the carbonyl group.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "drawing must show carbon joined by double bond to oxygen and carbon able to form two other single bonds",
+        "marks": 6,
+        "contextNote": "[C=O or CO alone …3]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q7-o-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q8-a-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q8-a-i",
+    "section": "II",
+    "questionRef": "2012 HL Q8(a)(i)",
+    "questionText": "Define atomic number,",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "number of protons (in an atom)",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q8-a-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q8-a-ii",
+    "section": "II",
+    "questionRef": "2012 HL Q8(a)(ii)",
+    "questionText": "Define atomic mass number,",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "number of protons and neutrons (in an atom)",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q8-a-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q8-a-iii",
+    "section": "II",
+    "questionRef": "2012 HL Q8(a)(iii)",
+    "questionText": "Define relative atomic mass.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "average mass of (the mass numbers of) all the isotopes",
+        "marks": 3,
+        "route": "isotopes"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "taking their natural abundances into account",
+        "marks": 3,
+        "route": "isotopes"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "mass of atom relative to",
+        "marks": 3,
+        "route": "carbon-12"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "1/12th carbon-12 isotope",
+        "marks": 3,
+        "route": "carbon-12"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q8-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q8-b",
+    "section": "II",
+    "questionRef": "2012 HL Q8(b) — Calculate the relative atomic mass of copper, correct",
+    "stem": "Naturally occurring copper is composed of 69.15% ⁶³ ₂₉ Cu and 30.85% ⁶⁵ ₂₉ Cu.",
+    "questionText": "Calculate the relative atomic mass of copper, correct to two decimal places.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "69.15 × 63 = 4356.45 / 30.85 × 65 = 2005.25",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "4356.45 + 2005.25 = 6361.70",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "6361.70 ÷ 100 = 63.6170 = 63.62",
+        "marks": 3,
+        "contextNote": "[rounding off decimals too soon (–1) once][no marks for 63.55 without any calculation]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q8-b-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2012-hl-q8-b-2",
+    "section": "II",
+    "questionRef": "2012 HL Q8(b) — Describe the bonding in copper metal",
+    "questionText": "Describe the bonding in copper metal.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "positive (copper) ions",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "free electrons / valence electrons / electrons free to move",
+        "marks": 3,
+        "contextNote": "[metallic bond …3 max]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q8-b-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q8-b-3",
+    "section": "II",
+    "questionRef": "2012 HL Q8(b) — Copper is a transition metal",
+    "questionText": "Copper is a transition metal. Give one characteristic property of a transition metal.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "variable valency / good catalysts / form coloured compounds",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 3,
+          "options": [
+            "variable valency",
+            "good catalysts",
+            "form coloured compounds"
+          ]
+        },
+        "contextNote": "[accept correct electronic configuration definition of transition metals]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q8-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2012-hl-q8-c",
+    "section": "II",
+    "questionRef": "2012 HL Q8(c) — Define electronegativity",
+    "questionText": "Define electronegativity.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "measure of attraction / relative attraction / measure of the force of attraction (an atom in a molecule has)",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "for shared pair of electrons / for electrons in a covalent bond",
+        "marks": 3,
+        "contextNote": "[force of attraction (an atom in a molecule has) (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q8-c-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2012-hl-q8-c-2",
+    "section": "II",
+    "questionRef": "2012 HL Q8(c) — Use electronegativity values to predict the type of",
+    "questionText": "Use electronegativity values to predict the type of bonding in a molecule of ammonia (NH₃).",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "3.04 (N) – 2.20 (H) = 0.84 / polar / covalent",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 3,
+          "options": [
+            "3.04 (N) – 2.20 (H) = 0.84",
+            "polar",
+            "covalent"
+          ]
+        }
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q8-c-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2012-hl-q8-c-3",
+    "section": "II",
+    "questionRef": "2012 HL Q8(c) — Draw a diagram to show the bonding in",
+    "questionText": "Draw a diagram to show the bonding in a molecule of ammonia.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "three bond pairs between N and 3H’s",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "one lone pair on N",
+        "marks": 3,
+        "contextNote": "[accept a pair of dots for a lone pair or a bond pair or a line to represent a covalent bond]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q8-c-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2012-hl-q8-c-4",
+    "section": "II",
+    "questionRef": "2012 HL Q8(c) — Use electron pair repulsion theory to predict the",
+    "questionText": "Use electron pair repulsion theory to predict the shape and bond angle in a molecule of ammonia.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "pyramidal / distorted tetrahedral",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "107º",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q8-c-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2012-hl-q8-c-5",
+    "section": "II",
+    "questionRef": "2012 HL Q8(c) — Why does a molecule of ammonia have a",
+    "questionText": "Why does a molecule of ammonia have a dipole moment?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "centre of positive charge and the centre of negative charge are not coincident / centres of charge separated",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q8-d",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2012-hl-q8-d",
+    "section": "II",
+    "questionRef": "2012 HL Q8(d) — Identify the type of intermolecular bonding that occurs",
+    "questionText": "Identify the type of intermolecular bonding that occurs in ice as represented by the dotted lines in Figure 12.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "hydrogen bonds",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q8-d-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q8-d-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2012-hl-q8-d-2",
+    "section": "II",
+    "questionRef": "2012 HL Q8(d) — Give a property of liquid water that is",
+    "stem": "Identify the type of intermolecular bonding that occurs in ice as represented by the dotted lines in Figure 12.",
+    "questionText": "Give a property of liquid water that is associated with this type of intermolecular bonding.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "high melting point / high boiling point / high specific heat capacity / expansion of ice as it freezes / surface tension / capillary action / meniscus / ability to act as a solvent",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 3,
+          "options": [
+            "high melting point",
+            "high boiling point",
+            "high specific heat capacity",
+            "expansion of ice as it freezes",
+            "surface tension",
+            "capillary action",
+            "meniscus",
+            "ability to act as a solvent"
+          ]
+        }
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q8-d-2-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q8-d-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2012-hl-q8-d-3",
+    "section": "II",
+    "questionRef": "2012 HL Q8(d) — What happens to these intermolecular bonds when water",
+    "stem": "Identify the type of intermolecular bonding that occurs in ice as represented by the dotted lines in Figure 12.",
+    "questionText": "What happens to these intermolecular bonds when water boils?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "they (all) break",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q8-d-3-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q9-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q9-a",
+    "section": "II",
+    "questionRef": "2012 HL Q9(a)",
+    "stem": "Overproduction of hydrochloric acid in the human stomach can cause discomfort known as ‘indigestion’ or ‘heartburn’. This can be relieved by swallowing a basic substance or ‘antacid’. Sodium hydrogencarbonate (bread soda) is sometimes used as an antacid. A solution of sodium hydrogencarbonate was titrated with a standard solution of hydrochloric acid to determine the concentration of the sodium hydrogencarbonate solution. The balanced equation for the titration reaction is: HCl + NaHCO₃ → NaCl + H₂O + CO₂ A few drops of methyl orange indicator were added to a conical flask containing a 25 cm³ portion of the sodium hydrogencarbonate solution before commencing the titration. On average, the sodium hydrogencarbonate solution required 21.4 cm³ of the 0.12 M hydrochloric acid solution for neutralisation.",
+    "questionText": "Explain the underlined term above.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(solution of) known concentration / (solution of) exact concentration",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q9-a-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q9-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q9-b",
+    "section": "II",
+    "questionRef": "2012 HL Q9(b)",
+    "stem": "Overproduction of hydrochloric acid in the human stomach can cause discomfort known as ‘indigestion’ or ‘heartburn’. This can be relieved by swallowing a basic substance or ‘antacid’. Sodium hydrogencarbonate (bread soda) is sometimes used as an antacid. A solution of sodium hydrogencarbonate was titrated with a standard solution of hydrochloric acid to determine the concentration of the sodium hydrogencarbonate solution. The balanced equation for the titration reaction is: HCl + NaHCO₃ → NaCl + H₂O + CO₂ A few drops of methyl orange indicator were added to a conical flask containing a 25 cm³ portion of the sodium hydrogencarbonate solution before commencing the titration. On average, the sodium hydrogencarbonate solution required 21.4 cm³ of the 0.12 M hydrochloric acid solution for neutralisation.",
+    "questionText": "Describe the procedure for rinsing, filling and using a pipette to deliver exactly 25 cm³ of the sodium hydrogencarbonate solution.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 18,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "rinse with deionised water / rinse with the sodium hydrogencarbonate solution / rinse with the solution it will contain / use pipette filler / fill to mark / fill above mark and release / bottom of meniscus on the mark read at eye level / release liquid / allow time to drain / do not dislodge or shake out or blow out the last drop (inside) / touch tip of pipette gently against wall of conical flask to dislodge any outside drop",
+        "marks": null,
+        "group": {
+          "claimMax": 6,
+          "perOption": 3,
+          "options": [
+            "rinse with deionised water",
+            "rinse with the sodium hydrogencarbonate solution / rinse with the solution it will contain",
+            "use pipette filler",
+            "fill to mark / fill above mark and release",
+            "bottom of meniscus on the mark read at eye level",
+            "release liquid",
+            "allow time to drain",
+            "do not dislodge or shake out or blow out the last drop (inside)",
+            "touch tip of pipette gently against wall of conical flask to dislodge any outside drop"
+          ]
+        }
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q9-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q9-c",
+    "section": "II",
+    "questionRef": "2012 HL Q9(c)",
+    "stem": "Overproduction of hydrochloric acid in the human stomach can cause discomfort known as ‘indigestion’ or ‘heartburn’. This can be relieved by swallowing a basic substance or ‘antacid’. Sodium hydrogencarbonate (bread soda) is sometimes used as an antacid. A solution of sodium hydrogencarbonate was titrated with a standard solution of hydrochloric acid to determine the concentration of the sodium hydrogencarbonate solution. The balanced equation for the titration reaction is: HCl + NaHCO₃ → NaCl + H₂O + CO₂ A few drops of methyl orange indicator were added to a conical flask containing a 25 cm³ portion of the sodium hydrogencarbonate solution before commencing the titration. On average, the sodium hydrogencarbonate solution required 21.4 cm³ of the 0.12 M hydrochloric acid solution for neutralisation.",
+    "questionText": "Two operations were carried out on the conical flask during the titration. What were these operations and what was the purpose of each one?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "wash down the sides of the flask with (deionised) water",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "swirl",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "to ensure any spatters of solution participate in the reaction / to ensure complete reaction (of all the chemicals)",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "to mix contents / to ensure complete reaction (of all the chemicals)",
+        "marks": 3,
+        "contextNote": "[accept to ensure complete reaction twice or award it 6 marks if given only once]; [allow place on a white tile …3, to see colour change …3]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q9-d",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q9-d",
+    "section": "II",
+    "questionRef": "2012 HL Q9(d)",
+    "stem": "Overproduction of hydrochloric acid in the human stomach can cause discomfort known as ‘indigestion’ or ‘heartburn’. This can be relieved by swallowing a basic substance or ‘antacid’. Sodium hydrogencarbonate (bread soda) is sometimes used as an antacid. A solution of sodium hydrogencarbonate was titrated with a standard solution of hydrochloric acid to determine the concentration of the sodium hydrogencarbonate solution. The balanced equation for the titration reaction is: HCl + NaHCO₃ → NaCl + H₂O + CO₂ A few drops of methyl orange indicator were added to a conical flask containing a 25 cm³ portion of the sodium hydrogencarbonate solution before commencing the titration. On average, the sodium hydrogencarbonate solution required 21.4 cm³ of the 0.12 M hydrochloric acid solution for neutralisation.",
+    "questionText": "Why was it important not to use tap-water in the experiment?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "tap water contains ions or chemicals / tap water is impure / could affect the end point (volume) / could interfere with the end point (volume) / would make result inaccurate / other equivalent statement indicating interference with result",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "tap water contains ions or chemicals",
+            "tap water is impure",
+            "could affect the end point (volume)",
+            "could interfere with the end point (volume)",
+            "would make result inaccurate",
+            "other equivalent statement indicating interference with result"
+          ]
+        }
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q9-e",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q9-e",
+    "section": "II",
+    "questionRef": "2012 HL Q9(e) — State the colour change observed in the conical",
+    "stem": "Overproduction of hydrochloric acid in the human stomach can cause discomfort known as ‘indigestion’ or ‘heartburn’. This can be relieved by swallowing a basic substance or ‘antacid’. Sodium hydrogencarbonate (bread soda) is sometimes used as an antacid. A solution of sodium hydrogencarbonate was titrated with a standard solution of hydrochloric acid to determine the concentration of the sodium hydrogencarbonate solution. The balanced equation for the titration reaction is: HCl + NaHCO₃ → NaCl + H₂O + CO₂ A few drops of methyl orange indicator were added to a conical flask containing a 25 cm³ portion of the sodium hydrogencarbonate solution before commencing the titration. On average, the sodium hydrogencarbonate solution required 21.4 cm³ of the 0.12 M hydrochloric acid solution for neutralisation.",
+    "questionText": "State the colour change observed in the conical flask at the end point.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "yellow (orange) to",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "peach / pink / red",
+        "marks": 3,
+        "contextNote": "[colours reversed …3]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q9-e-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q9-e-2",
+    "section": "II",
+    "questionRef": "2012 HL Q9(e) — Explain why methyl orange was a suitable indicator",
+    "stem": "Overproduction of hydrochloric acid in the human stomach can cause discomfort known as ‘indigestion’ or ‘heartburn’. This can be relieved by swallowing a basic substance or ‘antacid’. Sodium hydrogencarbonate (bread soda) is sometimes used as an antacid. A solution of sodium hydrogencarbonate was titrated with a standard solution of hydrochloric acid to determine the concentration of the sodium hydrogencarbonate solution. The balanced equation for the titration reaction is: HCl + NaHCO₃ → NaCl + H₂O + CO₂ A few drops of methyl orange indicator were added to a conical flask containing a 25 cm³ portion of the sodium hydrogencarbonate solution before commencing the titration. On average, the sodium hydrogencarbonate solution required 21.4 cm³ of the 0.12 M hydrochloric acid solution for neutralisation.",
+    "questionText": "Explain why methyl orange was a suitable indicator for this titration.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "methyl orange is suitable for strong acid (weak base) titrations / the colour change pH range of methyl orange matches the change in pH at the end point of this titration",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q9-f-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q9-f-i",
+    "section": "II",
+    "questionRef": "2012 HL Q9(f)(i)",
+    "stem": "Overproduction of hydrochloric acid in the human stomach can cause discomfort known as ‘indigestion’ or ‘heartburn’. This can be relieved by swallowing a basic substance or ‘antacid’. Sodium hydrogencarbonate (bread soda) is sometimes used as an antacid. A solution of sodium hydrogencarbonate was titrated with a standard solution of hydrochloric acid to determine the concentration of the sodium hydrogencarbonate solution. The balanced equation for the titration reaction is: HCl + NaHCO₃ → NaCl + H₂O + CO₂ A few drops of methyl orange indicator were added to a conical flask containing a 25 cm³ portion of the sodium hydrogencarbonate solution before commencing the titration. On average, the sodium hydrogencarbonate solution required 21.4 cm³ of the 0.12 M hydrochloric acid solution for neutralisation.",
+    "questionText": "Calculate the concentration of the sodium hydrogencarbonate solution in moles per litre",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "V₁M₁/n₁ = (V₂M ₂)/n₂ / (volume × molarity × proticity)₁ = (volume × molarity × proticity)₂",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(25× M₁)/1 = (21.4 × 0.12)/1 ⇒ M₁ = 0.103 (M) = [0.1 - 0.103 (M)]",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q9-f-i-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q9-f-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q9-f-ii",
+    "section": "II",
+    "questionRef": "2012 HL Q9(f)(ii)",
+    "stem": "Overproduction of hydrochloric acid in the human stomach can cause discomfort known as ‘indigestion’ or ‘heartburn’. This can be relieved by swallowing a basic substance or ‘antacid’. Sodium hydrogencarbonate (bread soda) is sometimes used as an antacid. A solution of sodium hydrogencarbonate was titrated with a standard solution of hydrochloric acid to determine the concentration of the sodium hydrogencarbonate solution. The balanced equation for the titration reaction is: HCl + NaHCO₃ → NaCl + H₂O + CO₂ A few drops of methyl orange indicator were added to a conical flask containing a 25 cm³ portion of the sodium hydrogencarbonate solution before commencing the titration. On average, the sodium hydrogencarbonate solution required 21.4 cm³ of the 0.12 M hydrochloric acid solution for neutralisation.",
+    "questionText": "Calculate the concentration of the sodium hydrogencarbonate solution in grams per litre.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(M r ) = 84",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "0.103 × 84 = 8.652 (g/L) = [8.4 – 8.7 (g/L)]",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q9-g",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q9-g",
+    "section": "II",
+    "questionRef": "2012 HL Q9(g)",
+    "stem": "Overproduction of hydrochloric acid in the human stomach can cause discomfort known as ‘indigestion’ or ‘heartburn’. This can be relieved by swallowing a basic substance or ‘antacid’. Sodium hydrogencarbonate (bread soda) is sometimes used as an antacid. A solution of sodium hydrogencarbonate was titrated with a standard solution of hydrochloric acid to determine the concentration of the sodium hydrogencarbonate solution. The balanced equation for the titration reaction is: HCl + NaHCO₃ → NaCl + H₂O + CO₂ A few drops of methyl orange indicator were added to a conical flask containing a 25 cm³ portion of the sodium hydrogencarbonate solution before commencing the titration. On average, the sodium hydrogencarbonate solution required 21.4 cm³ of the 0.12 M hydrochloric acid solution for neutralisation.",
+    "questionText": "What volume of stomach acid of concentration 0.12 M is neutralised by drinking 50 cm³ of a bread soda solution of the same concentration as the sodium hydrogencarbonate solution used in this titration?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "V₁M₁/n₁ = (V₂M ₂)/n₂",
+        "marks": 3,
+        "route": "formula"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(50 × 0.103)/1 = (V₂ × 0.12)/1 ⇒ V₂ = 42.92 (cm³) = [41.67 – 42.92 (cm³)]",
+        "marks": 3,
+        "route": "formula"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "21.4 × 2 = 42.8 cm³ HCl",
+        "marks": 6,
+        "route": "ratio"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q9-g-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q10-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2012-hl-q10-a",
+    "section": "II",
+    "questionRef": "2012 HL Q10(a)",
+    "stem": "Magnesium is a strong metal of low density, used with aluminium in the manufacture of lightweight alloys in the aerospace and automobile industries. Magnesium occurs in seawater in the form of its salts, e.g. MgO and MgCl₂.",
+    "questionText": "Why does magnesium metal not occur free in nature?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "too reactive / too easily oxidised / too high up the electrochemical series",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q10-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q10-b",
+    "section": "II",
+    "questionRef": "2012 HL Q10(b)",
+    "stem": "Magnesium is a strong metal of low density, used with aluminium in the manufacture of lightweight alloys in the aerospace and automobile industries. Magnesium occurs in seawater in the form of its salts, e.g. MgO and MgCl₂.",
+    "questionText": "Compare the reactivities of magnesium, silver and aluminium with water.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "magnesium reacts slowly with cold water or magnesium reacts readily with steam",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "aluminium reacts with hot water or steam",
+        "marks": 3,
+        "contextNote": "[magnesium more reactive than aluminium contained in answer …6]"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "silver does not react with water / silver least reactive",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q10-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2012-hl-q10-c",
+    "section": "II",
+    "questionRef": "2012 HL Q10(c) — Define oxidation, in terms of electron transfer",
+    "questionText": "Define oxidation, in terms of electron transfer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "loss of electrons",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q10-c-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2012-hl-q10-c-2",
+    "section": "II",
+    "questionRef": "2012 HL Q10(c) — Identify the substance reduced",
+    "stem": "Magnesium metal is extracted from magnesium oxide at high temperatures in this reaction:",
+    "questionText": "Identify the substance reduced,",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "MgO or magnesium oxide or Mg²⁺",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q10-c-2-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q10-c-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2012-hl-q10-c-3",
+    "section": "II",
+    "questionRef": "2012 HL Q10(c) — Define reduction, in terms of electron transfer",
+    "questionText": "Define reduction, in terms of electron transfer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "gain of electrons",
+        "marks": 3,
+        "contextNote": "[for (i) and (ii) accept oxidation is gain of oxygen or loss of hydrogen and reduction is gain of hydrogen or loss of oxygen …3]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q10-c-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2012-hl-q10-c-4",
+    "section": "II",
+    "questionRef": "2012 HL Q10(c) — Identify the species that behaves as the reducing",
+    "stem": "Magnesium metal is extracted from magnesium oxide at high temperatures in this reaction:",
+    "questionText": "Identify the species that behaves as the reducing agent.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "Si or silicon",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q10-c-4-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q10-c-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2012-hl-q10-c-5",
+    "section": "II",
+    "questionRef": "2012 HL Q10(c) — How do pieces of magnesium metal, that are",
+    "stem": "Magnesium is a strong metal of low density, used with aluminium in the manufacture of lightweight alloys in the aerospace and automobile industries. Magnesium occurs in seawater in the form of its salts, e.g. MgO and MgCl₂.",
+    "questionText": "How do pieces of magnesium metal, that are attached to underground pipes or underwater structures made of iron or steel, protect these objects from corrosion?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "magnesium more reactive (than the iron) / magnesium is a sacrificial anode / magnesium oxidised by air more easily (than iron) / magnesium corrodes more easily than iron",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q10-d",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2012-hl-q10-d",
+    "section": "II",
+    "questionRef": "2012 HL Q10(d) — What is electrolysis",
+    "stem": "Magnesium metal can also be extracted by the electrolysis of molten magnesium chloride using inert electrodes as shown in Figure 13.",
+    "questionText": "What is electrolysis?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(electrolysis is a) chemical change / splitting up (of a chemical)",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "caused by electric current / electricity",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q10-d-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2012-hl-q10-d-2",
+    "section": "II",
+    "questionRef": "2012 HL Q10(d) — State Faraday’s first law of electrolysis",
+    "stem": "Magnesium is a strong metal of low density, used with aluminium in the manufacture of lightweight alloys in the aerospace and automobile industries. Magnesium occurs in seawater in the form of its salts, e.g. MgO and MgCl₂.",
+    "questionText": "State Faraday’s first law of electrolysis.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "mass of an element (deposited at or liberated at an electrode) is proportional to",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "the charge that flowed / the charge that passed",
+        "marks": 3,
+        "contextNote": "[electricity, current, voltage not acceptable]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q10-d-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2012-hl-q10-d-3",
+    "section": "II",
+    "questionRef": "2012 HL Q10(d) — Write balanced equations for the reactions at the",
+    "stem": "Magnesium metal can also be extracted by the electrolysis of molten magnesium chloride using inert electrodes as shown in Figure 13.",
+    "questionText": "Write balanced equations for the reactions at the cathode and at the anode.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "Mg²⁺ + 2e⁻ → Mg",
+        "marks": 3,
+        "contextNote": "The scheme gives these marks for \"reactants and products correct\"."
+      },
+      {
+        "id": "r2",
+        "kind": "criterion",
+        "verbatim": "balanced",
+        "marks": 3,
+        "contextNote": "The scheme prices the cathode's equation balanced …3."
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "Cl⁻ → Cl + e⁻ → ½Cl₂ or Cl⁻ – e⁻ → ½Cl₂ or any multiple of these",
+        "marks": 3,
+        "contextNote": "The scheme gives these marks for \"reactants and products correct\". It adds \"[omit → Cl₂ (–1)]\"."
+      },
+      {
+        "id": "r4",
+        "kind": "criterion",
+        "verbatim": "balanced",
+        "marks": 3,
+        "contextNote": "The scheme prices the anode's equation balanced …3, and adds \"[reversed order …6][if second equation given correctly on its own but not labelled ‘anode’ ..3]\"."
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q10-d-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2012-hl-q10-d-4",
+    "section": "II",
+    "questionRef": "2012 HL Q10(d) — Why must the magnesium chloride be molten",
+    "stem": "Magnesium metal can also be extracted by the electrolysis of molten magnesium chloride using inert electrodes as shown in Figure 13.",
+    "questionText": "Why must the magnesium chloride be molten?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "to conduct electricity / solid magnesium chloride is non-conducting",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q10-d-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2012-hl-q10-d-i",
+    "section": "II",
+    "questionRef": "2012 HL Q10(d)(i)",
+    "stem": "A current of 90 000 A is passed through the molten magnesium chloride for 30 seconds.",
+    "questionText": "Calculate the charge that flows",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "Q = It = 90 000 × 30 = 2.7 × 10⁶ C",
+        "marks": 3,
+        "contextNote": "[incorrect units / no units (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q10-d-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2012-hl-q10-d-ii",
+    "section": "II",
+    "questionRef": "2012 HL Q10(d)(ii)",
+    "stem": "A current of 90 000 A is passed through the molten magnesium chloride for 30 seconds.",
+    "questionText": "Calculate the mass of magnesium produced.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(2.7 × 10⁶ ÷ 96485) = 27.98 = 28 moles electrons",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "28 ÷ 2 = 14 (moles magnesium)",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "14 × 24 = 336 (g)",
+        "marks": 3,
+        "contextNote": "[if first step inverted do not award the 3 marks]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q11-a-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q11-a-i",
+    "section": "II",
+    "questionRef": "2012 HL Q11(a)(i)",
+    "stem": "Figure 14 shows how a number of useful organic compounds can be inter-converted.",
+    "questionText": "Explain each of the following terms: functional group,",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "atom or group of atoms or type of bond",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "that gives a compound its characteristic chemical properties",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q11-a-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q11-a-ii",
+    "section": "II",
+    "questionRef": "2012 HL Q11(a)(ii)",
+    "questionText": "Explain each of the following terms: homologous series.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "(homologous series) is a group of (organic) compounds / with same chemical properties / same functional group / gradation in physical properties / differ by CH 2 / have common method of preparation",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 3,
+          "options": [
+            "(homologous series) is a group of (organic) compounds",
+            "with same chemical properties",
+            "same functional group",
+            "gradation in physical properties",
+            "differ by CH 2",
+            "have common method of preparation"
+          ]
+        }
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q11-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q11-b",
+    "section": "II",
+    "questionRef": "2012 HL Q11(b)",
+    "stem": "Figure 14 shows how a number of useful organic compounds can be inter-converted.",
+    "questionText": "Ethanol is a good fuel and an important industrial solvent. Name the homologous series to which ethanol belongs.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "alcohols",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q11-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q11-c",
+    "section": "II",
+    "questionRef": "2012 HL Q11(c)",
+    "stem": "Figure 14 shows how a number of useful organic compounds can be inter-converted.",
+    "questionText": "Ethane, a saturated hydrocarbon, is a good fuel, but most ethane produced is converted into ethene, an unsaturated hydrocarbon. Explain the underlined terms.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(hydrocarbons contain the elements) carbon and hydrogen",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "only",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "double or triple bond (between carbon atoms)",
+        "marks": 6
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q11-c-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q11-d-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q11-d-i",
+    "section": "II",
+    "questionRef": "2012 HL Q11(d)(i)",
+    "stem": "Figure 14 shows how a number of useful organic compounds can be inter-converted.",
+    "questionText": "Give a major use for ethene,",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "ripening bananas or fruit, polymer industry, to make polythene or plastics, etc.",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q11-d-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q11-d-ii",
+    "section": "II",
+    "questionRef": "2012 HL Q11(d)(ii)",
+    "questionText": "Give a major use for ethanoic acid.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "flavouring food, preserving food, pickling, etc.",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q11-e",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q11-e",
+    "section": "II",
+    "questionRef": "2012 HL Q11(e)",
+    "stem": "Figure 14 shows how a number of useful organic compounds can be inter-converted.",
+    "questionText": "Name the reagent used for conversion B in a school laboratory.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "aluminium oxide or Al₂O₃ / sulfuric acid or H₂SO₄",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q11-e-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q11-f",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q11-f",
+    "section": "II",
+    "questionRef": "2012 HL Q11(f)",
+    "stem": "Figure 14 shows how a number of useful organic compounds can be inter-converted.",
+    "questionText": "Identify the functional group in compound X.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "aldehyde or –CHO",
+        "marks": 3,
+        "contextNote": "[carbonyl (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q11-f-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q11-g-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q11-g-i",
+    "section": "II",
+    "questionRef": "2012 HL Q11(g)(i)",
+    "stem": "Figure 14 shows how a number of useful organic compounds can be inter-converted.",
+    "questionText": "Identify an addition,",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "A or C or G",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q11-g-i-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q11-g-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q11-g-ii",
+    "section": "II",
+    "questionRef": "2012 HL Q11(g)(ii)",
+    "questionText": "Identify a substitution,",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "F or H",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q11-g-ii-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q11-g-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q11-g-iii",
+    "section": "II",
+    "questionRef": "2012 HL Q11(g)(iii)",
+    "questionText": "Identify an oxidation, reaction in Figure 14.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "D or E",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q11-g-iii-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q11-h",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q11-h",
+    "section": "II",
+    "questionRef": "2012 HL Q11(h)",
+    "stem": "Figure 14 shows how a number of useful organic compounds can be inter-converted.",
+    "questionText": "Describe, with the aid of a labelled diagram, an experiment to prepare ethyne, the gas used as the fuel in oxyacetylene welding.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "water or H₂O and calcium carbide or calcium dicarbide or CaC₂",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "dropping funnel or thistle funnel with long stem",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "lumps of dicarbide in flask with sidearm",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "collect ethyne gas over water",
+        "marks": 3,
+        "contextNote": "[no diagram max…9]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q11-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q11-i",
+    "section": "II",
+    "questionRef": "2012 HL Q11(i)",
+    "stem": "Figure 14 shows how a number of useful organic compounds can be inter-converted.",
+    "questionText": "Name and draw the structural formula of CH₃COOC₂H₅ that can be used as a solvent to decaffeinate coffee or to remove nail polish.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "ethyl ethanoate",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "criterion",
+        "verbatim": "Name and draw the structural formula of CH₃COOC₂H₅ that can be used as a solvent to decaffeinate coffee or to remove nail polish.",
+        "marks": 3,
+        "ask": true,
+        "contextNote": "The scheme draws the structure, shown below, and prices it …3."
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "figureKey": "physics-and-chemistry-2012-hl-q11-i-scheme"
+  },
+  {
+    "id": "pc-2012-hl-q12-a-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q12-a-i",
+    "section": "II",
+    "questionRef": "2012 HL Q12(a)(i)",
+    "questionText": "Define an atomic energy level,",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 5,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "definite or fixed or specific energy",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(of an electron) in an atom",
+        "marks": 2
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q12-a-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q12-a-ii",
+    "section": "II",
+    "questionRef": "2012 HL Q12(a)(ii)",
+    "questionText": "Define an atomic orbital.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "region in space (in an atom) / region around nucleus (of an atom)",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "where there is a high probability of finding an electron",
+        "marks": 3,
+        "contextNote": "[area (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q12-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q12-a",
+    "section": "II",
+    "questionRef": "2012 HL Q12(a) — Identify the type of atomic orbital shown in",
+    "questionText": "Identify the type of atomic orbital shown in Figure 15.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "p",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q12-a-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q12-a-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q12-a-2",
+    "section": "II",
+    "questionRef": "2012 HL Q12(a) — Write the electron configuration (s, p) of an",
+    "questionText": "Write the electron configuration (s, p) of an atom of phosphorus.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "1s ² 2s ² 2p ⁶",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "3s ² 3pₓ ¹ 3py ¹ 3pz ¹ / 3s ² 3p ³",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q12-a-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2012-hl-q12-a-3",
+    "section": "II",
+    "questionRef": "2012 HL Q12(a) — How many atomic orbitals are occupied by electrons",
+    "questionText": "How many atomic orbitals are occupied by electrons in an atom of phosphorus in its ground state?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "nine",
+        "marks": 2
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q12-b-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q12-b-i",
+    "section": "II",
+    "questionRef": "2012 HL Q12(b)(i)",
+    "questionText": "Define acid, according to Brønsted-Lowry theory.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "proton donor",
+        "marks": 4,
+        "contextNote": "[dissociates to produce H⁺ ..2]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q12-b-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q12-b-ii",
+    "section": "II",
+    "questionRef": "2012 HL Q12(b)(ii)",
+    "questionText": "Define conjugate pair, according to Brønsted-Lowry theory.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "two substances or species / an acid and a base",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "that differ by a proton or H⁺",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q12-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q12-b",
+    "section": "II",
+    "questionRef": "2012 HL Q12(b) — Distinguish between a strong acid and a weak",
+    "questionText": "Distinguish between a strong acid and a weak acid using this theory.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "strong acids are good proton donors or fully dissociated",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "weak acids are poor proton donors or slightly or weakly dissociated",
+        "marks": 3,
+        "contextNote": "[accept partially dissociated]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q12-b-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2012-hl-q12-b-2",
+    "section": "II",
+    "questionRef": "2012 HL Q12(b) — Identify a conjugate pair and a species acting",
+    "questionText": "Identify a conjugate pair and a species acting as a base in the following reaction.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "H₂SO₄ and HSO₄⁻ / HCN and H₂CN⁺",
+        "marks": 3,
+        "contextNote": "[accept labels like A, CA, CB written above substances in balanced equation even if not linked by lines provided A written next to an acid and B next to a base]"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "HCN / HSO₄⁻",
+        "marks": 3,
+        "contextNote": "[(–1) for each incorrect charge or charge omitted]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q12-b-2-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q12-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q12-c",
+    "section": "II",
+    "questionRef": "2012 HL Q12(c)",
+    "questionText": "Define the mole, the SI unit for the amount of a substance.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "same number of particles as 12 g carbon-12 / has 6 × 10²³ particles or Avogadro number of particles / same mass as molecular mass in grams / gram molecular mass or gram molecular weight",
+        "marks": 6
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q12-c-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q12-c-i",
+    "section": "II",
+    "questionRef": "2012 HL Q12(c)(i)",
+    "stem": "The amphoteric compound aluminium oxide reacts with hydrochloric acid according to the following balanced equation.",
+    "questionText": "When 10.2 g of aluminium oxide reacted with hydrochloric acid, calculate the number of moles of aluminium oxide used",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(Mr) = 102",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "10.2/102 = 0.1(moles)",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q12-c-i-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q12-c-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q12-c-ii",
+    "section": "II",
+    "questionRef": "2012 HL Q12(c)(ii)",
+    "stem": "The amphoteric compound aluminium oxide reacts with hydrochloric acid according to the following balanced equation.",
+    "questionText": "When 10.2 g of aluminium oxide reacted with hydrochloric acid, calculate the number of moles of water formed",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "0.3 (moles)",
+        "marks": 2
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q12-c-ii-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q12-c-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q12-c-iii",
+    "section": "II",
+    "questionRef": "2012 HL Q12(c)(iii)",
+    "stem": "The amphoteric compound aluminium oxide reacts with hydrochloric acid according to the following balanced equation.",
+    "questionText": "When 10.2 g of aluminium oxide reacted with hydrochloric acid, calculate the mass of aluminium chloride formed in this reaction.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "0.1 (mole)",
+        "marks": 2
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(Mr ) = 133.5",
+        "marks": 2
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "133.5 × 0.2 = 26.7 g",
+        "marks": 2
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q12-c-iii-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q12-c-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q12-c-2",
+    "section": "II",
+    "questionRef": "2012 HL Q12(c) — What is meant by the term amphoteric",
+    "stem": "The amphoteric compound aluminium oxide reacts with hydrochloric acid according to the following balanced equation.",
+    "questionText": "What is meant by the term amphoteric?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 2,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(substance that can act as) both an acid and a base / (substance that can act as) either an acid or a base",
+        "marks": 2
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q12-d",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q12-d",
+    "section": "II",
+    "questionRef": "2012 HL Q12(d) — Define heat of combustion",
+    "questionText": "Define heat of combustion.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "heat released or evolved when one mole (of a substance) / heat change (involved) when one mole (of a substance)",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "is burned in excess oxygen or completely burned",
+        "marks": 3,
+        "contextNote": "[heat involved (–1)]"
+      }
+    ],
+    "year": 2012,
+    "level": "higher"
+  },
+  {
+    "id": "pc-2012-hl-q12-d-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2012-hl-q12-d-2",
+    "section": "II",
+    "questionRef": "2012 HL Q12(d) — Use Hess’s law and the heats of reaction",
+    "stem": "In the petrochemical industry, heptane C₇H₁₆ is converted into the aromatic hydrocarbon C₇H₈ according to the following balanced equation.",
+    "questionText": "Use Hess’s law and the heats of reaction listed below to calculate the heat change for this reaction.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "C₇H₁₆ ₍ₗ₎ + 11O2 (g) → 7CO₂ (g) + 8H₂O ₍ₗ₎ ∆H = – 4854.9 kJ mol⁻¹",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "7CO₂ (g) + 4H₂O ₍ₗ₎ → C₇H₈ ₍ₗ₎ + 9O2 (g) ∆H = 3949.0 kJ mol⁻¹",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "4H₂O ₍ₗ₎ → 4H2 (g) + 2O₂ (g) ∆H = 1144.0 kJ mol⁻¹",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "C₇H₁₆ ₍ₗ₎ → C₇H₈ ₍ₗ₎ + 4H₂ (g) ∆H = + 238.1 kJ mol⁻¹",
+        "marks": 3
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q12-d-2-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2012-hl-q12-d-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2012-hl-q12-d-3",
+    "section": "II",
+    "questionRef": "2012 HL Q12(d) — Name this compound",
+    "stem": "The structure of a molecule of the aromatic hydrocarbon C₇H₈ is shown in Figure 16.",
+    "questionText": "Name this compound.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 4,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "methyl",
+        "marks": 2,
+        "route": "parts"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "benzene",
+        "marks": 2,
+        "route": "parts"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "toluene",
+        "marks": 4,
+        "route": "name"
+      }
+    ],
+    "year": 2012,
+    "level": "higher",
+    "questionFigureKey": "physics-and-chemistry-2012-hl-q12-d-3-paper",
+    "questionFigureIncludesPrompt": false
+  }
+]

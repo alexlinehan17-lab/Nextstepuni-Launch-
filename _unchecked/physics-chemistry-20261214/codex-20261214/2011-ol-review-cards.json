@@ -1,0 +1,4692 @@
+[
+  {
+    "id": "pc-2011-ol-q1-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-0",
+    "conceptId": "2011-ol-q1-a",
+    "section": "I",
+    "questionRef": "2011 OL Q1(a)",
+    "questionText": "A jogger moves at a constant speed of 2.5 m s⁻¹. What distance does the jogger travel in 15 minutes?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "s = vt / d = vt",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "s = d = 2.5 ×15 × 60 = 2250 (m) = 2.25 (km)",
+        "marks": 3,
+        "contextNote": "[s = 37.5 (m) (–1)]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q1-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-9",
+    "conceptId": "2011-ol-q1-b",
+    "section": "I",
+    "questionRef": "2011 OL Q1(b)",
+    "questionText": "What is meant by potential energy?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "energy due to position or height or condition / energy in a compressed spring or elastic, stretched spring or elastic / stored energy or potential to do work / valid example / mgh",
+        "marks": 6,
+        "contextNote": "[energy of object at rest …3][work …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q1-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-4",
+    "conceptId": "2011-ol-q1-c",
+    "section": "I",
+    "questionRef": "2011 OL Q1(c)",
+    "questionText": "In the equation g = what does d represent?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "distance / radius / radius of earth",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q1-c-paper",
+    "questionFigureIncludesPrompt": true
+  },
+  {
+    "id": "pc-2011-ol-q1-d",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-2",
+    "conceptId": "2011-ol-q1-d",
+    "section": "I",
+    "questionRef": "2011 OL Q1(d)",
+    "questionText": "Candle wax melts at 65 ºC. What is this temperature on the Kelvin scale?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "273",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "+ 65 = 338 (K)",
+        "marks": 3,
+        "contextNote": "[208 (K) or –208 (K) (–1)]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q1-e",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-4",
+    "conceptId": "2011-ol-q1-e",
+    "section": "I",
+    "questionRef": "2011 OL Q1(e)",
+    "questionText": "Figure 1 shows rays of light passing through a lens and meeting at the focus F. What type of lens is shown?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "convex / converging",
+        "marks": 6,
+        "contextNote": "[concave / diverging …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q1-e-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q1-f",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-7",
+    "conceptId": "2011-ol-q1-f",
+    "section": "I",
+    "questionRef": "2011 OL Q1(f)",
+    "questionText": "Light is split into its component colours on passing through a glass triangular prism. What name is given to this phenomenon?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "dispersion / refraction",
+        "marks": 6,
+        "contextNote": "[spectrum, rainbow …5]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q1-g",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-2",
+    "conceptId": "2011-ol-q1-g",
+    "section": "I",
+    "questionRef": "2011 OL Q1(g)",
+    "questionText": "What are emitted from the surface of a metal during the photoelectric effect?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "electrons / electricity / charge",
+        "marks": 6,
+        "contextNote": "[light …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q1-h",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-3-1",
+    "conceptId": "2011-ol-q1-h",
+    "section": "I",
+    "questionRef": "2011 OL Q1(h)",
+    "questionText": "Figure 2 shows two similar waves combining together. What type of interaction occurs?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(constructive) interference / addition / constructive (interaction)",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q1-h-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q1-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-13",
+    "conceptId": "2011-ol-q1-i",
+    "section": "I",
+    "questionRef": "2011 OL Q1(i)",
+    "questionText": "Name the safety device found inside a standard 3-pin plug.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "fuse / earth (wire)",
+        "marks": 6,
+        "contextNote": "[insulation …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q1-j",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-12",
+    "conceptId": "2011-ol-q1-j",
+    "section": "I",
+    "questionRef": "2011 OL Q1(j)",
+    "questionText": "An energy efficient lamp with a power rating of 28 W is connected to a 230 V supply. Calculate the current drawn by the lamp.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "P = VI / I = p/V",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "28 ÷ 230 = 0.122 (A) [0.1 – 0.122 (A)]",
+        "marks": 3,
+        "contextNote": "[6440 (A) or 8.21 (A) …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q1-k",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-12",
+    "conceptId": "2011-ol-q1-k",
+    "section": "I",
+    "questionRef": "2011 OL Q1(k)",
+    "questionText": "Calculate the number of units (kW h) used by a 2 kW electric toaster when it is turned on for 6 minutes.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "2 × 0.1 = 0.2 (kW h)",
+        "marks": 6,
+        "contextNote": "[2 × 6 = 12 / 2 × 6 × 60 = 720 …5]; [attempt involving dividing …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q1-l",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-15",
+    "conceptId": "2011-ol-q1-l",
+    "section": "I",
+    "questionRef": "2011 OL Q1(l)",
+    "questionText": "State the principle on which the moving-coil galvanometer is based.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "current carrying conductor or wire or coil / in a magnetic field / experiences a force",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 3,
+          "options": [
+            "current carrying conductor or wire or coil",
+            "in a magnetic field",
+            "experiences a force"
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q1-m",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-7",
+    "conceptId": "2011-ol-q1-m",
+    "section": "I",
+    "questionRef": "2011 OL Q1(m)",
+    "questionText": "Figure 3 shows two 5 µF capacitors connected in parallel. What is the effective capacitance of the combined capacitors?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "5 + 5 = 10 (μF)",
+        "marks": 6,
+        "contextNote": "The scheme's note on using the series formula is shown below."
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "figureKey": "physics-and-chemistry-2011-ol-q1-m-scheme",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q1-m-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q1-n",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-8",
+    "conceptId": "2011-ol-q1-n",
+    "section": "I",
+    "questionRef": "2011 OL Q1(n)",
+    "questionText": "Name the element commonly used to block nuclear radiation.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "lead",
+        "marks": 6,
+        "contextNote": "[concrete, water …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q1-o",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-7",
+    "conceptId": "2011-ol-q1-o",
+    "section": "I",
+    "questionRef": "2011 OL Q1(o)",
+    "questionText": "What happens to the nucleus of an atom when it undergoes nuclear fission?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "it divides / it splits / it breaks down",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-9",
+    "conceptId": "2011-ol-q2",
+    "section": "I",
+    "questionRef": "2011 OL Q2",
+    "questionText": "What is meant by the kinetic energy of a moving object?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "energy due to",
+        "marks": 3,
+        "route": "A"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "motion or movement",
+        "marks": 3,
+        "contextNote": "[example …3]",
+        "route": "A"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "work",
+        "marks": 3,
+        "route": "B"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "done",
+        "marks": 3,
+        "route": "B"
+      },
+      {
+        "id": "r5",
+        "kind": "point",
+        "verbatim": "(KE =) ½mv²",
+        "marks": 6,
+        "route": "C"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme prints two wordings side by side, \"//\" between them, each half \"…3\", then \"or\" and the formula, \"…6\"."
+  },
+  {
+    "id": "pc-2011-ol-q2-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-4",
+    "conceptId": "2011-ol-q2-i",
+    "section": "I",
+    "questionRef": "2011 OL Q2(i)",
+    "questionText": "Define weight,",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(weight =) mass × // m // effect on an object // force // gravity // earth’s",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(acceleration due to) gravity // g // of gravity // due to gravity // acting on object // attraction for an object",
+        "marks": 3,
+        "contextNote": "[how heavy …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme prints six wordings side by side, \"//\" between them, each half \"…3\"."
+  },
+  {
+    "id": "pc-2011-ol-q2-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-8",
+    "conceptId": "2011-ol-q2-ii",
+    "section": "I",
+    "questionRef": "2011 OL Q2(ii) — Define work",
+    "questionText": "Define work.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(work =) force / (W =) F / energy used",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "× distance or displacement / × s or × d / to move an object (by force)",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q2-ii-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-2",
+    "conceptId": "2011-ol-q2-ii-2",
+    "section": "I",
+    "questionRef": "2011 OL Q2(ii) — State one of Newton’s laws of motion",
+    "questionText": "State one of Newton’s laws of motion.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "an object remains at rest / an object remains at constant velocity / an object remains in uniform motion / an object remains at constant speed (in a straight line)",
+        "marks": 3,
+        "route": "first law"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "unless acted upon by a force",
+        "marks": 3,
+        "route": "first law"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "the rate of change of momentum is proportional to",
+        "marks": 3,
+        "route": "second law"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "(and in the same direction as) the applied force",
+        "marks": 3,
+        "contextNote": "[allow F ∝ ma and F = ma …6]",
+        "route": "second law"
+      },
+      {
+        "id": "r5",
+        "kind": "point",
+        "verbatim": "for every action / for every force",
+        "marks": 3,
+        "route": "third law"
+      },
+      {
+        "id": "r6",
+        "kind": "point",
+        "verbatim": "there is an equal reaction / there is an equal and opposite force",
+        "marks": 3,
+        "contextNote": "[allow equations of motion: v = u + at, v² = u² +2as, s = ut + ½at² or s = ½ (u + v) × t …6]",
+        "route": "third law"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme adds \"[Newton’s law of gravitation unacceptable]\"."
+  },
+  {
+    "id": "pc-2011-ol-q2-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-4",
+    "conceptId": "2011-ol-q2-iii",
+    "section": "I",
+    "questionRef": "2011 OL Q2(iii)",
+    "stem": "Figure 4 shows a curling stone from a team event in the Winter Olympics. It is thrown along a frozen horizontal ice track to reach a target. During a practice session on an empty track, a curling stone of mass 18 kg is released with an initial velocity of 2 m s⁻¹ and it eventually stops after moving 25 m. [acceleration due to gravity, g = 9.8 m s⁻²]",
+    "questionText": "Calculate the weight of the curling stone",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(W =) mg",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "= 18 × 9.8 = 176.4 (N) (176 – 180) (N)",
+        "marks": 3,
+        "contextNote": "[18 (kg) …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q2-iv",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-9",
+    "conceptId": "2011-ol-q2-iv",
+    "section": "I",
+    "questionRef": "2011 OL Q2(iv)",
+    "stem": "Figure 4 shows a curling stone from a team event in the Winter Olympics. It is thrown along a frozen horizontal ice track to reach a target. During a practice session on an empty track, a curling stone of mass 18 kg is released with an initial velocity of 2 m s⁻¹ and it eventually stops after moving 25 m.",
+    "questionText": "Calculate the initial kinetic energy of the curling stone",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(KE =) ½mv²",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "= ½ 18 × (2²) = 36 (J)",
+        "marks": 3,
+        "contextNote": "[square shown but omitted in calculation 18 (J) (–1)] [square not shown, 18 (J) …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q2-v",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-0",
+    "conceptId": "2011-ol-q2-v",
+    "section": "I",
+    "questionRef": "2011 OL Q2(v)",
+    "stem": "Figure 4 shows a curling stone from a team event in the Winter Olympics. It is thrown along a frozen horizontal ice track to reach a target. During a practice session on an empty track, a curling stone of mass 18 kg is released with an initial velocity of 2 m s⁻¹ and it eventually stops after moving 25 m.",
+    "questionText": "Calculate the acceleration of the curling stone",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "v² = u² +2as / a = (v² – u²) / 2s",
+        "marks": 3,
+        "route": "A"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(a =) (0² – 2²) / (2 × 25) = – 0.08 (m s⁻²)",
+        "marks": 3,
+        "contextNote": "[positive sign in a acceptable]",
+        "route": "A"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "s = ½ (u + v) × t / t = 2s/ (u + v) t = 50 / (2 + 0) = 25 (s)",
+        "marks": 3,
+        "route": "B"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "v = u + at /a = (v – u) / t // s = ut + ½at² / a = 2(s – ut) / t² (a =) (0 – 2) / 25 = – 0.08 (m s⁻²) // (a =) 2(25 – (2 × 25))/ 25² = – 0.08 (m s⁻²)",
+        "marks": 3,
+        "contextNote": "[positive sign in a acceptable]",
+        "route": "B"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q2-vi",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-2",
+    "conceptId": "2011-ol-q2-vi",
+    "section": "I",
+    "questionRef": "2011 OL Q2(vi)",
+    "stem": "Figure 4 shows a curling stone from a team event in the Winter Olympics. It is thrown along a frozen horizontal ice track to reach a target. During a practice session on an empty track, a curling stone of mass 18 kg is released with an initial velocity of 2 m s⁻¹ and it eventually stops after moving 25 m.",
+    "questionText": "Calculate the force on the curling stone as it slows down",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "F = ma",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(F =) 18 × – 0.08 = – 1.44 (N)",
+        "marks": 3,
+        "contextNote": "[allow positive or negative sign]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q2-vii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-8",
+    "conceptId": "2011-ol-q2-vii",
+    "section": "I",
+    "questionRef": "2011 OL Q2(vii)",
+    "stem": "Figure 4 shows a curling stone from a team event in the Winter Olympics. It is thrown along a frozen horizontal ice track to reach a target. During a practice session on an empty track, a curling stone of mass 18 kg is released with an initial velocity of 2 m s⁻¹ and it eventually stops after moving 25 m.",
+    "questionText": "Calculate the total work done on the curling stone.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(W =) Fs",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "= 1.44 × 25 = 36 (J)",
+        "marks": 3,
+        "contextNote": "[ignore any negative sign]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q2-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-2",
+    "conceptId": "2011-ol-q2-2",
+    "section": "I",
+    "questionRef": "2011 OL Q2 — What effect does this have on the horizontal",
+    "stem": "Team members use special brushes on the ice directly in front of the moving curling stone to smoothen the surface of the ice.",
+    "questionText": "What effect does this have on the horizontal force acting on the curling stone?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "makes stone move faster or more easily / makes stone moves longer distance / reduces friction / keeps stone moving",
+        "marks": 6,
+        "contextNote": "[makes ice more slippy / melts ice /smoothens ice …6]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q2-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-2",
+    "conceptId": "2011-ol-q2-3",
+    "section": "I",
+    "questionRef": "2011 OL Q2 — Draw a diagram showing two forces acting on",
+    "questionText": "Draw a diagram showing two forces acting on the moving curling stone.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "Weight / Force from ice / Force from ice, friction",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 3,
+          "options": [
+            "Weight",
+            "Force from ice",
+            "Force from ice, friction"
+          ]
+        },
+        "contextNote": "[arrows sufficient][friction arrow can be at an angle but must be to left]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme draws the stone with its forces, shown below, and prices its list of them \"any two 2×3\"; the options here are the labels of its drawing.",
+    "figureKey": "physics-and-chemistry-2011-ol-q2-3-scheme",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q2-3-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-0",
+    "conceptId": "2011-ol-q3",
+    "section": "I",
+    "questionRef": "2011 OL Q3 — State the laws of reflection of light",
+    "questionText": "State the laws of reflection of light.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "the incident ray, the reflected ray and the normal / beams or rays",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "all lie in the same plane.",
+        "marks": 3,
+        "contextNote": "[normal omitted (–1)]"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "the angle of incidence is equal to / i =",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "the angle of reflection / r",
+        "marks": 3,
+        "contextNote": "[a good diagram will be sufficient for second law]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme adds \"[refraction instead of reflection (–1)]\" under each law, and \"[Snell’s law …3]\"."
+  },
+  {
+    "id": "pc-2011-ol-q3-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-1",
+    "conceptId": "2011-ol-q3-2",
+    "section": "I",
+    "questionRef": "2011 OL Q3 — Give two properties of the image formed by",
+    "questionText": "Give two properties of the image formed by a plane mirror.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "virtual / upright or erect / laterally inverted / image and object equal in size / image not magnified / image not diminished / object distance to mirror equal to image distance / image behind mirror",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 6,
+          "options": [
+            "virtual",
+            "upright or erect",
+            "laterally inverted",
+            "image and object equal in size / image not magnified / image not diminished / object distance to mirror equal to image distance / image behind mirror"
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q3-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-0",
+    "conceptId": "2011-ol-q3-3",
+    "section": "I",
+    "questionRef": "2011 OL Q3 — Copy Figure 5 into your answerbook and complete",
+    "stem": "Figure 5 shows two plane mirrors found inside a periscope, a device which is based on the laws of reflection.",
+    "questionText": "Copy Figure 5 into your answerbook and complete it to show the path of light through the periscope to the observer at X.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "continue incident ray horizontally to strike mirror",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "criterion",
+        "verbatim": "show ray reflected (at right angles) by first mirror",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "criterion",
+        "verbatim": "show ray reflected (at right angles) by second mirror",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "criterion",
+        "verbatim": "ray exits periscope towards X",
+        "marks": 3,
+        "contextNote": "[arrows in wrong direction (–1)]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme draws the completed figure, shown below, and adds \"[ray between mirrors not vertical (–1)]\".",
+    "figureKey": "physics-and-chemistry-2011-ol-q3-3-scheme",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q3-3-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q3-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-1",
+    "conceptId": "2011-ol-q3-4",
+    "section": "I",
+    "questionRef": "2011 OL Q3 — What is the distance of the image of",
+    "stem": "Figure 6 shows a pin placed 12 cm in front of a concave mirror of focal length 4 cm. F is its focus.",
+    "questionText": "What is the distance of the image of the pin from the concave mirror?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "ray diagram attempt using scaled paper",
+        "marks": 3,
+        "contextNote": "Or the first line of the scheme's calculation, shown below."
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "one ray reflected correctly",
+        "marks": 3,
+        "contextNote": "Or the second line of the scheme's calculation, shown below."
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "second ray reflected correctly",
+        "marks": 3,
+        "contextNote": "Or the third line of the scheme's calculation, shown below."
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "v = 6 (cm) / image located at 6 (cm) on scale",
+        "marks": 3,
+        "contextNote": "[error in fractions, scale if image between F and 2F (–1)]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme prints two methods side by side, \"/\" between them, each line \"…3\": a calculation set as fractions, shown below, and a ray diagram on scaled paper.",
+    "figureKey": "physics-and-chemistry-2011-ol-q3-4-scheme",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q3-4-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q3-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-1",
+    "conceptId": "2011-ol-q3-5",
+    "section": "I",
+    "questionRef": "2011 OL Q3 — Give one use of a concave mirror",
+    "questionText": "Give one use of a concave mirror.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "to produce magnified image / to produce upright image / shaving mirror / make-up mirror / dentist’s mirror / to reflect a beam of light / (reflector in) spotlight or torch or car headlamps or microscope / reflecting telescope",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "to produce magnified image",
+            "to produce upright image",
+            "shaving mirror",
+            "make-up mirror",
+            "dentist’s mirror",
+            "to reflect a beam of light",
+            "(reflector in) spotlight or torch or car headlamps or microscope",
+            "reflecting telescope"
+          ]
+        },
+        "contextNote": "[use for a convex mirror, e.g. security mirror or car rear-view mirror …3, use for concave lens, e.g. glasses …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q3-6",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-1",
+    "conceptId": "2011-ol-q3-6",
+    "section": "I",
+    "questionRef": "2011 OL Q3 — Give two differences between this image formed in",
+    "stem": "Figure 5 shows two plane mirrors found inside a periscope, a device which is based on the laws of reflection. Figure 6 shows a pin placed 12 cm in front of a concave mirror of focal length 4 cm. F is its focus.",
+    "questionText": "Give two differences between this image formed in the concave mirror and an image of an object formed when using a periscope.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "Image in concave mirror — diminished / Image in Periscope — same size as object / Image in concave mirror — real or can be formed on a screen or caused by actual intersection of light rays / Image in Periscope — virtual, or cannot be formed on a screen or caused by apparent intersection of light rays / Image in concave mirror — inverted / Image in Periscope — upright or erect / Image in concave mirror — laterally inverted / Image in Periscope — no lateral inversion / Image in concave mirror — image not at infinity or close to mirror / Image in Periscope — image at infinity or far away / Image in concave mirror — imageand object are at different distances to the concave mirror / Image in Periscope — image and object are equidistant from the plane mirrors / Image in concave mirror — image and object are in same horizontal plane / Image in Periscope — image and object in two different horizontal planes",
+        "marks": null,
+        "group": {
+          "claimMax": 4,
+          "perOption": 3,
+          "options": [
+            "Image in concave mirror — diminished",
+            "Image in Periscope — same size as object",
+            "Image in concave mirror — real or can be formed on a screen or caused by actual intersection of light rays",
+            "Image in Periscope — virtual, or cannot be formed on a screen or caused by apparent intersection of light rays",
+            "Image in concave mirror — inverted",
+            "Image in Periscope — upright or erect",
+            "Image in concave mirror — laterally inverted",
+            "Image in Periscope — no lateral inversion",
+            "Image in concave mirror — image not at infinity or close to mirror",
+            "Image in Periscope — image at infinity or far away",
+            "Image in concave mirror — imageand object are at different distances to the concave mirror",
+            "Image in Periscope — image and object are equidistant from the plane mirrors",
+            "Image in concave mirror — image and object are in same horizontal plane",
+            "Image in Periscope — image and object in two different horizontal planes"
+          ]
+        },
+        "contextNote": "The scheme prices this table “any four …4×3”; each selected printed statement earns 3 marks.",
+        "route": "diagram or real image"
+      },
+      {
+        "id": "r2",
+        "kind": "anyN",
+        "verbatim": "Image in concave mirror — magnified / Image in Periscope — same size as object / Image in concave mirror — image and object are at different distances to the concave mirror / Image in Periscope — image and object are equidistant from the plane mirrors / Image in concave mirror — image not at infinity or close to mirror / Image in Periscope — image at infinity or far away / Image in concave mirror — image and object are in same horizontal plane / Image in Periscope — image and object in two different horizontal planes / Image in concave mirror — Image in Periscope — virtual / Image in concave mirror — Image in Periscope — erect",
+        "marks": null,
+        "group": {
+          "claimMax": 4,
+          "perOption": 3,
+          "options": [
+            "Image in concave mirror — magnified",
+            "Image in Periscope — same size as object",
+            "Image in concave mirror — image and object are at different distances to the concave mirror",
+            "Image in Periscope — image and object are equidistant from the plane mirrors",
+            "Image in concave mirror — image not at infinity or close to mirror",
+            "Image in Periscope — image at infinity or far away",
+            "Image in concave mirror — image and object are in same horizontal plane",
+            "Image in Periscope — image and object in two different horizontal planes",
+            "Image in concave mirror — Image in Periscope — virtual",
+            "Image in concave mirror — Image in Periscope — erect"
+          ]
+        },
+        "contextNote": "The scheme gives this alternative reading of “this image”, also “any four …4×3”.",
+        "route": "use or virtual image"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "figureKey": "physics-and-chemistry-2011-ol-q3-6-scheme"
+  },
+  {
+    "id": "pc-2011-ol-q4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-2-0",
+    "conceptId": "2011-ol-q4",
+    "section": "I",
+    "questionRef": "2011 OL Q4 — Explain the terms heat",
+    "questionText": "Explain the terms heat,",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(internal) energy",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q4-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-0",
+    "conceptId": "2011-ol-q4-2",
+    "section": "I",
+    "questionRef": "2011 OL Q4 — Explain the terms temperature",
+    "questionText": "Explain the terms temperature.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "degree of hotness or coldness / how hot or how cold",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q4-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-2",
+    "conceptId": "2011-ol-q4-3",
+    "section": "I",
+    "questionRef": "2011 OL Q4 — What is the significance of the temperature zero",
+    "stem": "The kelvin is the SI unit used to measure temperature.",
+    "questionText": "What is the significance of the temperature zero on the Kelvin scale?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "minimal (internal) energy / no (internal) energy / absolute zero of temperature / lowest temperature possible / particles (almost) stopped / – 273 ºC / gas has zero volume",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 3,
+          "options": [
+            "minimal (internal) energy",
+            "no (internal) energy",
+            "absolute zero of temperature",
+            "lowest temperature possible",
+            "particles (almost) stopped",
+            "– 273 ºC",
+            "gas has zero volume"
+          ]
+        },
+        "contextNote": "[ 273 º, – 273 º, 273 K or – 273 K (–1)]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q4-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-2",
+    "conceptId": "2011-ol-q4-4",
+    "section": "I",
+    "questionRef": "2011 OL Q4 — Name one other type of thermometer",
+    "stem": "A mercury thermometer is a common type of laboratory thermometer.",
+    "questionText": "Name one other type of thermometer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "alcohol / resistance / thermistor / thermocouple / constant volume gas / constant pressure gas",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "alcohol",
+            "resistance",
+            "thermistor",
+            "thermocouple",
+            "constant volume gas",
+            "constant pressure gas"
+          ]
+        },
+        "contextNote": "[accept colour, digital, clinical, wet and dry bulb, soil, temperature probe, datalogging temperature sensor, etc]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q4-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-2",
+    "conceptId": "2011-ol-q4-5",
+    "section": "I",
+    "questionRef": "2011 OL Q4 — Describe an experiment to calibrate an unmarked mercury",
+    "questionText": "Describe an experiment to calibrate an unmarked mercury thermometer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "mark mercury or liquid level or height / when dipped into ice (water) / (mark mercury or liquid level or height when) held in steam or boiling water / scale / two fixed points / zero and 100",
+        "marks": null,
+        "group": {
+          "claimMax": 3,
+          "perOption": 6,
+          "options": [
+            "mark mercury or liquid level or height",
+            "when dipped into ice (water)",
+            "(mark mercury or liquid level or height when) held in steam or boiling water",
+            "scale / two fixed points / zero and 100"
+          ],
+          "perOptionSteps": [
+            6,
+            3,
+            3
+          ]
+        },
+        "contextNote": "[information in a labelled diagram can be awarded marks]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme prices the points \"first correct point…6, any two other points…2×3\"."
+  },
+  {
+    "id": "pc-2011-ol-q4-6",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-2",
+    "conceptId": "2011-ol-q4-6",
+    "section": "I",
+    "questionRef": "2011 OL Q4 — Give one disadvantage of a mercury thermometer",
+    "questionText": "Give one disadvantage of a mercury thermometer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "cannot read low temperatures / insensitive / inaccurate / if broken mercury (vapour) is poisonous or toxic or harmful or dangerous",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "cannot read low temperatures",
+            "insensitive",
+            "inaccurate",
+            "if broken mercury (vapour) is poisonous or toxic or harmful or dangerous"
+          ]
+        },
+        "contextNote": "[reading changes quickly…3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q4-7",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-1",
+    "conceptId": "2011-ol-q4-7",
+    "section": "I",
+    "questionRef": "2011 OL Q4 — What is meant by a thermometric property",
+    "questionText": "What is meant by a thermometric property?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "changes",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "with temperature",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q4-8",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-1",
+    "conceptId": "2011-ol-q4-8",
+    "section": "I",
+    "questionRef": "2011 OL Q4 — Give one example of a thermometric property",
+    "questionText": "Give one example of a thermometric property.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "length (of liquid) (in a column) / pressure / volume / emf / current / resistance / colour, etc",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 9,
+          "options": [
+            "length (of liquid) (in a column)",
+            "pressure",
+            "volume",
+            "emf",
+            "current",
+            "resistance",
+            "colour, etc"
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q4-9",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-2",
+    "conceptId": "2011-ol-q4-9",
+    "section": "I",
+    "questionRef": "2011 OL Q4 — What do the symbols (i) X, (ii) X",
+    "stem": "A temperature θ on the Celsius scale is calculated using the equation:",
+    "questionText": "What do the symbols (i) X, (ii) X, represent?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "value of thermometric property / height of mercury",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 3,
+          "options": [
+            "value of thermometric property",
+            "height of mercury"
+          ]
+        },
+        "contextNote": "The scheme prices each symbol \"2×3\": this row and the next are (i)'s."
+      },
+      {
+        "id": "r2",
+        "kind": "anyN",
+        "verbatim": "at temperature θ (ºC)",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 3,
+          "options": [
+            "at temperature θ (ºC)"
+          ]
+        }
+      },
+      {
+        "id": "r3",
+        "kind": "anyN",
+        "verbatim": "value of thermometric property / height of mercury",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 3,
+          "options": [
+            "value of thermometric property",
+            "height of mercury"
+          ]
+        },
+        "contextNote": "This row and the next are (ii)'s."
+      },
+      {
+        "id": "r4",
+        "kind": "anyN",
+        "verbatim": "at temperature 100 (ºC) / at boiling point (of water) / in steam",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 3,
+          "options": [
+            "at temperature 100 (ºC)",
+            "at boiling point (of water)",
+            "in steam"
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q4-9-paper",
+    "questionFigureIncludesPrompt": true
+  },
+  {
+    "id": "pc-2011-ol-q5-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-10",
+    "conceptId": "2011-ol-q5-a",
+    "section": "I",
+    "questionRef": "2011 OL Q5(a) — Explain the underlined term",
+    "stem": "Copper is a good electrical conductor.",
+    "questionText": "Explain the underlined term.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "electrons or electricity can (easily) flow through it / it has low (electrical) resistance / it carries current easily / allows electricity or current to flow through it",
+        "marks": 3,
+        "contextNote": "[metals are good conductors (–1)]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q5-a-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q5-a-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-11",
+    "conceptId": "2011-ol-q5-a-2",
+    "section": "I",
+    "questionRef": "2011 OL Q5(a) — Using these terms, copy and complete the following",
+    "stem": "The following terms are used in stating Ohm’s law:",
+    "questionText": "Using these terms, copy and complete the following statement of Ohm’s law: “The.................. through a conductor is.................. to the.................. between its ends at constant.................”",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "current",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "proportional",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "potential difference",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "temperature",
+        "marks": 3,
+        "contextNote": "[correct order essential but where current and potential difference reversed …(–3)]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q5-a-2-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q5-a-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-11",
+    "conceptId": "2011-ol-q5-a-i",
+    "section": "I",
+    "questionRef": "2011 OL Q5(a)(i)",
+    "stem": "Figure 7 shows a circuit with two lamps each of resistance 3 Ω connected in series to a 12 V battery.",
+    "questionText": "Calculate the effective resistance of the circuit",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "R = R₁ + R₂",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "= 3 + 3 = 6 (Ω)",
+        "marks": 3,
+        "contextNote": "The scheme adds two bracketed notes set as fractions; its working is shown below."
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "figureKey": "physics-and-chemistry-2011-ol-q5-a-i-scheme",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q5-a-i-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q5-a-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-11",
+    "conceptId": "2011-ol-q5-a-ii",
+    "section": "I",
+    "questionRef": "2011 OL Q5(a)(ii) — Calculate the current in the circuit",
+    "stem": "Figure 7 shows a circuit with two lamps each of resistance 3 Ω connected in series to a 12 V battery.",
+    "questionText": "Calculate the current in the circuit.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "V = IR",
+        "marks": 3,
+        "contextNote": "The scheme also accepts the formula written as a fraction; its working is shown below."
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "= 12/6 = 2.0 (A)",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "figureKey": "physics-and-chemistry-2011-ol-q5-a-ii-scheme",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q5-a-ii-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q5-a-ii-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-11",
+    "conceptId": "2011-ol-q5-a-ii-2",
+    "section": "I",
+    "questionRef": "2011 OL Q5(a)(ii) — Draw a circuit diagram to show how to",
+    "stem": "Figure 7 shows a circuit with two lamps each of resistance 3 Ω connected in series to a 12 V battery.",
+    "questionText": "Draw a circuit diagram to show how to connect the two lamps in parallel.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "lamps in parallel",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "criterion",
+        "verbatim": "wires as shown",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme draws the circuit, shown below.",
+    "figureKey": "physics-and-chemistry-2011-ol-q5-a-ii-2-scheme",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q5-a-ii-2-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q5-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-18",
+    "conceptId": "2011-ol-q5-b",
+    "section": "I",
+    "questionRef": "2011 OL Q5(b) — Name one device which uses a transformer",
+    "questionText": "Name one device which uses a transformer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "television / computer / computer printer / (phone or laptop) charger / doorbell",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "television",
+            "computer",
+            "computer printer",
+            "(phone or laptop) charger",
+            "doorbell"
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q5-b-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q5-b-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-17",
+    "conceptId": "2011-ol-q5-b-2",
+    "section": "I",
+    "questionRef": "2011 OL Q5(b) — Give one difference between a mains supply and",
+    "questionText": "Give one difference between a mains supply and a battery.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "alternating current from mains, direct current from battery / high voltage from mains, low voltage from battery / continuous supply or power from mains, limited from battery",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "alternating current from mains, direct current from battery",
+            "high voltage from mains, low voltage from battery",
+            "continuous supply or power from mains, limited from battery"
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q5-b-2-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q5-b-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-18",
+    "conceptId": "2011-ol-q5-b-3",
+    "section": "I",
+    "questionRef": "2011 OL Q5(b) — Identify the parts labelled A, B and C",
+    "stem": "Figure 8 shows a transformer.",
+    "questionText": "Identify the parts labelled A, B and C.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "A: coil or winding or wire or inductor",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "B: coil or winding or wire or inductor",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "C: core / lamination /iron",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q5-b-3-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the part on the left-hand side of the frame, between the two leads on the left",
+        "askedInThisQuestion": true
+      },
+      {
+        "letter": "B",
+        "meaning": "the part on the right-hand side of the frame, between the two leads on the right",
+        "askedInThisQuestion": true
+      },
+      {
+        "letter": "C",
+        "meaning": "the grey frame itself",
+        "askedInThisQuestion": true
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q5-b-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-18",
+    "conceptId": "2011-ol-q5-b-4",
+    "section": "I",
+    "questionRef": "2011 OL Q5(b) — If the output voltage is 30 V, calculate",
+    "stem": "Figure 8 shows a transformer. Part A has 345 turns and is connected to a 230 V a.c. supply.",
+    "questionText": "If the output voltage is 30 V, calculate the number of turns needed on part B.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "If the output voltage is 30 V, calculate the number of turns needed on part B.",
+        "marks": 3,
+        "ask": true,
+        "contextNote": "This row is the scheme's formula and substitution, set as fractions, shown below, priced …3."
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(Vₛ =) 45 (V)",
+        "marks": 3,
+        "contextNote": "The scheme adds a bracketed note set as fractions, shown below."
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "figureKey": "physics-and-chemistry-2011-ol-q5-b-4-scheme",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q5-b-4-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the part on the left-hand side of the frame, between the two leads on the left",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "B",
+        "meaning": "the part on the right-hand side of the frame, between the two leads on the right",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "C",
+        "meaning": "the grey frame itself",
+        "askedInThisQuestion": false
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q5-b-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-18",
+    "conceptId": "2011-ol-q5-b-5",
+    "section": "I",
+    "questionRef": "2011 OL Q5(b) — Why does a transformer become warm during use",
+    "questionText": "Why does a transformer become warm during use?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "electrical energy passing through it / electrical energy converted to heat energy / inefficiency / eddy currents",
+        "marks": 6,
+        "contextNote": "[heat produced in coils …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q6-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-3",
+    "conceptId": "2011-ol-q6-a",
+    "section": "I",
+    "questionRef": "2011 OL Q6(a) — State the principle of conservation of momentum",
+    "questionText": "State the principle of conservation of momentum.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "momentum before // momentum // m₁u₁ + m₂u₂",
+        "marks": 6
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "equals // remains or is // =",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "momentum after // constant // m₁v₁ + m₂v₂",
+        "marks": 3,
+        "contextNote": "[the rate of change of momentum is proportional to ..3, (and in the same direction as) the applied force…3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme prints three wordings side by side, \"//\" between them, over its three lines. It adds \"[principle of conservation of energy …6]\"."
+  },
+  {
+    "id": "pc-2011-ol-q6-a-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-3",
+    "conceptId": "2011-ol-q6-a-2",
+    "section": "I",
+    "questionRef": "2011 OL Q6(a) — Why has the girl no momentum before she",
+    "stem": "In Figure 9 a girl of mass 30 kg, standing still on a smooth horizontal surface, catches her dog of mass 12 kg moving horizontally through the air towards her at a velocity of 2 m s⁻¹.",
+    "questionText": "Why has the girl no momentum before she catches the dog?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "not moving / has zero velocity / is stationary / mv is zero",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q6-a-2-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q6-a-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-3",
+    "conceptId": "2011-ol-q6-a-i",
+    "section": "I",
+    "questionRef": "2011 OL Q6(a)(i)",
+    "stem": "In Figure 9 a girl of mass 30 kg, standing still on a smooth horizontal surface, catches her dog of mass 12 kg moving horizontally through the air towards her at a velocity of 2 m s⁻¹.",
+    "questionText": "Calculate the momentum of the dog before the girl catches the dog",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "mv / 12 × 2",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "= 24 (kg m s⁻¹)",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q6-a-i-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q6-a-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-0-3",
+    "conceptId": "2011-ol-q6-a-ii",
+    "section": "I",
+    "questionRef": "2011 OL Q6(a)(ii)",
+    "stem": "In Figure 9 a girl of mass 30 kg, standing still on a smooth horizontal surface, catches her dog of mass 12 kg moving horizontally through the air towards her at a velocity of 2 m s⁻¹.",
+    "questionText": "Calculate the velocity of the girl after she catches the dog.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ / m₁u₁ + m₂u₂ = (m₁ + m₂)v or equivalent",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(m₁u₁ + m₂u₂ =) (30 × 0) + (12 × 2) = 24",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "(m₁v₁ + m₂v₂ =) 30 v + 12 v (= 42 v) / (m₁ + m₂)v = (30 + 12) v (= 42 v)",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme prints a fourth line, the answer, without a mark, after these three: its lines are shown below.",
+    "figureKey": "physics-and-chemistry-2011-ol-q6-a-ii-scheme",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q6-a-ii-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q6-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-9",
+    "conceptId": "2011-ol-q6-b",
+    "section": "I",
+    "questionRef": "2011 OL Q6(b)",
+    "stem": "Figure 10 shows part of the electromagnetic spectrum which classifies regions of waves.",
+    "questionText": "Give one property common to all regions of the electromagnetic spectrum.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "all travel at same speed / speed common / speed 3 × 10⁸ (m s⁻¹) / have (oscillating) electric and magnetic field associated with them",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "all travel at same speed",
+            "speed common",
+            "speed 3 × 10⁸ (m s⁻¹)",
+            "have (oscillating) electric and magnetic field associated with them"
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q6-b-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the region between Microwaves and Light",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "B",
+        "meaning": "the region between Light and X-rays",
+        "askedInThisQuestion": false
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q6-b-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-9",
+    "conceptId": "2011-ol-q6-b-i",
+    "section": "I",
+    "questionRef": "2011 OL Q6(b)(i)",
+    "stem": "Figure 10 shows part of the electromagnetic spectrum which classifies regions of waves.",
+    "questionText": "Name each of the regions labelled A,",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "infrared",
+        "marks": 6,
+        "contextNote": "[ultraviolet …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q6-b-i-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the region between Microwaves and Light",
+        "askedInThisQuestion": true
+      },
+      {
+        "letter": "B",
+        "meaning": "the region between Light and X-rays",
+        "askedInThisQuestion": false
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q6-b-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-9",
+    "conceptId": "2011-ol-q6-b-ii",
+    "section": "I",
+    "questionRef": "2011 OL Q6(b)(ii)",
+    "stem": "Figure 10 shows part of the electromagnetic spectrum which classifies regions of waves.",
+    "questionText": "Name each of the regions labelled B.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "ultraviolet",
+        "marks": 6,
+        "contextNote": "[infrared …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q6-b-ii-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the region between Microwaves and Light",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "B",
+        "meaning": "the region between Light and X-rays",
+        "askedInThisQuestion": true
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q6-b-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-9",
+    "conceptId": "2011-ol-q6-b-2",
+    "section": "I",
+    "questionRef": "2011 OL Q6(b) — Give one use of the electromagnetic waves found",
+    "stem": "Figure 10 shows part of the electromagnetic spectrum which classifies regions of waves.",
+    "questionText": "Give one use of the electromagnetic waves found at B.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "cause fluorescence, security marking of property and banknotes, detecting forged banknotes, optical brighteners (in detergents, paper, etc), sunlamps or sunbeds, disinfecting hairbrushes, killing bacteria, causes photoelectric effect, killing flies, etc.",
+        "marks": 6,
+        "contextNote": "The scheme prices this list \"any one …6\"."
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q6-b-2-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the region between Microwaves and Light",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "B",
+        "meaning": "the region between Light and X-rays",
+        "askedInThisQuestion": false
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q6-b-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-5-9",
+    "conceptId": "2011-ol-q6-b-3",
+    "section": "I",
+    "questionRef": "2011 OL Q6(b) — Describe how you could detect the electromagnetic waves",
+    "stem": "Figure 10 shows part of the electromagnetic spectrum which classifies regions of waves.",
+    "questionText": "Describe how you could detect the electromagnetic waves found at A.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "use a heat detector, e.g. a thermometer",
+        "marks": 6
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "relevant detail. e.g. temperature rises",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q6-b-3-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the region between Microwaves and Light",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "B",
+        "meaning": "the region between Light and X-rays",
+        "askedInThisQuestion": false
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q6-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-5",
+    "conceptId": "2011-ol-q6-c",
+    "section": "I",
+    "questionRef": "2011 OL Q6(c) — What is an electric field",
+    "questionText": "What is an electric field?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "area or space or region around a charge",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "where another charge experiences or feel a force or an attraction or repulsion",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q6-c-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-5",
+    "conceptId": "2011-ol-q6-c-2",
+    "section": "I",
+    "questionRef": "2011 OL Q6(c) — Copy the diagram and sketch the electric field",
+    "stem": "Figure 11 shows a pair of isolated and equal opposite charges.",
+    "questionText": "Copy the diagram and sketch the electric field pattern around the charges.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "two field lines correct",
+        "marks": 6
+      },
+      {
+        "id": "r2",
+        "kind": "criterion",
+        "verbatim": "arrows starting at positive charge",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme draws the field pattern, shown below.",
+    "figureKey": "physics-and-chemistry-2011-ol-q6-c-2-scheme",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q6-c-2-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q6-c-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-4",
+    "conceptId": "2011-ol-q6-c-3",
+    "section": "I",
+    "questionRef": "2011 OL Q6(c) — Is this an attractive or a repulsive force",
+    "stem": "Figure 11 shows a pair of isolated and equal opposite charges. The force between the two charges is 0.80 N.",
+    "questionText": "Is this an attractive or a repulsive force? Give a reason for your answer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "attractive",
+        "marks": 6,
+        "contextNote": "[repulsive…3]"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "unlike charges attract / like charges repel",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q6-c-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-4",
+    "conceptId": "2011-ol-q6-c-4",
+    "section": "I",
+    "questionRef": "2011 OL Q6(c) — What is the value of this force if",
+    "stem": "Figure 11 shows a pair of isolated and equal opposite charges. The force between the two charges is 0.80 N.",
+    "questionText": "What is the value of this force if one of the charges is doubled?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "1.6(0) (N) / doubled",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q6-c-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-4",
+    "conceptId": "2011-ol-q6-c-5",
+    "section": "I",
+    "questionRef": "2011 OL Q6(c) — What is the effect on the force if",
+    "stem": "Figure 11 shows a pair of isolated and equal opposite charges. The force between the two charges is 0.80 N.",
+    "questionText": "What is the effect on the force if the distance between the charges is increased?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "reduced or decreased or gets smaller or weakens / inversely proportional to square of distance",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q6-d",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-6",
+    "conceptId": "2011-ol-q6-d",
+    "section": "I",
+    "questionRef": "2011 OL Q6(d) — Explain the underlined terms",
+    "stem": "All radioactive isotopes decay with a certain half-life and emit nuclear radiation.",
+    "questionText": "Explain the underlined terms.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(atoms or isotopes with) unstable",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "nuclei",
+        "marks": 3,
+        "contextNote": "[atoms (–1)]"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "time (taken)",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "for half a radioactive sample to decay",
+        "marks": 3,
+        "contextNote": "[for half the atoms to decay (–1)]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q6-d-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q6-d-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-6",
+    "conceptId": "2011-ol-q6-d-2",
+    "section": "I",
+    "questionRef": "2011 OL Q6(d) — List the three types of nuclear radiation",
+    "stem": "All radioactive isotopes decay with a certain half-life and emit nuclear radiation.",
+    "questionText": "List the three types of nuclear radiation.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "alpha / α",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "beta / β",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "gamma / γ",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q6-d-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-6",
+    "conceptId": "2011-ol-q6-d-3",
+    "section": "I",
+    "questionRef": "2011 OL Q6(d) — What fraction of a radioactive isotope will remain",
+    "questionText": "What fraction of a radioactive isotope will remain after a period of time equal to four half-lives?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "one-sixteenth or 0.0625",
+        "marks": 6,
+        "route": "A"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "after one half-life, half gone or half left",
+        "marks": 3,
+        "route": "B"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "after two half-lives, three quarters gone or quarter left / after three half-lives, three eighths gone or one eighth left / after four half-lives, three sixteenths gone or one-sixteenth left",
+        "marks": 3,
+        "route": "B"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q6-d-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-7-8",
+    "conceptId": "2011-ol-q6-d-4",
+    "section": "I",
+    "questionRef": "2011 OL Q6(d) — Give one use of a radioactive isotope",
+    "questionText": "Give one use of a radioactive isotope.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "detecting leaks / medical (diagnosis) / radiation therapy or cancer (treatment) / smoke alarm / carbon dating / preserve food / produce energy or electricity / nuclear plant / nuclear weapon",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "detecting leaks",
+            "medical (diagnosis)",
+            "radiation therapy or cancer (treatment)",
+            "smoke alarm",
+            "carbon dating",
+            "preserve food",
+            "produce energy or electricity",
+            "nuclear plant",
+            "nuclear weapon"
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q7-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2011-ol-q7-a",
+    "section": "II",
+    "questionRef": "2011 OL Q7(a)",
+    "questionText": "Sketch a p-orbital.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "dumbbell",
+        "marks": 6,
+        "contextNote": "[no penalty for set of dumbbells] [sphere …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q7-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2011-ol-q7-b",
+    "section": "II",
+    "questionRef": "2011 OL Q7(b)",
+    "questionText": "How many (i) protons, (ii) neutrons, are in an atom of B",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(i) 5",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(ii) 6",
+        "marks": 3,
+        "contextNote": "[reversed …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q7-b-paper",
+    "questionFigureIncludesPrompt": true
+  },
+  {
+    "id": "pc-2011-ol-q7-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2011-ol-q7-c",
+    "section": "II",
+    "questionRef": "2011 OL Q7(c)",
+    "questionText": "What is meant by the ground state of an electron in an atom?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(electron(s) in) lowest",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "energy level(s) available",
+        "marks": 3,
+        "contextNote": "[allow not excited …6]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q7-d",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2011-ol-q7-d",
+    "section": "II",
+    "questionRef": "2011 OL Q7(d)",
+    "questionText": "Copy and complete the statement: “Isotopes of an element have the same............... number but a different............... number.”",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "atomic / proton",
+        "marks": 3,
+        "contextNote": "[allow electron]"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "mass / neutron",
+        "marks": 3,
+        "contextNote": "[reversed …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q7-e",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2011-ol-q7-e",
+    "section": "II",
+    "questionRef": "2011 OL Q7(e)",
+    "questionText": "Give one example of an ionic compound.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "any ionic compound",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q7-f",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q7-f",
+    "section": "II",
+    "questionRef": "2011 OL Q7(f)",
+    "questionText": "The relative atomic mass of helium gas (He) is 4. Calculate the number of atoms in 16 g of helium gas.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "16 ÷ 4 = 4 (moles)",
+        "marks": 5
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "4 × 6 × 10²³ = 24 × 10²³ (atoms) = 2.4 × 10²⁴ (atoms)",
+        "marks": 1,
+        "contextNote": "[allow 16 × 4 = 64 (moles)…3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q7-g",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q7-g",
+    "section": "II",
+    "questionRef": "2011 OL Q7(g)",
+    "questionText": "Calculate the percentage of nitrogen by mass in ammonium chloride (NH₄Cl). [H = 1; N = 14; Cl = 35.5]",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "Mr = 53.5",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "14/53.5 ×100 = 26.2% (25.9 - 26.4%)",
+        "marks": 3,
+        "contextNote": "[27% (–1)]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q7-h",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2011-ol-q7-h",
+    "section": "II",
+    "questionRef": "2011 OL Q7(h)",
+    "questionText": "Define an acid in terms of the Brønsted-Lowry theory.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "proton / H⁺",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "donor",
+        "marks": 3,
+        "contextNote": "[accept produces H⁺]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q7-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2011-ol-q7-i",
+    "section": "II",
+    "questionRef": "2011 OL Q7(i)",
+    "questionText": "What is the pH of a 0.03 M solution of hydrochloric acid (HCl)?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "pH = –log[H⁺] / pH = –log[0.03]",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(pH =) 1.5",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q7-j",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q7-j",
+    "section": "II",
+    "questionRef": "2011 OL Q7(j)",
+    "questionText": "What is meant by an exothermic reaction?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(reaction where) heat or energy",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "released / lost / given out / evolved",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q7-k",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2011-ol-q7-k",
+    "section": "II",
+    "questionRef": "2011 OL Q7(k)",
+    "questionText": "Give one characteristic property common to transition elements.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "variable valency / coloured compounds / catalysts",
+        "marks": 6,
+        "contextNote": "[hard, heat conducting, electrical conducting, etc any one …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q7-l",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q7-l",
+    "section": "II",
+    "questionRef": "2011 OL Q7(l)",
+    "questionText": "Copy, complete and balance the following equation:",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "2 HCl / 2 NaCl / SO₂",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 3,
+          "options": [
+            "2 HCl",
+            "2 NaCl",
+            "SO₂"
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "figureKey": "physics-and-chemistry-2011-ol-q7-l-scheme",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q7-l-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q7-m",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q7-m",
+    "section": "II",
+    "questionRef": "2011 OL Q7(m)",
+    "questionText": "List the following elements in order of decreasing chemical activity: copper calcium iron",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "calcium, iron, copper",
+        "marks": 6,
+        "contextNote": "[reversed …5]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q7-n",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2011-ol-q7-n",
+    "section": "II",
+    "questionRef": "2011 OL Q7(n)",
+    "questionText": "Name a hydrocarbon extracted from crude oil.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "any hydrocarbon",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q7-o",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2011-ol-q7-o",
+    "section": "II",
+    "questionRef": "2011 OL Q7(o)",
+    "questionText": "Why is the compound shown in Figure 12 classified as an aromatic alcohol?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "functional group of alcohol / OH functional group / benzene ring",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 5,
+          "options": [
+            "functional group of alcohol / OH functional group",
+            "benzene ring"
+          ],
+          "perOptionSteps": [
+            5,
+            1
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q7-o-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q8-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2011-ol-q8-i",
+    "section": "II",
+    "questionRef": "2011 OL Q8(i)",
+    "stem": "The element fluorine is located in a group on the right hand side of the periodic table.",
+    "questionText": "Name an element found in the same group, as fluorine.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "chlorine / bromine / iodine / astatine",
+        "marks": 6,
+        "contextNote": "[lithium / beryllium / boron / carbon / nitrogen / oxygen / neon …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme adds \"[allow atomic symbols]\"."
+  },
+  {
+    "id": "pc-2011-ol-q8-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2011-ol-q8-ii",
+    "section": "II",
+    "questionRef": "2011 OL Q8(ii)",
+    "stem": "The element fluorine is located in a group on the right hand side of the periodic table.",
+    "questionText": "Name an element found in the same period, as fluorine.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "lithium / beryllium / boron / carbon / nitrogen/ oxygen / neon",
+        "marks": 6,
+        "contextNote": "[chlorine / bromine / iodine / astatine …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme adds \"[allow atomic symbols]\"."
+  },
+  {
+    "id": "pc-2011-ol-q8",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2011-ol-q8",
+    "section": "II",
+    "questionRef": "2011 OL Q8 — Give a common property of the elements found",
+    "stem": "The element fluorine is located in a group on the right hand side of the periodic table.",
+    "questionText": "Give a common property of the elements found in this group.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "accept an electron / form negative ions / have valency one / non-metallic / reactive",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "accept an electron",
+            "form negative ions",
+            "have valency one",
+            "non-metallic",
+            "reactive"
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q8-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2011-ol-q8-2",
+    "section": "II",
+    "questionRef": "2011 OL Q8 — Give the electronic configuration (s, p) of an",
+    "questionText": "Give the electronic configuration (s, p) of an atom of fluorine.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "1s², 2s²",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "2p⁵",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q8-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2011-ol-q8-3",
+    "section": "II",
+    "questionRef": "2011 OL Q8 — State the type of bond formed when two",
+    "questionText": "State the type of bond formed when two atoms of fluorine combine.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "covalent",
+        "marks": 6,
+        "contextNote": "[ionic…3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q8-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2011-ol-q8-4",
+    "section": "II",
+    "questionRef": "2011 OL Q8 — Describe, with the aid of a diagram, how",
+    "stem": "State the type of bond formed when two atoms of fluorine combine.",
+    "questionText": "Describe, with the aid of a diagram, how this bond is formed.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "correct depiction of seven electrons in valence shell of a fluorine atom using dots and crosses or shells",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "criterion",
+        "verbatim": "covalent bond consisting of pair of electrons between the two fluorine atoms",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme draws the bond forming in two ways, shown below.",
+    "figureKey": "physics-and-chemistry-2011-ol-q8-4-scheme"
+  },
+  {
+    "id": "pc-2011-ol-q8-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-1",
+    "conceptId": "2011-ol-q8-5",
+    "section": "II",
+    "questionRef": "2011 OL Q8 — Name another type of bond formed by fluorine",
+    "questionText": "Name another type of bond formed by fluorine in its compounds.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "ionic / polar covalent",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 6,
+          "options": [
+            "ionic",
+            "polar covalent"
+          ]
+        },
+        "contextNote": "[covalent …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q8-6",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2011-ol-q8-6",
+    "section": "II",
+    "questionRef": "2011 OL Q8 — Explain the underlined term",
+    "stem": "Fluorine is the element with the highest first ionisation energy in its group.",
+    "questionText": "Explain the underlined term.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "energy required to remove",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "most loosely bound electron",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q8-6-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q8-7",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2011-ol-q8-7",
+    "section": "II",
+    "questionRef": "2011 OL Q8 — Using the electronic configuration of neon, explain why",
+    "questionText": "Using the electronic configuration of neon, explain why neon has a higher first ionisation energy value than fluorine.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "1s², 2s², 2p⁶",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "anyN",
+        "verbatim": "neon has full shell or set of full subshells / noble gas configuration / stable / more difficult to remove the electron in neon",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 6,
+          "options": [
+            "neon has full shell or set of full subshells / noble gas configuration",
+            "stable",
+            "more difficult to remove the electron in neon"
+          ],
+          "perOptionSteps": [
+            6,
+            3
+          ]
+        },
+        "route": "A"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "ionisation energy values increase across a period",
+        "marks": 6,
+        "route": "B"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "because atomic radius decreases or nuclear charge increases",
+        "marks": 3,
+        "route": "B"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme prices the configuration \"…3\", \"and\" then either two of its three points, \"first correct point …6, second correct point…3\", or, after \"or\", its two lines on the values across a period."
+  },
+  {
+    "id": "pc-2011-ol-q8-8",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2011-ol-q8-8",
+    "section": "II",
+    "questionRef": "2011 OL Q8 — Explain why first ionisation energy values decrease down",
+    "questionText": "Explain why first ionisation energy values decrease down a group in the periodic table.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "atomic radius increasing / number of shells increasing / screening effect increasing / (outer) electron farther from nucleus",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q9-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q9-a",
+    "section": "II",
+    "questionRef": "2011 OL Q9(a) — Define oxidation in terms of electron transfer",
+    "questionText": "Define oxidation in terms of electron transfer.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "loss",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "of electrons",
+        "marks": 3,
+        "contextNote": "[addition of oxygen or loss of hydrogen …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q9-a-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q9-a-2",
+    "section": "II",
+    "questionRef": "2011 OL Q9(a) — As well as oxidation, name the other process",
+    "questionText": "As well as oxidation, name the other process which occurs during an oxidation reaction.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "reduction",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q9-a-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q9-a-3",
+    "section": "II",
+    "questionRef": "2011 OL Q9(a) — Identify the substance oxidised in the following reaction",
+    "questionText": "Identify the substance oxidised in the following reaction:",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "magnesium / Mg",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q9-a-3-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q9-a-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q9-a-4",
+    "section": "II",
+    "questionRef": "2011 OL Q9(a) — What would you see happening during this reaction",
+    "questionText": "What would you see happening during this reaction?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "magnesium dissolving or reacting or wearing away / blue colour (of solution) fades or disappears / red solid or copper appears or plates out",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q9-a-4-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q9-a-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q9-a-5",
+    "section": "II",
+    "questionRef": "2011 OL Q9(a) — Copy and complete the following reaction",
+    "questionText": "Copy and complete the following reaction:",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "CuO + H₂ → Cu + H₂O",
+        "marks": 6,
+        "route": "A"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "copper / Cu",
+        "marks": 3,
+        "route": "B"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "water / H₂O",
+        "marks": 3,
+        "route": "B"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q9-a-5-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q9-a-6",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q9-a-6",
+    "section": "II",
+    "questionRef": "2011 OL Q9(a) — Identify the oxidising agent in this reaction",
+    "stem": "Copy and complete the following reaction:",
+    "questionText": "Identify the oxidising agent in this reaction.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "copper oxide / CuO",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q9-a-6-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q9-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q9-b",
+    "section": "II",
+    "questionRef": "2011 OL Q9(b)",
+    "stem": "Each of the following elements combines with oxygen to form a stable oxide: calcium (Ca) sulfur (S) sodium (Na)",
+    "questionText": "Give the name and chemical formula of an oxide formed by each element.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 15,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "calcium oxide CaO / sulfur dioxide // sulfur trioxide SO₂ // SO₃ / sodium oxide or sodium peroxide or sodium superoxide Na₂O // Na₂O₂ // NaO₂",
+        "marks": null,
+        "group": {
+          "claimMax": 3,
+          "perOption": 6,
+          "options": [
+            "calcium oxide CaO",
+            "sulfur dioxide // sulfur trioxide SO₂ // SO₃",
+            "sodium oxide or sodium peroxide or sodium superoxide Na₂O // Na₂O₂ // NaO₂"
+          ],
+          "perOptionSteps": [
+            6,
+            6,
+            3
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme prints a name line and a formula line for each element, \"//\" between the oxides it accepts, and prices them \"first correct…6, second correct…6, third correct…3\"."
+  },
+  {
+    "id": "pc-2011-ol-q9-b-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2011-ol-q9-b-2",
+    "section": "II",
+    "questionRef": "2011 OL Q9(b) — From these oxides, identify (i) an acidic oxide",
+    "stem": "Each of the following elements combines with oxygen to form a stable oxide: calcium (Ca) sulfur (S) sodium (Na) Give the name and chemical formula of an oxide formed by each element.",
+    "questionText": "From these oxides, identify (i) an acidic oxide, (ii) a basic oxide.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "sulfur dioxide / sulfur trioxide / SO₂ / SO₃ / calcium oxide / CaO / sodium oxide or sodium peroxide or sodium superoxide / Na₂O / Na₂O₂ / NaO₂",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 6,
+          "options": [
+            "sulfur dioxide / sulfur trioxide / SO₂ / SO₃",
+            "calcium oxide / CaO / sodium oxide or sodium peroxide or sodium superoxide / Na₂O / Na₂O₂ / NaO₂"
+          ],
+          "perOptionSteps": [
+            6,
+            3
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme prices the two \"first correct…6, second correct…3\"."
+  },
+  {
+    "id": "pc-2011-ol-q9-b-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2011-ol-q9-b-3",
+    "section": "II",
+    "questionRef": "2011 OL Q9(b) — How would you show that an oxide is",
+    "questionText": "How would you show that an oxide is acidic?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "any indicator / universal indicator / pH meter",
+        "marks": 6
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "take colour or reading on pH meter (to confirm acidity)",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q10",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2011-ol-q10",
+    "section": "II",
+    "questionRef": "2011 OL Q10",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution.",
+    "questionText": "Explain the underlined term.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "a solution of known / a solution of exact",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "concentration",
+        "marks": 3,
+        "contextNote": "[solute and solvent mixed together …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q10-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q10-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2011-ol-q10-i",
+    "section": "II",
+    "questionRef": "2011 OL Q10(i)",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution. Figure 13 shows some items of equipment used.",
+    "questionText": "Name each of the items labelled A and B.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "A: pipette",
+        "marks": 6
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "B: burette",
+        "marks": 6,
+        "contextNote": "[reversed ..9][either word alone …6]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q10-i-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the narrow tube with a bulb at its middle, on the left",
+        "askedInThisQuestion": true
+      },
+      {
+        "letter": "B",
+        "meaning": "the long tube with a scale down its side and a tap near its foot, on the right",
+        "askedInThisQuestion": true
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q10-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2011-ol-q10-ii",
+    "section": "II",
+    "questionRef": "2011 OL Q10(ii)",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution. Figure 13 shows some items of equipment used.",
+    "questionText": "Describe the procedure for preparing and filling B.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "rinse with deionised or distilled water / rinse with solution it is to contain or HCl / fill using a funnel / fill part below the tap / avoid air bubbles / remove funnel before zeroing / fill to mark or until (bottom of) meniscus lies on mark / clamp vertically / read at eye level",
+        "marks": null,
+        "group": {
+          "claimMax": 3,
+          "perOption": 3,
+          "options": [
+            "rinse with deionised or distilled water",
+            "rinse with solution it is to contain or HCl",
+            "fill using a funnel",
+            "fill part below the tap",
+            "avoid air bubbles",
+            "remove funnel before zeroing",
+            "fill to mark or until (bottom of) meniscus lies on mark",
+            "clamp vertically",
+            "read at eye level"
+          ]
+        },
+        "contextNote": "[allow fill with KOH][allow wash or rinse instead of first two points…3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q10-ii-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the narrow tube with a bulb at its middle, on the left",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "B",
+        "meaning": "the long tube with a scale down its side and a tap near its foot, on the right",
+        "askedInThisQuestion": false
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q10-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2011-ol-q10-iii",
+    "section": "II",
+    "questionRef": "2011 OL Q10(iii)",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution. Figure 13 shows some items of equipment used.",
+    "questionText": "State one precaution required when taking a reading of the volume of the liquid in B.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "read at eye level / bottom of meniscus lies on mark / burette vertical or straight / no air bubbles",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q10-iii-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the narrow tube with a bulb at its middle, on the left",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "B",
+        "meaning": "the long tube with a scale down its side and a tap near its foot, on the right",
+        "askedInThisQuestion": false
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q10-iv",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2011-ol-q10-iv",
+    "section": "II",
+    "questionRef": "2011 OL Q10(iv)",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution.",
+    "questionText": "Name one piece of safety equipment that should be worn during a titration experiment.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "lab coat / goggles or safety glasses / gloves / hair tie",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q10-v",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2011-ol-q10-v",
+    "section": "II",
+    "questionRef": "2011 OL Q10(v)",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution.",
+    "questionText": "Name the item of equipment where the liquids mix together during the titration.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "conical",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "flask",
+        "marks": 3,
+        "contextNote": "[beaker…3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q10-vi",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2011-ol-q10-vi",
+    "section": "II",
+    "questionRef": "2011 OL Q10(vi)",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution. In the titration, the end-point was reached when 22.5 cm³ of 0.16 M hydrochloric acid solution reacted with 20.0 cm³ of the potassium hydroxide solution.",
+    "questionText": "How was the ‘end-point’ identified?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "colour change in flask / indicator changed colour / any named indicator changed colour /pH changed rapidly",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q10-vii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2011-ol-q10-vii",
+    "section": "II",
+    "questionRef": "2011 OL Q10(vii)",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution. In the titration, the end-point was reached when 22.5 cm³ of 0.16 M hydrochloric acid solution reacted with 20.0 cm³ of the potassium hydroxide solution.",
+    "questionText": "Copy and complete the equation for the titration reaction:",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "KCl / potassium chloride",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "H₂O / water",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q10-vii-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q10-viii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2011-ol-q10-viii",
+    "section": "II",
+    "questionRef": "2011 OL Q10(viii)",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution. In the titration, the end-point was reached when 22.5 cm³ of 0.16 M hydrochloric acid solution reacted with 20.0 cm³ of the potassium hydroxide solution.",
+    "questionText": "Calculate the molarity of the potassium hydroxide solution.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "3.6",
+        "marks": 3,
+        "contextNote": "Or the formula the scheme writes as two fractions; its working is shown below."
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(22.5× 0.16)/1 = (20.0× M ₂)/1 / 20 M₂",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "(M₂ =) 0.18 (mole/l) (0.18 – 0.2 (mole/l))",
+        "marks": 3,
+        "contextNote": "[correct formula, incorrect substitution …6 max]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "figureKey": "physics-and-chemistry-2011-ol-q10-viii-scheme"
+  },
+  {
+    "id": "pc-2011-ol-q11",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2011-ol-q11",
+    "section": "II",
+    "questionRef": "2011 OL Q11 — Explain the underlined terms",
+    "stem": "Ethyne (acetylene) (C₂H₂) is the first member of a homologous series of hydrocarbons.",
+    "questionText": "Explain the underlined terms.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "series of compounds",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "with similar properties / same functional group / differ by CH₂ / have same method of preparation",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "(compound of) hydrogen",
+        "marks": 3
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "and carbon (only)",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q11-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q11-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2011-ol-q11-2",
+    "section": "II",
+    "questionRef": "2011 OL Q11 — Name the homologous series of which ethyne is",
+    "questionText": "Name the homologous series of which ethyne is a member.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "alkynes",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q11-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2011-ol-q11-3",
+    "section": "II",
+    "questionRef": "2011 OL Q11 — Sketch the structural formula of ethyne",
+    "questionText": "Sketch the structural formula of ethyne.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "Sketch the structural formula of ethyne.",
+        "marks": 6,
+        "ask": true,
+        "contextNote": "The scheme draws the structure, shown below, and adds \"[triple bond, no hydrogens drawn…3]\"."
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "figureKey": "physics-and-chemistry-2011-ol-q11-3-scheme"
+  },
+  {
+    "id": "pc-2011-ol-q11-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2011-ol-q11-4",
+    "section": "II",
+    "questionRef": "2011 OL Q11 — Name one other homologous series of hydrocarbons",
+    "questionText": "Name one other homologous series of hydrocarbons.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "alkanes or alkenes",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q11-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2011-ol-q11-5",
+    "section": "II",
+    "questionRef": "2011 OL Q11 — What is the first member of this series",
+    "stem": "Name one other homologous series of hydrocarbons.",
+    "questionText": "What is the first member of this series?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "methane or ethene",
+        "marks": 6,
+        "contextNote": "[if not matched to previous answer (–1)]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q11-6",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2011-ol-q11-6",
+    "section": "II",
+    "questionRef": "2011 OL Q11 — Name the liquid X and the solid Y",
+    "stem": "Figure 14 shows part of the apparatus used to prepare a sample of ethyne gas.",
+    "questionText": "Name the liquid X and the solid Y.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "X: water / H₂O",
+        "marks": 6
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "Y: calcium carbide or calcium dicarbide / CaC₂",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q11-6-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "X",
+        "meaning": "the liquid in the funnel above the tap",
+        "askedInThisQuestion": true
+      },
+      {
+        "letter": "Y",
+        "meaning": "the dark solid at the bottom of the flask",
+        "askedInThisQuestion": true
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q11-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2011-ol-q11-i",
+    "section": "II",
+    "questionRef": "2011 OL Q11(i)",
+    "questionText": "What is observed when a sample of ethyne gas is burned in air",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "smoke / smoky flame / bright or luminous flame",
+        "marks": 6,
+        "contextNote": "[water or carbon dioxide released …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q11-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2011-ol-q11-ii",
+    "section": "II",
+    "questionRef": "2011 OL Q11(ii)",
+    "questionText": "What is observed when a sample of ethyne gas is tested with a bromine water solution?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "decolourised / yellow or red or brown colour disappears / colour changes",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q11-7",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-4",
+    "conceptId": "2011-ol-q11-7",
+    "section": "II",
+    "questionRef": "2011 OL Q11 — Give an application of this process",
+    "stem": "Ethyne gas burns at a very high temperature with excess oxygen.",
+    "questionText": "Give an application of this process.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(oxy-acetylene) welding or cutting",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q12-a",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q12-a",
+    "section": "II",
+    "questionRef": "2011 OL Q12(a) — Define a mole of a substance",
+    "questionText": "Define a mole of a substance.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "Avogadro number",
+        "marks": 3,
+        "route": "A"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "of particles",
+        "marks": 3,
+        "route": "A"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "molecular mass",
+        "marks": 3,
+        "route": "B"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "in grams",
+        "marks": 3,
+        "route": "B"
+      },
+      {
+        "id": "r5",
+        "kind": "point",
+        "verbatim": "same number of particles",
+        "marks": 3,
+        "route": "C"
+      },
+      {
+        "id": "r6",
+        "kind": "point",
+        "verbatim": "as 12 g carbon",
+        "marks": 3,
+        "contextNote": "[amount of a (chemical or substance) ..5]",
+        "route": "C"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme prints three wordings side by side, \"//\" between them, each half \"…3\"."
+  },
+  {
+    "id": "pc-2011-ol-q12-a-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-0",
+    "conceptId": "2011-ol-q12-a-2",
+    "section": "II",
+    "questionRef": "2011 OL Q12(a) — Describe the appearance of sodium and chlorine at",
+    "questionText": "Describe the appearance of sodium and chlorine at room temperature.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "grey or white / metal / solid",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "green /gas",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q12-a-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q12-a-3",
+    "section": "II",
+    "questionRef": "2011 OL Q12(a) — Give one use of sodium chloride",
+    "questionText": "Give one use of sodium chloride.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "flavouring food / preserving food / household salt or kitchen salt, thawing ice on roads, etc",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q12-a-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q12-a-i",
+    "section": "II",
+    "questionRef": "2011 OL Q12(a)(i)",
+    "stem": "[Na = 23; Cl = 35.5]",
+    "questionText": "34.5 g of sodium was used in this reaction, calculate the number of moles of sodium used",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(Ar =) 23",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "34.5 ÷ 23",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "= 1.5 (moles)",
+        "marks": 3,
+        "contextNote": "[0.666 (moles) (–1)]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q12-a-i-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q12-a-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q12-a-ii",
+    "section": "II",
+    "questionRef": "2011 OL Q12(a)(ii)",
+    "stem": "[Na = 23; Cl = 35.5]",
+    "questionText": "34.5 g of sodium was used in this reaction, calculate the mass of sodium chloride produced.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(Mr =) 58.5",
+        "marks": 3
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "58.5 × 1.5",
+        "marks": 3
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "= 87.75 (g)",
+        "marks": 3,
+        "contextNote": "[38.61(g) …9]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q12-a-ii-paper",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "pc-2011-ol-q12-b",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q12-b",
+    "section": "II",
+    "questionRef": "2011 OL Q12(b) — Name the liquid A and the solid B",
+    "stem": "Figure 15 shows carbon dioxide (CO₂) gas being prepared.",
+    "questionText": "Name the liquid A and the solid B.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 12,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "A: any acid",
+        "marks": 6
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "B: any carbonate or hydrogen carbonate / marble or limestone (chips)",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q12-b-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the liquid in the funnel at the top of the flask",
+        "askedInThisQuestion": true
+      },
+      {
+        "letter": "B",
+        "meaning": "the solid pieces at the bottom of the flask",
+        "askedInThisQuestion": true
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q12-b-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q12-b-2",
+    "section": "II",
+    "questionRef": "2011 OL Q12(b) — Describe a test to show when the gas",
+    "stem": "Figure 15 shows carbon dioxide (CO₂) gas being prepared.",
+    "questionText": "Describe a test to show when the gas jar is full of carbon dioxide.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "extinguishes",
+        "marks": 3,
+        "route": "A"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "a (lighting) taper (held near the mouth)",
+        "marks": 3,
+        "route": "A"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "turns limewater",
+        "marks": 3,
+        "route": "B"
+      },
+      {
+        "id": "r4",
+        "kind": "point",
+        "verbatim": "milky",
+        "marks": 3,
+        "route": "B"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme prints two tests side by side, \"//\" between them, each half \"…3\".",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q12-b-2-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the liquid in the funnel at the top of the flask",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "B",
+        "meaning": "the solid pieces at the bottom of the flask",
+        "askedInThisQuestion": false
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q12-b-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q12-b-3",
+    "section": "II",
+    "questionRef": "2011 OL Q12(b) — What is observed when carbon dioxide is bubbled",
+    "questionText": "What is observed when carbon dioxide is bubbled through a solution of blue litmus?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "red colour (appears) / blue changes to red",
+        "marks": 6
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q12-b-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q12-b-4",
+    "section": "II",
+    "questionRef": "2011 OL Q12(b) — What does this tell you about carbon dioxide",
+    "stem": "What is observed when carbon dioxide is bubbled through a solution of blue litmus?",
+    "questionText": "What does this tell you about carbon dioxide?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "it is acidic / it has low acidity",
+        "marks": 6,
+        "contextNote": "[it is basic…3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q12-b-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-5",
+    "conceptId": "2011-ol-q12-b-5",
+    "section": "II",
+    "questionRef": "2011 OL Q12(b) — Give one commercial use for carbon dioxide",
+    "questionText": "Give one commercial use for carbon dioxide.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "fire extinguishers / carbonated drinks / dry ice / stage effects / smoke effects / refrigerant / photosynthesis",
+        "marks": null,
+        "group": {
+          "claimMax": 1,
+          "perOption": 3,
+          "options": [
+            "fire extinguishers",
+            "carbonated drinks",
+            "dry ice",
+            "stage effects",
+            "smoke effects",
+            "refrigerant",
+            "photosynthesis"
+          ]
+        }
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary"
+  },
+  {
+    "id": "pc-2011-ol-q12-c",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q12-c",
+    "section": "II",
+    "questionRef": "2011 OL Q12(c) — What is meant by electrolysis",
+    "questionText": "What is meant by electrolysis?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "anyN",
+        "verbatim": "using electricity / to bring about a chemical reaction / to separate compound into its elements",
+        "marks": null,
+        "group": {
+          "claimMax": 2,
+          "perOption": 6,
+          "options": [
+            "using electricity",
+            "to bring about a chemical reaction / to separate compound into its elements"
+          ],
+          "perOptionSteps": [
+            6,
+            3
+          ]
+        },
+        "contextNote": "[plating one metal with another..6]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "notes": "The scheme prices its two points \"first correct…6, second correct…3\"."
+  },
+  {
+    "id": "pc-2011-ol-q12-c-2",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q12-c-2",
+    "section": "II",
+    "questionRef": "2011 OL Q12(c) — Name a suitable metal used for the electrodes",
+    "stem": "Figure 16 shows an apparatus used to demonstrate the electrolysis of water.",
+    "questionText": "Name a suitable metal used for the electrodes.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "platinum",
+        "marks": 6,
+        "contextNote": "[carbon or graphite …5]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q12-c-2-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the gas collected in the left-hand tube",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "B",
+        "meaning": "the gas collected in the right-hand tube",
+        "askedInThisQuestion": false
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q12-c-3",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q12-c-3",
+    "section": "II",
+    "questionRef": "2011 OL Q12(c) — Why is a small amount of sulfuric acid",
+    "stem": "Figure 16 shows an apparatus used to demonstrate the electrolysis of water.",
+    "questionText": "Why is a small amount of sulfuric acid usually added to the water?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "pure water is a poor conductor / to improve conductivity /to reduce resistance",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q12-c-3-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the gas collected in the left-hand tube",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "B",
+        "meaning": "the gas collected in the right-hand tube",
+        "askedInThisQuestion": false
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q12-c-i",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q12-c-i",
+    "section": "II",
+    "questionRef": "2011 OL Q12(c)(i)",
+    "stem": "Figure 16 shows an apparatus used to demonstrate the electrolysis of water.",
+    "questionText": "Name gas A,",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "hydrogen",
+        "marks": 6,
+        "contextNote": "[oxygen …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q12-c-i-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the gas collected in the left-hand tube",
+        "askedInThisQuestion": true
+      },
+      {
+        "letter": "B",
+        "meaning": "the gas collected in the right-hand tube",
+        "askedInThisQuestion": false
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q12-c-ii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q12-c-ii",
+    "section": "II",
+    "questionRef": "2011 OL Q12(c)(ii)",
+    "stem": "Figure 16 shows an apparatus used to demonstrate the electrolysis of water.",
+    "questionText": "Name gas B.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "oxygen",
+        "marks": 3,
+        "contextNote": "[hydrogen …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q12-c-ii-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the gas collected in the left-hand tube",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "B",
+        "meaning": "the gas collected in the right-hand tube",
+        "askedInThisQuestion": true
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q12-c-4",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q12-c-4",
+    "section": "II",
+    "questionRef": "2011 OL Q12(c) — Describe a test to identify gas A",
+    "stem": "Figure 16 shows an apparatus used to demonstrate the electrolysis of water.",
+    "questionText": "Describe a test to identify gas A.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "burns with a pop",
+        "marks": 3,
+        "contextNote": "[if oxygen given for A, relights glowing splint …3]"
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q12-c-4-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the gas collected in the left-hand tube",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "B",
+        "meaning": "the gas collected in the right-hand tube",
+        "askedInThisQuestion": false
+      }
+    ]
+  },
+  {
+    "id": "pc-2011-ol-q12-c-5",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-3",
+    "conceptId": "2011-ol-q12-c-5",
+    "section": "II",
+    "questionRef": "2011 OL Q12(c) — Explain why one of the gases is produced",
+    "stem": "Figure 16 shows an apparatus used to demonstrate the electrolysis of water.",
+    "questionText": "Explain why one of the gases is produced at twice the rate of the other.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 3,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "ratio of hydrogen to oxygen in water is 2:1 / more hydrogen than oxygen in water",
+        "marks": 3
+      }
+    ],
+    "year": 2011,
+    "level": "ordinary",
+    "questionFigureKey": "physics-and-chemistry-2011-ol-q12-c-5-paper",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "A",
+        "meaning": "the gas collected in the left-hand tube",
+        "askedInThisQuestion": false
+      },
+      {
+        "letter": "B",
+        "meaning": "the gas collected in the right-hand tube",
+        "askedInThisQuestion": false
+      }
+    ]
+  }
+]

@@ -21,4 +21,5 @@ LEDGER['Q7(b)']=dict(picture=False,split=[dict(question='How many (i) protons,',
 LEDGER['Q10(viii)']['rows'][0]=_region(19,[(45,670,137,709)],3)
 LEDGER['Q10(viii)']['rows'][1]=_region(19,[(45,712,205,747)],3)
 '''
+extra += "\n# Own-context continuation review: retain the source fragment, not its preceding instruction.\n_w=LEDGER['Q8(ii)']['split'][4]\nassert len(_w['stem'])==1 and _w['stem'][0].startswith('State '), ('Q8(ii)',4,_w['stem'])\n_w['stem']=[_w['stem'][0][6:]]\n_w=LEDGER['Q9(a)']['split'][5]\nassert len(_w['stem'])==1 and _w['stem'][0].startswith('Copy and complete '), ('Q9(a)',5,_w['stem'])\n_w['stem']=[_w['stem'][0][18:]]\n_w=LEDGER['Q11']['split'][4]\nassert len(_w['stem'])==1 and _w['stem'][0].startswith('Name '), ('Q11',4,_w['stem'])\n_w['stem']=[_w['stem'][0][5:]]\n_w['stem'].insert(0,_ETHYNE)\n_w=LEDGER['Q12(b)']['split'][3]\nassert len(_w['stem'])==1 and _w['stem'][0].startswith('What is observed when '), ('Q12(b)',3,_w['stem'])\n_w['stem']=[_w['stem'][0][22:]]\n"
 path.write_text(base+extra)

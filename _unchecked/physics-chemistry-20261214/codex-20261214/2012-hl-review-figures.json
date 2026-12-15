@@ -1,0 +1,894 @@
+{
+  "physics-and-chemistry-2012-hl-q1-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q1-i-paper.png",
+    "md5": "aceac366a17d4db5bd04d8a108f16c0a",
+    "alt": "The paper's ask for Q1(i): the equation defining temperature θ on the Celsius scale, θ over 100 equals (Xθ – X0) over (X100 – X0), and the question what Xθ and X100 represent.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q1(i)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 2,
+    "sourceRect": [
+      80,
+      497,
+      475,
+      548
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q2-ii-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q2-ii-scheme.png",
+    "md5": "4fc8affb235e7a39b4e1fab283fd11bd",
+    "alt": "The marking scheme's working: v = u + at / t = (v – u) over a, …3; (t =) (60 – 75) over (–40.5) = 0.37 s, …3; [no unit or incorrect unit (–1)]; [accept s = ½(v + u)t followed by v = u + at to give answers to (i) and (ii) in reverse order].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q2(ii) — the time spent braking",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 7,
+    "sourceRect": [
+      80,
+      212,
+      545,
+      312
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q2-iv-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q2-iv-scheme.png",
+    "md5": "fbf4698dc164272d1a003d84556ab898",
+    "alt": "The marking scheme's working: P = W over t = (F × s) over t / P = W over t = ½m(v² – u²) over t, …3; (P =) 25920 × 25 over 0.37 / P = ½ × 640(75² – 60²) over 0.37 = 1 751 351.35 W, …3; [no unit or incorrect unit (–1)]; [negative sign (–1)].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q2(iv) — the power generated during braking",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 7,
+    "sourceRect": [
+      80,
+      404,
+      545,
+      510
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q3-a-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q3-a-scheme.png",
+    "md5": "661878b533f0a14483f70ee6c5b1dc08",
+    "alt": "The marking scheme's second law: sine angle of incidence / sin i // (ratio of) sine angle of incidence to sine angle of refraction / sin i over sin r, …3; is proportional to sine angle of refraction / ∝ sin r // is constant or equal to refractive index or n or μ, 3.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q3(a)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      80,
+      133,
+      545,
+      196
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q3-c-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q3-c-scheme.png",
+    "md5": "c3031d5ccdb98d85daedab6b3cd2ba3b",
+    "alt": "The marking scheme's last line: use formula 1/f = 1/u + 1/v / use intercepts of graph of 1/u versus 1/v / where object and image reflected by plane mirror are equidistant from lens, this distance is focal length, …3; [approximate method …6 max].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q3(c)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      80,
+      370,
+      545,
+      431
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q3-d-ii-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q3-d-ii-scheme.png",
+    "md5": "7ef61ee17003abfb8a1be5d968c7a30d",
+    "alt": "The marking scheme's working: m = v over u, …3; m = 20 over 30 = 2 over 3 or 0.67, …3; [inverted m = 1.5 …3].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q3(d)(ii)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      80,
+      596,
+      545,
+      682
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q3-e-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q3-e-scheme.png",
+    "md5": "141970422d53c009758585b6d5f9361d",
+    "alt": "The marking scheme's diagram: an object, an upright arrow, inside the focus f of a convex lens; rays from its tip pass through the lens and their dotted lines traced back meet at a larger upright image on the same side as the object.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q3(e)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      90,
+      140,
+      420,
+      332
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q3-f-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q3-f-scheme.png",
+    "md5": "f730f8f826367ec8453a8d5974eb718c",
+    "alt": "The marking scheme's drawing: the object and the objective lens A on the left, the image I at the focus of the eyepiece lens B, and two parallel rays leaving B to the upper right, their dotted lines traced back to the lower left.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q3(f) — Copy the diagram into your answerbook and show",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      100,
+      482,
+      520,
+      690
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q3-f-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q3-f-paper.png",
+    "md5": "9d5671f41eee62195b36e778f161b6a1",
+    "alt": "Figure 5: an object O, a small upright arrow, just outside the focus fA of a small convex lens A; rays from it pass through A to an inverted image I at the focus fB of a larger convex lens B to the right.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q3(f) — Copy the diagram into your answerbook and show",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      160,
+      575,
+      365,
+      694
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q3-f-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q3-f-2-paper.png",
+    "md5": "9d5671f41eee62195b36e778f161b6a1",
+    "alt": "Figure 5: an object O, a small upright arrow, just outside the focus fA of a small convex lens A; rays from it pass through A to an inverted image I at the focus fB of a larger convex lens B to the right.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q3(f) — Describe the final image",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      160,
+      575,
+      365,
+      694
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q4-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q4-i-paper.png",
+    "md5": "4b76877fc8090c51fa94990305eac736",
+    "alt": "Figure 6: volume V (m³) against temperature θ (°C). The volume axis, drawn at 0 °C, has evenly spaced ticks, the top one marked 0.025 and the lowest 0.005. Lines A and B rise to the right from just left of that axis, line A crossing it at the lowest tick and line B at the second; line C, dotted and steeper, rises from the point X °C on the temperature axis.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q4(i)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      295,
+      180,
+      560,
+      326
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q4-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q4-ii-paper.png",
+    "md5": "4b76877fc8090c51fa94990305eac736",
+    "alt": "Figure 6: volume V (m³) against temperature θ (°C). The volume axis, drawn at 0 °C, has evenly spaced ticks, the top one marked 0.025 and the lowest 0.005. Lines A and B rise to the right from just left of that axis, line A crossing it at the lowest tick and line B at the second; line C, dotted and steeper, rises from the point X °C on the temperature axis.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q4(ii)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      295,
+      180,
+      560,
+      326
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q4-iii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q4-iii-paper.png",
+    "md5": "4b76877fc8090c51fa94990305eac736",
+    "alt": "Figure 6: volume V (m³) against temperature θ (°C). The volume axis, drawn at 0 °C, has evenly spaced ticks, the top one marked 0.025 and the lowest 0.005. Lines A and B rise to the right from just left of that axis, line A crossing it at the lowest tick and line B at the second; line C, dotted and steeper, rises from the point X °C on the temperature axis.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q4(iii) — state the value of X",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      295,
+      180,
+      560,
+      326
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q4-5-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q4-5-paper.png",
+    "md5": "4b76877fc8090c51fa94990305eac736",
+    "alt": "Figure 6: volume V (m³) against temperature θ (°C). The volume axis, drawn at 0 °C, has evenly spaced ticks, the top one marked 0.025 and the lowest 0.005. Lines A and B rise to the right from just left of that axis, line A crossing it at the lowest tick and line B at the second; line C, dotted and steeper, rises from the point X °C on the temperature axis.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q4 — Describe the significance of the point (X, 0)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      295,
+      180,
+      560,
+      326
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q5-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q5-i-paper.png",
+    "md5": "e630da4d4704d72363334b3c3dde8034",
+    "alt": "The paper's table: V/V 1.00, 2.00, 3.00, 4.00, 5.00, 6.00, 7.00, 8.00; I/A 0.08, 0.17, 0.25, 0.33, 0.42, 0.47, 0.50, 0.51.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q5(i)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      55,
+      542,
+      545,
+      582
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q5-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q5-ii-paper.png",
+    "md5": "e630da4d4704d72363334b3c3dde8034",
+    "alt": "The paper's table: V/V 1.00, 2.00, 3.00, 4.00, 5.00, 6.00, 7.00, 8.00; I/A 0.08, 0.17, 0.25, 0.33, 0.42, 0.47, 0.50, 0.51.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q5(ii)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      55,
+      542,
+      545,
+      582
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q5-iv-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q5-iv-paper.png",
+    "md5": "e630da4d4704d72363334b3c3dde8034",
+    "alt": "The paper's table: V/V 1.00, 2.00, 3.00, 4.00, 5.00, 6.00, 7.00, 8.00; I/A 0.08, 0.17, 0.25, 0.33, 0.42, 0.47, 0.50, 0.51.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q5(iv)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      55,
+      542,
+      545,
+      582
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q6-a-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q6-a-scheme.png",
+    "md5": "3b7808a24773cbdf081a9142a2b8a7a6",
+    "alt": "The marking scheme's formulas for the law: or F ∝ Gm1m2 over d² / F = Gm1m2 over d², …6; [square omitted (–3)][sum instead of product of masses (–3)][omit to explain F, G, m, d (–1)]; [relationship between g and G …3].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q6(a) — State Newton’s law of gravitation",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 14,
+    "sourceRect": [
+      52,
+      205,
+      545,
+      296
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q6-a-2-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q6-a-2-scheme.png",
+    "md5": "ede3e62f1cff425584c8e9f0e146ae11",
+    "alt": "The marking scheme's last line: use formula T = 2π√(l/g) / find slope from graph of l versus T² // use formula s = ½gt² / find slope from graph of s versus t² // v² = u² + 2gs, …3.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q6(a) — Describe an experiment to measure to acceleration due",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 14,
+    "sourceRect": [
+      52,
+      413,
+      545,
+      458
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q6-a-3-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q6-a-3-scheme.png",
+    "md5": "3854015ce5d6d2fe03f043451161cda9",
+    "alt": "The marking scheme's working: (F =) Gm1m2 over d², or 6.67 × 10⁻¹¹ × 5 × 5 over (0.25)², …3; (F =) 2.7 × 10⁻⁸ N [2.668 × 10⁻⁸ – 2.7 × 10⁻⁸], …3; [no unit or incorrect unit (–1)].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q6(a) — Calculate the gravitational force between two objects, each",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 14,
+    "sourceRect": [
+      52,
+      506,
+      545,
+      634
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q6-b-4-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q6-b-4-scheme.png",
+    "md5": "4aa94dc321ae12104926e74412d6a5a6",
+    "alt": "The marking scheme's working: c = fλ or f = c over λ, …3; f = 3 × 10⁸ over 589 × 10⁻⁹ = 5.09 × 10¹⁴ (Hz), …3; [incorrect multiple (–1)].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q6(b) — Calculate the energy of a photon of monochromatic",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 15,
+    "sourceRect": [
+      52,
+      332,
+      545,
+      410
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q6-b-5-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q6-b-5-paper.png",
+    "md5": "58f26816e21252a66beeb4dd2e136853",
+    "alt": "The paper's sentence for Q6(b): Calculate the energy of a photon of monochromatic light of wavelength 589 nm. The words \"monochromatic light\" are underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q6(b) — Explain the underlined term",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      80,
+      256,
+      515,
+      272
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q6-c-4-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q6-c-4-scheme.png",
+    "md5": "a627b47c767d2476a712c6c9162df8b5",
+    "alt": "The marking scheme's working: Vp over Vs = Np over Ns, …3; 110 over 230 = 46 over Ns ⇒ Ns = 96, …3; [inverted, 22 turns ….3].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q6(c) — If the primary coil of the transformer has",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 16,
+    "sourceRect": [
+      52,
+      670,
+      545,
+      752
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q6-d-vi-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q6-d-vi-scheme.png",
+    "md5": "4a5622c4e929367b5673fb28ffd3b2dc",
+    "alt": "The marking scheme's equation: iodine-131 (atomic number 53) → xenon-131 (54) + an electron (mass number 0, charge –1); iodine-131 (53), …3; xenon-131 (54), …3; + the electron as a product, …3; [accept the beta particle, 0 over –1 β].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q6(d)(vi)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 17,
+    "sourceRect": [
+      80,
+      552,
+      545,
+      650
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q7-m-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q7-m-scheme.png",
+    "md5": "7fa7043c19c0266bf2e2c501e2f1370e",
+    "alt": "The marking scheme's drawing: a straight chain of four carbon atoms, each with a hydrogen atom above and below it, a hydrogen atom on the left end and a bond drawn from the right end.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q7(m)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 19,
+    "sourceRect": [
+      80,
+      168,
+      330,
+      222
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q7-o-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q7-o-scheme.png",
+    "md5": "f52167d3a30177b0b7e18db556e1694e",
+    "alt": "The marking scheme's drawing: a carbon atom joined by a double bond to an oxygen atom above it and by single bonds to R and R1, the C=O group boxed.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q7(o)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 19,
+    "sourceRect": [
+      45,
+      445,
+      160,
+      522
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q8-d-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q8-d-paper.png",
+    "md5": "32713e0c406f9fe20b9c68b8d85fe4c1",
+    "alt": "Figure 12: water molecules, each an O with two H atoms, arranged in a ring of six, with dotted lines joining the H of one molecule to the O of the next.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q8(d) — Identify the type of intermolecular bonding that occurs",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 7,
+    "sourceRect": [
+      373,
+      150,
+      566,
+      360
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q9-a-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q9-a-paper.png",
+    "md5": "b047987688499adafb80b6c5bd29beae",
+    "alt": "The paper's sentence for Q9: A solution of sodium hydrogencarbonate was titrated with a standard solution of hydrochloric acid to determine the concentration of the sodium hydrogencarbonate solution. The words \"standard solution\" are underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q9(a)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 7,
+    "sourceRect": [
+      55,
+      424,
+      545,
+      456
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q9-f-i-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q9-f-i-scheme.png",
+    "md5": "a0a943927d7522a14727fc3875f20a0e",
+    "alt": "The marking scheme's working: V1M1 over n1 = V2M2 over n2 / (volume × molarity × proticity)1 = (volume × molarity × proticity)2, …3; 25 × M1 over 1 = 21.4 × 0.12 over 1 ⇒ M1 = 0.103 (M) = [0.1 - 0.103 (M)], …3.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q9(f)(i)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 23,
+    "sourceRect": [
+      105,
+      230,
+      545,
+      297
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q9-g-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q9-g-scheme.png",
+    "md5": "ec9d52aba1047c1616bfef7860637f97",
+    "alt": "The marking scheme's working: V1M1 over n1 = V2M2 over n2, …3; 50 × 0.103 over 1 = V2 × 0.12 over 1 ⇒ V2 = 42.92 (cm³) = [41.67 – 42.92 (cm³)], …3; or 21.4 × 2 = 42.8 cm³ HCl, …6.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q9(g)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 23,
+    "sourceRect": [
+      80,
+      426,
+      545,
+      540
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q10-c-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q10-c-2-paper.png",
+    "md5": "d8c08d8dba4950b675b456d6dc4959cc",
+    "alt": "The paper's reaction: 2MgO + Si → 2Mg + SiO2.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q10(c) — Identify (i) the substance reduced",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      160,
+      164,
+      400,
+      184
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q10-c-4-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q10-c-4-paper.png",
+    "md5": "d8c08d8dba4950b675b456d6dc4959cc",
+    "alt": "The paper's reaction: 2MgO + Si → 2Mg + SiO2.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q10(c) — the species that behaves as the reducing agent",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      160,
+      164,
+      400,
+      184
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q11-c-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q11-c-paper.png",
+    "md5": "2a5662be48c9e3ec4ee3f6fe9ee0ae71",
+    "alt": "The paper's sentence for Q11(c): Ethane, a saturated hydrocarbon, is a good fuel, but most ethane produced is converted into ethene, an unsaturated hydrocarbon. The word \"hydrocarbon\" after \"saturated\" and the words \"unsaturated hydrocarbon\" are underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q11(c)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      80,
+      621,
+      515,
+      650
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q11-e-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q11-e-paper.png",
+    "md5": "56162242292274efddc0246424e0f9a0",
+    "alt": "Figure 14: boxes joined by lettered arrows. C2H2 goes by A to C2H4; C2H4 and C2H5OH are joined by B (to C2H4) and C (back to C2H5OH); C2H5OH goes by D to X; X goes by E to CH3COOH; CH3COOH goes by F to CH3COOC2H5, which C2H5OH also points to; C2H4 goes by G to C2H6; C2H6 goes by H to C2H5Cl.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q11(e)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      75,
+      445,
+      580,
+      566
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q11-f-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q11-f-paper.png",
+    "md5": "56162242292274efddc0246424e0f9a0",
+    "alt": "Figure 14: boxes joined by lettered arrows. C2H2 goes by A to C2H4; C2H4 and C2H5OH are joined by B (to C2H4) and C (back to C2H5OH); C2H5OH goes by D to X; X goes by E to CH3COOH; CH3COOH goes by F to CH3COOC2H5, which C2H5OH also points to; C2H4 goes by G to C2H6; C2H6 goes by H to C2H5Cl.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q11(f)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      75,
+      445,
+      580,
+      566
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q11-g-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q11-g-i-paper.png",
+    "md5": "56162242292274efddc0246424e0f9a0",
+    "alt": "Figure 14: boxes joined by lettered arrows. C2H2 goes by A to C2H4; C2H4 and C2H5OH are joined by B (to C2H4) and C (back to C2H5OH); C2H5OH goes by D to X; X goes by E to CH3COOH; CH3COOH goes by F to CH3COOC2H5, which C2H5OH also points to; C2H4 goes by G to C2H6; C2H6 goes by H to C2H5Cl.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q11(g)(i)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      75,
+      445,
+      580,
+      566
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q11-g-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q11-g-ii-paper.png",
+    "md5": "56162242292274efddc0246424e0f9a0",
+    "alt": "Figure 14: boxes joined by lettered arrows. C2H2 goes by A to C2H4; C2H4 and C2H5OH are joined by B (to C2H4) and C (back to C2H5OH); C2H5OH goes by D to X; X goes by E to CH3COOH; CH3COOH goes by F to CH3COOC2H5, which C2H5OH also points to; C2H4 goes by G to C2H6; C2H6 goes by H to C2H5Cl.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q11(g)(ii)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      75,
+      445,
+      580,
+      566
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q11-g-iii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q11-g-iii-paper.png",
+    "md5": "56162242292274efddc0246424e0f9a0",
+    "alt": "Figure 14: boxes joined by lettered arrows. C2H2 goes by A to C2H4; C2H4 and C2H5OH are joined by B (to C2H4) and C (back to C2H5OH); C2H5OH goes by D to X; X goes by E to CH3COOH; CH3COOH goes by F to CH3COOC2H5, which C2H5OH also points to; C2H4 goes by G to C2H6; C2H6 goes by H to C2H5Cl.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q11(g)(iii)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      75,
+      445,
+      580,
+      566
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q11-i-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q11-i-scheme.png",
+    "md5": "9773e956623b0f5716f01fda43cb101d",
+    "alt": "The marking scheme's drawing: ethyl ethanoate, CH3 joined to a C with a double bond to O below it and a single bond to O, which is joined to CH2 and then CH3, every hydrogen drawn.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q11(i)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 27,
+    "sourceRect": [
+      80,
+      208,
+      260,
+      272
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2012-hl-q12-a-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-a-paper.png",
+    "md5": "7f9d7edeb3a97af05e4dc9cacac63caf",
+    "alt": "Figure 15: a figure of eight, two lobes meeting at a point, one lobe shaded.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q12(a) — Identify the type of atomic orbital shown in",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      380,
+      80,
+      545,
+      160
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q12-b-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-b-2-paper.png",
+    "md5": "086ae9d83344c3a16b047fc96774af4b",
+    "alt": "The paper's reaction: H2SO4 + HCN ⇌ HSO4⁻ + H2CN⁺.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q12(b) — Identify a conjugate pair and a species acting",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      80,
+      252,
+      440,
+      276
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q12-c-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-c-i-paper.png",
+    "md5": "4089e8396d63756bb57614488e394744",
+    "alt": "The paper's equation: Al2O3 + 6HCl → 2AlCl3 + 3H2O.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q12(c)(i)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      160,
+      355,
+      435,
+      377
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q12-c-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-c-ii-paper.png",
+    "md5": "4089e8396d63756bb57614488e394744",
+    "alt": "The paper's equation: Al2O3 + 6HCl → 2AlCl3 + 3H2O.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q12(c)(ii)",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      160,
+      355,
+      435,
+      377
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q12-c-iii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-c-iii-paper.png",
+    "md5": "4089e8396d63756bb57614488e394744",
+    "alt": "The paper's equation: Al2O3 + 6HCl → 2AlCl3 + 3H2O.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q12(c)(iii) — the mass of aluminium chloride formed in this",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      160,
+      355,
+      435,
+      377
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q12-d-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-d-2-paper.png",
+    "md5": "6fc71e943a47ee11b2d597619a000ec5",
+    "alt": "The paper's equation C7H16 (l) → C7H8 (l) + 4H2 (g), and the three heats of reaction: C7H16 (l) + 11O2 (g) → 7CO2 (g) + 8H2O (l), ΔH = –4854.9 kJ mol⁻¹; C7H8 (l) + 9O2 (g) → 7CO2 (g) + 4H2O (l), ΔH = –3949.0 kJ mol⁻¹; H2 (g) + ½O2 (g) → H2O (l), ΔH = –286.0 kJ mol⁻¹.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q12(d) — Use Hess’s law and the heats of reaction",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      80,
+      541,
+      545,
+      660
+    ]
+  },
+  "physics-and-chemistry-2012-hl-q12-d-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q12-d-3-paper.png",
+    "md5": "5c4a0cb41a2b64d8b3f7d3ba549c3757",
+    "alt": "Figure 16: a benzene ring, a hexagon with a circle inside, with CH3 on one corner.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2012 HL Q12(d) — Name this compound",
+    "year": 2012,
+    "level": "higher",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023ALP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      370,
+      660,
+      475,
+      748
+    ]
+  }
+}

@@ -32169,7 +32169,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2013 Ordinary Level — © State Examinations Commission.",
     id: "pc-2013-ol-q5-a-ii-3", topicId: "physics-and-chemistry-6-11", conceptId: "2013-ol-q5-a-ii-3",
     section: "I", questionRef: "2013 OL Q5(a)(ii) — Give one advantage of this parallel arrangement",
-    stem: "Draw a circuit diagram in which the two lamps are connected in parallel.",
+    stem: "the two lamps are connected in parallel.",
     questionText: "Give one advantage of this parallel arrangement.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -32837,7 +32837,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2013 Ordinary Level — © State Examinations Commission.",
     id: "pc-2013-ol-q8-b-5", topicId: "physics-and-chemistry-8-1", conceptId: "2013-ol-q8-b-5",
     section: "II", questionRef: "2013 OL Q8(b) — Give two properties of substances that have this",
-    stem: "Name the type of bonding in sodium chloride crystals.",
+    stem: "the type of bonding in sodium chloride crystals.",
     questionText: "Give two properties of substances that have this type of bonding.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -33898,7 +33898,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2012 Ordinary Level — © State Examinations Commission.",
     id: "pc-2012-ol-q2-2", topicId: "physics-and-chemistry-0-4", conceptId: "2012-ol-q2-2",
     section: "I", questionRef: "2012 OL Q2 — Give one precaution to ensure an accurate result",
-    stem: "Describe an experiment to measure the acceleration due to gravity, g.",
+    stem: "an experiment to measure the acceleration due to gravity, g.",
     questionText: "Give one precaution to ensure an accurate result.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -34307,9 +34307,10 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "anyN", verbatim: "microscope, / smoke cell, / lamp", marks: null, route: "smoke", group: {"claimMax":2,"perOption":3,"options":["microscope,","smoke cell,","lamp"]} },
     { id: "r2", kind: "point", verbatim: "Method: fill cell with smoke / shine light from side /focus microscope", marks: 3, route: "smoke" },
-    { id: "r3", kind: "anyN", verbatim: "microscope, / pollen grains, / water", marks: null, route: "pollen", group: {"claimMax":2,"perOption":3,"options":["microscope,","pollen grains,","water"]} },
-    { id: "r4", kind: "point", verbatim: "drop of water on slide /add pollen /focus microscope", marks: 3, route: "pollen" },
-    { id: "r5", kind: "criterion", verbatim: "Observation: description of motion observed", marks: 3 },
+    { id: "r3", kind: "criterion", verbatim: "Observation: description of motion observed", marks: 3, route: "smoke" },
+    { id: "r4", kind: "anyN", verbatim: "microscope, / pollen grains, / water", marks: null, route: "pollen", group: {"claimMax":2,"perOption":3,"options":["microscope,","pollen grains,","water"]} },
+    { id: "r5", kind: "point", verbatim: "drop of water on slide /add pollen /focus microscope", marks: 3, route: "pollen" },
+    { id: "r6", kind: "criterion", verbatim: "Observation: description of motion observed", marks: 3, route: "pollen" },
     ],
   } as SecCard,
   {

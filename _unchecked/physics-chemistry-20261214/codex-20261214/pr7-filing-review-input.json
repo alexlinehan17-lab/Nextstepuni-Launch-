@@ -1,0 +1,4230 @@
+[
+  {
+    "id": "pc-2011-hl-q1-a",
+    "question": "What energy conversion takes place as a child rises up through the air from the surface of a trampoline as shown in Figure 1?",
+    "stem": null,
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q1-b",
+    "question": "What is the relationship between G, the gravitational constant and g, the acceleration due to gravity?",
+    "stem": null,
+    "heading": "p-gravitation",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q1-c",
+    "question": "Define the unit of power, i.e. the watt.",
+    "stem": null,
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q1-d",
+    "question": "Give one use for a convex mirror.",
+    "stem": null,
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q1-e",
+    "question": "Give two properties of the final image formed in a compound microscope.",
+    "stem": null,
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q1-f",
+    "question": "Why is sound classified as a longitudinal wave?",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q1-g",
+    "question": "State Boyle’s law.",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q1-h",
+    "question": "A gas has a volume of 330 cm³ at 300 K. What is the volume of the gas at 450 K, if the pressure remains constant?",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q1-i",
+    "question": "Copy the diagram in Figure 2 into your answerbook and draw the magnetic field around the current-carrying conductor.",
+    "stem": null,
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q1-j",
+    "question": "Why is high voltage used to transmit electricity over long distances?",
+    "stem": null,
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q1-k",
+    "question": "What is electromagnetic induction?",
+    "stem": null,
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q1-l",
+    "question": "Give two ways of reducing energy losses in a tranformer.",
+    "stem": null,
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q1-m",
+    "question": "What is radioactivity?",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q1-n",
+    "question": "Give two properties of beta-particles.",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q1-o",
+    "question": "What is the main source of energy in the sun?",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q2-i",
+    "question": "Define velocity,",
+    "stem": null,
+    "heading": "p-speed-displacement-velocity",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q2-ii",
+    "question": "Define momentum.",
+    "stem": null,
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q2",
+    "question": "What is kinetic energy?",
+    "stem": null,
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q2-2",
+    "question": "State the principle of conservation of momentum.",
+    "stem": null,
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q2-3",
+    "question": "Explain why the track was sloped.",
+    "stem": "Figure 3 shows an arrangement of two trolleys on a sloped track that you used to investigate the principle of conservation of momentum. Trolley A was set in motion at constant velocity and collided with trolley B that was stationary. Both trolleys then moved together at a new constant velocity.",
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q2-4",
+    "question": "How did you ensure that the two trolleys moved together after collision?",
+    "stem": "Figure 3 shows an arrangement of two trolleys on a sloped track that you used to investigate the principle of conservation of momentum. Trolley A was set in motion at constant velocity and collided with trolley B that was stationary. Both trolleys then moved together at a new constant velocity.",
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q2-5",
+    "question": "Describe how the initial velocity of trolley A was measured.",
+    "stem": "Figure 3 shows an arrangement of two trolleys on a sloped track that you used to investigate the principle of conservation of momentum. Trolley A was set in motion at constant velocity and collided with trolley B that was stationary. Both trolleys then moved together at a new constant velocity.",
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q2-6",
+    "question": "How do you know that trolley A, before the collision, did not accelerate down the track?",
+    "stem": "Figure 3 shows an arrangement of two trolleys on a sloped track that you used to investigate the principle of conservation of momentum. Trolley A was set in motion at constant velocity and collided with trolley B that was stationary. Both trolleys then moved together at a new constant velocity.",
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q2-7",
+    "question": "Show that the data in the table are consistent with the principle of conservation of momentum.",
+    "stem": "Figure 3 shows an arrangement of two trolleys on a sloped track that you used to investigate the principle of conservation of momentum. Trolley A was set in motion at constant velocity and collided with trolley B that was stationary. Both trolleys then moved together at a new constant velocity. The mass of trolley B was increased and the process was repeated. The following data were obtained:",
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q2-8",
+    "question": "Calculate the kinetic energy lost in the collision between the trolleys during process 1.",
+    "stem": "Figure 3 shows an arrangement of two trolleys on a sloped track that you used to investigate the principle of conservation of momentum. Trolley A was set in motion at constant velocity and collided with trolley B that was stationary. Both trolleys then moved together at a new constant velocity. The mass of trolley B was increased and the process was repeated. The following data were obtained:",
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q2-9",
+    "question": "What happened to this lost energy?",
+    "stem": "Calculate the kinetic energy lost in the collision between the trolleys during process 1.",
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q3-a",
+    "question": "State Snell’s law of refraction.",
+    "stem": "Refraction occurs when light changes direction as it passes from one medium into another.",
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q3-a-2",
+    "question": "When does a ray of light not change direction when it passes from one medium into another?",
+    "stem": "Refraction occurs when light changes direction as it passes from one medium into another.",
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q3-a-3",
+    "question": "Explain the term total internal reflection.",
+    "stem": null,
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q3-a-4",
+    "question": "Draw a diagram to show how the direction of a ray of light can be changed by 90º using a 45º glass prism.",
+    "stem": null,
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q3-c-i-iii",
+    "question": "Draw a diagram to show (i) a ray of light striking the side of the glass block at an angle of incidence of 30º (ii) the path of the light through the glass (iii) the ray emerging from the block. Label the refracted ray and the angle of refraction on your diagram.",
+    "stem": "To verify Snell’s law, a student measured the angle of incidence i and the corresponding angle of refraction r, for a ray of light passing through a rectangular block of glass. The procedure was repeated for different angles of incidence i. The following results were obtained:",
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q3-d",
+    "question": "Using the above data, draw a suitable graph and explain how your graph verifies Snell’s law.",
+    "stem": "To verify Snell’s law, a student measured the angle of incidence i and the corresponding angle of refraction r, for a ray of light passing through a rectangular block of glass. The procedure was repeated for different angles of incidence i. The following results were obtained:",
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q3-e",
+    "question": "Use your graph to find the refractive index of the glass.",
+    "stem": "To verify Snell’s law, a student measured the angle of incidence i and the corresponding angle of refraction r, for a ray of light passing through a rectangular block of glass. The procedure was repeated for different angles of incidence i. The following results were obtained: Using the above data, draw a suitable graph and explain how your graph verifies Snell’s law.",
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q4-a",
+    "question": "Give two assumptions of the kinetic theory of gases.",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q4-a-2",
+    "question": "Describe how to demonstrate Brownian movement.",
+    "stem": "Brownian movement provides evidence to support the kinetic theory of gases.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q4-a-3",
+    "question": "What is observed?",
+    "stem": "Brownian movement provides evidence to support the kinetic theory of gases. Describe how to demonstrate Brownian movement.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q4-a-4",
+    "question": "What is an ideal gas?",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q4-a-5",
+    "question": "How does the pressure on the walls of the container depend on the motion of the helium atoms inside?",
+    "stem": "A sample of helium gas is stored in a container of fixed volume.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q4-a-6",
+    "question": "Describe how the motion of the helium atoms changes as the gas is cooled.",
+    "stem": "A sample of helium gas is stored in a container of fixed volume.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q4-a-7",
+    "question": "At very low temperatures, how does helium differ in its behaviour from an ideal gas?",
+    "stem": "A sample of helium gas is stored in a container of fixed volume.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q4-b-i",
+    "question": "What is the thermometric property of the mercury thermometer",
+    "stem": "A mercury thermometer and a constant volume gas thermometer containing helium are both immersed in a container of warm water as shown in Figure 4.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q4-b-ii",
+    "question": "What is the thermometric property of the constant volume gas thermometer?",
+    "stem": "A mercury thermometer and a constant volume gas thermometer containing helium are both immersed in a container of warm water as shown in Figure 4.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q4-b",
+    "question": "Why is there a need for a standard thermometer?",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q4-b-2",
+    "question": "Why is the constant volume gas thermometer chosen as the standard?",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q4-b-3",
+    "question": "Give one disadvantage of the constant volume gas thermometer.",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q4-b-4",
+    "question": "Calculate the number of moles of helium gas in the constant volume gas thermometer.",
+    "stem": "The temperature of the warm water was calculated to be 330 K using measurements taken with the constant volume gas thermometer. The helium gas in the thermometer had a pressure of 130 kPa and a volume of 500 cm³ at this temperature.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q5-a",
+    "question": "Explain, in terms of electron transfer, what happens when an object becomes positively charged.",
+    "stem": null,
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q5-a-2",
+    "question": "State Coulomb’s law of force between two point charges.",
+    "stem": null,
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q5-a-3",
+    "question": "When two point charges are separated by distance of 2 cm, the force between them is 2250 N. What is the size of the force between the two charges when the distance between them is changed to 4 cm?",
+    "stem": null,
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q5-a-4",
+    "question": "Make a copy in your answerbook of Figure 5, a pear-shaped conductor on an insulated stand. Show on your diagram how the charge is distributed over the conductor when it is charged positively.",
+    "stem": null,
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q5-a-5",
+    "question": "What is an electric field?",
+    "stem": null,
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q5-a-6",
+    "question": "Describe how to demonstrate the presence of an electric field pattern.",
+    "stem": null,
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q5-b",
+    "question": "Define capacitance.",
+    "stem": null,
+    "heading": "p-capacitor-and-capacitance",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q5-b-2",
+    "question": "Give one use for a capacitor.",
+    "stem": null,
+    "heading": "p-capacitor-and-capacitance",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q5-b-i",
+    "question": "what was observed",
+    "stem": "A charged parallel plate capacitor and an electroscope were arranged as shown in Figure 6. As the plates were moved farther apart",
+    "heading": "p-capacitor-and-capacitance",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q5-b-ii",
+    "question": "how did the potential difference between the plates of the capacitor change",
+    "stem": "A charged parallel plate capacitor and an electroscope were arranged as shown in Figure 6. As the plates were moved farther apart",
+    "heading": "p-capacitor-and-capacitance",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q5-b-iii",
+    "question": "how did the capacitance of the parallel plate capacitor change?",
+    "stem": "A charged parallel plate capacitor and an electroscope were arranged as shown in Figure 6. As the plates were moved farther apart",
+    "heading": "p-capacitor-and-capacitance",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q5-b-3",
+    "question": "What charge is stored in this capacitor when it is connected to a 9.0 V battery?",
+    "stem": "The capacitance of a parallel plate capacitor is 3.6 μF.",
+    "heading": "p-capacitor-and-capacitance",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q5-b-4",
+    "question": "What is the capacitance of the capacitor if the common area of the plates is doubled, without changing the distance between the plates?",
+    "stem": "The capacitance of a parallel plate capacitor is 3.6 μF.",
+    "heading": "p-capacitor-and-capacitance",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-a-i",
+    "question": "Define acceleration,",
+    "stem": null,
+    "heading": "p-acceleration",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q6-a-ii",
+    "question": "Define force.",
+    "stem": null,
+    "heading": "p-force-mass-momentum",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q6-a",
+    "question": "State Newton’s second law of motion.",
+    "stem": null,
+    "heading": "p-force-mass-momentum",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q6-a-2",
+    "question": "Draw a labelled diagram of an arrangement of apparatus used to show that the acceleration of a moving body is proportional to the applied force.",
+    "stem": null,
+    "heading": "p-acceleration",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q6-a-3",
+    "question": "Calculate the force required to accelerate an object of mass 50 kg from rest to a velocity of 20 m s⁻¹ in a distance of 80 m across a smooth horizontal surface.",
+    "stem": null,
+    "heading": "p-force-mass-momentum",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q6-b",
+    "question": "What is a photon?",
+    "stem": "The photoelectric effect provides evidence for the particle behaviour of electromagnetic radiation and for the existence of photons.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-b-2",
+    "question": "Calculate the energy of a photon of infrared radiation that has a wavelength of 1.4 × 10⁻⁵ m.",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-b-3",
+    "question": "Explain why electrons are released from zinc by ultraviolet radiation but not by infrared radiation.",
+    "stem": "Electrons are released by the photoelectric effect when ultraviolet light shines on a freshly cleaned zinc plate, but electrons are not released when infrared radiation shines on the zinc plate.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-b-4",
+    "question": "Name a phenomenon that provides evidence for the wave nature of light.",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-b-5",
+    "question": "Describe how you could demonstrate the phenomenon you have named.",
+    "stem": "Name a phenomenon that provides evidence for the wave nature of light.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-c",
+    "question": "What is an electric current?",
+    "stem": null,
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-c-2",
+    "question": "State Ohm’s law.",
+    "stem": null,
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-c-3",
+    "question": "Calculate the effective resistance of each circuit.",
+    "stem": "Figures 7 and 8 show two circuits, each containing two filament lamps, each of which has a resistance of 4 Ω. Each circuit is connected to a 12 V battery.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-c-i",
+    "question": "Calculate the current flowing through each lamp in the series circuit",
+    "stem": "Figures 7 and 8 show two circuits, each containing two filament lamps, each of which has a resistance of 4 Ω. Each circuit is connected to a 12 V battery.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-c-ii",
+    "question": "Calculate the current flowing through each lamp in the parallel circuit.",
+    "stem": "Figures 7 and 8 show two circuits, each containing two filament lamps, each of which has a resistance of 4 Ω. Each circuit is connected to a 12 V battery.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-c-4",
+    "question": "In which circuit do the lamps light brightest?",
+    "stem": "Figures 7 and 8 show two circuits, each containing two filament lamps, each of which has a resistance of 4 Ω. Each circuit is connected to a 12 V battery.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-d",
+    "question": "What are the values of X, Y and Z?",
+    "stem": "Figure 9 illustrates the nuclear fission of a uranium-235 nucleus when it was struck by a neutron and disintegrated according to the following nuclear equation:",
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-d-2",
+    "question": "Explain how the fission of a uranium-235 nucleus could lead to a chain reaction in a uranium sample.",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-d-3",
+    "question": "What is meant by mass-energy conservation in a nuclear reaction?",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-d-4",
+    "question": "Calculate the mass lost when a uranium-235 nucleus undergoes fission to release 1.08 × 10⁻¹² J of energy.",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q6-d-5",
+    "question": "Give an application of nuclear fission.",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-hl-q7-a-i",
+    "question": "What is the atomic number, of an atom of ⁵⁶ ₂₆ Fe?",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q7-a-ii",
+    "question": "What is the mass number, of an atom of ⁵⁶ ₂₆ Fe?",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q7-b",
+    "question": "Suggest a suitable term to use as a heading for column A and a suitable term for column B in the table on the right.",
+    "stem": null,
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q7-c",
+    "question": "Define relative atomic mass of an element.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q7-d-i",
+    "question": "What colour flame was observed when the salt used was potassium chloride,",
+    "stem": "A platinum rod was cleaned in hydrochloric acid, dipped into a salt of a metal and held in the flame of a Bunsen burner as shown in Figure 10.",
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q7-d-ii",
+    "question": "What colour flame was observed when the salt used was sodium chloride?",
+    "stem": "A platinum rod was cleaned in hydrochloric acid, dipped into a salt of a metal and held in the flame of a Bunsen burner as shown in Figure 10.",
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q7-e",
+    "question": "Why is a metal a good conductor of electricity?",
+    "stem": null,
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q7-f",
+    "question": "What is meant by the valency of an element?",
+    "stem": null,
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q7-g-i",
+    "question": "What is the conjugate acid of H₂O,",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q7-g-ii",
+    "question": "What is the conjugate base of NH ⁺ ₄?",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q7-h",
+    "question": "What two types of acid-base titrations use phenolphthalein as a suitable indicator?",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q7-i",
+    "question": "Sodium metal reacts vigorously in cold water. What are the products of this reaction?",
+    "stem": null,
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q7-j",
+    "question": "Calculate the percentage of oxygen in silicon dioxide (SiO₂). [Si = 28; O = 16]",
+    "stem": null,
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q7-k",
+    "question": "From the following list of hydrides, select (i) an acidic substance, (ii) a substance that is gaseous at room temperature.",
+    "stem": null,
+    "heading": "c-hydrides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q7-l",
+    "question": "Define heat of solution.",
+    "stem": null,
+    "heading": "c-thermochemistry",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q7-m",
+    "question": "Name the two substances always formed when an organic compound is burned in excess oxygen.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q7-n",
+    "question": "Draw the molecular structure of the compound 1-bromopropane, a solvent used in some liquid correction fluids like that shown in Figure 11.",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q7-o",
+    "question": "Name the two aromatic compounds (i) and (ii), shown in Figure 12, that occur in small amounts in petrol.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q8-a",
+    "question": "What is an atomic orbital?",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q8-a-2",
+    "question": "Draw the structure of a p-orbital.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q8-a-3",
+    "question": "Write the electron configuration (s, p) of a chlorine atom in its ground state.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q8-a-i",
+    "question": "What information about the electron is given by the first quantum number,",
+    "stem": "The four quantum numbers of an electron in a chlorine atom are 3, 1, 1, ½.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q8-a-ii",
+    "question": "What information about the electron is given by the fourth quantum number?",
+    "stem": "The four quantum numbers of an electron in a chlorine atom are 3, 1, 1, ½.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q8-b",
+    "question": "Define electronegativity.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q8-b-2",
+    "question": "Give the name or formula of a compound made from two different elements of the first eighteen elements that has pure covalent bonding.",
+    "stem": null,
+    "heading": "c-the-elements",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q8-b-3",
+    "question": "What type of bonding occurs in the compound BeH₂?",
+    "stem": null,
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q8-b-4",
+    "question": "What is the shape of a BeH₂ molecule?",
+    "stem": null,
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q8-b-5",
+    "question": "What type of bond is formed when magnesium and oxygen combine?",
+    "stem": null,
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q8-b-6",
+    "question": "Use diagrams to show the formation of the bond in magnesium oxide.",
+    "stem": null,
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q8-c",
+    "question": "Define the first ionisation energy of an element.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q8-c-2",
+    "question": "Explain the general increase across the period.",
+    "stem": "Figure 13 represents the first ionisation energy values of the elements in the third period of the periodic table.",
+    "heading": "c-the-elements",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q8-c-3",
+    "question": "Why are the values for magnesium and for phosphorus higher than expected?",
+    "stem": "Figure 13 represents the first ionisation energy values of the elements in the third period of the periodic table.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q9-a",
+    "question": "Explain the underlined term.",
+    "stem": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a primary standard solution of anhydrous sodium carbonate.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q9-a-2",
+    "question": "Describe how the student prepared 500 cm³ of a 0.05 M primary standard solution from 2.65 g of pure anhydrous powdered sodium carbonate, supplied on a clockglass.",
+    "stem": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a primary standard solution of anhydrous sodium carbonate.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q9-b-i",
+    "question": "How was a burette rinsed before filling it with the hydrochloric acid solution?",
+    "stem": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a primary standard solution of anhydrous sodium carbonate.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q9-b-ii",
+    "question": "Why was a small funnel used when filling the burette?",
+    "stem": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a primary standard solution of anhydrous sodium carbonate.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q9-b-iii",
+    "question": "Why was the funnel removed before adjusting the liquid to the zero mark?",
+    "stem": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a primary standard solution of anhydrous sodium carbonate.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q9-b-iv",
+    "question": "Describe how the liquid level in the burette was adjusted to the zero mark.",
+    "stem": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a primary standard solution of anhydrous sodium carbonate.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q9-b-v",
+    "question": "Why was a pipette filler used to fill the pipette with 25.0 cm³ sodium carbonate solution?",
+    "stem": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a primary standard solution of anhydrous sodium carbonate.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q9-c",
+    "question": "Name a suitable indicator for this titration.",
+    "stem": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a primary standard solution of anhydrous sodium carbonate.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q9-c-2",
+    "question": "State the colour change observed in the conical flask at the end-point of this titration.",
+    "stem": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a primary standard solution of anhydrous sodium carbonate. Name a suitable indicator for this titration.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q9-d",
+    "question": "Write a balanced equation for this titration reaction.",
+    "stem": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a primary standard solution of anhydrous sodium carbonate.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q9-e-i",
+    "question": "Calculate the concentration of the hydrochloric acid solution in moles per litre",
+    "stem": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a primary standard solution of anhydrous sodium carbonate. On average 21.2 cm³ of hydrochloric acid was required to neutralise 25.0 cm³ portions of the 0.05 M sodium carbonate solution.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q9-e-ii",
+    "question": "Calculate the concentration of the hydrochloric acid solution in grams per litre.",
+    "stem": "A student determined the concentration of a hydrochloric acid solution by titration with 25.0 cm³ portions of a primary standard solution of anhydrous sodium carbonate. On average 21.2 cm³ of hydrochloric acid was required to neutralise 25.0 cm³ portions of the 0.05 M sodium carbonate solution. [H = 1; Cl = 35.5]",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q10-a",
+    "question": "Define oxidation.",
+    "stem": null,
+    "heading": "c-oxidation-and-reduction",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q10-a-2",
+    "question": "What is the electrochemical series?",
+    "stem": null,
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q10-a-3",
+    "question": "In what order do the common metals copper, aluminium and iron occur in the electrochemical series?",
+    "stem": null,
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q10-a-4",
+    "question": "What changes are observed as the reaction proceeds?",
+    "stem": "A freshly sanded piece of aluminium is placed in a solution of copper sulfate in a beaker. The following reaction occurs: 2Al + 3CuSO₄ → Al₂(SO₄) ₃ + 3Cu",
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q10-a-i",
+    "question": "Identify the substance oxidised,",
+    "stem": "A freshly sanded piece of aluminium is placed in a solution of copper sulfate in a beaker. The following reaction occurs: 2Al + 3CuSO₄ → Al₂(SO₄) ₃ + 3Cu",
+    "heading": "c-oxidation-and-reduction",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q10-a-ii",
+    "question": "Identify the oxidising reagent.",
+    "stem": "A freshly sanded piece of aluminium is placed in a solution of copper sulfate in a beaker. The following reaction occurs: 2Al + 3CuSO₄ → Al₂(SO₄) ₃ + 3Cu",
+    "heading": "c-oxidation-and-reduction",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q10-a-5",
+    "question": "Why must the aluminium be first cleaned with sandpaper?",
+    "stem": "A freshly sanded piece of aluminium is placed in a solution of copper sulfate in a beaker.",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q10-a-6",
+    "question": "Would a chemical reaction occur if a piece of freshly sanded iron were placed in a solution of aluminium sulfate? Justify your answer.",
+    "stem": null,
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q10-b",
+    "question": "Explain the underlined terms.",
+    "stem": "Aluminium oxide Al₂O₃ is purified in Ireland and exported to Russia for electrolysis to produce pure aluminium metal and oxygen gas as a co-product. The electrolysis of the molten aluminium oxide is carried out using inert electrodes in a cell like that shown in Figure 14.",
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q10-b-2",
+    "question": "How does molten aluminium oxide conduct electricity?",
+    "stem": "Aluminium oxide Al₂O₃ is purified in Ireland and exported to Russia for electrolysis to produce pure aluminium metal and oxygen gas as a co-product. The electrolysis of the molten aluminium oxide is carried out using inert electrodes in a cell like that shown in Figure 14.",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q10-b-3",
+    "question": "Write the corresponding anode reaction where oxygen is produced.",
+    "stem": "Aluminium oxide Al₂O₃ is purified in Ireland and exported to Russia for electrolysis to produce pure aluminium metal and oxygen gas as a co-product. The electrolysis of the molten aluminium oxide is carried out using inert electrodes in a cell like that shown in Figure 14. The cathode reaction is Al³⁺ + 3e⁻ → Al.",
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q10-b-i",
+    "question": "Calculate the charge that flows in ten minutes",
+    "stem": "Aluminium oxide Al₂O₃ is purified in Ireland and exported to Russia for electrolysis to produce pure aluminium metal and oxygen gas as a co-product. The electrolysis of the molten aluminium oxide is carried out using inert electrodes in a cell like that shown in Figure 14. A current of 220 000 A is passed through the molten aluminium oxide in a cell.",
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q10-b-ii",
+    "question": "Calculate the mass of aluminium metal produced in ten minutes.",
+    "stem": "Aluminium oxide Al₂O₃ is purified in Ireland and exported to Russia for electrolysis to produce pure aluminium metal and oxygen gas as a co-product. The electrolysis of the molten aluminium oxide is carried out using inert electrodes in a cell like that shown in Figure 14. A current of 220 000 A is passed through the molten aluminium oxide in a cell.",
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q11-a",
+    "question": "Explain the underlined terms.",
+    "stem": "The hydrocarbons methane and ethene are important gaseous organic chemicals. Methane is the first member of the alkane homologous series and is a saturated compound. Ethene, an alkene, is unsaturated.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q11-b",
+    "question": "Give a major use for either methane or ethene.",
+    "stem": "The hydrocarbons methane and ethene are important gaseous organic chemicals. Methane is the first member of the alkane homologous series and is a saturated compound. Ethene, an alkene, is unsaturated.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q11-c",
+    "question": "Draw the molecular structure of (i) methane, (ii) ethene.",
+    "stem": "The hydrocarbons methane and ethene are important gaseous organic chemicals. Methane is the first member of the alkane homologous series and is a saturated compound. Ethene, an alkene, is unsaturated.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q11-d",
+    "question": "What is the difference between a saturated and an unsaturated organic compound?",
+    "stem": "The hydrocarbons methane and ethene are important gaseous organic chemicals. Methane is the first member of the alkane homologous series and is a saturated compound. Ethene, an alkene, is unsaturated.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q11-d-2",
+    "question": "Name a reagent used in a test to show that ethene is unsaturated.",
+    "stem": "The hydrocarbons methane and ethene are important gaseous organic chemicals. Methane is the first member of the alkane homologous series and is a saturated compound. Ethene, an alkene, is unsaturated.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q11-d-3",
+    "question": "What colour change confirms that ethene is unsaturated?",
+    "stem": "Name a reagent used in a test to show that ethene is unsaturated.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q11-e",
+    "question": "What are the products when one mole of chlorine and one mole of methane react at room temperature?",
+    "stem": "The hydrocarbons methane and ethene are important gaseous organic chemicals. Methane is the first member of the alkane homologous series and is a saturated compound. Ethene, an alkene, is unsaturated.",
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q11-e-2",
+    "question": "What is the essential condition for this reaction to occur?",
+    "stem": "What are the products when one mole of chlorine and one mole of methane react at room temperature?",
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q11-e-3",
+    "question": "Is this a substitution reaction or an addition reaction? Justify your answer.",
+    "stem": "What are the products when one mole of chlorine and one mole of methane react at room temperature?",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q11-f",
+    "question": "Describe, with the aid of a labelled diagram, how to convert ethanol to ethene.",
+    "stem": "The hydrocarbons methane and ethene are important gaseous organic chemicals. Methane is the first member of the alkane homologous series and is a saturated compound. Ethene, an alkene, is unsaturated.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-a",
+    "question": "Define energy level.",
+    "stem": "Figure 15 shows four of the energy levels of the electron in a hydrogen atom. E₁ is the ground state and E₂, E₃, E₄ are the excited states.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-a-i",
+    "question": "Explain how the electron can be promoted from a lower energy level to a higher one, e.g. E₁ to E₃",
+    "stem": "Figure 15 shows four of the energy levels of the electron in a hydrogen atom. E₁ is the ground state and E₂, E₃, E₄ are the excited states.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-a-ii",
+    "question": "Explain why the electron does not remain in any of the excited states E₂, E₃ or E₄",
+    "stem": "Figure 15 shows four of the energy levels of the electron in a hydrogen atom. E₁ is the ground state and E₂, E₃, E₄ are the excited states.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-a-iii",
+    "question": "Explain why the electron cannot occupy the spaces between the energy levels",
+    "stem": "Figure 15 shows four of the energy levels of the electron in a hydrogen atom. E₁ is the ground state and E₂, E₃, E₄ are the excited states.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-a-iv",
+    "question": "Explain what happens when the electron falls from a higher energy level to a lower level",
+    "stem": "Figure 15 shows four of the energy levels of the electron in a hydrogen atom. E₁ is the ground state and E₂, E₃, E₄ are the excited states.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-a-v",
+    "question": "Explain the difference observed when an electron falls from E₄ to E₂ instead of from E₃ to E₂.",
+    "stem": "Figure 15 shows four of the energy levels of the electron in a hydrogen atom. E₁ is the ground state and E₂, E₃, E₄ are the excited states.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-b",
+    "question": "Distinguish between a strong acid and a weak acid according to the Brønsted-Lowry theory.",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-b-2",
+    "question": "Write an expression to define pH.",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-b-3",
+    "question": "What is the relationship between pH and pOH?",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-b-i",
+    "question": "Calculate the pH of a 0.2 M solution of H₂SO₄",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-b-ii",
+    "question": "Calculate the pH of a 0.2 M solution of KOH.",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-c-i",
+    "question": "the number of moles of ethanol in the bottle of wine",
+    "stem": "When alcohol in the form of ethanol (C₂H₅OH) is consumed by a person, it is converted to ethanal (CH₃CHO) and then to ethanoic acid (CH₃COOH) and finally to carbon dioxide and water, which are expelled by the body. The reactions that occur are: C₂H₅OH → CH₃CHO + H₂ H₂ + ½O₂ → H₂O CH₃CHO + ½O₂ → CH₃COOH CH₃COOH + 2O₂ → 2H₂O + 2CO₂ If the person consumed a bottle of wine, containing 92 g of ethanol, calculate",
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q12-c-ii",
+    "question": "the number of moles of carbon dioxide produced when the alcohol is processed in the body",
+    "stem": "When alcohol in the form of ethanol (C₂H₅OH) is consumed by a person, it is converted to ethanal (CH₃CHO) and then to ethanoic acid (CH₃COOH) and finally to carbon dioxide and water, which are expelled by the body. The reactions that occur are: C₂H₅OH → CH₃CHO + H₂ H₂ + ½O₂ → H₂O CH₃CHO + ½O₂ → CH₃COOH CH₃COOH + 2O₂ → 2H₂O + 2CO₂ If the person consumed a bottle of wine, containing 92 g of ethanol, calculate",
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q12-c-iii",
+    "question": "the volume of carbon dioxide exhaled when measured at standard temperature and pressure",
+    "stem": "When alcohol in the form of ethanol (C₂H₅OH) is consumed by a person, it is converted to ethanal (CH₃CHO) and then to ethanoic acid (CH₃COOH) and finally to carbon dioxide and water, which are expelled by the body. The reactions that occur are: C₂H₅OH → CH₃CHO + H₂ H₂ + ½O₂ → H₂O CH₃CHO + ½O₂ → CH₃COOH CH₃COOH + 2O₂ → 2H₂O + 2CO₂ If the person consumed a bottle of wine, containing 92 g of ethanol, calculate",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q12-c-iv",
+    "question": "the total mass of water produced in the body in the processing of the alcohol",
+    "stem": "When alcohol in the form of ethanol (C₂H₅OH) is consumed by a person, it is converted to ethanal (CH₃CHO) and then to ethanoic acid (CH₃COOH) and finally to carbon dioxide and water, which are expelled by the body. The reactions that occur are: C₂H₅OH → CH₃CHO + H₂ H₂ + ½O₂ → H₂O CH₃CHO + ½O₂ → CH₃COOH CH₃COOH + 2O₂ → 2H₂O + 2CO₂ If the person consumed a bottle of wine, containing 92 g of ethanol, calculate",
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q12-c-v",
+    "question": "the number of molecules of oxygen required for the last reaction in the process.",
+    "stem": "When alcohol in the form of ethanol (C₂H₅OH) is consumed by a person, it is converted to ethanal (CH₃CHO) and then to ethanoic acid (CH₃COOH) and finally to carbon dioxide and water, which are expelled by the body. The reactions that occur are: C₂H₅OH → CH₃CHO + H₂ H₂ + ½O₂ → H₂O CH₃CHO + ½O₂ → CH₃COOH CH₃COOH + 2O₂ → 2H₂O + 2CO₂ If the person consumed a bottle of wine, containing 92 g of ethanol, calculate",
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-hl-q12-d",
+    "question": "State Hess’s law.",
+    "stem": null,
+    "heading": "c-thermochemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-d-2",
+    "question": "Use Hess’s law and the heats of reaction listed above to calculate the heat of reaction for the extraction of iron metal from one of its ores using coke, according to the following reaction: 2Fe₂O₃ ₍ₛ₎ + 3C ₍ₛ₎ → 4Fe ₍ₛ₎ + 3CO₂ (g)",
+    "stem": "Consider the following reactions: Fe₂O3 (s) + 3CO (g) → 2Fe ₍ₛ₎ + 3CO₂ (g) ΔH = – 26.3 kJ mol⁻¹ C ₍ₛ₎ + O₂ (g) → CO₂ (g) ΔH = – 393.5 kJ mol⁻¹ CO (g) + ½O₂ (g) → CO₂ (g) ΔH = – 283.5 kJ mol⁻¹",
+    "heading": "c-thermochemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-hl-q12-d-3",
+    "question": "Is energy absorbed or released as this reaction proceeds? Justify your answer.",
+    "stem": "Consider the following reactions: Fe₂O3 (s) + 3CO (g) → 2Fe ₍ₛ₎ + 3CO₂ (g) ΔH = – 26.3 kJ mol⁻¹ C ₍ₛ₎ + O₂ (g) → CO₂ (g) ΔH = – 393.5 kJ mol⁻¹ CO (g) + ½O₂ (g) → CO₂ (g) ΔH = – 283.5 kJ mol⁻¹ Use Hess’s law and the heats of reaction listed above to calculate the heat of reaction for the extraction of iron metal from one of its ores using coke, according to the following reaction: 2Fe₂O₃ ₍ₛ₎ + 3C ₍ₛ₎ → 4Fe ₍ₛ₎ + 3CO₂ (g)",
+    "heading": "c-thermochemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q1-a",
+    "question": "A jogger moves at a constant speed of 2.5 m s⁻¹. What distance does the jogger travel in 15 minutes?",
+    "stem": null,
+    "heading": "p-speed-displacement-velocity",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q1-b",
+    "question": "What is meant by potential energy?",
+    "stem": null,
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q1-c",
+    "question": "In the equation g = what does d represent?",
+    "stem": null,
+    "heading": "p-gravitation",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q1-d",
+    "question": "Candle wax melts at 65 ºC. What is this temperature on the Kelvin scale?",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q1-e",
+    "question": "Figure 1 shows rays of light passing through a lens and meeting at the focus F. What type of lens is shown?",
+    "stem": null,
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q1-f",
+    "question": "Light is split into its component colours on passing through a glass triangular prism. What name is given to this phenomenon?",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q1-g",
+    "question": "What are emitted from the surface of a metal during the photoelectric effect?",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q1-h",
+    "question": "Figure 2 shows two similar waves combining together. What type of interaction occurs?",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q1-i",
+    "question": "Name the safety device found inside a standard 3-pin plug.",
+    "stem": null,
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q1-j",
+    "question": "An energy efficient lamp with a power rating of 28 W is connected to a 230 V supply. Calculate the current drawn by the lamp.",
+    "stem": null,
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q1-k",
+    "question": "Calculate the number of units (kW h) used by a 2 kW electric toaster when it is turned on for 6 minutes.",
+    "stem": null,
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q1-l",
+    "question": "State the principle on which the moving-coil galvanometer is based.",
+    "stem": null,
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q1-m",
+    "question": "Figure 3 shows two 5 µF capacitors connected in parallel. What is the effective capacitance of the combined capacitors?",
+    "stem": null,
+    "heading": "p-capacitor-and-capacitance",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q1-n",
+    "question": "Name the element commonly used to block nuclear radiation.",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q1-o",
+    "question": "What happens to the nucleus of an atom when it undergoes nuclear fission?",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q2",
+    "question": "What is meant by the kinetic energy of a moving object?",
+    "stem": null,
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q2-i",
+    "question": "Define weight,",
+    "stem": null,
+    "heading": "p-pressure-moments-gravity",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q2-ii",
+    "question": "Define work.",
+    "stem": null,
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q2-ii-2",
+    "question": "State one of Newton’s laws of motion.",
+    "stem": null,
+    "heading": "p-force-mass-momentum",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q2-iii",
+    "question": "Calculate the weight of the curling stone",
+    "stem": "Figure 4 shows a curling stone from a team event in the Winter Olympics. It is thrown along a frozen horizontal ice track to reach a target. During a practice session on an empty track, a curling stone of mass 18 kg is released with an initial velocity of 2 m s⁻¹ and it eventually stops after moving 25 m. [acceleration due to gravity, g = 9.8 m s⁻²]",
+    "heading": "p-pressure-moments-gravity",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q2-iv",
+    "question": "Calculate the initial kinetic energy of the curling stone",
+    "stem": "Figure 4 shows a curling stone from a team event in the Winter Olympics. It is thrown along a frozen horizontal ice track to reach a target. During a practice session on an empty track, a curling stone of mass 18 kg is released with an initial velocity of 2 m s⁻¹ and it eventually stops after moving 25 m.",
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q2-v",
+    "question": "Calculate the acceleration of the curling stone",
+    "stem": "Figure 4 shows a curling stone from a team event in the Winter Olympics. It is thrown along a frozen horizontal ice track to reach a target. During a practice session on an empty track, a curling stone of mass 18 kg is released with an initial velocity of 2 m s⁻¹ and it eventually stops after moving 25 m.",
+    "heading": "p-acceleration",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q2-vi",
+    "question": "Calculate the force on the curling stone as it slows down",
+    "stem": "Figure 4 shows a curling stone from a team event in the Winter Olympics. It is thrown along a frozen horizontal ice track to reach a target. During a practice session on an empty track, a curling stone of mass 18 kg is released with an initial velocity of 2 m s⁻¹ and it eventually stops after moving 25 m.",
+    "heading": "p-force-mass-momentum",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q2-vii",
+    "question": "Calculate the total work done on the curling stone.",
+    "stem": "Figure 4 shows a curling stone from a team event in the Winter Olympics. It is thrown along a frozen horizontal ice track to reach a target. During a practice session on an empty track, a curling stone of mass 18 kg is released with an initial velocity of 2 m s⁻¹ and it eventually stops after moving 25 m.",
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q2-2",
+    "question": "What effect does this have on the horizontal force acting on the curling stone?",
+    "stem": "Team members use special brushes on the ice directly in front of the moving curling stone to smoothen the surface of the ice.",
+    "heading": "p-force-mass-momentum",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q2-3",
+    "question": "Draw a diagram showing two forces acting on the moving curling stone.",
+    "stem": null,
+    "heading": "p-force-mass-momentum",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q3",
+    "question": "State the laws of reflection of light.",
+    "stem": null,
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q3-2",
+    "question": "Give two properties of the image formed by a plane mirror.",
+    "stem": null,
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q3-3",
+    "question": "Copy Figure 5 into your answerbook and complete it to show the path of light through the periscope to the observer at X.",
+    "stem": "Figure 5 shows two plane mirrors found inside a periscope, a device which is based on the laws of reflection.",
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q3-4",
+    "question": "What is the distance of the image of the pin from the concave mirror?",
+    "stem": "Figure 6 shows a pin placed 12 cm in front of a concave mirror of focal length 4 cm. F is its focus.",
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q3-5",
+    "question": "Give one use of a concave mirror.",
+    "stem": null,
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q3-6",
+    "question": "Give two differences between this image formed in the concave mirror and an image of an object formed when using a periscope.",
+    "stem": "Figure 5 shows two plane mirrors found inside a periscope, a device which is based on the laws of reflection. Figure 6 shows a pin placed 12 cm in front of a concave mirror of focal length 4 cm. F is its focus.",
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q4",
+    "question": "Explain the terms heat,",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q4-2",
+    "question": "What do the symbols (i) X",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q4-3",
+    "question": "Explain the terms temperature.",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q4-4",
+    "question": "What is the significance of the temperature zero on the Kelvin scale?",
+    "stem": "The kelvin is the SI unit used to measure temperature.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q4-5",
+    "question": "Name one other type of thermometer.",
+    "stem": "A mercury thermometer is a common type of laboratory thermometer.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q4-6",
+    "question": "Describe an experiment to calibrate an unmarked mercury thermometer.",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q4-7",
+    "question": "Give one disadvantage of a mercury thermometer.",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q4-8",
+    "question": "What is meant by a thermometric property?",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q4-9",
+    "question": "Give one example of a thermometric property.",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q4-10",
+    "question": "X, represent?",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q5-a",
+    "question": "Explain the underlined term.",
+    "stem": "Copper is a good electrical conductor.",
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q5-a-2",
+    "question": "Using these terms, copy and complete the following statement of Ohm’s law: “The.................. through a conductor is.................. to the.................. between its ends at constant.................”",
+    "stem": "The following terms are used in stating Ohm’s law:",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q5-a-i",
+    "question": "Calculate the effective resistance of the circuit",
+    "stem": "Figure 7 shows a circuit with two lamps each of resistance 3 Ω connected in series to a 12 V battery.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q5-a-ii",
+    "question": "Calculate the current in the circuit.",
+    "stem": "Figure 7 shows a circuit with two lamps each of resistance 3 Ω connected in series to a 12 V battery.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q5-a-ii-2",
+    "question": "Draw a circuit diagram to show how to connect the two lamps in parallel.",
+    "stem": "Figure 7 shows a circuit with two lamps each of resistance 3 Ω connected in series to a 12 V battery.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q5-b",
+    "question": "Name one device which uses a transformer.",
+    "stem": null,
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q5-b-2",
+    "question": "Give one difference between a mains supply and a battery.",
+    "stem": null,
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q5-b-3",
+    "question": "Identify the parts labelled A, B and C.",
+    "stem": "Figure 8 shows a transformer.",
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q5-b-4",
+    "question": "If the output voltage is 30 V, calculate the number of turns needed on part B.",
+    "stem": "Figure 8 shows a transformer. Part A has 345 turns and is connected to a 230 V a.c. supply.",
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q5-b-5",
+    "question": "Why does a transformer become warm during use?",
+    "stem": null,
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-a",
+    "question": "State the principle of conservation of momentum.",
+    "stem": null,
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-a-2",
+    "question": "Why has the girl no momentum before she catches the dog?",
+    "stem": "In Figure 9 a girl of mass 30 kg, standing still on a smooth horizontal surface, catches her dog of mass 12 kg moving horizontally through the air towards her at a velocity of 2 m s⁻¹.",
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-a-i",
+    "question": "Calculate the momentum of the dog before the girl catches the dog",
+    "stem": "In Figure 9 a girl of mass 30 kg, standing still on a smooth horizontal surface, catches her dog of mass 12 kg moving horizontally through the air towards her at a velocity of 2 m s⁻¹.",
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-a-ii",
+    "question": "Calculate the velocity of the girl after she catches the dog.",
+    "stem": "In Figure 9 a girl of mass 30 kg, standing still on a smooth horizontal surface, catches her dog of mass 12 kg moving horizontally through the air towards her at a velocity of 2 m s⁻¹.",
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-b",
+    "question": "Give one property common to all regions of the electromagnetic spectrum.",
+    "stem": "Figure 10 shows part of the electromagnetic spectrum which classifies regions of waves.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-b-i",
+    "question": "Name each of the regions labelled A,",
+    "stem": "Figure 10 shows part of the electromagnetic spectrum which classifies regions of waves.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-b-ii",
+    "question": "Name each of the regions labelled B.",
+    "stem": "Figure 10 shows part of the electromagnetic spectrum which classifies regions of waves.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-b-2",
+    "question": "Give one use of the electromagnetic waves found at B.",
+    "stem": "Figure 10 shows part of the electromagnetic spectrum which classifies regions of waves.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-b-3",
+    "question": "Describe how you could detect the electromagnetic waves found at A.",
+    "stem": "Figure 10 shows part of the electromagnetic spectrum which classifies regions of waves.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-c",
+    "question": "What is an electric field?",
+    "stem": null,
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-c-2",
+    "question": "Copy the diagram and sketch the electric field pattern around the charges.",
+    "stem": "Figure 11 shows a pair of isolated and equal opposite charges.",
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-c-3",
+    "question": "Is this an attractive or a repulsive force? Give a reason for your answer.",
+    "stem": "Figure 11 shows a pair of isolated and equal opposite charges. The force between the two charges is 0.80 N.",
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-c-4",
+    "question": "What is the value of this force if one of the charges is doubled?",
+    "stem": "Figure 11 shows a pair of isolated and equal opposite charges. The force between the two charges is 0.80 N.",
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-c-5",
+    "question": "What is the effect on the force if the distance between the charges is increased?",
+    "stem": "Figure 11 shows a pair of isolated and equal opposite charges. The force between the two charges is 0.80 N.",
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-d",
+    "question": "Explain the underlined terms.",
+    "stem": "All radioactive isotopes decay with a certain half-life and emit nuclear radiation.",
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-d-2",
+    "question": "List the three types of nuclear radiation.",
+    "stem": "All radioactive isotopes decay with a certain half-life and emit nuclear radiation.",
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-d-3",
+    "question": "What fraction of a radioactive isotope will remain after a period of time equal to four half-lives?",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q6-d-4",
+    "question": "Give one use of a radioactive isotope.",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2011-ol-q7-a",
+    "question": "Sketch a p-orbital.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q7-b-i",
+    "question": "How many protons,",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q7-b-ii",
+    "question": "How many neutrons, are in an atom of B",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q7-c",
+    "question": "What is meant by the ground state of an electron in an atom?",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q7-d",
+    "question": "Copy and complete the statement: “Isotopes of an element have the same............... number but a different............... number.”",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q7-e",
+    "question": "Give one example of an ionic compound.",
+    "stem": null,
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q7-f",
+    "question": "The relative atomic mass of helium gas (He) is 4. Calculate the number of atoms in 16 g of helium gas.",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q7-g",
+    "question": "Calculate the percentage of nitrogen by mass in ammonium chloride (NH₄Cl). [H = 1; N = 14; Cl = 35.5]",
+    "stem": null,
+    "heading": "c-chlorides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q7-h",
+    "question": "Define an acid in terms of the Brønsted-Lowry theory.",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q7-i",
+    "question": "What is the pH of a 0.03 M solution of hydrochloric acid (HCl)?",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q7-j",
+    "question": "What is meant by an exothermic reaction?",
+    "stem": null,
+    "heading": "c-thermochemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q7-k",
+    "question": "Give one characteristic property common to transition elements.",
+    "stem": null,
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q7-l",
+    "question": "Copy, complete and balance the following equation:",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q7-m",
+    "question": "List the following elements in order of decreasing chemical activity: copper calcium iron",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q7-n",
+    "question": "Name a hydrocarbon extracted from crude oil.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q7-o",
+    "question": "Why is the compound shown in Figure 12 classified as an aromatic alcohol?",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q8-i",
+    "question": "Name an element found in the same group, as fluorine.",
+    "stem": "The element fluorine is located in a group on the right hand side of the periodic table.",
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q8-ii",
+    "question": "Name an element found in the same period, as fluorine.",
+    "stem": "The element fluorine is located in a group on the right hand side of the periodic table.",
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q8",
+    "question": "Give a common property of the elements found in this group.",
+    "stem": "The element fluorine is located in a group on the right hand side of the periodic table.",
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q8-2",
+    "question": "Give the electronic configuration (s, p) of an atom of fluorine.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q8-3",
+    "question": "State the type of bond formed when two atoms of fluorine combine.",
+    "stem": null,
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q8-4",
+    "question": "Describe, with the aid of a diagram, how this bond is formed.",
+    "stem": "State the type of bond formed when two atoms of fluorine combine.",
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q8-5",
+    "question": "Name another type of bond formed by fluorine in its compounds.",
+    "stem": null,
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q8-6",
+    "question": "Explain the underlined term.",
+    "stem": "Fluorine is the element with the highest first ionisation energy in its group.",
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q8-7",
+    "question": "Using the electronic configuration of neon, explain why neon has a higher first ionisation energy value than fluorine.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q8-8",
+    "question": "Explain why first ionisation energy values decrease down a group in the periodic table.",
+    "stem": null,
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q9-a",
+    "question": "Define oxidation in terms of electron transfer.",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q9-a-2",
+    "question": "As well as oxidation, name the other process which occurs during an oxidation reaction.",
+    "stem": null,
+    "heading": "c-oxidation-and-reduction",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q9-a-3",
+    "question": "Identify the substance oxidised in the following reaction:",
+    "stem": null,
+    "heading": "c-oxidation-and-reduction",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q9-a-4",
+    "question": "What would you see happening during this reaction?",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q9-a-5",
+    "question": "Copy and complete the following reaction:",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q9-a-6",
+    "question": "Identify the oxidising agent in this reaction.",
+    "stem": "Copy and complete the following reaction:",
+    "heading": "c-oxidation-and-reduction",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q9-b",
+    "question": "Give the name and chemical formula of an oxide formed by each element.",
+    "stem": "Each of the following elements combines with oxygen to form a stable oxide: calcium (Ca) sulfur (S) sodium (Na)",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q9-b-2",
+    "question": "From these oxides, identify (i) an acidic oxide, (ii) a basic oxide.",
+    "stem": "Each of the following elements combines with oxygen to form a stable oxide: calcium (Ca) sulfur (S) sodium (Na) Give the name and chemical formula of an oxide formed by each element.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q9-b-3",
+    "question": "How would you show that an oxide is acidic?",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q10",
+    "question": "Explain the underlined term.",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q10-i",
+    "question": "Name each of the items labelled A and B.",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution. Figure 13 shows some items of equipment used.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q10-ii",
+    "question": "Describe the procedure for preparing and filling B.",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution. Figure 13 shows some items of equipment used.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q10-iii",
+    "question": "State one precaution required when taking a reading of the volume of the liquid in B.",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution. Figure 13 shows some items of equipment used.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q10-iv",
+    "question": "Name one piece of safety equipment that should be worn during a titration experiment.",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q10-v",
+    "question": "Name the item of equipment where the liquids mix together during the titration.",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q10-vi",
+    "question": "How was the ‘end-point’ identified?",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution. In the titration, the end-point was reached when 22.5 cm³ of 0.16 M hydrochloric acid solution reacted with 20.0 cm³ of the potassium hydroxide solution.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q10-vii",
+    "question": "Copy and complete the equation for the titration reaction:",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution. In the titration, the end-point was reached when 22.5 cm³ of 0.16 M hydrochloric acid solution reacted with 20.0 cm³ of the potassium hydroxide solution.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q10-viii",
+    "question": "Calculate the molarity of the potassium hydroxide solution.",
+    "stem": "In a titration experiment, a standard solution of hydrochloric acid (HCl) was used to find the concentration of a potassium hydroxide (KOH) solution. In the titration, the end-point was reached when 22.5 cm³ of 0.16 M hydrochloric acid solution reacted with 20.0 cm³ of the potassium hydroxide solution.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q11",
+    "question": "Explain the underlined terms.",
+    "stem": "Ethyne (acetylene) (C₂H₂) is the first member of a homologous series of hydrocarbons.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q11-2",
+    "question": "Name the homologous series of which ethyne is a member.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q11-3",
+    "question": "Sketch the structural formula of ethyne.",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q11-4",
+    "question": "Name one other homologous series of hydrocarbons.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q11-5",
+    "question": "What is the first member of this series?",
+    "stem": "Name one other homologous series of hydrocarbons.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q11-6",
+    "question": "Name the liquid X and the solid Y.",
+    "stem": "Figure 14 shows part of the apparatus used to prepare a sample of ethyne gas.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q11-i",
+    "question": "What is observed when a sample of ethyne gas is burned in air",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q11-ii",
+    "question": "What is observed when a sample of ethyne gas is tested with a bromine water solution?",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q11-7",
+    "question": "Give an application of this process.",
+    "stem": "Ethyne gas burns at a very high temperature with excess oxygen.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q12-a",
+    "question": "Define a mole of a substance.",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q12-a-2",
+    "question": "Describe the appearance of sodium and chlorine at room temperature.",
+    "stem": null,
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q12-a-3",
+    "question": "Give one use of sodium chloride.",
+    "stem": null,
+    "heading": "c-chlorides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q12-a-i",
+    "question": "34.5 g of sodium was used in this reaction, calculate the number of moles of sodium used",
+    "stem": "[Na = 23; Cl = 35.5]",
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2011-ol-q12-a-ii",
+    "question": "34.5 g of sodium was used in this reaction, calculate the mass of sodium chloride produced.",
+    "stem": "[Na = 23; Cl = 35.5]",
+    "heading": "c-chlorides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q12-b",
+    "question": "Name the liquid A and the solid B.",
+    "stem": "Figure 15 shows carbon dioxide (CO₂) gas being prepared.",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q12-b-2",
+    "question": "Describe a test to show when the gas jar is full of carbon dioxide.",
+    "stem": "Figure 15 shows carbon dioxide (CO₂) gas being prepared.",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q12-b-3",
+    "question": "What is observed when carbon dioxide is bubbled through a solution of blue litmus?",
+    "stem": null,
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q12-b-4",
+    "question": "What does this tell you about carbon dioxide?",
+    "stem": "What is observed when carbon dioxide is bubbled through a solution of blue litmus?",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q12-b-5",
+    "question": "Give one commercial use for carbon dioxide.",
+    "stem": null,
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q12-c",
+    "question": "What is meant by electrolysis?",
+    "stem": null,
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q12-c-2",
+    "question": "Name a suitable metal used for the electrodes.",
+    "stem": "Figure 16 shows an apparatus used to demonstrate the electrolysis of water.",
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q12-c-3",
+    "question": "Why is a small amount of sulfuric acid usually added to the water?",
+    "stem": "Figure 16 shows an apparatus used to demonstrate the electrolysis of water.",
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q12-c-i",
+    "question": "Name gas A,",
+    "stem": "Figure 16 shows an apparatus used to demonstrate the electrolysis of water.",
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q12-c-ii",
+    "question": "Name gas B.",
+    "stem": "Figure 16 shows an apparatus used to demonstrate the electrolysis of water.",
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q12-c-4",
+    "question": "Describe a test to identify gas A.",
+    "stem": "Figure 16 shows an apparatus used to demonstrate the electrolysis of water.",
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2011-ol-q12-c-5",
+    "question": "Explain why one of the gases is produced at twice the rate of the other.",
+    "stem": "Figure 16 shows an apparatus used to demonstrate the electrolysis of water.",
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q1-a",
+    "question": "Define displacement.",
+    "stem": null,
+    "heading": "p-speed-displacement-velocity",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q1-b",
+    "question": "State Newton’s first law of motion.",
+    "stem": null,
+    "heading": "p-force-mass-momentum",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q1-c",
+    "question": "Define the unit of work, i.e. the joule.",
+    "stem": null,
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q1-d",
+    "question": "Name the two optical phenomena that occur when white light passes through a prism as shown in Figure 1.",
+    "stem": null,
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q1-e",
+    "question": "Give two properties of the image formed by reflection of an object in a plane mirror.",
+    "stem": null,
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q1-f",
+    "question": "Figure 2 shows a ray of light entering an optical fibre. How does light travel through the fibre?",
+    "stem": null,
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q1-g",
+    "question": "What type of wave is a water wave? Justify your answer.",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q1-h",
+    "question": "Small particles are observed to be in continuous agitation when suspended in a liquid or a gaseous medium, e.g. smoke particles in air. Name this phenomenon.",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q1-i",
+    "question": "State two assumptions of the kinetic theory of gases.",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q1-j",
+    "question": "Sketch the electrical field around a small, isolated, positively charged sphere.",
+    "stem": null,
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q1-k",
+    "question": "State two factors that affect the capacitance of a parallel plate capacitor.",
+    "stem": null,
+    "heading": "p-capacitor-and-capacitance",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q1-l",
+    "question": "Figure 3 shows a conducting rod suspended between the poles of a strong magnet. The lower end of the conductor dips into mercury. Why does the conductor move when the current is switched on?",
+    "stem": null,
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q1-m",
+    "question": "Sketch a graph to show the variation of an a.c. voltage with time.",
+    "stem": null,
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q1-n",
+    "question": "What is nuclear fission?",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q1-o",
+    "question": "Explain why a large quantity of energy is produced in this reaction.",
+    "stem": "The following fusion nuclear reaction takes place in the sun:",
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q2-i",
+    "question": "Define mass,",
+    "stem": null,
+    "heading": "p-force-mass-momentum",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q2-iii",
+    "question": "Ignoring the effect of air resistance, state an energy conversion that occurred: as the ball was rising through the air",
+    "stem": "A child threw a ball vertically up into the air. When the ball fell down it struck the ground.",
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q2-vi",
+    "question": "Calculate the time taken for the ball to reach its maximum height above the ground",
+    "stem": "The ball left the child’s hand at a height 1.5 m above the ground and its initial velocity was 7.0 m s⁻¹ upwards.",
+    "heading": "p-acceleration",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q2-ii",
+    "question": "Define weight.",
+    "stem": null,
+    "heading": "p-pressure-moments-gravity",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q2",
+    "question": "State Newton’s law of universal gravitation.",
+    "stem": null,
+    "heading": "p-gravitation",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q2-2",
+    "question": "What is the relationship between G, the gravitational constant, and g, the acceleration due to gravity at the surface of the earth?",
+    "stem": null,
+    "heading": "p-gravitation",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q2-3",
+    "question": "Draw a labelled diagram of a suitable apparatus.",
+    "stem": "A student carried out an experiment to measure the acceleration due to gravity, g.",
+    "heading": "p-gravitation",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q2-4",
+    "question": "State what measurements were made and how a value for g was obtained from these measurements.",
+    "stem": "A student carried out an experiment to measure the acceleration due to gravity, g.",
+    "heading": "p-gravitation",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q2-iv",
+    "question": "Ignoring the effect of air resistance, state an energy conversion that occurred: as the ball was falling to the ground",
+    "stem": "A child threw a ball vertically up into the air. When the ball fell down it struck the ground.",
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q2-vii",
+    "question": "Calculate the maximum height of the ball above the ground",
+    "stem": "The ball left the child’s hand at a height 1.5 m above the ground and its initial velocity was 7.0 m s⁻¹ upwards.",
+    "heading": "p-speed-displacement-velocity",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q2-v",
+    "question": "Ignoring the effect of air resistance, state an energy conversion that occurred: as the ball struck the ground.",
+    "stem": "A child threw a ball vertically up into the air. When the ball fell down it struck the ground.",
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q2-viii",
+    "question": "Calculate the maximum kinetic energy of the ball that had a mass of 0.2 kg.",
+    "stem": "The ball left the child’s hand at a height 1.5 m above the ground and its initial velocity was 7.0 m s⁻¹ upwards.",
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q3-a-i",
+    "question": "What is meant by reflection of light,",
+    "stem": null,
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q3-a-ii",
+    "question": "What is meant by refraction of light?",
+    "stem": null,
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q3-b-i",
+    "question": "Draw ray diagrams to show the formation of the image when an object is placed: inside the focus of a concave mirror",
+    "stem": null,
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q3-b-ii",
+    "question": "Draw ray diagrams to show the formation of the image when an object is placed: inside the focus of a converging lens.",
+    "stem": null,
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q3-c",
+    "question": "Describe, in terms of light rays, the difference between a real image and a virtual image.",
+    "stem": null,
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q3-d",
+    "question": "Describe, with the aid of a labelled diagram, an experiment to measure the focal length of a concave mirror.",
+    "stem": null,
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q3-e-i",
+    "question": "Calculate: the distance between the mirror and the image of the tooth;",
+    "stem": "A dentist uses a concave mirror, like that shown in Figure 4, to examine a tooth. The mirror has a focal length of 2.4 cm and is held at a distance of 2.0 cm from the tooth.",
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q3-e-ii",
+    "question": "Calculate: the magnification produced by the mirror.",
+    "stem": "A dentist uses a concave mirror, like that shown in Figure 4, to examine a tooth. The mirror has a focal length of 2.4 cm and is held at a distance of 2.0 cm from the tooth.",
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q3-f",
+    "question": "A dentist can also use converging lenses fitted to plane glasses, as shown in Figure 5, to produce a magnified image of a tooth. The focal length of each lens is 33 cm and each lens is 28 cm from the tooth. Describe the image formed.",
+    "stem": null,
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q4-a",
+    "question": "Give an example of a thermometric property.",
+    "stem": "A thermometric property, two reference temperatures and a scale are required to measure temperature.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q4-a-2",
+    "question": "What are the two reference temperatures used to establish the Celsius scale?",
+    "stem": "A thermometric property, two reference temperatures and a scale are required to measure temperature.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q4-a-3",
+    "question": "Describe how each of these reference temperatures can be achieved in the laboratory.",
+    "stem": "What are the two reference temperatures used to establish the Celsius scale?",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q4-a-4",
+    "question": "Explain the underlined term.",
+    "stem": "The lower reference point on the Kelvin scale is absolute zero.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q4-b",
+    "question": "State Boyle’s law.",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q4-b-2",
+    "question": "What is an ideal gas?",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q4-b-3",
+    "question": "Draw a suitable graph on graph paper to show the relationship between the pressure of the gas and its volume.",
+    "stem": "Figure 6 shows an apparatus used to verify Boyle’s law. The volume V of the argon gas trapped in the apparatus was measured at different values of pressure P. The following data were recorded at room temperature.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q4-b-4",
+    "question": "Explain how your graph verifies Boyle’s law.",
+    "stem": "Figure 6 shows an apparatus used to verify Boyle’s law. The volume V of the argon gas trapped in the apparatus was measured at different values of pressure P. The following data were recorded at room temperature. Draw a suitable graph on graph paper to show the relationship between the pressure of the gas and its volume.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q4-b-5",
+    "question": "Use the slope of your graph to calculate the number of moles of argon gas trapped in the apparatus when the room temperature was 290 K.",
+    "stem": "Figure 6 shows an apparatus used to verify Boyle’s law. The volume V of the argon gas trapped in the apparatus was measured at different values of pressure P. The following data were recorded at room temperature. [Universal gas constant, R = 8.3 J K⁻¹ mol⁻¹]",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q5",
+    "question": "Define electric current.",
+    "stem": null,
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q5-2",
+    "question": "Distinguish between direct current and alternating current.",
+    "stem": null,
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q5-3",
+    "question": "State Ohm’s law.",
+    "stem": null,
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q5-i",
+    "question": "Calculate: the effective resistance of the arrangement of resistors in one of the phone’s circuits that is shown in Figure 7",
+    "stem": "A mobile phone contains a rechargeable 3.7 V battery that supplies direct current to the phone’s electrical circuits.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q5-ii",
+    "question": "Calculate: the current I flowing in this circuit",
+    "stem": "A mobile phone contains a rechargeable 3.7 V battery that supplies direct current to the phone’s electrical circuits.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q5-iii",
+    "question": "Calculate: the electrical energy used by this circuit in 30 seconds.",
+    "stem": "A mobile phone contains a rechargeable 3.7 V battery that supplies direct current to the phone’s electrical circuits.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q5-4",
+    "question": "Explain the operation of a transformer.",
+    "stem": "The phone’s battery can be recharged by connecting the phone to a charger plugged into the mains supply. The charger contains a transformer.",
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q5-5",
+    "question": "Calculate the number of turns required in the secondary coil to generate an output of 4.6 V.",
+    "stem": "The phone’s battery can be recharged by connecting the phone to a charger plugged into the mains supply. The charger contains a transformer. The transformer in the phone charger has 1200 turns in the primary coil and is connected to the 230 V mains supply.",
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q5-6",
+    "question": "How could the transformer be modified to produce a higher output voltage?",
+    "stem": "The phone’s battery can be recharged by connecting the phone to a charger plugged into the mains supply. The charger contains a transformer. The transformer in the phone charger has 1200 turns in the primary coil and is connected to the 230 V mains supply.",
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q5-7",
+    "question": "Give one way of reducing energy losses in a transformer.",
+    "stem": "The phone’s battery can be recharged by connecting the phone to a charger plugged into the mains supply. The charger contains a transformer.",
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-a",
+    "question": "Distinguish between a vector and a scalar.",
+    "stem": null,
+    "heading": "p-vectors-and-scalars",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-a-2",
+    "question": "Define momentum.",
+    "stem": null,
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-a-3",
+    "question": "State Newton’s third law of motion.",
+    "stem": null,
+    "heading": "p-force-mass-momentum",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q6-a-4",
+    "question": "Calculate the change in momentum when the ball bounced off the wall.",
+    "stem": "A tennis ball of mass 0.06 kg, moving horizontally in an easterly direction at 20.0 m s⁻¹, struck a vertical wall and bounced back horizontally at a speed of 15.0 m s⁻¹.",
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-a-5",
+    "question": "Does the principle of conservation of momentum apply in this case? Justify your answer.",
+    "stem": "A tennis ball of mass 0.06 kg, moving horizontally in an easterly direction at 20.0 m s⁻¹, struck a vertical wall and bounced back horizontally at a speed of 15.0 m s⁻¹.",
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-b",
+    "question": "What is meant by the frequency of a wave,",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-b-2",
+    "question": "Explain, in terms of amplitude what happens when two waves travelling in the same direction meet: in phase,",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-b-3",
+    "question": "What is meant by the speed of a wave?",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-b-4",
+    "question": "State the distance marked X in terms of λ and the distance marked Y in terms of A.",
+    "stem": "Figure 8 shows a wave of wavelength λ and amplitude A.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-b-5",
+    "question": "Name the phenomenon that occurs when two waves meet.",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-b-6",
+    "question": "Explain, in terms of amplitude what happens when two waves travelling in the same direction meet: completely out of phase.",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-b-7",
+    "question": "Plane transverse waves approach a gap in an obstacle as shown in Figure 9. Copy the diagram into your answerbook and show on it what happens as the waves go through the gap and into the space beyond the obstacle.",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-b-8",
+    "question": "How does the outcome depend on the relationship between λ and the width of the gap?",
+    "stem": "Plane transverse waves approach a gap in an obstacle as shown in Figure 9. Copy the diagram into your answerbook and show on it what happens as the waves go through the gap and into the space beyond the obstacle.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-c",
+    "question": "What is the photoelectric effect?",
+    "stem": "To demonstrate the photoelectric effect, a freshly cleaned zinc plate was placed on the cap of a negatively charged gold leaf electroscope and was exposed to different types of electromagnetic radiation.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-c-2",
+    "question": "What was observed when infrared radiation was used? Justify your answer.",
+    "stem": "To demonstrate the photoelectric effect, a freshly cleaned zinc plate was placed on the cap of a negatively charged gold leaf electroscope and was exposed to different types of electromagnetic radiation.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-c-3",
+    "question": "Describe how the electroscope was charged negatively.",
+    "stem": "To demonstrate the photoelectric effect, a freshly cleaned zinc plate was placed on the cap of a negatively charged gold leaf electroscope and was exposed to different types of electromagnetic radiation.",
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-c-4",
+    "question": "Give one application of the photoelectric effect.",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-c-i",
+    "question": "Calculate the frequency of this radiation",
+    "stem": "To demonstrate the photoelectric effect, a freshly cleaned zinc plate was placed on the cap of a negatively charged gold leaf electroscope and was exposed to different types of electromagnetic radiation. Radiation of wavelength 3.6 × 10⁻⁷ m caused the gold leaf to collapse. [speed of light, c = 3.0 × 10⁸ m s⁻¹; Planck constant, h = 6.6 × 10⁻³⁴ J s]",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-c-ii",
+    "question": "Calculate the energy of a photon of this radiation.",
+    "stem": "To demonstrate the photoelectric effect, a freshly cleaned zinc plate was placed on the cap of a negatively charged gold leaf electroscope and was exposed to different types of electromagnetic radiation. Radiation of wavelength 3.6 × 10⁻⁷ m caused the gold leaf to collapse. [speed of light, c = 3.0 × 10⁸ m s⁻¹; Planck constant, h = 6.6 × 10⁻³⁴ J s]",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-d",
+    "question": "What is an alpha particle?",
+    "stem": "The radioactive element polonium was discovered in 1898 by Marie Curie. Polonium–209 is its longest-lived isotope and has a half-life of 103 years. It is an alpha particle emitter.",
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-d-2",
+    "question": "How far can alpha particles penetrate air?",
+    "stem": "The radioactive element polonium was discovered in 1898 by Marie Curie. Polonium–209 is its longest-lived isotope and has a half-life of 103 years. It is an alpha particle emitter.",
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-d-3",
+    "question": "Write a nuclear equation to represent the decay of a polonium–209 nucleus when it emits an alpha particle. (Refer to formulae and tables booklet, p.79.)",
+    "stem": "The radioactive element polonium was discovered in 1898 by Marie Curie. Polonium–209 is its longest-lived isotope and has a half-life of 103 years. It is an alpha particle emitter.",
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-d-4",
+    "question": "The laboratory notebooks used by Marie Curie in 1898 are still contaminated with her radioactive fingerprints. In what year had the radioactivity due to the polonium–209 in the notebooks reduced to half its original level?",
+    "stem": "The radioactive element polonium was discovered in 1898 by Marie Curie. Polonium–209 is its longest-lived isotope and has a half-life of 103 years. It is an alpha particle emitter.",
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q6-d-5",
+    "question": "Give two precautions that should be taken when working with radioactive substances.",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-hl-q7-a",
+    "question": "Identify the ion that has ten electrons and thirteen protons.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q7-b",
+    "question": "What are isotopes?",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q7-c",
+    "question": "Figure 10 shows the bonding in graphite, an allotrope of carbon. What type of bond holds the carbon atoms together: (i) within each layer, (ii) between adjacent layers?",
+    "stem": null,
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q7-d",
+    "question": "What is a mole of a substance?",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q7-e",
+    "question": "Define the first ionisation energy of a neutral gaseous atom of an element.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q7-f",
+    "question": "Distinguish between an exothermic reaction and an endothermic reaction.",
+    "stem": null,
+    "heading": "c-thermochemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q7-g",
+    "question": "Why does sodium chloride conduct electricity in solution but not in the solid state?",
+    "stem": null,
+    "heading": "c-chlorides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q7-h-i",
+    "question": "In the following reaction, what species acts as the acid,",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q7-h-ii",
+    "question": "In the following reaction, what species acts the conjugate acid?",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q7-i",
+    "question": "Give two properties of anhydrous sodium carbonate that make it suitable for use as a primary standard in acid-base titrations.",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q7-j",
+    "question": "Give an example of (i) an acidic oxide, (ii) an amphoteric oxide.",
+    "stem": null,
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q7-k",
+    "question": "Define heat of combustion.",
+    "stem": null,
+    "heading": "c-thermochemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q7-l",
+    "question": "Calculate the percentage of nitrogen by mass in sodium azide (NaN₃), a substance that can be used to inflate air bags in cars. [N = 14; Na = 23]",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q7-m",
+    "question": "Write a balanced chemical equation for the combustion of ethyne (C₂H₂) in excess oxygen.",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q7-n",
+    "question": "Identify the saturated hydrocarbon depicted in the structure shown in Figure 11.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q7-o",
+    "question": "Name the organic compounds shown in Figure 12.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q8-a-i",
+    "question": "Define atomic number,",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-a-ii",
+    "question": "Define mass number,",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-a-iii",
+    "question": "Define relative atomic mass.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-b-i",
+    "question": "Explain the following terms used in Bohr’s model of the hydrogen atom: energy level,",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-b-ii",
+    "question": "Explain the following terms used in Bohr’s model of the hydrogen atom: ground state,",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-b-iii",
+    "question": "Explain the following terms used in Bohr’s model of the hydrogen atom: excited state.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-b",
+    "question": "What happens when an electron in an excited state in an atom falls to a lower energy state?",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-b-2",
+    "question": "Describe how to carry out a flame test on a salt of element 11.",
+    "stem": "Figure 13 shows the layout of the first thirty-six elements on the Periodic Table of the elements. (Refer to the formulae and tables booklet, p.79.)",
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-c",
+    "question": "Define the term atomic orbital.",
+    "stem": "Sublevels and atomic orbitals are also important structural features of an atom.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-c-i",
+    "question": "Sketch the shape of an s atomic orbital,",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-c-ii",
+    "question": "Sketch the shape of a p atomic orbital.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-c-2",
+    "question": "Give the electron configuration of the element 7 showing the arrangement of the electrons in orbitals.",
+    "stem": "Figure 13 shows the layout of the first thirty-six elements on the Periodic Table of the elements. (Refer to the formulae and tables booklet, p.79.)",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-c-3",
+    "question": "How many sublevels are occupied by these electrons?",
+    "stem": "Figure 13 shows the layout of the first thirty-six elements on the Periodic Table of the elements. (Refer to the formulae and tables booklet, p.79.) Give the electron configuration of the element 7 showing the arrangement of the electrons in orbitals.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-c-4",
+    "question": "What do the electron configurations of elements 21 to 30 have in common?",
+    "stem": "Figure 13 shows the layout of the first thirty-six elements on the Periodic Table of the elements. (Refer to the formulae and tables booklet, p.79.)",
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-d-i",
+    "question": "What information about an electron is given by the principal quantum number,",
+    "stem": "Quantum numbers give information about electrons in atoms.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q8-d-ii",
+    "question": "What information about an electron is given by the subsidiary quantum number?",
+    "stem": "Quantum numbers give information about electrons in atoms.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-a-i",
+    "question": "Define a weak acid, according to the Brønsted-Lowry theory.",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-a-ii",
+    "question": "Define a strong base, according to the Brønsted-Lowry theory.",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-a",
+    "question": "What is the conjugate base of CH₃COOH?",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-a-2",
+    "question": "Is this conjugate base weak or strong? Justify your answer.",
+    "stem": "What is the conjugate base of CH₃COOH?",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-b",
+    "question": "Define pH.",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-b-2",
+    "question": "Calculate the pH of the 0.12 M potassium hydroxide solution.",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-c-i",
+    "question": "Describe the correct procedure for rinsing a 20 cm³ pipette for use in this titration",
+    "stem": "Vinegar is an aqueous solution containing CH₃COOH, a weak acid. A solution of diluted vinegar was titrated against 20.0 cm³ portions of a 0.12 M standard solution of potassium hydroxide, which is a strong base, using a suitable indicator. One rough and two accurate titrations were carried out. The following volumes of diluted vinegar were recorded: 22.7 cm³ 22.4 cm³ 22.3 cm³ The balanced equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-c-ii",
+    "question": "Describe the correct procedure for filling the pipette to the mark",
+    "stem": "Vinegar is an aqueous solution containing CH₃COOH, a weak acid. A solution of diluted vinegar was titrated against 20.0 cm³ portions of a 0.12 M standard solution of potassium hydroxide, which is a strong base, using a suitable indicator. One rough and two accurate titrations were carried out. The following volumes of diluted vinegar were recorded: 22.7 cm³ 22.4 cm³ 22.3 cm³ The balanced equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-c-iii",
+    "question": "Describe the correct procedure for using the pipette to deliver exactly 20.0 cm³ to a conical flask.",
+    "stem": "Vinegar is an aqueous solution containing CH₃COOH, a weak acid. A solution of diluted vinegar was titrated against 20.0 cm³ portions of a 0.12 M standard solution of potassium hydroxide, which is a strong base, using a suitable indicator. One rough and two accurate titrations were carried out. The following volumes of diluted vinegar were recorded: 22.7 cm³ 22.4 cm³ 22.3 cm³ The balanced equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-d",
+    "question": "What is an acid-base indicator?",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-d-2",
+    "question": "Name a suitable indicator for this titration.",
+    "stem": "Vinegar is an aqueous solution containing CH₃COOH, a weak acid. A solution of diluted vinegar was titrated against 20.0 cm³ portions of a 0.12 M standard solution of potassium hydroxide, which is a strong base, using a suitable indicator. One rough and two accurate titrations were carried out. The following volumes of diluted vinegar were recorded: 22.7 cm³ 22.4 cm³ 22.3 cm³ The balanced equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-d-3",
+    "question": "State the colour change observed in the conical flask at the end point of this titration.",
+    "stem": "Vinegar is an aqueous solution containing CH₃COOH, a weak acid. A solution of diluted vinegar was titrated against 20.0 cm³ portions of a 0.12 M standard solution of potassium hydroxide, which is a strong base, using a suitable indicator. One rough and two accurate titrations were carried out. The following volumes of diluted vinegar were recorded: 22.7 cm³ 22.4 cm³ 22.3 cm³ The balanced equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-e-i",
+    "question": "moles per litre",
+    "stem": "Vinegar is an aqueous solution containing CH₃COOH, a weak acid. A solution of diluted vinegar was titrated against 20.0 cm³ portions of a 0.12 M standard solution of potassium hydroxide, which is a strong base, using a suitable indicator. One rough and two accurate titrations were carried out. The following volumes of diluted vinegar were recorded: 22.7 cm³ 22.4 cm³ 22.3 cm³ The balanced equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O Calculate the concentration of CH₃COOH in the diluted vinegar solution in: [H = 1; C = 12; O = 16]",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q9-e-ii",
+    "question": "grams per litre.",
+    "stem": "Vinegar is an aqueous solution containing CH₃COOH, a weak acid. A solution of diluted vinegar was titrated against 20.0 cm³ portions of a 0.12 M standard solution of potassium hydroxide, which is a strong base, using a suitable indicator. One rough and two accurate titrations were carried out. The following volumes of diluted vinegar were recorded: 22.7 cm³ 22.4 cm³ 22.3 cm³ The balanced equation for the titration reaction is: CH₃COOH + KOH → CH₃COOK + H₂O Calculate the concentration of CH₃COOH in the diluted vinegar solution in: [H = 1; C = 12; O = 16]",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q10-a",
+    "question": "Place the metals iron, silver, sodium and magnesium in the order they occur in the electrochemical series.",
+    "stem": null,
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q10-a-2",
+    "question": "Explain why everyday objects are rarely made of magnesium and never made of sodium.",
+    "stem": null,
+    "heading": "c-oxidation-and-reduction",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q10-b-i",
+    "question": "Define in terms of electron transfer oxidation,",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q10-b-ii",
+    "question": "Define in terms of electron transfer reduction.",
+    "stem": null,
+    "heading": "c-oxidation-and-reduction",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q10-b-iii",
+    "question": "Identify the substance oxidised,",
+    "stem": "3Mg + Fe₂O₃ → 3MgO + 2Fe",
+    "heading": "c-oxidation-and-reduction",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q10-b-iv",
+    "question": "Identify the species that behaves as the reducing agent in the following reaction:",
+    "stem": "3Mg + Fe₂O₃ → 3MgO + 2Fe",
+    "heading": "c-oxidation-and-reduction",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q10-c-i",
+    "question": "What is observed when small pieces of sodium, are added to cold water?",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q10-c-ii",
+    "question": "What is observed when small pieces of silver, are added to cold water?",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q10-c",
+    "question": "Write a balanced chemical equation for any reaction that occurs.",
+    "stem": "What is observed when small pieces of (i) sodium, (ii) silver, are added to cold water?",
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q10-d",
+    "question": "Explain why a piece of magnesium ribbon wound tightly around an iron key, as shown in Figure 14, protects the key from corrosion.",
+    "stem": null,
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q10-e",
+    "question": "What is electrolysis?",
+    "stem": null,
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q10-e-2",
+    "question": "State Faraday’s first law of electrolysis.",
+    "stem": null,
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q10-e-3",
+    "question": "Write balanced equations for the reactions at the cathode and at the anode.",
+    "stem": "A second identical iron key is electroplated with silver to protect it from corrosion using an electrolysis arrangement as shown in Figure 15.",
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q10-e-i",
+    "question": "Calculate: the charge that flows",
+    "stem": "A second identical iron key is electroplated with silver to protect it from corrosion using an electrolysis arrangement as shown in Figure 15. A current of 1.93 A is passed through the silver nitrate solution for 2.5 minutes.",
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q10-e-ii",
+    "question": "the mass of silver plated on the key.",
+    "stem": "A second identical iron key is electroplated with silver to protect it from corrosion using an electrolysis arrangement as shown in Figure 15. A current of 1.93 A is passed through the silver nitrate solution for 2.5 minutes. Calculate [Ag = 108; 1 faraday = 96 485 C]",
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q11-i",
+    "question": "Explain each of the following terms: functional group,",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q11-ii",
+    "question": "Explain each of the following terms: homologous series.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q11",
+    "question": "Draw the molecular structures of ethene, ethanol and ethanal.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q11-2",
+    "question": "Name the homologous series to which ethene belongs.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q11-3",
+    "question": "Name and draw the molecular structure of the next member of this series.",
+    "stem": "Name the homologous series to which ethene belongs.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q11-4",
+    "question": "Describe, with the aid of a labelled diagram, how you could prepare ethene from ethanol.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q11-5",
+    "question": "Describe a test to show that ethene is unsaturated.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q11-6",
+    "question": "Name the orange-coloured reagent A.",
+    "stem": "The arrangement shown in Figure 16 was used to prepare ethanal from ethanol by oxidation and collect it over ice-water.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q11-7",
+    "question": "Why is the ethanal distilled off as soon as it is formed?",
+    "stem": "The arrangement shown in Figure 16 was used to prepare ethanal from ethanol by oxidation and collect it over ice-water.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q11-8",
+    "question": "Why is the collecting flask cooled in ice-water?",
+    "stem": "The arrangement shown in Figure 16 was used to prepare ethanal from ethanol by oxidation and collect it over ice-water.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q11-9",
+    "question": "What is the purpose of this test?",
+    "stem": "A red precipitate formed when a few drops of Fehling’s reagent was added to the ethanal product.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q12-a",
+    "question": "Define electronegativity.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q12-a-2",
+    "question": "Explain the general increase in electronegativity values across a period in the periodic table.",
+    "stem": null,
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q12-a-i",
+    "question": "Use electronegativity values to predict the type of bond in the simplest compound of: magnesium and oxygen",
+    "stem": null,
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q12-a-ii",
+    "question": "Use electronegativity values to predict the type of bond in the simplest compound of: carbon and hydrogen.",
+    "stem": null,
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q12-a-3",
+    "question": "Which of these two compounds occurs in crystalline form?",
+    "stem": "Use electronegativity values to predict the type of bond in the simplest compound of: magnesium and oxygen carbon and hydrogen.",
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q12-a-4",
+    "question": "What type of crystal is formed? (Refer to formulae and tables booklet, p.81.)",
+    "stem": "Use electronegativity values to predict the type of bond in the simplest compound of: magnesium and oxygen carbon and hydrogen. Which of these two compounds occurs in crystalline form?",
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q12-b",
+    "question": "Draw a diagram to show the bonding in a molecule of ammonia.",
+    "stem": null,
+    "heading": "c-hydrides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q12-b-i-ii",
+    "question": "Use the electron pair repulsion theory to explain: (i) the shape of an ammonia molecule, (ii) the bond angle in an ammonia molecule.",
+    "stem": null,
+    "heading": "c-hydrides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q12-b-2",
+    "question": "Does an ammonia molecule have a dipole moment? Justify your answer.",
+    "stem": null,
+    "heading": "c-hydrides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q12-b-3",
+    "question": "Account for the difference in shape between an ammonia molecule and a boron trifluoride molecule.",
+    "stem": null,
+    "heading": "c-hydrides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q12-c-i",
+    "question": "Calculate the number of moles of lithium peroxide in a 460 g air purifying cartridge",
+    "stem": "Air purifying cartridges containing lithium peroxide Li₂O₂ are used in submarines and in spacecraft to absorb the carbon dioxide produced during respiration and to release oxygen. The reaction that occurs is: 2Li₂O₂ + 2CO₂ → 2Li₂CO₃ + O₂ [Li = 7; C = 12; O = 16; molar volume at STP = 22.4 litres; Avogadro constant = 6.0 × 10²³ mol⁻¹]",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q12-c-ii",
+    "question": "Calculate the volume of carbon dioxide absorbed by one cartridge, if measured at STP",
+    "stem": "Air purifying cartridges containing lithium peroxide Li₂O₂ are used in submarines and in spacecraft to absorb the carbon dioxide produced during respiration and to release oxygen. The reaction that occurs is: 2Li₂O₂ + 2CO₂ → 2Li₂CO₃ + O₂ a 460 g air purifying cartridge [Li = 7; C = 12; O = 16; molar volume at STP = 22.4 litres; Avogadro constant = 6.0 × 10²³ mol⁻¹]",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q12-c-iii",
+    "question": "Calculate the mass of lithium carbonate waste formed when a cartridge is used up",
+    "stem": "Air purifying cartridges containing lithium peroxide Li₂O₂ are used in submarines and in spacecraft to absorb the carbon dioxide produced during respiration and to release oxygen. The reaction that occurs is: 2Li₂O₂ + 2CO₂ → 2Li₂CO₃ + O₂ a 460 g air purifying cartridge [Li = 7; C = 12; O = 16; molar volume at STP = 22.4 litres; Avogadro constant = 6.0 × 10²³ mol⁻¹]",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q12-c-iv",
+    "question": "Calculate the number of molecules of oxygen released when one cartridge is used up.",
+    "stem": "Air purifying cartridges containing lithium peroxide Li₂O₂ are used in submarines and in spacecraft to absorb the carbon dioxide produced during respiration and to release oxygen. The reaction that occurs is: 2Li₂O₂ + 2CO₂ → 2Li₂CO₃ + O₂ a 460 g air purifying cartridge [Li = 7; C = 12; O = 16; molar volume at STP = 22.4 litres; Avogadro constant = 6.0 × 10²³ mol⁻¹]",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-hl-q12-d",
+    "question": "State Hess’s law.",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q12-d-2",
+    "question": "Use Hess’s law and the heats of formation listed to calculate the heat produced in the preparation of ethyne.",
+    "stem": "The balanced equation for the preparation of ethyne is:",
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-hl-q12-d-3",
+    "question": "Does the temperature inside the reaction flask increase or decrease as the reaction proceeds? Justify your answer.",
+    "stem": "Ethyne gas is prepared in a school laboratory by adding water to solid calcium carbide and collecting the gas produced over water, as shown in Figure 17. The balanced equation for the preparation of ethyne is: CaC₂ ₍ₛ₎ + 2H₂O ₍ₗ₎ → C₂H₂ (g) + Ca(OH)₂ ₍ₛ₎ 2C ₍ₛ₎ + H2 (g) → C₂H₂ (g) ΔH = 227 kJ mol⁻¹ H2 (g) + ½O₂ (g) → H₂O ₍ₗ₎ ΔH = – 286 kJ mol⁻¹ Ca ₍ₛ₎ + 2C ₍ₛ₎ → CaC₂ ₍ₛ₎ ΔH = – 60 kJ mol⁻¹ Ca ₍ₛ₎ + H2 (g) + O₂ (g) → Ca(OH)₂ ₍ₛ₎ ΔH = – 985 kJ mol⁻¹",
+    "heading": "c-thermochemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q1-a",
+    "question": "The mass of a suitcase is 5 kg. What is the weight of the suitcase when it is placed on the hook of a newton balance as shown in Figure 1? [acceleration due to gravity, g = 9.8 m s⁻²]",
+    "stem": null,
+    "heading": "p-pressure-moments-gravity",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q1-b",
+    "question": "What is the unit of work?",
+    "stem": null,
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q1-c",
+    "question": "Water freezes at 0 ºC. What is this temperature on the Kelvin scale?",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q1-d",
+    "question": "Give one example of a thermometric property.",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q1-e",
+    "question": "Figure 2 shows a ray of light passing through a glass prism. Name the phenomenon that occurs at X.",
+    "stem": null,
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q1-f",
+    "question": "Give one use of a concave mirror.",
+    "stem": null,
+    "heading": "p-reflection-and-mirrors",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q1-g",
+    "question": "Which one of the following types of radiation has the highest frequency? radio waves blue light ultraviolet light red light",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q1-h",
+    "question": "During the photoelectric effect, what is released from the surface of a metal?",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q1-i",
+    "question": "In the equation for Coulomb’s law, F =, what does d represent?",
+    "stem": null,
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q1-j",
+    "question": "Figure 3 shows two 4 μF capacitors connected in parallel. What is the effective capacitance of the combined capacitors?",
+    "stem": null,
+    "heading": "p-capacitor-and-capacitance",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q1-k",
+    "question": "A television, rated at 200 W, is left on continuously for four hours. Calculate the number of units (kW h) used.",
+    "stem": null,
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q1-l",
+    "question": "What is the advantage of transmitting electricity at a high voltage?",
+    "stem": null,
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q1-m",
+    "question": "What would you use to detect the presence of a magnetic field?",
+    "stem": null,
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q1-n",
+    "question": "A sample of a radioactive isotope has a half-life of 3 days. What fraction of the sample will remain after 9 days?",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q1-o",
+    "question": "Give one difference between nuclear fission and nuclear fusion.",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q2-i",
+    "question": "Define velocity,",
+    "stem": null,
+    "heading": "p-speed-displacement-velocity",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q2-ii",
+    "question": "Define acceleration.",
+    "stem": null,
+    "heading": "p-acceleration",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q2-ii-2",
+    "question": "State the principle of conservation of momentum.",
+    "stem": null,
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q2-iii",
+    "question": "Calculate: the acceleration of the bumper car",
+    "stem": "Bumper cars are a popular attraction in amusement parks. A bumper car starts from rest on a smooth horizontal surface and reaches a velocity of 2 m s⁻¹ in 4 seconds.",
+    "heading": "p-acceleration",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q2-iv",
+    "question": "Calculate: the distance travelled by the bumper car in the first 4 seconds.",
+    "stem": "Bumper cars are a popular attraction in amusement parks. A bumper car starts from rest on a smooth horizontal surface and reaches a velocity of 2 m s⁻¹ in 4 seconds.",
+    "heading": "p-speed-displacement-velocity",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q2-v",
+    "question": "Calculate the momentum of bumper car A before the collision",
+    "stem": "Figure 4 shows bumper car A of total mass 250 kg moving on a smooth horizontal surface at velocity of 2 m s⁻¹. Bumper car A collides into a stationary bumper car B of total mass 200 kg. After the collision bumper car B moves off with a velocity of 1.5 m s⁻¹.",
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q2-vi",
+    "question": "Calculate the momentum of bumper car A after the collision",
+    "stem": "Figure 4 shows bumper car A of total mass 250 kg moving on a smooth horizontal surface at velocity of 2 m s⁻¹. Bumper car A collides into a stationary bumper car B of total mass 200 kg. After the collision bumper car B moves off with a velocity of 1.5 m s⁻¹.",
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q2-vii",
+    "question": "Calculate: the velocity of bumper car A after the collision.",
+    "stem": "Figure 4 shows bumper car A of total mass 250 kg moving on a smooth horizontal surface at velocity of 2 m s⁻¹. Bumper car A collides into a stationary bumper car B of total mass 200 kg. After the collision bumper car B moves off with a velocity of 1.5 m s⁻¹.",
+    "heading": "p-force-mass-momentum",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q2",
+    "question": "What is meant by kinetic energy?",
+    "stem": null,
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q2-2",
+    "question": "Explain why the kinetic energy of bumper car B changes during the collision.",
+    "stem": "Figure 4 shows bumper car A of total mass 250 kg moving on a smooth horizontal surface at velocity of 2 m s⁻¹. Bumper car A collides into a stationary bumper car B of total mass 200 kg. After the collision bumper car B moves off with a velocity of 1.5 m s⁻¹.",
+    "heading": "p-work-energy-power",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q3",
+    "question": "Explain each of the underlined terms.",
+    "stem": "Refraction occurs when light travels from one medium to another.",
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q3-2",
+    "question": "State one of the laws of refraction of light.",
+    "stem": null,
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q3-3",
+    "question": "If the angle of refraction is 42º, calculate the refractive index of the cooking oil.",
+    "stem": "Figure 5 shows a ray of light incident at 80º approaching a beaker containing cooking oil.",
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q3-4",
+    "question": "Name two devices that use lenses.",
+    "stem": "Lenses make use of the refraction of light.",
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q3-5",
+    "question": "Describe an experiment to measure the focal length of a converging (convex) lens.",
+    "stem": null,
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q3-6",
+    "question": "Give one way to improve the accuracy of your result.",
+    "stem": "Describe an experiment to measure the focal length of a converging (convex) lens.",
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q3-7",
+    "question": "Copy and complete the diagram to show the formation of the image by the lens.",
+    "stem": "Figure 6 shows an object O placed 10 cm from a converging lens of focal length 5 cm.",
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q3-8",
+    "question": "Give two properties of the image observed.",
+    "stem": "Figure 6 shows an object O placed 10 cm from a converging lens of focal length 5 cm. Copy and complete the diagram to show the formation of the image by the lens.",
+    "heading": "p-refraction-and-lenses",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q4-a",
+    "question": "State Boyle’s law.",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q4-a-2",
+    "question": "Describe an experiment to verify Boyle’s law.",
+    "stem": null,
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q4-a-3",
+    "question": "Calculate the new pressure of the air inside the pump.",
+    "stem": "In Figure 7, a tyre pump contains 180 cm³ of air at a pressure of 100 kPa. The outlet of the pump is blocked. The handle on the pump is pushed down until the volume of air is reduced to 30 cm³.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q4-b",
+    "question": "Give two assumptions of the kinetic theory of gases.",
+    "stem": "The kinetic theory is used to explain the behaviour of gases.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q4-b-2",
+    "question": "What is meant by the underlined term?",
+    "stem": "Figure 8 represents an ideal gas in a sealed balloon.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q4-b-i",
+    "question": "How does the velocity of the gas particles change as the balloon is warmed?",
+    "stem": "The kinetic theory is used to explain the behaviour of gases.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q4-b-ii",
+    "question": "What is the effect of the gas particles on the walls of the balloon as the balloon is warmed?",
+    "stem": "The kinetic theory is used to explain the behaviour of gases.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q4-b-iii",
+    "question": "Explain why the pressure of the gas increases as the volume of the balloon is reduced.",
+    "stem": "The kinetic theory is used to explain the behaviour of gases.",
+    "heading": "p-heat",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q5",
+    "question": "Copy the diagram and show the electric field between the two charges.",
+    "stem": "Figure 9 shows a positive and a negative charge at a fixed distance apart.",
+    "heading": "p-conductors-insulators-and-electric-fields",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q5-2",
+    "question": "Give two effects of an electric current.",
+    "stem": "A current is a flow of electrical charges.’",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q5-3",
+    "question": "Describe how to demonstrate one of these effects.",
+    "stem": "Give two effects of an electric current.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q5-4",
+    "question": "State one of the laws of electromagnetic induction.",
+    "stem": "Figure 10 shows a wind-up torch containing a dynamo which is based on the principle of electromagnetic induction.",
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q5-5",
+    "question": "Who discovered electromagnetic induction?",
+    "stem": null,
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q5-6",
+    "question": "Explain why the bulb lights as the handle is turned.",
+    "stem": "Figure 10 shows a wind-up torch containing a dynamo which is based on the principle of electromagnetic induction. As the handle is turned the bulb in the torch lights.",
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q5-7",
+    "question": "What energy change occurs in a wind-up torch?",
+    "stem": "Figure 10 shows a wind-up torch containing a dynamo which is based on the principle of electromagnetic induction.",
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q5-8",
+    "question": "Name one other device based on the principle of electromagnetic induction.",
+    "stem": "Figure 10 shows a wind-up torch containing a dynamo which is based on the principle of electromagnetic induction.",
+    "heading": "p-electromagnetic-induction-ac-dc-transformers",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-a",
+    "question": "Using these terms, copy and complete the following statement of Newton’s law of universal gravitation: “The force between two masses is directly proportional to the.............. of the masses and inversely proportional to the.............. of the.................. between them.”",
+    "stem": "The following terms are used in stating Newton’s law of universal gravitation: distance square product",
+    "heading": "p-gravitation",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q6-a-2",
+    "question": "Describe an experiment to measure the acceleration due to gravity, g.",
+    "stem": null,
+    "heading": "p-gravitation",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q6-a-3",
+    "question": "Give one precaution to ensure an accurate result.",
+    "stem": "Describe an experiment to measure the acceleration due to gravity, g.",
+    "heading": "p-gravitation",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q6-b",
+    "question": "Explain the underlined term.",
+    "stem": "Figure 11 shows a wavefront of monochromatic light approaching a narrow gap.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-b-2",
+    "question": "Name a source of monochromatic light.",
+    "stem": null,
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-b-3",
+    "question": "Copy the diagram and show the path of the wavefront after passing through the gap.",
+    "stem": "Figure 11 shows a wavefront of monochromatic light approaching a narrow gap.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-b-4",
+    "question": "Name the phenomenon which occurs at the gap.",
+    "stem": "Figure 11 shows a wavefront of monochromatic light approaching a narrow gap.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-b-5",
+    "question": "Give two measurements which need to be taken during the experiment.",
+    "stem": "Figure 11 shows a wavefront of monochromatic light approaching a narrow gap. This phenomenon can be used to measure the wavelength of monochromatic light in an experiment.",
+    "heading": "p-light-waves-and-particles",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-c",
+    "question": "State Ohm’s law.",
+    "stem": null,
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-c-i",
+    "question": "Calculate: the voltage (potential difference) across the 12 Ω resistor",
+    "stem": "Figure 12 shows an 8 Ω and a 12 Ω resistor connected in series with a battery. The ammeter in the circuit gives a reading of 2.5 A.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-c-ii",
+    "question": "Calculate the effective resistance of the circuit",
+    "stem": "Figure 12 shows an 8 Ω and a 12 Ω resistor connected in series with a battery. The ammeter in the circuit gives a reading of 2.5 A.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-c-iii",
+    "question": "Calculate: the voltage across the battery.",
+    "stem": "Figure 12 shows an 8 Ω and a 12 Ω resistor connected in series with a battery. The ammeter in the circuit gives a reading of 2.5 A.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-c-2",
+    "question": "What does the ammeter read in this new position?",
+    "stem": "Figure 12 shows an 8 Ω and a 12 Ω resistor connected in series with a battery. The ammeter in the circuit gives a reading of 2.5 A. The ammeter is now placed between the two resistors.",
+    "heading": "p-current-electricity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-d",
+    "question": "Explain the underlined terms.",
+    "stem": "Radioactivity is the spontaneous disintegration of unstable nuclei with the emission of one or more types of nuclear radiation.’",
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-d-2",
+    "question": "Name each one of the nuclear radiations, labelled X and Y.",
+    "stem": "Figure 13 shows a beam from a radioactive sample passing between a pair of charged plates.",
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-d-3",
+    "question": "Give the structure of Y.",
+    "stem": "Figure 13 shows a beam from a radioactive sample passing between a pair of charged plates.",
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q6-d-4",
+    "question": "Give one use of radioactive substances.",
+    "stem": null,
+    "heading": "p-radioactivity",
+    "method": "x"
+  },
+  {
+    "id": "pc-2010-ol-q7-a",
+    "question": "Figure 14 shows a sample of rock salt which contains the compound sodium chloride. What type of bonding exists in a crystal of sodium chloride?",
+    "stem": null,
+    "heading": "c-chlorides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q7-b",
+    "question": "Give one property of a proton.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q7-c",
+    "question": "Which subatomic particle is located in an orbital?",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q7-d",
+    "question": "In the equation E = hf, what does f represent?",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q7-e",
+    "question": "Give one reason why the element fluorine has a large electronegativity value.",
+    "stem": null,
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q7-f",
+    "question": "Calculate the percentage of carbon by mass in carbon monoxide (CO).",
+    "stem": "[C = 12; O = 16]",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q7-g",
+    "question": "Give one property of a transition element.",
+    "stem": null,
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q7-h",
+    "question": "What would you use to show that dissolving ammonium chloride in water is an endothermic process?",
+    "stem": null,
+    "heading": "c-thermochemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q7-i",
+    "question": "Copy, complete and balance the following reaction: CaCO₃ + HCl → ____ + ____ + H₂O",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q7-j",
+    "question": "What is the pH of a 0.02 M solution of hydrochloric acid (HCl)?",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q7-k",
+    "question": "List the following metals in order of increasing activity: lead sodium silver",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q7-l",
+    "question": "What is an electrolyte?",
+    "stem": null,
+    "heading": "c-electrochemistry-and-the-activity-series",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q7-m",
+    "question": "The relative molecular mass of oxygen gas (O₂) is 32. Calculate the number of molecules in 64 g of oxygen gas.",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q7-n",
+    "question": "Give an example of an alkane.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q7-o",
+    "question": "What structural feature do aromatic compounds have in common?",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q8",
+    "question": "Explain the underlined terms.",
+    "stem": "A compound of the element boron is used in the manufacture of laboratory glassware.",
+    "heading": "c-the-elements",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q8-i",
+    "question": "Define mass number,",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q8-ii",
+    "question": "Define relative atomic mass.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q8-2",
+    "question": "Copy the following table and complete it by filling in the missing numbers:",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q8-3",
+    "question": "What name is given to a set of atoms such as ¹⁰ ₅B and ¹¹ ₅ B?",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q8-4",
+    "question": "Calculate the relative atomic mass of this sample of boron.",
+    "stem": "A sample of boron consists of 20% ¹⁰ ₅B and 80% ¹¹ ₅ B.",
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q8-5",
+    "question": "Give the electronic (s, p) configuration of an atom of boron.",
+    "stem": null,
+    "heading": "c-atomic-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q9-a-i",
+    "question": "Using the Brønsted-Lowry theory, define an acid,",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q9-a-ii",
+    "question": "Using the Brønsted-Lowry theory, define a base.",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q9-a",
+    "question": "Give one example of a weak acid.",
+    "stem": "Weak acids only slightly dissociate in solution.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q9-a-2",
+    "question": "Identify one acid and one base in the following reaction:",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q9-a-3",
+    "question": "Give one example of a conjugate acid-base pair in the above reaction.",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q9-b",
+    "question": "Give the name and chemical formula of the product formed in each reaction.",
+    "stem": "Each one of the following elements reacts with hydrogen gas: nitrogen sulfur chlorine",
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q9-b-i",
+    "question": "Each one of the following elements reacts with hydrogen gas: nitrogen sulfur chlorine From these products, identify an acidic product,",
+    "stem": null,
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q9-b-ii",
+    "question": "From these products, identify a basic product.",
+    "stem": "Each one of the following elements reacts with hydrogen gas: nitrogen sulfur chlorine",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q9-b-iii",
+    "question": "state its molecular shape,",
+    "stem": "Each one of the following elements reacts with hydrogen gas: nitrogen sulfur chlorine For one of these products:",
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q9-b-iv",
+    "question": "sketch its shape, showing the position of the atoms.",
+    "stem": "Each one of the following elements reacts with hydrogen gas: nitrogen sulfur chlorine For one of these products:",
+    "heading": "c-bonding-and-molecular-theory",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q10",
+    "question": "Explain each of the underlined terms.",
+    "stem": "A student carried out a titration to standardise a solution of sodium hydroxide (NaOH).",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q10-i",
+    "question": "Name the glassware labelled A and B.",
+    "stem": "A student carried out a titration to standardise a solution of sodium hydroxide (NaOH). Figure 15 shows some equipment which the student used.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q10-ii",
+    "question": "What is the purpose of C?",
+    "stem": "A student carried out a titration to standardise a solution of sodium hydroxide (NaOH). Figure 15 shows some equipment which the student used.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q10-iii",
+    "question": "Describe how glassware B is prepared and used to give a 20 cm³ portion of the sodium hydroxide solution.",
+    "stem": "A student carried out a titration to standardise a solution of sodium hydroxide (NaOH). Figure 15 shows some equipment which the student used.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q10-iv",
+    "question": "Name a suitable indicator for this titration.",
+    "stem": "A student carried out a titration to standardise a solution of sodium hydroxide (NaOH). The chemical equation for this titration is: HCl + NaOH → NaCl + H₂O",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q10-v",
+    "question": "Give two safety precautions that the student should have followed while carrying out this titration.",
+    "stem": "A student carried out a titration to standardise a solution of sodium hydroxide (NaOH). Figure 15 shows some equipment which the student used.",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q10-vi",
+    "question": "Calculate the molarity of the sodium hydroxide solution.",
+    "stem": "A student carried out a titration to standardise a solution of sodium hydroxide (NaOH). The student recorded that 20 cm³ of sodium hydroxide (NaOH) solution was neutralised by 18.7 cm³ of 1.5 M hydrochloric acid (HCl) solution. The chemical equation for this titration is: HCl + NaOH → NaCl + H₂O",
+    "heading": "c-acids-and-bases",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q11",
+    "question": "What is meant by the underlined term?",
+    "stem": "Ethanol (C₂H₅OH) can be produced by the hydration of ethene (C₂H₄).",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q11-i",
+    "question": "Sketch the structural formula of Ethanol",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q11-ii",
+    "question": "Sketch the structural formula of ethene.",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q11-2",
+    "question": "Name the homologous series to which ethanol belongs.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q11-3",
+    "question": "What is the name of the first member of this homologous series?",
+    "stem": "Name the homologous series to which ethanol belongs.",
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q11-4",
+    "question": "Explain why ethene is an unsaturated compound.",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q11-iii",
+    "question": "Describe the physical appearance, at room temperature, of Ethanol",
+    "stem": null,
+    "heading": "c-organic-chemistry",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q11-iv",
+    "question": "Describe the physical appearance, at room temperature, of sodium.",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q11-5",
+    "question": "How would you show that the gas produced in the above reaction is hydrogen?",
+    "stem": "Ethanol reacts with sodium according to the following chemical equation: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂ ΔH = – 270 kJ mol⁻¹",
+    "heading": "c-thermochemistry",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q11-v",
+    "question": "Calculate: the quantity of energy released when 1 mole of ethanol reacts with 1 mole of sodium",
+    "stem": "Ethanol reacts with sodium according to the following chemical equation: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂ ΔH = – 270 kJ mol⁻¹",
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q11-vi",
+    "question": "Calculate the number of moles of hydrogen released when 4 moles of ethanol and 4 moles of sodium react.",
+    "stem": "Ethanol reacts with sodium according to the following chemical equation: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂ ΔH = – 270 kJ mol⁻¹",
+    "heading": "c-chemical-equations",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q12-a",
+    "question": "Define a mole of a substance.",
+    "stem": null,
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q12-a-2",
+    "question": "How could you make the hydrogen peroxide decompose faster?",
+    "stem": "Hydrogen peroxide decomposes according to the following chemical equation: 2H₂O₂ → 2H₂O + O₂",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q12-a-3",
+    "question": "Describe a test to confirm that the gas produced is oxygen.",
+    "stem": "Hydrogen peroxide decomposes according to the following chemical equation: 2H₂O₂ → 2H₂O + O₂",
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q12-a-i",
+    "question": "the number of moles of hydrogen peroxide used",
+    "stem": "Hydrogen peroxide decomposes according to the following chemical equation: 2H₂O₂ → 2H₂O + O₂ If 17 g of hydrogen peroxide were used in this reaction, calculate: [H=1; O=16]",
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q12-a-ii",
+    "question": "the mass of water produced.",
+    "stem": "Hydrogen peroxide decomposes according to the following chemical equation: 2H₂O₂ → 2H₂O + O₂ If 17 g of hydrogen peroxide were used in this reaction, calculate: [H=1; O=16]",
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q12-b-i",
+    "question": "Name the solid A and liquid B.",
+    "stem": "Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q12-b-ii",
+    "question": "What is the purpose of liquid C?",
+    "stem": "Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q12-b-iii",
+    "question": "Describe the colour change observed as a sample of litmus solution is added to a gas jar full of sulfur dioxide.",
+    "stem": "Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q12-b-iv",
+    "question": "State one physical property of sulfur dioxide.",
+    "stem": "Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q12-b-v",
+    "question": "Give one use of sulfur dioxide.",
+    "stem": "Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.",
+    "heading": "c-oxides",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q12-c",
+    "question": "Define the underlined words in terms of electron transfer.",
+    "stem": "Oxidation and reduction reactions occur in a car battery.",
+    "heading": "c-oxidation-and-reduction",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q12-c-2",
+    "question": "Identify (i) the substance oxidised, (ii) the substance reduced, in the following reaction:",
+    "stem": "PbO + H₂ → Pb + H₂O",
+    "heading": "c-oxidation-and-reduction",
+    "method": "r1"
+  },
+  {
+    "id": "pc-2010-ol-q12-c-3",
+    "question": "Describe how the colour of the solution in the beaker changes.",
+    "stem": "A clean iron nail is placed in a beaker containing a solution of copper sulfate.",
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  },
+  {
+    "id": "pc-2010-ol-q12-c-4",
+    "question": "Copy and complete the following reaction which occurs in the beaker: Fe + CuSO₄ → ______ + ______",
+    "stem": "A clean iron nail is placed in a beaker containing a solution of copper sulfate.",
+    "heading": "c-chemical-equations",
+    "method": "xa"
+  }
+]

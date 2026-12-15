@@ -26,4 +26,5 @@ LEDGER['Q9(f)(i)']['rows'][0]=_region(23,[(106,231,500,264)],3)
 LEDGER['Q9(g)']['rows'][0]=_region(23,[(83,426,151,459)],3,route='formula')
 LEDGER['Q12(b)']['split'][2]['stem']=['according to Brønsted-Lowry theory.']
 '''
+extra += "\n# Keep every given quantity, but remove a preceding calculation instruction.\nLEDGER['Q6(a)']['split'][3]['stem']=[LEDGER['Q6(a)']['split'][2]['question'].removeprefix('Calculate ')]\n_g=LEDGER['Q6(b)']['split'][4]\n_g['stem']=[LEDGER['Q6(b)']['split'][3]['question'].split('the energy of ',1)[1]]\n_g['qfigure']=dict(_g['qfigure'],rect=(189,256,441,272),alt='The printed photon context, with the words monochromatic light underlined; the preceding calculation instruction is omitted.')\n"
 path.write_text(base+extra)

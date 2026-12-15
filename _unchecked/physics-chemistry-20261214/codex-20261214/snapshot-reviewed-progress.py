@@ -1,21 +1,24 @@
 """Unchecked backup only, using a separate index; never merge this branch."""
-import os,subprocess
+import os,subprocess,shutil
 from pathlib import Path
 root=Path('/Users/alexlinehan/nsu-design-work/physics-chemistry');out=Path(__file__).parent
 def g(*args,env=None):return subprocess.check_output(['git',*args],cwd=root,env=env,text=True).strip()
+assert shutil.disk_usage(root).free>=8*1024**3
 ref='refs/heads/wip/codex-pc-ledgers-20261214';prev=g('rev-parse',ref)
 real_index=g('write-tree')
 env={**os.environ,'GIT_INDEX_FILE':str(out/'snapshot-reviewed-progress.index')}
 g('read-tree','HEAD',env=env)
 files=set(g('diff','--name-only','HEAD').splitlines())
 files.update(f'scripts/markbank/authoring/pc_{y}_{l}.py' for y in range(2010,2014) for l in ['hl','ol'])
+files.update(f'examiner-reports/physics-and-chemistry/schemes/{y}-{l}.md' for y in [2012,2013] for l in ['hl','ol'])
+files.update(['test/physicsChemistry2012Brownian.test.ts','test/physicsChemistry2013Titration.test.ts'])
 for p in (root/'public/exam-figures/physics-and-chemistry/markbank').glob('physics-and-chemistry-*.png'):
     if '-2010-' in p.name or '-2011-' in p.name or '-2012-' in p.name or '-2013-' in p.name or '-2022-hl-deferred-' in p.name:files.add(str(p.relative_to(root)))
 g('add','--',*sorted(files),env=env)
 drafts=[out.parent/'NOTES.md']
-for base in [out/'deferred',out/'deferred-cuts',out/'pr6-cuts',out/'pr7-cuts',out/'live-fixes']:
+for base in [out/'deferred',out/'deferred-cuts',out/'pr6-cuts',out/'pr7-cuts',out/'live-fixes',out/'pr6-photo-review',out/'live-cut-review']:
     drafts.extend(p for p in base.glob('*') if p.is_file() and p.suffix in {'.py','.sh','.json','.md','.patch'} and p.stat().st_size<2_000_000)
-drafts.extend(p for p in out.glob('*') if p.is_file() and p.suffix in {'.py','.sh','.md','.patch'} and p.stat().st_size<300_000)
+drafts.extend(p for p in out.glob('*') if p.is_file() and p.suffix in {'.py','.sh','.md','.patch','.json'} and p.stat().st_size<2_000_000)
 for p in drafts:
     rel=str(p.relative_to(out.parent));blob=g('hash-object','-w',str(p))
     g('update-index','--add','--cacheinfo','100644',blob,'_unchecked/physics-chemistry-20261214/'+rel,env=env)

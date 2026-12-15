@@ -294,6 +294,21 @@ def ledger_rows(u, spec, units=None, scheme=None):
             rows.append({'kind': 'unprinted', 'marks': item[1], 'note': item[2]})
         else:
             raise ValueError(f'{u.label}: unknown ledger row kind {kind!r}')
+        if 'permittedMarks' in opts:
+            # 2013 Higher Q9(e), scheme p23, explicitly prices the acid-only
+            # answer and the volume/significant-figure deductions. Keep these
+            # source-defined awards selectable; do not infer them elsewhere.
+            if not (scheme and scheme.year == 2013 and scheme.level == 'hl'
+                    and not scheme.deferred and home.label == 'Q9(e)' and kind in ('pt', 'crit')):
+                raise ValueError(f'{home.label}: explicit partial awards require the reviewed 2013 Higher Q9(e) source')
+            permitted = opts['permittedMarks']
+            cap = rows[-1].get('marks')
+            if (not isinstance(permitted, list) or not permitted
+                    or any(type(n) is not int for n in permitted)
+                    or permitted != sorted(set(permitted)) or permitted[0] != 0
+                    or permitted[-1] != cap):
+                raise ValueError(f'{home.label}: partial awards must be sorted, unique and include 0 and {cap}')
+            rows[-1]['permittedMarks'] = permitted
     return rows
 
 
@@ -1697,6 +1712,8 @@ class Sitting:
                         return None, 0
             if note:
                 row['contextNote'] = note
+            if 'permittedMarks' in r:
+                row.update(kind='criterion', permittedMarks=r['permittedMarks'])
             if r.get('route'):
                 row['route'] = r['route']
                 routes[r['route']] = routes.get(r['route'], 0) + worth
@@ -1709,7 +1726,10 @@ class Sitting:
         # sum, the split said in a note. The first route keeps its split. Nothing is dropped or divided.
         if len(out) > 6 and routes and all(r['kind'] != 'anyN' for r in out):
             order = list(dict.fromkeys(r['route'] for r in out if r.get('route')))
-            for name in reversed(order[1:]):
+            # This pending sitting still has seven rows after its alternative
+            # is joined. Its first route also keeps all printed component marks.
+            join_order = order if self.year == 2013 and self.level == 'hl' and u.label == 'Q9(e)' else order[1:]
+            for name in reversed(join_order):
                 if len(out) <= 6:
                     break
                 grp = [r for r in out if r.get('route') == name]
@@ -1727,10 +1747,11 @@ class Sitting:
                     # Gate to this pending batch; shipped sittings stay exact.
                     awards = {0}
                     for part in grp:
-                        awards |= {n + part['marks'] for n in list(awards)}
+                        awards = {n + a for n in awards for a in part.get('permittedMarks', [0, part['marks']])}
                     joined.update(kind='criterion', permittedMarks=sorted(awards),
                                   parts=[{'id': f'p{j}', 'verbatim': part['verbatim'],
-                                          'marks': part['marks'], 'permittedMarks': [0, part['marks']]}
+                                          'marks': part['marks'],
+                                          'permittedMarks': part.get('permittedMarks', [0, part['marks']])}
                                          for j, part in enumerate(grp, 1)])
                 at = out.index(grp[0])
                 out = [r for r in out if r not in grp]

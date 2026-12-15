@@ -14457,25 +14457,6 @@
     ],
     "why": "Only the named bonding ask and its complete ice picture; omit the other bonding asks and the salt picture."
   },
-  "pc-2013-hl-q8-b-5": {
-    "regions": [
-      [
-        7,
-        0.15,
-        0.2699,
-        0.71,
-        0.3242
-      ],
-      [
-        7,
-        0.767,
-        0.2031,
-        0.95,
-        0.3492
-      ]
-    ],
-    "why": "Keep the preceding bond identification as context for “this type of bond”, then the formation ask; omit the other bonding asks and salt picture."
-  },
   "pc-2012-hl-q1-c": {
     "regions": [
       [

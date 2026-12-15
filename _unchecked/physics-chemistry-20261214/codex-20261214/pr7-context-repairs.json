@@ -1,0 +1,100 @@
+{
+  "changes": {
+    "pc-2011-hl-q2-9": {
+      "before": "Calculate the kinetic energy lost in the collision between the trolleys during process 1.",
+      "after": "the kinetic energy lost in the collision between the trolleys during process 1."
+    },
+    "pc-2011-hl-q6-b-5": {
+      "before": "Name a phenomenon that provides evidence for the wave nature of light.",
+      "after": "a phenomenon that provides evidence for the wave nature of light."
+    },
+    "pc-2011-hl-q11-d-3": {
+      "before": "Name a reagent used in a test to show that ethene is unsaturated.",
+      "after": "a reagent used in a test to show that ethene is unsaturated."
+    },
+    "pc-2011-hl-q11-e-2": {
+      "before": "What are the products when one mole of chlorine and one mole of methane react at room temperature?",
+      "after": "one mole of chlorine and one mole of methane react at room temperature?"
+    },
+    "pc-2011-hl-q11-e-3": {
+      "before": "What are the products when one mole of chlorine and one mole of methane react at room temperature?",
+      "after": "one mole of chlorine and one mole of methane react at room temperature?"
+    },
+    "pc-2011-ol-q8-4": {
+      "before": "State the type of bond formed when two atoms of fluorine combine.",
+      "after": "the type of bond formed when two atoms of fluorine combine."
+    },
+    "pc-2011-ol-q9-a-6": {
+      "before": "Copy and complete the following reaction:",
+      "after": "the following reaction:"
+    },
+    "pc-2011-ol-q11-5": {
+      "before": "Name one other homologous series of hydrocarbons.",
+      "after": "Ethyne (acetylene) (C\u2082H\u2082) is the first member of a homologous series of hydrocarbons. one other homologous series of hydrocarbons."
+    },
+    "pc-2011-ol-q12-b-4": {
+      "before": "What is observed when carbon dioxide is bubbled through a solution of blue litmus?",
+      "after": "carbon dioxide is bubbled through a solution of blue litmus?"
+    },
+    "pc-2010-hl-q4-a-3": {
+      "before": "What are the two reference temperatures used to establish the Celsius scale?",
+      "after": "the two reference temperatures used to establish the Celsius scale?"
+    },
+    "pc-2010-hl-q9-a-2": {
+      "before": "What is the conjugate base of CH\u2083COOH?",
+      "after": "the conjugate base of CH\u2083COOH?"
+    },
+    "pc-2010-hl-q10-c": {
+      "before": "What is observed when small pieces of (i) sodium, (ii) silver, are added to cold water?",
+      "after": "small pieces of (i) sodium, (ii) silver, are added to cold water?"
+    },
+    "pc-2010-hl-q11-3": {
+      "before": "Name the homologous series to which ethene belongs.",
+      "after": "the homologous series to which ethene belongs."
+    },
+    "pc-2010-ol-q3-6": {
+      "before": "Describe an experiment to measure the focal length of a converging (convex) lens.",
+      "after": "an experiment to measure the focal length of a converging (convex) lens."
+    },
+    "pc-2010-ol-q5-3": {
+      "before": "Give two effects of an electric current.",
+      "after": "effects of an electric current."
+    },
+    "pc-2010-ol-q6-a-3": {
+      "before": "Describe an experiment to measure the acceleration due to gravity, g.",
+      "after": "an experiment to measure the acceleration due to gravity, g."
+    },
+    "pc-2010-ol-q11-3": {
+      "before": "Name the homologous series to which ethanol belongs.",
+      "after": "the homologous series to which ethanol belongs."
+    }
+  },
+  "checks": [
+    {
+      "year": 2011,
+      "level": "hl",
+      "cards": 166,
+      "covered": 84
+    },
+    {
+      "year": 2011,
+      "level": "ol",
+      "cards": 140,
+      "covered": 65
+    },
+    {
+      "year": 2010,
+      "level": "hl",
+      "cards": 168,
+      "covered": 86
+    },
+    {
+      "year": 2010,
+      "level": "ol",
+      "cards": 130,
+      "covered": 75
+    }
+  ],
+  "otherFields": "exact",
+  "cropBytes": "not rewritten"
+}

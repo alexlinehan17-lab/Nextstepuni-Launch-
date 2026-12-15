@@ -1,0 +1,677 @@
+{
+  "pc-2012-hl-q10-b": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+      ],
+      "r1"
+    ],
+    "reason": "compares metal reactivities with water"
+  },
+  "pc-2012-hl-q10-c": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-oxidation-and-reduction"
+      ],
+      "r1"
+    ],
+    "reason": "defines oxidation by electron transfer"
+  },
+  "pc-2012-hl-q10-d-3": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+      ],
+      "r1"
+    ],
+    "reason": "writes the two electrode reactions in electrolysis"
+  },
+  "pc-2012-hl-q10-d-i": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+      ],
+      "r1"
+    ],
+    "reason": "calculates charge passed during electrolysis"
+  },
+  "pc-2012-hl-q10-d-ii": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+      ],
+      "r1"
+    ],
+    "reason": "calculates magnesium deposited during electrolysis"
+  },
+  "pc-2012-hl-q12-c-2": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-oxides"
+      ],
+      "r1"
+    ],
+    "reason": "explains the amphoteric character of aluminium oxide"
+  },
+  "pc-2012-hl-q12-c-i": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-oxides"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "reason": "calculates amount of aluminium oxide in a reaction"
+  },
+  "pc-2012-hl-q12-c-iii": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chlorides"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "reason": "calculates product mass using reaction stoichiometry"
+  },
+  "pc-2012-hl-q2-iv": {
+    "before": [
+      [
+        "physics-and-chemistry-common-p-acceleration"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-p-work-energy-power"
+      ],
+      "r1"
+    ],
+    "reason": "calculates power during braking"
+  },
+  "pc-2012-hl-q7-e": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-oxides"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "reason": "converts gas volume at STP to a number of molecules"
+  },
+  "pc-2012-hl-q7-l": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chlorides"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "reason": "calculates percentage composition from a formula"
+  },
+  "pc-2012-hl-q8-c-5": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-hydrides"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-bonding-and-molecular-theory"
+      ],
+      "r1"
+    ],
+    "reason": "explains the molecular dipole of ammonia"
+  },
+  "pc-2012-ol-q12-a-2": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-the-elements"
+      ],
+      "r1"
+    ],
+    "reason": "describes magnesium at room temperature"
+  },
+  "pc-2012-ol-q12-a-3": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-the-elements"
+      ],
+      "r1"
+    ],
+    "reason": "describes bromine at room temperature"
+  },
+  "pc-2012-ol-q12-a-4": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-the-elements"
+      ],
+      "r1"
+    ],
+    "reason": "gives a use of magnesium"
+  },
+  "pc-2012-ol-q12-b-v": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-oxides"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-the-elements"
+      ],
+      "r1"
+    ],
+    "reason": "describes the test for oxygen"
+  },
+  "pc-2012-ol-q12-b-vi": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-oxides"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-the-elements"
+      ],
+      "r1"
+    ],
+    "reason": "gives a commercial use of oxygen"
+  },
+  "pc-2012-ol-q2-iv": {
+    "before": [
+      [
+        "physics-and-chemistry-common-p-acceleration"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-p-force-mass-momentum"
+      ],
+      "r1"
+    ],
+    "reason": "calculates the net accelerating force"
+  },
+  "pc-2012-ol-q7-f": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-oxides"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "reason": "calculates percentage composition from a formula"
+  },
+  "pc-2012-ol-q7-k": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+      ],
+      "r1"
+    ],
+    "reason": "orders metals by increasing activity"
+  },
+  "pc-2012-ol-q7-l": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-oxides"
+      ],
+      "r1"
+    ],
+    "reason": "gives an example of an amphoteric oxide"
+  },
+  "pc-2012-ol-q8-c": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-the-elements"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-bonding-and-molecular-theory"
+      ],
+      "r1"
+    ],
+    "reason": "identifies the most electronegative element"
+  },
+  "pc-2012-ol-q8-c-2": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-the-elements"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-bonding-and-molecular-theory"
+      ],
+      "r1"
+    ],
+    "reason": "explains why argon has no electronegativity value"
+  },
+  "pc-2013-hl-q10-e": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+      ],
+      "r1"
+    ],
+    "reason": "observes the joined zinc and copper electrodes in acid"
+  },
+  "pc-2013-hl-q10-f-i": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-oxidation-and-reduction"
+      ],
+      "r1"
+    ],
+    "reason": "defines oxidation by electron transfer"
+  },
+  "pc-2013-hl-q12-b-3": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+      ],
+      "r1"
+    ],
+    "reason": "writes the cathode reaction in electrolysis"
+  },
+  "pc-2013-hl-q12-d": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-thermochemistry"
+      ],
+      "r1"
+    ],
+    "reason": "states Hess law"
+  },
+  "pc-2013-hl-q12-d-3": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-oxides"
+      ],
+      "r1"
+    ],
+    "reason": "compares the environmental effects of exhaust gases and their converted products"
+  },
+  "pc-2013-hl-q5-c": {
+    "before": [
+      [
+        "physics-and-chemistry-common-p-electromagnetic-induction-ac-dc-transformers"
+      ],
+      "x"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-p-current-electricity"
+      ],
+      "r1"
+    ],
+    "reason": "calculates shower current from electrical power and voltage"
+  },
+  "pc-2013-hl-q8-a": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chlorides"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-bonding-and-molecular-theory"
+      ],
+      "r1"
+    ],
+    "reason": "draws electron transfer forming an ionic bond"
+  },
+  "pc-2013-hl-q8-a-2": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chlorides"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-bonding-and-molecular-theory"
+      ],
+      "r1"
+    ],
+    "reason": "describes the arrangement of ions in an ionic crystal"
+  },
+  "pc-2013-ol-q1-a": {
+    "before": [
+      [
+        "physics-and-chemistry-common-p-acceleration"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-p-speed-displacement-velocity"
+      ],
+      "r1"
+    ],
+    "reason": "calculates distance from constant speed and time"
+  },
+  "pc-2013-ol-q1-b": {
+    "before": [
+      [
+        "physics-and-chemistry-common-p-acceleration"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-p-force-mass-momentum"
+      ],
+      "r1"
+    ],
+    "reason": "calculates force from mass and acceleration"
+  },
+  "pc-2013-ol-q11-c-2": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-thermochemistry"
+      ],
+      "r1"
+    ],
+    "reason": "calculates energy released on combustion"
+  },
+  "pc-2013-ol-q12-a": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-organic-chemistry"
+      ],
+      "r1"
+    ],
+    "reason": "describes ethanol at room temperature"
+  },
+  "pc-2013-ol-q12-a-2": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-the-elements"
+      ],
+      "r1"
+    ],
+    "reason": "describes sodium at room temperature"
+  },
+  "pc-2013-ol-q7-c": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-the-elements"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-bonding-and-molecular-theory"
+      ],
+      "r1"
+    ],
+    "reason": "compares electronegativity values"
+  },
+  "pc-2013-ol-q7-d": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-electrochemistry-and-the-activity-series"
+      ],
+      "r1"
+    ],
+    "reason": "identifies a low-activity metal found free in nature"
+  },
+  "pc-2013-ol-q7-e": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-the-elements"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-bonding-and-molecular-theory"
+      ],
+      "r1"
+    ],
+    "reason": "identifies a molecule with a dipole moment"
+  },
+  "pc-2013-ol-q7-f": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-atomic-theory"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "reason": "calculates atom count from mass and the Avogadro constant"
+  },
+  "pc-2013-ol-q7-g": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-oxides"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "r1"
+    ],
+    "reason": "calculates percentage composition from a formula"
+  },
+  "pc-2013-ol-q7-k": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-thermochemistry"
+      ],
+      "r1"
+    ],
+    "reason": "states Hess law"
+  },
+  "pc-2013-ol-q7-n": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chemical-equations"
+      ],
+      "xa"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-organic-chemistry"
+      ],
+      "r1"
+    ],
+    "reason": "gives a use of ethanoic acid"
+  },
+  "pc-2013-ol-q8-a-2": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chlorides"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-the-elements"
+      ],
+      "r1"
+    ],
+    "reason": "gives the molecular formula of elemental chlorine, not a chloride"
+  },
+  "pc-2013-ol-q8-a-3": {
+    "before": [
+      [
+        "physics-and-chemistry-common-c-chlorides"
+      ],
+      "r1"
+    ],
+    "after": [
+      [
+        "physics-and-chemistry-common-c-bonding-and-molecular-theory"
+      ],
+      "r1"
+    ],
+    "reason": "draws the electron arrangement of covalently bonded chlorine"
+  }
+}

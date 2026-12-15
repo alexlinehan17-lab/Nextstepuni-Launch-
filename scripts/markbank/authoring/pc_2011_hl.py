@@ -885,3 +885,20 @@ for _g in LEDGER['Q7(a)']['split']:
 LEDGER['Q7(g)']['split'][1]['qfigure']=dict(page=6,rect=(270,333,400,355),prompt=True,alt='The paper asks for the conjugate base of NH₄⁺.')
 LEDGER['Q9(e)(i)']['rows'][0]=_region(22,[(85,490,470,522)],3)
 LEDGER['Q12(c)(i)']['rows'][1]=_region(28,[(55,300,150,328)],3)
+
+# Own-context continuation review: retain the source fragment, not its preceding instruction.
+_w=LEDGER['Q2(ii)']['split'][9]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('Calculate '), ('Q2(ii)',9,_w['stem'])
+_w['stem']=[_w['stem'][0][10:]]
+_w=LEDGER['Q6(b)']['split'][4]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('Name '), ('Q6(b)',4,_w['stem'])
+_w['stem']=[_w['stem'][0][5:]]
+_w=LEDGER['Q11(d)']['split'][2]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('Name '), ('Q11(d)',2,_w['stem'])
+_w['stem']=[_w['stem'][0][5:]]
+_w=LEDGER['Q11(e)']['split'][1]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('What are the products when '), ('Q11(e)',1,_w['stem'])
+_w['stem']=[_w['stem'][0][27:]]
+_w=LEDGER['Q11(e)']['split'][2]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('What are the products when '), ('Q11(e)',2,_w['stem'])
+_w['stem']=[_w['stem'][0][27:]]

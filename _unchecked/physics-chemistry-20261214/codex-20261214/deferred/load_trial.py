@@ -5,25 +5,20 @@ HERE=Path(__file__).parent
 SOURCE=Path('/Users/alexlinehan/nsu-design-work/physics-chemistry/scripts/markbank/authoring/pc_all.py')
 def load():
  original=SOURCE.read_text();code=original
- old="""        else:
-            raise ValueError(f'{u.label}: unknown ledger row kind {kind!r}')
+ old="""            if not (scheme and scheme.year == 2013 and scheme.level == 'hl'
+                    and not scheme.deferred and home.label == 'Q9(e)' and kind in ('pt', 'crit')):
+                raise ValueError(f'{home.label}: explicit partial awards require the reviewed 2013 Higher Q9(e) source')
+"""
+ new="""            if not (scheme and ((scheme.year == 2013 and scheme.level == 'hl'
+                    and not scheme.deferred and home.label == 'Q9(e)' and kind in ('pt', 'crit'))
+                    or (scheme.deferred and scheme.year == 2022 and kind != 'any'))):
+                raise ValueError(f'{home.label}: explicit partial awards require a reviewed source')
+"""
+ assert code.count(old)==1;code=code.replace(old,new)
+ old="""            rows[-1]['permittedMarks'] = permitted
     return rows
 """
- new="""        else:
-            raise ValueError(f'{u.label}: unknown ledger row kind {kind!r}')
-        if 'permittedMarks' in opts:
-            # Published partial awards in the separately reviewed deferred sitting.
-            # Never infer a partial award or alter a shipped June sitting.
-            if not (scheme and scheme.deferred and scheme.year == 2022 and kind != 'any'):
-                raise ValueError(f'{home.label}: explicit partial awards require the 2022 deferred source')
-            permitted = opts['permittedMarks']
-            cap = rows[-1].get('marks')
-            if (not isinstance(permitted, list) or not permitted
-                    or any(type(n) is not int for n in permitted)
-                    or permitted != sorted(set(permitted)) or permitted[0] != 0
-                    or permitted[-1] != cap):
-                raise ValueError(f'{home.label}: partial awards must be sorted, unique and include 0 and {cap}')
-            rows[-1]['permittedMarks'] = permitted
+ new="""            rows[-1]['permittedMarks'] = permitted
         if opts.get('alone'):
             if not (scheme and scheme.deferred and scheme.year == 2022 and opts.get('route')):
                 raise ValueError(f'{home.label}: a partial-only route requires the 2022 deferred source and a route')
@@ -31,13 +26,11 @@ def load():
     return rows
 """
  assert code.count(old)==1;code=code.replace(old,new)
- old="""            if note:
-                row['contextNote'] = note
+ old="""            if 'permittedMarks' in r:
+                row.update(kind='criterion', permittedMarks=r['permittedMarks'])
             if r.get('route'):
 """
- new="""            if note:
-                row['contextNote'] = note
-            if 'permittedMarks' in r:
+ new="""            if 'permittedMarks' in r:
                 row.update(kind='criterion', permittedMarks=r['permittedMarks'])
             if r.get('alone'):
                 row['alone'] = True
@@ -68,10 +61,11 @@ def load():
                     # Gate to this pending batch; shipped sittings stay exact.
                     awards = {0}
                     for part in grp:
-                        awards |= {n + part['marks'] for n in list(awards)}
+                        awards = {n + a for n in awards for a in part.get('permittedMarks', [0, part['marks']])}
                     joined.update(kind='criterion', permittedMarks=sorted(awards),
                                   parts=[{'id': f'p{j}', 'verbatim': part['verbatim'],
-                                          'marks': part['marks'], 'permittedMarks': [0, part['marks']]}
+                                          'marks': part['marks'],
+                                          'permittedMarks': part.get('permittedMarks', [0, part['marks']])}
                                          for j, part in enumerate(grp, 1)])
 """
  new="""                if self.year <= 2013 or (self.deferred and self.year == 2022):

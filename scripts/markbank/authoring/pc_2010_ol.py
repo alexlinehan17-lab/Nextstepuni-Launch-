@@ -322,7 +322,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                                          'in a barrier. An arrow shows the light travelling towards the '
                                          'gap.'}}],
            'picture': False,
-           'topic': 'physics-and-chemistry-5-1'},
+           'topic': 'physics-and-chemistry-5-5'},
  'Q6(c)': {'split': [{'question': 'State Ohm’s law.',
                       'rows': [('pt', 0, 3), ('pt', 1, 3), ('pt', 2, 3, {'note': 0})],
                       'stem': []},
@@ -337,7 +337,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                                   'alt': 'Figure 12: a battery, ammeter and two resistors marked 8 Ω and 12 '
                                          'Ω form a single series circuit.'}}],
            'picture': False,
-           'topic': 'physics-and-chemistry-6-9'},
+           'topic': 'physics-and-chemistry-6-11'},
  'Q6(c)(ii)': {'question': 'the effective resistance of the circuit',
                'stem': ['Figure 12 shows an 8 Ω and a 12 Ω resistor connected in series with a battery. The '
                         'ammeter in the circuit gives a reading of 2.5 A.',
@@ -348,7 +348,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                            'rect': (170, 129, 423, 250),
                            'alt': 'Figure 12: a battery, ammeter and two resistors marked 8 Ω and 12 Ω form '
                                   'a single series circuit.'},
-               'topic': 'physics-and-chemistry-6-9'},
+               'topic': 'physics-and-chemistry-6-11'},
  'Q6(c)(iii)': {'split': [{'question': 'the voltage across the battery.',
                            'rows': [('pt', 0, 3)],
                            'stem': ['Figure 12 shows an 8 Ω and a 12 Ω resistor connected in series with a '
@@ -369,7 +369,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                                        'alt': 'Figure 12: a battery, ammeter and two resistors marked 8 Ω '
                                               'and 12 Ω form a single series circuit.'}}],
                 'picture': False,
-                'topic': 'physics-and-chemistry-6-9'},
+                'topic': 'physics-and-chemistry-6-11'},
  'Q6(d)': {'split': [{'question': 'Explain the underlined terms.',
                       'rows': [('pt', 0, 3), ('pt', 1, 3), ('pt', 2, 3)],
                       'stem': ['‘Radioactivity is the spontaneous disintegration of unstable nuclei with the '
@@ -415,12 +415,12 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                       'rows': [('any', [[11, 12]], 1, [6], {'sep': '/'})],
                       'stem': []}],
            'picture': False,
-           'topic': 'physics-and-chemistry-7-1'},
+           'topic': 'physics-and-chemistry-7-6'},
  'Q7(f)': {'question': 'Calculate the percentage of carbon by mass in carbon monoxide (CO).',
            'stem': ['[C = 12; O = 16]'],
            'rows': [('pt', 1, 3), ('pt', 2, 3)],
            'picture': False,
-           'topic': 'physics-and-chemistry-8-3'},
+           'topic': 'physics-and-chemistry-8-5'},
  'Q7(j)': {'question': 'What is the pH of a 0.02 M solution of hydrochloric acid (HCl)?',
            'rows': [('pt',
                      [0, 1],
@@ -428,7 +428,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                      {'note': 'The scheme prints this working without individual mark cells. Q7’s equal-mark '
                               'items carry 6 marks each; the two lines are scored together.'})],
            'picture': False,
-           'topic': 'physics-and-chemistry-9-4'},
+           'topic': 'physics-and-chemistry-8-2'},
  'Q9(a)': {'split': [{'question': 'an acid,',
                       'rows': [('pt', 0, 3), ('pt', 1, 3, {'note': 0})],
                       'stem': ['Using the Brønsted-Lowry theory, define'],
@@ -457,7 +457,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                                   'rect': (138, 532, 332, 559),
                                   'alt': 'The printed equilibrium: HF + H₂O ⇌ F⁻ + H₃O⁺.'}}],
            'picture': False,
-           'topic': 'physics-and-chemistry-9-3'},
+           'topic': 'physics-and-chemistry-8-2'},
  'Q9(b)': {'split': [{'question': 'Give the name and chemical formula of the product formed in each '
                                   'reaction.',
                       'rows': [('any',
@@ -482,22 +482,22 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                                'From these products, identify'],
                       'roman': 'i'}],
            'picture': False,
-           'topic': 'physics-and-chemistry-9-3'},
+           'topic': 'physics-and-chemistry-8-2'},
  'Q9(b)(ii)': {'stem': ['Each one of the following elements reacts with hydrogen gas:',
                         'nitrogen sulfur chlorine',
                         'From these products, identify'],
                'picture': False,
-               'topic': 'physics-and-chemistry-9-3'},
+               'topic': 'physics-and-chemistry-8-2'},
  'Q9(b)(iii)': {'stem': ['Each one of the following elements reacts with hydrogen gas:',
                          'nitrogen sulfur chlorine',
                          'For one of these products:'],
                 'picture': False,
-                'topic': 'physics-and-chemistry-8-2'},
+                'topic': 'physics-and-chemistry-8-1'},
  'Q9(b)(iv)': {'stem': ['Each one of the following elements reacts with hydrogen gas:',
                         'nitrogen sulfur chlorine',
                         'For one of these products:'],
                'picture': False,
-               'topic': 'physics-and-chemistry-8-2'},
+               'topic': 'physics-and-chemistry-8-1'},
  'Q12(b)(i)': {'question': 'Name the solid A and liquid B.',
                'stem': ['Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.'],
                'rows': [('any', [1, 0], 2, [6, 3])],
@@ -525,7 +525,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                    'stem': ['Define'],
                    'roman': 'i'}],
         'picture': False,
-        'topic': 'physics-and-chemistry-8-1'},
+        'topic': 'physics-and-chemistry-8-0'},
  'Q8(ii)': {'split': [{'question': 'relative atomic mass.',
                        'rows': [('pt', 0, 3), ('pt', 1, 3)],
                        'stem': ['Define']},
@@ -589,9 +589,9 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                                 ('crit', 12, 3, {'route': 'B'})],
                        'stem': [],
                        'at': 'Q8',
-                       'topic': 'physics-and-chemistry-8-1'}],
+                       'topic': 'physics-and-chemistry-8-0'}],
             'picture': False,
-            'topic': 'physics-and-chemistry-8-1'},
+            'topic': 'physics-and-chemistry-8-0'},
  'Q11': {'split': [{'question': 'What is meant by the underlined term?',
                     'rows': [('pt', 0, 3), ('pt', 1, 3)],
                     'stem': ['Ethanol (C₂H₅OH) can be produced by the hydration of ethene (C₂H₄).'],
@@ -604,7 +604,7 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                     'stem': ['Sketch the structural formula of'],
                     'roman': 'i'}],
          'picture': False,
-         'topic': 'physics-and-chemistry-10-2'},
+         'topic': 'physics-and-chemistry-8-4'},
  'Q11(ii)': {'split': [{'question': 'ethene.',
                         'rows': [('pt', 0, 6)],
                         'stem': ['Sketch the structural formula of']},
@@ -621,36 +621,39 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                         'stem': [],
                         'at': 'Q11'}],
              'picture': False,
-             'topic': 'physics-and-chemistry-10-2'},
+             'topic': 'physics-and-chemistry-8-4'},
  'Q11(iii)': {'question': 'ethanol,',
               'stem': ['Describe the physical appearance, at room temperature, of'],
               'picture': False,
-              'topic': 'physics-and-chemistry-10-2'},
+              'topic': 'physics-and-chemistry-8-4'},
  'Q11(iv)': {'split': [{'question': 'sodium.',
                         'rows': [('pt', 0, 3), ('pt', 1, 3)],
-                        'stem': ['Describe the physical appearance, at room temperature, of']},
+                        'stem': ['Describe the physical appearance, at room temperature, of'],
+                        'topic': 'physics-and-chemistry-8-5'},
                        {'question': 'How would you show that the gas produced in the above reaction is '
                                     'hydrogen?',
                         'rows': [('pt', 2, 3), ('pt', 3, 6)],
                         'stem': ['Ethanol reacts with sodium according to the following chemical equation: '
                                  '2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂ ΔH = – 270 kJ mol⁻¹'],
-                        'at': 'Q11'},
+                        'at': 'Q11',
+                        'topic': 'physics-and-chemistry-8-5'},
                        {'question': 'the quantity of energy released when 1 mole of ethanol reacts with 1 '
                                     'mole of sodium',
                         'rows': [('pt', 4, 3), ('pt', 5, 3)],
                         'stem': ['Ethanol reacts with sodium according to the following chemical equation: '
                                  '2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂ ΔH = – 270 kJ mol⁻¹',
                                  'Calculate:'],
-                        'roman': 'v'}],
+                        'roman': 'v',
+                        'topic': 'physics-and-chemistry-8-5'}],
              'picture': False,
-             'topic': 'physics-and-chemistry-10-2'},
+             'topic': 'physics-and-chemistry-8-4'},
  'Q11(vi)': {'question': 'the number of moles of hydrogen released when 4 moles of ethanol and 4 moles of '
                          'sodium react.',
              'stem': ['Ethanol reacts with sodium according to the following chemical equation: 2C₂H₅OH + '
                       '2Na → 2C₂H₅ONa + H₂ ΔH = – 270 kJ mol⁻¹',
                       'Calculate:'],
              'picture': False,
-             'topic': 'physics-and-chemistry-10-2'},
+             'topic': 'physics-and-chemistry-8-5'},
  'Q10': {'question': 'Explain the underlined terms.',
          'stem': ['A student carried out a titration to standardise a solution of sodium hydroxide (NaOH).'],
          'picture': False,
@@ -711,21 +714,21 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                        'stem': ['Hydrogen peroxide decomposes according to the following chemical equation: '
                                 '2H₂O₂ → 2H₂O + O₂']}],
             'picture': False,
-            'topic': 'physics-and-chemistry-9-4'},
+            'topic': 'physics-and-chemistry-8-5'},
  'Q12(a)(i)': {'question': 'the number of moles of hydrogen peroxide used',
                'stem': ['Hydrogen peroxide decomposes according to the following chemical equation: 2H₂O₂ → '
                         '2H₂O + O₂',
                         'If 17 g of hydrogen peroxide were used in this reaction, calculate:',
                         '[H=1; O=16]'],
                'picture': False,
-               'topic': 'physics-and-chemistry-9-4'},
+               'topic': 'physics-and-chemistry-8-5'},
  'Q12(a)(ii)': {'question': 'the mass of water produced.',
                 'stem': ['Hydrogen peroxide decomposes according to the following chemical equation: 2H₂O₂ → '
                          '2H₂O + O₂',
                          'If 17 g of hydrogen peroxide were used in this reaction, calculate:',
                          '[H=1; O=16]'],
                 'picture': False,
-                'topic': 'physics-and-chemistry-9-4'},
+                'topic': 'physics-and-chemistry-8-5'},
  'Q12(b)(ii)': {'question': 'What is the purpose of liquid C?',
                 'stem': ['Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.'],
                 'picture': False,
@@ -758,7 +761,24 @@ LEDGER.update({'Q6(a)': {'split': [{'question': 'Using these terms, copy and com
                        'stem': ['A clean iron nail is placed in a beaker containing a solution of copper '
                                 'sulfate.']}],
             'picture': False,
-            'topic': 'physics-and-chemistry-9-2'},
+            'topic': 'physics-and-chemistry-8-3'},
  'Q12(b)(iii)': {'stem': ['Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.']},
  'Q12(b)(iv)': {'stem': ['Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.']},
  'Q12(b)(v)': {'stem': ['Figure 16 shows sulfur dioxide (SO₂) being prepared and collected.']}})
+
+for _label,_suffix in {'Q7(d)':'8-0','Q7(l)':'8-3'}.items():
+    LEDGER.setdefault(_label,{})['topic']='physics-and-chemistry-'+_suffix
+
+# Own-context continuation review: retain the source fragment, not its preceding instruction.
+_w=LEDGER['Q3']['split'][5]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('Describe '), ('Q3',5,_w['stem'])
+_w['stem']=[_w['stem'][0][9:]]
+_w=LEDGER['Q5']['split'][2]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('Give two '), ('Q5',2,_w['stem'])
+_w['stem']=[_w['stem'][0][9:]]
+_w=LEDGER['Q6(a)']['split'][2]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('Describe '), ('Q6(a)',2,_w['stem'])
+_w['stem']=[_w['stem'][0][9:]]
+_w=LEDGER['Q11(ii)']['split'][2]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('Name '), ('Q11(ii)',2,_w['stem'])
+_w['stem']=[_w['stem'][0][5:]]

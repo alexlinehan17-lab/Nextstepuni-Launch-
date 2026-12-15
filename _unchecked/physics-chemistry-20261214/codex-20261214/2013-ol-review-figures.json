@@ -1,0 +1,604 @@
+{
+  "physics-and-chemistry-2013-ol-q1-c-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q1-c-paper.png",
+    "md5": "e604cb1c625b4bca33a0c64bdc40fa4f",
+    "alt": "The paper's line for Q1(c): In the equation g = GM over d squared, set as a fraction, what does G represent?",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q1(c)",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 2,
+    "sourceRect": [
+      98,
+      254,
+      345,
+      290
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q1-e-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q1-e-scheme.png",
+    "md5": "3782bca7d7193b1b1b113a50f6fca564",
+    "alt": "The marking scheme's Figure 2 completed: five parallel rays pass through the lens and converge to one point on its right.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q1(e)",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      150,
+      418,
+      380,
+      502
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2013-ol-q1-e-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q1-e-paper.png",
+    "md5": "f69b10fbb3e9390cbfed7c1ad97ca12d",
+    "alt": "Figure 2: five parallel rays, each with an arrow, travelling to the right towards a tall thin lens standing upright.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q1(e)",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 2,
+    "sourceRect": [
+      415,
+      318,
+      550,
+      422
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q1-m-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q1-m-scheme.png",
+    "md5": "4321090ee555bef640afcce72e5c4f44",
+    "alt": "The marking scheme's working: 4 + 8, …3; = 12 (μF), …3; and its note [1/4 + 1/8 = 3/8 …3, 8/3 …5].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q1(m)",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 5,
+    "sourceRect": [
+      40,
+      276,
+      300,
+      324
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2013-ol-q3-2-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q3-2-paper.png",
+    "md5": "fda8e58b61d6510568f3c9617a725543",
+    "alt": "Figure 6: a plane mirror drawn as an upright line hatched on its right side. A ray comes down from the upper left and strikes the mirror; the angle between the ray and the mirror is marked 32°.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q3 — What is the angle of incidence of the",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      440,
+      495,
+      530,
+      635
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q3-5-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q3-5-scheme.png",
+    "md5": "0b4ba519a03af24330d24cf9a8386987",
+    "alt": "The marking scheme's working: 1/u + 1/v = 1/f / 1/16 + 1/v = 1/8, …6; (v) = 16 cm, …3; [no unit or incorrect unit (–1)][mathematical error with fractions (–1)][incorrect substitution (–1)]; or (v) = 16 cm (deduced from diagram), …9.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q3 — What distance is the image of the pin",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      40,
+      508,
+      545,
+      632
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2013-ol-q3-5-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q3-5-paper.png",
+    "md5": "68be7f13451cc5c2dbde3467e9a86729",
+    "alt": "Figure 7: a pin standing upright on a horizontal axis on the left, and a concave mirror on the right, curving towards the pin; a point marked F lies on the axis midway between them.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q3 — What distance is the image of the pin",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 3,
+    "sourceRect": [
+      390,
+      678,
+      545,
+      772
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q4-3-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q4-3-scheme.png",
+    "md5": "2679408dbe5c8cc5419231ef1d580c1e",
+    "alt": "The marking scheme's table. Type: alcohol thermometer, thermometric property: height or volume (of liquid); constant volume gas thermometer, pressure; thermistor, resistance; thermocouple, emf; etc. Any thermometer other than mercury …9, corresponding thermometric property …3. [where thermometer named and thermometric property do not correspond (–3)]",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q4 — Name one other type of thermometer used in",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      40,
+      222,
+      545,
+      356
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2013-ol-q5-a-ii-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q5-a-ii-scheme.png",
+    "md5": "d890ab060bda5d926ffc92916256cfdd",
+    "alt": "The marking scheme's working: V = IR / I = V over R, …3; 9 over 6 = 1.5 A, …3; [no unit or incorrect unit (–1)]; [6/9 /0.67A…3].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q5(a)(ii) — the current in the circuit",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      40,
+      255,
+      240,
+      352
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2013-ol-q5-a-ii-2-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q5-a-ii-2-scheme.png",
+    "md5": "0040a9e048ede93468ee90042421782c",
+    "alt": "The marking scheme's circuit: a battery in the top wire, and below it the two lamps of 3 Ω in two branches, one above the other, joined on each side.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q5(a)(ii) — Draw a circuit diagram in which the two",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      270,
+      278,
+      440,
+      458
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2013-ol-q5-b-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q5-b-scheme.png",
+    "md5": "8fe32fe951d6701dcf3917ca44ac3799",
+    "alt": "The marking scheme's gold-leaf electroscope: a metal cap on top of a rod that passes down through a stopper into a case, with gold leaves hanging from the foot of the rod; labelled cap, case, rod and gold leaf.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q5(b) — Draw a labelled diagram of a gold-leaf electroscope",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      226,
+      536,
+      470,
+      710
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2013-ol-q5-b-3-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q5-b-3-paper.png",
+    "md5": "0777271ad0fd83c36345f3f9b530afdf",
+    "alt": "Figure 10: a rod marked with plus signs held slanting to the left of two touching spheres, A on the left and B on the right, each on an insulated stand.",
+    "lettersVisible": [
+      "A",
+      "B"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q5(b) — When the spheres are moved apart by holding",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 4,
+    "sourceRect": [
+      395,
+      595,
+      560,
+      750
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q6-c-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q6-c-paper.png",
+    "md5": "29e882c87fdfd5910fbea1d61c60f121",
+    "alt": "The paper's sentence for Q6(c): Figure 12 shows an interference pattern of bright and dark areas formed by light waves during an experiment to find the wavelength of a monochromatic light source. The word wavelength is underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q6(c) — What is meant by the underlined term",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      98,
+      54,
+      535,
+      86
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q6-c-4-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q6-c-4-scheme.png",
+    "md5": "c6123065919d8d95800de5d66d8abc97",
+    "alt": "The marking scheme's sketch: two identical waves drawn one above the other, a plus sign between them, an equals sign, and one wave of the same wavelength and twice the height.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q6(c) — Sketch diagram(s) to show how the light waves",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 13,
+    "sourceRect": [
+      195,
+      285,
+      390,
+      362
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2013-ol-q6-d-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q6-d-paper.png",
+    "md5": "5f6d902c6cc657427eaa545e1ee2d3ee",
+    "alt": "The paper's sentences for Q6(d): Marie Curie first isolated the element polonium, which exhibits radioactivity. Polonium–210 has a half-life of 138 days and is an alpha-particle emitter. The words radioactivity and half-life are underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q6(d) — Explain the underlined terms",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 6,
+    "sourceRect": [
+      98,
+      440,
+      480,
+      472
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q8-a-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q8-a-scheme.png",
+    "md5": "8453cb55c544d9db2ba7cdfd57019f62",
+    "alt": "The marking scheme's chlorine atom: a nucleus with three circles of electrons drawn as dots, …6; then [electrons in outer shell only: the symbol Cl with its outer electrons drawn as dots round it …3] and [2, 8, 7 …3].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q8(a) — Sketch a diagram to show the arrangement of",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 16,
+    "sourceRect": [
+      40,
+      95,
+      545,
+      290
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2013-ol-q8-a-3-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q8-a-3-scheme.png",
+    "md5": "5b70381bbc896a2b9a8dd151dd3db408",
+    "alt": "The marking scheme's chlorine molecule: two atoms drawn as overlapping sets of circles of electrons sharing a pair where they overlap; two atoms of chlorine depicted …3, 34 electrons represented by dots and/or crosses / 14 outer shell electrons …3, two electrons shared …3. Below, in brackets: two letters Cl, each with its outer electrons as dots or crosses, sharing a pair, …6; and Cl x • Cl …3.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q8(a) — Sketch a diagram to show the arrangement of electrons in a molecule",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 16,
+    "sourceRect": [
+      40,
+      362,
+      545,
+      600
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2013-ol-q9-a-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q9-a-paper.png",
+    "md5": "ab3eb516b9f2273d3101b0374544e5b2",
+    "alt": "The paper's sentence for Q9(a): Oxidation and reduction occur during the electrolysis of acidified water. The words Oxidation and reduction are underlined.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q9(a) — Explain the underlined words in terms of electron",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      98,
+      492,
+      295,
+      524
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q9-b-iii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q9-b-iii-paper.png",
+    "md5": "f5d3d9936c2b9c248dc7e9cc369299b4",
+    "alt": "The paper's equation for Q9(b): HCN + H2O, an equilibrium arrow, H3O⁺ + CN⁻.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q9(b)(iii)",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      135,
+      726,
+      420,
+      750
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q9-b-iv-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q9-b-iv-paper.png",
+    "md5": "f5d3d9936c2b9c248dc7e9cc369299b4",
+    "alt": "The paper's equation for Q9(b): HCN + H2O, an equilibrium arrow, H3O⁺ + CN⁻.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q9(b)(iv) — one acid-base conjugate pair in the following reaction",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 8,
+    "sourceRect": [
+      135,
+      726,
+      420,
+      750
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q10-i-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q10-i-paper.png",
+    "md5": "1fe86f23a63f42194f1b8e70b01c75b9",
+    "alt": "Figure 15: three pieces of glassware. A, a long thin glass tube with a bulb part-way down; B, a tall thin tube marked with a scale, with a tap near its foot; C, a cone-shaped flask with a narrow neck.",
+    "lettersVisible": [
+      "A",
+      "B",
+      "C"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q10(i)",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      430,
+      75,
+      545,
+      320
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q10-ii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q10-ii-paper.png",
+    "md5": "1fe86f23a63f42194f1b8e70b01c75b9",
+    "alt": "Figure 15: three pieces of glassware. A, a long thin glass tube with a bulb part-way down; B, a tall thin tube marked with a scale, with a tap near its foot; C, a cone-shaped flask with a narrow neck.",
+    "lettersVisible": [
+      "A",
+      "B",
+      "C"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q10(ii)",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      430,
+      75,
+      545,
+      320
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q10-iii-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q10-iii-paper.png",
+    "md5": "1fe86f23a63f42194f1b8e70b01c75b9",
+    "alt": "Figure 15: three pieces of glassware. A, a long thin glass tube with a bulb part-way down; B, a tall thin tube marked with a scale, with a tap near its foot; C, a cone-shaped flask with a narrow neck.",
+    "lettersVisible": [
+      "A",
+      "B",
+      "C"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q10(iii)",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      430,
+      75,
+      545,
+      320
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q10-vi-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q10-vi-paper.png",
+    "md5": "1fe86f23a63f42194f1b8e70b01c75b9",
+    "alt": "Figure 15: three pieces of glassware. A, a long thin glass tube with a bulb part-way down; B, a tall thin tube marked with a scale, with a tap near its foot; C, a cone-shaped flask with a narrow neck.",
+    "lettersVisible": [
+      "A",
+      "B",
+      "C"
+    ],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q10(vi)",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      430,
+      75,
+      545,
+      320
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q10-vii-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q10-vii-scheme.png",
+    "md5": "fd880d61ff4609881907470a6444cb80",
+    "alt": "The marking scheme's working: V1M1 over n1 = V2M2 over n2 / 26.335, …3; 24.7 × 0.12 over 1 = 20 × M2 over 1, …3; (M2 =) 0.1482 (M) (0.1482 – 0.15 (M)), …3; [correct formula, incorrect substitution …6 max]; [0.14 or incorrect rounding (–1)].",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q10(vii)",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 20,
+    "sourceRect": [
+      40,
+      70,
+      545,
+      156
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2013-ol-q11-a-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q11-a-paper.png",
+    "md5": "db794901fcf10068bd847e176dddaccb",
+    "alt": "Figure 16: a Bunsen burner with a flame at its top; a ring near its foot is labelled collar, and a tube entering its foot is labelled methane gas in. A butane lighter is held to the flame.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q11(a)",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 9,
+    "sourceRect": [
+      375,
+      420,
+      560,
+      622
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q11-b-5-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q11-b-5-scheme.png",
+    "md5": "565dd19eb10a921e404c86419a29d5ed",
+    "alt": "The marking scheme's structure of butane: four carbon atoms C in a row joined by single lines, each joined to an H above and below, and an H at each end: ten H in all.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q11(b) — Sketch the molecular structure of butane (C₄H₁₀)",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 21,
+    "sourceRect": [
+      85,
+      358,
+      230,
+      430
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2013-ol-q12-b-scheme": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q12-b-scheme.png",
+    "md5": "9e51d38dbf4fc14459c427dd0db28803",
+    "alt": "The marking scheme's table completed. Proton: mass 1. Neutron: location in atom nucleus, mass 1, charge 0. Electron: location in atom electron cloud or outside nucleus, charge –1.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q12(b) — Copy and complete the following table, filling in",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level marking scheme — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 23,
+    "sourceRect": [
+      100,
+      155,
+      507,
+      241
+    ],
+    "solution": true
+  },
+  "physics-and-chemistry-2013-ol-q12-b-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q12-b-paper.png",
+    "md5": "b09080dc99204575e821d923b7d7d2ba",
+    "alt": "The paper's table for Q12(b): columns Location in atom, Mass and Charge; rows Proton (nucleus, blank, +1), Neutron (blank, blank, blank) and Electron (blank, 1/1836, blank).",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q12(b) — Copy and complete the following table, filling in",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      120,
+      392,
+      480,
+      455
+    ]
+  },
+  "physics-and-chemistry-2013-ol-q12-c-4-paper": {
+    "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2013-ol-q12-c-4-paper.png",
+    "md5": "ca75e69f1d4fa2edf2ac3aea110456f2",
+    "alt": "The paper's equation for Q12(c): CuSO4 + Mg, an arrow, then two blanks joined by a plus sign.",
+    "lettersVisible": [],
+    "labelMeanings": [],
+    "questionRef": "2013 OL Q12(c) — Copy and complete the following equation",
+    "year": 2013,
+    "level": "ordinary",
+    "attribution": "SEC Leaving Certificate Physics and Chemistry 2013 Ordinary Level examination paper — © State Examinations Commission",
+    "sourceDocument": "LC023GLP000EV.pdf",
+    "sourcePage": 10,
+    "sourceRect": [
+      135,
+      722,
+      390,
+      746
+    ]
+  }
+}

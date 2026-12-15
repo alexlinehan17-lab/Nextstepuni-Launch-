@@ -1,0 +1,44 @@
+[
+  {
+    "tty": "/dev/ttys004",
+    "window": 2315,
+    "name": "Arabic",
+    "prompt": "Alex explicitly asks to get all nine terminals going again and do what is necessary. Disk cleanup is complete: about 19 GiB free; battery 47% unplugged. Read the new hold-cleared STATUS entry. Resume your existing work from the saved checkpoint now; keep heavy.sh serialization, resource gates, source/design/merge checks and SEC restrictions. Do not repeat successful checks unless a relevant change requires it. Continue all authorized unblocked work, not just a plan. Resume arabic/RESUME-CODEX-20261214.md at the remaining phase. The coordinator is restarting and will arrange pending independent reviews. Preserve the existing main integration and source changes."
+  },
+  {
+    "tty": "/dev/ttys005",
+    "window": 2318,
+    "name": "Classical Studies",
+    "prompt": "Alex explicitly asks to get all nine terminals going again and do what is necessary. Disk cleanup is complete: about 19 GiB free; battery 47% unplugged. Read the new hold-cleared STATUS entry. Resume your existing work from the saved checkpoint now; keep heavy.sh serialization, resource gates, source/design/merge checks and SEC restrictions. Do not repeat successful checks unless a relevant change requires it. Continue all authorized unblocked work, not just a plan. Resume classical-studies/NOTES.md. Complete everything independent of the missing 2011 Ordinary scheme; the coordinator is restarting the scoring support work. Do not request the SEC directly."
+  },
+  {
+    "tty": "/dev/ttys006",
+    "window": 2321,
+    "name": "Mandarin",
+    "prompt": "Alex explicitly asks to get all nine terminals going again and do what is necessary. Disk cleanup is complete: about 19 GiB free; battery 47% unplugged. Read the new hold-cleared STATUS entry. Resume your existing work from the saved checkpoint now; keep heavy.sh serialization, resource gates, source/design/merge checks and SEC restrictions. Do not repeat successful checks unless a relevant change requires it. Continue all authorized unblocked work, not just a plan. Resume mandarin-chinese/codex-review/RESUME-CODEX-20261214.md. First inspect the saved #587 deployment failure once and fix or retry only as supported by its actual failure. Coordinate shared failures with the coordinator. Resume pending captures and the next prepared batch; recording/SEC permissions remain unchanged."
+  },
+  {
+    "tty": "/dev/ttys007",
+    "window": 2324,
+    "name": "Shared fixes",
+    "prompt": "Alex explicitly asks to get all nine terminals going again and do what is necessary. Disk cleanup is complete: about 19 GiB free; battery 47% unplugged. Read the new hold-cleared STATUS entry. Resume your existing work from the saved checkpoint now; keep heavy.sh serialization, resource gates, source/design/merge checks and SEC restrictions. Do not repeat successful checks unless a relevant change requires it. Continue all authorized unblocked work, not just a plan. Resume shared-fixes/RESUME-CODEX-20261214.md: finish PR2 Latin/Greek model/fixture generators/tests, then the backed-up English integration. #585 already succeeded; do not redo it."
+  },
+  {
+    "tty": "/dev/ttys010",
+    "window": 2330,
+    "name": "Music and French",
+    "prompt": "Alex explicitly asks to get all nine terminals going again and do what is necessary. Disk cleanup is complete: about 19 GiB free; battery 47% unplugged. Read the new hold-cleared STATUS entry. Resume your existing work from the saved checkpoint now; keep heavy.sh serialization, resource gates, source/design/merge checks and SEC restrictions. Do not repeat successful checks unless a relevant change requires it. Continue all authorized unblocked work, not just a plan. Resume REVIEW/2026-12-14-music-deferred/RESUME.md. Finish current-main integration and release of reviewed Music #591 with one CI watcher. Preserve the completed visual/scoring checks. French SEC and browser restrictions remain; carry on with all independent Music work."
+  },
+  {
+    "tty": "/dev/ttys009",
+    "window": 2327,
+    "name": "Maths reviewer",
+    "prompt": "Alex asked to get all nine terminals going again and do what is necessary. Your Maths release is complete; do not redo it. The restarted coordinator has assigned your existing terminal the independent third-reader review of Arabic's ten disputed 2016 topic readings. Read /Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/arabic/work/2016-stage/THIRD-READER-TASK.md, its topic-third-review-input.json, and the specified reading rules. Complete that read-only review and write only the requested reader3-2016-codex.json with source-grounded verdicts, then report in STATUS. Do not edit the Arabic deck or duplicate its owner. The coordinator is documenting assignments at physics-chemistry/codex-20261214/RESTART-REVIEW-ASSIGNMENTS.md; follow it when available. Disk ~19 GiB, battery47%; retain heavy.sh/resource rules if needed. Start this concrete review now."
+  },
+  {
+    "tty": "/dev/ttys012",
+    "window": 2364,
+    "name": "Growth reviewer",
+    "prompt": "Alex asked to get all nine terminals going again and do what is necessary. The growth-plan task is complete; leave that private plan unchanged. The restarted coordinator has assigned this existing terminal the independent Mandarin review of 40 answer/marks repairs. Read /Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/mandarin-chinese/codex-review/ANSWER-REVIEW-TASK.md and answer-review-packet.json; inspect every named scheme page/image under CARD-STANDARD.md, then write the requested answer-review-result.json with a verdict per card and exact source for corrections. Do not edit the Mandarin deck or duplicate its owner. The coordinator is recording assignments at physics-chemistry/codex-20261214/RESTART-REVIEW-ASSIGNMENTS.md. Post completion in STATUS. Disk ~19 GiB; keep heavy.sh/resource rules for heavy steps. Start the review now."
+  }
+]

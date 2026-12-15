@@ -542,3 +542,7 @@ LEDGER['Q5(a)(ii)']['split'][0]['rows']=[_region(10,[(44,272,115,306)],3),_regio
 LEDGER['Q7(g)']={'rows':[('pt',0,3),_region(14,[(44,455,131,479)],3,note='[32 ...3]')]}
 LEDGER['Q8(b)']['split'][4]['stem']=[LEDGER['Q8(b)']['split'][3]['question']]
 LEDGER['Q10(vii)']['rows']=[_region(20,[(44,70,158,96)],3),_region(20,[(44,96,125,116)],3),('pt',4,3,{'piece':2,'sep':'=)','note':'[correct formula, incorrect substitution …6 max] [0.14 or incorrect rounding (–1)]'})]
+
+# Preserve the given arrangement or material without a second instruction.
+LEDGER['Q5(a)(ii)']['split'][2]['stem']=[LEDGER['Q5(a)(ii)']['split'][1]['question'].split('in which ',1)[1]]
+LEDGER['Q8(b)']['split'][4]['stem']=[LEDGER['Q8(b)']['split'][3]['question'].removeprefix('Name ')]

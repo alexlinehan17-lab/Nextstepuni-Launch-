@@ -442,3 +442,34 @@ Queued97281 pr6-checks.py still waits after original photos. Before tests it now
 PR7 preparation found38invalid syllabus topic IDs in2010 draft (9-3/9-4/9-2/10-2), plus2010OL explicit source-ledger misfilings for light/circuits/radioactivity/atomic questions. Corrected ONLY OUT helper source; queued39643 pr7-refresh-topic-draft.py regenerates two untracked2010ledgers and refreshes draft topics with an exact-all-other-fields guard. No release deck/crop write. It saves authored-before-topic-review.json, requires604cards/fourclean censuses. Original 21cut geometry review stays valid if onlytopicschange. preview-pr7-filing.py is OUT-only current-function run; it found missing topics before refresh. Need rerun preview AFTER39643 then finish all604filing review;2011non-x readings completed but explicit proposals not yet saved.
 
 Sole PR586 deployment watcher39956 remains on49427554308/c355; last observed Test ongoing. No deployment-success claim. No new SEC access/restart prompts/deletion.
+
+
+## QUESTIONS FOR ALEX — Physics and Chemistry — 2026-12-15 01:00 UTC
+
+2012 Ordinary Q7(k) asks for increasing metal activity. The scheme prints potassium, zinc, silver for 6 marks, but its note gives that same order as reversed for 5. Proposed default: keep the printed answer and note, document the conflict, and do not invent a correction. Exact source page13 and hash: physics-chemistry/codex-20261214/SCORING-QUESTION-2012-OL.md. The four actual app views have been inspected. This is separate from the already referred deferred indicator-pair exception; that join remains unapplied. Continuing other work.
+
+
+## LIVE CONFIRMED — #586 — Codex Physics and Chemistry — 2026-12-15 01:09 UTC
+
+Main c355aa7df87b6046bb1643b7bebbc0a6dca05fba completed Verify and deploy run49427554308 successfully, including web/Android verification, backend and Firebase Hosting. Sole watcher39956 collected exit0. The 573 new2014/2015 cards are now live:3,647 cards covering2,979/3,626 June parts. No rerun or second watcher. Continuing2012/2013 release review;2010/2011 draft topic refresh completed604cards/fourclean censuses, all other fields exact.
+
+
+
+## PR6 scoring/context continuation — 2026-12-15 01:20 UTC
+
+Collected63431 and51497 exit0;91701 guard correctly failed before mutation on initial local failures. Initial suite356pass/38fail: one real seven-row cap failure pc-2013-hl-q9-e, plus37missing other-subject assets. App typecheck/lint passed; test types report13missing Firebase functions modules in sparse tree, no own error. Do not waive own cap. Source scheme23 visually re-viewed: acid-only6, erroneous deduction–3, incorrect volume–1, missing three significant figures–1. Source-gated reader/ledger repair now prepared, using existing criterion/parts controls; new actual-score tests. Eight own-context stem fixes plus this one scoring shape are the only allowed card deltas; all4200others exact. New36actualapp captures owed, including own photon crop. pr6-context-refinements.py queued again under heavy.sh, logpr6-context-resume.log, with structured final failure classifier, both-seed shipped reproduction, and source hash gates. No PR6commit/PR/push yet. First12replacement photos personally accepted; original48remainaccepted. Full CI still required for sparse asset/dependency limitations.
+
+PR7 preparation now604cards,69topic-onlyrepairs complete/0missingfilings,75explicit reviewed filing choices (two latest2010organic structures added). pr7-generate.py/apply-pr7-filings.py/capture-pr7.sh prepared, NOTRUN; review before execution. Seventeen prior-instruction stems identified for future context repair. Deferred still144OUT-only cards,95/95, pending Alex indicator-join exception.
+
+Live-cut render51497 completed all146stacks in32sheets; actual cut review now owed.20originalpaperpages viewed for44unnecessary-picture candidates, not applied.44list needs reconsideration of2026HLQ10bvi/vii before removing those. FormulaeBooklet live flag isFALSE; do not claim booklet available. OUT live-fixes text plan51changes,5stillneed precise source regions. Latest unchecked pushedbackup0655b01 predates these fixes; backup refresh owed. No terminal prompts,SEC requests,or deletions.
+
+
+## PR6 final-context checkpoint — 2026-12-15 01:31 UTC
+
+54313 applied allfourwriters/deck/pictures, exact9cardchanges (eight stems,2013HLQ9e rows),4200others exact, one photon question crop changed as planned and personally inspected complete. Stopped correctly on changed picture output: onlypc-2013-hl-q8-b-5 dropped its obsolete hand-cut melting-ice illustration after own-context repair. Original2013Higherpaper7 personally inspected; explanation complete without decorative ice, so removed ONLYthat obsolete choice (27active newchoices remain);806otherstacks exact. Source-bounded cut review and beforecut backup saved. Do not reruncompletedfourwriters.
+
+Resume91636queued viaheavy.sh withpr6-context-after-cut-review.py/logpr6-context-final.log. Beforecaptures it makes one source-review refinement: volume-comparison criterion offers0/6/9, no3because scheme explicitly awards6for acid-name-alone. Only2013HLwriter/deck rerun for that actual new change; existing calculationsretain3+3+3, minus1 volume/significant-figure controls. Thenpictureverify/receipt/reconcile,36captures, structuredsubjecttests, test types/new-test lint, both-seed shippedrepro, marker. Functionsdependencies linked to alreadyinstalledcanonicalmain functions/node_modules (noinstall/diskgrowth), resolving the earlier13missing-moduletypecheckerrors. Capture/testsuccess NOTYETCLAIMED.
+
+44522 PR7contextdraftrefreshcompleted0:17reviewedstemchanges,587othersandallcrops exact, allfourcensuses clean. Outputsread,sourcepunctuationpreserved (several retainedquestionmarks). NoPR7releasewrite. Deferredproposalrebasedto currentreader in memory, writeguardverified; queued7471comparesall144textdraftcardsexact before/after, no rendering/releasewrites.
+
+All146livecutstacks/32sheets personally inspected; exacthashes/cardids/findingssavedlive-cut-review/original-stack-review.json. No replacement is accepted yet.42whole-picturecandidatesremain afterwithdrawing2026HLQ10bvi/vii removals; keep purificationcontext. Additional partial-stack problemsrecorded: missinggraphs/tables, duplicatedimages, unrelatedwordbanks/photo, brokenlead-ins, examinstructions/sectionmarks. ExistingbookletflagFALSEremains unresolvedforcitedexternalvalues. NoSECrequestsorotherterminalprompts.

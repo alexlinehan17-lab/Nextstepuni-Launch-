@@ -1,0 +1,3 @@
+# 2013 Higher Q9(e), scheme physical page23
+
+Original page personally inspected. Both routes earn9, then concentration work earns3+3+3, total18. The volume explanation prints6+3, but expressly gives6 when the correct acid is named without deduction. Its row therefore offers0/6/9, not3: the source exception overrides the ordinary acid-name component. Incorrect deduction costs3. The calculation method retains three priced3-mark parts, with its published incorrect-volume deduction of1 on the final determination. The grams-per-litre result retains the published1-mark significant-figure deduction. Whole card has five rows, with every original priced component and source note visible through existing controls. The app/test gates remain required.

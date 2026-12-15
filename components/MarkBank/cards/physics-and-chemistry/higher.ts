@@ -37703,7 +37703,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2013 Higher Level — © State Examinations Commission.",
     id: "pc-2013-hl-q10-e-2", topicId: "physics-and-chemistry-8-3", conceptId: "2013-hl-q10-e-2",
     section: "II", questionRef: "2013 HL Q10(e) — Give a reason for one of these observations",
-    stem: "Give two observations made when a zinc rod and a copper rod are dipped into dilute sulfuric acid solution and joined as shown in Figure 13.",
+    stem: "observations made when a zinc rod and a copper rod are dipped into dilute sulfuric acid solution and joined as shown in Figure 13.",
     questionText: "Give a reason for one of these observations.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -38845,7 +38845,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2013 Higher Level — © State Examinations Commission.",
     id: "pc-2013-hl-q5-c-2", topicId: "physics-and-chemistry-6-11", conceptId: "2013-hl-q5-c-2",
     section: "I", questionRef: "2013 HL Q5(c) — Hence calculate the resistance of the heating coil",
-    stem: "Calculate the current in the heating coil of an 8.5 kW electric shower that is connected to the mains supply of 230 V when it is used at full power.",
+    stem: "the heating coil of an 8.5 kW electric shower that is connected to the mains supply of 230 V when it is used at full power.",
     questionText: "Hence calculate the resistance of the heating coil.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -39679,7 +39679,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2013 Higher Level — © State Examinations Commission.",
     id: "pc-2013-hl-q8-b-5", topicId: "physics-and-chemistry-8-1", conceptId: "2013-hl-q8-b-5",
     section: "II", questionRef: "2013 HL Q8(b) — Explain how this type of bond between water",
-    stem: "Name the type of bonding that holds water molecules together in ice and that is broken when ice melts as shown in Figure 11.",
+    stem: "bonding that holds water molecules together in ice",
     questionText: "Explain how this type of bond between water molecules is formed.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -39896,13 +39896,11 @@ export const CARDS: SecCard[] = [
     questionText: "Determine, by calculation, whether the acid used was HCl or H₂SO₄. Calculate, correct to three significant figures, the concentration of the acid in terms of (i) moles per litre, (ii) grams per litre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(volume₁ × molarity₁ × proticity₂) = (volume₂ × molarity₂ × proticity₁)", marks: 3, contextNote: "The scheme's whole line for these marks is shown below.", route: "calculation" },
-    { id: "r2", kind: "point", verbatim: "(25× 0.05)/1 = (24.55× 0.1)/n", marks: 3, route: "calculation" },
-    { id: "r3", kind: "point", verbatim: "⇒ n = 1.96, indicates hydrochloric acid", marks: 3, contextNote: "[incorrect acid volume used ......(–1)]", route: "calculation" },
-    { id: "r4", kind: "criterion", verbatim: "volume of acid approximately equal to volume of base and concentration of acid is approximately double the base indicates monoprotic acid therefore hydrochloric acid", marks: 9, contextNote: "[correct acid without deduction shown...6] [where error in deduction of acid (–3)] The scheme prices this answer in parts: 6 + 3.", permittedMarks: [0,3,6,9], parts: [{"id":"p1","verbatim":"volume of acid approximately equal to volume of base and concentration of acid is approximately double the base indicates monoprotic acid","marks":6,"permittedMarks":[0,6]},{"id":"p2","verbatim":"therefore hydrochloric acid","marks":3,"permittedMarks":[0,3]}], route: "volumes" },
-    { id: "r5", kind: "point", verbatim: "(25× 0.05)/1 = (24.55× M ₂)/2 ⇒ M₂ = 0.102 (M)", marks: 3 },
-    { id: "r6", kind: "point", verbatim: "(Mr) = 36.5/ 36.45", marks: 3 },
-    { id: "r7", kind: "point", verbatim: "0.102 × 36.5 = 3.72 (g/L) / .102 × 36.45 = 3.72 (g/L)", marks: 3, contextNote: "[where 3 significant figures not given (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "(volume₁ × molarity₁ × proticity₂) = (volume₂ × molarity₂ × proticity₁) (25× 0.05)/1 = (24.55× 0.1)/n ⇒ n = 1.96, indicates hydrochloric acid", marks: 9, contextNote: "The scheme's whole line for these marks is shown below. [incorrect acid volume used ......(–1)] The scheme prices this answer in parts: 3 + 3 + 3.", permittedMarks: [0,2,3,5,6,8,9], parts: [{"id":"p1","verbatim":"(volume₁ × molarity₁ × proticity₂) = (volume₂ × molarity₂ × proticity₁)","marks":3,"permittedMarks":[0,3]},{"id":"p2","verbatim":"(25× 0.05)/1 = (24.55× 0.1)/n","marks":3,"permittedMarks":[0,3]},{"id":"p3","verbatim":"⇒ n = 1.96, indicates hydrochloric acid","marks":3,"permittedMarks":[0,2,3]}], route: "calculation" },
+    { id: "r2", kind: "criterion", verbatim: "volume of acid approximately equal to volume of base and concentration of acid is approximately double the base indicates monoprotic acid therefore hydrochloric acid", marks: 9, contextNote: "[correct acid without deduction shown...6] [where error in deduction of acid (–3)] The scheme prices this answer in parts: 6 + 3.", permittedMarks: [0,6,9], route: "volumes" },
+    { id: "r3", kind: "point", verbatim: "(25× 0.05)/1 = (24.55× M ₂)/2 ⇒ M₂ = 0.102 (M)", marks: 3 },
+    { id: "r4", kind: "point", verbatim: "(Mr) = 36.5/ 36.45", marks: 3 },
+    { id: "r5", kind: "criterion", verbatim: "0.102 × 36.5 = 3.72 (g/L) / .102 × 36.45 = 3.72 (g/L)", marks: 3, contextNote: "[where 3 significant figures not given (–1)]", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-and-chemistry-2013-hl-q9-e-scheme",
@@ -41727,7 +41725,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2012 Higher Level — © State Examinations Commission.",
     id: "pc-2012-hl-q6-a-4", topicId: "physics-and-chemistry-0-4", conceptId: "2012-hl-q6-a-4",
     section: "I", questionRef: "2012 HL Q6(a) — Explain why this gravitational force does not cause",
-    stem: "Calculate the gravitational force between two objects, each of mass 5.0 kg, when the distance between them is 0.25 m on a horizontal table.",
+    stem: "the gravitational force between two objects, each of mass 5.0 kg, when the distance between them is 0.25 m on a horizontal table.",
     questionText: "Explain why this gravitational force does not cause the two spheres to move towards each other.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -41809,7 +41807,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2012 Higher Level — © State Examinations Commission.",
     id: "pc-2012-hl-q6-b-5", topicId: "physics-and-chemistry-5-5", conceptId: "2012-hl-q6-b-5",
     section: "I", questionRef: "2012 HL Q6(b) — Explain the underlined term",
-    stem: "Calculate the energy of a photon of monochromatic light of wavelength 589 nm.",
+    stem: "a photon of monochromatic light of wavelength 589 nm.",
     questionText: "Explain the underlined term.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -41818,8 +41816,8 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "physics-and-chemistry-2012-hl-q6-b-5-paper",
           "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2012-hl-q6-b-5-paper.png",
-          "srcHash": "58f26816e21252a66beeb4dd2e136853",
-          "alt": "The paper's sentence for Q6(b): Calculate the energy of a photon of monochromatic light of wavelength 589 nm. The words \"monochromatic light\" are underlined.",
+          "srcHash": "af83abf2aa29894fd25ee10b6e9c9191",
+          "alt": "The printed photon context, with the words monochromatic light underlined; the preceding calculation instruction is omitted.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Physics and Chemistry 2012 Higher Level examination paper — © State Examinations Commission",
           "includesPrompt": false
@@ -42446,7 +42444,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2012 Higher Level — © State Examinations Commission.",
     id: "pc-2012-hl-q8-d-2", topicId: "physics-and-chemistry-8-1", conceptId: "2012-hl-q8-d-2",
     section: "II", questionRef: "2012 HL Q8(d) — Give a property of liquid water that is",
-    stem: "Identify the type of intermolecular bonding that occurs in ice as represented by the dotted lines in Figure 12.",
+    stem: "intermolecular bonding that occurs in ice as represented by the dotted lines in Figure 12.",
     questionText: "Give a property of liquid water that is associated with this type of intermolecular bonding.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -42469,7 +42467,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Physics and Chemistry 2012 Higher Level — © State Examinations Commission.",
     id: "pc-2012-hl-q8-d-3", topicId: "physics-and-chemistry-8-1", conceptId: "2012-hl-q8-d-3",
     section: "II", questionRef: "2012 HL Q8(d) — What happens to these intermolecular bonds when water",
-    stem: "Identify the type of intermolecular bonding that occurs in ice as represented by the dotted lines in Figure 12.",
+    stem: "intermolecular bonding that occurs in ice as represented by the dotted lines in Figure 12.",
     questionText: "What happens to these intermolecular bonds when water boils?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [

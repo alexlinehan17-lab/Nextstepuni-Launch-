@@ -796,3 +796,18 @@ _nuclide=dict(page=7,rect=(279,178,393,199),alt='The paper specifies an atom of 
 LEDGER['Q7(b)']=dict(picture=False,split=[dict(question='How many (i) protons,',roman='i',rows=[('pt',0,3,{'unit':'Q7(b)(i)'})],qfigure=_nuclide),dict(stem=['How many'],question='neutrons, are in an atom of B',roman='ii',rows=[('pt',0,3,{'unit':'Q7(b)(ii)','note':'[reversed …3]'})],qfigure=_nuclide)])
 LEDGER['Q10(viii)']['rows'][0]=_region(19,[(45,670,137,709)],3)
 LEDGER['Q10(viii)']['rows'][1]=_region(19,[(45,712,205,747)],3)
+
+# Own-context continuation review: retain the source fragment, not its preceding instruction.
+_w=LEDGER['Q8(ii)']['split'][4]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('State '), ('Q8(ii)',4,_w['stem'])
+_w['stem']=[_w['stem'][0][6:]]
+_w=LEDGER['Q9(a)']['split'][5]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('Copy and complete '), ('Q9(a)',5,_w['stem'])
+_w['stem']=[_w['stem'][0][18:]]
+_w=LEDGER['Q11']['split'][4]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('Name '), ('Q11',4,_w['stem'])
+_w['stem']=[_w['stem'][0][5:]]
+_w['stem'].insert(0,_ETHYNE)
+_w=LEDGER['Q12(b)']['split'][3]
+assert len(_w['stem'])==1 and _w['stem'][0].startswith('What is observed when '), ('Q12(b)',3,_w['stem'])
+_w['stem']=[_w['stem'][0][22:]]

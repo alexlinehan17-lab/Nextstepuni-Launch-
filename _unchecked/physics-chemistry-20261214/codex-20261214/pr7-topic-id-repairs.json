@@ -1,0 +1,308 @@
+{
+  "changes": {
+    "pc-2010-hl-q1-h": {
+      "before": "physics-and-chemistry-6-5",
+      "after": "physics-and-chemistry-1-3"
+    },
+    "pc-2010-hl-q1-i": {
+      "before": "physics-and-chemistry-0-3",
+      "after": "physics-and-chemistry-1-3"
+    },
+    "pc-2010-hl-q1-m": {
+      "before": "physics-and-chemistry-6-6",
+      "after": "physics-and-chemistry-6-17"
+    },
+    "pc-2010-hl-q3-c": {
+      "before": "physics-and-chemistry-6-17",
+      "after": "physics-and-chemistry-5-0"
+    },
+    "pc-2010-hl-q3-e-ii": {
+      "before": "physics-and-chemistry-5-4",
+      "after": "physics-and-chemistry-5-1"
+    },
+    "pc-2010-hl-q9-a-i": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-hl-q9-a-ii": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-hl-q9-a": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-hl-q9-a-2": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-hl-q9-b": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-hl-q9-b-2": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-hl-q9-d": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-hl-q9-d-2": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-hl-q9-d-3": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-ol-q6-b": {
+      "before": "physics-and-chemistry-5-1",
+      "after": "physics-and-chemistry-5-5"
+    },
+    "pc-2010-ol-q6-b-2": {
+      "before": "physics-and-chemistry-5-1",
+      "after": "physics-and-chemistry-5-5"
+    },
+    "pc-2010-ol-q6-b-3": {
+      "before": "physics-and-chemistry-5-1",
+      "after": "physics-and-chemistry-5-5"
+    },
+    "pc-2010-ol-q6-b-4": {
+      "before": "physics-and-chemistry-5-1",
+      "after": "physics-and-chemistry-5-5"
+    },
+    "pc-2010-ol-q6-b-5": {
+      "before": "physics-and-chemistry-5-1",
+      "after": "physics-and-chemistry-5-5"
+    },
+    "pc-2010-ol-q6-c": {
+      "before": "physics-and-chemistry-6-9",
+      "after": "physics-and-chemistry-6-11"
+    },
+    "pc-2010-ol-q6-c-i": {
+      "before": "physics-and-chemistry-6-9",
+      "after": "physics-and-chemistry-6-11"
+    },
+    "pc-2010-ol-q6-c-ii": {
+      "before": "physics-and-chemistry-6-9",
+      "after": "physics-and-chemistry-6-11"
+    },
+    "pc-2010-ol-q6-c-iii": {
+      "before": "physics-and-chemistry-6-9",
+      "after": "physics-and-chemistry-6-11"
+    },
+    "pc-2010-ol-q6-c-2": {
+      "before": "physics-and-chemistry-6-9",
+      "after": "physics-and-chemistry-6-11"
+    },
+    "pc-2010-ol-q6-d": {
+      "before": "physics-and-chemistry-7-1",
+      "after": "physics-and-chemistry-7-6"
+    },
+    "pc-2010-ol-q6-d-2": {
+      "before": "physics-and-chemistry-7-1",
+      "after": "physics-and-chemistry-7-6"
+    },
+    "pc-2010-ol-q6-d-3": {
+      "before": "physics-and-chemistry-7-1",
+      "after": "physics-and-chemistry-7-6"
+    },
+    "pc-2010-ol-q6-d-4": {
+      "before": "physics-and-chemistry-7-1",
+      "after": "physics-and-chemistry-7-6"
+    },
+    "pc-2010-ol-q7-d": {
+      "before": "physics-and-chemistry-8-5",
+      "after": "physics-and-chemistry-8-0"
+    },
+    "pc-2010-ol-q7-f": {
+      "before": "physics-and-chemistry-8-3",
+      "after": "physics-and-chemistry-8-5"
+    },
+    "pc-2010-ol-q7-j": {
+      "before": "physics-and-chemistry-9-4",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-ol-q7-l": {
+      "before": "physics-and-chemistry-8-0",
+      "after": "physics-and-chemistry-8-3"
+    },
+    "pc-2010-ol-q8": {
+      "before": "physics-and-chemistry-8-1",
+      "after": "physics-and-chemistry-8-0"
+    },
+    "pc-2010-ol-q8-i": {
+      "before": "physics-and-chemistry-8-1",
+      "after": "physics-and-chemistry-8-0"
+    },
+    "pc-2010-ol-q8-ii": {
+      "before": "physics-and-chemistry-8-1",
+      "after": "physics-and-chemistry-8-0"
+    },
+    "pc-2010-ol-q8-2": {
+      "before": "physics-and-chemistry-8-1",
+      "after": "physics-and-chemistry-8-0"
+    },
+    "pc-2010-ol-q8-3": {
+      "before": "physics-and-chemistry-8-1",
+      "after": "physics-and-chemistry-8-0"
+    },
+    "pc-2010-ol-q8-4": {
+      "before": "physics-and-chemistry-8-1",
+      "after": "physics-and-chemistry-8-0"
+    },
+    "pc-2010-ol-q8-5": {
+      "before": "physics-and-chemistry-8-1",
+      "after": "physics-and-chemistry-8-0"
+    },
+    "pc-2010-ol-q9-a-i": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-ol-q9-a-ii": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-ol-q9-a": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-ol-q9-a-2": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-ol-q9-a-3": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-ol-q9-b": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-ol-q9-b-i": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-ol-q9-b-ii": {
+      "before": "physics-and-chemistry-9-3",
+      "after": "physics-and-chemistry-8-2"
+    },
+    "pc-2010-ol-q9-b-iii": {
+      "before": "physics-and-chemistry-8-2",
+      "after": "physics-and-chemistry-8-1"
+    },
+    "pc-2010-ol-q9-b-iv": {
+      "before": "physics-and-chemistry-8-2",
+      "after": "physics-and-chemistry-8-1"
+    },
+    "pc-2010-ol-q11": {
+      "before": "physics-and-chemistry-10-2",
+      "after": "physics-and-chemistry-8-4"
+    },
+    "pc-2010-ol-q11-i": {
+      "before": "physics-and-chemistry-10-2",
+      "after": "physics-and-chemistry-8-4"
+    },
+    "pc-2010-ol-q11-ii": {
+      "before": "physics-and-chemistry-10-2",
+      "after": "physics-and-chemistry-8-4"
+    },
+    "pc-2010-ol-q11-2": {
+      "before": "physics-and-chemistry-10-2",
+      "after": "physics-and-chemistry-8-4"
+    },
+    "pc-2010-ol-q11-3": {
+      "before": "physics-and-chemistry-10-2",
+      "after": "physics-and-chemistry-8-4"
+    },
+    "pc-2010-ol-q11-4": {
+      "before": "physics-and-chemistry-10-2",
+      "after": "physics-and-chemistry-8-4"
+    },
+    "pc-2010-ol-q11-iii": {
+      "before": "physics-and-chemistry-10-2",
+      "after": "physics-and-chemistry-8-4"
+    },
+    "pc-2010-ol-q11-iv": {
+      "before": "physics-and-chemistry-10-2",
+      "after": "physics-and-chemistry-8-5"
+    },
+    "pc-2010-ol-q11-5": {
+      "before": "physics-and-chemistry-10-2",
+      "after": "physics-and-chemistry-8-5"
+    },
+    "pc-2010-ol-q11-v": {
+      "before": "physics-and-chemistry-10-2",
+      "after": "physics-and-chemistry-8-5"
+    },
+    "pc-2010-ol-q11-vi": {
+      "before": "physics-and-chemistry-10-2",
+      "after": "physics-and-chemistry-8-5"
+    },
+    "pc-2010-ol-q12-a": {
+      "before": "physics-and-chemistry-9-4",
+      "after": "physics-and-chemistry-8-5"
+    },
+    "pc-2010-ol-q12-a-2": {
+      "before": "physics-and-chemistry-9-4",
+      "after": "physics-and-chemistry-8-5"
+    },
+    "pc-2010-ol-q12-a-3": {
+      "before": "physics-and-chemistry-9-4",
+      "after": "physics-and-chemistry-8-5"
+    },
+    "pc-2010-ol-q12-a-i": {
+      "before": "physics-and-chemistry-9-4",
+      "after": "physics-and-chemistry-8-5"
+    },
+    "pc-2010-ol-q12-a-ii": {
+      "before": "physics-and-chemistry-9-4",
+      "after": "physics-and-chemistry-8-5"
+    },
+    "pc-2010-ol-q12-c": {
+      "before": "physics-and-chemistry-9-2",
+      "after": "physics-and-chemistry-8-3"
+    },
+    "pc-2010-ol-q12-c-2": {
+      "before": "physics-and-chemistry-9-2",
+      "after": "physics-and-chemistry-8-3"
+    },
+    "pc-2010-ol-q12-c-3": {
+      "before": "physics-and-chemistry-9-2",
+      "after": "physics-and-chemistry-8-3"
+    },
+    "pc-2010-ol-q12-c-4": {
+      "before": "physics-and-chemistry-9-2",
+      "after": "physics-and-chemistry-8-3"
+    }
+  },
+  "checks": [
+    {
+      "year": 2011,
+      "level": "hl",
+      "cards": 166,
+      "covered": 84
+    },
+    {
+      "year": 2011,
+      "level": "ol",
+      "cards": 140,
+      "covered": 65
+    },
+    {
+      "year": 2010,
+      "level": "hl",
+      "cards": 168,
+      "covered": 86
+    },
+    {
+      "year": 2010,
+      "level": "ol",
+      "cards": 130,
+      "covered": 75
+    }
+  ],
+  "otherFields": "exact",
+  "cropBytes": "not rewritten"
+}

@@ -1,0 +1,29 @@
+{
+  "removedObsoleteHandChoice": {
+    "pc-2013-hl-q8-b-5": {
+      "regions": [
+        [
+          7,
+          0.15,
+          0.2699,
+          0.71,
+          0.3242
+        ],
+        [
+          7,
+          0.767,
+          0.2031,
+          0.95,
+          0.3492
+        ]
+      ],
+      "why": "Keep the preceding bond identification as context for \u201cthis type of bond\u201d, then the formation ask; omit the other bonding asks and salt picture."
+    }
+  },
+  "sourcePage": "2013 Higher paper physical7",
+  "reason": "Figure11 is a decorative melting ice cube. The source fragment now identifies bonding between water molecules in ice without the preceding naming instruction or figure reference. The explanation is complete as typed.",
+  "other806Stacks": "exact normalized geometry",
+  "sourcePreviewSha256": "c6956469962818a9a29b6b526abcd695325103480b33c8c90a9d7eb9a7cee39c",
+  "photonCropPersonallyReviewed": "Complete own monochromatic-light underline, no prior calculation instruction",
+  "appReview": "pending"
+}

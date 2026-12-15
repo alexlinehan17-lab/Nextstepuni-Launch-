@@ -793,3 +793,17 @@ LEDGER['Q11(d)']['rows']=[('pt',0,3),('pt',1,3),('pt',2,3,{'note':0}),_region(26
 LEDGER['Q4(b)']['split'][0]['stem']=['In 1787 Jacques Charles investigated the relationship between the volume and the temperature of a fixed mass of gas at constant pressure.']
 LEDGER['Q2(e)(iv)']['split'][0]['stem']=['Take the acceleration due to gravity, g = 9.8 m s⁻².', 'Calculate']
 LEDGER['Q12(d)']['split'][2]['stem']=['2NO ₍g₎ + 2CO ₍g₎ → 2CO₂ (g) + N2 (g₎']
+
+# Own-context review: do not repeat the preceding separately priced instruction.
+LEDGER['Q5(c)']['split'][1]['stem']=[LEDGER['Q5(c)']['split'][0]['question'].split('the current in ',1)[1]]
+LEDGER['Q8(b)']['split'][4]['stem']=[LEDGER['Q8(b)']['split'][3]['question'].split('the type of ',1)[1].split(' and that is broken',1)[0]]
+LEDGER['Q10(e)']['split'][1]['stem']=[LEDGER['Q10(e)']['split'][0]['question'].split('Give two ',1)[1]]
+
+# Scheme p23: the acid-only award crosses the ordinary 6+3 components,
+# so the alternative uses the existing published-mark chooser. Calculation
+# steps retain their separate prices when joined to meet the six-row cap.
+_r=LEDGER['Q9(e)']['split'][0]['rows']
+_r[2][-1]['permittedMarks']=[0,2,3]
+_r[3:5]=[('crit',[5,6,7],9,{'route':'volumes','permittedMarks':[0,6,9],
+    'note':'[correct acid without deduction shown...6] [where error in deduction of acid (–3)] The scheme prices this answer in parts: 6 + 3.'})]
+_r[-1][-1]['permittedMarks']=[0,2,3]

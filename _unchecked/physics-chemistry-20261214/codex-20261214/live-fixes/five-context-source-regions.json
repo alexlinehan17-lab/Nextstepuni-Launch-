@@ -1,0 +1,156 @@
+{
+  "pc-2026-hl-q9-c-ii": {
+    "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2026/LC023ALP000EV.pdf",
+    "sha256": "4c9dca90a7ac0b7bb463fa7d3415e2c9d6049165d5cb9bc3e2c3088591ed4d49",
+    "segments": [
+      574,
+      575,
+      576,
+      577,
+      578,
+      579,
+      580,
+      581,
+      582,
+      583,
+      584
+    ],
+    "regions": [
+      [
+        11,
+        85,
+        476,
+        541,
+        613
+      ]
+    ],
+    "liftedContext": "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+    "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed"
+  },
+  "pc-2026-hl-q9-c-iii": {
+    "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2026/LC023ALP000EV.pdf",
+    "sha256": "4c9dca90a7ac0b7bb463fa7d3415e2c9d6049165d5cb9bc3e2c3088591ed4d49",
+    "segments": [
+      574,
+      575,
+      576,
+      577,
+      578,
+      579,
+      580,
+      581,
+      582,
+      583,
+      584
+    ],
+    "regions": [
+      [
+        11,
+        85,
+        476,
+        541,
+        613
+      ]
+    ],
+    "liftedContext": "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+    "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed"
+  },
+  "pc-2026-hl-q9-c-iv": {
+    "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2026/LC023ALP000EV.pdf",
+    "sha256": "4c9dca90a7ac0b7bb463fa7d3415e2c9d6049165d5cb9bc3e2c3088591ed4d49",
+    "segments": [
+      574,
+      575,
+      576,
+      577,
+      578,
+      579,
+      580,
+      581,
+      582,
+      583,
+      584
+    ],
+    "regions": [
+      [
+        11,
+        85,
+        476,
+        541,
+        613
+      ]
+    ],
+    "liftedContext": "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+    "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed"
+  },
+  "pc-2026-hl-q9-c-v": {
+    "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2026/LC023ALP000EV.pdf",
+    "sha256": "4c9dca90a7ac0b7bb463fa7d3415e2c9d6049165d5cb9bc3e2c3088591ed4d49",
+    "segments": [
+      574,
+      575,
+      576,
+      577,
+      578,
+      579,
+      580,
+      581,
+      582,
+      583,
+      584,
+      543,
+      544
+    ],
+    "regions": [
+      [
+        11,
+        85,
+        476,
+        541,
+        613
+      ],
+      [
+        11,
+        113,
+        142,
+        406,
+        173
+      ]
+    ],
+    "liftedContext": "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+    "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed"
+  },
+  "pc-2026-hl-q11-d-v": {
+    "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2026/LC023ALP000EV.pdf",
+    "sha256": "4c9dca90a7ac0b7bb463fa7d3415e2c9d6049165d5cb9bc3e2c3088591ed4d49",
+    "segments": [
+      710,
+      654,
+      655,
+      658,
+      659,
+      661,
+      662,
+      663,
+      664
+    ],
+    "regions": [
+      [
+        13,
+        85,
+        612,
+        512,
+        628
+      ],
+      [
+        13,
+        446,
+        60,
+        539,
+        126
+      ]
+    ],
+    "liftedContext": "Compounds B and C react together in the presence of sulfuric acid to form the ester G. A C₂H₂ B C₂H₅OH C HCOOH D C₆H₆",
+    "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed"
+  }
+}

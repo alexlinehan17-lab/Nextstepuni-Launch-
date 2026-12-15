@@ -1,0 +1,506 @@
+{
+  "pc-2025-hl-q11-a-iii": {
+    "question": "Explain why it is possible to collect ethene over water.",
+    "reason": "The gas property, reagent observation or combustion ask does not require the preparation apparatus. Retain the exact specific gas/reagent context and remove dangling apparatus references.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 13,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper13.png",
+        "sha256": "adca22161bcf17bf257cb241a28574c68c0c01c1c9b447bba16e9c76a5c674d6"
+      }
+    ]
+  },
+  "pc-2025-hl-q11-a-iv": {
+    "question": "State the colour change that occurs.",
+    "reason": "The gas property, reagent observation or combustion ask does not require the preparation apparatus. Retain the exact specific gas/reagent context and remove dangling apparatus references.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 13,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper13.png",
+        "sha256": "adca22161bcf17bf257cb241a28574c68c0c01c1c9b447bba16e9c76a5c674d6"
+      }
+    ]
+  },
+  "pc-2025-hl-q11-a-v": {
+    "question": "Identify the property of ethene responsible for the colour change.",
+    "reason": "The gas property, reagent observation or combustion ask does not require the preparation apparatus. Retain the exact specific gas/reagent context and remove dangling apparatus references.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 13,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper13.png",
+        "sha256": "adca22161bcf17bf257cb241a28574c68c0c01c1c9b447bba16e9c76a5c674d6"
+      }
+    ]
+  },
+  "pc-2025-hl-q11-a-vi": {
+    "question": "Write a balanced chemical equation for the combustion of ethene.",
+    "reason": "The gas property, reagent observation or combustion ask does not require the preparation apparatus. Retain the exact specific gas/reagent context and remove dangling apparatus references.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 13,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper13.png",
+        "sha256": "adca22161bcf17bf257cb241a28574c68c0c01c1c9b447bba16e9c76a5c674d6"
+      }
+    ]
+  },
+  "pc-2025-hl-q5-a-i": {
+    "question": "State Ohm\u2019s law.",
+    "reason": "A self-contained law, named-radiation property or definition; surrounding experimental diagram is not needed.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 6,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper6.png",
+        "sha256": "d61aa1d68ace06d182cabb2edd1cf976dcafdfad2e2bb8990d3a6c519a21072c"
+      }
+    ]
+  },
+  "pc-2025-hl-q6-b-ii": {
+    "question": "State the speed of X\u2013rays in a vacuum.",
+    "reason": "A self-contained law, named-radiation property or definition; surrounding experimental diagram is not needed.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 7,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper7.png",
+        "sha256": "6752f30099439daa42757c95bd1b4de0369100111513405ad5958fb2211594e0"
+      }
+    ]
+  },
+  "pc-2025-hl-q6-c-i": {
+    "question": "What is meant by electromagnetic induction?",
+    "reason": "A self-contained law, named-radiation property or definition; surrounding experimental diagram is not needed.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 8,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper8.png",
+        "sha256": "d1e8a1ed0b5fe2eb08c9ffe6e3f2c43508618d00f49029226523ac3c03d0ca86"
+      }
+    ]
+  },
+  "pc-2025-hl-q6-b-vi": {
+    "question": "Identify this phenomenon.",
+    "reason": "Spectrum picture is unrelated to the photoelectric observation or numerical UV photon task. Retain the exact own observation/wavelength.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 7,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper7.png",
+        "sha256": "6752f30099439daa42757c95bd1b4de0369100111513405ad5958fb2211594e0"
+      }
+    ]
+  },
+  "pc-2025-hl-q6-b-vii": {
+    "question": "Calculate the frequency of a UV photon with a wavelength of 2.54 \u00d7 10\u207b\u2079 m.",
+    "reason": "Spectrum picture is unrelated to the photoelectric observation or numerical UV photon task. Retain the exact own observation/wavelength.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 7,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper7.png",
+        "sha256": "6752f30099439daa42757c95bd1b4de0369100111513405ad5958fb2211594e0"
+      }
+    ]
+  },
+  "pc-2025-hl-q6-b-viii": {
+    "question": "Calculate the energy of the UV photon in (vii).",
+    "reason": "Spectrum picture is unrelated to the photoelectric observation or numerical UV photon task. Retain the exact own observation/wavelength.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 7,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-hl-paper7.png",
+        "sha256": "6752f30099439daa42757c95bd1b4de0369100111513405ad5958fb2211594e0"
+      }
+    ]
+  },
+  "pc-2025-ol-q1-l": {
+    "question": "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.",
+    "reason": "The drawing request, catalyst definition, oxygen test/use or reflection laws do not need the adjacent source diagram.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 2,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper2.png",
+        "sha256": "ff3053e512977c9fdb60eded95396bc24fda1863de6ca4b281830babd7a1f691"
+      }
+    ]
+  },
+  "pc-2025-ol-q12-a-ii": {
+    "question": "Explain the role of a catalyst in a chemical reaction.",
+    "reason": "The drawing request, catalyst definition, oxygen test/use or reflection laws do not need the adjacent source diagram.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 14,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper14.png",
+        "sha256": "3f79b48e4f97c9f046843726221a28761fb9d6f4a5cb05a232a93d2414188284"
+      }
+    ]
+  },
+  "pc-2025-ol-q12-a-iii": {
+    "question": "Describe a test to verify that the gas collected is oxygen.",
+    "reason": "The drawing request, catalyst definition, oxygen test/use or reflection laws do not need the adjacent source diagram.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 14,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper14.png",
+        "sha256": "3f79b48e4f97c9f046843726221a28761fb9d6f4a5cb05a232a93d2414188284"
+      }
+    ]
+  },
+  "pc-2025-ol-q12-a-iv": {
+    "question": "State one use for oxygen gas.",
+    "reason": "The drawing request, catalyst definition, oxygen test/use or reflection laws do not need the adjacent source diagram.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 14,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper14.png",
+        "sha256": "3f79b48e4f97c9f046843726221a28761fb9d6f4a5cb05a232a93d2414188284"
+      }
+    ]
+  },
+  "pc-2025-ol-q3-a-ii": {
+    "question": "State the laws of reflection of light.",
+    "reason": "The drawing request, catalyst definition, oxygen test/use or reflection laws do not need the adjacent source diagram.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 4,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper4.png",
+        "sha256": "6d7010a3baecec9fdd1815139e4530b57c34659fae5025b839131dabd26b38a9"
+      }
+    ]
+  },
+  "pc-2025-ol-q2-b-i": {
+    "question": "Calculate the average acceleration of the athlete.",
+    "reason": "All masses, velocities and time are printed in the text. Athlete illustration supplies no additional calculation data; keep every necessary quantity.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 3,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper3.png",
+        "sha256": "8c674242c74a3f3ce433afc02a1bfe11fee2480605fe8bc207968ea4c654931c"
+      }
+    ]
+  },
+  "pc-2025-ol-q2-b-ii": {
+    "question": "Calculate the force produced by the athlete during the acceleration.",
+    "reason": "All masses, velocities and time are printed in the text. Athlete illustration supplies no additional calculation data; keep every necessary quantity.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 3,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper3.png",
+        "sha256": "8c674242c74a3f3ce433afc02a1bfe11fee2480605fe8bc207968ea4c654931c"
+      }
+    ]
+  },
+  "pc-2025-ol-q2-b-iii": {
+    "question": "Calculate the change in kinetic energy of the athlete during the acceleration.",
+    "reason": "All masses, velocities and time are printed in the text. Athlete illustration supplies no additional calculation data; keep every necessary quantity.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 3,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper3.png",
+        "sha256": "8c674242c74a3f3ce433afc02a1bfe11fee2480605fe8bc207968ea4c654931c"
+      }
+    ]
+  },
+  "pc-2025-ol-q9-b-ii": {
+    "question": "Suggest a suitable material for use as the inert \u2010 + electrodes.",
+    "reason": "The inert-electrode material ask needs the electrolysis context, not polarity or gas labels. Remove the stray polarity glyphs in its text and evaluate removing the apparatus cut.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 11,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper11.png",
+        "sha256": "433ba466e334e0c20294836e0adc0214983561ae0576af8e6feb31b8620febd2"
+      }
+    ]
+  },
+  "pc-2026-hl-q10-b-i": {
+    "question": "State Faraday\u2019s first law of electrolysis.",
+    "reason": "Faraday law, energy conversion and named salt dissociation are self-contained asks; the X/Y purification diagram is not needed.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 12,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper12.png",
+        "sha256": "8e8e9ce623d98c8c17e70177b6d478d11deacd5d3f638eb3d36481291ce2c7a8"
+      }
+    ]
+  },
+  "pc-2026-hl-q10-b-ii": {
+    "question": "What energy conversion occurs during electrolysis?",
+    "reason": "Faraday law, energy conversion and named salt dissociation are self-contained asks; the X/Y purification diagram is not needed.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 12,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper12.png",
+        "sha256": "8e8e9ce623d98c8c17e70177b6d478d11deacd5d3f638eb3d36481291ce2c7a8"
+      }
+    ]
+  },
+  "pc-2026-hl-q10-b-iii": {
+    "question": "Identify the two ions formed when copper(II) sulfate dissociates in solution.",
+    "reason": "Faraday law, energy conversion and named salt dissociation are self-contained asks; the X/Y purification diagram is not needed.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 12,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper12.png",
+        "sha256": "8e8e9ce623d98c8c17e70177b6d478d11deacd5d3f638eb3d36481291ce2c7a8"
+      }
+    ]
+  },
+  "pc-2026-hl-q11-c-iii": {
+    "question": "What is meant by the term unsaturated hydrocarbon?",
+    "reason": "Definition, unsaturation test and bromine addition are about the named hydrocarbon, not preparation apparatus.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 13,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper13.png",
+        "sha256": "c42e204c02ee5083d8adb06fd6b82214c516c8a193065023dc79d9a1938256b2"
+      }
+    ]
+  },
+  "pc-2026-hl-q11-c-iv": {
+    "question": "Describe how acidified potassium permanganate can be used to show C\u2082H\u2082 is unsaturated.",
+    "reason": "Definition, unsaturation test and bromine addition are about the named hydrocarbon, not preparation apparatus.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 13,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper13.png",
+        "sha256": "c42e204c02ee5083d8adb06fd6b82214c516c8a193065023dc79d9a1938256b2"
+      }
+    ]
+  },
+  "pc-2026-hl-q11-c-v": {
+    "question": "Draw the structure of the product of the addition of bromine to C\u2082H\u2082 showing all atoms and bonds.",
+    "reason": "Definition, unsaturation test and bromine addition are about the named hydrocarbon, not preparation apparatus.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 13,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper13.png",
+        "sha256": "c42e204c02ee5083d8adb06fd6b82214c516c8a193065023dc79d9a1938256b2"
+      }
+    ]
+  },
+  "pc-2026-hl-q3-b-i": {
+    "question": "Draw a labelled diagram of the arrangement of the apparatus used in this experiment.",
+    "reason": "The ask draws experimental apparatus. Retain the Snell experiment context; the measured data table is not required for this apparatus task.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 4,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-hl-paper4.png",
+        "sha256": "222a6d3cb5b70e2161d91a1f2d9f8f61dfdc7d0af618e9309cdd150878c14a50"
+      }
+    ]
+  },
+  "pc-2026-ol-q10-a-i": {
+    "question": "What is meant by the term standard solution?",
+    "reason": "Self-contained definition or property task; adjacent source diagram is unnecessary.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 12,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper12.png",
+        "sha256": "a541600714bde0a794189c2da318afee4ed4952bc72876a2ddd487f571d4fa77"
+      }
+    ]
+  },
+  "pc-2026-ol-q3-a-i": {
+    "question": "What is meant by the refraction of light?",
+    "reason": "Self-contained definition or property task; adjacent source diagram is unnecessary.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 4,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper4.png",
+        "sha256": "f21f2435cb035cfe38a097232544e4370d77230d7ab0774bf08e6fff4628908c"
+      }
+    ]
+  },
+  "pc-2026-ol-q3-b-ii": {
+    "question": "Name the phenomenon that allows light to travel through an optical fibre without escaping.",
+    "reason": "Self-contained definition or property task; adjacent source diagram is unnecessary.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 4,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper4.png",
+        "sha256": "f21f2435cb035cfe38a097232544e4370d77230d7ab0774bf08e6fff4628908c"
+      }
+    ]
+  },
+  "pc-2026-ol-q5-b-iv": {
+    "question": "State three factors which affect the capacitance of a parallel-plate capacitor.",
+    "reason": "Self-contained definition or property task; adjacent source diagram is unnecessary.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 6,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper6.png",
+        "sha256": "0ca5749a9456b493d98c653bfc7325cb946d54f96fcb67f6a7a0385f7c490dfb"
+      }
+    ]
+  },
+  "pc-2026-ol-q12-a-iv": {
+    "question": "Describe a test to verify that the gas jar is full of CO\u2082.",
+    "reason": "The named carbon dioxide test asks do not require its preparation apparatus.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 14,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper14.png",
+        "sha256": "b77d8ad90e6487b622e8fdac970a179584e4c94f10c747452eab6b3cf1dbaf44"
+      }
+    ]
+  },
+  "pc-2026-ol-q12-a-v": {
+    "question": "Describe a chemical test to verify that CO\u2082 is an acidic gas.",
+    "reason": "The named carbon dioxide test asks do not require its preparation apparatus.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 14,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper14.png",
+        "sha256": "b77d8ad90e6487b622e8fdac970a179584e4c94f10c747452eab6b3cf1dbaf44"
+      }
+    ]
+  },
+  "pc-2026-ol-q2-b-v": {
+    "question": "State two factors which determine the maximum acceleration of an e-scooter.",
+    "reason": "General acceleration factors, mercury properties or kinetic-theory assumptions do not depend on the neighbouring table.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 3,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper3.png",
+        "sha256": "1d04bfa71f65b8dfcc9ce8f36f5daf79e894b19c708457d6edf0857f5a5e74a1"
+      }
+    ]
+  },
+  "pc-2026-ol-q4-b-iv": {
+    "question": "State two reasons why mercury is suitable for use in a thermometer.",
+    "reason": "General acceleration factors, mercury properties or kinetic-theory assumptions do not depend on the neighbouring table.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 5,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper5.png",
+        "sha256": "3045ad103803804b64f370938ac3ee335d10ed626f93ad80a2eecc20c2cfcf9e"
+      }
+    ]
+  },
+  "pc-2026-ol-q6-c-ii": {
+    "question": "State two assumptions of the kinetic theory of gases.",
+    "reason": "General acceleration factors, mercury properties or kinetic-theory assumptions do not depend on the neighbouring table.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 8,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper8.png",
+        "sha256": "a79478af70a95b8e97365eb1d7dc503f6db4948d9fd65d24fb6606de4dff1b33"
+      }
+    ]
+  },
+  "pc-2026-ol-q3-c-ii": {
+    "question": "Calculate the image distance, v.",
+    "reason": "All lens formula quantities are in the text; the previous ray-completion drawing is not needed for these calculations.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 4,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper4.png",
+        "sha256": "f21f2435cb035cfe38a097232544e4370d77230d7ab0774bf08e6fff4628908c"
+      }
+    ]
+  },
+  "pc-2026-ol-q3-c-iii": {
+    "question": "Calculate the magnification, m.",
+    "reason": "All lens formula quantities are in the text; the previous ray-completion drawing is not needed for these calculations.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 4,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper4.png",
+        "sha256": "f21f2435cb035cfe38a097232544e4370d77230d7ab0774bf08e6fff4628908c"
+      }
+    ]
+  },
+  "pc-2026-ol-q5-b-i": {
+    "question": "Copy and complete the following statement of Coulomb\u2019s law in your answerbook: \u201cThe force between \u2026\u2026\u2026\u2026 charged particles is directly proportional to the \u2026\u2026\u2026\u2026 of the charges and is \u2026\u2026\u2026\u2026 proportional to the \u2026\u2026\u2026\u2026 of the \u2026\u2026\u2026\u2026 between the charges.\u201d",
+    "reason": "Coulomb word-bank task; restore the actual words and remove the unrelated capacitor drawing.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 6,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper6.png",
+        "sha256": "0ca5749a9456b493d98c653bfc7325cb946d54f96fcb67f6a7a0385f7c490dfb"
+      }
+    ]
+  },
+  "pc-2026-ol-q8-a-iii": {
+    "question": "What do elements in the same group have in common?",
+    "reason": "The group-membership property and ionisation-energy definition do not require filling the adjacent Li/Cl table.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 10,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper10.png",
+        "sha256": "921baeb419751e19b66c06b8f1c20816b1e4b8d2bfaa7b1406b98bca6228946b"
+      }
+    ]
+  },
+  "pc-2026-ol-q8-a-v": {
+    "question": "What is meant by the first ionisation energy of an atom of an element?",
+    "reason": "The group-membership property and ionisation-energy definition do not require filling the adjacent Li/Cl table.",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 10,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper10.png",
+        "sha256": "921baeb419751e19b66c06b8f1c20816b1e4b8d2bfaa7b1406b98bca6228946b"
+      }
+    ]
+  },
+  "pc-2026-ol-q8-b-ii": {
+    "question": "Draw a dot and cross diagram to show the arrangement of the valence electrons in LiCl.",
+    "reason": "Valence-electron dot/cross diagram request; the later crystal-lattice drawing belongs only to part (iii).",
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed",
+    "sourcePages": [
+      {
+        "page": 10,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper10.png",
+        "sha256": "921baeb419751e19b66c06b8f1c20816b1e4b8d2bfaa7b1406b98bca6228946b"
+      }
+    ]
+  },
+  "pc-2026-ol-q3-a-iii": {
+    "question": "Calculate n, the refractive index of the glass block.",
+    "reason": "The exact air-to-glass context and both incidence/refraction angles are in the text; the previous A/B/C identification labels are not needed.",
+    "sourcePages": [
+      {
+        "page": 4,
+        "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2026-ol-paper4.png",
+        "sha256": "f21f2435cb035cfe38a097232544e4370d77230d7ab0774bf08e6fff4628908c"
+      }
+    ],
+    "status": "source reviewed: remove unrelated picture after retaining exact own context; actual cut/replacement/app review still owed"
+  }
+}
