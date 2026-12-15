@@ -77,6 +77,10 @@ def join_lines(lines, verse=False):
             # an answer box between two lines of the ask (2023 HL Q1 "Title of film:" between "Choose a film you
             # have studied." and "Choose two of the tips ..."; HL Q8's "Step 1: ..." opening the next page's box)
             out += '\n\n' + t
+        elif prev.y1 and l.y0 - prev.y1 > 12 and out.endswith('.') and t[:1].islower():
+            # a printed text to work on, set off by a blank line: no sentence of the ask starts lower-case
+            # (2023 HL Q9 "tell me a story jane implored ..." under "... three lines of direct speech.")
+            out += '\n\n' + t
         elif t.startswith(('•', '- ')) or verse or out.endswith(('’', ':')) and t[:1].isupper() or after_list:
             # a list item; or the instruction printed at the margin under a bullet list (2025 HL Q9 "Write the text ...")
             out += '\n' + t
