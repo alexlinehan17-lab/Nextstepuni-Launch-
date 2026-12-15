@@ -128,7 +128,7 @@ describe('My Direction on a phone', () => {
   });
 
   test('an idea the student has achieved says so, with every mark reached', () => {
-    const items = [{ id: 'freedom', state: 'achieved' as const }];
+    const items = [{ id: 'freedom', state: 'achieved' as const, source: 'onboarding' as const, addedAt: '2026-12-01', updatedAt: '2026-12-01' }];
     render(<PhoneMyDirection quote="Keep my options open" loaded items={items} labels={new Map([['freedom', { label: 'Having Real Choices' }]])} states={[{ id: 'curious', label: 'Curious' }]} onState={vi.fn()} onBack={vi.fn()} onEditNorthStar={vi.fn()} />);
     expect(screen.getByRole('button', { name: 'Having Real Choices: Achieved. Change' })).toBeInTheDocument();
   });
