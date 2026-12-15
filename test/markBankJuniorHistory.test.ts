@@ -17,7 +17,7 @@ import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
 
 const ROOT = resolve(__dirname, '..');
 type AuthoredRow = { marks: number; route?: string; alone?: boolean };
-type Authored = { id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[]; rows: AuthoredRow[] };
+type Authored = { id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[]; rows: AuthoredRow[]; stem?: string; sourceMaterial?: unknown };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-history.json'), 'utf8'));
 const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-history.json'), 'utf8'));
 
@@ -43,6 +43,20 @@ describe('Junior Cycle History deck', () => {
       expect(perQuestion.reduce((a, b) => a + b, 0)).toBe(360);
     });
   }
+
+  // A card's introduction never sends the student to a source the card does not show (desk, 15 Dec 2026): the
+  // sentence that points at it is left out, and the other printed sentences are kept as printed.
+  const SOURCE = '(?:account|cartoon|sources?|extracts?|photographs?|posters?|maps?|documents?|pictures?|images?|illustrations?|timeline|letters?|speech|diary|table|text|diagram)';
+  const POINTS_AT = new RegExp(`\\bfollowing ${SOURCE}\\b|\\b${SOURCE} (?:below|above|on the (?:previous|next|opposite) page)\\b`, 'i');
+  it('a card with no source attached has no sentence in its introduction that points at one', () => {
+    expect(POINTS_AT.test('Read the following account and answer the questions which follow.')).toBe(true);
+    expect(POINTS_AT.test('Look at the sources below and answer the questions.')).toBe(true);
+    const pointing = authored
+      .filter(card => !card.sourceMaterial && card.stem)
+      .filter(card => card.stem!.split(/(?<=[.?!])\s+|\n/).some(sentence => POINTS_AT.test(sentence)))
+      .map(card => card.id);
+    expect(pointing).toEqual([]);
+  });
 
   it('every built card is the authored card, filed under History topics in the Topic Atlas', async () => {
     const built = await loadCards('jc-history', 'common');

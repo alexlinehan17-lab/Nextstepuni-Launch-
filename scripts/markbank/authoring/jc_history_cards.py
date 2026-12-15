@@ -89,8 +89,13 @@ def slug(text, words=6):
 def source_material(year, src):
     x0, y0, x1, y1 = src['box']
     region = {'p': src['p'], 'r': [round(x0 / PAGE_W, 3), round(y0 / PAGE_H, 3), round(x1 / PAGE_W, 3), round(y1 / PAGE_H, 3)]}
-    return {'kind': src['kind'], 'label': src['label'], 'title': src['title'], 'pages': [src['p']], 'regions': [region],
-            'attribution': ATTRIBUTION.format(year=year), 'presentationNote': NOTE[src['kind']]}
+    out = {'kind': src['kind'], 'label': src['label'], 'title': src['title'], 'pages': [src['p']], 'regions': [region],
+           'attribution': ATTRIBUTION.format(year=year), 'presentationNote': NOTE[src['kind']]}
+    if src.get('inline'):
+        # Drawn on the card under the question: a box or table the part's words send the student to as "reading"
+        # ("the explanations given in the box below"), which the picture rules leave behind a button.
+        out = {'kind': out['kind'], 'displayInline': True, **{k: v for k, v in out.items() if k != 'kind'}}
+    return out
 
 
 def make_row(spec, ids):
@@ -148,7 +153,10 @@ def build(year):
             qtext = leaf[(q, parts[0])]['text']
         else:
             qtext = '\n'.join(f'({p}) ' + leaf[(q, p)]['text'] for p in parts)
-        for line in qtext.split('\n') + qs['stem']:
+        # A card's introduction is its question's, unless the card names its own: a sentence that points at a
+        # source the card does not show is left out, and a part with its own introduction takes none.
+        stem = spec['stem'] if 'stem' in spec else qs['stem']
+        for line in qtext.split('\n') + stem:
             words = re.sub(r'^\([a-z]\) ', '', line).split(SEP)[0]
             if not found(words, pforms):
                 refusals.append(f'{cid}: not in the paper: {line[:90]}')
@@ -182,8 +190,10 @@ def build(year):
         card = {
             'id': cid, 'subjectId': SUBJECT, 'year': year, 'level': 'common', 'section': f'Q{q}', 'questionRef': ref,
             'topicId': spec['topic'], 'conceptId': spec.get('concept') or f'{SUBJECT}-' + slug(ask),
-            'questionText': qtext, 'stem': '\n'.join(qs['stem']),
+            'questionText': qtext,
         }
+        if stem:
+            card['stem'] = '\n'.join(stem)
         srcs = [source_material(year, qs['sources'][s]) for s in spec['sources']]
         if srcs:
             card['sourceMaterial'] = srcs[0]
