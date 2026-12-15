@@ -8,7 +8,7 @@
   "questionRef": "2026 HL Q1(a)",
   "topicId": "jc-english-1-0",
   "conceptId": "jc-english-reviewer-suggest-presentation-characters-planet-arrakis",
-  "questionText": "Why does the reviewer suggest that the presentation of characters on the planet of Arrakis is strange?",
+  "questionText": "Why does the reviewer suggest that the presentation of characters on the planet of Arrakis is strange?\nit does not feel like the characters belong there\nthe characters show no physical signs of the heat\ncharacters seem lost in the desert location",
   "stem": "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -80,7 +80,7 @@
   "questionRef": "2026 HL Q1(b)",
   "topicId": "jc-english-1-0",
   "conceptId": "jc-english-word-describes-reviewer-opinion-chani-actions",
-  "questionText": "Which word describes the reviewer’s opinion on Chani’s actions best?",
+  "questionText": "Which word describes the reviewer’s opinion on Chani’s actions best?\nspiteful\nloving\nconfusing",
   "stem": "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -152,7 +152,7 @@
   "questionRef": "2026 HL Q1(c)",
   "topicId": "jc-english-1-0",
   "conceptId": "jc-english-reviewer-mixed-opinions-film",
-  "questionText": "Why does the reviewer have ‘mixed’ opinions on the film?",
+  "questionText": "Why does the reviewer have ‘mixed’ opinions on the film?\nthe director used poor visual effects\nthe dialogue was not engaging\nthe plot was too different compared to the book version",
   "stem": "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -224,7 +224,7 @@
   "questionRef": "2026 HL Q1(d)",
   "topicId": "jc-english-1-0",
   "conceptId": "jc-english-reviewer-harshest-criticism-film",
-  "questionText": "What is the reviewer’s harshest criticism of the film?",
+  "questionText": "What is the reviewer’s harshest criticism of the film?\nthe Harkonnen spice vessels had poor visual effects\nthe film needed better editing to condense the story\nthe character of Paul was not on screen for enough time",
   "stem": "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -296,7 +296,7 @@
   "questionRef": "2026 HL Q1(e)",
   "topicId": "jc-english-1-0",
   "conceptId": "jc-english-word-describes-reviewer-overall-tone-verdict",
-  "questionText": "Which word describes the reviewer’s overall tone in the verdict of the film best?",
+  "questionText": "Which word describes the reviewer’s overall tone in the verdict of the film best?\ncomplimentary\ndisappointed\nunderwhelmed",
   "stem": "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -1478,7 +1478,7 @@
      ]
     }
    ],
-   "attribution": "Cullen, Emily. ‘Envoi in Chalk’. Conditional Perfect. Inverin, County Galway: Doire Press, 2019.. As printed in the SEC Junior Cycle English 2026 Higher Level paper — © State Examinations Commission.",
+   "attribution": "Cullen, Emily. ‘Envoi in Chalk’. Conditional Perfect. Inverin, County Galway: Doire Press, 2019. As printed in the SEC Junior Cycle English 2026 Higher Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "rubric",
@@ -1921,7 +1921,7 @@
      ]
     }
    ],
-   "attribution": "https://i.pinimg.com/736x/d3/0e/f3/d30ef3de0b95519ec71c70724d9a1782.jpg. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "rubric",
@@ -2013,7 +2013,7 @@
      ]
     }
    ],
-   "attribution": "https://i.pinimg.com/736x/d3/0e/f3/d30ef3de0b95519ec71c70724d9a1782.jpg. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "rubric",
@@ -2105,7 +2105,7 @@
      ]
     }
    ],
-   "attribution": "https://i.pinimg.com/736x/d3/0e/f3/d30ef3de0b95519ec71c70724d9a1782.jpg. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "rubric",
@@ -2207,7 +2207,7 @@
      ]
     }
    ],
-   "attribution": "https://i.pinimg.com/736x/d3/0e/f3/d30ef3de0b95519ec71c70724d9a1782.jpg. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -2255,7 +2255,7 @@
      ]
     }
    ],
-   "attribution": "https://i.pinimg.com/736x/d3/0e/f3/d30ef3de0b95519ec71c70724d9a1782.jpg. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "rubric",
@@ -2410,7 +2410,7 @@
   "questionRef": "2026 OL Q3(a)",
   "topicId": "jc-english-2-3",
   "conceptId": "jc-english-words-appear-bold-extract-printed-page",
-  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nAlmost",
+  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nAlmost\nnever\nnearly\nover",
   "sourceMaterial": {
    "kind": "source-text",
    "label": "Section B",
@@ -2429,7 +2429,7 @@
      ]
     }
    ],
-   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Alan Nolan. Molly Malone & Bram Stoker in The Riddle of the Disappearing Dickens. Dublin: The O’Brien Press. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -2471,7 +2471,7 @@
   "questionRef": "2026 OL Q3(b)",
   "topicId": "jc-english-2-3",
   "conceptId": "jc-english-words-appear-bold-extract-printed-page-q3-b",
-  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nEmbark",
+  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nEmbark\nstare\nstart\nstop",
   "sourceMaterial": {
    "kind": "source-text",
    "label": "Section B",
@@ -2490,7 +2490,7 @@
      ]
     }
    ],
-   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Alan Nolan. Molly Malone & Bram Stoker in The Riddle of the Disappearing Dickens. Dublin: The O’Brien Press. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -2532,7 +2532,7 @@
   "questionRef": "2026 OL Q3(c)",
   "topicId": "jc-english-2-3",
   "conceptId": "jc-english-words-appear-bold-extract-printed-page-q3-c",
-  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nMission",
+  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nMission\nchance\ntime\npurpose",
   "sourceMaterial": {
    "kind": "source-text",
    "label": "Section B",
@@ -2551,7 +2551,7 @@
      ]
     }
    ],
-   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Alan Nolan. Molly Malone & Bram Stoker in The Riddle of the Disappearing Dickens. Dublin: The O’Brien Press. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -2593,7 +2593,7 @@
   "questionRef": "2026 OL Q3(d)",
   "topicId": "jc-english-2-3",
   "conceptId": "jc-english-words-appear-bold-extract-printed-page-q3-d",
-  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nSelected",
+  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nSelected\nchosen\nforgotten\nignored",
   "sourceMaterial": {
    "kind": "source-text",
    "label": "Section B",
@@ -2612,7 +2612,7 @@
      ]
     }
    ],
-   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Alan Nolan. Molly Malone & Bram Stoker in The Riddle of the Disappearing Dickens. Dublin: The O’Brien Press. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -2654,7 +2654,7 @@
   "questionRef": "2026 OL Q3(e)",
   "topicId": "jc-english-2-3",
   "conceptId": "jc-english-words-appear-bold-extract-printed-page-q3-e",
-  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nDesired",
+  "questionText": "The following words appear in bold in the extract printed on page 8. For each option, tick ✓the box that shows the meaning of the word as it is used in the passage. Tick one box only in each case.\nDesired\nregretted\nwanted\nhated",
   "sourceMaterial": {
    "kind": "source-text",
    "label": "Section B",
@@ -2673,7 +2673,7 @@
      ]
     }
    ],
-   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Alan Nolan. Molly Malone & Bram Stoker in The Riddle of the Disappearing Dickens. Dublin: The O’Brien Press. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -2734,7 +2734,7 @@
      ]
     }
    ],
-   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Alan Nolan. Molly Malone & Bram Stoker in The Riddle of the Disappearing Dickens. Dublin: The O’Brien Press. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "rubric",
@@ -2825,7 +2825,7 @@
      ]
     }
    ],
-   "attribution": "https://www.vecteezy.com/free-vector/horse-carriage-silhouette. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Alan Nolan. Molly Malone & Bram Stoker in The Riddle of the Disappearing Dickens. Dublin: The O’Brien Press. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "rubric",
@@ -3268,7 +3268,7 @@
   "questionRef": "2026 OL Q7(a)",
   "topicId": "jc-english-1-3",
   "conceptId": "jc-english-lay-carpet-rich-rare-beneath-trees",
-  "questionText": "‘To lay a carpet, rich and rare,\nBeneath the trees without a care’",
+  "questionText": "‘To lay a carpet, rich and rare,\nBeneath the trees without a care’\nsimile\nend rhyme\nsibilance",
   "stem": "In each case below, tick ✓ the box that identifies the correct poetic technique as used in the poem. Tick one box only in each case.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -3288,7 +3288,7 @@
      ]
     }
    ],
-   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Elsie N. Brady, “Leaves”. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -3330,7 +3330,7 @@
   "questionRef": "2026 OL Q7(b)",
   "topicId": "jc-english-1-3",
   "conceptId": "jc-english-content-sleep-work-well-done",
-  "questionText": "‘Content to sleep, their work well done’",
+  "questionText": "‘Content to sleep, their work well done’\npersonification\nend rhyme\nsibilance",
   "stem": "In each case below, tick ✓ the box that identifies the correct poetic technique as used in the poem. Tick one box only in each case.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -3350,7 +3350,7 @@
      ]
     }
    ],
-   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Elsie N. Brady, “Leaves”. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -3392,7 +3392,7 @@
   "questionRef": "2026 OL Q7(c)",
   "topicId": "jc-english-1-3",
   "conceptId": "jc-english-twisting-turning",
-  "questionText": "‘Twisting, turning…’",
+  "questionText": "‘Twisting, turning…’\nonomatopoeia\nassonance\nalliteration",
   "stem": "In each case below, tick ✓ the box that identifies the correct poetic technique as used in the poem. Tick one box only in each case.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -3412,7 +3412,7 @@
      ]
     }
    ],
-   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Elsie N. Brady, “Leaves”. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -3454,7 +3454,7 @@
   "questionRef": "2026 OL Q7(d)",
   "topicId": "jc-english-1-3",
   "conceptId": "jc-english-trees-stand-stark",
-  "questionText": "‘… trees stand stark…’",
+  "questionText": "‘… trees stand stark…’\nenjambment\nsimile\nsibilance",
   "stem": "In each case below, tick ✓ the box that identifies the correct poetic technique as used in the poem. Tick one box only in each case.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -3474,7 +3474,7 @@
      ]
     }
    ],
-   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Elsie N. Brady, “Leaves”. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -3516,7 +3516,7 @@
   "questionRef": "2026 OL Q7(e)",
   "topicId": "jc-english-1-3",
   "conceptId": "jc-english-wait-like-children-snow",
-  "questionText": "‘To wait, like children, for the snow’",
+  "questionText": "‘To wait, like children, for the snow’\nsimile\nrepetition\nonomatopoeia",
   "stem": "In each case below, tick ✓ the box that identifies the correct poetic technique as used in the poem. Tick one box only in each case.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -3536,7 +3536,7 @@
      ]
     }
    ],
-   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Elsie N. Brady, “Leaves”. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -3598,7 +3598,7 @@
      ]
     }
    ],
-   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Elsie N. Brady, “Leaves”. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "rubric",
@@ -3690,7 +3690,7 @@
      ]
     }
    ],
-   "attribution": "https://www.elitetreecare.com/2017/09/3-early-leaf-drop-factors/. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "Elsie N. Brady, “Leaves”. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "rubric",
@@ -3919,7 +3919,7 @@
   "questionRef": "2026 OL Q10(a)",
   "topicId": "jc-english-1-0",
   "conceptId": "jc-english-jesse-sometimes-comes-swimming-pool-looks",
-  "questionText": "Jesse sometimes comes to the swimming pool and looks at the moon.",
+  "questionText": "Jesse sometimes comes to the swimming pool and looks at the moon.\nTrue\nFalse",
   "stem": "Based on your reading of the drama extract, on pages 20 and 21, decide if each of the five statements below are true or false. Choose the correct answer by placing a tick ✓ in the appropriate box.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -3949,7 +3949,7 @@
      ]
     }
    ],
-   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "When We Imagine, by Joseph Arnone. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -3990,7 +3990,7 @@
   "questionRef": "2026 OL Q10(b)",
   "topicId": "jc-english-1-0",
   "conceptId": "jc-english-before-particular-night-felix-regularly-let",
-  "questionText": "Before this particular night, Felix regularly let his mind wander and imagine things.",
+  "questionText": "Before this particular night, Felix regularly let his mind wander and imagine things.\nTrue\nFalse",
   "stem": "Based on your reading of the drama extract, on pages 20 and 21, decide if each of the five statements below are true or false. Choose the correct answer by placing a tick ✓ in the appropriate box.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -4020,7 +4020,7 @@
      ]
     }
    ],
-   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "When We Imagine, by Joseph Arnone. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -4061,7 +4061,7 @@
   "questionRef": "2026 OL Q10(c)",
   "topicId": "jc-english-1-0",
   "conceptId": "jc-english-first-felix-very-excited-get-float",
-  "questionText": "At first, Felix is very excited to get on the float.",
+  "questionText": "At first, Felix is very excited to get on the float.\nTrue\nFalse",
   "stem": "Based on your reading of the drama extract, on pages 20 and 21, decide if each of the five statements below are true or false. Choose the correct answer by placing a tick ✓ in the appropriate box.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -4091,7 +4091,7 @@
      ]
     }
    ],
-   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "When We Imagine, by Joseph Arnone. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -4132,7 +4132,7 @@
   "questionRef": "2026 OL Q10(d)",
   "topicId": "jc-english-1-0",
   "conceptId": "jc-english-jesse-asks-felix-imagine-own-beach",
-  "questionText": "Jesse asks Felix to imagine his own beach.",
+  "questionText": "Jesse asks Felix to imagine his own beach.\nTrue\nFalse",
   "stem": "Based on your reading of the drama extract, on pages 20 and 21, decide if each of the five statements below are true or false. Choose the correct answer by placing a tick ✓ in the appropriate box.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -4162,7 +4162,7 @@
      ]
     }
    ],
-   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "When We Imagine, by Joseph Arnone. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -4203,7 +4203,7 @@
   "questionRef": "2026 OL Q10(e)",
   "topicId": "jc-english-1-0",
   "conceptId": "jc-english-jesse-felix-enjoy-time-together-evening",
-  "questionText": "Jesse and Felix enjoy their time together that evening.",
+  "questionText": "Jesse and Felix enjoy their time together that evening.\nTrue\nFalse",
   "stem": "Based on your reading of the drama extract, on pages 20 and 21, decide if each of the five statements below are true or false. Choose the correct answer by placing a tick ✓ in the appropriate box.",
   "sourceMaterial": {
    "kind": "source-text",
@@ -4233,7 +4233,7 @@
      ]
     }
    ],
-   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "When We Imagine, by Joseph Arnone. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "question",
@@ -4303,7 +4303,7 @@
      ]
     }
    ],
-   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "When We Imagine, by Joseph Arnone. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "rubric",
@@ -4438,7 +4438,7 @@
      ]
     }
    ],
-   "attribution": "When We Imagine, by Joseph Arnone.. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
+   "attribution": "When We Imagine, by Joseph Arnone. As printed in the SEC Junior Cycle English 2026 Ordinary Level paper — © State Examinations Commission.",
    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
   },
   "kind": "rubric",

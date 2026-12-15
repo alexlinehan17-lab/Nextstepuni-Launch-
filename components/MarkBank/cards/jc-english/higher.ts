@@ -35,7 +35,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2026-hl-q1-a", topicId: "jc-english-1-0", conceptId: "jc-english-reviewer-suggest-presentation-characters-planet-arrakis",
     section: "A", questionRef: "2026 HL Q1(a)",
     stem: "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
-    questionText: "Why does the reviewer suggest that the presentation of characters on the planet of Arrakis is strange?",
+    questionText: "Why does the reviewer suggest that the presentation of characters on the planet of Arrakis is strange?\nit does not feel like the characters belong there\nthe characters show no physical signs of the heat\ncharacters seem lost in the desert location",
     questionChoices: ["it does not feel like the characters belong there","the characters show no physical signs of the heat","characters seem lost in the desert location"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -81,7 +81,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2026-hl-q1-b", topicId: "jc-english-1-0", conceptId: "jc-english-word-describes-reviewer-opinion-chani-actions",
     section: "A", questionRef: "2026 HL Q1(b)",
     stem: "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
-    questionText: "Which word describes the reviewer’s opinion on Chani’s actions best?",
+    questionText: "Which word describes the reviewer’s opinion on Chani’s actions best?\nspiteful\nloving\nconfusing",
     questionChoices: ["spiteful","loving","confusing"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -127,7 +127,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2026-hl-q1-c", topicId: "jc-english-1-0", conceptId: "jc-english-reviewer-mixed-opinions-film",
     section: "A", questionRef: "2026 HL Q1(c)",
     stem: "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
-    questionText: "Why does the reviewer have ‘mixed’ opinions on the film?",
+    questionText: "Why does the reviewer have ‘mixed’ opinions on the film?\nthe director used poor visual effects\nthe dialogue was not engaging\nthe plot was too different compared to the book version",
     questionChoices: ["the director used poor visual effects","the dialogue was not engaging","the plot was too different compared to the book version"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -173,7 +173,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2026-hl-q1-d", topicId: "jc-english-1-0", conceptId: "jc-english-reviewer-harshest-criticism-film",
     section: "A", questionRef: "2026 HL Q1(d)",
     stem: "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
-    questionText: "What is the reviewer’s harshest criticism of the film?",
+    questionText: "What is the reviewer’s harshest criticism of the film?\nthe Harkonnen spice vessels had poor visual effects\nthe film needed better editing to condense the story\nthe character of Paul was not on screen for enough time",
     questionChoices: ["the Harkonnen spice vessels had poor visual effects","the film needed better editing to condense the story","the character of Paul was not on screen for enough time"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -219,7 +219,7 @@ export const CARDS: SecCard[] = [
     id: "jc-english-2026-hl-q1-e", topicId: "jc-english-1-0", conceptId: "jc-english-word-describes-reviewer-overall-tone-verdict",
     section: "A", questionRef: "2026 HL Q1(e)",
     stem: "Answer the following questions by putting a tick (✓) in the relevant box. Tick one box only for each question.",
-    questionText: "Which word describes the reviewer’s overall tone in the verdict of the film best?",
+    questionText: "Which word describes the reviewer’s overall tone in the verdict of the film best?\ncomplimentary\ndisappointed\nunderwhelmed",
     questionChoices: ["complimentary","disappointed","underwhelmed"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -1078,7 +1078,7 @@ export const CARDS: SecCard[] = [
                       ]
                 }
           ],
-          "attribution": "Cullen, Emily. ‘Envoi in Chalk’. Conditional Perfect. Inverin, County Galway: Doire Press, 2019.. As printed in the SEC Junior Cycle English 2026 Higher Level paper — © State Examinations Commission.",
+          "attribution": "Cullen, Emily. ‘Envoi in Chalk’. Conditional Perfect. Inverin, County Galway: Doire Press, 2019. As printed in the SEC Junior Cycle English 2026 Higher Level paper — © State Examinations Commission.",
           "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
     },
   } as SecCard,

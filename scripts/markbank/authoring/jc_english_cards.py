@@ -95,7 +95,13 @@ def region(rect, w, h, pad=6):
 
 def ack_for(paper_text_pages, key):
     """The 'Texts' acknowledgement the paper prints for a page key ("p.8"), without its web address."""
+    texts = False
     for line in paper_text_pages:
+        if line.strip() == 'Texts':
+            texts = True  # the acknowledgements list Images first, then Texts: a text's source is under Texts
+            continue
+        if not texts:
+            continue
         m = re.match(r'^[Pp]\.\s*' + re.escape(key.split('.', 1)[1]) + r'\s*,\s*(.+)$', line)
         if m:
             return re.split(r'\s+-\s+https?://|,\s*https?://|\s+https?://', m.group(1))[0].strip().rstrip(',')
@@ -130,13 +136,15 @@ def build(year, crops_dir=None):
             src = src_regions[sec]
             lifted(spec['title'], 'paper', f'{address} source title')
             ack = ack_for(ack_lines, spec['ack'])
-            if not ack:
+            if ack is None:
                 refusals.append(f'{address}: no acknowledgement printed for {spec["ack"]}')
+            elif ack.startswith('http'):
+                ack = ''  # the paper acknowledges this one by web address only (2026 OL p.3): no name to show
             regions = [{'p': r['p'], 'r': region((50, r['y0'] + 4, 545, r['y1']), r['w'], r['h'])} for r in src['regions']]  # 2 above: never the furniture line
             return {
                 'kind': spec['kind'], 'label': spec['label'], 'title': spec['title'],
                 'pages': [r['p'] for r in src['regions']], 'regions': regions,
-                'attribution': f'{ack}. As printed in the SEC Junior Cycle English {year} {lw} Level paper — © State Examinations Commission.',
+                'attribution': f'{ack.rstrip(".") + ". " if ack else ""}As printed in the SEC Junior Cycle English {year} {lw} Level paper — © State Examinations Commission.',
                 'presentationNote': 'The printed material this question is about, exactly as the examination set it, cut where the questions begin.',
             }
 
@@ -211,6 +219,9 @@ def build(year, crops_dir=None):
                     for o in opts:
                         lifted(o, 'paper', f'{cid} option')
                     lifted(a['tick'], 'scheme', f'{cid} ticked option')
+                    # The session screen shows printed options only on French cards, so the options also stand
+                    # in the question's words, one to a line, as the paper prints them under the ask.
+                    base['questionText'] = base['questionText'] + '\n' + '\n'.join(opts)
                     card = dict(base, kind='question', questionChoices=opts, totalMarks=each,
                                 tariffModel={'kind': 'fixed'},
                                 rows=[{'id': f'{address}-1', 'kind': 'point', 'verbatim': a['tick'], 'marks': each}],
