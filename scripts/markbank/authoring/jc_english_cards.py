@@ -70,8 +70,13 @@ def join_lines(lines, verse=False):
     for i, l in enumerate(lines):
         t = l.text
         after_list = i and lines[i - 1].text.startswith('•') and not t.startswith('•') and l.x0 < lines[i - 1].x0 - 10
+        prev = lines[i - 1] if i else None
         if not out:
             out = t
+        elif prev.y1 and (l.page != prev.page or l.y0 - prev.y1 > 40):
+            # an answer box between two lines of the ask (2023 HL Q1 "Title of film:" between "Choose a film you
+            # have studied." and "Choose two of the tips ..."; HL Q8's "Step 1: ..." opening the next page's box)
+            out += '\n\n' + t
         elif t.startswith(('•', '- ')) or verse or out.endswith(('’', ':')) and t[:1].isupper() or after_list:
             # a list item; or the instruction printed at the margin under a bullet list (2025 HL Q9 "Write the text ...")
             out += '\n' + t
@@ -104,6 +109,15 @@ def ack_for(paper_text_pages, key, kind='text'):
     "Text credits" (2025 HL) and "Text page 13, Name" / "Image on page 15 https://..." (2025 OL). A line that is
     only a web address gives that address, which the card leaves out."""
     under = False
+    if key.startswith('by:'):
+        # 2023 lists its texts by author with no page ("McGough, Roger. An Apology. Collected Poems. London: Penguin
+        # Books, 2004"): the line that starts with the name, without the web address it ends on
+        for line in paper_text_pages:
+            if line.strip() in ACK_HEADS['text'] + ACK_HEADS['image']:
+                under = line.strip() in ACK_HEADS[kind]
+            elif under and line.strip().startswith(key[3:]):
+                return re.sub(r'[:,]?\s*(?:https?://|www\.)\S*$|:\s*[\w-]+(?:\.[\w-]+)+$', '', line.strip())
+        return None
     page = key.split('.', 1)[1].strip()
     for i, line in enumerate(paper_text_pages):
         if line.strip() in ACK_HEADS['text'] + ACK_HEADS['image']:
@@ -111,6 +125,12 @@ def ack_for(paper_text_pages, key, kind='text'):
             continue
         if not under:
             continue
+        m = re.match(r'^Images? on page ' + re.escape(page) + r':\s*(.+)$', line.strip())
+        if m:
+            # 2023: "Image on page 22: Man in Hole (adapted from): www.washingtonpost.com", "Images on page 24:
+            # shutterstock.com; stayglam.com": what stands before the addresses, or nothing when only addresses
+            pieces = [re.sub(r':?\s*(?:https?://|www\.)\S*$', '', x.strip()) for x in re.split(r'[;,]', m.group(1))]
+            return '; '.join(x for x in pieces if x and not re.fullmatch(r'[\w-]+(\.[\w-]+)+(/\S*)?', x))
         m = re.match(r'^(?:[Pp]\.\s*|Text page\s+|Image on page\s+)' + re.escape(page) + r'(?!\d)(?:\s+and\s+\d+)?'
                      r'\s*[,.]?\s*(.+)$', line.strip())
         if m:
@@ -144,6 +164,8 @@ def ack_for(paper_text_pages, key, kind='text'):
 
 def credit(ack):
     """The name an acknowledgement gives, or '' when it prints a web address only."""
+    if ack and ack.endswith('.\u201d'):
+        return ack + ' '  # 2023 OL: Hoban, Russell. \u201cSummer Goes.\u201d
     return '' if not ack or re.match(r'^(https?://|www\.)', ack) else ack.rstrip('.') + '. '
 
 
@@ -180,7 +202,7 @@ def build(year, crops_dir=None):
             spec = cfg['sources'][sec]
             src = {'regions': [own_page(p) for p in spec['pages']]} if 'pages' in spec else src_regions[sec]
             lifted(spec['title'], 'paper', f'{address} source title')
-            ack = ack_for(ack_lines, spec['ack'])
+            ack = ack_for(ack_lines, spec['ack'], spec.get('ackKind', 'text'))  # 2023 OL credits its poster under Images only
             if ack is None:
                 refusals.append(f'{address}: no acknowledgement printed for {spec["ack"]}')
             regions = [{'p': r['p'], 'r': region((50, r['y0'] + 4, 545, r['y1']), r['w'], r['h'])} for r in src['regions']]  # 2 above: never the furniture line
@@ -218,6 +240,9 @@ def build(year, crops_dir=None):
                                                                        join_lines(text_lines[lead:], verse=verse))
                         question_text = '\n'.join(LEADS[f'{SUBJECT}-{year}-{tok}-{address}'])
                     stem = join_lines(q['stemLines']) if q['stemLines'] else None
+                    rng = re.match(r'In the case of parts \(([a-h])\) to \(([a-h])\)', stem or '')
+                    if rng and not rng.group(1) <= address.rsplit('-', 1)[-1] <= rng.group(2):
+                        stem = None  # 2023 HL Q6: the tick instruction is for (a) to (c); (d) and (e) are not its
                     pieces = [question_text] + ([stem] if stem else [])
                     if stem and any(len(' '.join(p_['text']).strip()) < 8 for p_ in q['parts']):
                         # The part prints one word under the question's instruction (2026 OL Q3(a) "Almost"): a
@@ -230,7 +255,7 @@ def build(year, crops_dir=None):
                     stem = None
                     pieces = [question_text]
                 for t in pieces:
-                    for para in t.split('\n') if part and part.get('lead') else [t]:
+                    for para in t.split('\n') if part and part.get('lead') else t.split('\n\n'):
                         lifted(para, 'paper', cid)
                 own_text[address] = question_text
                 base = {
@@ -255,8 +280,8 @@ def build(year, crops_dir=None):
                     refusals.append(f'{cid}: no filing')
                     continue
                 base['topicId'] = filing[0]
-                if filing[1]:
-                    base['additionalTopicIds'] = [filing[1]]
+                if seconds(filing):
+                    base['additionalTopicIds'] = seconds(filing)
                 for sec, asks in cfg['uses'].items():
                     if address in asks:
                         base['sourceMaterial'] = source_material(sec, cid)
@@ -300,7 +325,7 @@ def build(year, crops_dir=None):
                     for o in opts:
                         lifted(o, 'paper', f'{cid} option')
                     # the scheme sets its tick mid-way down a two-line option (2024 HL Q1(d), (e)): read past it
-                    if flat(a['tick']) not in flat(scheme_flat.replace('\u2713', ' ')):
+                    if flat(a['tick']).lower() not in flat(scheme_flat.replace('\u2713', ' ')).lower():  # 2023 OL Q12(c): the scheme capitalises "Nineteen sixty-nine"
                         refusals.append(f'{cid} ticked option: not found on the scheme: {a["tick"][:90]!r}')
                     # The session screen shows printed options only on French cards, so the options also stand
                     # in the question's words, one to a line, as the paper prints them under the ask.
@@ -318,7 +343,8 @@ def build(year, crops_dir=None):
                         lifted(r['line'], 'scheme', f'{cid} row')
                         row = {'id': f'{address}-{i}', 'kind': 'criterion', 'verbatim': r['verbatim'], 'marks': r['marks']}
                         if r['note']:
-                            m = re.fullmatch(r'\((\d+) marks? for each (.+)\)', r['note'])
+                            m = (re.fullmatch(r'\((\d+) marks? for each (.+)\)', r['note'])
+                                 or re.fullmatch(r'\((\d+)(?: \+ \1)+\)', r['note']))  # 2023 OL Q1(a) "(1 + 1)" over "any two nouns"
                             if not m:
                                 refusals.append(f'{cid}: unread row note {r["note"]!r}')
                             else:
@@ -385,6 +411,15 @@ def build(year, crops_dir=None):
                                'what can earn credit, not a checklist.')
                     criteria = [{'id': 'impression', 'label': label_line, 'maxMarks': ex, 'permittedMarks': permitted,
                                  'guidance': lines, **({'bands': gband} if bands else {})}]
+                    if any(b.get('ladder') for b in a['bands'] or []):
+                        # 2023 OL Q13(a): "Award 1 mark for standard response.  Award 2 marks for candidate who
+                        # attempts something more eye-catching." 0, 1 and 2 are the whole ladder: the sentences
+                        # head the guidance, as printed, and the answer takes one of them or nothing
+                        criteria[0].pop('bands')
+                        criteria[0]['permittedMarks'] = list(range(ex + 1))
+                        criteria[0]['guidance'] = [b['label'] for b in a['bands']] + criteria[0]['guidance']
+                        own = ('The scheme prints a mark for each kind of answer: give your answer the one that fits '
+                               'it, or 0 if it fits neither.')
                     per = re.search(r'\bmarks per (\w+)\.?$', imp or '')
                     if per and not bands:
                         # "Mark by impression Ex 5 marks per term." (2025 HL Q2): the indicative material heads
@@ -774,6 +809,12 @@ def write_crops(year, leaves, cards, out_dir):
     return paths
 
 
+def seconds(filing):
+    """A filing's second topics: one id, or a list where two apply (2023 HL Q7: a talk, a set form, on the
+    studied play or a novel), or none."""
+    return [] if not filing[1] else filing[1] if isinstance(filing[1], list) else [filing[1]]
+
+
 def update_tags(year, question_tags):
     tags = json.load(open(TAGS))
     tags = [t for t in tags if t['year'] != year]
@@ -784,7 +825,7 @@ def update_tags(year, question_tags):
         for n in qs:
             counts = {}
             for f in question_tags[(level, n)]:
-                for t in [f[0]] + ([f[1]] if f[1] else []):
+                for t in [f[0]] + seconds(f):
                     counts[t] = counts.get(t, 0) + (2 if t == f[0] else 1)
             ranked = sorted(counts, key=lambda t: (-counts[t], t))
             item = {'n': str(n), 'primary': ranked[0]}
@@ -872,7 +913,7 @@ def main():
         with open(os.path.join(lane, 'first-reading.tsv'), 'w') as fh:
             for l in leaves:
                 f = l['filing']
-                fh.write(f"{l['card']}\t{f[0]}{',' + f[1] if f[1] else ''}\t{f[2]}\n")
+                fh.write(f"{l['card']}\t{','.join([f[0]] + seconds(f))}\t{f[2]}\n")
 
 
 if __name__ == '__main__':
