@@ -507,6 +507,8 @@ export const hostedAnswersUrl = (year: number, fileid: string) =>
  * The reviewed whole-question maps serve Atlas cards and their focused reader;
  * the full-paper maps retain every reading part plus the three written tasks. */
 export const HOSTED_TOPIC_ANSWER_OVERRIDES = new Set([
+  // Mandarin's legacy map calls printed Q6 '5'; Atlas uses the printed question numbers.
+  'mandarin-chinese|2025|LC566GLP000EV.pdf',
   // Written questions have separate legacy-paragraph and Atlas identities.
   'portuguese|2023|LC018ALP000EV.pdf',
   'portuguese|2023|LC018ALP000IV.pdf',

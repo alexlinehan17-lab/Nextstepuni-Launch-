@@ -1,0 +1,812 @@
+{
+ "year": 2025,
+ "level": "ol",
+ "listeningRule": "Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.",
+ "listeningInstruction": "Questions to be answered in English, not necessarily in complete sentences.",
+ "cards": [
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    1,
+    null,
+    null
+   ],
+   "page": 4,
+   "schemePage": 7,
+   "intro": "You will hear a conversation between Lily and Adam.",
+   "question": "How does Lily get to the park?",
+   "choices": [
+    "by bike",
+    "by bus",
+    "by train"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "by bus",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    2,
+    null,
+    null
+   ],
+   "page": 4,
+   "schemePage": 7,
+   "intro": "You will hear a conversation between Lily and Adam.",
+   "question": "What day is it today?",
+   "choices": [
+    "Monday",
+    "Saturday",
+    "Sunday"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Sunday",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    3,
+    null,
+    null
+   ],
+   "covers": [
+    [
+     "LA",
+     3,
+     "a",
+     null
+    ],
+    [
+     "LA",
+     3,
+     "b",
+     null
+    ],
+    [
+     "LA",
+     3,
+     "c",
+     null
+    ]
+   ],
+   "page": 4,
+   "schemePage": 7,
+   "intro": "You will hear a conversation between Lily and Adam.",
+   "question": "Write whether the following sentences are True or False. Tick (✓) the correct box.",
+   "shape": "ticks",
+   "items": [
+    {
+     "label": "(a)",
+     "text": "Adam’s younger brother is wearing a yellow T-shirt."
+    },
+    {
+     "label": "(b)",
+     "text": "Adam’s younger brother is 17 years old."
+    },
+    {
+     "label": "(c)",
+     "text": "Adam’s younger brother is as tall as Adam."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "False",
+     "marks": 4
+    },
+    {
+     "answer": "True",
+     "marks": 4
+    },
+    {
+     "answer": "False",
+     "marks": 4
+    }
+   ],
+   "marks": 12
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    1,
+    "a",
+    null
+   ],
+   "page": 5,
+   "schemePage": 7,
+   "intro": "You will hear Leo describing a day during his summer holidays.",
+   "question": "What time did Leo get up in the morning?",
+   "choices": [
+    "6:30 a.m.",
+    "8:40 a.m.",
+    "10:30 a.m."
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "8:40 a.m.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    1,
+    "b",
+    null
+   ],
+   "page": 5,
+   "schemePage": 7,
+   "intro": "You will hear Leo describing a day during his summer holidays.",
+   "question": "Where did Leo go with his puppy?",
+   "choices": [
+    "hospital",
+    "school",
+    "park"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "park",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    2,
+    null,
+    null
+   ],
+   "page": 5,
+   "schemePage": 7,
+   "intro": "You will hear Leo describing a day during his summer holidays.",
+   "question": "What did Leo do at 5:30 p.m.?",
+   "choices": [
+    "played basketball",
+    "played the piano",
+    "played computer games"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "played computer games",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    3,
+    "a",
+    null
+   ],
+   "page": 5,
+   "schemePage": 7,
+   "intro": "You will hear Leo describing a day during his summer holidays.",
+   "question": "Who did Leo have dinner with?",
+   "choices": [
+    "parents",
+    "friends",
+    "siblings"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "friends",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    3,
+    "b",
+    null
+   ],
+   "page": 5,
+   "schemePage": 7,
+   "intro": "You will hear Leo describing a day during his summer holidays.",
+   "question": "What time did Leo go to bed?",
+   "choices": [
+    "8 p.m.",
+    "9 p.m.",
+    "11 p.m."
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "11 p.m.",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    1,
+    "a",
+    null
+   ],
+   "page": 6,
+   "schemePage": 7,
+   "intro": "You will hear a conversation between a shop assistant and a customer.",
+   "question": "What kind of dumplings does the customer want to buy?",
+   "choices": [
+    "beef dumplings",
+    "lamb dumplings",
+    "chicken dumplings"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "beef dumplings",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    1,
+    "b",
+    null
+   ],
+   "page": 6,
+   "schemePage": 8,
+   "intro": "You will hear a conversation between a shop assistant and a customer.",
+   "question": "Does the shop have steamed buns?",
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "no",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    2,
+    null,
+    null
+   ],
+   "page": 6,
+   "schemePage": 8,
+   "intro": "You will hear a conversation between a shop assistant and a customer.",
+   "question": "Where is the tofu?",
+   "choices": [
+    "next to the vegetables",
+    "next to the noodles",
+    "next to the snacks"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "next to the noodles",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    3,
+    "a",
+    null
+   ],
+   "page": 6,
+   "schemePage": 8,
+   "intro": "You will hear a conversation between a shop assistant and a customer.",
+   "question": "What festival is taking place next week?",
+   "shape": "pick",
+   "pick": 1,
+   "per": 4,
+   "marks": 4,
+   "directive": "(Answer any one of the three)",
+   "rows": [
+    {
+     "answer": "Chinese New Year"
+    },
+    {
+     "answer": "Lunar New Year"
+    },
+    {
+     "answer": "Spring Festival"
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    3,
+    "b",
+    null
+   ],
+   "page": 6,
+   "schemePage": 8,
+   "intro": "You will hear a conversation between a shop assistant and a customer.",
+   "question": "Where are the on-sale products located?",
+   "choices": [
+    "on the white table",
+    "on the black table",
+    "on the red table"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "on the red table",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    1,
+    "a",
+    null
+   ],
+   "page": 7,
+   "schemePage": 8,
+   "intro": "You will hear a conversation between two teachers, Mr. Wang and Ms. Li.",
+   "question": "How many classes does Ms. Li have today?",
+   "choices": [
+    "4 classes",
+    "5 classes",
+    "6 classes"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "6 classes",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    1,
+    "b",
+    null
+   ],
+   "page": 7,
+   "schemePage": 8,
+   "intro": "You will hear a conversation between two teachers, Mr. Wang and Ms. Li.",
+   "question": "When does Mr. Wang NOT have class today?",
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "in the afternoon",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    2,
+    "a",
+    null
+   ],
+   "page": 7,
+   "schemePage": 8,
+   "intro": "You will hear a conversation between two teachers, Mr. Wang and Ms. Li.",
+   "question": "What will Mr. Wang do in the afternoon?",
+   "choices": [
+    "have classes",
+    "take a break",
+    "check students’ homework"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "check students’ homework",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    2,
+    "b",
+    null
+   ],
+   "page": 7,
+   "schemePage": 8,
+   "intro": "You will hear a conversation between two teachers, Mr. Wang and Ms. Li.",
+   "question": "Why will they have dinner together tonight?",
+   "choices": [
+    "to celebrate Ms. Li’s birthday",
+    "to celebrate Mr. Wang’s birthday",
+    "to try out the new restaurant"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "to celebrate Ms. Li’s birthday",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    3,
+    null,
+    null
+   ],
+   "page": 7,
+   "schemePage": 8,
+   "intro": "You will hear a conversation between two teachers, Mr. Wang and Ms. Li.",
+   "question": "What does Ms. Li want to eat today?",
+   "choices": [
+    "pasta",
+    "pizza",
+    "burgers"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Pizza",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    1,
+    null,
+    null
+   ],
+   "page": 8,
+   "schemePage": 8,
+   "intro": "You will hear a conversation between a taxi driver and a passenger in the airport.",
+   "question": "In which year was Ms. Zhang in Dublin before?",
+   "choices": [
+    "2008",
+    "2014",
+    "2019"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "2014",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    2,
+    null,
+    null
+   ],
+   "covers": [
+    [
+     "LE",
+     2,
+     "a",
+     null
+    ],
+    [
+     "LE",
+     2,
+     "b",
+     null
+    ],
+    [
+     "LE",
+     2,
+     "c",
+     null
+    ]
+   ],
+   "page": 8,
+   "schemePage": 8,
+   "intro": "You will hear a conversation between a taxi driver and a passenger in the airport.",
+   "question": "Write whether the following sentences are True or False. Tick (✓) the correct box.",
+   "shape": "ticks",
+   "items": [
+    {
+     "label": "(a)",
+     "text": "It’s a little cold today."
+    },
+    {
+     "label": "(b)",
+     "text": "It will be raining this afternoon."
+    },
+    {
+     "label": "(c)",
+     "text": "It will be raining every day this week."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "True",
+     "marks": 4
+    },
+    {
+     "answer": "False",
+     "marks": 4
+    },
+    {
+     "answer": "True",
+     "marks": 4
+    }
+   ],
+   "marks": 12
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    3,
+    null,
+    null
+   ],
+   "page": 8,
+   "schemePage": 9,
+   "intro": "You will hear a conversation between a taxi driver and a passenger in the airport.",
+   "question": "What does Ms. Zhang want to do now?",
+   "choices": [
+    "go to the hotel",
+    "go to the restaurant",
+    "go shopping"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "go shopping",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    1,
+    "a",
+    null
+   ],
+   "page": 9,
+   "schemePage": 9,
+   "intro": "You will hear Jack’s travel Vlog.",
+   "question": "What is Jack’s nationality?",
+   "choices": [
+    "British",
+    "Spanish",
+    "Irish"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Irish",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    1,
+    "b",
+    null
+   ],
+   "page": 9,
+   "schemePage": 9,
+   "intro": "You will hear Jack’s travel Vlog.",
+   "question": "Who likes walking to classes?",
+   "choices": [
+    "Jack",
+    "Emma",
+    "Jack and Emma"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Emma",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    2,
+    "a",
+    null
+   ],
+   "page": 9,
+   "schemePage": 9,
+   "intro": "You will hear Jack’s travel Vlog.",
+   "question": "What is beside the bookstore?",
+   "choices": [
+    "a coffee shop",
+    "a flower shop",
+    "a gym"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "a coffee shop",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    2,
+    "b",
+    null
+   ],
+   "page": 9,
+   "schemePage": 9,
+   "intro": "You will hear Jack’s travel Vlog.",
+   "question": "What does Emma like to drink?",
+   "choices": [
+    "coffee",
+    "cola",
+    "green tea"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "green tea",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    3,
+    null,
+    null
+   ],
+   "page": 9,
+   "schemePage": 9,
+   "intro": "You will hear Jack’s travel Vlog.",
+   "question": "Where is Jack going next month?",
+   "choices": [
+    "Shenzhen",
+    "Chengdu",
+    "Shanghai"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Chengdu",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "b",
+    null
+   ],
+   "page": 9,
+   "schemePage": 4,
+   "question": "Tick (✓) the correct category for each of the following characters.",
+   "shape": "ticks",
+   "marks": 16,
+   "items": [
+    {
+     "text": "站"
+    },
+    {
+     "text": "图"
+    },
+    {
+     "text": "火"
+    },
+    {
+     "text": "学"
+    }
+   ],
+   "rows": [
+    {
+     "answer": "Left-to-right structure",
+     "marks": 4
+    },
+    {
+     "answer": "Enclosed structure",
+     "marks": 4
+    },
+    {
+     "answer": "Single structure",
+     "marks": 4
+    },
+    {
+     "answer": "Top-bottom structure",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "c",
+    null
+   ],
+   "page": 9,
+   "schemePage": 5,
+   "question": "Write down the radicals of the following characters and the meaning of the radicals.",
+   "shape": "grid",
+   "gridHead": "Radical of the character (Answer in Chinese)",
+   "marks": 6
+  }
+ ]
+}

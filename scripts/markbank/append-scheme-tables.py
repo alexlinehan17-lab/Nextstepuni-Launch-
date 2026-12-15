@@ -3,6 +3,13 @@
 Mark Bank — recover table cells that the flat scheme extraction loses.
 
     python3 scripts/markbank/append-scheme-tables.py <subject> <year> <hl|ol>
+    python3 scripts/markbank/append-scheme-tables.py <subject> <year> <hl|ol> --ruled
+
+--ruled reads only the tables the SEC drew with ruled lines (find_tables'
+"lines" strategy). The default also reads tables aligned by whitespace alone,
+which on a scheme of ruled grids and plain prose (Mandarin Chinese: its Writing
+marking grid, radical tables and true/false tables are all ruled) turns the
+cover note's justified prose into a thousand cells of broken words.
 
 SEC schemes lay marking points out in tables, and the extracted markdown reads
 them ACROSS the row: a card that correctly pairs "Runners" with its example
@@ -101,7 +108,7 @@ def pdf_for(subject: str, year: int, level: str) -> Path | None:
     return None
 
 
-def cells(pdf: Path) -> list[str]:
+def cells(pdf: Path, strategies: tuple[str, ...] = ('lines', 'text')) -> list[str]:
     doc = pymupdf.open(pdf)
     out, seen = [], set()
     for page in doc:
@@ -109,7 +116,7 @@ def cells(pdf: Path) -> list[str]:
         # whitespace alone, which only "text" detects -- 4026 cells against 126
         # on the 2024 chemistry scheme. Both are used and the results deduped.
         tables = []
-        for strategy in ('lines', 'text'):
+        for strategy in strategies:
             try:
                 tables += page.find_tables(strategy=strategy).tables
             except Exception:
@@ -173,14 +180,16 @@ def cells(pdf: Path) -> list[str]:
 
 
 def main() -> None:
-    subject, year, level = sys.argv[1], int(sys.argv[2]), sys.argv[3]
+    args = [a for a in sys.argv[1:] if a != '--ruled']
+    ruled = '--ruled' in sys.argv[1:]
+    subject, year, level = args[0], int(args[1]), args[2]
     md = ROOT / 'examiner-reports' / subject / 'schemes' / f'{year}-{level}.md'
     if not md.exists():
         raise SystemExit(f'no scheme markdown at {md}')
     pdf = pdf_for(subject, year, level)
     if pdf is None:
         raise SystemExit(f'no marking-scheme PDF for {subject} {year} {level}')
-    lines = cells(pdf)
+    lines = cells(pdf, ('lines',)) if ruled else cells(pdf)
     body = f'{START}\n' + '\n'.join(lines) + f'\n{END}\n'
     text = md.read_text(encoding='utf-8')
     if START in text:
