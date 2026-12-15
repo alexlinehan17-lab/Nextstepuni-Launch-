@@ -1,0 +1,90 @@
+{
+  "status": "Canonical in-memory source/scoring trial accepted; two cards only; final scorer/app/release gates owed",
+  "cards": 147,
+  "coveredParts": 147,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q10(c)(iii)": {
+      "rows": [
+        [
+          "pt",
+          1,
+          3,
+          {
+            "route": "worked calculation",
+            "note": "The paper assigns 0.18 M to hydrochloric acid, while the scheme places M with 19.4 and 0.18 with 25 in its substitution. The printed substitution and 0.23 M result are retained here."
+          }
+        ],
+        [
+          "pt",
+          2,
+          3,
+          {
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "pt",
+          3,
+          3,
+          {
+            "piece": 1,
+            "sep": "[",
+            "note": "The scheme adds \"[award 4 marks for formula if not other marks awarded]\".",
+            "route": "worked calculation"
+          }
+        ],
+        [
+          "region",
+          18,
+          [
+            [
+              198,
+              156,
+              484,
+              173
+            ]
+          ],
+          4,
+          {
+            "route": "formula only",
+            "alone": true,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      ]
+    },
+    "Q10(c)(iv)": {
+      "rows": [
+        [
+          "pt",
+          0,
+          6,
+          {
+            "note": 0,
+            "permittedMarks": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      ],
+      "picture": false
+    }
+  },
+  "sourcePdfSha256": "ee3f9e7ecd9764667dc099c3dd131e95d03a5af6872e9f9acdc88ab6836ef7df",
+  "sourceImageSha256": "a54d8baabf789aacf1b078f69aefc061ab0e8ad32faa1e7251f9947cd6ee6128",
+  "readerBaseSha256": "cfe1c773a1837306b8f6f790c89fb18c6bfa7197a2e4d18e121726cd9b5ce4d1",
+  "limits": "In-memory authoring only; actual scorer tests and revised app controls remain required. Rebase the reviewed 2025 gates onto post-deferred controls; do not overwrite that reader or broaden its source gates.",
+  "otherCardsExact": 145,
+  "identityAndTotalsUnchanged": true
+}

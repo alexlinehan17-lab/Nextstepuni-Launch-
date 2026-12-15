@@ -1,0 +1,51 @@
+{
+  "status": "Original paper5 personally inspected; plotting context trial and source crops pending",
+  "card": "pc-2025-ol-q4-b-iii",
+  "before": {
+    "id": "pc-2025-ol-q4-b-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-1-3",
+    "conceptId": "2025-ol-q4-b-iii",
+    "section": "I",
+    "questionRef": "2025 OL Q4(b)(iii)",
+    "stem": "The following data were recorded during an experiment to investigate the relationship between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume (Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160",
+    "questionText": "Use your graph to estimate the pressure of this gas when it occupies a volume of 3.5 litres.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "value from graph ≈ 260 kPa",
+        "marks": 9,
+        "contextNote": "(max 3 marks awarded if graph not used)"
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        5
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "sourcePdf": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC023GLP000EV.pdf",
+  "sourceSha256": "7b5587ad910c76625645b0e2bc4eaebd0643c1a1874ebfac4aafaa1024bb683c",
+  "ledgerOverrides": {
+    "Q4(b)(iii)": {
+      "stem": [
+        "The following data were recorded during an experiment to investigate the relationship between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume (Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160",
+        "Draw a graph, on graph paper, of pressure (y‐axis) against volume (x‐axis)."
+      ],
+      "keepStem": true
+    }
+  },
+  "limits": "Context addition only in this trial. Existing published max3 without graph note separately inventoried for control/source audit; no scoring change here."
+}

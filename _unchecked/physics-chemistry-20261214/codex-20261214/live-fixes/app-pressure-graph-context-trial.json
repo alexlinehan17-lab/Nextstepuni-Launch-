@@ -1,0 +1,22 @@
+{
+  "status": "Canonical in-memory trial accepted; full prior graph instruction restored; all other fields exact; active preview unchanged",
+  "cards": 147,
+  "coveredParts": 147,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q4(b)(iii)": {
+      "stem": [
+        "The following data were recorded during an experiment to investigate the relationship between the pressure and the volume of the gas in an apparatus kept at 0 °C. Volume (Litres) 1.0 2.0 3.0 4.0 5.0 6.0 Pressure (kPa) 900 450 300 220 180 160",
+        "Draw a graph, on graph paper, of pressure (y‐axis) against volume (x‐axis)."
+      ],
+      "keepStem": true
+    }
+  },
+  "changedCard": "pc-2025-ol-q4-b-iii",
+  "changedField": "One exact prior graph instruction added to stem; all other fields and146 other cards exact"
+}

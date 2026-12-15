@@ -1,0 +1,12 @@
+{
+  "status": "Writer trial passed; outstanding third readings and integration still required",
+  "readerSha256": "f7e4d763ba863322017315b445151ccc5a23f2d7686f5f99ec16dfe6837943b6",
+  "secondReadingSha256": "5df2777a4c0ea6774edb620de08fe47c4ca592618652661def0caa95c30098a0",
+  "agreedMethodRecords": 282,
+  "outstandingThirdReadings": 26,
+  "totalFilings": 4209,
+  "unrelatedFilingsUnchanged": 3927,
+  "allHeadingsUnchanged": true,
+  "productionWrites": false,
+  "trialOutputSha256": "c69f5016eac74f83db945a1e63f3f098fc004e8060094468aad1b61aef410da0"
+}

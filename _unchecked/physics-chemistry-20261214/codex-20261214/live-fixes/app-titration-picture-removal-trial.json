@@ -1,0 +1,18 @@
+{
+  "status": "Canonical in-memory trial accepted; source attachment removed; all other fields exact; active preview unchanged",
+  "cards": 147,
+  "coveredParts": 147,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q10(c)(iv)": {
+      "picture": false
+    }
+  },
+  "changedCard": "pc-2025-ol-q10-c-iv",
+  "changedField": "sourceMaterial removal only; exact reviewed reaction stem retained"
+}

@@ -1,0 +1,95 @@
+{
+  "pc-2025-ol-q10-c-iii": {
+    "id": "pc-2025-ol-q10-c-iii",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2025-ol-q10-c-iii",
+    "section": "II",
+    "questionRef": "2025 OL Q10(c)(iii)",
+    "stem": "Exactly 25.0 cm³ of a solution of potassium hydroxide (KOH) was delivered by A into B in preparation for a titration. The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O A student recorded the following data from the burette containing the acid, HCl. Volume of HCl in burette Titration 1 Titration 2 at start 0.0 cm³ 19.7 cm³ at end 19.7 cm³ 39.1 cm³ The volume of 0.18 M hydrochloric acid used in Titration 2 neutralised 25 cm³ of the potassium hydroxide solution.",
+    "questionText": "Calculate the concentration of the potassium hydroxide solution.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 9,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "(19.4 × M)/1",
+        "marks": 3,
+        "contextNote": "The paper assigns 0.18 M to hydrochloric acid, while the scheme places M with 19.4 and 0.18 with 25 in its substitution. The printed substitution and 0.23 M result are retained here.",
+        "route": "worked calculation"
+      },
+      {
+        "id": "r2",
+        "kind": "point",
+        "verbatim": "(25 × 0.18)/1",
+        "marks": 3,
+        "route": "worked calculation"
+      },
+      {
+        "id": "r3",
+        "kind": "point",
+        "verbatim": "0.23 M",
+        "marks": 3,
+        "contextNote": "The scheme adds \"[award 4 marks for formula if not other marks awarded]\".",
+        "route": "worked calculation"
+      },
+      {
+        "id": "r4",
+        "kind": "criterion",
+        "verbatim": "[award 4 marks for formula if not other marks awarded]",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "alone": true,
+        "route": "formula only"
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "OFFICIAL QUESTION PAGE",
+      "title": "Official question page",
+      "pages": [
+        12
+      ],
+      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+    }
+  },
+  "pc-2025-ol-q10-c-iv": {
+    "id": "pc-2025-ol-q10-c-iv",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-8-2",
+    "conceptId": "2025-ol-q10-c-iv",
+    "section": "II",
+    "questionRef": "2025 OL Q10(c)(iv)",
+    "stem": "The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O",
+    "questionText": "Name a technique that can be used to separate the salt, KCl, from the water.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "criterion",
+        "verbatim": "evaporation / distillation",
+        "marks": 6,
+        "contextNote": "[accept partial answer for 3]",
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  }
+}

@@ -18,18 +18,20 @@ norm = lambda value: json.loads(json.dumps(value))
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 inputs = ['ledger-lift-trial.json', 'app-refinement-trial.json',
           'app-photons-refinement-trial.json', 'booklet-authoring-trial.json',
-          'live-final-expected-cards.json']
+          'live-final-expected-cards.json', 'app-titration-picture-removal-trial.json']
 lift = read(O / inputs[0])
 assert not lift['misses']
 overrides = copy.deepcopy(lift['overrides'])
 graphs = read(O / inputs[1])
 photons = read(O / inputs[2])
 booklet = read(O / inputs[3])
-for result in (graphs, photons, booklet):
+picture = read(O / inputs[5])
+for result in (graphs, photons, booklet, picture):
     assert 'accepted' in result['status'].lower(), result['status']
     assert not result['differences'] and not result['censusMissing'] and not result['badTotals'] and not result['problems']
 for sitting, extra in [('2025-hl', graphs['ledgerOverrides']),
                        ('2025-hl', photons['ledgerOverride']),
+                       ('2025-ol', picture['ledgerOverrides']),
                        ('2026-ol', booklet['ledgerOverrides'])]:
     for label, delta in extra.items():
         overrides.setdefault(sitting, {}).setdefault(label, {}).update(copy.deepcopy(delta))
@@ -86,6 +88,6 @@ receipt = {'status': 'Source patch prepared only; shared support, final generati
            'ledgerBaselines': baselines, 'changedLedgerEntries': sum(map(len, minimal.values())),
            'expectedCardChanges': len(changed), 'scoringFieldsUnchanged': True,
            'overridesSha256': sha(out), 'patchSha256': sha(patch),
-           'limits': 'Replaces the earlier live-repair-ledgers.patch; do not apply both. Reader-live-repairs and reader-booklet-attachment remain separate tiny insertions rebased onto the final reader. Original61/app11 cuts,41removals and3figure bounds remain separately source-bound. Active preview unchanged.'}
+           'limits': 'Replaces the earlier live-repair-ledgers.patch; do not apply both. Reader-live-repairs and reader-booklet-attachment remain separate tiny insertions rebased onto the final reader. Original61/app13 source refinements compose64cuts;42removals and3figure bounds remain separately source-bound. Two prospective scoring repairs are not in this source-only patch. Active preview unchanged.'}
 (O / 'live-final-ledger-preparation.json').write_text(json.dumps(receipt, indent=2) + '\n')
 print(json.dumps(receipt, indent=2))

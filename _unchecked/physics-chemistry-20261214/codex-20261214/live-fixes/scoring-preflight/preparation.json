@@ -1,0 +1,6 @@
+{
+  "status": "Prepared scorer preflight; not a canonical release deck or UI acceptance",
+  "canonicalTrialSha256": "bcb8de52635def5159944b0c7f4da625776f1131af792c52eba388081cbb393b",
+  "scorerSha256": "5d7cdbffb35f17716060ef69d49dc3b5869f4bb094ac57004e1df66049dbe2a2",
+  "tests": "Actual selectAllClaims/claimableTotal/marksClaimed; all16 mixed route states and all partial/invalid separation awards"
+}

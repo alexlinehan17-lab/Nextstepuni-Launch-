@@ -305,5 +305,101 @@
       ]
     ],
     "why": "Keep accepted full coil/galvanometer context and diagram unchanged. Split the exact own printed ask after the word the into two readable source segments; no added or omitted words, neighbouring task, or section mark."
+  },
+  "pc-2025-ol-q10-c-iii": {
+    "source": 0,
+    "regions": [
+      [
+        12,
+        0.0924,
+        0.06651,
+        0.71402,
+        0.10451
+      ],
+      [
+        12,
+        0.13944,
+        0.44537,
+        0.69554,
+        0.48337
+      ],
+      [
+        12,
+        0.38641,
+        0.48456,
+        0.61658,
+        0.50713
+      ],
+      [
+        12,
+        0.13944,
+        0.51306,
+        0.80978,
+        0.53325
+      ],
+      [
+        12,
+        0.16128,
+        0.54157,
+        0.83835,
+        0.61876
+      ],
+      [
+        12,
+        0.13944,
+        0.7019,
+        0.84339,
+        0.74109
+      ],
+      [
+        12,
+        0.13944,
+        0.74584,
+        0.73082,
+        0.76603
+      ]
+    ],
+    "why": "Actual phone/laptop preview omitted the inline table and flattened both trials into prose. Keep exact intro, full equation, measured data table with every boundary, concentration givens and own ask; exclude all neighbouring tasks."
+  },
+  "pc-2025-ol-q12-a-i": {
+    "source": 0,
+    "regions": [
+      [
+        14,
+        0.0924,
+        0.09857,
+        0.5897,
+        0.11758
+      ],
+      [
+        14,
+        0.58802,
+        0.09857,
+        0.89379,
+        0.11758
+      ],
+      [
+        14,
+        0.13944,
+        0.11758,
+        0.69218,
+        0.13658
+      ],
+      [
+        14,
+        0.28057,
+        0.13777,
+        0.71906,
+        0.30344
+      ],
+      [
+        14,
+        0.13944,
+        0.3038,
+        0.33601,
+        0.32304
+      ]
+    ],
+    "why": "Actual phone view shrinks the short Identify A and B ask into a wide source stack. Preserve the entire oxygen preparation context (first printed line split only at the gap after preparation), complete apparatus/labels, and own ask in a tighter source region; omit neighbouring parts."
   }
 }

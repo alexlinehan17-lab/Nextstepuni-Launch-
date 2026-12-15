@@ -17193,17 +17193,7 @@
       }
     ],
     "year": 2025,
-    "level": "ordinary",
-    "sourceMaterial": {
-      "kind": "source-illustration",
-      "label": "OFFICIAL QUESTION PAGE",
-      "title": "Official question page",
-      "pages": [
-        12
-      ],
-      "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-      "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-    }
+    "level": "ordinary"
   },
   {
     "id": "pc-2025-ol-q11-a-i",

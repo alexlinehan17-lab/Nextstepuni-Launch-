@@ -5,7 +5,8 @@
     "app-refinement-trial.json": "490c2a74a1d5de8681033b3d5173266ffa8f3670a52a882332557f854c13d607",
     "app-photons-refinement-trial.json": "cd8950e97e8e070f116c0885e8e6e96ded75bcadf917be2ce5e55ed97c4ea3c4",
     "booklet-authoring-trial.json": "8428c3e1daa4e384ed2755edec5353bb28b9dbe3f11cee57a613d7fbb2f2971c",
-    "live-final-expected-cards.json": "230ccfcf198ef184d7abc2d29e36ca246d19c87aadd8814c9aa6c9e80fe18d84"
+    "live-final-expected-cards.json": "1fe069d8ff562654ddc1b66c9dc23f37374bc083f3bb6170a66dd19c87e8a334",
+    "app-titration-picture-removal-trial.json": "69726a214d03f5a79adc2c958d7cf25497268c226c541238fd789eb767fa1b17"
   },
   "ledgerBaselines": {
     "scripts/markbank/authoring/pc_2025_hl.py": {
@@ -28,7 +29,7 @@
   "changedLedgerEntries": 106,
   "expectedCardChanges": 104,
   "scoringFieldsUnchanged": true,
-  "overridesSha256": "6d02dd0caa70caaa9047f9f6fb1d667aed426a82d0e873aca357d050c7212a9e",
-  "patchSha256": "a7f68d8fc68684f28f05dd904b324b61a27713cd9458650a2f3a3ccabbf94cce",
-  "limits": "Replaces the earlier live-repair-ledgers.patch; do not apply both. Reader-live-repairs and reader-booklet-attachment remain separate tiny insertions rebased onto the final reader. Original61/app11 cuts,41removals and3figure bounds remain separately source-bound. Active preview unchanged."
+  "overridesSha256": "810cb3596d167573f496552ed640251cbba69310e1a5082f70d07adefcb5ccca",
+  "patchSha256": "68804b0b9d32d22dfafe0deabd15efbdd78f6f6e01b65d12cd19c1ff156e65c9",
+  "limits": "Replaces the earlier live-repair-ledgers.patch; do not apply both. Reader-live-repairs and reader-booklet-attachment remain separate tiny insertions rebased onto the final reader. Original61/app13 source refinements compose64cuts;42removals and3figure bounds remain separately source-bound. Two prospective scoring repairs are not in this source-only patch. Active preview unchanged."
 }

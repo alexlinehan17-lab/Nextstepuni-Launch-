@@ -1,0 +1,20 @@
+{
+  "status": "Canonical in-memory trial accepted; complete irrelevant image-reference sentence removed; all other fields exact; active preview unchanged",
+  "cards": 147,
+  "coveredParts": 147,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q5(a)(iv)": {
+      "stem": [
+        "The force between the two‐point charges is 0.40 N."
+      ]
+    }
+  },
+  "changedCard": "pc-2025-ol-q5-a-iv",
+  "changedField": "One complete dangling image-reference sentence removed; exact force sentence/own ask, all marks/rows and146 other cards unchanged"
+}

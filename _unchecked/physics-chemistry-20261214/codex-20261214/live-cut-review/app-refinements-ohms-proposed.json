@@ -1,0 +1,57 @@
+{
+  "pc-2025-ol-q5-b-i": {
+    "source": 0,
+    "regions": [
+      [
+        6,
+        0.092403,
+        0.255344,
+        0.566177,
+        0.276722
+      ],
+      [
+        6,
+        0.156245,
+        0.280285,
+        0.838346,
+        0.31829
+      ],
+      [
+        6,
+        0.139444,
+        0.321853,
+        0.552569,
+        0.34323
+      ],
+      [
+        6,
+        0.552569,
+        0.321853,
+        0.841706,
+        0.34323
+      ],
+      [
+        6,
+        0.186486,
+        0.346793,
+        0.506031,
+        0.366983
+      ],
+      [
+        6,
+        0.506031,
+        0.346793,
+        0.880347,
+        0.366983
+      ],
+      [
+        6,
+        0.186486,
+        0.372922,
+        0.623299,
+        0.394299
+      ]
+    ],
+    "why": "Restore the full printed Ohm\u2019s-law word bank and dotted completion statement inline. Split only long instruction/statement at whitespace; keep all four choices and all four dotted spaces. Exact authored words/rows/marks unchanged."
+  }
+}

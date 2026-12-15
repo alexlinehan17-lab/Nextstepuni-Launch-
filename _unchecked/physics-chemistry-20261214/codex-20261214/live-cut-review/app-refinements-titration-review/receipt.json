@@ -1,0 +1,14 @@
+{
+  "status": "Personally inspected original source render; complete required content and clean ink boundaries accepted; final app views still owed",
+  "proposalSha256": "53834bdf05c99f87f6a6524018d6bca0b8b8493dcc2273346c811ab07f605a47",
+  "cards": [
+    "pc-2025-ol-q10-c-iii"
+  ],
+  "schemeSha256": "ee3f9e7ecd9764667dc099c3dd131e95d03a5af6872e9f9acdc88ab6836ef7df",
+  "imageSha256": {
+    "scheme18.png": "a54d8baabf789aacf1b078f69aefc061ab0e8ad32faa1e7251f9947cd6ee6128",
+    "sheet-01.png": "a54c4816995863e14c186845ef4b5399569db2ef305cd234d2e05dccbbd87f41"
+  },
+  "scoringScope": "Source confirmation only: no row, tariff, total, reader or app mutation.",
+  "observation": "Complete titration intro, full equation, every table label/value/border,0.18M/25cm3 givens and exact own ask; no neighbouring task or section total."
+}

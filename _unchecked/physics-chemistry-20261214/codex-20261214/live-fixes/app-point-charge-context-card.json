@@ -1,0 +1,24 @@
+{
+  "id": "pc-2025-ol-q5-a-iv",
+  "subjectId": "physics-and-chemistry",
+  "topicId": "physics-and-chemistry-6-4",
+  "conceptId": "2025-ol-q5-a-iv",
+  "section": "I",
+  "questionRef": "2025 OL Q5(a)(iv)",
+  "stem": "The force between the two‐point charges is 0.40 N.",
+  "questionText": "What will happen to the size of the force if the distance between the charges is doubled?",
+  "tariffModel": {
+    "kind": "fixed"
+  },
+  "totalMarks": 6,
+  "rows": [
+    {
+      "id": "r1",
+      "kind": "point",
+      "verbatim": "decrease",
+      "marks": 6
+    }
+  ],
+  "year": 2025,
+  "level": "ordinary"
+}

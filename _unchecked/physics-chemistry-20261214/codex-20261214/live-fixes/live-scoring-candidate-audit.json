@@ -1,0 +1,1193 @@
+{
+  "status": "Candidate inventory only; notes can already be satisfied by existing rows, so this is not a confirmed defect count",
+  "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+  "authoredSha256": "6fbba2e579f66996cce7dbc6d96f83a666deb28b0b8178ab7a77843a1d4a540d",
+  "cards": 74,
+  "candidates": [
+    {
+      "id": "pc-2026-hl-q9-c-iii",
+      "questionRef": "2026 HL Q9(c)(iii)",
+      "totalMarks": 9,
+      "rowCount": 3,
+      "candidates": [
+        {
+          "row": "r3",
+          "marks": 2,
+          "permittedMarks": null,
+          "note": "[award 3 marks if formula given with no other calculations]"
+        }
+      ],
+      "cardSha256": "c9872d1ce5421aa86f510f3444e8aceea90db64cfa9f64286af48652d7a66ba6",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-a",
+      "questionRef": "2026 OL Q1(a)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "946a071978f4d8da8740e6208b8443ec6d8188ded5ce5508b111c989ae77da1e",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-b",
+      "questionRef": "2026 OL Q1(b)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "bd6cba8c022d17d9f4ee1a491d19fc5e228ed0ab390a1ab192c56759883b9d07",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-c",
+      "questionRef": "2026 OL Q1(c)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "b792bbd952fae515a3e65c8d19918238c8e53018d49c479b18211fa696b45b12",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-d",
+      "questionRef": "2026 OL Q1(d)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "53fc5f80f139b5da6e2487debd08819ad2d5b3f2687809527994751228393b2c",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-e",
+      "questionRef": "2026 OL Q1(e)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "a40ea650205fbb8dd7722fdab336ffe7733e1c66c75d0bb32d59545e97ca803d",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-f",
+      "questionRef": "2026 OL Q1(f)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "67a2e290f63d95aefabe9916134e0a6ecc38b3af6bd519cafc8631877b2d7e29",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-g",
+      "questionRef": "2026 OL Q1(g)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3] The scheme prints only \"any correct example\" for this part."
+        }
+      ],
+      "cardSha256": "3447dabf0881c77c774572488a9b9d9e32d345ffe872d9b42bcdb4d95a5cd417",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-i",
+      "questionRef": "2026 OL Q1(i)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3] The scheme's line reads \"any correct use e.g. magnification\"."
+        }
+      ],
+      "cardSha256": "8820848dfa514ce3d3d1f53cd729106cac4e6ef25afb1975c9f3c03f2c52e6d8",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-j",
+      "questionRef": "2026 OL Q1(j)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "4d33d9cfa572a92f4471c7f7bfb205141839c7e8c67dc1149578489d619086ad",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-k",
+      "questionRef": "2026 OL Q1(k)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "9b06f3cf9ec5bd7214fccc6feaf622682c3ee842f1d5c7512dc39908185b43e4",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-m",
+      "questionRef": "2026 OL Q1(m)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "3c10badf8244e4bf43fbb2961577adc405182a009e149fe2db348d0f24f908db",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-n",
+      "questionRef": "2026 OL Q1(n)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "9289d7c4a3db3302f5635ed029e7250e550ce9a2e010dfdd7665bceabc9ca119",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-o",
+      "questionRef": "2026 OL Q1(o)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "b369db46c770fd9b7b6ed00027155c0666c7b9f6331c8d2cbe41498fae710df6",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q1-q",
+      "questionRef": "2026 OL Q1(q)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "ccf90ffab3a0c7325d52d1561981b7e0f28d6df9c5720bbc85d5543edc00612f",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q10-c-iii",
+      "questionRef": "2026 OL Q10(c)(iii)",
+      "totalMarks": 9,
+      "rowCount": 3,
+      "candidates": [
+        {
+          "row": "r3",
+          "marks": 3,
+          "permittedMarks": null,
+          "note": "[correct formula only…. max 6 marks]"
+        }
+      ],
+      "cardSha256": "cc136ea7e8d9f53380cb1e84971bd7f27957b77ebd8f1325196340d803047d0f",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q11-a-ii",
+      "questionRef": "2026 OL Q11(a)(ii)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "0a0972fcf3f411bda19bcb256a143b5ec8eac66f54d43b5a6438a341107fd131",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q11-b-iv",
+      "questionRef": "2026 OL Q11(b)(iv)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "479b00eaffbeab620a4f480a30e93990b0e8d795530962bdb95ac10fa5efb82e",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q12-b-ii",
+      "questionRef": "2026 OL Q12(b)(ii)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "240acebd786fb9e0f55644f34c9f1229b9e9ec7c689d1f4cea57ee043ee1cb23",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q12-b-iii",
+      "questionRef": "2026 OL Q12(b)(iii)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "79eea2469d0484c2dae839a3627324892a656c45ed79383f2cc6f983759972ac",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q12-c-iv",
+      "questionRef": "2026 OL Q12(c)(iv)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "25443d3687e13d071ad00f1a088a36cbbc59609970a5c802fb206aafa59b0fe1",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q12-c-v",
+      "questionRef": "2026 OL Q12(c)(v)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "616a427c66cd868d03bffc71eca97d180f4f32e9aa05440b31741c377f4da623",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q2-a-i",
+      "questionRef": "2026 OL Q2(a)(i)",
+      "totalMarks": 5,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 5,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "d54484cb9e4dc001b39d4187ac7c9da65b7243472e965b6fc20f6e2f85835e1a",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q2-a-iii",
+      "questionRef": "2026 OL Q2(a)(iii)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "aff7c1a05b5d02a04b8425a5bebdc62209435f4926042f5582972a4bc9d26686",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q2-b-i",
+      "questionRef": "2026 OL Q2(b)(i)",
+      "totalMarks": 14,
+      "rowCount": 3,
+      "candidates": [
+        {
+          "row": "r2",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "The scheme prices this graph \"[6 × 1]\" for the six points, and \"[max 3x1 if not on graph paper]\"."
+        }
+      ],
+      "cardSha256": "b8c843c418fe7fe164e200ff01de386e416b4a94c6ec4a1360ed0f069b00f3c6",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q3-c-i",
+      "questionRef": "2026 OL Q3(c)(i)",
+      "totalMarks": 6,
+      "rowCount": 2,
+      "candidates": [
+        {
+          "row": "r2",
+          "marks": 3,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "ce1a56e8be546d1d513b91fd0d3b2f9f79e8998a94c7839ce8a7a0e86af0c8ca",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q4-a-iv",
+      "questionRef": "2026 OL Q4(a)(iv)",
+      "totalMarks": 4,
+      "rowCount": 2,
+      "candidates": [
+        {
+          "row": "r2",
+          "marks": 2,
+          "permittedMarks": null,
+          "note": "[Note: full marks may be awarded for a suitable labelled diagram]"
+        }
+      ],
+      "cardSha256": "975229d8c227288dc1e7eac7665fe22b94d3cb07397b8e041a85326e210b5d76",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q4-b-i",
+      "questionRef": "2026 OL Q4(b)(i)",
+      "totalMarks": 15,
+      "rowCount": 3,
+      "candidates": [
+        {
+          "row": "r2",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "The scheme prices this graph \"[6 × 1]\" for the six points, and \"[max 3x1 if not on graph paper]\"."
+        }
+      ],
+      "cardSha256": "959e1a8da94a892149b28ee02fe4de81b80407b3c3745653d182b842f57431df",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q6-b-i",
+      "questionRef": "2026 OL Q6(b)(i)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "fa18e61310081391e5d3bb722b040a1e8363b8dbea17814f540f484378b5044f",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q6-b-ii",
+      "questionRef": "2026 OL Q6(b)(ii)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "eba2cc04f8c3c2e6afa72f1ec1df714229b9d79535277d4d7b9f4f71327a2801",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q6-d-i",
+      "questionRef": "2026 OL Q6(d)(i)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "1b7ce6014f45db9ba396c704eea4cd7b2b4318b7deefb3800b61f5840feb95ab",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q7-g",
+      "questionRef": "2026 OL Q7(g)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "bb8f8c5a16bd9aef3610856eba4501355627e18b560cc03eda391a951d11c81e",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q7-i",
+      "questionRef": "2026 OL Q7(i)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "7dcbf9c2f857c92158f2d53cdf55cca05a56cd3e1e575ec414b6fe8dcbd1e09a",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q7-m",
+      "questionRef": "2026 OL Q7(m)",
+      "totalMarks": 6,
+      "rowCount": 2,
+      "candidates": [
+        {
+          "row": "r2",
+          "marks": 2,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "8e46f60a679ff6ae66dbfec0c90ad75277b74cac552959cdb414fae4d55f30eb",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q7-o",
+      "questionRef": "2026 OL Q7(o)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "5c45e1dfb4d1984b9ffb6960e464ef0c05ec4370490845ca25f4440a55f3dd3d",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q7-p",
+      "questionRef": "2026 OL Q7(p)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "d5c2b2d62e23c1c6f38e22cad4c643a884b6e4f964a7cb64189a52d0b89cd9d6",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q7-r",
+      "questionRef": "2026 OL Q7(r)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "b2a000fdcc787db7ca48b2370898ee10c282390e9ff625b3717d66de72f2f29f",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q9-b-i",
+      "questionRef": "2026 OL Q9(b)(i)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "b630fede0c72ea903f3e0329308f3f2c4ee3998a96d23b898ae48d3a0067416b",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2026-ol-q9-b-vi",
+      "questionRef": "2026 OL Q9(b)(vi)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[3 marks for partial answer]"
+        }
+      ],
+      "cardSha256": "f5d69373a74428b05f2e5b9f25d3862494640f0ada11950d1741238eb7120dac",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-hl-q10-a-ii",
+      "questionRef": "2025 HL Q10(a)(ii)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[award 3 marks if reversed] [ award 3 marks if first and last correct]"
+        }
+      ],
+      "cardSha256": "36d75232136c3c4b87a882fc2881eb45f9f37ed06ffa5828e60dab406a7aeadf",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-hl-q3-c-ii",
+      "questionRef": "2025 HL Q3(c)(ii)",
+      "totalMarks": 9,
+      "rowCount": 3,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 5,
+          "permittedMarks": null,
+          "note": "[allow a maximum of 5 marks if convex lens used]"
+        }
+      ],
+      "cardSha256": "ca9e65f25df9e1b9b35edbf3e1fcea7228e6be35e61d96c9c0c3b0120d3aed05",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-hl-q9-c-iv",
+      "questionRef": "2025 HL Q9(c)(iv)",
+      "totalMarks": 10,
+      "rowCount": 3,
+      "candidates": [
+        {
+          "row": "r3",
+          "marks": 2,
+          "permittedMarks": null,
+          "note": "[must show calculations for award of 9 marks]"
+        }
+      ],
+      "cardSha256": "7d06771b1cf8130753082653282e61572cdc35ce0eb71c8e22d18496c8aeb37e",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-a",
+      "questionRef": "2025 OL Q1(a)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "a6fa7d803c6aac912b12bdb08017e017001a966f29ac28e9e399c42291c01f55",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-b",
+      "questionRef": "2025 OL Q1(b)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "c3f3fa1da7ff9b1dc072b448be082246878b192d1f73c5e58dbb5ca78f614afa",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-d",
+      "questionRef": "2025 OL Q1(d)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "5d7b7d51db35d3ebf63246abd47adb063a2fa8ff35c131163b7aea8bd5918c76",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-e",
+      "questionRef": "2025 OL Q1(e)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "40fdf9f1897705abd9a331c4a17abd969a84e2c4a9dc3cfb5876a3e910d40ec6",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-f",
+      "questionRef": "2025 OL Q1(f)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "a09fbe9697cf568c7a608b6d6fba83b9abecf2ff5e67d9cdb25556f9814b886b",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-g",
+      "questionRef": "2025 OL Q1(g)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "5577b7b7b328332a2ed2238623296116df86d264907d52c277b1575dda16df13",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-h",
+      "questionRef": "2025 OL Q1(h)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "0cbdf5154d17d37c5580b32e98ace2b7bec385c4fb013c8aa55e16553a0e2ab2",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-i",
+      "questionRef": "2025 OL Q1(i)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "aa9598311dd84c721df90e96d78b0ff074899ec9265d1553eaf4b765ecf626ff",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-j",
+      "questionRef": "2025 OL Q1(j)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "c990c1872c68e8ec8d3144459b1077973b9f302f90815f6e8e580f716932c503",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-k",
+      "questionRef": "2025 OL Q1(k)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "bd8882f753ac37685e371cd48a09089f6d528ebd123d0b9a179df4634ec3c825",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-l",
+      "questionRef": "2025 OL Q1(l)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\"."
+        }
+      ],
+      "cardSha256": "571a7d9062e9a08ce8c8b43606a0eee78898b3c26d688fa7f10f1e905398fd00",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-n",
+      "questionRef": "2025 OL Q1(n)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "3aba74c3262ddd2fa7b69d9a0205c05ae9e62f82e87c11e389fe69d26745e392",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-p",
+      "questionRef": "2025 OL Q1(p)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "3fdc8c06a70a06a8bd738f0ae9901f6eb8d635ed69294af69c31c3b73e62f8d2",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q1-r",
+      "questionRef": "2025 OL Q1(r)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "d82e230716be9598b19f25313602a980fcdea1f84537156b27148cb08838ea30",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q10-c-iii",
+      "questionRef": "2025 OL Q10(c)(iii)",
+      "totalMarks": 9,
+      "rowCount": 3,
+      "candidates": [
+        {
+          "row": "r3",
+          "marks": 3,
+          "permittedMarks": null,
+          "note": "The scheme adds \"[award 4 marks for formula if not other marks awarded]\"."
+        }
+      ],
+      "cardSha256": "374e21df906ae86323d8846a7ac91d4b2ab717a236774b859f3e4caf3648fc4f",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q10-c-iv",
+      "questionRef": "2025 OL Q10(c)(iv)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "7d8fce933eb3760652d8c3be9a54adb2e37ac959dece549af876333cd0f5d139",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q11-b-i",
+      "questionRef": "2025 OL Q11(b)(i)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "04cec0c03e58a129bb2b35537f3f21b4f7e74cd4045dd09adbdfbfd53367cd91",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q4-b-ii",
+      "questionRef": "2025 OL Q4(b)(ii)",
+      "totalMarks": 15,
+      "rowCount": 3,
+      "candidates": [
+        {
+          "row": "r2",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "The scheme prices the six points \"(6 × 1)\", and \"(max 9 marks to be awarded if graph paper not used)\"."
+        }
+      ],
+      "cardSha256": "0355304ad9638ad711f9c4feda651ac08c21023a6ece0a80fe46ff6ad9423c22",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q4-b-iii",
+      "questionRef": "2025 OL Q4(b)(iii)",
+      "totalMarks": 9,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 9,
+          "permittedMarks": null,
+          "note": "(max 3 marks awarded if graph not used)"
+        }
+      ],
+      "cardSha256": "52b0459a6ecb4f3c232f15e00c43328a146177d35d8b00d4b6f5a6b343389d1e",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q5-b-v",
+      "questionRef": "2025 OL Q5(b)(v)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "34229d748413ff97bae9dcaa19e8bdd6637b0868a90291091a485a3ff3cc3e91",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q5-b-vi",
+      "questionRef": "2025 OL Q5(b)(vi)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "0ddfffb502284b4119fafe8da41e28e35697cb2c62224a56664f832ea808b06f",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q5-b-vii",
+      "questionRef": "2025 OL Q5(b)(vii)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "f71979356a91e3490e592b284663484fae96edfc0662283e6d4111d2d3d75846",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q6-b-ii",
+      "questionRef": "2025 OL Q6(b)(ii)",
+      "totalMarks": 12,
+      "rowCount": 3,
+      "candidates": [
+        {
+          "row": "r3",
+          "marks": 3,
+          "permittedMarks": null,
+          "note": "The scheme adds \"(max 6 marks to be awarded if graph paper not used)\"."
+        }
+      ],
+      "cardSha256": "36cfb32b542383ae5e6e36f74947ff67290c100e14d55a538cfb77bb2aa3d2a9",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q6-b-iv",
+      "questionRef": "2025 OL Q6(b)(iv)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "da6df38330a8cc7d45b66b8e86a1758c6e18bac7aaee47bc3b954f1a8834512a",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q7-a",
+      "questionRef": "2025 OL Q7(a)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "a511f217f519defbd64449929708602e12b5fb1f5340d6a4a709abc907501adb",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q7-h",
+      "questionRef": "2025 OL Q7(h)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "ef9cf200db59ff7a53ed6c49971e6793518ea3a8192d9237d569cff41bf32ace",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q7-j",
+      "questionRef": "2025 OL Q7(j)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "358570b67578873c8e99ca883c7f9497de68a448c48f893f8227526b8beab3ab",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q7-l",
+      "questionRef": "2025 OL Q7(l)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "2855b949a17c2e1d14782d4510617debba48f5d8c0c53a24892b105e8aa36a7e",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q7-m",
+      "questionRef": "2025 OL Q7(m)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "776bf170b8c43d37a89d75e59c9947137dc94104d3ace64b93407991ad0ffad9",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q7-o",
+      "questionRef": "2025 OL Q7(o)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "eca342b66acae96a89b60ed4ab5cbb5fc44b6e1667f0b1b675d89af31fae22b5",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q7-p",
+      "questionRef": "2025 OL Q7(p)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "cc3996b4bed2dce86c46f092773a1ddc1472e9468ea0d7a84514a2df10abf4ca",
+      "status": "Source and actual control review required; no inferred repair applied"
+    },
+    {
+      "id": "pc-2025-ol-q7-q",
+      "questionRef": "2025 OL Q7(q)",
+      "totalMarks": 6,
+      "rowCount": 1,
+      "candidates": [
+        {
+          "row": "r1",
+          "marks": 6,
+          "permittedMarks": null,
+          "note": "[accept partial answer for 3]"
+        }
+      ],
+      "cardSha256": "f34f306b29eea58b03ae00ad4ae71fff006ff146df07672947c00704097a7e3f",
+      "status": "Source and actual control review required; no inferred repair applied"
+    }
+  ],
+  "reviewRules": "Inspect original scheme condition and current controls. Preserve identity, total, exact wording and conditions. Source-gate all partial or alternative awards; full generated-deck/scorer/UI acceptance before release. Generic note alone is not permission to award each row independently."
+}

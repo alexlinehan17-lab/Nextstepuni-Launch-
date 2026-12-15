@@ -1,0 +1,4730 @@
+{
+  "status": "Original pages prepared; no new scoring approval or source mutation",
+  "candidateInventorySha256": "195cefff9ed83ef8bb7e7930a30cb08a0ff117f09ba60229db9bc472422fd8ec",
+  "sourcePdfs": {
+    "2025-hl": {
+      "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/examiner-reports/physics-and-chemistry/schemes/2025-hl.pdf",
+      "sha256": "1c3d8cb2a66220aaa208595e84eb42761c15d5d85efe649e08bc0290f194cf52"
+    },
+    "2025-ol": {
+      "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/examiner-reports/physics-and-chemistry/schemes/2025-ol.pdf",
+      "sha256": "ee3f9e7ecd9764667dc099c3dd131e95d03a5af6872e9f9acdc88ab6836ef7df"
+    },
+    "2026-hl": {
+      "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/examiner-reports/physics-and-chemistry/schemes/2026-hl.pdf",
+      "sha256": "196d9279224254233ca7ea52fdd359840904de277e622ed2185dec275e97ddb5"
+    },
+    "2026-ol": {
+      "path": "/Users/alexlinehan/nsu-design-work/pc-live-preview-20261215/examiner-reports/physics-and-chemistry/schemes/2026-ol.pdf",
+      "sha256": "ae71c87dd25a5dc628a31079139e03286e5893672e6fcc8b4787d8d9a29b979f"
+    }
+  },
+  "sourceImages": {
+    "2025-hl-scheme9.png": "baa68eb7376d76f7ec9055459e63042bee53cf6217476a5ddc4f3b33fbd6b548",
+    "2025-hl-scheme20.png": "f91cc9762b7d62875d6b252be30fa6c06763b54a6f1beda6bf89758e17d31e3b",
+    "2025-hl-scheme21.png": "abc439e88b3c9f5e2b4b5a6a769fa95b43c633efb88a65eabd37b97a7b347b57",
+    "2025-ol-scheme5.png": "fab82afc75c075397c86c4d27b80d95482263fc167642b9b91f213d7fab36c99",
+    "2025-ol-scheme6.png": "b64df086a319cd8268ac5a936ae9af3e3d87c7f59717464adb083630a21cb0d3",
+    "2025-ol-scheme7.png": "043c7094547497b94fa7dbd7b560929a6cefd50135fb8caf607e8902e0cc7be7",
+    "2025-ol-scheme9.png": "6671d2dadac697fd4a705368cef7c6dddf2f5cd331e6c7fe33da145338b364d7",
+    "2025-ol-scheme10.png": "3397d7464737a05017c2f5b9a88d61742b5db7663ed32eb865cf00cf264a12d5",
+    "2025-ol-scheme11.png": "058ab5c324c2fd894c81648a2ee683daae9ae317d53a8190e1916454a6fbecb9",
+    "2025-ol-scheme13.png": "8e0a206ae95ff17b24be5a3d05dc19fc57baef4445477bebaa9078abcda36468",
+    "2025-ol-scheme14.png": "ece83a166c57d2bda884f185fe4ac70db01ac1f78de1e75af27e60a0a9902301",
+    "2025-ol-scheme18.png": "c78074bf3fc4133ad3b14f1fce414401d64e5dca9668f58d0981980484500406",
+    "2025-ol-scheme19.png": "e6f5ba624e54d8810fdd6426a56b9c5011de6734618edda61a2115a3a3b20364",
+    "2025-ol-scheme20.png": "81b8752d3fe3c602274673b5373d07335da50c9d725d8cda85f8086d52ba2008",
+    "2026-hl-scheme18.png": "897199e9d54220910be4253ebd7fe43f886fc420d33651387a2b0884082f74b4",
+    "2026-ol-scheme5.png": "6f7ad0c145619c3c4bd3d34a8f7e532869604b5cb5ec09035da30b090a9ba458",
+    "2026-ol-scheme6.png": "877fc9133fc0f7409c1ca05cc6b3fc4afbbcf74a74eb5ac556c55acc037fa765",
+    "2026-ol-scheme7.png": "58360f446da932d2e2aad2465415a8ab668b3b810662d6fded0517123531e378",
+    "2026-ol-scheme8.png": "13f0e38f0f086df16fdcb2a52cddf439c3b1736c7a2637f7b10256417ffea079",
+    "2026-ol-scheme9.png": "a5331a4b00e6a9e3c6d9225539ecc18efddcfe3851bace5b39dded04ff6f27c6",
+    "2026-ol-scheme11.png": "5f62ca883737ff5118feda7af993ad12e1b6d545079a684c76c3bffb63a2179f",
+    "2026-ol-scheme12.png": "38115373f7bff76fef07e471aac6bf305dce38deeebe30ea057dbecddf4382cc",
+    "2026-ol-scheme13.png": "91918c6572ee859ea8a54176651dd00d29653364fc685d34500f3ed4513d8aa1",
+    "2026-ol-scheme14.png": "b2eea34fa51fd0833cc6fe58d34fb66f481460574e76e4401ae39b008c987d0a",
+    "2026-ol-scheme16.png": "59727371a41129393300432016b6fefa64d8d0ccbb447156a7f9910145041025",
+    "2026-ol-scheme17.png": "3398f6642b98fee262150d74acd9d90e19bc8c9ccf18fa9f933f4a084096e85a",
+    "2026-ol-scheme18.png": "19287140d8f3c21dad75c55713da00ed6685a6abcb5453f59c6d9b889cf2eae9",
+    "2026-ol-scheme19.png": "31a83b145f78b6cdb8240a491e51371f5dacbebef6771151b05fd2b334a2b794",
+    "2026-ol-scheme20.png": "ae7a68c9da3aa597d513731be873057214ba8bb8481beb83d21796253f08bbd1"
+  },
+  "units": {
+    "pc-2025-hl-q10-a-ii": {
+      "questionRef": "2025 HL Q10(a)(ii)",
+      "pages": [
+        21
+      ],
+      "reprint": [
+        [
+          21,
+          "Arrange the following list of metals in order of their increasing ability to act as oxidising"
+        ],
+        [
+          21,
+          "agents."
+        ],
+        [
+          21,
+          "Al Ag Cu Mg Zn Na"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "Na Mg Al Zn Cu Ag",
+          "cell": "(6×1)",
+          "note": false,
+          "page": 21,
+          "bbox": [
+            120.95817565917969,
+            161.999755859375,
+            423.9220886230469,
+            173.999755859375
+          ]
+        },
+        {
+          "text": "[award 3 marks if reversed] [ award 3 marks if first and last correct]",
+          "cell": null,
+          "note": true,
+          "page": 21,
+          "bbox": [
+            113.399169921875,
+            200.27960205078125,
+            452.8870544433594,
+            212.27960205078125
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Na Mg Al Zn Cu Ag",
+          "marks": 6,
+          "contextNote": "[award 3 marks if reversed] [ award 3 marks if first and last correct]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-hl-q3-c-ii": {
+      "questionRef": "2025 HL Q3(c)(ii)",
+      "pages": [
+        9
+      ],
+      "reprint": [
+        [
+          9,
+          "Draw a ray diagram to show the formation of a virtual image by a concave lens."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "rays approaching a lens",
+          "cell": "(5)",
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.4000244140625,
+            140.939697265625,
+            233.00047302246094,
+            152.939697265625
+          ]
+        },
+        {
+          "text": "rays refracted correctly by lens",
+          "cell": "(2)",
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.4000244140625,
+            154.919677734375,
+            269.61492919921875,
+            166.919677734375
+          ]
+        },
+        {
+          "text": "intersection of ray to form virtual image",
+          "cell": "(2)",
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.4000244140625,
+            168.899658203125,
+            315.802734375,
+            180.899658203125
+          ]
+        },
+        {
+          "text": "[allow a maximum of 5 marks if convex lens used]",
+          "cell": null,
+          "note": true,
+          "page": 9,
+          "bbox": [
+            113.4000244140625,
+            182.93963623046875,
+            363.7920227050781,
+            194.93963623046875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "rays approaching a lens",
+          "marks": 5,
+          "contextNote": "[allow a maximum of 5 marks if convex lens used]"
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "rays refracted correctly by lens",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "intersection of ray to form virtual image",
+          "marks": 2
+        }
+      ],
+      "totalMarks": 9,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-hl-q9-c-iv": {
+      "questionRef": "2025 HL Q9(c)(iv)",
+      "pages": [
+        20
+      ],
+      "reprint": [
+        [
+          20,
+          "Identify the element M."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "M+ 61= 100.2",
+          "cell": null,
+          "note": false,
+          "page": 20,
+          "bbox": [
+            113.39999389648438,
+            469.6796875,
+            206.47080993652344,
+            483.7436828613281
+          ]
+        },
+        {
+          "text": "M= 39.2",
+          "cell": null,
+          "note": false,
+          "page": 20,
+          "bbox": [
+            113.39999389648438,
+            489.7196960449219,
+            206.47080993652344,
+            503.78369140625
+          ]
+        },
+        {
+          "text": "M = potassium (K)",
+          "cell": "(6 + 2 + 2)",
+          "note": false,
+          "page": 20,
+          "bbox": [
+            113.39999389648438,
+            512.2197265625,
+            206.47080993652344,
+            524.2197265625
+          ]
+        },
+        {
+          "text": "[must show calculations for award of 9 marks]",
+          "cell": null,
+          "note": true,
+          "page": 20,
+          "bbox": [
+            113.40000915527344,
+            532.8596801757812,
+            346.74249267578125,
+            544.8596801757812
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "M+ 61= 100.2",
+          "marks": 6
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "M= 39.2",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "M = potassium (K)",
+          "marks": 2,
+          "contextNote": "[must show calculations for award of 9 marks]"
+        }
+      ],
+      "totalMarks": 10,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-a": {
+      "questionRef": "2025 OL Q1(a)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "Calculate the weight of a small dog with a mass of 5 kg. (acceleration due to gravity, g = 9.8 m s⁻²)"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "5 × 9.8 = 49 (N)",
+          "cell": "(6)",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.07809448242188,
+            91.84495544433594,
+            155.8279266357422,
+            102.82495880126953
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.95928955078125,
+            108.22489929199219,
+            541.103271484375,
+            119.20490264892578
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "5 × 9.8 = 49 (N)",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-b": {
+      "questionRef": "2025 OL Q1(b)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "Calculate the work done when a force of 150 N moves an object 3.5 m in the direction of the force."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "150 × 3.5 = 525 (J)",
+          "cell": "(6)",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.01881408691406,
+            141.1056365966797,
+            168.94924926757812,
+            152.08563232421875
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9603576660156,
+            157.54600524902344,
+            541.1043701171875,
+            168.5260009765625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "150 × 3.5 = 525 (J)",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-d": {
+      "questionRef": "2025 OL Q1(d)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "State Newton’s third law of motion."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "for every action there is an equal and opposite reaction",
+          "cell": "(6)",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.01891326904297,
+            239.68540954589844,
+            340.7547607421875,
+            250.6654052734375
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9604797363281,
+            256.12579345703125,
+            541.1044921875,
+            267.10577392578125
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "for every action there is an equal and opposite reaction",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-e": {
+      "questionRef": "2025 OL Q1(e)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "State the lower fixed point on the Celsius temperature scale."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "0 (°C)",
+          "cell": "(6)",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.01891326904297,
+            288.94610595703125,
+            115.89219665527344,
+            299.92608642578125
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9604797363281,
+            305.386474609375,
+            541.1044921875,
+            316.366455078125
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "0 (°C)",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-f": {
+      "questionRef": "2025 OL Q1(f)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "What is meant by a thermometric property?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "physical property that changes measurable with temperature",
+          "cell": "(6)",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.0189208984375,
+            338.2672119140625,
+            367.8007507324219,
+            349.2471923828125
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9604797363281,
+            354.6471862792969,
+            541.1044921875,
+            365.6271667480469
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "physical property that changes measurable with temperature",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-g": {
+      "questionRef": "2025 OL Q1(g)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "What is meant by refraction?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "bending of light as it travels from one medium to another",
+          "cell": "(6)",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.017822265625,
+            387.52789306640625,
+            350.2454528808594,
+            398.50787353515625
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9593811035156,
+            403.96826171875,
+            541.1033935546875,
+            414.9482421875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "bending of light as it travels from one medium to another",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-h": {
+      "questionRef": "2025 OL Q1(h)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "The image on the right shows parallel light rays passing through a glass lens. State the name of this"
+        ],
+        [
+          5,
+          "type of lens."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "convex / converging",
+          "cell": "(6)",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.017822265625,
+            450.22808837890625,
+            179.43870544433594,
+            461.20806884765625
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9593811035156,
+            466.66845703125,
+            541.1033935546875,
+            477.6484375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "convex / converging",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-i": {
+      "questionRef": "2025 OL Q1(i)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "State one application of total internal reflection."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "fibre optics/ mirage etc.",
+          "cell": "(6)",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.0189208984375,
+            499.4888000488281,
+            199.679931640625,
+            510.4687805175781
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9604187011719,
+            515.9291381835938,
+            541.1011352539062,
+            526.9091186523438
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "fibre optics/ mirage etc.",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-j": {
+      "questionRef": "2025 OL Q1(j)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "What term is given to the distance marked X on the waveform shown?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "wavelength / λ",
+          "cell": "(6)",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.01885986328125,
+            548.8098754882812,
+            156.02001953125,
+            559.7898559570312
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9604187011719,
+            565.250244140625,
+            541.1044311523438,
+            576.230224609375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "wavelength / λ",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-k": {
+      "questionRef": "2025 OL Q1(k)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "State one difference between a transverse wave and a longitudinal wave."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "direction of vibration perpendicular (parallel) to the direction of motion",
+          "cell": "(6)",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.01885986328125,
+            598.070556640625,
+            415.3680419921875,
+            609.050537109375
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9604187011719,
+            614.5109252929688,
+            541.1044311523438,
+            625.4909057617188
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "direction of vibration perpendicular (parallel) to the direction of motion",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-l": {
+      "questionRef": "2025 OL Q1(l)",
+      "pages": [
+        6
+      ],
+      "reprint": [
+        [
+          6,
+          "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "",
+          "cell": "(6)",
+          "note": false,
+          "page": 6,
+          "bbox": [
+            526.2021484375,
+            138.40501403808594,
+            526.2021484375,
+            138.40501403808594
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 6,
+          "bbox": [
+            408.9618835449219,
+            154.8453826904297,
+            541.1058959960938,
+            165.82537841796875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.",
+          "marks": 6,
+          "ask": true,
+          "contextNote": "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\"."
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-n": {
+      "questionRef": "2025 OL Q1(n)",
+      "pages": [
+        6
+      ],
+      "reprint": [
+        [
+          6,
+          "What is the purpose of a transformer?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "change the voltage (of alternating current)",
+          "cell": "(6)",
+          "note": false,
+          "page": 6,
+          "bbox": [
+            85.02025604248047,
+            236.98680114746094,
+            281.72711181640625,
+            247.966796875
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 6,
+          "bbox": [
+            408.9618225097656,
+            253.4271697998047,
+            541.1058349609375,
+            264.40716552734375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "change the voltage (of alternating current)",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-p": {
+      "questionRef": "2025 OL Q1(p)",
+      "pages": [
+        6
+      ],
+      "reprint": [
+        [
+          6,
+          "Two 16 µF capacitors connected in parallel are shown."
+        ],
+        [
+          6,
+          "Calculate the effective capacitance of the combined capacitors."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "16+16 = 32 (µF)",
+          "cell": "(6)",
+          "note": false,
+          "page": 6,
+          "bbox": [
+            85.0191650390625,
+            349.0069580078125,
+            157.51959228515625,
+            359.9869384765625
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 6,
+          "bbox": [
+            408.9596252441406,
+            365.3869323730469,
+            541.1036376953125,
+            376.3669128417969
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "16+16 = 32 (µF)",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q1-r": {
+      "questionRef": "2025 OL Q1(r)",
+      "pages": [
+        6
+      ],
+      "reprint": [
+        [
+          6,
+          "State one difference between nuclear fission and nuclear fusion."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "fission: splitting of a large nucleus (to release energy) /",
+          "cell": null,
+          "note": false,
+          "page": 6,
+          "bbox": [
+            85.01864624023438,
+            463.96612548828125,
+            337.7383117675781,
+            474.94610595703125
+          ]
+        },
+        {
+          "text": "fusion: joining of two smaller nuclei (to release energy)",
+          "cell": "(6)",
+          "note": false,
+          "page": 6,
+          "bbox": [
+            85.01864624023438,
+            480.406494140625,
+            339.13775634765625,
+            491.386474609375
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 6,
+          "bbox": [
+            408.960205078125,
+            496.84686279296875,
+            541.104248046875,
+            507.82684326171875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "fission: splitting of a large nucleus (to release energy) / fusion: joining of two smaller nuclei (to release energy)",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q10-c-iii": {
+      "questionRef": "2025 OL Q10(c)(iii)",
+      "pages": [
+        18
+      ],
+      "reprint": [
+        [
+          18,
+          "Calculate the concentration of the potassium hydroxide solution."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "p y",
+          "cell": null,
+          "note": false,
+          "page": 18,
+          "bbox": [
+            113.39999389648438,
+            88.37969970703125,
+            481.0667724609375,
+            100.37969970703125
+          ]
+        },
+        {
+          "text": "(19.4 × M)/1",
+          "cell": "(3)",
+          "note": false,
+          "page": 18,
+          "bbox": [
+            113.39999389648438,
+            107.12005615234375,
+            481.0667724609375,
+            115.9000244140625
+          ]
+        },
+        {
+          "text": "(25 × 0.18)/1",
+          "cell": "(3)",
+          "note": false,
+          "page": 18,
+          "bbox": [
+            113.39999389648438,
+            134.77996826171875,
+            481.0667724609375,
+            143.55999755859375
+          ]
+        },
+        {
+          "text": "0.23 M [award 4 marks for formula if not other marks awarded]",
+          "cell": "(3)",
+          "note": false,
+          "page": 18,
+          "bbox": [
+            113.39999389648438,
+            158.2796630859375,
+            481.0667724609375,
+            170.2796630859375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "(19.4 × M)/1",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "(25 × 0.18)/1",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "0.23 M",
+          "marks": 3,
+          "contextNote": "The scheme adds \"[award 4 marks for formula if not other marks awarded]\"."
+        }
+      ],
+      "totalMarks": 9,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q10-c-iv": {
+      "questionRef": "2025 OL Q10(c)(iv)",
+      "pages": [
+        18
+      ],
+      "reprint": [
+        [
+          18,
+          "Name a technique that can be used to separate the salt, KCl, from the water."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "evaporation / distillation",
+          "cell": "(6)",
+          "note": false,
+          "page": 18,
+          "bbox": [
+            113.40001678466797,
+            194.87969970703125,
+            240.67567443847656,
+            206.87969970703125
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 18,
+          "bbox": [
+            408.9599914550781,
+            209.3846893310547,
+            541.1054077148438,
+            220.36468505859375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "evaporation / distillation",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q11-b-i": {
+      "questionRef": "2025 OL Q11(b)(i)",
+      "pages": [
+        19
+      ],
+      "reprint": [
+        [
+          19,
+          "What is meant by the term unsaturated?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "contains at least one carbon – carbon double (triple) bond",
+          "cell": "(6)",
+          "note": false,
+          "page": 19,
+          "bbox": [
+            113.3980941772461,
+            298.3798828125,
+            405.53045654296875,
+            310.3798828125
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 19,
+          "bbox": [
+            408.9599914550781,
+            312.88470458984375,
+            541.10400390625,
+            323.86468505859375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "contains at least one carbon – carbon double (triple) bond",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q12-b-i": {
+      "questionRef": "2025 OL Q12(b)(i)",
+      "pages": [
+        20
+      ],
+      "reprint": [
+        [
+          20,
+          "In your answerbook match each term to its description (A, B, C, etc.) in the table."
+        ],
+        [
+          20,
+          "Letter Description"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "A number of electrons in a single neutral atom of hydrogen one",
+          "cell": null,
+          "note": false,
+          "page": 20,
+          "bbox": [
+            90.95999908447266,
+            354.8996887207031,
+            500.1053466796875,
+            366.8996887207031
+          ]
+        },
+        {
+          "text": "B total number of electrons in a 1s², 2s², 2p³ configuration seven",
+          "cell": null,
+          "note": false,
+          "page": 20,
+          "bbox": [
+            90.95999908447266,
+            377.5947265625,
+            500.1053466796875,
+            390.5997009277344
+          ]
+        },
+        {
+          "text": "C number of electrons present in the triple bond in ethyne (C₂H₂) six",
+          "cell": null,
+          "note": false,
+          "page": 20,
+          "bbox": [
+            90.95999908447266,
+            402.23968505859375,
+            500.1053466796875,
+            414.25469970703125
+          ]
+        },
+        {
+          "text": "number of lone pairs of electrons on the central atom of a BF₃ zero",
+          "cell": null,
+          "note": false,
+          "page": 20,
+          "bbox": [
+            90.95999908447266,
+            425.87969970703125,
+            500.1053466796875,
+            437.8946838378906
+          ]
+        },
+        {
+          "text": "D",
+          "cell": null,
+          "note": false,
+          "page": 20,
+          "bbox": [
+            90.95999908447266,
+            433.19970703125,
+            500.1053466796875,
+            445.19970703125
+          ]
+        },
+        {
+          "text": "D",
+          "cell": null,
+          "note": false,
+          "page": 20,
+          "bbox": [
+            90.72000122070312,
+            433.19970703125,
+            100.80787658691406,
+            445.19970703125
+          ]
+        },
+        {
+          "text": "molecule",
+          "cell": null,
+          "note": false,
+          "page": 20,
+          "bbox": [
+            119.88339233398438,
+            440.51971435546875,
+            167.3504180908203,
+            452.51971435546875
+          ]
+        },
+        {
+          "text": "E total number of hydrogen atoms around carbon in methane four",
+          "cell": null,
+          "note": false,
+          "page": 20,
+          "bbox": [
+            91.5,
+            464.1596984863281,
+            496.08990478515625,
+            476.1596984863281
+          ]
+        },
+        {
+          "text": "total number of types of sub-atomic particles in an atom of three",
+          "cell": null,
+          "note": false,
+          "page": 20,
+          "bbox": [
+            119.88047790527344,
+            487.7996826171875,
+            499.1055603027344,
+            499.7996826171875
+          ]
+        },
+        {
+          "text": "F",
+          "cell": null,
+          "note": false,
+          "page": 20,
+          "bbox": [
+            91.68000030517578,
+            495.11968994140625,
+            99.90503692626953,
+            507.11968994140625
+          ]
+        },
+        {
+          "text": "helium (He)",
+          "cell": null,
+          "note": false,
+          "page": 20,
+          "bbox": [
+            119.88046264648438,
+            502.439697265625,
+            179.71202087402344,
+            514.439697265625
+          ]
+        },
+        {
+          "text": "G number of electrons present in a molecule of hydrogen (H₂) two",
+          "cell": "(6+5+2+2+2+2+2)",
+          "note": false,
+          "page": 20,
+          "bbox": [
+            90.66000366210938,
+            526.0797119140625,
+            495.455810546875,
+            538.0947265625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "anyN",
+          "verbatim": "A number of electrons in a single neutral atom of hydrogen one / B total number of electrons in a 1s², 2s², 2p³ configuration seven / C number of electrons present in the triple bond in ethyne (C₂H₂) six / number of lone pairs of electrons on the central atom of a BF₃ zero / E total number of hydrogen atoms around carbon in methane four / total number of types of sub-atomic particles in an atom of three / G number of electrons present in a molecule of hydrogen (H₂) two",
+          "marks": null,
+          "group": {
+            "claimMax": 7,
+            "perOption": 6,
+            "options": [
+              "A number of electrons in a single neutral atom of hydrogen one",
+              "B total number of electrons in a 1s², 2s², 2p³ configuration seven",
+              "C number of electrons present in the triple bond in ethyne (C₂H₂) six",
+              "number of lone pairs of electrons on the central atom of a BF₃ zero",
+              "E total number of hydrogen atoms around carbon in methane four",
+              "total number of types of sub-atomic particles in an atom of three",
+              "G number of electrons present in a molecule of hydrogen (H₂) two"
+            ],
+            "perOptionSteps": [
+              6,
+              5,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "totalMarks": 21,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q2-b-i": {
+      "questionRef": "2025 OL Q2(b)(i)",
+      "pages": [
+        7
+      ],
+      "reprint": [
+        [
+          7,
+          "Calculate the average acceleration of the athlete."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "7.6 - 6",
+          "cell": null,
+          "note": false,
+          "page": 7,
+          "bbox": [
+            113.39900207519531,
+            420.59967041015625,
+            146.6674041748047,
+            432.59967041015625
+          ]
+        },
+        {
+          "text": "÷ 2 s = 0.6 ms⁻¹",
+          "cell": null,
+          "note": false,
+          "page": 7,
+          "bbox": [
+            113.39900207519531,
+            436.27471923828125,
+            190.45089721679688,
+            449.2796936035156
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "7.6 - 6",
+          "marks": 8
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "÷ 2 s = 0.6 ms⁻¹",
+          "marks": 8
+        }
+      ],
+      "totalMarks": 16,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q2-b-ii": {
+      "questionRef": "2025 OL Q2(b)(ii)",
+      "pages": [
+        7
+      ],
+      "reprint": [
+        [
+          7,
+          "Calculate the force produced by the athlete during the acceleration."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "68 × 0.6",
+          "cell": null,
+          "note": false,
+          "page": 7,
+          "bbox": [
+            113.40036010742188,
+            470.5196838378906,
+            155.07733154296875,
+            482.5196838378906
+          ]
+        },
+        {
+          "text": "40.8 N",
+          "cell": null,
+          "note": false,
+          "page": 7,
+          "bbox": [
+            113.40036010742188,
+            487.1996765136719,
+            148.1621551513672,
+            499.1996765136719
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "68 × 0.6",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "40.8 N",
+          "marks": 2
+        }
+      ],
+      "totalMarks": 4,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q4-b-ii": {
+      "questionRef": "2025 OL Q4(b)(ii)",
+      "pages": [
+        9
+      ],
+      "reprint": [
+        [
+          9,
+          "Draw a graph, on graph paper, of pressure (y-axis) against volume (x-axis)."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "label axis",
+          "cell": "(3)",
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.39999389648438,
+            310.8597412109375,
+            162.34201049804688,
+            322.8597412109375
+          ]
+        },
+        {
+          "text": "six points plotted correctly",
+          "cell": "(6 × 1)",
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.39999389648438,
+            325.499755859375,
+            249.17880249023438,
+            337.499755859375
+          ]
+        },
+        {
+          "text": "line of best fit",
+          "cell": "(6)",
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.39999389648438,
+            340.19976806640625,
+            188.0147705078125,
+            352.19976806640625
+          ]
+        },
+        {
+          "text": "(max 9 marks to be awarded if graph paper not used)",
+          "cell": null,
+          "note": true,
+          "page": 9,
+          "bbox": [
+            113.39999389648438,
+            354.83978271484375,
+            381.6780090332031,
+            366.83978271484375
+          ]
+        },
+        {
+          "text": "1000",
+          "cell": null,
+          "note": false,
+          "page": 9,
+          "bbox": [
+            221.75999450683594,
+            373.88824462890625,
+            240.00660705566406,
+            382.88824462890625
+          ]
+        },
+        {
+          "text": "800",
+          "cell": null,
+          "note": false,
+          "page": 9,
+          "bbox": [
+            226.32029724121094,
+            393.74853515625,
+            240.00570678710938,
+            402.74853515625
+          ]
+        },
+        {
+          "text": "600",
+          "cell": null,
+          "note": false,
+          "page": 9,
+          "bbox": [
+            226.32029724121094,
+            413.60882568359375,
+            240.00570678710938,
+            422.60882568359375
+          ]
+        },
+        {
+          "text": "400",
+          "cell": null,
+          "note": false,
+          "page": 9,
+          "bbox": [
+            226.32029724121094,
+            433.4691162109375,
+            240.00570678710938,
+            442.4691162109375
+          ]
+        },
+        {
+          "text": "Pressure (kPa)",
+          "cell": null,
+          "note": false,
+          "page": 9,
+          "bbox": [
+            208.5449981689453,
+            398.68670654296875,
+            218.56500244140625,
+            456.7796936035156
+          ]
+        },
+        {
+          "text": "200",
+          "cell": null,
+          "note": false,
+          "page": 9,
+          "bbox": [
+            226.32029724121094,
+            453.32940673828125,
+            240.00570678710938,
+            462.32940673828125
+          ]
+        },
+        {
+          "text": "0",
+          "cell": null,
+          "note": false,
+          "page": 9,
+          "bbox": [
+            235.44000244140625,
+            473.189697265625,
+            240.0030059814453,
+            482.189697265625
+          ]
+        },
+        {
+          "text": "0 2 4 6 8",
+          "cell": null,
+          "note": false,
+          "page": 9,
+          "bbox": [
+            246.05999755859375,
+            484.887939453125,
+            446.28924560546875,
+            493.887939453125
+          ]
+        },
+        {
+          "text": "Volume (L)",
+          "cell": null,
+          "note": false,
+          "page": 9,
+          "bbox": [
+            324.1199951171875,
+            499.064697265625,
+            368.1167907714844,
+            509.084716796875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "label axis",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "six points plotted correctly",
+          "marks": 6,
+          "contextNote": "The scheme prices the six points \"(6 × 1)\", and \"(max 9 marks to be awarded if graph paper not used)\"."
+        },
+        {
+          "id": "r3",
+          "kind": "criterion",
+          "verbatim": "line of best fit",
+          "marks": 6
+        }
+      ],
+      "totalMarks": 15,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q4-b-iii": {
+      "questionRef": "2025 OL Q4(b)(iii)",
+      "pages": [
+        9
+      ],
+      "reprint": [
+        [
+          9,
+          "Use your graph to estimate the pressure of this gas when it occupies a volume of"
+        ],
+        [
+          9,
+          "3.5 litres."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "value from graph ≈ 260 kPa",
+          "cell": "(9)",
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.39999389648438,
+            554.759765625,
+            252.00479125976562,
+            566.759765625
+          ]
+        },
+        {
+          "text": "(max 3 marks awarded if graph not used)",
+          "cell": null,
+          "note": true,
+          "page": 9,
+          "bbox": [
+            113.39999389648438,
+            569.3997802734375,
+            321.6180114746094,
+            581.3997802734375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "value from graph ≈ 260 kPa",
+          "marks": 9,
+          "contextNote": "(max 3 marks awarded if graph not used)"
+        }
+      ],
+      "totalMarks": 9,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q5-b-v": {
+      "questionRef": "2025 OL Q5(b)(v)",
+      "pages": [
+        10
+      ],
+      "reprint": [
+        [
+          10,
+          "Calculate the combined resistance of the two resistors."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "5 + 10 = 15 Ω",
+          "cell": "(6)",
+          "note": false,
+          "page": 10,
+          "bbox": [
+            113.39322662353516,
+            542.5202026367188,
+            180.18434143066406,
+            554.5202026367188
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 10,
+          "bbox": [
+            408.9599914550781,
+            557.024658203125,
+            541.10400390625,
+            568.004638671875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "5 + 10 = 15 Ω",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q5-b-vi": {
+      "questionRef": "2025 OL Q5(b)(vi)",
+      "pages": [
+        10
+      ],
+      "reprint": [
+        [
+          10,
+          "Calculate the current in the circuit."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "12/15 = 0.8 A",
+          "cell": "(6)",
+          "note": false,
+          "page": 10,
+          "bbox": [
+            113.4000015258789,
+            591.0596923828125,
+            160.637451171875,
+            603.0596923828125
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 10,
+          "bbox": [
+            408.9599914550781,
+            608.4447021484375,
+            541.10400390625,
+            619.4246826171875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "12/15 = 0.8 A",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q5-b-vii": {
+      "questionRef": "2025 OL Q5(b)(vii)",
+      "pages": [
+        10
+      ],
+      "reprint": [
+        [
+          10,
+          "Calculate the power generated in the circuit."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "12 × 0.8 = 9.6 W",
+          "cell": "(6)",
+          "note": false,
+          "page": 10,
+          "bbox": [
+            113.39921569824219,
+            639.65966796875,
+            195.37493896484375,
+            651.65966796875
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 10,
+          "bbox": [
+            408.9599914550781,
+            654.2247314453125,
+            541.10400390625,
+            665.2047119140625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "12 × 0.8 = 9.6 W",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q6-b-ii": {
+      "questionRef": "2025 OL Q6(b)(ii)",
+      "pages": [
+        11
+      ],
+      "reprint": [
+        [
+          11,
+          "Draw a graph, on graph paper, of energy (y-axis) against time (x-axis)."
+        ],
+        [
+          11,
+          "1000"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "800 label axis",
+          "cell": "(3)",
+          "note": false,
+          "page": 11,
+          "bbox": [
+            140.28028869628906,
+            502.9034729003906,
+            395.8573913574219,
+            514.7106323242188
+          ]
+        },
+        {
+          "text": "six points plotted correctly",
+          "cell": "(6)",
+          "note": false,
+          "page": 11,
+          "bbox": [
+            351.001220703125,
+            516.343017578125,
+            475.49090576171875,
+            527.322998046875
+          ]
+        },
+        {
+          "text": "600",
+          "cell": null,
+          "note": false,
+          "page": 11,
+          "bbox": [
+            140.28028869628906,
+            523.1103515625,
+            153.9656982421875,
+            532.1103515625
+          ]
+        },
+        {
+          "text": "straight line",
+          "cell": "(3)",
+          "note": false,
+          "page": 11,
+          "bbox": [
+            351.001220703125,
+            529.782470703125,
+            408.00189208984375,
+            540.762451171875
+          ]
+        },
+        {
+          "text": "400",
+          "cell": null,
+          "note": false,
+          "page": 11,
+          "bbox": [
+            140.28028869628906,
+            540.510009765625,
+            153.9656982421875,
+            549.510009765625
+          ]
+        },
+        {
+          "text": "(max 6 marks to be awarded if graph",
+          "cell": null,
+          "note": false,
+          "page": 11,
+          "bbox": [
+            351.001220703125,
+            543.2220458984375,
+            522.3895263671875,
+            554.2020263671875
+          ]
+        },
+        {
+          "text": "Energy (kJ)",
+          "cell": null,
+          "note": false,
+          "page": 11,
+          "bbox": [
+            122.5050048828125,
+            514.0538330078125,
+            132.52500915527344,
+            557.9996337890625
+          ]
+        },
+        {
+          "text": "200 paper not used)",
+          "cell": null,
+          "note": false,
+          "page": 11,
+          "bbox": [
+            140.28028869628906,
+            556.6614990234375,
+            425.3675231933594,
+            567.6414794921875
+          ]
+        },
+        {
+          "text": "0",
+          "cell": null,
+          "note": false,
+          "page": 11,
+          "bbox": [
+            149.39999389648438,
+            575.3696899414062,
+            153.96299743652344,
+            584.3696899414062
+          ]
+        },
+        {
+          "text": "0 2 4 6 8",
+          "cell": null,
+          "note": false,
+          "page": 11,
+          "bbox": [
+            160.01998901367188,
+            587.0706176757812,
+            330.24957275390625,
+            596.0706176757812
+          ]
+        },
+        {
+          "text": "Time (minutes)",
+          "cell": null,
+          "note": false,
+          "page": 11,
+          "bbox": [
+            208.3800048828125,
+            599.4447021484375,
+            269.9278869628906,
+            609.4647216796875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "label axis",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "six points plotted correctly",
+          "marks": 6
+        },
+        {
+          "id": "r3",
+          "kind": "criterion",
+          "verbatim": "straight line",
+          "marks": 3,
+          "contextNote": "The scheme adds \"(max 6 marks to be awarded if graph paper not used)\"."
+        }
+      ],
+      "totalMarks": 12,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q6-b-iv": {
+      "questionRef": "2025 OL Q6(b)(iv)",
+      "pages": [
+        11
+      ],
+      "reprint": [
+        [
+          11,
+          "Calculate the power rating (wattage) of this air fryer."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "150000/60 = 2500 W",
+          "cell": "(6)",
+          "note": false,
+          "page": 11,
+          "bbox": [
+            113.4000015258789,
+            690.7647094726562,
+            185.36044311523438,
+            701.7446899414062
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 11,
+          "bbox": [
+            408.9608459472656,
+            706.9042358398438,
+            541.1048583984375,
+            717.8842163085938
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "150000/60 = 2500 W",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q7-a": {
+      "questionRef": "2025 OL Q7(a)",
+      "pages": [
+        13
+      ],
+      "reprint": [
+        [
+          13,
+          "What type of atomic orbital is shown on the right?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "s",
+          "cell": "(6)",
+          "note": false,
+          "page": 13,
+          "bbox": [
+            85.07868957519531,
+            94.3797607421875,
+            92.59001922607422,
+            106.3797607421875
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 13,
+          "bbox": [
+            397.25836181640625,
+            112.019775390625,
+            541.3327026367188,
+            124.019775390625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "s",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q7-h": {
+      "questionRef": "2025 OL Q7(h)",
+      "pages": [
+        13
+      ],
+      "reprint": [
+        [
+          13,
+          "How many molecules of oxygen are in 0.25 moles of oxygen gas (O₂)?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "(Avogadro’s constant = 6.0 × 10²³ mol⁻¹)",
+          "cell": null,
+          "note": false,
+          "page": 13,
+          "bbox": [
+            85.07974243164062,
+            405.07470703125,
+            282.6081848144531,
+            418.0797119140625
+          ]
+        },
+        {
+          "text": "0.25 × 6.0 × 10²³ = 1.5 × 10²³",
+          "cell": "(6)",
+          "note": false,
+          "page": 13,
+          "bbox": [
+            85.08004760742188,
+            422.7147216796875,
+            228.8497772216797,
+            435.7197265625
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 13,
+          "bbox": [
+            397.259765625,
+            441.35968017578125,
+            541.3341064453125,
+            453.35968017578125
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "0.25 × 6.0 × 10²³ = 1.5 × 10²³",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q7-j": {
+      "questionRef": "2025 OL Q7(j)",
+      "pages": [
+        13
+      ],
+      "reprint": [
+        [
+          13,
+          "What is meant by an amphoteric substance?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "can behave as both an acid and a base",
+          "cell": "(6)",
+          "note": false,
+          "page": 13,
+          "bbox": [
+            85.07913208007812,
+            517.8596801757812,
+            278.25299072265625,
+            529.8596801757812
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 13,
+          "bbox": [
+            397.260009765625,
+            535.4996948242188,
+            541.3343505859375,
+            547.4996948242188
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "can behave as both an acid and a base",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q7-l": {
+      "questionRef": "2025 OL Q7(l)",
+      "pages": [
+        13
+      ],
+      "reprint": [
+        [
+          13,
+          "Calculate the pH of 0.1 M solution of nitric acid (HNO₃)."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "–log₁₀(0.1) = 1",
+          "cell": "(6)",
+          "note": false,
+          "page": 13,
+          "bbox": [
+            85.07931518554688,
+            660.3596801757812,
+            157.38397216796875,
+            672.3746948242188
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 13,
+          "bbox": [
+            397.2607727050781,
+            678.0596923828125,
+            541.3350830078125,
+            690.0596923828125
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "–log₁₀(0.1) = 1",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q7-m": {
+      "questionRef": "2025 OL Q7(m)",
+      "pages": [
+        13
+      ],
+      "reprint": [
+        [
+          13,
+          "State the chemical formula of copper(I) oxide."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "Cu₂O",
+          "cell": "(6)",
+          "note": false,
+          "page": 13,
+          "bbox": [
+            85.07989501953125,
+            713.3397216796875,
+            116.10379028320312,
+            725.3546142578125
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 13,
+          "bbox": [
+            397.2605285644531,
+            730.9796752929688,
+            541.3312377929688,
+            742.9796752929688
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Cu₂O",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q7-o": {
+      "questionRef": "2025 OL Q7(o)",
+      "pages": [
+        14
+      ],
+      "reprint": [
+        [
+          14,
+          "State Hess’s law."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "heat change for a reaction depends only on initial and final states",
+          "cell": "(6)",
+          "note": false,
+          "page": 14,
+          "bbox": [
+            85.07920837402344,
+            151.8597412109375,
+            413.60235595703125,
+            163.8597412109375
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 14,
+          "bbox": [
+            397.26007080078125,
+            169.499755859375,
+            541.3344116210938,
+            181.499755859375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "heat change for a reaction depends only on initial and final states",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q7-p": {
+      "questionRef": "2025 OL Q7(p)",
+      "pages": [
+        14
+      ],
+      "reprint": [
+        [
+          14,
+          "State one use for ethanoic (acetic) acid."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "food flavouring/ food preservation/making esters",
+          "cell": "(6)",
+          "note": false,
+          "page": 14,
+          "bbox": [
+            85.07799530029297,
+            222.4197998046875,
+            335.91595458984375,
+            234.4197998046875
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 14,
+          "bbox": [
+            397.2588806152344,
+            240.11981201171875,
+            541.3331909179688,
+            252.11981201171875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "food flavouring/ food preservation/making esters",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2025-ol-q7-q": {
+      "questionRef": "2025 OL Q7(q)",
+      "pages": [
+        14
+      ],
+      "reprint": [
+        [
+          14,
+          "Which alcohol can undergo dehydration to form ethene (C₂H₄)?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "ethanol, C₂H₅OH",
+          "cell": "(6)",
+          "note": false,
+          "page": 14,
+          "bbox": [
+            85.07904052734375,
+            275.39959716796875,
+            169.70603942871094,
+            287.4146728515625
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 14,
+          "bbox": [
+            397.26031494140625,
+            293.03973388671875,
+            541.3346557617188,
+            305.03973388671875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "ethanol, C₂H₅OH",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-hl-q9-c-iii": {
+      "questionRef": "2026 HL Q9(c)(iii)",
+      "pages": [
+        18
+      ],
+      "reprint": [
+        [
+          18,
+          "Calculate the concentration of the dilute C₂H₅COOH solution in moles per litre."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "0.00333 × 16.65 // (Mₐ ×25)/1",
+          "cell": null,
+          "note": false,
+          "page": 18,
+          "bbox": [
+            113.39944458007812,
+            289.90460205078125,
+            322.95068359375,
+            300.88458251953125
+          ]
+        },
+        {
+          "text": "÷ 1000 // (0.2 ×16.65)/1",
+          "cell": null,
+          "note": false,
+          "page": 18,
+          "bbox": [
+            113.39944458007812,
+            315.10479736328125,
+            322.95068359375,
+            326.08477783203125
+          ]
+        },
+        {
+          "text": "0.1332 (M) / 0.13",
+          "cell": "[5+2+2]",
+          "note": false,
+          "page": 18,
+          "bbox": [
+            113.39944458007812,
+            337.0647277832031,
+            322.95068359375,
+            348.0447082519531
+          ]
+        },
+        {
+          "text": "[award 3 marks if formula given with no other calculations]",
+          "cell": null,
+          "note": true,
+          "page": 18,
+          "bbox": [
+            113.40036010742188,
+            356.50482177734375,
+            387.0219421386719,
+            367.48480224609375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "0.00333 × 16.65 // (Mₐ ×25)/1",
+          "marks": 5
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "÷ 1000 // (0.2 ×16.65)/1",
+          "marks": 2
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "0.1332 (M) / 0.13",
+          "marks": 2,
+          "contextNote": "[award 3 marks if formula given with no other calculations]"
+        }
+      ],
+      "totalMarks": 9,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-a": {
+      "questionRef": "2026 OL Q1(a)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "State the SI unit of energy."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "joule / J",
+          "cell": "[6]",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.08071899414062,
+            104.50291442871094,
+            123.78946685791016,
+            115.48291778564453
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.959716796875,
+            117.94242858886719,
+            541.10595703125,
+            128.92242431640625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "joule / J",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-b": {
+      "questionRef": "2026 OL Q1(b)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "Calculate the weight of a tiger with a mass of 265 kg. [acceleration due to gravity, g = 9.8 m s⁻²]"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "265 × 9.8 = 2597 N",
+          "cell": "[6]",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.07815551757812,
+            144.82420349121094,
+            173.80712890625,
+            155.80419921875
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.958251953125,
+            158.20445251464844,
+            541.10009765625,
+            169.1844482421875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "265 × 9.8 = 2597 N",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-c": {
+      "questionRef": "2026 OL Q1(c)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "State one difference between a scalar and a vector quantity."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "vector quantities have a direction",
+          "cell": "[6]",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.07820129394531,
+            185.08348083496094,
+            241.0886993408203,
+            196.0634765625
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.95721435546875,
+            198.5229949951172,
+            541.10009765625,
+            209.50299072265625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "vector quantities have a direction",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-d": {
+      "questionRef": "2026 OL Q1(d)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "Calculate the acceleration of an object of mass 18 kg when a force of 8.5 N is applied."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "a = 8.5/18 = 0.472 m s ⁻²",
+          "cell": "[6]",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.07818603515625,
+            226.32656860351562,
+            183.62625122070312,
+            239.50469970703125
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.95721435546875,
+            244.6049041748047,
+            541.10009765625,
+            255.58489990234375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "a = 8.5/18 = 0.472 m s ⁻²",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-e": {
+      "questionRef": "2026 OL Q1(e)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "Pure aluminium metal melts at 660 °C. Convert this temperature to its value on the Kelvin scale."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "660 + 273 = 933 K",
+          "cell": "[6]",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.07820129394531,
+            271.48394775390625,
+            167.21633911132812,
+            282.46392822265625
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9582824707031,
+            284.86419677734375,
+            541.1011962890625,
+            295.84417724609375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "660 + 273 = 933 K",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-f": {
+      "questionRef": "2026 OL Q1(f)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "The wavefronts shown diffract as they pass through the gap."
+        ],
+        [
+          5,
+          "Copy and complete the diagram to show this wave undergoing diffraction."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "diagram to show: at least one wave spreading out from the slit",
+          "cell": "[6]",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.07817077636719,
+            325.1827392578125,
+            374.2127990722656,
+            336.1627197265625
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9571533203125,
+            338.62225341796875,
+            541.10009765625,
+            349.60223388671875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "diagram to show: at least one wave spreading out from the slit",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-g": {
+      "questionRef": "2026 OL Q1(g)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "State one example of a longitudinal wave."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "any correct example",
+          "cell": "[6]",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.07818603515625,
+            365.4419860839844,
+            182.95860290527344,
+            376.4219665527344
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.95611572265625,
+            378.8815002441406,
+            541.0989990234375,
+            389.8614807128906
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "The scheme prints no answer for this part.",
+          "marks": 6,
+          "unprinted": true,
+          "contextNote": "[accept partial answer for 3] The scheme prints only \"any correct example\" for this part."
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-i": {
+      "questionRef": "2026 OL Q1(i)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "State one common use for a concave mirror."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "any correct use e.g. magnification",
+          "cell": "[6]",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.07708740234375,
+            432.58026123046875,
+            241.5759735107422,
+            443.56024169921875
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9560852050781,
+            446.019775390625,
+            541.0989990234375,
+            456.999755859375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "magnification",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3] The scheme's line reads \"any correct use e.g. magnification\"."
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-j": {
+      "questionRef": "2026 OL Q1(j)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "Calculate the focal length of a concave mirror with a radius of curvature of 10 cm."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "10 ÷ 2 = 5 (cm)",
+          "cell": "[6]",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.07598876953125,
+            472.8988037109375,
+            153.6295928955078,
+            483.8787841796875
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9549560546875,
+            486.2790222167969,
+            541.097900390625,
+            497.2590026855469
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "10 ÷ 2 = 5 (cm)",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-k": {
+      "questionRef": "2026 OL Q1(k)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "What is observed as a negatively-charged rod approaches the cap of a positively charged"
+        ],
+        [
+          5,
+          "electroscope?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "leaf collapses",
+          "cell": "[6]",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.07597351074219,
+            526.5975341796875,
+            146.20018005371094,
+            537.5775146484375
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9571533203125,
+            555.5770874023438,
+            541.097900390625,
+            566.5570678710938
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "leaf collapses",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-m": {
+      "questionRef": "2026 OL Q1(m)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "Calculate the effective resistance of two 330 Ω resistors connected in series."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "330 + 330 = 660",
+          "cell": "[6]",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.07598876953125,
+            616.3557739257812,
+            161.1314239501953,
+            627.3357543945312
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.95501708984375,
+            629.7360229492188,
+            541.097900390625,
+            640.7160034179688
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "330 + 330 = 660",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-n": {
+      "questionRef": "2026 OL Q1(n)",
+      "pages": [
+        5
+      ],
+      "reprint": [
+        [
+          5,
+          "Name the phenomenon that results in the release of electrons from the"
+        ],
+        [
+          5,
+          "surface of a metal when light of a suitable frequency falls on it."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "photoelectric effect",
+          "cell": "[6]",
+          "note": false,
+          "page": 5,
+          "bbox": [
+            85.07597351074219,
+            670.0545654296875,
+            177.3248291015625,
+            681.0345458984375
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 5,
+          "bbox": [
+            408.9549560546875,
+            683.4940795898438,
+            541.097900390625,
+            694.4740600585938
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "photoelectric effect",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-o": {
+      "questionRef": "2026 OL Q1(o)",
+      "pages": [
+        6
+      ],
+      "reprint": [
+        [
+          6,
+          "Sketch the magnetic field around a bar magnet."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "diagram to show magnet, field lines and correct direction",
+          "cell": "[6]",
+          "note": false,
+          "page": 6,
+          "bbox": [
+            85.08000183105469,
+            58.24418640136719,
+            348.8623352050781,
+            69.22418975830078
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 6,
+          "bbox": [
+            408.9581604003906,
+            71.68370056152344,
+            541.1013793945312,
+            82.66370391845703
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "diagram to show magnet, field lines and correct direction",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q1-q": {
+      "questionRef": "2026 OL Q1(q)",
+      "pages": [
+        6
+      ],
+      "reprint": [
+        [
+          6,
+          "Name a device used to detect nuclear radiation."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "Geiger counter",
+          "cell": "[6]",
+          "note": false,
+          "page": 6,
+          "bbox": [
+            85.07998657226562,
+            138.82200622558594,
+            155.48483276367188,
+            149.802001953125
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 6,
+          "bbox": [
+            408.95819091796875,
+            152.20225524902344,
+            541.1013793945312,
+            163.1822509765625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "Geiger counter",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q10-c-iii": {
+      "questionRef": "2026 OL Q10(c)(iii)",
+      "pages": [
+        17
+      ],
+      "reprint": [
+        [
+          17,
+          "Calculate the concentration of the NaOH solution in moles per litre."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "(19.8)(1.6)/1",
+          "cell": "[3]",
+          "note": false,
+          "page": 17,
+          "bbox": [
+            113.4000015258789,
+            569.239990234375,
+            154.75157165527344,
+            577.9599609375
+          ]
+        },
+        {
+          "text": "(20.0)(M2)/1",
+          "cell": "[3]",
+          "note": false,
+          "page": 17,
+          "bbox": [
+            113.4000015258789,
+            589.4599609375,
+            154.75157165527344,
+            598.1799926757812
+          ]
+        },
+        {
+          "text": "≈1.6 (M)",
+          "cell": "[3]",
+          "note": false,
+          "page": 17,
+          "bbox": [
+            113.4000015258789,
+            605.804443359375,
+            154.75157165527344,
+            616.784423828125
+          ]
+        },
+        {
+          "text": "[correct formula only…. max 6 marks]",
+          "cell": null,
+          "note": true,
+          "page": 17,
+          "bbox": [
+            113.39920043945312,
+            619.2440185546875,
+            289.9927062988281,
+            630.2239990234375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "(19.8)(1.6)/1",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "(20.0)(M2)/1",
+          "marks": 3
+        },
+        {
+          "id": "r3",
+          "kind": "point",
+          "verbatim": "≈1.6 (M)",
+          "marks": 3,
+          "contextNote": "[correct formula only…. max 6 marks]"
+        }
+      ],
+      "totalMarks": 9,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q11-a-ii": {
+      "questionRef": "2026 OL Q11(a)(ii)",
+      "pages": [
+        18
+      ],
+      "reprint": [
+        [
+          18,
+          "Draw the molecular structure of ethanol showing all atoms and all bonds."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "correct structure",
+          "cell": "[6]",
+          "note": false,
+          "page": 18,
+          "bbox": [
+            113.40001678466797,
+            102.52427673339844,
+            194.8697509765625,
+            113.50428009033203
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 18,
+          "bbox": [
+            410.7608642578125,
+            116.92454528808594,
+            541.1048583984375,
+            127.90454864501953
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "correct structure",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q11-b-iv": {
+      "questionRef": "2026 OL Q11(b)(iv)",
+      "pages": [
+        18
+      ],
+      "reprint": [
+        [
+          18,
+          "Why should the amount of SO₂ released into the atmosphere be limited?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "acidic oxide / causes acid rain",
+          "cell": "[6]",
+          "note": false,
+          "page": 18,
+          "bbox": [
+            113.39938354492188,
+            641.9249877929688,
+            250.9401092529297,
+            652.9049682617188
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 18,
+          "bbox": [
+            410.76025390625,
+            656.384521484375,
+            541.104248046875,
+            667.364501953125
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "acidic oxide / causes acid rain",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q12-b-ii": {
+      "questionRef": "2026 OL Q12(b)(ii)",
+      "pages": [
+        19
+      ],
+      "reprint": [
+        [
+          19,
+          "State the mass of one mole of magnesium."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "24.31 g /24",
+          "cell": "[6]",
+          "note": false,
+          "page": 19,
+          "bbox": [
+            113.39966583251953,
+            359.8045349121094,
+            167.19764709472656,
+            370.7845153808594
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 19,
+          "bbox": [
+            410.760498046875,
+            374.26409912109375,
+            541.1044921875,
+            385.24407958984375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "24.31 g /24",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q12-b-iii": {
+      "questionRef": "2026 OL Q12(b)(iii)",
+      "pages": [
+        19
+      ],
+      "reprint": [
+        [
+          19,
+          "How many moles of magnesium atoms are present in 120 g of the metal?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "120 ÷ 24.31 =4.94",
+          "cell": "[6]",
+          "note": false,
+          "page": 19,
+          "bbox": [
+            113.3996810913086,
+            417.5242004394531,
+            195.9285430908203,
+            428.5041809082031
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 19,
+          "bbox": [
+            410.7605285644531,
+            431.9244689941406,
+            541.1045532226562,
+            442.9044494628906
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "120 ÷ 24.31 =4.94",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q12-c-iv": {
+      "questionRef": "2026 OL Q12(c)(iv)",
+      "pages": [
+        20
+      ],
+      "reprint": [
+        [
+          20,
+          "Draw a diagram of a H₂O molecule showing the arrangement of bonding pairs and lone pairs of"
+        ],
+        [
+          20,
+          "electrons."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "correct diagram",
+          "cell": "[6]",
+          "note": false,
+          "page": 20,
+          "bbox": [
+            113.39935302734375,
+            353.20379638671875,
+            188.24745178222656,
+            364.18377685546875
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 20,
+          "bbox": [
+            410.76019287109375,
+            367.60406494140625,
+            541.082275390625,
+            378.58404541015625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "correct diagram",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q12-c-v": {
+      "questionRef": "2026 OL Q12(c)(v)",
+      "pages": [
+        20
+      ],
+      "reprint": [
+        [
+          20,
+          "What type of intermolecular forces exist between molecules of water in its solid state?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "hydrogen bonding/van der waals / dipole-dipole",
+          "cell": "[6]",
+          "note": false,
+          "page": 20,
+          "bbox": [
+            113.39935302734375,
+            396.4638977050781,
+            337.5649108886719,
+            407.4438781738281
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 20,
+          "bbox": [
+            410.75909423828125,
+            410.8641662597656,
+            541.0811767578125,
+            421.8441467285156
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "hydrogen bonding/van der waals / dipole-dipole",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q2-a-i": {
+      "questionRef": "2026 OL Q2(a)(i)",
+      "pages": [
+        7
+      ],
+      "reprint": [
+        [
+          7,
+          "What is the meant by velocity?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "rate of change of displacement / speed in a given direction / s ÷ t",
+          "cell": "[5]",
+          "note": false,
+          "page": 7,
+          "bbox": [
+            113.39923095703125,
+            87.10398864746094,
+            412.16168212890625,
+            98.08399200439453
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 7,
+          "bbox": [
+            408.957763671875,
+            101.50425720214844,
+            541.1010131835938,
+            112.48426055908203
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "rate of change of displacement / speed in a given direction / s ÷ t",
+          "marks": 5,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 5,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q2-a-iii": {
+      "questionRef": "2026 OL Q2(a)(iii)",
+      "pages": [
+        7
+      ],
+      "reprint": [
+        [
+          7,
+          "Calculate the maximum distance travelled in the 2-minute interval."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "5.6 × 120 = 672 m",
+          "cell": "[6]",
+          "note": false,
+          "page": 7,
+          "bbox": [
+            113.40011596679688,
+            188.0845184326172,
+            198.18321228027344,
+            199.06451416015625
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 7,
+          "bbox": [
+            408.9597473144531,
+            202.54405212402344,
+            541.1007690429688,
+            213.5240478515625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "5.6 × 120 = 672 m",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q2-b-i": {
+      "questionRef": "2026 OL Q2(b)(i)",
+      "pages": [
+        7
+      ],
+      "reprint": [
+        [
+          7,
+          "Draw a graph on graph paper of velocity (y-axis) against time (x-axis)."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "labelled axis",
+          "cell": "[5]",
+          "note": false,
+          "page": 7,
+          "bbox": [
+            113.39898681640625,
+            373.2434997558594,
+            174.9857940673828,
+            384.2234802246094
+          ]
+        },
+        {
+          "text": "points plotted",
+          "cell": "[6 × 1]",
+          "note": false,
+          "page": 7,
+          "bbox": [
+            113.39898681640625,
+            387.6437683105469,
+            183.14283752441406,
+            398.6237487792969
+          ]
+        },
+        {
+          "text": "line",
+          "cell": "[3]",
+          "note": false,
+          "page": 7,
+          "bbox": [
+            113.39898681640625,
+            402.10333251953125,
+            132.78086853027344,
+            413.08331298828125
+          ]
+        },
+        {
+          "text": "[max 3x1 if not on graph paper]",
+          "cell": null,
+          "note": true,
+          "page": 7,
+          "bbox": [
+            113.39895629882812,
+            416.50360107421875,
+            541.1051025390625,
+            427.48358154296875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "labelled axis",
+          "marks": 5
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "points plotted",
+          "marks": 6,
+          "contextNote": "The scheme prices this graph \"[6 × 1]\" for the six points, and \"[max 3x1 if not on graph paper]\"."
+        },
+        {
+          "id": "r3",
+          "kind": "criterion",
+          "verbatim": "line",
+          "marks": 3
+        }
+      ],
+      "totalMarks": 14,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q3-c-i": {
+      "questionRef": "2026 OL Q3(c)(i)",
+      "pages": [
+        8
+      ],
+      "reprint": [
+        [
+          8,
+          "Copy and complete the diagram to show the paths"
+        ],
+        [
+          8,
+          "of the rays of light after they strike the converging"
+        ],
+        [
+          8,
+          "lens."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "ray emerging through F",
+          "cell": "[3]",
+          "note": false,
+          "page": 8,
+          "bbox": [
+            113.40353393554688,
+            459.634521484375,
+            222.48019409179688,
+            470.614501953125
+          ]
+        },
+        {
+          "text": "ray emerging parallel",
+          "cell": "[3]",
+          "note": false,
+          "page": 8,
+          "bbox": [
+            113.40353393554688,
+            473.07403564453125,
+            212.7063446044922,
+            484.05401611328125
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 8,
+          "bbox": [
+            409.5032653808594,
+            486.4542541503906,
+            541.1513671875,
+            497.4342346191406
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "ray emerging through F",
+          "marks": 3
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "ray emerging parallel",
+          "marks": 3,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q4-a-iv": {
+      "questionRef": "2026 OL Q4(a)(iv)",
+      "pages": [
+        9
+      ],
+      "reprint": [
+        [
+          9,
+          "Describe an experiment to locate these fixed points on an unmarked"
+        ],
+        [
+          9,
+          "laboratory thermometer."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "place unmarked thermometer in crushed ice and water",
+          "cell": null,
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.40139770507812,
+            267.28033447265625,
+            367.67974853515625,
+            278.26031494140625
+          ]
+        },
+        {
+          "text": "place unmarked thermometer in the boiling water",
+          "cell": null,
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.40139770507812,
+            280.7198486328125,
+            345.3542785644531,
+            291.6998291015625
+          ]
+        },
+        {
+          "text": "[Note: full marks may be awarded for a suitable labelled diagram]",
+          "cell": "[9+6+6+2+2+2]",
+          "note": true,
+          "page": 9,
+          "bbox": [
+            113.40139770507812,
+            294.15936279296875,
+            418.045654296875,
+            305.13934326171875
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "place unmarked thermometer in crushed ice and water",
+          "marks": 2
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "place unmarked thermometer in the boiling water",
+          "marks": 2,
+          "contextNote": "[Note: full marks may be awarded for a suitable labelled diagram]"
+        }
+      ],
+      "totalMarks": 4,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q4-b-i": {
+      "questionRef": "2026 OL Q4(b)(i)",
+      "pages": [
+        9
+      ],
+      "reprint": [
+        [
+          9,
+          "Draw a graph on graph paper of length (y-axis) against temperature (x-axis)."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "axis labelled correctly",
+          "cell": "[6]",
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.4024658203125,
+            453.81622314453125,
+            215.12217712402344,
+            464.79620361328125
+          ]
+        },
+        {
+          "text": "6 points plotted correctly",
+          "cell": "[6x1]",
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.4024658203125,
+            467.2557373046875,
+            231.36386108398438,
+            478.2357177734375
+          ]
+        },
+        {
+          "text": "line of best fit",
+          "cell": "[3]",
+          "note": false,
+          "page": 9,
+          "bbox": [
+            113.4024658203125,
+            480.69525146484375,
+            179.31423950195312,
+            491.67523193359375
+          ]
+        },
+        {
+          "text": "[max 3x1 if not on graph paper]",
+          "cell": null,
+          "note": true,
+          "page": 9,
+          "bbox": [
+            113.4024658203125,
+            494.134765625,
+            260.29449462890625,
+            505.11474609375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "criterion",
+          "verbatim": "axis labelled correctly",
+          "marks": 6
+        },
+        {
+          "id": "r2",
+          "kind": "criterion",
+          "verbatim": "6 points plotted correctly",
+          "marks": 6,
+          "contextNote": "The scheme prices this graph \"[6 × 1]\" for the six points, and \"[max 3x1 if not on graph paper]\"."
+        },
+        {
+          "id": "r3",
+          "kind": "criterion",
+          "verbatim": "line of best fit",
+          "marks": 3
+        }
+      ],
+      "totalMarks": 15,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q6-b-i": {
+      "questionRef": "2026 OL Q6(b)(i)",
+      "pages": [
+        11
+      ],
+      "reprint": [
+        [
+          11,
+          "What is meant by a.c. voltage?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "reverses direction( over time ) / suitable diagram",
+          "cell": "[6]",
+          "note": false,
+          "page": 11,
+          "bbox": [
+            85.08151245117188,
+            352.1827697753906,
+            311.41705322265625,
+            363.1627502441406
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 11,
+          "bbox": [
+            409.50048828125,
+            365.6222839355469,
+            541.1485595703125,
+            376.6022644042969
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "reverses direction( over time ) / suitable diagram",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q6-b-ii": {
+      "questionRef": "2026 OL Q6(b)(ii)",
+      "pages": [
+        11
+      ],
+      "reprint": [
+        [
+          11,
+          "Explain the term electromagnetic induction."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "voltage induced by a moving magnet",
+          "cell": "[6]",
+          "note": false,
+          "page": 11,
+          "bbox": [
+            85.08261108398438,
+            405.9408264160156,
+            255.6148223876953,
+            416.9208068847656
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 11,
+          "bbox": [
+            409.5015869140625,
+            419.321044921875,
+            541.149658203125,
+            430.301025390625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "voltage induced by a moving magnet",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q6-d-i": {
+      "questionRef": "2026 OL Q6(d)(i)",
+      "pages": [
+        12
+      ],
+      "reprint": [
+        [
+          12,
+          "What is meant by the half-life of a radioactive isotope?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "time for half the nuclei in a sample to decay",
+          "cell": "[6]",
+          "note": false,
+          "page": 12,
+          "bbox": [
+            85.0814437866211,
+            482.9822692871094,
+            287.86224365234375,
+            493.9622497558594
+          ]
+        },
+        {
+          "text": "[accept partial answer for 3]",
+          "cell": null,
+          "note": true,
+          "page": 12,
+          "bbox": [
+            409.50042724609375,
+            497.44183349609375,
+            541.1484985351562,
+            508.42181396484375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "time for half the nuclei in a sample to decay",
+          "marks": 6,
+          "contextNote": "[accept partial answer for 3]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q7-g": {
+      "questionRef": "2026 OL Q7(g)",
+      "pages": [
+        13
+      ],
+      "reprint": [
+        [
+          13,
+          "Calculate the volume occupied by 2.5 moles of argon gas at s.t.p. [Molar volume at s.t.p=22.4L]"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "2.5 × 22.4 = 56L",
+          "cell": "[6]",
+          "note": false,
+          "page": 13,
+          "bbox": [
+            85.08036804199219,
+            302.38348388671875,
+            158.01171875,
+            313.36346435546875
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 13,
+          "bbox": [
+            410.7581481933594,
+            315.822998046875,
+            541.1050415039062,
+            326.802978515625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "2.5 × 22.4 = 56L",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q7-i": {
+      "questionRef": "2026 OL Q7(i)",
+      "pages": [
+        13
+      ],
+      "reprint": [
+        [
+          13,
+          "A hot air balloon contains 1.5 × 10⁵ moles of nitrogen gas. How many molecules"
+        ],
+        [
+          13,
+          "of nitrogen does it contain? [Avogadro constant = 6 × 10²³ mol⁻¹]"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "1.5 × 10⁵ × 6 × 10²³ = 9 × 10²⁸",
+          "cell": "[6]",
+          "note": false,
+          "page": 13,
+          "bbox": [
+            85.080322265625,
+            408.73468017578125,
+            222.5614776611328,
+            420.76470947265625
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 13,
+          "bbox": [
+            410.757568359375,
+            423.2242431640625,
+            541.1011352539062,
+            434.2042236328125
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "1.5 × 10⁵ × 6 × 10²³ = 9 × 10²⁸",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q7-m": {
+      "questionRef": "2026 OL Q7(m)",
+      "pages": [
+        13
+      ],
+      "reprint": [
+        [
+          13,
+          "Calculate the pH of 0.018 M solution of nitric acid (HNO₃)."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "pH = –log(0.018) / pH = –log(H⁺)",
+          "cell": null,
+          "note": false,
+          "page": 13,
+          "bbox": [
+            85.07997131347656,
+            530.174560546875,
+            231.8065185546875,
+            542.2047119140625
+          ]
+        },
+        {
+          "text": "= 1.7",
+          "cell": "[4+2]",
+          "note": false,
+          "page": 13,
+          "bbox": [
+            85.07969665527344,
+            544.6641845703125,
+            115.87090301513672,
+            555.6441650390625
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 13,
+          "bbox": [
+            410.7574462890625,
+            558.103759765625,
+            541.1043090820312,
+            569.083740234375
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "pH = –log(0.018) / pH = –log(H⁺)",
+          "marks": 4
+        },
+        {
+          "id": "r2",
+          "kind": "point",
+          "verbatim": "= 1.7",
+          "marks": 2,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q7-o": {
+      "questionRef": "2026 OL Q7(o)",
+      "pages": [
+        13
+      ],
+      "reprint": [
+        [
+          13,
+          "List the following elements in their order in the electrochemical series."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "potassium_copper_zinc",
+          "cell": "[6]",
+          "note": false,
+          "page": 13,
+          "bbox": [
+            85.07925415039062,
+            625.2437744140625,
+            195.3349151611328,
+            636.2237548828125
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 13,
+          "bbox": [
+            410.75701904296875,
+            638.6239624023438,
+            541.1039428710938,
+            649.6039428710938
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "potassium_copper_zinc",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q7-p": {
+      "questionRef": "2026 OL Q7(p)",
+      "pages": [
+        14
+      ],
+      "reprint": [
+        [
+          14,
+          "How many electrons are present in the triple bond between the two carbon atoms"
+        ],
+        [
+          14,
+          "in ethyne (C₂H₂)?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "6",
+          "cell": "[6]",
+          "note": false,
+          "page": 14,
+          "bbox": [
+            85.08006286621094,
+            71.68418884277344,
+            93.1437759399414,
+            82.66419219970703
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 14,
+          "bbox": [
+            410.7578430175781,
+            85.06443786621094,
+            541.104736328125,
+            96.04444122314453
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "6",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q7-r": {
+      "questionRef": "2026 OL Q7(r)",
+      "pages": [
+        14
+      ],
+      "reprint": [
+        [
+          14,
+          "State one use for ethanoic acid."
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "food flavouring etc.",
+          "cell": "[6]",
+          "note": false,
+          "page": 14,
+          "bbox": [
+            85.0800552368164,
+            138.82249450683594,
+            181.89402770996094,
+            149.802490234375
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 14,
+          "bbox": [
+            410.7567138671875,
+            152.20274353027344,
+            541.1046752929688,
+            163.1827392578125
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "food flavouring etc.",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q9-b-i": {
+      "questionRef": "2026 OL Q9(b)(i)",
+      "pages": [
+        16
+      ],
+      "reprint": [
+        [
+          16,
+          "What is an acid according to the Brønsted-Lowry theory?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "proton donor",
+          "cell": "[6]",
+          "note": false,
+          "page": 16,
+          "bbox": [
+            113.39994812011719,
+            267.64422607421875,
+            177.3504180908203,
+            278.62420654296875
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 16,
+          "bbox": [
+            410.75860595703125,
+            282.04449462890625,
+            541.1047973632812,
+            293.02447509765625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "proton donor",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    },
+    "pc-2026-ol-q9-b-vi": {
+      "questionRef": "2026 OL Q9(b)(vi)",
+      "pages": [
+        16
+      ],
+      "reprint": [
+        [
+          16,
+          "How do the equations show that water is amphoteric?"
+        ]
+      ],
+      "tariff": null,
+      "answers": [
+        {
+          "text": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ - water acts as an acid",
+          "cell": null,
+          "note": false,
+          "page": 16,
+          "bbox": [
+            113.3974609375,
+            496.50860595703125,
+            361.94189453125,
+            509.7146911621094
+          ]
+        },
+        {
+          "text": "H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺ - water acts as a base",
+          "cell": "[6]",
+          "note": false,
+          "page": 16,
+          "bbox": [
+            113.3974609375,
+            510.9087219238281,
+            361.94189453125,
+            524.1146240234375
+          ]
+        },
+        {
+          "text": "[3 marks for partial answer]",
+          "cell": null,
+          "note": true,
+          "page": 16,
+          "bbox": [
+            410.7591552734375,
+            527.5050048828125,
+            541.1053466796875,
+            538.4849853515625
+          ]
+        }
+      ],
+      "currentRows": [
+        {
+          "id": "r1",
+          "kind": "point",
+          "verbatim": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ - water acts as an acid H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺ - water acts as a base",
+          "marks": 6,
+          "contextNote": "[3 marks for partial answer]"
+        }
+      ],
+      "totalMarks": 6,
+      "status": "Original source image and actual controls await personal review"
+    }
+  },
+  "problems": [],
+  "limits": "This packet is evidence only. Read each printed condition and its scope before changing controls. Retain all identities and published totals. Previously confirmed titration/table repairs retain their existing receipts."
+}

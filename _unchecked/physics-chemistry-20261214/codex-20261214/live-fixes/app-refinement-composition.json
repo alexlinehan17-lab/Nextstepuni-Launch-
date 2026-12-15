@@ -4,16 +4,19 @@
   "textOrAttachmentRepairsFromOriginal": 101,
   "unchangedCardsFromOriginal": 539,
   "additionalStemDeltas": 5,
-  "combinedHandCuts": 63,
+  "combinedHandCuts": 64,
   "additionalCutTargets": [
     "pc-2025-hl-q4-a-iii",
-    "pc-2025-hl-q4-a-iv"
+    "pc-2025-hl-q4-a-iv",
+    "pc-2025-ol-q10-c-iii"
   ],
   "originalRemovals": 41,
-  "bookletAttachments": "not yet included; separate trial pending",
+  "bookletAttachments": "Not in this640-card intermediate; included in live-final-expected-cards.json",
   "activePreview": "unchanged859a",
   "files": {
-    "app-refined-expected-live-cards.json": "a15ee4d5829a61c786fe66b498b85de6fb50c15b8367d878a9b3d944c1fc71d4",
-    "app-refined-page-choices.json": "32ea1f572ad9a3611af6c13f9716d645a3c9dd5b26fbc4aff28a13bfbc0eb967"
-  }
+    "app-refined-expected-live-cards.json": "f615afc428a191f9cb1068e2ae9cd8b679f39620a5d1e3f7f38aa3844c552b73",
+    "app-refined-page-choices.json": "0dd4c6cb42883c8a5fe6a8d14fe139c58026875f31cc9e710ec8ec95e81af1d9"
+  },
+  "additionalSourceAttachmentRemovals": 1,
+  "combinedRemovals": 42
 }

@@ -1,0 +1,43 @@
+{
+  "status": "Canonical in-memory trial accepted; full source context restored; all other fields exact; active preview unchanged",
+  "cards": 147,
+  "coveredParts": 147,
+  "added": [],
+  "missingCards": [],
+  "differences": {},
+  "censusMissing": [],
+  "badTotals": [],
+  "problems": [],
+  "ledgerOverrides": {
+    "Q2(b)(i)": {
+      "stem": [
+        "The diagram below shows an athlete of mass 68 kg taking part in a long jump.",
+        "During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds."
+      ],
+      "picture": true,
+      "picturePage": 3
+    },
+    "Q2(b)(ii)": {
+      "stem": [
+        "The diagram below shows an athlete of mass 68 kg taking part in a long jump.",
+        "During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds."
+      ],
+      "picture": true,
+      "picturePage": 3
+    },
+    "Q2(b)(iii)": {
+      "stem": [
+        "The diagram below shows an athlete of mass 68 kg taking part in a long jump.",
+        "During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds."
+      ],
+      "picture": true,
+      "picturePage": 3
+    }
+  },
+  "changedCards": [
+    "pc-2025-ol-q2-b-i",
+    "pc-2025-ol-q2-b-ii",
+    "pc-2025-ol-q2-b-iii"
+  ],
+  "changedFields": "Three exact original stems and source-page attachments only; 144 other cards and all rows/totals exact"
+}

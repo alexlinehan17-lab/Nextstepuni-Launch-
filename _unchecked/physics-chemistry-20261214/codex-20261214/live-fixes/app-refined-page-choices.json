@@ -214,7 +214,7 @@
         0.7553
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Keep the complete titration reaction, 25.0 cm\u00b3/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm\u00b3 dilution. Omit decorative bottle and section total."
   },
   "pc-2026-hl-q9-c-ii": {
     "regions": [
@@ -240,7 +240,7 @@
         0.7803
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Keep the complete titration reaction, 25.0 cm\u00b3/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm\u00b3 dilution. Omit decorative bottle and section total."
   },
   "pc-2026-hl-q9-c-iii": {
     "regions": [
@@ -266,7 +266,7 @@
         0.8052
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Keep the complete titration reaction, 25.0 cm\u00b3/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm\u00b3 dilution. Omit decorative bottle and section total."
   },
   "pc-2026-hl-q9-c-iv": {
     "regions": [
@@ -292,7 +292,7 @@
         0.8302
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Keep the complete titration reaction, 25.0 cm\u00b3/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm\u00b3 dilution. Omit decorative bottle and section total."
   },
   "pc-2026-hl-q9-c-v": {
     "regions": [
@@ -333,7 +333,7 @@
         0.8551
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Keep the complete titration reaction, 25.0 cm\u00b3/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm\u00b3 dilution. Omit decorative bottle and section total."
   },
   "pc-2026-hl-q11-d-iv": {
     "regions": [
@@ -359,7 +359,7 @@
         0.772
       ]
     ],
-    "why": "Keep the full A–D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
+    "why": "Keep the full A\u2013D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
   },
   "pc-2026-hl-q11-d-v": {
     "regions": [
@@ -385,7 +385,7 @@
         0.7981
       ]
     ],
-    "why": "Keep the full A–D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
+    "why": "Keep the full A\u2013D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
   },
   "pc-2025-hl-q1-e": {
     "regions": [
@@ -875,16 +875,45 @@
     "why": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
   },
   "pc-2025-ol-q12-a-i": {
+    "source": 0,
     "regions": [
       [
         14,
-        0.0358,
-        0.098,
-        0.9212,
-        0.3254
+        0.0924,
+        0.09857,
+        0.5897,
+        0.11758
+      ],
+      [
+        14,
+        0.58802,
+        0.09857,
+        0.89379,
+        0.11758
+      ],
+      [
+        14,
+        0.13944,
+        0.11758,
+        0.69218,
+        0.13658
+      ],
+      [
+        14,
+        0.28057,
+        0.13777,
+        0.71906,
+        0.30344
+      ],
+      [
+        14,
+        0.13944,
+        0.3038,
+        0.33601,
+        0.32304
       ]
     ],
-    "why": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+    "why": "Actual phone view shrinks the short Identify A and B ask into a wide source stack. Preserve the entire oxygen preparation context (first printed line split only at the gap after preparation), complete apparatus/labels, and own ask in a tighter source region; omit neighbouring parts."
   },
   "pc-2025-ol-q12-b-i": {
     "regions": [
@@ -1050,7 +1079,7 @@
         0.1508
       ]
     ],
-    "why": "Restore full A–D identity table including A=C2H2 and complete own homologous-series question; remove whole-section15marks."
+    "why": "Restore full A\u2013D identity table including A=C2H2 and complete own homologous-series question; remove whole-section15marks."
   },
   "pc-2026-hl-q11-c-ii": {
     "regions": [
@@ -1399,7 +1428,7 @@
         0.4525
       ]
     ],
-    "why": "Keep complete A–H table and all eight candidate terms; remove following kinetic-theory lead-in."
+    "why": "Keep complete A\u2013H table and all eight candidate terms; remove following kinetic-theory lead-in."
   },
   "pc-2026-ol-q8-b-i": {
     "regions": [
@@ -1594,5 +1623,60 @@
       ]
     ],
     "why": "Retain original Boyle-law setup and complete pressure/volume table including its bottom border at195.06pt. Preserve the full graph-drawing instruction; for later parts this supplies the necessary reference graph. Fit the sole own scored ask separately without section42marks."
+  },
+  "pc-2025-ol-q10-c-iii": {
+    "source": 0,
+    "regions": [
+      [
+        12,
+        0.0924,
+        0.06651,
+        0.71402,
+        0.10451
+      ],
+      [
+        12,
+        0.13944,
+        0.44537,
+        0.69554,
+        0.48337
+      ],
+      [
+        12,
+        0.38641,
+        0.48456,
+        0.61658,
+        0.50713
+      ],
+      [
+        12,
+        0.13944,
+        0.51306,
+        0.80978,
+        0.53325
+      ],
+      [
+        12,
+        0.16128,
+        0.54157,
+        0.83835,
+        0.61876
+      ],
+      [
+        12,
+        0.13944,
+        0.7019,
+        0.84339,
+        0.74109
+      ],
+      [
+        12,
+        0.13944,
+        0.74584,
+        0.73082,
+        0.76603
+      ]
+    ],
+    "why": "Actual phone/laptop preview omitted the inline table and flattened both trials into prose. Keep exact intro, full equation, measured data table with every boundary, concentration givens and own ask; exclude all neighbouring tasks."
   }
 }

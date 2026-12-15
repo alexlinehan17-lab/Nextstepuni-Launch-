@@ -9,8 +9,12 @@
     "pc-2026-ol-q8-a-vi",
     "pc-2026-ol-q8-b-i"
   ],
-  "expectedCardsSha256": "230ccfcf198ef184d7abc2d29e36ca246d19c87aadd8814c9aa6c9e80fe18d84",
+  "expectedCardsSha256": "1fe069d8ff562654ddc1b66c9dc23f37374bc083f3bb6170a66dd19c87e8a334",
   "bookletAuthoringTrialSha256": "8428c3e1daa4e384ed2755edec5353bb28b9dbe3f11cee57a613d7fbb2f2971c",
   "sharedSupportCommit": "6c0533a2b0adafd539b83c910383e1697a6e0edc",
-  "activePreview": "unchanged859a"
+  "activePreview": "unchanged859a",
+  "combinedHandCuts": 64,
+  "combinedPictureRemovals": 42,
+  "pictureRemovalTrialSha256": "69726a214d03f5a79adc2c958d7cf25497268c226c541238fd789eb767fa1b17",
+  "scoringScope": "All published rows/totals remain exact in this expectation. Two newly confirmed partial-award repairs are still separate proposals."
 }

@@ -159,7 +159,7 @@
 + 'topic': 'physics-and-chemistry-8-2'})
 +LEDGER.setdefault('Q10(c)(iv)', {}).update({'stem': ['The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide '
 +          '(KOH) is: HCl + KOH → KCl + H₂O'],
-+ 'picture': True,
++ 'picture': False,
 + 'topic': 'physics-and-chemistry-8-2'})
 +LEDGER.setdefault('Q12(a)(ii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})
 +LEDGER.setdefault('Q12(a)(iii)', {}).update({'stem': [], 'picture': False, 'topic': 'physics-and-chemistry-8-5'})

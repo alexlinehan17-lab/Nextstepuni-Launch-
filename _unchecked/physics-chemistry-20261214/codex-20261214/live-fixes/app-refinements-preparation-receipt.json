@@ -1,16 +1,20 @@
 {
   "status": "Source preparation accepted; active preview unchanged; no app acceptance for revised content",
   "previewBase": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
-  "sourceStackRefinements": 11,
+  "sourceStackRefinements": 13,
   "graphStemAdditions": 4,
   "questionFigureBoundsChanges": 3,
   "duplicateStemRemoval": 1,
-  "allOtherCardFields": "Exact in the two canonical trials",
+  "allOtherCardFields": "Exact in all three accepted canonical source trials; separate scoring proposals remain unapplied",
   "receipts": {
     "live-fixes/app-refinement-trial.json": "490c2a74a1d5de8681033b3d5173266ffa8f3670a52a882332557f854c13d607",
     "live-fixes/app-photons-refinement-trial.json": "cd8950e97e8e070f116c0885e8e6e96ded75bcadf917be2ce5e55ed97c4ea3c4",
-    "live-cut-review/app-refinements-source-accepted.json": "27d9e061e5c884458517a60d6e901f8ebfd1f257272fa7417783e1c44c56668f",
+    "live-cut-review/app-refinements-source-accepted.json": "b52eb91c73c71ab3ed7a64cd580ab70dbebc3b78991122a9f43a6a727b2813ad",
     "live-cut-review/app-refinements-spectrum-review/receipt.json": "48a50132c3d3b95ccec5a27075f381d920447b2ca17af5af3aed0a4f161b0ff3",
-    "live-cut-review/app-refinements-coils-review/receipt.json": "e3f46cdbc590707815576cd151c0c423199d775c2ecdfca6bb31d8eb5fe87731"
-  }
+    "live-cut-review/app-refinements-coils-review/receipt.json": "e3f46cdbc590707815576cd151c0c423199d775c2ecdfca6bb31d8eb5fe87731",
+    "live-fixes/app-titration-picture-removal-trial.json": "69726a214d03f5a79adc2c958d7cf25497268c226c541238fd789eb767fa1b17",
+    "live-cut-review/app-refinements-titration-review/receipt.json": "19ec6a800ef5be3fdcbb59fcdcde5c0cfba512905a303e510f8bb33d0fc44bbe",
+    "live-cut-review/app-refinements-oxygen-review/receipt.json": "6f8367c960a6ec8c82c687e4449f42bc61b915503aa9d9c2c047147f8a0a1a63"
+  },
+  "sourceAttachmentRemoval": 1
 }

@@ -87,21 +87,65 @@
     "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
   },
   "pc-2025-ol-q10-c-iii": {
-    "status": "Actual question-view finding; source-crop proof being prepared",
+    "status": "Source refinement reviewed/guarded; canonical application and replacement app views still owed",
     "finding": "Inline titration table is missing; required values are flattened into prose. Add full original grouped table/equation/context and own ask without unrelated parts. Existing context-only scope preserves scoring; separately investigate the published four-mark formula-only award, which is currently only a note.",
     "observedPair": "PCLIVEPREVIEW-pc-2025-ol-q10-c-iii",
     "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
   },
   "pc-2025-ol-q10-c-iv": {
-    "status": "Actual app finding; source refinement proposed",
+    "status": "Source refinement reviewed/guarded; canonical application and replacement app views still owed",
     "finding": "Remove unrelated pipette/table/27-mark source illustration; retain reviewed reaction lead-in and exact typed salt/water-separation ask. Source picture=False delta prepared, canonical trial and app views owed.",
     "observedPair": "PCLIVEPREVIEW-pc-2025-ol-q10-c-iv",
     "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
   },
   "pc-2025-ol-q12-a-i": {
-    "status": "Actual app finding; source refinement proposed",
+    "status": "Source refinement reviewed/guarded; canonical application and replacement app views still owed",
     "finding": "Split the original introduction only at source whitespace, preserve full oxygen apparatus/labels, and crop Identify A and B tightly so the own ask is readable on phone.",
     "observedPair": "PCLIVEPREVIEW-pc-2025-ol-q12-a-i",
     "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  },
+  "pc-2025-ol-q12-b-i": {
+    "status": "Source-bound refinement proposed; source rendering/trial pending25445; revised app views required",
+    "finding": "All seven matching descriptions, table borders and numeric word bank are present, but the phone table and own instruction are too small. Prepare source-bound readability refinement and inspect replacement app views; no acceptance claimed.",
+    "sourceProposal": "Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-athlete-table-proposed.json"
+  },
+  "pc-2025-ol-q2-b-i": {
+    "status": "Source-bound refinement proposed; source rendering/trial pending25445; revised app views required",
+    "finding": "Personally viewed: clear numeric data and own ask, but shortened original lead-in and missing labelled jump diagram. Original paper3 inspected; restore exact two full sentences and full diagram for all three parts, preserve published rows/totals; replacement app views owed.",
+    "sourceProposal": "Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-athlete-table-proposed.json"
+  },
+  "pc-2025-ol-q2-b-ii": {
+    "status": "Source-bound refinement proposed; source rendering/trial pending25445; revised app views required",
+    "finding": "Personally viewed: clear numeric data and own ask, but shortened original lead-in and missing labelled jump diagram. Original paper3 inspected; restore exact two full sentences and full diagram for all three parts, preserve published rows/totals; replacement app views owed.",
+    "sourceProposal": "Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-athlete-table-proposed.json"
+  },
+  "pc-2025-ol-q2-b-iii": {
+    "status": "Source-bound refinement proposed; source rendering/trial pending25445; revised app views required",
+    "finding": "Personally viewed: clear numeric data and own ask, but shortened original lead-in and missing labelled jump diagram. Original paper3 inspected; restore exact two full sentences and full diagram for all three parts, preserve published rows/totals; replacement app views owed.",
+    "sourceProposal": "Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-athlete-table-proposed.json"
+  },
+  "pc-2025-ol-q3-a-iii": {
+    "status": "Source geometry proposed; boundary/render acceptance and revised app views owed",
+    "finding": "Actual phone view shrinks the shared plane-mirror lead-in because its region includes blank width across the page. Tighten this complete two-line lead-in only; preserve existing full own ask and incident-ray diagram/subtotal mask.",
+    "proposal": "Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-mirror-proposed.json"
+  },
+  "pc-2025-ol-q3-c-ii": {
+    "status": "Source geometry/context trial13974 queued; app review owed",
+    "finding": "Full mirror/axis question present but unnecessarily tiny on phone; tighten complete context, P/C/F mirror diagram and own Y/virtual-image ask independently.",
+    "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-mirror-proposed.json"
+  },
+  "pc-2025-ol-q4-b-iii": {
+    "status": "Source geometry/context trial13974 queued; app review owed",
+    "finding": "The phone table, context and own 3.5-litre ask are tiny; card says Use your graph without the complete earlier graph instruction. Compare source and restore required plotting context, preserve table and exact own ask.",
+    "proposal": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-mirror-proposed.json"
+  },
+  "pc-2025-ol-q5-a-iv": {
+    "status": "Source-bound complete-sentence removal proposed; canonical trial and actual app views owed",
+    "finding": "Remove only the complete dangling sentence The image shows a pair of point charges. The original force sentence and complete distance-doubling ask are sufficient for this magnitude question. Plus/minus drawing pertains to the earlier attraction/field asks and contains no missing numerical data for this part. IDs/rows/marks and picture removal unchanged."
+  },
+  "pc-2025-ol-q5-b-i": {
+    "status": "Source crop prepared and queued43132; boundary/source/app acceptance still owed",
+    "finding": "All words are present, but original four-choice word bank and dotted completion statement have been flattened into prose with printed content behind a page button. Prepare complete original prompt/word-bank/statement crop and review inline presentation; no scoring change.",
+    "proposal": "Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-ohms-proposed.json"
   }
 }

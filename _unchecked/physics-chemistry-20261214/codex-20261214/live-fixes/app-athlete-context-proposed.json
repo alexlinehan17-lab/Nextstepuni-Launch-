@@ -1,0 +1,34 @@
+{
+  "status": "Source page3 personally inspected; canonical lift and new crops still require trial and visual acceptance",
+  "sourcePdf": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/exampapers/2025/LC023GLP000EV.pdf",
+  "sourceSha256": "7b5587ad910c76625645b0e2bc4eaebd0643c1a1874ebfac4aafaa1024bb683c",
+  "sourceImage": "Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper3.png",
+  "sourceImageSha256": "8c674242c74a3f3ce433afc02a1bfe11fee2480605fe8bc207968ea4c654931c",
+  "ledgerOverrides": {
+    "Q2(b)(i)": {
+      "stem": [
+        "The diagram below shows an athlete of mass 68 kg taking part in a long jump.",
+        "During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds."
+      ],
+      "picture": true,
+      "picturePage": 3
+    },
+    "Q2(b)(ii)": {
+      "stem": [
+        "The diagram below shows an athlete of mass 68 kg taking part in a long jump.",
+        "During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds."
+      ],
+      "picture": true,
+      "picturePage": 3
+    },
+    "Q2(b)(iii)": {
+      "stem": [
+        "The diagram below shows an athlete of mass 68 kg taking part in a long jump.",
+        "During the run towards the point labelled 'jump' the athlete accelerates from a constant velocity of 6.1 m s⁻¹ to 7.3 m s⁻¹ in 2.0 seconds."
+      ],
+      "picture": true,
+      "picturePage": 3
+    }
+  },
+  "scope": "Three exact context restores and source attachments only; identity, own asks, total marks and existing rows remain fixed. Supersedes their proposed picture removals."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "Ink-boundary checks passed; personal source-render inspection owed",
+  "proposalSha256": "88bb7aceecad57c3bc8060e1e0f6858295a0c4ed6ba42e148b3be3483aa42dc6",
+  "cards": [
+    "pc-2025-ol-q3-a-iii",
+    "pc-2025-ol-q3-c-ii",
+    "pc-2025-ol-q4-b-iii"
+  ],
+  "imageSha256": {
+    "sheet-01.png": "b672963835d32448fb690c438147f75b55d945669ca75a88c5d23fe562c20715",
+    "sheet-02.png": "db40db301e8666e0b762950974246eba88af0d6888d03636e1497bf46a415419"
+  }
+}

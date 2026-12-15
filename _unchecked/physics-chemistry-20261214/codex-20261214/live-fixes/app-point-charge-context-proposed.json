@@ -1,0 +1,38 @@
+{
+  "status": "Actual app and original page6 personally inspected; canonical trial pending",
+  "card": "pc-2025-ol-q5-a-iv",
+  "before": {
+    "id": "pc-2025-ol-q5-a-iv",
+    "subjectId": "physics-and-chemistry",
+    "topicId": "physics-and-chemistry-6-4",
+    "conceptId": "2025-ol-q5-a-iv",
+    "section": "I",
+    "questionRef": "2025 OL Q5(a)(iv)",
+    "stem": "The image shows a pair of point charges. The force between the two‐point charges is 0.40 N.",
+    "questionText": "What will happen to the size of the force if the distance between the charges is doubled?",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 6,
+    "rows": [
+      {
+        "id": "r1",
+        "kind": "point",
+        "verbatim": "decrease",
+        "marks": 6
+      }
+    ],
+    "year": 2025,
+    "level": "ordinary"
+  },
+  "sourceImage": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/source-pages/2025-ol-paper6.png",
+  "sourceImageSha256": "6d2825c917ef602e8f5cabb150c186f7fc550390535cd4720304969aeaf08321",
+  "ledgerOverrides": {
+    "Q5(a)(iv)": {
+      "stem": [
+        "The force between the two‐point charges is 0.40 N."
+      ]
+    }
+  },
+  "finding": "Remove only the complete dangling sentence The image shows a pair of point charges. The original force sentence and complete distance-doubling ask are sufficient for this magnitude question. Plus/minus drawing pertains to the earlier attraction/field asks and contains no missing numerical data for this part. IDs/rows/marks and picture removal unchanged."
+}

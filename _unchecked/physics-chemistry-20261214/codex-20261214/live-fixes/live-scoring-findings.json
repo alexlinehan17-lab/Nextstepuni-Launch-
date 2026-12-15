@@ -1,5 +1,5 @@
 {
-  "status": "Source-text finding; original page image and full proposed controls still to verify. No scoring change applied.",
+  "status": "Original scheme page18 personally inspected and both actual-app scoring gaps confirmed; control changes remain prepared/unapplied",
   "sourcePdf": "/Users/alexlinehan/Documents/Nextstepuni-Launch-/paper-trail-corpus/markingschemes/2025/LC023GLP000EV.pdf",
   "sourceSha256": "ee3f9e7ecd9764667dc099c3dd131e95d03a5af6872e9f9acdc88ab6836ef7df",
   "page": 18,
@@ -111,5 +111,11 @@
     }
   },
   "futureRegression": "physicsChemistry2025TitrationAwards.test.ts; prepared, NOT RUN; requires actual generated release deck",
-  "limits": "The existing104-card context-only expected data and guards remain unchanged until this separate source/scoring change is verified. No shared scoring code is needed if the existing exclusive routes/alone/criterion controls reproduce the printed rule."
+  "limits": "The existing104-card context-only expected data and guards remain unchanged until this separate source/scoring change is verified. No shared scoring code is needed if the existing exclusive routes/alone/criterion controls reproduce the printed rule.",
+  "sourceImage": {
+    "path": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-cut-review/app-refinements-titration-review/scheme18.png",
+    "sha256": "a54d8baabf789aacf1b078f69aefc061ab0e8ad32faa1e7251f9947cd6ee6128",
+    "observation": "Printed3+3+3 worked calculation with4forformula ifnotothermarksawarded; separation6withpartial3. All numeric substitution/0.23M statements retained exactly as printed."
+  },
+  "titrationTrialStatus": "77443 completed0:147 cards147 parts, exactly2 controlled changes,145 others exact. Real-scorer preflight48353 queued; canonical release generation/app views owed."
 }
