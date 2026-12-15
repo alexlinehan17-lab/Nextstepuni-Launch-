@@ -130,7 +130,8 @@ def build(year, lv, out_dir=FIG_DIR):
     level = LEVEL_WORD[lv]
     P, S = Paper(year, lv), Scheme(year, lv)
     L = Layout(P, keep_boxes=decl.get('keep_boxes', ()), drop_lines=decl.get('drop_lines', ()),
-               contexts=decl.get('contexts', ()))
+               contexts=decl.get('contexts', ()), carry_figures=decl.get('carry_figures', ()),
+               keep_areas=decl.get('keep_areas', ()))
     asks = P.asks()
     problems = list(S.problems)
     covered = []
@@ -185,7 +186,7 @@ def build(year, lv, out_dir=FIG_DIR):
         qkey = f'{SUBJECT}-{year}-{LV}-ask-{sfx}'
         skey = f'{SUBJECT}-{year}-{LV}-scheme-{sfx}'
         qpng, spng = f'{out_dir}/{qkey}.png', f'{out_dir}/{skey}.png'
-        render(P.doc, bands, qpng)
+        render(P.doc, bands, qpng, wide=decl.get('wide_pages', ()))
         regions = [r for gu, _ in group for r in gu.regions]
         _render_rows(scheme_doc, regions, spng)
         ref = f'{year} {LV} ' + ', '.join(printed(parts))
@@ -208,6 +209,14 @@ def build(year, lv, out_dir=FIG_DIR):
             for b, t in c:
                 verbatim = t if b in ('Note', 'Step') else f'{b} — {t}'
                 rows.append(dict(id=f'{cid}-scheme-{len(rows) + 1}', kind='point', verbatim=verbatim, marks=None, contextNote=ctx))
+        if not rows and len(group) == 1:
+            # A unit whose scheme prints no marking notes, only its model solution and a right-or-wrong
+            # scale (HL 2023 Q6(a): "x + 3", Scale 5A (0, 5)): the printed answer is the one point to claim.
+            sol = ' '.join(t.strip() for t in group[0][0].solution if t.strip())
+            if not sol:
+                raise SystemExit(f'REFUSED\n{cid}: no marking notes and no model solution to quote')
+            rows.append(dict(id=f'{cid}-scheme-1', kind='point', verbatim=f'Model Solution — {sol}', marks=None,
+                             contextNote=CTX))
         primary, extra, reason = topic
         ladder = u.ladder
         scheme_pages = list(dict.fromkeys(pg for gu, _ in group for pg in gu.pages))
@@ -260,6 +269,16 @@ def build(year, lv, out_dir=FIG_DIR):
     unused = set(decl['topics']) - {c['conceptId'] for c in cards}
     if unused:
         problems.append(f'topics declared for units the scheme does not print: {sorted(unused)}')
+    # A character the text layer cannot name (U+FFFD) and the derived glyph table cannot either is refused,
+    # unless the sitting pins the card in 'unnamed_glyphs' with the reason (the font carries no name for it).
+    pinned = set(decl.get('unnamed_glyphs', {}))
+    for c in cards:
+        sfx = c['id'][len(f'{SUBJECT}-{year}-{lv}-'):]
+        has = '\ufffd' in json.dumps(c, ensure_ascii=False)
+        if has and sfx not in pinned:
+            problems.append(f'{sfx}: an unnamed glyph (U+FFFD) in the card text; pin it in unnamed_glyphs or derive it')
+        if sfx in pinned and not has:
+            problems.append(f'{sfx}: pinned in unnamed_glyphs but its text is clean; unpin it')
     if problems:
         raise SystemExit('REFUSED\n' + '\n'.join(problems))
     per_q = {}

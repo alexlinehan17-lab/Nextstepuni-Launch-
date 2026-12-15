@@ -61,6 +61,7 @@ class Unit:
     notes: list = field(default_factory=list)          # [(band, text)] marking notes in order
     scale_line: str = ''
     model_marks: int | None = None   # the "Model Solution – N marks" header of its table
+    solution: list = field(default_factory=list)       # [text] the row's model-solution cell, read in order
 
     @property
     def marks(self):
@@ -317,6 +318,7 @@ class Scheme:
                          ladder=[int(v) for v in re.findall(r'\d+', m.group(3))],
                          pages=[pn], regions=[region], scale_line=notes[scale_at][1],
                          model_marks=model_marks)
+                u.solution = [t for bb, t in sorted(cell(c1, c2), key=lambda bt: (round(bt[0][1]), bt[0][0]))]
                 u.notes = _notes(notes[:scale_at] + notes[scale_at + 1:], [b for b in bars_all if not any(t - 1 <= b[2] <= bt + 1 for t, bt in bars_ok)])
                 self.units.append(u)
 
