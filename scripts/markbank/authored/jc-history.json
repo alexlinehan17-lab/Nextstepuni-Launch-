@@ -2005,7 +2005,7 @@
   "topicId": "jc-history-2-9",
   "conceptId": "jc-history-terms-as-they-relate-nazi-persecution",
   "questionText": "Explain six of the following terms as they relate to Nazi persecution of Jewish people.\n• Antisemitism\n• Propaganda\n• Nuremberg Laws\n• Gestapo\n• Kristallnacht\n• Ghetto\n• Concentration Camp\n• Einsatzgruppen\n• Final Solution\n• Genocide\n• Nuremberg Trials\n• Holocaust Denial",
-  "stem": "Ettie Steinberg is one of six Irish people known to have been murdered in the Holocaust. Read the following account and answer the questions which follow.",
+  "stem": "Ettie Steinberg is one of six Irish people known to have been murdered in the Holocaust.",
   "kind": "question",
   "totalMarks": 18,
   "tariffModel": {
@@ -2221,7 +2221,7 @@
   "topicId": "jc-history-1-9",
   "conceptId": "jc-history-apart-event-mentioned-previous-page-key",
   "questionText": "(b) Apart from the event mentioned on the previous page, name one key event that took place during the course of the Northern Ireland Troubles, 1968‐1998.\n(c) Outline what happened during this event.\n(d) Why is this event considered important and/or controversial?",
-  "stem": "This question deals with the Northern Ireland Troubles.\nIn October 1996, the IRA bombed the British Army headquarters in Lisburn, Co. Antrim. One soldier was killed and 30 people were injured in the attack. The Irish Times published the following cartoon in reaction to the attack.",
+  "stem": "This question deals with the Northern Ireland Troubles.\nIn October 1996, the IRA bombed the British Army headquarters in Lisburn, Co. Antrim. One soldier was killed and 30 people were injured in the attack.",
   "kind": "question",
   "totalMarks": 18,
   "tariffModel": {
@@ -2291,8 +2291,29 @@
   "questionRef": "2026 CL Q7(e)",
   "topicId": "jc-history-1-9",
   "conceptId": "jc-history-good-friday-agreement-1998-ended-30",
-  "questionText": "The Good Friday Agreement, 1998, ended 30 years of violence in Northern Ireland. The following terms relate to the Good Friday Agreement (GFA). Match the terms with the explanations given in the box below. An example is given.\n1. Decommissioning\n2. Prisoner releases\n3. Principle of consent\n4. Power-sharing\n5. Referendum\n6. Right of identity/citizenship\nHundreds of Loyalists and Republicans were let out of jail on condition that their organisations supported the GFA.\nA public vote, held in May 1998, in which the people of Northern Ireland and the people of the Republic of Ireland voted to accept the GFA.\nAll political parties who support the GFA work together to govern Northern Ireland.\nPeople in Northern Ireland can regard themselves as British or Irish or both British and Irish, and are entitled to hold British and/or Irish passports.\nA united Ireland can be created if a majority of people in Northern Ireland agree to it.\nParamilitary groups who supported the GFA took part in a supervised process which put guns, explosives and other weapons out of use. — 1",
-  "stem": "This question deals with the Northern Ireland Troubles.\nIn October 1996, the IRA bombed the British Army headquarters in Lisburn, Co. Antrim. One soldier was killed and 30 people were injured in the attack. The Irish Times published the following cartoon in reaction to the attack.",
+  "questionText": "The Good Friday Agreement, 1998, ended 30 years of violence in Northern Ireland. The following terms relate to the Good Friday Agreement (GFA). Match the terms with the explanations given in the box below. An example is given.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Terms and explanations",
+   "title": "Terms and explanations: the box printed with part (e)",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.091,
+      0.128,
+      0.916,
+      0.66
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle History 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
   "kind": "question",
   "totalMarks": 15,
   "tariffModel": {

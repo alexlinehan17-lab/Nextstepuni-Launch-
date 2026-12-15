@@ -178,6 +178,19 @@
       545,
       413
      ]
+    },
+    "box": {
+     "kind": "source-illustration",
+     "label": "Terms and explanations",
+     "title": "Terms and explanations: the box printed with part (e)",
+     "p": 23,
+     "box": [
+      54,
+      108,
+      545,
+      556
+     ],
+     "inline": true
     }
    }
   },
@@ -1217,6 +1230,9 @@
       "Holocaust Denial: The use of antisemitic propaganda to falsely allege that the Holocaust did not happen and/or to minimise its seriousness. Holocaust deniers deny the historical reality of the Holocaust."
      ]
     }
+   ],
+   "stem": [
+    "Ettie Steinberg is one of six Irish people known to have been murdered in the Holocaust."
    ]
   },
   {
@@ -1328,6 +1344,10 @@
       "Answer must address the significant and/or controversial nature of the event to earn an “excellent” mark."
      ]
     }
+   ],
+   "stem": [
+    "This question deals with the Northern Ireland Troubles.",
+    "In October 1996, the IRA bombed the British Army headquarters in Lisburn, Co. Antrim. One soldier was killed and 30 people were injured in the attack."
    ]
   },
   {
@@ -1335,25 +1355,15 @@
    "parts": [
     "e"
    ],
-   "sources": [],
+   "sources": [
+    "box"
+   ],
    "schemePages": [
     14
    ],
    "topic": "jc-history-1-9",
    "text": [
-    "The Good Friday Agreement, 1998, ended 30 years of violence in Northern Ireland. The following terms relate to the Good Friday Agreement (GFA). Match the terms with the explanations given in the box below. An example is given.",
-    "1. Decommissioning",
-    "2. Prisoner releases",
-    "3. Principle of consent",
-    "4. Power-sharing",
-    "5. Referendum",
-    "6. Right of identity/citizenship",
-    "Hundreds of Loyalists and Republicans were let out of jail on condition that their organisations supported the GFA.",
-    "A public vote, held in May 1998, in which the people of Northern Ireland and the people of the Republic of Ireland voted to accept the GFA.",
-    "All political parties who support the GFA work together to govern Northern Ireland.",
-    "People in Northern Ireland can regard themselves as British or Irish or both British and Irish, and are entitled to hold British and/or Irish passports.",
-    "A united Ireland can be created if a majority of people in Northern Ireland agree to it.",
-    "Paramilitary groups who supported the GFA took part in a supervised process which put guns, explosives and other weapons out of use. — 1"
+    "The Good Friday Agreement, 1998, ended 30 years of violence in Northern Ireland. The following terms relate to the Good Friday Agreement (GFA). Match the terms with the explanations given in the box below. An example is given."
    ],
    "rows": [
     {
@@ -1382,7 +1392,8 @@
      "marks": 3
     }
    ],
-   "matching": "Numbered terms: 2, 5, 4, 6, 3, [1]"
+   "matching": "Numbered terms: 2, 5, 4, 6, 3, [1]",
+   "stem": []
   },
   {
    "q": 8,

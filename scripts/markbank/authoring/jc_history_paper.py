@@ -56,10 +56,19 @@ def lines(year, level=LEVEL):
                     spans = [s for s in line['spans'] if s['text'].strip()]
                     if not spans:
                         continue
-                    text = fold(''.join(s['text'] for s in line['spans']))
                     x, y = line['bbox'][0], line['bbox'][1]
                     if y > FOOTER_Y:
                         continue
+                    every = line['spans']
+                    head = spans[0]
+                    if len(spans) > 1 and (head['flags'] & 16 or 'Bold' in head['font']) and PART.match(fold(head['text'])):
+                        # The part letter and its ask set on one line (2025 page 6: " (e) When was the resolution
+                        # ..."): the bold letter is a line of its own, the ask the line beside it.
+                        out.append((pno, round(x), round(y), True, fold(head['text'])))
+                        every = every[every.index(head) + 1:]
+                        spans = spans[1:]
+                        x = spans[0]['bbox'][0]
+                    text = fold(''.join(s['text'] for s in every))
                     bold = all(s['flags'] & 16 or 'Bold' in s['font'] for s in spans)
                     out.append((pno, round(x), round(y), bold, text))
     out.sort(key=lambda t: (t[0], t[2], t[1]))
@@ -96,7 +105,8 @@ def summary(year, level=LEVEL):
                 current = {'q': q, 'label': part.group(1), 'page': pno, 'y': y, 'text': []}
                 leaves.append(current)
                 continue
-        if current and pno == current['page'] and ASK_X[0] <= x <= ASK_X[1] and 0 <= y - current['y'] <= 16 * (len(current['text']) + 1):
+        beside = current and pno == current['page'] and y == current['y'] and LEFT <= x < ASK_X[0] and not current['text']
+        if beside or current and pno == current['page'] and ASK_X[0] <= x <= ASK_X[1] and 0 <= y - current['y'] <= 16 * (len(current['text']) + 1):
             current['text'].append(text)
     for leaf in leaves:
         leaf['text'] = ' '.join(leaf.pop('text'))
