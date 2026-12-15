@@ -1,0 +1,35 @@
+{
+  "pc-2026-hl-q9-b": {
+    "regions": [
+      [
+        11,
+        0.0907,
+        0.0662,
+        0.7157,
+        0.158
+      ],
+      [
+        11,
+        0.1344,
+        0.31,
+        0.6468,
+        0.3501
+      ],
+      [
+        11,
+        0.3814,
+        0.3507,
+        0.6183,
+        0.4504
+      ],
+      [
+        11,
+        0.1361,
+        0.4596,
+        0.8064,
+        0.5487
+      ]
+    ],
+    "why": "Keep the complete acid/base context, all indicator data and this jointly priced indicator question; omit spray bottle, previous dilution tasks and section total."
+  }
+}

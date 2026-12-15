@@ -1,0 +1,63 @@
+{
+  "personallyViewedSheets": {
+    "sheet-01.png": "8ffbc129c27e06cdf66f99bb5fe02d3c07d39b9b9fb62070b4ae0a583d242c05",
+    "sheet-02.png": "056f07f19df607b87c644cf7a4638cbb62a6819749bba3114ff380623cfa6f1e",
+    "sheet-03.png": "daabdc348cd94539dfed6f9c025bcdf61b281fc0459252428d7b09625aae7547"
+  },
+  "cards": {
+    "pc-2025-hl-q5-a-iv": {
+      "verdict": "source geometry accepted; application review still owed",
+      "regionsSha256": "b06d24b47202d42470854fa665d99798559da460c5f29d30a5c8b8d8d491539b"
+    },
+    "pc-2025-hl-q5-a-v": {
+      "verdict": "source geometry accepted; application review still owed",
+      "regionsSha256": "58476f771ae65925eaa10bf2e1ba55c3eda5f436985a06126732fc4976bbe51c"
+    },
+    "pc-2025-hl-q5-a-vi": {
+      "verdict": "source geometry accepted; application review still owed",
+      "regionsSha256": "aee59c0d1304fbb241472a12ddaf39dd15a67fcaa372ef648bb20a87f389532c"
+    },
+    "pc-2025-hl-q5-a-vii": {
+      "verdict": "source geometry accepted; application review still owed",
+      "regionsSha256": "3643092b11e82a5dfdb5e8b0ebe41fc287f0dd06ce0a88383a881b90d4571545"
+    },
+    "pc-2025-hl-q5-a-viii": {
+      "verdict": "source geometry accepted; application review still owed",
+      "regionsSha256": "b5d90eda9847c644f317fcc9dc4f685d7014b9b175c570a815e6e9d46c728b5f"
+    },
+    "pc-2026-hl-q9-b": {
+      "verdict": "revise right table boundary; not accepted",
+      "regionsSha256": "73ce9dfaff0c8e991e5ac63f97bf8266010872162981f02b3d09cf9b20f384bf"
+    },
+    "pc-2026-hl-q9-c-i": {
+      "verdict": "source geometry accepted; application review still owed",
+      "regionsSha256": "311bba173c56627426ddc4232ec89420db2ab658a10a168790921ff506fbba85"
+    },
+    "pc-2026-hl-q9-c-ii": {
+      "verdict": "source geometry accepted; application review still owed",
+      "regionsSha256": "acdab2418679fb1098a4ccb3909ad0df6254a2455a1bf2cc040d67e905236952"
+    },
+    "pc-2026-hl-q9-c-iii": {
+      "verdict": "source geometry accepted; application review still owed",
+      "regionsSha256": "599fb2c13164890358546f5935820f6e93160f431101da536bd140d0bfb60885"
+    },
+    "pc-2026-hl-q9-c-iv": {
+      "verdict": "source geometry accepted; application review still owed",
+      "regionsSha256": "10cb5ef6a52e9597af5bf97c2ffa20e995346fa21f0758496ca72d3d58e09be9"
+    },
+    "pc-2026-hl-q9-c-v": {
+      "verdict": "source geometry accepted; application review still owed",
+      "regionsSha256": "2b0900e49f3f3c58aa94d2e6cf28c15f6e54fe0a08d8ccb21e1518b944dc3d1b"
+    },
+    "pc-2026-hl-q11-d-iv": {
+      "verdict": "source geometry accepted; application review still owed",
+      "regionsSha256": "3c64a2eb42a34e5e24d24f1e9164a48822d65907ffa3b7178c56c1d1df03b76a"
+    },
+    "pc-2026-hl-q11-d-v": {
+      "verdict": "source geometry accepted; application review still owed",
+      "regionsSha256": "194fccabe943290745870be19e834aa8dc0237148f608e2f9f7b66c4b6d1645f"
+    }
+  },
+  "accepted": 12,
+  "unresolved": 1
+}

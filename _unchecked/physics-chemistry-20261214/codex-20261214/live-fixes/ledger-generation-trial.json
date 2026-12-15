@@ -1,0 +1,185 @@
+{
+  "status": "In-memory trial only; source/code/release/app acceptance still required",
+  "checks": [
+    {
+      "year": 2025,
+      "level": "hl",
+      "cards": 173,
+      "problems": [],
+      "missing": [],
+      "badTotals": []
+    },
+    {
+      "year": 2025,
+      "level": "ol",
+      "cards": 147,
+      "problems": [],
+      "missing": [],
+      "badTotals": []
+    },
+    {
+      "year": 2026,
+      "level": "hl",
+      "cards": 172,
+      "problems": [],
+      "missing": [],
+      "badTotals": []
+    },
+    {
+      "year": 2026,
+      "level": "ol",
+      "cards": 148,
+      "problems": [],
+      "missing": [],
+      "badTotals": []
+    }
+  ],
+  "added": [],
+  "removed": [],
+  "differences": [
+    {
+      "id": "pc-2025-hl-q11-b-ii",
+      "fields": [
+        "sourceMaterial"
+      ],
+      "expected": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            13
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "actual": {
+        "sourceMaterial": null
+      }
+    },
+    {
+      "id": "pc-2025-hl-q12-c-i",
+      "fields": [
+        "questionText",
+        "stem"
+      ],
+      "expected": {
+        "questionText": "Identify compound X?",
+        "stem": "PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the equation: PCl₃ + 3H₂O → H₃PO₃ + 3X"
+      },
+      "actual": {
+        "questionText": "PCl₃ + 3H₂O → H₃PO₃ + 3X Identify compound X?",
+        "stem": "PCl₃ is one of the chlorides of phosphorous. PCl₃ reacts with water according to the equation:"
+      }
+    },
+    {
+      "id": "pc-2025-hl-q6-b-v",
+      "fields": [
+        "sourceMaterial"
+      ],
+      "expected": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            7
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "actual": {
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      }
+    },
+    {
+      "id": "pc-2025-hl-q9-c-iv",
+      "fields": [
+        "questionText",
+        "stem"
+      ],
+      "expected": {
+        "questionText": "Identify the element M.",
+        "stem": "The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the following balanced equation: MHCO₃ + HCl → MCl + H₂O + CO₂"
+      },
+      "actual": {
+        "questionText": "MHCO₃ + HCl → MCl + H₂O + CO₂ Identify the element M.",
+        "stem": "The MHCO₃ solution was prepared by dissolving 2.0 g of MHCO₃ in deionised water and making the solution up to 250 cm³. On average 19.2 cm³ of 0.104 M HCl solution was required to neutralise 25.0 cm³ portions of the MHCO₃ solution according to the following balanced equation:"
+      }
+    },
+    {
+      "id": "pc-2025-ol-q5-b-i",
+      "fields": [
+        "stem"
+      ],
+      "expected": {
+        "stem": "The following terms are used in stating Ohm's law: potential difference (voltage)  constant  conductor  current"
+      },
+      "actual": {
+        "stem": "The following terms are used in stating Ohm's law: potential difference (voltage)"
+      }
+    },
+    {
+      "id": "pc-2026-hl-q11-d-iv",
+      "fields": [
+        "stem"
+      ],
+      "expected": {
+        "stem": "Compounds B and C react together in the presence of sulfuric acid to form the ester G. A C₂H₂ B C₂H₅OH C HCOOH D C₆H₆"
+      },
+      "actual": {
+        "stem": "Compounds B and C react together in the presence of sulfuric acid to form the ester G. A C₂H₂ B C₂H₅OH C HCOOH D"
+      }
+    },
+    {
+      "id": "pc-2026-hl-q11-d-v",
+      "fields": [
+        "stem"
+      ],
+      "expected": {
+        "stem": "Compounds B and C react together in the presence of sulfuric acid to form the ester G. A C₂H₂ B C₂H₅OH C HCOOH D C₆H₆"
+      },
+      "actual": {
+        "stem": "Compounds B and C react together in the presence of sulfuric acid to form the ester G. A C₂H₂ B C₂H₅OH C HCOOH D"
+      }
+    },
+    {
+      "id": "pc-2026-ol-q5-b-i",
+      "fields": [
+        "stem"
+      ],
+      "expected": {
+        "stem": "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two"
+      },
+      "actual": {
+        "stem": "The following terms are used in expressing Coulomb’s law of electrical forces:"
+      }
+    },
+    {
+      "id": "pc-2026-ol-q9-a-iii",
+      "fields": [
+        "questionText",
+        "stem"
+      ],
+      "expected": {
+        "questionText": "Identify substance X.",
+        "stem": "Steam (H₂O) reacts with magnesium (Mg) according to the following equation H₂O + Mg → MgO + X"
+      },
+      "actual": {
+        "questionText": "Steam (H₂O) reacts with magnesium (Mg) according to the following equation H₂O + Mg → MgO + X Identify substance X.",
+        "stem": null
+      }
+    }
+  ]
+}

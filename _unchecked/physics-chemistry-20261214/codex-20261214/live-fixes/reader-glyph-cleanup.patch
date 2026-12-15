@@ -1,0 +1,20 @@
+--- a/scripts/markbank/authoring/pc_all.py
++++ b/scripts/markbank/authoring/pc_all.py
+@@ -540,7 +540,16 @@
+             # The ask's own words, and every lead-in above it: the letter's, the roman's.
+             ask = lifted.get(u.key)
+             if spec.get('question'):
+-                got = self.draft.paper.lift(spec['question'])
++                # Reviewed 2025 Ordinary Q9(b)(ii): electrode polarity glyphs are
++                # set between the two lines of this ask, not part of its wording.
++                clean_glyphs = (self.year, self.level, u.label) == (2025, 'ol', 'Q9(b)(ii)')
++                paper_glyphs = self.draft.paper.glyph_labels
++                try:
++                    if clean_glyphs:
++                        self.draft.paper.glyph_labels = True
++                    got = self.draft.paper.lift(spec['question'])
++                finally:
++                    self.draft.paper.glyph_labels = paper_glyphs
+                 if not got or got[1] < 0.95:
+                     self.problems.append(f'{u.label}: the ledger\'s question is not the paper\'s words')
+                     continue

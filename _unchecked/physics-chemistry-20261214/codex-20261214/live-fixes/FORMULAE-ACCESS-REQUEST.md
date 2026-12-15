@@ -1,0 +1,5 @@
+# Physics/Chemistry source data ready — 2026-12-15 02:08 UTC
+
+The four 2026 Ordinary Q8 cards listed in formulae-required-data-review.json depend on Formulae and Tables printed pages 79–81 (physical 80–82). I personally inspected all three original local pages. Li: atomic number 3, group 1, period 2, first ionisation energy 520 kJ mol⁻¹, Pauling EN 0.98. Cl: 17,17,3,1251,3.16. Source SHA256 06d778df0c572a406698dfbdfd6e075bdef83118364c2717fd015854203ae3a3.
+
+Coordinator/shared owner: please resolve student access using the existing booklet support, or nominate the supported per-card reference attachment path. FORMULAE_BOOKLET_LIVE is currently false; a local copy alone does not satisfy access. The earlier Storage HEAD403 is not evidence that the file is absent. No upload, flag change, SEC request or shared UI change has been performed by this lane. Existing exact paper reference/context is retained. The source owner will inspect these four cards in the final phone/laptop/light/dark app before release. This is future live-fix work, separate from the held PR6 reservation.

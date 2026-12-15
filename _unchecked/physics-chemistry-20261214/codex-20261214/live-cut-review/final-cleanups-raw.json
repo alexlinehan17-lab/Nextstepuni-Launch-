@@ -1,0 +1,303 @@
+{
+  "pc-2025-ol-q1-h": {
+    "regions": [
+      [
+        2,
+        0.0358,
+        0.3876,
+        0.7025,
+        0.4294
+      ],
+      [
+        2,
+        0.7065,
+        0.361,
+        0.9072,
+        0.4335
+      ]
+    ],
+    "why": "Keep own lens question and full lens/rays, omitting exam header and the following waveform X arrow."
+  },
+  "pc-2025-ol-q3-a-i": {
+    "regions": [
+      [
+        4,
+        0.1428,
+        0.0855,
+        0.2654,
+        0.1045
+      ],
+      [
+        4,
+        0.1394,
+        0.1081,
+        0.5242,
+        0.1295
+      ]
+    ],
+    "why": "Keep the exact underlined term plane mirror and its own definition ask; omit unrelated ray task, diagram and section marks."
+  },
+  "pc-2025-ol-q3-b-ii": {
+    "regions": [
+      [
+        4,
+        0.1394,
+        0.2411,
+        0.5897,
+        0.2969
+      ],
+      [
+        4,
+        0.1394,
+        0.3254,
+        0.6048,
+        0.3812
+      ],
+      [
+        4,
+        0.6216,
+        0.2779,
+        0.9072,
+        0.4216
+      ]
+    ],
+    "why": "Keep full pin/mirror/F/C context, own ray-drawing instruction and complete diagram once; remove preceding task and duplicate mirror slice."
+  },
+  "pc-2025-ol-q5-b-v": {
+    "regions": [
+      [
+        6,
+        0.0359,
+        0.4119,
+        0.9212,
+        0.4374
+      ],
+      [
+        6,
+        0.0359,
+        0.5112,
+        0.6465,
+        0.5529
+      ],
+      [
+        6,
+        0.6499,
+        0.4775,
+        0.9083,
+        0.597
+      ]
+    ],
+    "why": "Keep complete circuit with both resistance values and 12 V supply, own combined-resistance ask; remove the unrelated Ohm-law word bank."
+  },
+  "pc-2026-ol-q1-f": {
+    "regions": [
+      [
+        2,
+        0.0359,
+        0.3427,
+        0.8146,
+        0.3887
+      ],
+      [
+        2,
+        0.8179,
+        0.298,
+        0.9103,
+        0.4257
+      ]
+    ],
+    "why": "Keep own diffraction question and complete incident wavefront/gap diagram; remove exam instructions and neighbouring tiger photo."
+  },
+  "pc-2026-ol-q5-b-ii": {
+    "regions": [
+      [
+        6,
+        0.0359,
+        0.5274,
+        0.8242,
+        0.5992
+      ],
+      [
+        6,
+        0.8276,
+        0.522,
+        0.9103,
+        0.6503
+      ]
+    ],
+    "why": "Keep full charged parallel-plate capacitor lead-in, own field-drawing ask and plate diagram; omit unrelated Coulomb word bank."
+  },
+  "pc-2026-ol-q5-b-iii": {
+    "regions": [
+      [
+        6,
+        0.1394,
+        0.5285,
+        0.7023,
+        0.5499
+      ],
+      [
+        6,
+        0.0359,
+        0.595,
+        0.8242,
+        0.6411
+      ],
+      [
+        6,
+        0.8276,
+        0.522,
+        0.9103,
+        0.6503
+      ]
+    ],
+    "why": "Restore the charged parallel-plate capacitor lead-in and keep own discharge ask/diagram; omit unrelated Coulomb word bank."
+  },
+  "pc-2026-ol-q6-c-i": {
+    "regions": [
+      [
+        8,
+        0.0835,
+        0.0666,
+        0.9211,
+        0.4525
+      ]
+    ],
+    "why": "Keep complete A–H table and all eight candidate terms; remove following kinetic-theory lead-in."
+  },
+  "pc-2026-ol-q8-b-i": {
+    "regions": [
+      [
+        10,
+        0.1394,
+        0.1081,
+        0.9089,
+        0.1473
+      ],
+      [
+        10,
+        0.0924,
+        0.5594,
+        0.9106,
+        0.5986
+      ],
+      [
+        10,
+        0.1394,
+        0.6021,
+        0.6636,
+        0.6401
+      ]
+    ],
+    "why": "Keep own bonding context and LiCl electronegativity ask, restore original booklet-reference line; remove later crystal. Student access to the cited data remains required."
+  },
+  "pc-2026-ol-q8-b-iii": {
+    "regions": [
+      [
+        10,
+        0.1394,
+        0.6853,
+        0.6871,
+        0.7067
+      ],
+      [
+        10,
+        0.1394,
+        0.7102,
+        0.6552,
+        0.7648
+      ],
+      [
+        10,
+        0.7082,
+        0.6004,
+        0.909,
+        0.7418
+      ]
+    ],
+    "why": "Keep complete own crystal-arrangement lead-in, neighbour-count ask and whole crystal diagram; remove unrelated earlier headings and duplicate question slice."
+  },
+  "pc-2026-ol-q9-a-ii": {
+    "regions": [
+      [
+        11,
+        0.1394,
+        0.0665,
+        0.9089,
+        0.1057
+      ],
+      [
+        11,
+        0.0359,
+        0.3461,
+        0.9211,
+        0.3923
+      ]
+    ],
+    "why": "Keep hydrogen/heated copper-oxide conditions, incomplete printed reaction and own completion ask; omit apparatus used by another task."
+  },
+  "pc-2026-ol-q9-a-iii": {
+    "regions": [
+      [
+        11,
+        0.0359,
+        0.3983,
+        0.9211,
+        0.4736
+      ]
+    ],
+    "why": "Keep only complete steam/magnesium reaction including MgO+X and own identification ask; omit unrelated copper-oxide context and apparatus."
+  },
+  "pc-2026-ol-q10-a-ii": {
+    "regions": [
+      [
+        12,
+        0.0359,
+        0.0666,
+        0.7513,
+        0.0953
+      ],
+      [
+        12,
+        0.7546,
+        0.07,
+        0.9103,
+        0.3154
+      ],
+      [
+        12,
+        0.1394,
+        0.1164,
+        0.5443,
+        0.1366
+      ]
+    ],
+    "why": "Keep full hydrochloric-acid label/pictogram and own safety ask; remove duplicate bottle slice and whole-section marks."
+  },
+  "pc-2026-ol-q10-a-iii": {
+    "regions": [
+      [
+        12,
+        0.0359,
+        0.0666,
+        0.7513,
+        0.0953
+      ],
+      [
+        12,
+        0.7546,
+        0.07,
+        0.9103,
+        0.3154
+      ],
+      [
+        12,
+        0.1394,
+        0.1401,
+        0.7023,
+        0.1793
+      ]
+    ],
+    "why": "Keep full hydrochloric-acid label/pictogram and own safety ask; remove duplicate bottle slice and whole-section marks."
+  }
+}

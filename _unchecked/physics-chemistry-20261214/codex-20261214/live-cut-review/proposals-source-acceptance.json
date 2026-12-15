@@ -1,0 +1,337 @@
+{
+  "status": "All 61 source-geometry proposals personally inspected and ink-checked; production generation and actual app acceptance still owed. Booklet-dependent cards still need student access to cited data.",
+  "criticalOriginalSheets": {
+    "sheet-01.png": "8ffbc129c27e06cdf66f99bb5fe02d3c07d39b9b9fb62070b4ae0a583d242c05",
+    "sheet-02.png": "056f07f19df607b87c644cf7a4638cbb62a6819749bba3114ff380623cfa6f1e",
+    "sheet-03.png": "daabdc348cd94539dfed6f9c025bcdf61b281fc0459252428d7b09625aae7547"
+  },
+  "indicatorReplacement": "e37c7730122d3e87dc5a51ba1e34c2f7ba83b2e6a6cbe8419560e970b4dbf5ba",
+  "followupSheets": {
+    "sheet-01.png": "8993f6eea53ff0c7546c537bc55bae3556c1df1664127a74209a0d28b9a04dce",
+    "sheet-02.png": "fafa544d53c7f4fe893c9ada0d1d483c7ac781eb338e0064efe3a18c67ec5a75",
+    "sheet-03.png": "dc96cddf53313b512ce137219fa5de5c1c37dc3a7690a7d0ee9be12fd25b7687",
+    "sheet-04.png": "3d4cafaca95878941307bc2aff1541cc1ed01a729b9c2d77f5a1d0d03dd2f966",
+    "sheet-05.png": "3cc1d9f2b2ea3e2663182525575be367e546a137ceaf78b7121b26bf5e241283",
+    "sheet-06.png": "bdc94f12efee773bacf74f1df68d8f1518914d94d8c405ac412c15411bbfa37f"
+  },
+  "cards": {
+    "pc-2025-hl-q5-a-iv": {
+      "geometrySha256": "b06d24b47202d42470854fa665d99798559da460c5f29d30a5c8b8d8d491539b",
+      "verdict": "source geometry accepted",
+      "note": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+    },
+    "pc-2025-hl-q5-a-v": {
+      "geometrySha256": "58476f771ae65925eaa10bf2e1ba55c3eda5f436985a06126732fc4976bbe51c",
+      "verdict": "source geometry accepted",
+      "note": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+    },
+    "pc-2025-hl-q5-a-vi": {
+      "geometrySha256": "aee59c0d1304fbb241472a12ddaf39dd15a67fcaa372ef648bb20a87f389532c",
+      "verdict": "source geometry accepted",
+      "note": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+    },
+    "pc-2025-hl-q5-a-vii": {
+      "geometrySha256": "3643092b11e82a5dfdb5e8b0ebe41fc287f0dd06ce0a88383a881b90d4571545",
+      "verdict": "source geometry accepted",
+      "note": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+    },
+    "pc-2025-hl-q5-a-viii": {
+      "geometrySha256": "b5d90eda9847c644f317fcc9dc4f685d7014b9b175c570a815e6e9d46c728b5f",
+      "verdict": "source geometry accepted",
+      "note": "Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total."
+    },
+    "pc-2026-hl-q9-b": {
+      "geometrySha256": "406617db91c7e4a6fb1c5223c845880b4d7c6c9afdb499cab8531fa2c76b25aa",
+      "verdict": "source geometry accepted",
+      "note": "Keep the complete acid/base context, all indicator data and this jointly priced indicator question; omit spray bottle, previous dilution tasks and section total."
+    },
+    "pc-2026-hl-q9-c-i": {
+      "geometrySha256": "311bba173c56627426ddc4232ec89420db2ab658a10a168790921ff506fbba85",
+      "verdict": "source geometry accepted",
+      "note": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    },
+    "pc-2026-hl-q9-c-ii": {
+      "geometrySha256": "acdab2418679fb1098a4ccb3909ad0df6254a2455a1bf2cc040d67e905236952",
+      "verdict": "source geometry accepted",
+      "note": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    },
+    "pc-2026-hl-q9-c-iii": {
+      "geometrySha256": "599fb2c13164890358546f5935820f6e93160f431101da536bd140d0bfb60885",
+      "verdict": "source geometry accepted",
+      "note": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    },
+    "pc-2026-hl-q9-c-iv": {
+      "geometrySha256": "10cb5ef6a52e9597af5bf97c2ffa20e995346fa21f0758496ca72d3d58e09be9",
+      "verdict": "source geometry accepted",
+      "note": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    },
+    "pc-2026-hl-q9-c-v": {
+      "geometrySha256": "2b0900e49f3f3c58aa94d2e6cf28c15f6e54fe0a08d8ccb21e1518b944dc3d1b",
+      "verdict": "source geometry accepted",
+      "note": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    },
+    "pc-2026-hl-q11-d-iv": {
+      "geometrySha256": "3c64a2eb42a34e5e24d24f1e9164a48822d65907ffa3b7178c56c1d1df03b76a",
+      "verdict": "source geometry accepted",
+      "note": "Keep the full A–D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
+    },
+    "pc-2026-hl-q11-d-v": {
+      "geometrySha256": "194fccabe943290745870be19e834aa8dc0237148f608e2f9f7b66c4b6d1645f",
+      "verdict": "source geometry accepted",
+      "note": "Keep the full A–D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
+    },
+    "pc-2025-hl-q1-e": {
+      "geometrySha256": "29af0c120114c071e66575257141cce541b9712e9b540195db81d348c7c9d646",
+      "verdict": "source geometry accepted",
+      "note": "Own complete optician prompt and entire test-card/mirror drawing including both75cm/280cm labels; no exam instructions or next reflection ask."
+    },
+    "pc-2025-hl-q3-b-i": {
+      "geometrySha256": "cb8c1a05bca5034953d19aab7100dd1d6cb1f6a6e84b9fa6834393250cb87858",
+      "verdict": "source geometry accepted",
+      "note": "Restore full reciprocal-distance graph and axes, own experiment context/ask and published work-on-answerbook note; stop before separately priced magnification ask."
+    },
+    "pc-2025-hl-q4-a-v": {
+      "geometrySha256": "a4f89ed1256601131e19f1da88d0e4ad87e10ca43ffaddaa0c01e19a54b44238",
+      "verdict": "source geometry accepted",
+      "note": "Complete0.15mol experiment context and both V/P table rows, then own temperature-from-slope question; omit prior asks and whole-section42marks."
+    },
+    "pc-2025-hl-q10-b-iv": {
+      "geometrySha256": "57aeed831582956df829d04b3c0b50a9da1b4cbb8a6cd253876e99981d0033ad",
+      "verdict": "source geometry accepted",
+      "note": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    },
+    "pc-2025-ol-q3-a-iii": {
+      "geometrySha256": "86bd3e73a6a02dd1c140054072b2799e318f8878c191a2861063c891a42f9872",
+      "verdict": "source geometry accepted",
+      "note": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    },
+    "pc-2025-ol-q3-c-ii": {
+      "geometrySha256": "26fec99b13109c81d961aaa27f5ceaaba0a856ea33e476f80ba9f1a5bfa05823",
+      "verdict": "source geometry accepted",
+      "note": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    },
+    "pc-2025-ol-q4-b-iii": {
+      "geometrySha256": "bf411d6131f8d9753594feb121e7040ba742cd3731c73a0cc959a05b3f885cec",
+      "verdict": "source geometry accepted",
+      "note": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    },
+    "pc-2025-ol-q9-b-iv": {
+      "geometrySha256": "ebe26bcb6e9adcb6b53bdf8157d66187896c67f7b9b888a2b2676b42e4a1ddf3",
+      "verdict": "source geometry accepted",
+      "note": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    },
+    "pc-2025-ol-q9-b-v": {
+      "geometrySha256": "2d23a89241b5163497192bb29a1f4a0c699ed20a8aad9b7fe792356d9f27cda4",
+      "verdict": "source geometry accepted",
+      "note": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    },
+    "pc-2026-hl-q3-b-iv": {
+      "geometrySha256": "d1e7f9e319bfcd8eb094db087a5e87e176c81bad5e6a180c2215c1046e61e8b4",
+      "verdict": "source geometry accepted",
+      "note": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    },
+    "pc-2026-hl-q3-c-iv": {
+      "geometrySha256": "f506d18bb10d83a2f2480e4d792659a7ec764d7628a5a52a651c06da3ca6bf3f",
+      "verdict": "source geometry accepted",
+      "note": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    },
+    "pc-2026-hl-q4-c": {
+      "geometrySha256": "66cb24800138afcb371c32f21a905c1a27cc384ab133fbe7dfd85c4b5d9676ae",
+      "verdict": "source geometry accepted",
+      "note": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    },
+    "pc-2026-hl-q5-b-v": {
+      "geometrySha256": "021e57ea6c51243fcb66a318e304df4ae339418884a257bfdbb200984b9f48ec",
+      "verdict": "source geometry accepted",
+      "note": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    },
+    "pc-2026-hl-q5-c-iii": {
+      "geometrySha256": "4d8ef0f85a558feaa1e63e41a88de8acd1b6cb786bf8d079dc08b72361734f87",
+      "verdict": "source geometry accepted",
+      "note": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    },
+    "pc-2026-hl-q10-b-vii": {
+      "geometrySha256": "ee322481c810c1e3b2cce24589581ac1d820174d8d4d6d2db39253548fcae409",
+      "verdict": "source geometry accepted",
+      "note": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    },
+    "pc-2026-ol-q8-a-vi": {
+      "geometrySha256": "02a7be13becd35f12dfe910b637cb4c6ae8bfb80a9335e93618bb51a2c577d3d",
+      "verdict": "source geometry accepted",
+      "note": "Mask only the printed whole-section mark; preserve every question, diagram, label and datum."
+    },
+    "pc-2025-ol-q1-j": {
+      "geometrySha256": "4422dc79b4fca2708dc83c9d7b09742845fa103b129978e3ff67c9a90d61c5f7",
+      "verdict": "source geometry accepted",
+      "note": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+    },
+    "pc-2025-ol-q7-a": {
+      "geometrySha256": "23091c94ced59a18da1071d50eace659effb9c992bd5af52268b886f827a8b32",
+      "verdict": "source geometry accepted",
+      "note": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+    },
+    "pc-2025-ol-q12-a-i": {
+      "geometrySha256": "82d8ac3cb48aee057654a469fb21e307be24448a0b410a4f72a7a8c1eb067710",
+      "verdict": "source geometry accepted",
+      "note": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+    },
+    "pc-2025-ol-q12-b-i": {
+      "geometrySha256": "3d49d6e1414a487c19a55ffd91302c5da87f49052e63c4b7fb19ef72ddac4e9a",
+      "verdict": "source geometry accepted",
+      "note": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+    },
+    "pc-2026-hl-q1-m": {
+      "geometrySha256": "881b15e0db259d6a5a8caf8e626f4c5ea242ee29590577307af94cf8ec6a44b9",
+      "verdict": "source geometry accepted",
+      "note": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+    },
+    "pc-2026-hl-q6-b-ii": {
+      "geometrySha256": "62f2e4b391b07c2497dbcb5fab050d3e7d8e90a02fd8ad3751548c010a75515c",
+      "verdict": "source geometry accepted",
+      "note": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+    },
+    "pc-2025-ol-q6-b-ii": {
+      "geometrySha256": "4b1b41409a0084de1079b9f48d9e681f2997cd9a56b61f9b49778a58db9b1be8",
+      "verdict": "source geometry accepted",
+      "note": "Remove only exam instructions; keep the own question and all required source data/diagram. The air-fryer photograph is decorative and its full energy/time table remains."
+    },
+    "pc-2025-hl-q6-c-v": {
+      "geometrySha256": "271bc7a0390421d7b9a947807b19200a04897bc2d8eac46184f2f4ff4808ac4d",
+      "verdict": "source geometry accepted",
+      "note": "Retain own complete coils and galvanometer setup/labels plus stationary-coils ask; omit the following separately priced hand-rule tasks."
+    },
+    "pc-2025-hl-q6-c-vi": {
+      "geometrySha256": "69c46717851959bccac09220a92a47e9e8c8dd37da51e6304d8a8f6689713fa8",
+      "verdict": "source geometry accepted",
+      "note": "Complete right-hand-rule lead-in, own X/Y/Z hand diagram and own letter ask; omit previous coils and whole-section33marks."
+    },
+    "pc-2025-hl-q6-c-vii": {
+      "geometrySha256": "c349575c7cb9a5ac0fad9db3fc4f4f55af97d8dfdd06b3d4afc15ca3d6dfb0a6",
+      "verdict": "source geometry accepted",
+      "note": "Complete right-hand-rule lead-in, own X/Y/Z hand diagram and own letter ask; omit previous coils and whole-section33marks."
+    },
+    "pc-2026-hl-q11-a-ii": {
+      "geometrySha256": "9f60966edfcb46c8e07f0c9f8c88a25c08a00837fb81581bcdd63eb831d04a31",
+      "verdict": "source geometry accepted",
+      "note": "Restore full A–D identity table including A=C2H2 and complete own homologous-series question; remove whole-section15marks."
+    },
+    "pc-2026-hl-q11-c-ii": {
+      "geometrySha256": "d649245f51501511d13a729c9ebe0baeefadc3d6c0df813c0980052e1f497e8f",
+      "verdict": "source geometry accepted",
+      "note": "Restore all three lines of own ethyne-preparation lead-in, full water/Y preparation apparatus and own reaction ask; exclude separately priced tests/definitions."
+    },
+    "pc-2025-hl-q6-b-i": {
+      "geometrySha256": "33bad4d745851cc0d8f0b763518e492a6e1f963e80d7de36de942250e5aaa9c1",
+      "verdict": "source geometry accepted",
+      "note": "Remove only examination choice instructions; retain complete spectrum or gas-collection setup and this own question."
+    },
+    "pc-2025-hl-q6-b-iv": {
+      "geometrySha256": "48c4d3c4ea5625893a59c8f03c32c4be7f45712160b8bb5792c6a54079730652",
+      "verdict": "source geometry accepted",
+      "note": "Remove only examination choice instructions; retain complete spectrum or gas-collection setup and this own question."
+    },
+    "pc-2026-ol-q12-a-iii": {
+      "geometrySha256": "d54a3f52ad5ec402db40d8c5eb2a2e427325673cbdd10d2e0c04157692f394f0",
+      "verdict": "source geometry accepted",
+      "note": "Remove only examination choice instructions; retain complete spectrum or gas-collection setup and this own question."
+    },
+    "pc-2026-ol-q3-a-iii": {
+      "geometrySha256": "45c3d150d40c6489e1e1f23a52ef6eadba4c8607877a818084e3335a216bff05",
+      "verdict": "source geometry accepted",
+      "note": "Retain the refraction diagram establishing the30-degree angle to the normal and all given angle data; mask only whole-section24marks."
+    },
+    "pc-2025-hl-q11-b-iii": {
+      "geometrySha256": "f576460f903974ad6f0c4fb34ad751ecb2deecef0f28ab3daca3eaf26d376ea9",
+      "verdict": "source geometry accepted",
+      "note": "Retain the reaction scheme and exact source fragment identifying structures of molecules A and B, showing all atoms/bonds; remove only prior Draw instruction, then own functional-group labelling ask."
+    },
+    "pc-2026-hl-q10-b-v": {
+      "geometrySha256": "159e5027b1d871d2826a7436cb62231666b24e71d8998227149ce82b00503310",
+      "verdict": "source geometry accepted",
+      "note": "Retain the purification apparatus and own cathode reaction, adding the source copper(II)sulfate electrolyte fragment needed to identify the reacting ions."
+    },
+    "pc-2025-ol-q1-h": {
+      "geometrySha256": "18a871fbf5f5bcbb49d9f5966eccaa6775d68d229662ba395294b59ae757e8c7",
+      "verdict": "source geometry accepted",
+      "note": "Keep own lens question and full lens/rays, omitting exam header and the following waveform X arrow."
+    },
+    "pc-2025-ol-q3-a-i": {
+      "geometrySha256": "53dca6279a2b1a2485b7465198e5297fdb29cdb0c23013e890c6461c674d9540",
+      "verdict": "source geometry accepted",
+      "note": "Keep the exact underlined term plane mirror and its own definition ask; omit unrelated ray task, diagram and section marks."
+    },
+    "pc-2025-ol-q3-b-ii": {
+      "geometrySha256": "2db695896e61385379a63b3f6612ba90c02d351d2c05cebaa7ec0facdf52035d",
+      "verdict": "source geometry accepted",
+      "note": "Keep full pin/mirror/F/C context, own ray-drawing instruction and complete diagram once; remove preceding task and duplicate mirror slice."
+    },
+    "pc-2025-ol-q5-b-v": {
+      "geometrySha256": "2c6cf7891dfc1a28bdfedd47edf048f5e2643056343f2fd21909c55907895c04",
+      "verdict": "source geometry accepted",
+      "note": "Keep complete circuit with both resistance values and 12 V supply, own combined-resistance ask; remove the unrelated Ohm-law word bank."
+    },
+    "pc-2026-ol-q1-f": {
+      "geometrySha256": "14c4126747943ab7bec427123328623a8c6da91f52a5f31602ffa1516b29aaf8",
+      "verdict": "source geometry accepted",
+      "note": "Keep own diffraction question and complete incident wavefront/gap diagram; remove exam instructions and neighbouring tiger photo."
+    },
+    "pc-2026-ol-q5-b-ii": {
+      "geometrySha256": "0ab418fb6a38a6c54fbb8caab48775e53d94060e20cd36f54e7cc90bf64b5b9d",
+      "verdict": "source geometry accepted",
+      "note": "Keep full charged parallel-plate capacitor lead-in, own field-drawing ask and plate diagram; omit unrelated Coulomb word bank."
+    },
+    "pc-2026-ol-q5-b-iii": {
+      "geometrySha256": "ba792ce021ae2bc47be1508c67adf05a584804456f9c856f0ca0468acca8b3ce",
+      "verdict": "source geometry accepted",
+      "note": "Restore the charged parallel-plate capacitor lead-in and keep own discharge ask/diagram; omit unrelated Coulomb word bank."
+    },
+    "pc-2026-ol-q6-c-i": {
+      "geometrySha256": "3477e505a6f4899c37ea396b16b40161af6403e0074a6e223fb3c3c287dd8d99",
+      "verdict": "source geometry accepted",
+      "note": "Keep complete A–H table and all eight candidate terms; remove following kinetic-theory lead-in."
+    },
+    "pc-2026-ol-q8-b-i": {
+      "geometrySha256": "5a73c7662c1c8d143d953c9e9728990b75335e1bad6637f542644d6ac9c6bb7b",
+      "verdict": "source geometry accepted",
+      "note": "Keep own bonding context and LiCl electronegativity ask, restore original booklet-reference line; remove later crystal. Student access to the cited data remains required."
+    },
+    "pc-2026-ol-q8-b-iii": {
+      "geometrySha256": "1eb6396e17a48798cb1eafe4519b4a39895a0a24d274180453ab82a7cb2bf990",
+      "verdict": "source geometry accepted",
+      "note": "Keep complete own crystal-arrangement lead-in, neighbour-count ask and whole crystal diagram; remove unrelated earlier headings and duplicate question slice."
+    },
+    "pc-2026-ol-q9-a-ii": {
+      "geometrySha256": "66f929360ace4b34a0dba8fa6441040fcd9b5cf64e0951b6f1241025ffe7ea74",
+      "verdict": "source geometry accepted",
+      "note": "Keep hydrogen/heated copper-oxide conditions, incomplete printed reaction and own completion ask; omit apparatus used by another task."
+    },
+    "pc-2026-ol-q9-a-iii": {
+      "geometrySha256": "36db272d5fb04933c43e93d0612d44ad846223c5a48de764ef0e730d6cd54fe2",
+      "verdict": "source geometry accepted",
+      "note": "Keep only complete steam/magnesium reaction including MgO+X and own identification ask; omit unrelated copper-oxide context and apparatus."
+    },
+    "pc-2026-ol-q10-a-ii": {
+      "geometrySha256": "aa5dd8509a990dd01be6afae9b9b376a9549cafbc480b483629383568fc419ed",
+      "verdict": "source geometry accepted",
+      "note": "Keep full hydrochloric-acid label/pictogram and own safety ask; remove duplicate bottle slice and whole-section marks."
+    },
+    "pc-2026-ol-q10-a-iii": {
+      "geometrySha256": "fcf3ab9a4cb6abdd7f524d96e5b5d393001fbce20ee0d6e8649051e6eea3d5be",
+      "verdict": "source geometry accepted",
+      "note": "Keep full hydrochloric-acid label/pictogram and own safety ask; remove duplicate bottle slice and whole-section marks."
+    }
+  },
+  "inkFaults": 0,
+  "unresolvedGeometry": 0,
+  "remainingBasicSheetSha256": "0c69ed90bb1efeef6a944c1883f8af117794939f46235e384d8173ffb6abbe33",
+  "finalCleanupSheets": {
+    "final-cleanups-proposed/sheet-01.png": "a6b514f7411089a50447e4d17d73bfbdf4bfcb72dbe5a9b4be1a64b5575a7dc6",
+    "final-cleanups-proposed/sheet-02.png": "a88786744a4448131a4b46ddf3f4127ef884e0da6ae87ecda769c6aa6c402e70",
+    "final-cleanups-proposed/capacitor-discharge-detail.png": "340fc1c77ae91bed1158c50152dc842f7a9ccff2cc01e412c7e928a2a583107c",
+    "final-cleanups-proposed/sheet-03.png": "a1ad763191ce288fbe547bc1a6cc71a307e95cb27c70a0e2bc2de38ef896d640",
+    "final-cleanups-proposed/sheet-07.png": "ae08d1005b5ac9216d453a78f26e3d196ed953dfc107f3ea033bb833a25cd798",
+    "final-cleanups-proposed/sheet-06.png": "b4f21437c3a43d3d1a744e902bbbad1d41c8bb21f645906be154bb63e5202f80",
+    "final-cleanups-proposed/sheet-04.png": "69dcc3c8afbc3038fd49a65457a4b0c0a86dbe37c4cf3742946fd55d6213eda6",
+    "final-cleanups-proposed/sheet-05.png": "57d8337746a976fb346a7ccf44a9ed8ababac6f71e38b27504474445440ab4ea"
+  }
+}

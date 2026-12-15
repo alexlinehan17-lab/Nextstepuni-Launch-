@@ -12,7 +12,7 @@ for roman,y0,y1,x1 in [('iv',444,463,332),('v',464,484,332),('vi',484,505,466),(
  put('pc-2025-hl-q5-a-'+roman,[circuit,data]+([inconsistent] if roman in ['vii','viii'] else [])+[r(6,81,y0,x1,y1)],'Keep complete own circuit and measured R/V table, with this question and its necessary inconsistency statement only; omit other separately priced tasks and section total.')
 # Bottle is decorative; its right-hand column is excluded from the lead-in.
 acid=r(11,54,56,426,133)
-put('pc-2026-hl-q9-b',[acid,r(11,80,261,385,296),r(11,229,298,357,379),r(11,81,387,480,462)],'Keep the complete acid/base context, all indicator data and this jointly priced indicator question; omit spray bottle, previous dilution tasks and section total.')
+put('pc-2026-hl-q9-b',[acid,r(11,80,261,385,296),r(11,227,298,368,379),r(11,81,387,480,462)],'Keep the complete acid/base context, all indicator data and this jointly priced indicator question; omit spray bottle, previous dilution tasks and section total.')
 titration=r(11,80,475,542,613)
 # The necessary dilution sentence is a source fragment after “Describe how”.
 # Keep it in two exact lines, removing only the prior instruction (hole).

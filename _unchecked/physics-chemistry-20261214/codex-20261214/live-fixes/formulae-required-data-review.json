@@ -1,0 +1,51 @@
+{
+  "source": "/Users/alexlinehan/Documents/Nextstepuni-Filled-Dark-Artwork-20260926/examiner-reports/reference/sec-formulae-and-tables-2014.pdf",
+  "sha256": "06d778df0c572a406698dfbdfd6e075bdef83118364c2717fd015854203ae3a3",
+  "reviewer": "Physics and Chemistry source lane",
+  "status": "Required source values verified visually. Student access remains unresolved; not release acceptance.",
+  "pages": [
+    {
+      "physical": 80,
+      "printed": 79,
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/coordinator-20261214/formulae-source-pages/physical-80.png",
+      "imageSha256": "6cb6aa7716c7a64790a532df0339adce225d975de738b5775570469eef78a5e6",
+      "personallyViewed": true
+    },
+    {
+      "physical": 81,
+      "printed": 80,
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/formulae-source-pages/physical-81.png",
+      "imageSha256": "25cc6b3c733542ca694cf700acd8ec68b380393092bbdfe55270aa7c84bb0274",
+      "personallyViewed": true
+    },
+    {
+      "physical": 82,
+      "printed": 81,
+      "image": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/live-fixes/formulae-source-pages/physical-82.png",
+      "imageSha256": "8088107ae07838abaf14bd74304955bff07dcb6feec1faea44aa98f81fd8992a",
+      "personallyViewed": true
+    }
+  ],
+  "values": {
+    "lithium": {
+      "atomicNumber": 3,
+      "group": 1,
+      "period": 2,
+      "firstIonisationEnergyKJPerMol": 520,
+      "electronegativityPauling": 0.98
+    },
+    "chlorine": {
+      "atomicNumber": 17,
+      "group": 17,
+      "period": 3,
+      "firstIonisationEnergyKJPerMol": 1251,
+      "electronegativityPauling": 3.16
+    }
+  },
+  "affectedCards": [
+    "pc-2026-ol-q8-a-i",
+    "pc-2026-ol-q8-a-ii",
+    "pc-2026-ol-q8-a-vi",
+    "pc-2026-ol-q8-b-i"
+  ]
+}

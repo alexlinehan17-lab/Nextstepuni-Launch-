@@ -161,9 +161,9 @@
       ],
       [
         11,
-        0.3847,
+        0.3814,
         0.3507,
-        0.5998,
+        0.6183,
         0.4504
       ],
       [
@@ -200,7 +200,7 @@
         0.7553
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Keep the complete titration reaction, 25.0 cm\u00b3/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm\u00b3 dilution. Omit decorative bottle and section total."
   },
   "pc-2026-hl-q9-c-ii": {
     "regions": [
@@ -226,7 +226,7 @@
         0.7803
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Keep the complete titration reaction, 25.0 cm\u00b3/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm\u00b3 dilution. Omit decorative bottle and section total."
   },
   "pc-2026-hl-q9-c-iii": {
     "regions": [
@@ -252,7 +252,7 @@
         0.8052
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Keep the complete titration reaction, 25.0 cm\u00b3/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm\u00b3 dilution. Omit decorative bottle and section total."
   },
   "pc-2026-hl-q9-c-iv": {
     "regions": [
@@ -278,7 +278,7 @@
         0.8302
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Keep the complete titration reaction, 25.0 cm\u00b3/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm\u00b3 dilution. Omit decorative bottle and section total."
   },
   "pc-2026-hl-q9-c-v": {
     "regions": [
@@ -319,7 +319,7 @@
         0.8551
       ]
     ],
-    "why": "Keep the complete titration reaction, 25.0 cm³/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm³ dilution. Omit decorative bottle and section total."
+    "why": "Keep the complete titration reaction, 25.0 cm\u00b3/0.2 M data, all three labelled titres and this calculation only. Original-concentration task also retains the printed 200-to-1000 cm\u00b3 dilution. Omit decorative bottle and section total."
   },
   "pc-2026-hl-q11-d-iv": {
     "regions": [
@@ -345,7 +345,7 @@
         0.772
       ]
     ],
-    "why": "Keep the full A–D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
+    "why": "Keep the full A\u2013D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
   },
   "pc-2026-hl-q11-d-v": {
     "regions": [
@@ -371,6 +371,6 @@
         0.7981
       ]
     ],
-    "why": "Keep the full A–D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
+    "why": "Keep the full A\u2013D identity table and complete B/C-to-ester-G lead-in, then only this ester question; omit the earlier F reaction scheme and section total."
   }
 }

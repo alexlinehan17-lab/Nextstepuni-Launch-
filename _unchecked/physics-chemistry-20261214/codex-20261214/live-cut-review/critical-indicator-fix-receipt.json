@@ -1,0 +1,8 @@
+{
+  "changed": [
+    "pc-2026-hl-q9-b"
+  ],
+  "unchangedOtherProposals": 12,
+  "reason": "PDF table vector right border is365.34pt; previous357pt cropped it. Bounds227..368pt preserve all outer borders.",
+  "review": "New single-card rendering awaiting personal review"
+}

@@ -1,0 +1,30 @@
+{
+  "pc-2025-ol-q2-a-iv": {
+    "page": 3,
+    "rect": [
+      83,
+      97,
+      406,
+      151
+    ],
+    "alt": "The examination paper states that kinetic energy can be calculated using the equation below and prints K.E. = one half m v squared, with a proper stacked one-half fraction."
+  },
+  "pc-2026-hl-q12-d-iii": {
+    "page": 15,
+    "rect": [
+      111,
+      80,
+      532,
+      221
+    ],
+    "holes": [
+      [
+        111,
+        161,
+        287.3,
+        178
+      ]
+    ],
+    "alt": "The paper gives three formation reactions and their enthalpies: carbon plus oxygen to carbon dioxide, minus393.5 kilojoules per mole; hydrogen plus half oxygen to liquid water, minus285.8; eight hydrogen plus seven carbon to liquid heptane, minus223.9. It names heat of combustion of heptane and shows liquid heptane plus eleven oxygen giving seven carbon dioxide and eight liquid water. The preceding calculation instruction is omitted."
+  }
+}

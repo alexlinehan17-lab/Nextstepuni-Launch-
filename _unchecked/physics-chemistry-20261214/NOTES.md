@@ -499,3 +499,18 @@ Livecritical84868collected1:13proposalsrendered3sheets,oneinkfaultpc-2026-hl-q9-
 Picture-removalproposalnow41,not42:2026OLq3aiiirefractiondiagramretainedbecauseitshows30degistothenormal. prepare-picture-removal-plan.pykeepssourceexactneededfragmentsandimmutableIDs/rows/marks; noapply. Live57textplansremainproposals,questionText/sourceMaterial/topicchangesareexplicitnotallstem-only. Only10criticalcaptionsupdatedinOUTauthored.
 
 66livefilingfirstreadcomplete(60organic,5bonding,1thermo),blindpacketprepared; coordinatorreservedexistinggrowthbutnotdispatchedduetoactive-writerrestriction. Do notduplicateprompt. Coordinatorlocatedlocalbooklet /Users/alexlinehan/Documents/Nextstepuni-Filled-Dark-Artwork-20260926/examiner-reports/reference/sec-formulae-and-tables-2014.pdf SHA25606d778df0c572a406698dfbdfd6e075bdef83118364c2717fd015854203ae3a3,97pages. Currentfeatureflagfalse;HEAD403wasnotabsenceproof. Boundedbookletsourceverificationandavailabilityworkowed; noSECrequest.
+
+
+## Live source repair preparation — 2026-12-15 02:12 UTC
+
+PR6 remains pushed103c86a, release slot reserved after596. Coordinator accepted reservation01:58. Music591 merged9077882357;594 took its next slot02:04. No preemptive refresh, PR creation or newCI. PR586 live confirmation unchanged.
+
+All61 replacement live cut proposals now personally visually accepted with0 ink faults in live-cut-review/accepted-proposals.json and proposals-source-acceptance.json. These include critical13, followup28, remaining-basic6 and final-cleanups14.64923 completed0. All seven final cleanup sheets inspected; sheet06's tall capacitor also inspected from its full-height crop. These are SOURCE GEOMETRY acceptance only; production/app acceptance owed. All146 original stacks reviewed.41 unnecessary-picture removals prepared; refraction2026OLq3aiii retained because image establishes angle to normal. Two original q8ai/ii geometries retain verified existing content but require booklet access.
+
+Booklet physical80/81/82 (printed79/80/81) all personally viewed. Li3/group1/period2/IE520/EN0.98; Cl17/group17/period3/IE1251/EN3.16. Source hash06d778df... ae3a3. Concrete shared-owner access packet FORMULAE-ACCESS-REQUEST.md and formulae-required-data-review.json postedSTATUS; feature stillfalse, no upload/SEC request. Four affected2026OLQ8cards ai,aii,avi,bi require actualstudentaccess.
+
+Live text plan now66 reviewed proposals; with41 picture-removal proposals,101distinct source/card decisions. Four titration proposals corrected to include25cm3/0.2Mlead once, not twice; contexthelper fixed. Final five own-context stem refinements added with exactPDFbounds/text/hash. No productionlive change.
+
+71724 source-lift trial completed1:98of101 lifted exactly; remaining two malformed equations and electrode-polarity contamination identified. Prepared two exact source-figure alternatives for2025OLq2aiv and2026HLq12diii, with ownquestionsunchanged. Heptaneoriginalpaper15 andkineticoriginalpaper3 personallyviewed. Narrowpc_all glyph-cleanup patch OUT-only applies onlyexplicit2025OLQ9bii questionlift, notglobalLIVE_YEARS; future patchmust rebase onto postPR7reader.18273 currentlyruns twofigureproposals then full101source-lift/640cardinmemorytrial underheavy, logslive-formula-figures.log/live-ledger-trial-second.log. Collectonce; no releasewrites. Actualformulaimageacceptance and trialdifferences owed.
+
+Deferred indicatorjoin stillpendingAlex's asyncdecision; source/crops remainOUT-only144/95. PR7 prepared604/116futureviews, notgenerated. Independent66organicsecondreading awaitsassignedexistingreviewer; no duplicateprompt. Resources22GiB100percentAC. No deletions/installs/SEC requests.

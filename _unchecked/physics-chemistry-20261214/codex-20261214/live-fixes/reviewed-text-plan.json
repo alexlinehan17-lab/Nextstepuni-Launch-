@@ -1358,7 +1358,6 @@
         "conceptId": "2025-ol-q2-a-iv",
         "section": "I",
         "questionRef": "2025 OL Q2(a)(iv)",
-        "stem": "Kinetic energy (K.E.) can be calculated using the equation below: K.E. = ½mv²",
         "questionText": "Identify two factors (variables) which change the kinetic energy of a moving object.",
         "tariffModel": {
           "kind": "fixed"
@@ -1381,16 +1380,8 @@
         ],
         "year": 2025,
         "level": "ordinary",
-        "sourceMaterial": {
-          "kind": "source-illustration",
-          "label": "OFFICIAL QUESTION PAGE",
-          "title": "Official question page",
-          "pages": [
-            3
-          ],
-          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
-        }
+        "questionFigureKey": "physics-and-chemistry-2025-ol-q2-a-iv-paper",
+        "questionFigureIncludesPrompt": false
       },
       "sourceReview": {
         "paper": "2025 Ordinary",
@@ -1398,8 +1389,22 @@
         "decision": "refine",
         "note": "Remove stray Define and recover the actual fraction 1/2; the preview flattening is not acceptable.",
         "proposedFields": {
-          "stem": "Kinetic energy (K.E.) can be calculated using the equation below: K.E. = ½mv²"
-        }
+          "stem": null,
+          "sourceMaterial": null,
+          "questionFigureKey": "physics-and-chemistry-2025-ol-q2-a-iv-paper",
+          "questionFigureIncludesPrompt": false
+        },
+        "formulaResolution": "Original source page personally inspected. Preserve the complete exact formula as a bounded source image because the text layer garbles stacked fractions and state subscripts; own question remains typed and unchanged."
+      },
+      "ledgerFigure": {
+        "page": 3,
+        "rect": [
+          83,
+          97,
+          406,
+          151
+        ],
+        "alt": "The examination paper states that kinetic energy can be calculated using the equation below and prints K.E. = one half m v squared, with a proper stacked one-half fraction."
       }
     },
     "pc-2025-ol-q5-a-iv": {
@@ -4080,7 +4085,8 @@
         ],
         "year": 2026,
         "level": "higher",
-        "stem": "C(s) + O₂(g) → CO₂(g)   ΔH = −393.5 kJ mol⁻¹\nH₂(g) + ½O₂(g) → H₂O(l)   ΔH = −285.8 kJ mol⁻¹\n8H₂(g) + 7C(s) → C₇H₁₆(l)   ΔH = −223.9 kJ mol⁻¹\nheat of combustion of heptane (C₇H₁₆) according to the following balanced chemical equation:\nC₇H₁₆(l) + 11O₂(g) → 7CO₂(g) + 8H₂O(l)"
+        "questionFigureKey": "physics-and-chemistry-2026-hl-q12-d-iii-paper",
+        "questionFigureIncludesPrompt": false
       },
       "sourceReview": {
         "paper": "2026 Higher",
@@ -4088,8 +4094,30 @@
         "decision": "refine",
         "note": "The preview restores malformed formation data but omits the actual combustion reaction. Supply all source formulas with the correct ½ and subscripts plus the heptane combustion equation; inspect final notation in the app.",
         "proposedFields": {
-          "stem": "C(s) + O₂(g) → CO₂(g)   ΔH = −393.5 kJ mol⁻¹\nH₂(g) + ½O₂(g) → H₂O(l)   ΔH = −285.8 kJ mol⁻¹\n8H₂(g) + 7C(s) → C₇H₁₆(l)   ΔH = −223.9 kJ mol⁻¹\nheat of combustion of heptane (C₇H₁₆) according to the following balanced chemical equation:\nC₇H₁₆(l) + 11O₂(g) → 7CO₂(g) + 8H₂O(l)"
-        }
+          "stem": null,
+          "sourceMaterial": null,
+          "questionFigureKey": "physics-and-chemistry-2026-hl-q12-d-iii-paper",
+          "questionFigureIncludesPrompt": false
+        },
+        "formulaResolution": "Original source page personally inspected. Preserve the complete exact formula as a bounded source image because the text layer garbles stacked fractions and state subscripts; own question remains typed and unchanged."
+      },
+      "ledgerFigure": {
+        "page": 15,
+        "rect": [
+          111,
+          80,
+          532,
+          221
+        ],
+        "holes": [
+          [
+            111,
+            161,
+            287.3,
+            178
+          ]
+        ],
+        "alt": "The paper gives three formation reactions and their enthalpies: carbon plus oxygen to carbon dioxide, minus393.5 kilojoules per mole; hydrogen plus half oxygen to liquid water, minus285.8; eight hydrogen plus seven carbon to liquid heptane, minus223.9. It names heat of combustion of heptane and shows liquid heptane plus eleven oxygen giving seven carbon dioxide and eight liquid water. The preceding calculation instruction is omitted."
       }
     },
     "pc-2026-hl-q9-c-ii": {
@@ -4134,7 +4162,7 @@
         "conceptId": "2026-hl-q9-c-ii",
         "section": "II",
         "questionRef": "2026 HL Q9(c)(ii)",
-        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
         "questionText": "Calculate the number of moles of NaOH in the average titre.",
         "tariffModel": {
           "kind": "fixed"
@@ -4187,7 +4215,8 @@
           ]
         ],
         "liftedContext": "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
-        "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed"
+        "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed",
+        "deduplication": "Keep each exact source context sentence once; remove repeated25cm3/0.2Mlead caused by appending complete restored context to the earlier partial stem."
       }
     },
     "pc-2026-hl-q9-c-iii": {
@@ -4245,7 +4274,7 @@
         "conceptId": "2026-hl-q9-c-iii",
         "section": "II",
         "questionRef": "2026 HL Q9(c)(iii)",
-        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
         "questionText": "Calculate the concentration of the dilute C₂H₅COOH solution in moles per litre.",
         "tariffModel": {
           "kind": "fixed"
@@ -4311,7 +4340,8 @@
           ]
         ],
         "liftedContext": "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
-        "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed"
+        "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed",
+        "deduplication": "Keep each exact source context sentence once; remove repeated25cm3/0.2Mlead caused by appending complete restored context to the earlier partial stem."
       }
     },
     "pc-2026-hl-q9-c-iv": {
@@ -4362,7 +4392,7 @@
         "conceptId": "2026-hl-q9-c-iv",
         "section": "II",
         "questionRef": "2026 HL Q9(c)(iv)",
-        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
         "questionText": "Calculate the concentration of the dilute C₂H₅COOH solution in grams per litre.",
         "tariffModel": {
           "kind": "fixed"
@@ -4421,7 +4451,8 @@
           ]
         ],
         "liftedContext": "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
-        "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed"
+        "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed",
+        "deduplication": "Keep each exact source context sentence once; remove repeated25cm3/0.2Mlead caused by appending complete restored context to the earlier partial stem."
       }
     },
     "pc-2026-hl-q9-c-v": {
@@ -4472,7 +4503,7 @@
         "conceptId": "2026-hl-q9-c-v",
         "section": "II",
         "questionRef": "2026 HL Q9(c)(v)",
-        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³. 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
+        "stem": "Propanoic acid (C₂H₅COOH) is a weak acid found in many everyday products, primarily as a preservative to prevent mould. A student carried out an investigation in a school laboratory to determine the concentration of propanoic acid in a solution of preservative by titration against a 0.2 M solution of sodium hydroxide (NaOH). a 200 cm³ sample of C₂H₅COOH solution, in a beaker, could be diluted to exactly 1000 cm³. 25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
         "questionText": "Calculate the concentration of the original C₂H₅COOH solution in grams per litre.",
         "tariffModel": {
           "kind": "fixed"
@@ -4540,7 +4571,8 @@
           ]
         ],
         "liftedContext": "25.0 cm³ of the diluted C₂H₅COOH solution was titrated against the 0.2 M NaOH solution. The titration reaction is described by the following balanced chemical equation: C₂H₅COOH + NaOH → C₂H₅COONa + H₂O One approximate and two accurate titrations were carried out. The results are shown in the table below. Approximate titration First accurate titration Second accurate titration 16.9 cm³ 16.7 cm³ 16.6 cm³",
-        "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed"
+        "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed",
+        "deduplication": "Keep each exact source context sentence once; remove repeated25cm3/0.2Mlead caused by appending complete restored context to the earlier partial stem."
       }
     },
     "pc-2026-hl-q11-d-v": {
@@ -4754,6 +4786,822 @@
           "status": "Original page and exact glyph text reviewed; final ledger/application and captures owed"
         },
         "decision": "Own ester context only; remove dangling reference to the earlier F reaction scheme."
+      }
+    },
+    "pc-2025-hl-q6-c-vi": {
+      "before": {
+        "id": "pc-2025-hl-q6-c-vi",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-6-16",
+        "conceptId": "2025-hl-q6-c-vi",
+        "section": "I",
+        "questionRef": "2025 HL Q6(c)(vi)",
+        "stem": "The diagram shows a coil A, at rest and attached to a galvanometer. Coil B attached to a d.c. supply, moves towards A. The galvanometer deflects. The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown.",
+        "questionText": "Which letter shows the direction of the current?",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Z",
+            "marks": 3
+          }
+        ],
+        "year": 2025,
+        "level": "higher",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            8
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "proposed": {
+        "id": "pc-2025-hl-q6-c-vi",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-6-16",
+        "conceptId": "2025-hl-q6-c-vi",
+        "section": "I",
+        "questionRef": "2025 HL Q6(c)(vi)",
+        "stem": "The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown.",
+        "questionText": "Which letter shows the direction of the current?",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Z",
+            "marks": 3
+          }
+        ],
+        "year": 2025,
+        "level": "higher",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            8
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "sourceReview": {
+        "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2025/LC023ALP000EV.pdf",
+        "sha256": "023befb99ad2121d977a8db9754654361624bd7a850ccc551425c9ecb80619a1",
+        "physicalPage": 8,
+        "region": [
+          83,
+          355,
+          397,
+          388
+        ],
+        "exactPdfRegionText": "The Right-Hand Rule can be used to determine the direction of \nthe current in a conductor as shown. \n",
+        "decision": "Own-source context only; remove unrelated earlier setup or supply the required printed reactants/molecules. Card IDs, questions, rows and marks unchanged. Final ledger lift/application review still owed."
+      }
+    },
+    "pc-2025-hl-q6-c-vii": {
+      "before": {
+        "id": "pc-2025-hl-q6-c-vii",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-6-16",
+        "conceptId": "2025-hl-q6-c-vii",
+        "section": "I",
+        "questionRef": "2025 HL Q6(c)(vii)",
+        "stem": "The diagram shows a coil A, at rest and attached to a galvanometer. Coil B attached to a d.c. supply, moves towards A. The galvanometer deflects. The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown.",
+        "questionText": "Which letter shows the direction of the magnetic field?",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Y",
+            "marks": 3
+          }
+        ],
+        "year": 2025,
+        "level": "higher",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            8
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "proposed": {
+        "id": "pc-2025-hl-q6-c-vii",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-6-16",
+        "conceptId": "2025-hl-q6-c-vii",
+        "section": "I",
+        "questionRef": "2025 HL Q6(c)(vii)",
+        "stem": "The Right-Hand Rule can be used to determine the direction of the current in a conductor as shown.",
+        "questionText": "Which letter shows the direction of the magnetic field?",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 3,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Y",
+            "marks": 3
+          }
+        ],
+        "year": 2025,
+        "level": "higher",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            8
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "sourceReview": {
+        "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2025/LC023ALP000EV.pdf",
+        "sha256": "023befb99ad2121d977a8db9754654361624bd7a850ccc551425c9ecb80619a1",
+        "physicalPage": 8,
+        "region": [
+          83,
+          355,
+          397,
+          388
+        ],
+        "exactPdfRegionText": "The Right-Hand Rule can be used to determine the direction of \nthe current in a conductor as shown. \n",
+        "decision": "Own-source context only; remove unrelated earlier setup or supply the required printed reactants/molecules. Card IDs, questions, rows and marks unchanged. Final ledger lift/application review still owed."
+      }
+    },
+    "pc-2025-hl-q11-b-iii": {
+      "before": {
+        "id": "pc-2025-hl-q11-b-iii",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-8-4",
+        "conceptId": "2025-hl-q11-b-iii",
+        "section": "II",
+        "questionRef": "2025 HL Q11(b)(iii)",
+        "stem": "The reaction scheme shows how ethene can be converted to ethanoic acid.",
+        "questionText": "Clearly label the functional group in each molecule from (ii).",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "criterion",
+            "verbatim": "correct functional group clearly labelled",
+            "marks": 4,
+            "contextNote": "The scheme circles the functional group on each structure and prices them \"(2 × 2)\"."
+          }
+        ],
+        "year": 2025,
+        "level": "higher",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            13
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "proposed": {
+        "id": "pc-2025-hl-q11-b-iii",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-8-4",
+        "conceptId": "2025-hl-q11-b-iii",
+        "section": "II",
+        "questionRef": "2025 HL Q11(b)(iii)",
+        "stem": "The reaction scheme shows how ethene can be converted to ethanoic acid. the structures of molecules A and B, showing all the atoms and bonds.",
+        "questionText": "Clearly label the functional group in each molecule from (ii).",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 4,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "criterion",
+            "verbatim": "correct functional group clearly labelled",
+            "marks": 4,
+            "contextNote": "The scheme circles the functional group on each structure and prices them \"(2 × 2)\"."
+          }
+        ],
+        "year": 2025,
+        "level": "higher",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            13
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "sourceReview": {
+        "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2025/LC023ALP000EV.pdf",
+        "sha256": "023befb99ad2121d977a8db9754654361624bd7a850ccc551425c9ecb80619a1",
+        "physicalPage": 13,
+        "region": [
+          140.5,
+          514,
+          492,
+          533
+        ],
+        "exactPdfRegionText": "the structures of molecules A and B, showing all the atoms and bonds.  \n",
+        "decision": "Own-source context only; remove unrelated earlier setup or supply the required printed reactants/molecules. Card IDs, questions, rows and marks unchanged. Final ledger lift/application review still owed."
+      }
+    },
+    "pc-2026-hl-q10-b-v": {
+      "before": {
+        "id": "pc-2026-hl-q10-b-v",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-8-3",
+        "conceptId": "2026-hl-q10-b-v",
+        "section": "II",
+        "questionRef": "2026 HL Q10(b)(v)",
+        "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas.",
+        "questionText": "Write a balanced chemical equation for the reaction occurring at the cathode.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Cu²⁺ + 2e⁻ → Cu",
+            "marks": 6,
+            "contextNote": "The scheme prices this equation \"[3×1+3]\"."
+          }
+        ],
+        "year": 2026,
+        "level": "higher",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "proposed": {
+        "id": "pc-2026-hl-q10-b-v",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-8-3",
+        "conceptId": "2026-hl-q10-b-v",
+        "section": "II",
+        "questionRef": "2026 HL Q10(b)(v)",
+        "stem": "The arrangement on the right can be used to purify ‘blister’ copper by electrolysis. This is a type of partially purified copper characterised by its blistered or bubbly surface due to the release of SO₂ gas. copper(II) sulfate dissociates in solution.",
+        "questionText": "Write a balanced chemical equation for the reaction occurring at the cathode.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "Cu²⁺ + 2e⁻ → Cu",
+            "marks": 6,
+            "contextNote": "The scheme prices this equation \"[3×1+3]\"."
+          }
+        ],
+        "year": 2026,
+        "level": "higher",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            12
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "sourceReview": {
+        "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2026/LC023ALP000EV.pdf",
+        "sha256": "4c9dca90a7ac0b7bb463fa7d3415e2c9d6049165d5cb9bc3e2c3088591ed4d49",
+        "physicalPage": 12,
+        "region": [
+          111,
+          401,
+          318,
+          419
+        ],
+        "exactPdfRegionText": "copper(II) sulfate dissociates in solution.  \n",
+        "decision": "Own-source context only; remove unrelated earlier setup or supply the required printed reactants/molecules. Card IDs, questions, rows and marks unchanged. Final ledger lift/application review still owed."
+      }
+    },
+    "pc-2025-ol-q3-a-i": {
+      "before": {
+        "id": "pc-2025-ol-q3-a-i",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-5-0",
+        "conceptId": "2025-ol-q3-a-i",
+        "section": "I",
+        "questionRef": "2025 OL Q3(a)(i)",
+        "stem": "The diagram shows an incident ray of light striking a plane mirror.",
+        "questionText": "What is meant by the underlined term?",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "(flat surface that) forms an upright image",
+            "marks": 8
+          }
+        ],
+        "year": 2025,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            4
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "proposed": {
+        "id": "pc-2025-ol-q3-a-i",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-5-0",
+        "conceptId": "2025-ol-q3-a-i",
+        "section": "I",
+        "questionRef": "2025 OL Q3(a)(i)",
+        "stem": "plane mirror.",
+        "questionText": "What is meant by the underlined term?",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 8,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "(flat surface that) forms an upright image",
+            "marks": 8
+          }
+        ],
+        "year": 2025,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            4
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "sourceReview": {
+        "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2025/LC023GLP000EV.pdf",
+        "sha256": "7b5587ad910c76625645b0e2bc4eaebd0643c1a1874ebfac4aafaa1024bb683c",
+        "physicalPage": 4,
+        "regions": [
+          [
+            85,
+            72,
+            158,
+            88
+          ]
+        ],
+        "regionText": [
+          "plane mirror."
+        ],
+        "decision": "Keep exact underlined term; remove dangling diagram description after unnecessary ray figure is removed."
+      }
+    },
+    "pc-2025-ol-q5-b-v": {
+      "before": {
+        "id": "pc-2025-ol-q5-b-v",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-6-11",
+        "conceptId": "2025-ol-q5-b-v",
+        "section": "I",
+        "questionRef": "2025 OL Q5(b)(v)",
+        "stem": "The following terms are used in stating Ohm's law: potential difference constant conductor current The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply.",
+        "questionText": "Calculate the combined resistance of the two resistors.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "5 + 10 = 15 Ω",
+            "marks": 6,
+            "contextNote": "[accept partial answer for 3]"
+          }
+        ],
+        "year": 2025,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            6
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "proposed": {
+        "id": "pc-2025-ol-q5-b-v",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-6-11",
+        "conceptId": "2025-ol-q5-b-v",
+        "section": "I",
+        "questionRef": "2025 OL Q5(b)(v)",
+        "stem": "The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply.",
+        "questionText": "Calculate the combined resistance of the two resistors.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "5 + 10 = 15 Ω",
+            "marks": 6,
+            "contextNote": "[accept partial answer for 3]"
+          }
+        ],
+        "year": 2025,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            6
+          ],
+          "attribution": "SEC Physics and Chemistry 2025 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "sourceReview": {
+        "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2025/LC023GLP000EV.pdf",
+        "sha256": "7b5587ad910c76625645b0e2bc4eaebd0643c1a1874ebfac4aafaa1024bb683c",
+        "physicalPage": 6,
+        "regions": [
+          [
+            55,
+            346,
+            542,
+            370
+          ]
+        ],
+        "regionText": [
+          "The diagram shows a 5 Ω and a 10 Ω resistor in a circuit with a 12 V supply."
+        ],
+        "decision": "Own circuit context only; remove unrelated Ohm-law word bank."
+      }
+    },
+    "pc-2026-ol-q5-b-ii": {
+      "before": {
+        "id": "pc-2026-ol-q5-b-ii",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-6-7",
+        "conceptId": "2026-ol-q5-b-ii",
+        "section": "I",
+        "questionRef": "2026 OL Q5(b)(ii)",
+        "stem": "The following terms are used in expressing Coulomb’s law of electrical forces: distance inversely product square two The diagram shows the plates of a charged parallel-plate capacitor.",
+        "questionText": "Copy the diagram into your answerbook showing the electric field between the plates and its direction.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "straight parallel lines between plates",
+            "marks": 4
+          },
+          {
+            "id": "r2",
+            "kind": "point",
+            "verbatim": "from positive to negative",
+            "marks": 2
+          }
+        ],
+        "year": 2026,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            6
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "proposed": {
+        "id": "pc-2026-ol-q5-b-ii",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-6-7",
+        "conceptId": "2026-ol-q5-b-ii",
+        "section": "I",
+        "questionRef": "2026 OL Q5(b)(ii)",
+        "stem": "The diagram shows the plates of a charged parallel-plate capacitor.",
+        "questionText": "Copy the diagram into your answerbook showing the electric field between the plates and its direction.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "straight parallel lines between plates",
+            "marks": 4
+          },
+          {
+            "id": "r2",
+            "kind": "point",
+            "verbatim": "from positive to negative",
+            "marks": 2
+          }
+        ],
+        "year": 2026,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            6
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "sourceReview": {
+        "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+        "sha256": "08801d402ab61a8be985dc460656419231cc026298eb2c3c6d7154700cf84cb7",
+        "physicalPage": 6,
+        "regions": [
+          [
+            83,
+            445,
+            418,
+            463
+          ]
+        ],
+        "regionText": [
+          "The diagram shows the plates of a charged parallel-plate capacitor."
+        ],
+        "decision": "Own capacitor context only; remove unrelated Coulomb word bank."
+      }
+    },
+    "pc-2026-ol-q8-b-i": {
+      "before": {
+        "id": "pc-2026-ol-q8-b-i",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-8-0",
+        "conceptId": "2026-ol-q8-b-i",
+        "section": "II",
+        "questionRef": "2026 OL Q8(b)(i)",
+        "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. The type of bonding in a compound is related to the electronegativity values of the elements it contains.",
+        "questionText": "Use electronegativity values to show that the bonding in lithium chloride (LiCl) is ionic.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "getting values 3.16 and 0.98",
+            "marks": 6
+          },
+          {
+            "id": "r2",
+            "kind": "point",
+            "verbatim": "2.18",
+            "marks": 2
+          },
+          {
+            "id": "r3",
+            "kind": "point",
+            "verbatim": "greater than 1.7",
+            "marks": 2
+          }
+        ],
+        "year": 2026,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "proposed": {
+        "id": "pc-2026-ol-q8-b-i",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-8-0",
+        "conceptId": "2026-ol-q8-b-i",
+        "section": "II",
+        "questionRef": "2026 OL Q8(b)(i)",
+        "stem": "You should use the information found on pages 79, 80 and 81 of the Formulae and Tables booklet when answering this question. The type of bonding in a compound is related to the electronegativity values of the elements it contains.",
+        "questionText": "Use electronegativity values to show that the bonding in lithium chloride (LiCl) is ionic.",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 10,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "getting values 3.16 and 0.98",
+            "marks": 6
+          },
+          {
+            "id": "r2",
+            "kind": "point",
+            "verbatim": "2.18",
+            "marks": 2
+          },
+          {
+            "id": "r3",
+            "kind": "point",
+            "verbatim": "greater than 1.7",
+            "marks": 2
+          }
+        ],
+        "year": 2026,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "sourceReview": {
+        "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+        "sha256": "08801d402ab61a8be985dc460656419231cc026298eb2c3c6d7154700cf84cb7",
+        "physicalPage": 10,
+        "regions": [
+          [
+            83,
+            91,
+            541,
+            124
+          ],
+          [
+            55,
+            471,
+            542,
+            504
+          ]
+        ],
+        "regionText": [
+          "You should use the information found on pages 79, 80 and 81 of the Formulae and Tables booklet when answering this question.",
+          "(b) The type of bonding in a compound is related to the electronegativity values of the elements it contains."
+        ],
+        "decision": "Keep own bonding context and original booklet reference; cited data must be made available to the student."
+      }
+    },
+    "pc-2026-ol-q8-b-iii": {
+      "before": {
+        "id": "pc-2026-ol-q8-b-iii",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-8-1",
+        "conceptId": "2026-ol-q8-b-iii",
+        "section": "II",
+        "questionRef": "2026 OL Q8(b)(iii)",
+        "stem": "All known elements are arranged on the periodic table by increasing atomic number. The location of elements can be used to predict trends in their structure and properties. The type of bonding in a compound is related to the electronegativity values of the elements it contains. The arrangement of ions in a crystal of lithium chloride is shown.",
+        "questionText": "What is the maximum number of chloride ions that can surround (as its nearest neighbours) a lithium ion in the crystal?",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "6",
+            "marks": 6
+          }
+        ],
+        "year": 2026,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "proposed": {
+        "id": "pc-2026-ol-q8-b-iii",
+        "subjectId": "physics-and-chemistry",
+        "topicId": "physics-and-chemistry-8-1",
+        "conceptId": "2026-ol-q8-b-iii",
+        "section": "II",
+        "questionRef": "2026 OL Q8(b)(iii)",
+        "stem": "The arrangement of ions in a crystal of lithium chloride is shown.",
+        "questionText": "What is the maximum number of chloride ions that can surround (as its nearest neighbours) a lithium ion in the crystal?",
+        "tariffModel": {
+          "kind": "fixed"
+        },
+        "totalMarks": 6,
+        "rows": [
+          {
+            "id": "r1",
+            "kind": "point",
+            "verbatim": "6",
+            "marks": 6
+          }
+        ],
+        "year": 2026,
+        "level": "ordinary",
+        "sourceMaterial": {
+          "kind": "source-illustration",
+          "label": "OFFICIAL QUESTION PAGE",
+          "title": "Official question page",
+          "pages": [
+            10
+          ],
+          "attribution": "SEC Physics and Chemistry 2026 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Open the exact examination page to use its published chart, table, photograph or diagram."
+        }
+      },
+      "sourceReview": {
+        "document": "/Users/alexlinehan/nsu-design-work/physics-chemistry/paper-trail-corpus/exampapers/2026/LC023GLP000EV.pdf",
+        "sha256": "08801d402ab61a8be985dc460656419231cc026298eb2c3c6d7154700cf84cb7",
+        "physicalPage": 10,
+        "regions": [
+          [
+            83,
+            577,
+            409,
+            595
+          ]
+        ],
+        "regionText": [
+          "The arrangement of ions in a crystal of lithium chloride is shown."
+        ],
+        "decision": "Own crystal arrangement only; remove earlier unrelated periodic/bonding headings."
       }
     }
   },

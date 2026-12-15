@@ -1,0 +1,138 @@
+{
+  "pc-2025-hl-q6-b-i": {
+    "regions": [
+      [
+        7,
+        0.0358,
+        0.375,
+        0.944,
+        0.5662
+      ]
+    ],
+    "why": "Remove only examination choice instructions; retain complete spectrum or gas-collection setup and this own question."
+  },
+  "pc-2025-hl-q6-b-iv": {
+    "regions": [
+      [
+        7,
+        0.0358,
+        0.375,
+        0.944,
+        0.5297
+      ],
+      [
+        7,
+        0.0358,
+        0.6155,
+        0.944,
+        0.6398
+      ]
+    ],
+    "why": "Remove only examination choice instructions; retain complete spectrum or gas-collection setup and this own question."
+  },
+  "pc-2026-ol-q12-a-iii": {
+    "regions": [
+      [
+        14,
+        0.0358,
+        0.0906,
+        0.9212,
+        0.3628
+      ],
+      [
+        14,
+        0.0358,
+        0.4323,
+        0.9212,
+        0.4742
+      ]
+    ],
+    "why": "Remove only examination choice instructions; retain complete spectrum or gas-collection setup and this own question."
+  },
+  "pc-2026-ol-q3-a-iii": {
+    "regions": [
+      [
+        4,
+        0.0359,
+        0.0662,
+        0.9212,
+        0.2919
+      ],
+      [
+        4,
+        0.0359,
+        0.3385,
+        0.9212,
+        0.4056,
+        [
+          [
+            0.8688,
+            0.3826,
+            0.9082,
+            0.4016
+          ]
+        ]
+      ]
+    ],
+    "why": "Retain the refraction diagram establishing the30-degree angle to the normal and all given angle data; mask only whole-section24marks."
+  },
+  "pc-2025-hl-q11-b-iii": {
+    "regions": [
+      [
+        13,
+        0.0359,
+        0.4807,
+        0.9212,
+        0.5724
+      ],
+      [
+        13,
+        0.236,
+        0.6102,
+        0.8266,
+        0.633
+      ],
+      [
+        13,
+        0.0359,
+        0.6351,
+        0.9212,
+        0.6594
+      ]
+    ],
+    "why": "Retain the reaction scheme and exact source fragment identifying structures of molecules A and B, showing all atoms/bonds; remove only prior Draw instruction, then own functional-group labelling ask."
+  },
+  "pc-2026-hl-q10-b-v": {
+    "regions": [
+      [
+        12,
+        0.0358,
+        0.2978,
+        0.5669,
+        0.3934
+      ],
+      [
+        12,
+        0.5702,
+        0.2975,
+        0.869,
+        0.5677
+      ],
+      [
+        12,
+        0.1865,
+        0.4774,
+        0.5343,
+        0.4976
+      ],
+      [
+        12,
+        0.0358,
+        0.5425,
+        0.5669,
+        0.584
+      ]
+    ],
+    "why": "Retain the purification apparatus and own cathode reaction, adding the source copper(II)sulfate electrolyte fragment needed to identify the reacting ions."
+  }
+}

@@ -19,7 +19,8 @@ receipt={}
 for cid in needed:
  old=a[cid];new=copy.deepcopy(old)
  if '-q9-c-' in cid:
-  new['stem']=' '.join(x for x in [old.get('stem',''),dilution if cid.endswith('-v') else '',context] if x)
+  prefix=old.get('stem','').split(t(574,575))[0].strip()
+  new['stem']=' '.join(x for x in [prefix,dilution if cid.endswith('-v') else '',context] if x)
   segs=[*range(574,585)]+([543,544] if cid.endswith('-v') else [])
   regions=[[11,85,476,541,613]]+([[11,113,142,406,173]] if cid.endswith('-v') else [])
  else:
