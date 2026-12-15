@@ -2299,6 +2299,12 @@ export function rowPartsReconcile(row: MarkRow): boolean {
     && part.permittedMarks.every((mark, index, steps) => Number.isInteger(mark) && mark >= 0 && (index === 0 || mark > steps[index - 1])));
 }
 
+/** Subjects whose marking grids may print bands that start above 0: Junior Cycle Irish (2026 Higher Q6 prints
+ * 50 down to 5, its sub-grids Forbairt, Cúis and Míniú start at 1 or 2). Their bands cover every mark once from the
+ * lowest printed band to the maximum; permittedMarks stay 0 to the maximum. Kept equal to BANDS_FROM_LOWEST in
+ * scripts/markbank/gridBands.mjs, the build's same rule (test/markBankGridBands.test.ts). */
+export const BANDS_FROM_LOWEST_SUBJECTS: ReadonlySet<string> = new Set(['jc-irish']);
+
 export function tariffReconciles(card: SecCard): boolean {
   if ('noAward' in card && card.noAward !== undefined) return isPointCard(card) && noAwardFault(card) === null;
   if (isPointCard(card) && conditionalMarksFault(card)) return false;
@@ -2644,7 +2650,10 @@ export function tariffReconciles(card: SecCard): boolean {
             || allowed.some(mark => (!Number.isInteger(mark) && !(halfTop && mark === criterion.maxMarks)) || mark < 0)) return false;
           if (!criterion.bands) return true;
           const marks = criterion.bands.flatMap(band => band.marks);
-          return marks.length === allowed.length && new Set(marks).size === marks.length
+          // Bands cover every permitted mark once; for a subject in BANDS_FROM_LOWEST_SUBJECTS, every permitted mark
+          // from the lowest printed band up (the marks below stay placeable, with no band made up for them).
+          const from = BANDS_FROM_LOWEST_SUBJECTS.has(card.subjectId) && marks.length ? Math.min(...marks) : 0;
+          return marks.length === allowed.filter(mark => mark >= from).length && new Set(marks).size === marks.length
             && marks.every(mark => allowed.includes(mark));
         });
     }

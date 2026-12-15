@@ -32,6 +32,7 @@ import { fileURLToPath } from 'node:url';
 
 import { resolvePaperFileid, resolveIndexedPaperFileid, resolveCompanionFileid, corpusSubjectFor, paperEntry, deferredPaperEntry } from './paperIndex.mjs';
 import { normalise, comparableScheme, comparableSchemeWithCells, comparableSchemeWithoutRangeLines, claimMatches, rangeLabelFault } from './schemeText.mjs';
+import { bandsCoverFault } from './gridBands.mjs';
 import { optionCapFor, MAX_LONG_OPTION_ROWS } from './optionCap.mjs';
 import { isContentFreeRow } from './contentFree.mjs';
 import { questionStandsAlone } from './questionText.mjs';
@@ -946,8 +947,9 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
     }
     if (allowed.length !== k.maxMarks + 1 || allowed.some((m, i) => m !== i)) return `${k.label} is not placed on every mark from 0 to ${k.maxMarks}`;
     if (k.bands) {
-      const marks = k.bands.flatMap(b => b.marks).sort((a, b) => a - b);
-      if (marks.length !== allowed.length || marks.some((m, i) => m !== i)) return `${k.label}'s bands do not cover 0 to ${k.maxMarks} once`;
+      // 0 to the maximum once; Junior Cycle Irish from its lowest printed band (gridBands.mjs).
+      const uncovered = bandsCoverFault(SUBJECT_ID, k.bands, k.maxMarks);
+      if (uncovered) return `${k.label}'s ${uncovered}`;
       // A band named only by its printed range carries exactly that range.
       const misnamed = k.bands.map(rangeLabelFault).find(Boolean);
       if (misnamed) return `${k.label}: ${misnamed}`;

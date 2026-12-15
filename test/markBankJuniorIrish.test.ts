@@ -51,16 +51,31 @@ describe('Junior Cycle Irish 2026', () => {
   });
 
   it('marks every grid in whole marks from 0 to its maximum, the criteria adding to the card', () => {
+    const lowest: Record<string, number> = {};
     for (const card of all.filter(c => c.rubric)) {
       const criteria = (card.rubric as { criteria: Criterion[] }).criteria;
       expect(criteria.reduce((sum, c) => sum + c.maxMarks, 0), card.id).toBe(card.totalMarks);
       for (const c of criteria) {
         expect(c.permittedMarks, `${card.id} ${c.id}`).toEqual(Array.from({ length: c.maxMarks + 1 }, (_, i) => i));
         if (!c.bands) continue;
+        // The printed bands cover every mark once from their lowest printed mark to the maximum; marks below the
+        // lowest band stay placeable (permittedMarks) and no band is made up for them.
         const covered = c.bands.flatMap(b => b.marks).sort((x, y) => x - y);
-        expect(covered, `${card.id} ${c.id}`).toEqual(c.permittedMarks);
+        expect(covered, `${card.id} ${c.id}`).toEqual(c.permittedMarks.slice(covered[0]));
+        if (covered[0] > 0) lowest[`${card.id} ${c.id}`] = covered[0];
       }
     }
+    // The four 2026 Higher grids whose lowest printed band starts above 0 are drawn as bands (desk, 15 Dec 2026).
+    expect(lowest).toEqual({
+      'jc-irish-2026-hl-q5-ab b-forbairt': 1,
+      'jc-irish-2026-hl-q6 blag': 5,
+      'jc-irish-2026-hl-q9-b cuis': 1,
+      'jc-irish-2026-hl-q10-b miniu': 2,
+    });
+    const forbairt = (all.find(c => c.id === 'jc-irish-2026-hl-q5-ab')!.rubric as { criteria: Criterion[] }).criteria
+      .find(c => c.id === 'b-forbairt')!;
+    expect(forbairt.bands!.map(b => [b.label, b.marks])).toEqual([
+      ['Forbairt mhaith ar an mothúchán', [5, 6]], ['Forbairt réasúnta ar an mothúchán', [3, 4]], ['Forbairt lag ar an mothúchán', [1, 2]]]);
     expect(rubricLanguage('jc-irish')).toBe('Irish');
   });
 

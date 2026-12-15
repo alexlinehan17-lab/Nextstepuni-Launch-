@@ -71,7 +71,9 @@
      {"id": "udar", "label": "Ainm an údair", "max": 1, "guidance": ["Ainm an údair: = 1 mharc"]},
      {"id": "a", "max": 10, "grid": {"page": 12}, "guidance": ["(a) Déan cur síos ar do rogha carachtar san úrscéal.", "N.B. Léirigh pointí agus eolas cruinn trí tic agus cuir mar is cóir.)"]},
      {"id": "b-tuairim", "label": "Tuairim", "max": 2, "guidance": ["(b) Cad a cheapann tú féin faoin gcarachtar sin atá ainmnithe agat thuas?", "Tuairim = 2"]},
-     {"id": "b-forbairt", "label": "Forbairt", "max": 6, "guidance": ["Forbairt = 6", "Forbairt mhaith ar an mothúchán", "6-5", "Forbairt réasúnta ar an mothúchán", "4-3", "Forbairt lag ar an mothúchán", "2-1"]}],
+     {"id": "b-forbairt", "label": "Forbairt", "max": 6, "guidance": ["Forbairt = 6"],
+      "bands": [{"label": "Forbairt mhaith ar an mothúchán", "range": "6-5"}, {"label": "Forbairt réasúnta ar an mothúchán", "range": "4-3"},
+                {"label": "Forbairt lag ar an mothúchán", "range": "2-1"}]}],
     "practice": ["One card for (a) and (b): (b) asks what you think of the character you describe in (a). Mark each line on its own: the title and the author earn a mark each, (a) goes in one band of its grid, and (b) earns 2 for your opinion and up to 6 for how well you develop it."]},
    {"level": "higher", "q": 5, "parts": ["c"], "topic": "0-2", "kind": "rubric", "marks": 10, "schemePage": 13, "note": "hl-prescribed",
     "stem": "Ainmnigh úrscéal ó Liosta Téacsanna Dualgais T2 a ndearna tú staidéar air le linn do chúrsa. Ní mór teideal an úrscéil sin agus ainm an údair a scríobh síos go cruinn.",
@@ -86,7 +88,7 @@
 
    {"level": "higher", "q": 6, "parts": [], "topic": "0-3", "source": "hl-q6", "kind": "rubric", "marks": 50, "schemePage": 15,
     "question": ["Scríobh blag faoi cheann amháin díobh seo thuas. Pléigh na pointí seo a leanas i do bhlag:", "• an fáth le do rogha", "• dhá phointe dhearfacha", "• dhá phointe dhiúltacha", "• pointe amháin eile."],
-    "criteria": [{"id": "blag", "label": "Caighdeán an fhreagra", "max": 50, "grid": {"page": 15, "bands": false},
+    "criteria": [{"id": "blag", "label": "Caighdeán an fhreagra", "max": 50, "grid": {"page": 15},
                   "guidance": ["N.B: (Taispeáin tic do gach pointe agus cuir mar is cóir)", "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."]}],
     "practice": ["The scheme prints three bands for this answer and its lowest band starts at 5: decide which band fits your whole blog, then give a mark inside its range."]},
 
@@ -124,7 +126,9 @@
     "question": ["Cén saghas aimsire is fearr leat féin? Mínigh do rogha."],
     "criteria": [
      {"id": "freagra", "label": "Freagra", "max": 2, "guidance": ["Freagra - 2"]},
-     {"id": "cuis", "label": "Cúis", "max": 3, "guidance": ["Cúis = 3", "Cur síos maith ar an gcúis", "3", "Cur síos réasúnta ar an gcúis", "2", "Cur síos lag ar an gcúis", "1"]}],
+     {"id": "cuis", "label": "Cúis", "max": 3, "guidance": ["Cúis = 3"],
+      "bands": [{"label": "Cur síos maith ar an gcúis", "range": "3"}, {"label": "Cur síos réasúnta ar an gcúis", "range": "2"},
+                {"label": "Cur síos lag ar an gcúis", "range": "1"}]}],
     "practice": ["Your answer earns 2; your reason earns 3, 2 or 1 by how well you describe it."]},
 
    {"level": "higher", "q": 10, "parts": ["a"], "topic": "0-2", "kind": "rubric", "marks": 17, "schemePage": 19, "note": "hl-prescribed",
@@ -140,7 +144,8 @@
     "question": ["Bronn marc idir 1 agus 10 ar an ngearrscéal. Tá 1 = go dona agus tá 10 = ar fheabhas. Mínigh do rogha."],
     "criteria": [
      {"id": "marc", "label": "Marc bronnta", "max": 2, "guidance": ["Marc bronnta = 2"]},
-     {"id": "miniu", "label": "Míniú", "max": 6, "guidance": ["Míniú = 6", "Míniú maith", "6 - 5", "Míniú réasúnta", "4 - 3", "Míniú lag", "2"]}],
+     {"id": "miniu", "label": "Míniú", "max": 6, "guidance": ["Míniú = 6"],
+      "bands": [{"label": "Míniú maith", "range": "6 - 5"}, {"label": "Míniú réasúnta", "range": "4 - 3"}, {"label": "Míniú lag", "range": "2"}]}],
     "practice": ["The mark you give earns 2; your explanation earns up to 6 by how well you explain it. The scheme prints no mark below 2 for a weak explanation."]},
 
    {"level": "ordinary", "q": 4, "parts": ["a"], "topic": "0-1", "source": "ol-q4", "kind": "question", "marks": 10, "tick": true,
