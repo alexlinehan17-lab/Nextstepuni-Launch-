@@ -1,6 +1,6 @@
 /** Build-time inventory. Counts describe shipped content, not curriculum completeness. */
 import { PAPER_TRAIL_INDEX, PAPER_TRAIL_SUBJECTS } from '../../paperTrailData';
-import { SUBJECTS, markBankSubjectsForCycle } from '../MarkBank/deck';
+import { SUBJECTS, releasedJuniorSubjects } from '../MarkBank/deck';
 import { shownDeckSizes } from '../MarkBank/juniorRelease';
 import sizesJson from '../MarkBank/cards/sizes.json';
 import { subjectAtlasStats } from '../PaperTrail/topics';
@@ -16,7 +16,7 @@ export interface ShowcaseSubject {
 export function buildSubjectShowcase(): ShowcaseSubject[] {
   const sizes = shownDeckSizes(sizesJson as Record<string, Record<string, number>>);
   // A released Junior Cycle subject counts under its own Junior Cycle archive subject (same id).
-  const bankSubjects = [...SUBJECTS, ...markBankSubjectsForCycle('junior')].map(subject => ({
+  const bankSubjects = [...SUBJECTS, ...releasedJuniorSubjects()].map(subject => ({
     id: subject.id, canonical: resolveSubjectId(subject.id) ?? subject.id, name: subject.title,
     cards: Object.values(sizes[subject.id] ?? {}).reduce((sum, n) => sum + n, 0),
   }));

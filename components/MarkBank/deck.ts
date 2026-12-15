@@ -1830,10 +1830,31 @@ export { JUNIOR_RELEASED_SUBJECT_IDS, isShownDeck } from './juniorRelease';
 
 export type MarkBankCycle = 'junior' | 'senior';
 
-/** The Mark Bank subjects a student of this cycle may be offered. */
-export const markBankSubjectsForCycle = (cycle: MarkBankCycle) => cycle === 'junior'
-  ? JUNIOR_SUBJECTS.filter(subject => JUNIOR_RELEASED_SUBJECT_IDS.includes(subject.id))
-  : SUBJECTS;
+/** One Mark Bank subject, Leaving Certificate or Junior Cycle. */
+export interface MarkBankSubject {
+  readonly id: string;
+  readonly title: string;
+  readonly strands: readonly StrandRef[];
+  readonly spec: string;
+}
+
+/** The Junior Cycle subjects on the released list, in JUNIOR_SUBJECTS order. */
+export const releasedJuniorSubjects = (released: readonly string[] = JUNIOR_RELEASED_SUBJECT_IDS): readonly MarkBankSubject[] =>
+  JUNIOR_SUBJECTS.filter(subject => released.includes(subject.id));
+
+/**
+ * The Mark Bank subjects a student of this cycle is offered. A junior student
+ * is offered the released Junior Cycle subjects and nothing else, so a profile's
+ * "Mathematics" can never open the Leaving Certificate deck. While none is
+ * released the tool stays exactly as it was before Junior Cycle decks existed
+ * (Junior Cycle lanes brief, 15 Dec 2026: an empty list changes nothing for juniors).
+ */
+export const markBankSubjectsForCycle = (
+  cycle: MarkBankCycle, released: readonly string[] = JUNIOR_RELEASED_SUBJECT_IDS,
+): readonly MarkBankSubject[] => {
+  const junior = cycle === 'junior' ? releasedJuniorSubjects(released) : [];
+  return junior.length ? junior : SUBJECTS;
+};
 
 export const strandsFor = (subjectId: string) =>
   SUBJECTS.find(s => s.id === subjectId)?.strands

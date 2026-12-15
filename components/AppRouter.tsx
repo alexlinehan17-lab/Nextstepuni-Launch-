@@ -1,5 +1,6 @@
 import { getBlockId } from './subjectData';
 import { queueTopicStudy, queueTopicPractice } from '../utils/topicLaunch';
+import { toolClosedForCycle } from './MarkBank/juniorRelease';
 import { askToRecordExam } from '../utils/recordExamAsk';
 /**
  * @license
@@ -553,7 +554,7 @@ const AppRouterContent: React.FC<AppRouterProps> = (props) => {
         <DashboardView
           uid={user.uid}
           onStudyTopic={selection => { queueTopicStudy(user.uid, selection); handleGoToStudy(); }}
-          onPracticeTopic={(subjectId, topicId, level) => { queueTopicPractice(user.uid, subjectId, topicId, level); nav.navigateToInnovationZone('topic-atlas'); }}
+          onPracticeTopic={toolClosedForCycle('topic-atlas', user.curriculumLevel) ? undefined : (subjectId, topicId, level) => { queueTopicPractice(user.uid, subjectId, topicId, level); nav.navigateToInnovationZone('topic-atlas'); }}
           userProgress={userProgress}
           allCourses={studentCourses}
           categoryTitles={categoryTitles}

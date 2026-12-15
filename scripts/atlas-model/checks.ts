@@ -20,7 +20,7 @@
  * A card whose topic has no recorded route into the Atlas's headings is a miss of its own ('no-topic-link'): the
  * two lists are not joined for it yet.
  */
-import { SUBJECTS, levelsFor, loadCards } from '../../components/MarkBank/deck';
+import { JUNIOR_SUBJECTS, SUBJECTS, levelsFor, loadCards } from '../../components/MarkBank/deck';
 import {
   browseTopicIdsForQuestion, logicalQuestionIdentity, questionsForTopics, topicLabel, topicsForPaper,
 } from '../../components/PaperTrail/topics';
@@ -61,9 +61,12 @@ export interface CheckResult {
 }
 
 const LC = PAPER_TRAIL_SUBJECTS.filter(s => s.cycle === 'lc');
+// Junior Cycle decks (jc-…) are filed in the Junior Cycle archive, never under the Leaving Certificate subject of the
+// same name; both checks cover a Junior Cycle subject once it has a deck.
+const JC = PAPER_TRAIL_SUBJECTS.filter(s => s.cycle === 'jc');
 export function atlasSubjectFor(bankId: string): string | null {
   const canonical = resolveSubjectId(bankId) ?? bankId;
-  return LC.find(s => (s.curriculumId ?? s.id) === canonical)?.id ?? null;
+  return (bankId.startsWith('jc-') ? JC : LC).find(s => (s.curriculumId ?? s.id) === canonical)?.id ?? null;
 }
 
 const norm = (s: string) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -84,10 +87,12 @@ export async function runAtlasModelChecks(): Promise<CheckResult> {
   const result: CheckResult = { cards: {}, questions: {}, creditOnly: {}, totals: { cards: 0, cardsReaching: 0, atlasQuestions: 0, atlasQuestionsWithCard: 0 } };
   const credited = new Map<string, Set<string>>(); // atlas subject -> logical identities with a card
   const credit = (atlas: string, identity: string) => { const s = credited.get(atlas) ?? new Set(); s.add(identity); credited.set(atlas, s); };
-  for (const subject of SUBJECTS) {
+  const juniorAtlas = new Set<string>();
+  for (const subject of [...SUBJECTS, ...JUNIOR_SUBJECTS]) {
     const cards: SecCard[] = [];
     for (const level of levelsFor(subject.id)) cards.push(...await loadCards(subject.id, level as never));
     if (!cards.length) continue;
+    if (subject.id.startsWith('jc-')) juniorAtlas.add(atlasSubjectFor(subject.id) ?? subject.id);
     const homeAtlas = atlasSubjectFor(subject.id);
     const ctx = addressContext(cards);
     const expand = aliasExpander(subject.id);
@@ -156,8 +161,8 @@ export async function runAtlasModelChecks(): Promise<CheckResult> {
     if (Object.keys(misses).length) result.cards[subject.id] = Object.fromEntries(Object.entries(misses).map(([k, v]) => [k, [...v!].sort()]));
   }
   // Check 2: every Atlas question in scope has a card.
-  for (const s of LC) {
-    const lang: PaperLang = s.id === 'irish' ? 'iv' : 'ev';
+  for (const s of [...LC, ...JC.filter(j => juniorAtlas.has(j.id))]) {
+    const lang: PaperLang = s.id === 'irish' || s.id === 'jc-irish' || s.id === 'jc-irish-t1' ? 'iv' : 'ev';
     // Things that are not questions leave the Atlas count (PLAN-2026-11-18 M5: "Art practical briefs, heading rows"):
     // Music's "Unprepared Tests" booklets (U00, 2013-2016) and Art's practical papers 009-011 (2011-2017: Imaginative
     // Composition and Still Life, Design, Craftwork) are the practical exam, not written questions (coordinator, 19 and

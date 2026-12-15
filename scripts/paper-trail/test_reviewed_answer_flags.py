@@ -5,13 +5,16 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from reviewed_answer_flags import ROOT, load_reviewed, rebuild, reviewed_answer
+from reviewed_answer_flags import JC_MANIFEST, MANIFEST, ROOT, load_reviewed, rebuild, reviewed_answer
 
 
 class ReviewedAnswerFlagsTest(unittest.TestCase):
     def test_exact_reviewed_index_and_idempotence(self):
         reviewed = load_reviewed()
-        self.assertEqual(len(reviewed), 22)
+        self.assertEqual(len(load_reviewed(manifest=MANIFEST)), 22)
+        jc = json.loads(JC_MANIFEST.read_text())['papers']
+        self.assertEqual(len(reviewed), 22 + len(jc))
+        self.assertTrue(all(r['subjectId'].startswith('jc-') and r['delivery'] == 'storage' for r in jc))
         text = (ROOT / 'paperTrailData.ts').read_text()
         self.assertEqual(rebuild(text, reviewed), (text, 0))
 
