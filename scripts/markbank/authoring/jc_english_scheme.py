@@ -51,8 +51,9 @@ TITLE_AWARD = re.compile(r'^Award (\d+) marks? for any reasonable (?:title|headi
 # 2025 OL Q9: "Mark by impression Ex 15"; 2024 HL Q7 "Mark by impression ex 20.", OL Q11(c) "... Ex 10 x 3"
 IMPRESSION = re.compile(r'^Mark\b.*?\b[Ee]x\s*(\d+)(?:\s*marks?\b.*|\s*x\s*(\d+)|\.)?$')
 TABLE_CUE = re.compile(r'^(Award in accordance with following table:|Mark .*in line with (?:the )?table below\.?'
+                       r'|Mark Ex \d+ using the table below:'  # 2022 OL Q1, Q6, Q12
                        r'|Award \d+ marks in line with (?:Table \d+|table below))$')  # 2024 OL Q5, Q9
-INDICATIVE = re.compile(r'^(Indicative (material|responses)|References may be made to):$')  # 2025 HL Q10: "References may be made to:"
+INDICATIVE = re.compile(r'^(Indicative (material|responses|points)|References may be made to):$')  # 2025 HL Q10: "References may be made to:"
 RANGE = re.compile(r'^(\d+)\s*[-–]\s*(\d+)$')
 CELL = re.compile(r'^(\d+)(?:\s*[-–]\s*(\d+))?$')  # a table cell: "6", or a range "4-5" (2023 HL Q6(d)), "8-7" (Q6(e))
 # 2023 HL Q6: "(a) – (c) Award 2 + 2 + 2 marks", one equal price per tick-box part
@@ -61,6 +62,8 @@ CELL = re.compile(r'^(\d+)(?:\s*[-–]\s*(\d+))?$')  # a table cell: "6", or a r
 AWARD_FOR = re.compile(r'^Award (\d+) marks?(?:\s*\((\d+(?:\s*\+\s*\d+)+)\))? for\s*(?:–\s*)?(.+?)\.?$')
 # 2023 OL Q5 "Tick one box only in each case. (5 x 1 mark)"; Q12's head "(5 x 1 marks)"
 TIMES_MARK = re.compile(r'\((\d+)\s*x\s*(\d+)\s*marks?\)$')
+CORRECTION = re.compile(r'^(.+?[.?!]”?)\s*\(([^()]+)\)$')  # 2022 HL Q3: the paper's sentence, its correction after it
+CAPPED = re.compile(r'^Award each correct answer (\d+) marks? up to a maximum of (\d+) marks?\.?$')  # 2022 HL Q7
 EX_ONLY = re.compile(r'^Ex (\d+) marks?\.$')  # 2023 OL Q4(b) "Ex 3 marks." after its guidance, no "Mark by"
 AWARD_SUM = re.compile(r'^\(([a-z])\)\s*[-–]\s*\(([a-z])\)\s*Award (\d+)((?:\s*\+\s*\d+)+) marks?\.?$')
 LEVEL = re.compile(r'^(High|Medium|Middle|Low)$')
@@ -69,7 +72,7 @@ DIGITS = re.compile(r'^\d+$')
 
 def norm(text):
     text = text.replace('’', "'").replace('‘', "'").replace('“', '"').replace('”', '"')
-    text = text.replace('…', '...').replace('–', '-')
+    text = text.replace('…', '...').replace('–', '-').replace('\u2010', '-')  # 2022 OL Q9(a) "twenty‐seventh"
     return re.sub(r'[\s.]+', ' ', text).strip().lower()
 
 
@@ -86,19 +89,48 @@ def ticks_on(page):
     return out
 
 
+def cell_runs(l, rules, words):
+    """2022 OL sets the names of two cells of its band table as one run ("Very Good Attempt Reasonable Attempt"):
+    the table's rule between two of its words parts them."""
+    mid = (l.y0 + l.y1) / 2
+    cuts = [x for x, y0, y1 in rules if y0 <= mid <= y1 and l.x0 < x < l.x1]
+    ws = [w for w in words if l.x0 - 1 <= w[0] and w[2] <= l.x1 + 1 and abs((w[1] + w[3]) / 2 - mid) < 4]
+    if not cuts or len(ws) < 2:
+        return [l]
+    pieces = [[ws[0]]]
+    for a, b in zip(ws, ws[1:]):
+        if any(a[2] <= x <= b[0] for x in cuts):
+            pieces.append([b])
+        else:
+            pieces[-1].append(b)
+    if len(pieces) == 1:
+        return [l]
+    return [P.Line(l.page, (p[0][0], l.y0, p[-1][2], l.y1), P.clean(' '.join(w[4] for w in p)), l.bold, l.lead_bold)
+            for p in pieces]
+
+
 def scheme_lines(year, level):
     doc = P.open_pdf(P.paper_path(year, level, 'markingschemes'))
     pages, appendix = [], None
     for pno in range(1, doc.page_count + 1):
         page = doc[pno - 1]
         lines = []
-        for l in P.page_lines(page, pno):
+        rules = [(d['rect'].x0, d['rect'].y0, d['rect'].y1) for d in page.get_drawings()
+                 if d['rect'].width < 2 and d['rect'].height > 8]
+        words = page.get_text('words') if rules else []
+        for l in [piece for run in P.page_lines(page, pno) for piece in cell_runs(run, rules, words)]:
             if l.y0 > 760 and (P.FURNITURE.match(l.text) or l.text.startswith('Junior Cycle')):
                 continue
             if l.y0 > 715 and DIGITS.match(l.text) and 280 < l.x0 < 320:
                 continue  # 2024 prints its page number higher, at y 729
             if lines and re.match(r'^x\s*\d+\s*marks?$', l.text) and abs(lines[-1].y0 - l.y0) < 3:
                 # 2025 OL Q12 sets "Author" and its "x 1 mark" as two runs on one line
+                prev = lines[-1]
+                lines[-1] = P.Line(pno, (prev.x0, prev.y0, l.x1, prev.y1), prev.text + ' ' + l.text, prev.bold and l.bold,
+                                   prev.lead_bold)
+                continue
+            if lines and re.match(r'^\d+\s*marks?$', l.text) and lines[-1].text.endswith(':') and abs(lines[-1].y0 - l.y0) < 3:
+                # 2022 OL sets "Title of novel:" and its "1 mark" as two runs on one line
                 prev = lines[-1]
                 lines[-1] = P.Line(pno, (prev.x0, prev.y0, l.x1, prev.y1), prev.text + ' ' + l.text, prev.bold and l.bold,
                                    prev.lead_bold)
@@ -369,6 +401,10 @@ def reprint_lead(lines, used, asked):
     return lead
 
 
+def bare_(t):
+    return re.sub(r"[ '\"\u2018\u2019\u201c\u201d]", '', norm(t))
+
+
 def read_block(lines, paper_leaf, page_ticks):
     """Everything the scheme prints for one ask, by kind."""
     res = {'echo': [], 'tick': None, 'awardEach': None, 'nameRows': [], 'impression': None, 'bands': None,
@@ -435,8 +471,30 @@ def read_block(lines, paper_leaf, page_ticks):
     grid_at = min(((l.page, l.y0) for l in lines if id(l) in used and res['bands'] and not res['tick']), default=None)
     lead = {id(x) for x in reprint_lead(lines, used, set(re.findall(r'[a-z]+', norm(
         paper_leaf['text'] + ' ' + ' '.join(paper_leaf.get('stem') or [])))))}
+    capped = next((l for l in lines if CAPPED.match(l.text)), None)
+    if capped is not None:
+        # 2022 HL Q7 matches six camera shots to six numbers and pays 2 marks a match up to 10: the scheme's table
+        # of answers, a name and its number to a row, under a header row
+        rows = {}
+        for l in lines:
+            if (l.page, l.y0) > (capped.page, capped.y0):
+                rows.setdefault((l.page, round(l.y0)), []).append(l)
+        table = [sorted(v, key=lambda x: x.x0) for _, v in sorted(rows.items())]
+        table = [r for r in table if len(r) == 2]
+        if len(table) > 1 and all(DIGITS.match(r[1].text) for r in table[1:]):
+            res['capped'] = {'each': int(CAPPED.match(capped.text).group(1)), 'max': int(CAPPED.match(capped.text).group(2)),
+                             'line': capped.text, 'head': [x.text for x in table[0]],
+                             'rows': [[x.text for x in r] for r in table[1:]]}
+            used |= {id(x) for r in table for x in r} | {id(capped)}
     for l in lines:
         if id(l) in used:
+            continue
+        cm = CORRECTION.match(l.text)
+        if cm and bare_(cm.group(1)) == bare_(paper_leaf['text']):
+            # 2022 HL Q3 reprints each sentence with its correction in brackets after it ("(accept)")
+            res['echo'].append(cm.group(1))
+            res['correction'] = {'verbatim': cm.group(2), 'line': l.text}
+            last_echo = l
             continue
         tm = TIMES_MARK.search(l.text)
         if tm and not TIMES_MARK.fullmatch(l.text.strip()) and res['awardEach'] is None:
@@ -538,7 +596,8 @@ def read_block(lines, paper_leaf, page_ticks):
     res.pop('prose_started')
     res['prose'] = paragraphs(prose)
     res['indicative'] = bullets(ind)
-    if not (res['tick'] or res['bands'] or res['impression'] or res['nameRows'] or res['awardEach']):
+    if not (res['tick'] or res['bands'] or res['impression'] or res['nameRows'] or res['awardEach'] or res.get('capped')
+            or res.get('correction')):
         awards(res)
     return res
 
@@ -566,6 +625,7 @@ def awards(res):
         return
     for m, x in found:
         marks, split, what = int(m.group(1)), m.group(2), m.group(3)
+        what = re.sub(r'^identification of the following:\s*', '', what)  # 2022 OL Q12(a): the line it names
         each = [int(n) for n in re.findall(r'\d+', split or '')]
         names = what.split(' and ')
         if split and len(names) == len(each) and sum(each) == marks:
@@ -607,6 +667,11 @@ def read(year, level, census=None):
                     res[k] = ql[k]
                     res.setdefault('inherited', []).append(k)
             res['questionProse'] = ql['prose']
+            if ql['nameRows'] and leaf['label'] == min(l['label'] for l in census['leaves'] if l['q'] == leaf['q']):
+                # 2022 OL Q13 prints "Name of poem: 1 mark" and "Name of poet: 1 mark" under the question, above (a):
+                # the poem the parts are about is named with the first
+                res['nameRows'] = ql['nameRows'] + res['nameRows']
+                res['pages'] = sorted(set(res['pages']) | {heads[leaf['q']]['page']})
             res['pages'] = sorted(set(res['pages']) | ({heads[leaf['q']]['page']} if res.get('inherited') else set()))
         res['q'], res['label'] = leaf['q'], leaf['label']
         res['schemeQuestionMarks'] = heads[leaf['q']]['marks']
@@ -616,6 +681,12 @@ def read(year, level, census=None):
         asks.append(res)
     for res in asks:
         h = heads[res['q']]
+        if res.get('correction') and h.get('each'):
+            # "(5 x 1 marks)" on the head prices each corrected sentence
+            c = res['correction']
+            res['nameRows'] = [{'verbatim': c['verbatim'], 'marks': h['each'], 'note': '', 'line': c['line']}]
+            res['awardEachRow'] = h['eachLine']
+            res['pages'] = sorted(set(res['pages']) | {h['page']})
         if res['tick'] and res['awardEach'] is None and h.get('each'):
             res['awardEach'], res['awardEachRow'] = h['each'], h['eachLine']
             res['pages'] = sorted(set(res['pages']) | {h['page']})
@@ -643,6 +714,8 @@ def read(year, level, census=None):
 def kind(a):
     if a['tick']:
         return 'tick'
+    if a.get('capped'):
+        return 'capped'
     if a['nameRows'] and not a['bands']:
         return 'named'
     if a['bands'] or a['impression']:
@@ -664,7 +737,8 @@ def main():
                   f"rows={[(r['verbatim'], r['marks']) for r in a['nameRows']]}" if k == 'named' else
                   f"ex={a['impression'] and a['impression']['ex']} bands={[(b['label'], b['printed']) for b in a['bands'] or []]}"
                   + (f" rows={[(r['verbatim'], r['marks']) for r in a['nameRows']]}" if a['nameRows'] else '')
-                  if k == 'band' else 'NOTHING READ')
+                  if k == 'band' else f"capped {a['capped']['each']} to {a['capped']['max']}: {a['capped']['head']} {a['capped']['rows']}"
+                  if k == 'capped' else 'NOTHING READ')
         print(f"  {lab:8} {k:6} p{a['pages']} echo={'ok' if a['echoMatches'] else 'DIFF'} prose={len(a['prose'])} "
               f"ind={len(a['indicative'])} notes={len(a['notes'])} {detail}")
 

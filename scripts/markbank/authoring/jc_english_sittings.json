@@ -375,5 +375,111 @@
         "q14-b": ["jc-english-1-4", "jc-english-2-0", "radio advertisement script for a studied film"]
       }
     }
+  },
+  "2022": {
+    "higher": {
+      "sources": {
+        "A": {"label": "Section A", "title": "Oh, the Places You’ll Go!", "ack": "by:Dr. Seuss", "kind": "source-text"},
+        "B": {"label": "Section B", "title": "Instructions on Not Giving Up", "ack": "by:Limón", "kind": "source-text"},
+        "C": {"label": "Section C", "title": "poster about camera shots in film", "ack": "p.16", "ackKind": "image", "kind": "source-illustration", "cuts": [[16, 184, 748], [17, 62, 720]]},
+        "CP": {"label": "Section C", "title": "poster about camera shots in film", "ack": "p.16", "ackKind": "image", "kind": "source-illustration", "cuts": [[16, 184, 748]]},
+        "D": {"label": "Section D", "title": "All Families are Psychotic", "ack": "by:Coupland", "kind": "source-text"}
+      },
+      "uses": {
+        "A": ["q1"],
+        "B": ["q4-a", "q4-b"],
+        "C": ["q7"],
+        "CP": ["q8"],
+        "D": ["q9"]
+      },
+      "pictures": {},
+      "notCarried": {
+        "q2": "The sunset photograph under the question (page 4) decorates it; the question asks for the student’s own diary entry.",
+        "q5": "The metaphor and simile cartoon beside the question (page 11) decorates it; the question asks about a studied poem and may not use the printed one.",
+        "q6": "The flower photograph under the question (page 12) decorates it; the question asks about three studied poems.",
+        "q8": "The film camera photograph under the question (page 18) decorates it; the poster the question names is on the card.",
+        "q10": "The two photographs under the answer lines (page 23) decorate the question; it asks about a studied novel or play."
+      },
+      "joined": [],
+      "filing": {
+        "q1": ["jc-english-1-0", "jc-english-1-5", "whether the printed Dr. Seuss quotation suits a graduation"],
+        "q2": ["jc-english-2-1", null, "diary entry about a day filled with hope"],
+        "q3-a": ["jc-english-2-3", null, "corrects the error in a printed sentence"],
+        "q3-b": ["jc-english-2-3", null, "corrects the error in a printed question"],
+        "q3-c": ["jc-english-2-3", null, "corrects the error in a printed sentence"],
+        "q3-d": ["jc-english-2-3", null, "corrects the error in a printed line of direct speech"],
+        "q3-e": ["jc-english-2-3", null, "corrects the error in a printed sentence"],
+        "q4-a": ["jc-english-1-3", null, "positive or negative: a line from the printed poem"],
+        "q4-b": ["jc-english-1-3", null, "recommends the printed poem: what it says and how"],
+        "q5": ["jc-english-1-3", null, "a memorable metaphor or simile from a studied poem"],
+        "q6": ["jc-english-1-3", null, "how poets offer hope, across three studied poems"],
+        "q7": ["jc-english-1-0", "jc-english-1-6", "matches the poster’s camera shots to printed film images"],
+        "q8": ["jc-english-1-4", "jc-english-1-6", "camera shots from the printed poster in key moments of a studied film"],
+        "q9": ["jc-english-1-0", "jc-english-1-5", "whether the printed ending succeeds in giving a sense of hope"],
+        "q10": ["jc-english-1-1", "jc-english-1-2", "the lasting effect of a studied novel or play, from key moments"]
+      }
+    },
+    "ordinary": {
+      "sources": {
+        "A": {"label": "Section A", "title": "two messages from two famous authors", "ack": "by:Sullivan&Curtin", "kind": "source-text"},
+        "B": {"label": "Section B", "title": "The Strangeworlds Travel Agency", "ack": "by:Lapinski", "kind": "source-text"},
+        "P": {"label": "Question 12", "title": "Books", "ack": "by:Farjeon", "kind": "source-text", "inQuestion": 12, "after": 1}
+      },
+      "uses": {
+        "A": ["q1-a", "q1-b", "q2"],
+        "B": ["q5-a", "q5-b", "q5-c", "q5-d", "q5-e", "q6-a", "q6-b", "q6-c", "q6-d", "q7"],
+        "P": ["q12-a", "q12-b", "q12-c"]
+      },
+      "pictures": {
+        "q9-a": {"label": "Token", "title": "World Book Day token", "ack": "p.16", "above": 0},
+        "q9-b": {"label": "Token", "title": "World Book Day token", "ack": "p.16", "above": 0},
+        "q9-c": {"label": "Token", "title": "World Book Day token", "ack": "p.16", "above": 0},
+        "q9-d": {"label": "Token", "title": "World Book Day token", "ack": "p.16", "above": 0},
+        "q9-e": {"label": "Token", "title": "World Book Day token", "ack": "p.16", "above": 0}
+      },
+      "notCarried": {
+        "q2": "The “#Messages for 6th Class” banner under the question (page 5) decorates it; both messages are on the card.",
+        "q3": "The drawing of pupils beside the question (page 6) decorates it; the question asks for the student’s own tips.",
+        "q4": "The “Adventure” signpost under the question (page 7) decorates it; the question asks for the student’s own talk.",
+        "q7": "The suitcase picture under the question (page 12) decorates it; the extract it continues is on the card.",
+        "q10": "The “Book to Movie” drawing under the question (page 17) decorates it; the question asks about a studied novel.",
+        "q14": "The envelope drawn under the question (page 23) shows the words the question prints; the question asks for the student’s own letter."
+      },
+      "joined": [8, 13],
+      "foci": {"q10": ["title", "images"], "q11": ["title", "explanation"], "q13-a": ["name", "theme"]},
+      "filing": {
+        "q1-a": ["jc-english-1-0", null, "the most important advice in the printed Message 1"],
+        "q1-b": ["jc-english-1-0", null, "what the printed Message 2 teaches about life"],
+        "q2": ["jc-english-1-0", "jc-english-1-5", "which printed message appeals most, and why"],
+        "q3": ["jc-english-2-0", null, "four top tips for first years, from own experience"],
+        "q4": ["jc-english-2-0", "jc-english-2-1", "a talk to the class about an adventurous experience"],
+        "q5-a": ["jc-english-1-0", null, "word meaning in the printed extract"],
+        "q5-b": ["jc-english-1-0", null, "word meaning in the printed extract"],
+        "q5-c": ["jc-english-1-0", null, "word meaning in the printed extract"],
+        "q5-d": ["jc-english-1-0", null, "word meaning in the printed extract"],
+        "q5-e": ["jc-english-1-0", null, "word meaning in the printed extract"],
+        "q6-a": ["jc-english-1-0", null, "an example of magic gathering, from the first paragraph"],
+        "q6-b": ["jc-english-1-0", null, "what was unusual about the travel agency"],
+        "q6-c": ["jc-english-1-0", null, "the boy’s reaction on entering the shop"],
+        "q6-d": ["jc-english-1-0", "jc-english-1-5", "impression of Jonathan’s character from the printed extract"],
+        "q7": ["jc-english-2-1", "jc-english-1-0", "continues the printed story beyond the extract"],
+        "q8-a": ["jc-english-1-2", "jc-english-1-4", "names a character from a studied play or film"],
+        "q8-b": ["jc-english-1-2", "jc-english-1-4", "what made the character interesting, from a key moment"],
+        "q8-c": ["jc-english-1-2", ["jc-english-1-4", "jc-english-2-1"], "a conversation with the chosen character"],
+        "q9-a": ["jc-english-1-0", "jc-english-1-6", "retrieves a fact from the printed token"],
+        "q9-b": ["jc-english-1-0", "jc-english-1-6", "retrieves a fact from the printed token"],
+        "q9-c": ["jc-english-1-0", "jc-english-1-6", "retrieves a fact from the printed token"],
+        "q9-d": ["jc-english-1-0", "jc-english-1-6", "retrieves a fact from the printed token"],
+        "q9-e": ["jc-english-1-0", "jc-english-1-6", "retrieves a fact from the printed token"],
+        "q10": ["jc-english-1-1", "jc-english-2-0", "a film poster for a studied novel, described in words"],
+        "q11": ["jc-english-1-1", ["jc-english-1-2", "jc-english-1-4"], "two interesting things about the world of a studied text"],
+        "q12-a": ["jc-english-1-3", null, "the line with alliteration in the printed poem"],
+        "q12-b": ["jc-english-1-3", null, "the effect of books on the reader, in the printed poem"],
+        "q12-c": ["jc-english-1-3", null, "whether each book is a magic box, from the printed poem"],
+        "q13-a": ["jc-english-1-3", null, "the powerful theme or message of a studied poem"],
+        "q13-b": ["jc-english-1-3", null, "an image that best shows the studied poem’s theme"],
+        "q14": ["jc-english-2-0", "jc-english-2-1", "a letter that opens with the printed sentence"]
+      }
+    }
   }
 }

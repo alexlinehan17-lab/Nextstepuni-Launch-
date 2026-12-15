@@ -11094,7 +11094,7 @@
   "questionRef": "2024 OL Q6",
   "topicId": "jc-english-2-0",
   "conceptId": "jc-english-inspired-pictures-write-short-article-school-title",
-  "questionText": "Inspired by one of the pictures below, write a short article for your school website to persuade young people that: “If you have the will and the determination, you can make things happen.” Give your article a title. You may not use the line given above.",
+  "questionText": "Inspired by one of the pictures below, write a short article for your school website to persuade young people that:\n“If you have the will and the determination, you can make things happen.”\nGive your article a title. You may not use the line given above.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Picture A, Picture B and Picture C",
@@ -12844,7 +12844,7 @@
   "topicId": "jc-english-1-3",
   "conceptId": "jc-english-outline-happens-chosen-poem-explain-poem",
   "questionText": "Outline what happens in your chosen poem and explain what the poem reveals to you about people. Support your response using suitable quotation from the poem.",
-  "stem": "Read all parts of this question carefully before writing your answers in the appropriate spaces below. You may not use the poem printed on this paper when answering this question.\n\nNarrative poems often tell interesting personal stories. Choose a poem you have studied that tells a personal story.",
+  "stem": "Read all parts of this question carefully before writing your answers in the appropriate spaces below. You may not use the poem printed on this paper when answering this question.\n\nNarrative poems often tell interesting personal stories.\nChoose a poem you have studied that tells a personal story.",
   "kind": "rubric",
   "totalMarks": 10,
   "rubric": {
@@ -12939,7 +12939,7 @@
   "topicId": "jc-english-1-3",
   "conceptId": "jc-english-view-poet-use-imagery-effectively-tell",
   "questionText": "In your view, does the poet use imagery effectively to tell the personal story? Explain your answer using suitable quotation from the poem.",
-  "stem": "Read all parts of this question carefully before writing your answers in the appropriate spaces below. You may not use the poem printed on this paper when answering this question.\n\nNarrative poems often tell interesting personal stories. Choose a poem you have studied that tells a personal story.",
+  "stem": "Read all parts of this question carefully before writing your answers in the appropriate spaces below. You may not use the poem printed on this paper when answering this question.\n\nNarrative poems often tell interesting personal stories.\nChoose a poem you have studied that tells a personal story.",
   "kind": "rubric",
   "totalMarks": 15,
   "rubric": {
@@ -13447,7 +13447,7 @@
   "questionRef": "2023 HL Q7",
   "topicId": "jc-english-1-2",
   "conceptId": "jc-english-study-english-junior-cycle-been-asked",
-  "questionText": "Following your study of English for Junior Cycle, you have been asked to give a talk to a group of young readers about:\nThe Art of Good Storytelling. Write the text of the talk you would deliver, discussing at least three aspects of the art of good storytelling in either the prescribed Shakespearean play or one of the novels that you have studied.",
+  "questionText": "Following your study of English for Junior Cycle, you have been asked to give a talk to a group of young readers about:\nThe Art of Good Storytelling.\nWrite the text of the talk you would deliver, discussing at least three aspects of the art of good storytelling in either the prescribed Shakespearean play or one of the novels that you have studied.",
   "additionalTopicIds": [
    "jc-english-1-1",
    "jc-english-2-0"
@@ -15256,7 +15256,7 @@
   "questionRef": "2023 OL Q8",
   "topicId": "jc-english-2-1",
   "conceptId": "jc-english-aisling-says-grandmother-thank-always-encouraging",
-  "questionText": "Aisling says to her grandmother, “Thank you for always encouraging me to follow my dreams and achieve my goals.” Using one of the images A, B or C below, write a conversation where one of the people encourages the other to follow their dreams and to achieve their goals.",
+  "questionText": "Aisling says to her grandmother,\n“Thank you for always encouraging me to follow my dreams and achieve my goals.”\nUsing one of the images A, B or C below, write a conversation where one of the people encourages the other to follow their dreams and to achieve their goals.",
   "additionalTopicIds": [
    "jc-english-1-6"
   ],
@@ -16708,6 +16708,4028 @@
   ],
   "additionalTopicIds": [
    "jc-english-2-0"
+  ]
+ },
+ {
+  "id": "jc-english-2022-hl-q1",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q1",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-think-seuss-quotation-above-suitable-choice",
+  "questionText": "Do you think the Dr. Seuss quotation above is a suitable choice for graduation ceremonies? Explain your answer.",
+  "additionalTopicIds": [
+   "jc-english-1-5"
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "Oh, the Places You’ll Go!",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1414,
+      0.9257,
+      0.5316
+     ]
+    }
+   ],
+   "attribution": "Dr. Seuss. “Oh, the Places You’ll Go!” As printed in the SEC Junior Cycle English 2022 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by Impression Ex 10",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Candidates may respond positively or negatively. Allow for candidates who refer solely to the quotation but also candidates who might contextualise their response in aspects of graduation ceremonies, albeit the response should be grounded in the quotation. Candidates could refer to both what the quotation says and the way it says it. Reward clear, well expressed explanations of the candidate’s point of view.",
+      "Indicative responses:",
+      "Yes because:",
+      "• Very positive, motivating tone",
+      "• Very positive imagery",
+      "• Use of imperative language – suggesting an urgency to accomplish / achieve",
+      "• Positive because it doesn’t pretend everything will be rosy",
+      "• Suitable for all age groups attending",
+      "• All the kinds of encouragement to be expected at graduation",
+      "• Use of capitalisation / punctuation",
+      "No because:",
+      "• Paints too rosy picture of life",
+      "• Not everyone will achieve – unrealistic",
+      "• Annoying",
+      "• Simplistic / naive",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "• Candidate argues strongly that quotation is / is not suitable",
+        "• Ideas well developed",
+        "• Uses supporting evidence effectively",
+        "• Clear expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Reasonable development",
+        "• Some use of supporting reference",
+        "• Some flaws in expression - unconvincing",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   5,
+   6
+  ]
+ },
+ {
+  "id": "jc-english-2022-hl-q2",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q2",
+  "topicId": "jc-english-2-1",
+  "conceptId": "jc-english-writing-diary-end-very-eventful-day",
+  "questionText": "You are writing your diary at the end of a very eventful day. 23rd January. Dear Diary, You won’t believe what has happened! Today has been a day that filled me with hope… Continue the diary entry below. Write in the first person.",
+  "kind": "rubric",
+  "totalMarks": 25,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by Impression Ex 25",
+     "maxMarks": 25,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ],
+     "guidance": [
+      "Expect candidates to continue the diary entry and to write in the first person. Allow for a broad range of approaches to the task in terms of content. Reward well expressed, lively, clear and coherent narrative – remembering that it is a diary not a simple narrative. Allow a liberal interpretation of ‘hope’. The date stated / time of year is irrelevant. Reward a strong sense of register and the personal voice."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        23,
+        24,
+        25
+       ],
+       "guidance": [
+        "• Candidate writes a diary entry outlining why the day has filled them with hope",
+        "• Original / interesting ideas",
+        "• Appropriate register",
+        "• Clear and lively expression / fluency, variety",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Good ideas",
+        "• Some sense of appropriate register",
+        "• Some flaws in expression – less convincing",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task",
+        "• Limited content",
+        "• Poor sense of register",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   6,
+   7
+  ]
+ },
+ {
+  "id": "jc-english-2022-hl-q3-a",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q3(a)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-cannot-except-hopeless-situation",
+  "questionText": "I cannot except that it is a hopeless situation.",
+  "stem": "Rewrite each one of the sentences in the space below it, correcting one error in each case.",
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-a-1",
+    "kind": "criterion",
+    "verbatim": "accept",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2022-hl-q3-b",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q3(b)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-where-did-leave-lucky-hat",
+  "questionText": "Where did I leave my lucky hat.",
+  "stem": "Rewrite each one of the sentences in the space below it, correcting one error in each case.",
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-1",
+    "kind": "criterion",
+    "verbatim": "hat?",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2022-hl-q3-c",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q3(c)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-there-alot-optimism-school-present",
+  "questionText": "There is alot of optimism in the school at present.",
+  "stem": "Rewrite each one of the sentences in the space below it, correcting one error in each case.",
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-1",
+    "kind": "criterion",
+    "verbatim": "a lot",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2022-hl-q3-d",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q3(d)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-always-cheerful-sophie-said",
+  "questionText": "“Your always so cheerful,” Sophie said.",
+  "stem": "Rewrite each one of the sentences in the space below it, correcting one error in each case.",
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "criterion",
+    "verbatim": "you’re or you are",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2022-hl-q3-e",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2022 HL Q3(e)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-there-some-people-who-always-look",
+  "questionText": "There is some people who always look on the bright side of things.",
+  "stem": "Rewrite each one of the sentences in the space below it, correcting one error in each case.",
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-e-1",
+    "kind": "criterion",
+    "verbatim": "are",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2022-hl-q4-a",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "B",
+  "questionRef": "2022 HL Q4(a)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-greening-trees-really-gets-think-positive",
+  "questionText": "‘it’s the greening of the trees that really gets to me.’ Do you think that this is a positive or a negative statement by the poet? Explain your answer with reference to the poem.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Instructions on Not Giving Up",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.0739,
+      0.1414,
+      0.9257,
+      0.4837
+     ]
+    }
+   ],
+   "attribution": "Limón, Ada. “Instructions on Not Giving Up”. As printed in the SEC Junior Cycle English 2022 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 10",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Good candidates should recognise, in the spirit of the poem, that it is a positive statement. Judge any assertions that it is negative on their own merits.",
+      "Expect responses to be grounded in the poem. Reward clear expression and well-explained responses. Reward good evidence of comprehension and clear interpretation of the poem.",
+      "Indicative material",
+      "Positive because:",
+      "• The poem’s key message is perseverance",
+      "• The poem celebrates the continuity of ordinary life over the more flamboyant",
+      "• The poet is celebrating the annual return of new life",
+      "• The poem exalts the ordinary above the more ostentatious",
+      "• Etc.",
+      "Negative because:",
+      "• It’s dull",
+      "• ‘gets to me’ is usually a negative statement",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "• Candidate argues a case for the line being positive or negative that is convincing - showing a good understanding of the poem",
+        "• Ideas well developed",
+        "• Uses supporting evidence effectively",
+        "• Clear expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Some loss of focus on the task – less clear understanding of the poem",
+        "• Reasonable development",
+        "• Some use of supporting reference",
+        "• Some flaws in expression - unconvincing",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   8,
+   9
+  ]
+ },
+ {
+  "id": "jc-english-2022-hl-q4-b",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "B",
+  "questionRef": "2022 HL Q4(b)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-recommend-poem-inclusion-poetry-book-junior",
+  "questionText": "Would you recommend this poem for inclusion in a poetry book for Junior Cycle English? In your answer you should refer to both what the poem says and how it uses language.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Instructions on Not Giving Up",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.0739,
+      0.1414,
+      0.9257,
+      0.4837
+     ]
+    }
+   ],
+   "attribution": "Limón, Ada. “Instructions on Not Giving Up”. As printed in the SEC Junior Cycle English 2022 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 15,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 15",
+     "maxMarks": 15,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "guidance": [
+      "Candidates are free to answer positively or negatively. Candidate must refer to both the content and the style of the poem though not necessarily equally. Reward clear, well-expressed and well- developed answers. Expect candidates to use evidence from the poem.",
+      "Indicative material:",
+      "Recommend because:",
+      "• Thought-provoking ideas",
+      "• Strong emotions / tone",
+      "• The imagery she uses really explains her message",
+      "• Her use of dramatic verbs holds the reader’s attention ‘breaking… shoving… strewn",
+      "• In contrast with verbs describing the leaves ‘plodding... unfurling’ clever",
+      "• Use of alliteration gives the poem a lyrical quality ‘fuschia funnels, cotton candy-coloured… patient, plodding’ – clever",
+      "• Use of varying metre – lyrical",
+      "• Etc.",
+      "Don’t Recommend because:",
+      "• Content not of interest to young people",
+      "• Boring",
+      "• Too confusing",
+      "• Language too complex",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        14,
+        15
+       ],
+       "guidance": [
+        "• Candidate argues for or against inclusion of poem referring to both content and style",
+        "• Strong analysis / clear interpretation",
+        "• Ideas well developed - convincing",
+        "• Uses supporting evidence effectively",
+        "• Clear and lively expression / fluency, variety",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        9,
+        10,
+        11,
+        12,
+        13
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Reasonable analysis",
+        "• Reasonable development",
+        "• Some use of supporting reference",
+        "• Some flaws in expression - unconvincing",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task",
+        "• Limited analysis",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   9,
+   10
+  ]
+ },
+ {
+  "id": "jc-english-2022-hl-q5",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "B",
+  "questionRef": "2022 HL Q5",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-give-example-memorable-metaphor-simile-used",
+  "questionText": "Give an example of a memorable metaphor or simile used by a poet that you encountered in your study of English for Junior Cycle. Explain why this metaphor or simile was memorable for you. You may not use the poem printed on this paper.",
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 10",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Expect candidates to identify a metaphor or a simile from a poem they have studied. Expect candidates to give an example of a metaphor or a simile. Candidates should explain why they consider the image identified to be memorable. Answers may be succinct."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "• Candidate clearly identifies a simile or metaphor and explains why it is memorable",
+        "• Ideas well-developed",
+        "• Uses supporting evidence effectively",
+        "• Clear expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Some unclarity about the task",
+        "• Reasonable development",
+        "• Some use of supporting reference",
+        "• Some flaws in expression - unconvincing",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "• Does not appear to understand the task",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   11
+  ]
+ },
+ {
+  "id": "jc-english-2022-hl-q6",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "B",
+  "questionRef": "2022 HL Q6",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-think-poets-offer-readers-hope-through",
+  "questionText": "Do you think that poets offer readers hope through their poetry? Explain your views with reference to at least three poems you have studied. Refer to both the ideas and the use of language in the poems you discuss. You may not use the poem printed on this paper but you may use the poem you referred to in question 5.",
+  "kind": "rubric",
+  "totalMarks": 35,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 35",
+     "maxMarks": 35,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+     ],
+     "guidance": [
+      "Expect poets to analyse at least three poems they have studied in answering though not necessarily in equal measure. Candidates are free to argue that poets do or do not offer hope through their poetry. Allow for a broad range of approaches. Candidates must refer to both the ideas and the language use in their chosen poems though not necessarily equally. The chosen poems may not be treated equally. Reward good knowledge and analysis of the chosen poems. Reward clear expression and the development of ideas. Reward coherent / well-structured writing. Expect candidates to use quotation / reference in their responses.",
+      "Indicative material:",
+      "Hope because",
+      "• Poems offer solutions to life’s challenges",
+      "• Poems are thought-provoking and therefore hope that things can change",
+      "• Poems allow memories to be celebrated and revisited",
+      "• Poems show the strength of human resilience",
+      "• The language of poetry can be beautiful and uplifting",
+      "• Your mind can be filled with beautiful images",
+      "• Poems can take you to places you’ve never been to and this is uplifting",
+      "• Poems can introduce us to inspiring and heroic characters",
+      "• Poems can be inspirational",
+      "No hope because",
+      "• Poems often focus on death",
+      "• No answers to mortality",
+      "• Language of poetry is archaic and offers little to young people – not hopeful / old fashioned",
+      "• Poems often dwell on cruelty and injustice",
+      "• Poems often dwell on tragedy and sadness",
+      "• Language could be dull repetitive – not uplifting",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        32,
+        33,
+        34,
+        35
+       ],
+       "guidance": [
+        "• Candidate utilises at least three poems to argue that poets do and / or do not offer hope in their poems",
+        "• Ideas very well-developed / strong analysis",
+        "• Uses supporting evidence effectively",
+        "• Clear expression",
+        "• Writing well organised",
+        "• A coherent response – well structured",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+       ],
+       "guidance": [
+        "• Some lack of clarity about the task",
+        "• Reasonable development",
+        "• Some use of supporting reference",
+        "• Some flaws in expression - unconvincing",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ],
+       "guidance": [
+        "• Does not appear to understand the task / lapses into summary",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   12,
+   13
+  ]
+ },
+ {
+  "id": "jc-english-2022-hl-q7",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "C",
+  "questionRef": "2022 HL Q7",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-study-poster-about-camera-shots-film",
+  "questionText": "Study the following poster about camera shots in film and match each definition to the appropriate film image on page 17 by inserting the correct number in the table below.",
+  "additionalTopicIds": [
+   "jc-english-1-6"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Section C",
+   "title": "poster about camera shots in film",
+   "pages": [
+    16,
+    17
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.0739,
+      0.2162,
+      0.9257,
+      0.8955
+     ]
+    },
+    {
+     "p": 17,
+     "r": [
+      0.0739,
+      0.0713,
+      0.9257,
+      0.8622
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle English 2022 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q7-1",
+    "kind": "anyN",
+    "verbatim": "Straight-On — 5 / Extreme Wide — 3 / Close-Up — 1 / Dutch — 4 / UpShot — 6 / Downshot — 2",
+    "marks": null,
+    "group": {
+     "claimMax": 5,
+     "perOption": 2,
+     "options": [
+      "Straight-On — 5",
+      "Extreme Wide — 3",
+      "Close-Up — 1",
+      "Dutch — 4",
+      "UpShot — 6",
+      "Downshot — 2"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2022-hl-q8",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "C",
+  "questionRef": "2022 HL Q8",
+  "topicId": "jc-english-1-4",
+  "conceptId": "jc-english-imagine-director-film-studied-discuss-least",
+  "questionText": "Imagine you are the director of the film you have studied. Discuss how at least two of the types of shots identified in the poster on page 16 could have been used in key moments in the film to enhance the viewing experience for the audience. The actual director may or may not have used these shots in the film.",
+  "additionalTopicIds": [
+   "jc-english-1-6"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Section C",
+   "title": "poster about camera shots in film",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.0739,
+      0.2162,
+      0.9257,
+      0.8955
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle English 2022 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 20,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 20",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": [
+      "Expect candidates to discuss the way camera shots in the poster could have been used (or were used) to enhance the audience’s experience in key moments from the film that they have studied. Expect candidates to discuss what is occurring in the key moment and the impact the chosen camera shot could have on the action and the audience’s response to it. Expect candidates to address the notion that decisions of this nature can enhance the audience’s understanding / experience. Reward clear expression and well-developed ideas. Reward knowledge of how film tells the story using camera angles.",
+      "Indicative material:",
+      "Camera angle could:",
+      "• Enhance understanding of a character in a key moment",
+      "• Enhance understanding of a character’s motivations",
+      "• Heighten tension – create excitement",
+      "• Help audience understand the setting / context of the film",
+      "• Highlight conflict between characters",
+      "• Bring film to a resolution",
+      "• Bring excitement / Drama",
+      "• Heighten emotional connection",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        18,
+        19,
+        20
+       ],
+       "guidance": [
+        "• Candidate discusses how at least two of the camera shots could have / were used to enhance the audience’s experience",
+        "• Original / interesting ideas / good analysis of film",
+        "• Good understanding of how film tells its story",
+        "• Ideas developed",
+        "• Ideas supported",
+        "• Clear and lively expression / fluency, variety",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Good ideas",
+        "• Reasonable development",
+        "• Some support",
+        "• Reasonable expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task",
+        "• Limited content",
+        "• Limited development",
+        "• Limited support",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   14,
+   15
+  ]
+ },
+ {
+  "id": "jc-english-2022-hl-q9",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "D",
+  "questionRef": "2022 HL Q9",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-extent-think-author-passage-succeeds-writing",
+  "questionText": "To what extent do you think the author of this passage succeeds in writing an ending with a sense of hope? Support your answer with reference to the passage.",
+  "additionalTopicIds": [
+   "jc-english-1-5"
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section D",
+   "title": "All Families are Psychotic",
+   "pages": [
+    21,
+    22
+   ],
+   "regions": [
+    {
+     "p": 21,
+     "r": [
+      0.0739,
+      0.1414,
+      0.9257,
+      0.8873
+     ]
+    },
+    {
+     "p": 22,
+     "r": [
+      0.0739,
+      0.0678,
+      0.9257,
+      0.2481
+     ]
+    }
+   ],
+   "attribution": "Coupland, Douglas. All Families are Psychotic, Random House of Canada. As printed in the SEC Junior Cycle English 2022 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 15,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 15",
+     "maxMarks": 15,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "guidance": [
+      "Expect candidates to engage with the extent to which the author succeeds in writing an ending with a sense of hope. Allow for a variety of views. Expect candidates to identify aspects of the passage to support their views. Reward good understanding and interpretation of what is occurring in the passage. Reward clear expression and well-developed ideas.",
+      "Indicative material:",
+      "• The whole premise of the passage is hopeful – venturing into the unknown on a voyage of discovery",
+      "• The idea of a disabled person embarking on this mission is hopeful",
+      "• Her brother’s request clearly alleviates some burden and will enable him to start afresh",
+      "• Her mother’s gesture is very positive – the idea that a part of her becomes a star",
+      "• Close family unit evident / close relationships",
+      "• Good use of dialogue – creates a sense of a family at ease",
+      "• Etc.",
+      "No / not really:",
+      "• Nothing really happens in the passage",
+      "• Would be better if it ended with action given the context",
+      "• Space mission is fraught with danger",
+      "• No sense of excitement in the mood – mundane",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        14,
+        15
+       ],
+       "guidance": [
+        "• Candidate analyses the extent to which the writer succeeds in creating an ending with a sense of hope",
+        "• Very good analysis of text / good interpretation of passage",
+        "• Ideas well developed",
+        "• Ideas well supported",
+        "• Clear expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        9,
+        10,
+        11,
+        12,
+        13
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Good ideas",
+        "• Reasonable development",
+        "• Some support",
+        "• Reasonable expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task",
+        "• Poor understanding of the passage",
+        "• Limited development",
+        "• Limited support",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   16,
+   17
+  ]
+ },
+ {
+  "id": "jc-english-2022-hl-q10",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "higher",
+  "section": "D",
+  "questionRef": "2022 HL Q10",
+  "topicId": "jc-english-1-1",
+  "conceptId": "jc-english-whether-book-read-play-seen-good",
+  "questionText": "Whether it is a book we have read or a play we have seen, good texts can have a long‐lasting effect on the thoughts and feelings of the reader or viewer.\nWith reference to at least two key moments from either a novel or a play you have studied, explain how the novel or play had a long‐lasting effect on your thoughts and feelings.",
+  "additionalTopicIds": [
+   "jc-english-1-2"
+  ],
+  "kind": "rubric",
+  "totalMarks": 25,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 25",
+     "maxMarks": 25,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ],
+     "guidance": [
+      "Expect candidates to discuss either a novel or play they have studied and explore the way in which the text left them with long-lasting thoughts and feelings. Expect limited analysis of ‘long-lasting’. Candidates need to address both thoughts and feelings but not necessarily equally. Reward clear, well expressed and well-developed answers. Expect candidates to support their points with reference to their chosen text. Reward coherent / well-structured responses.",
+      "Indicative material:",
+      "Thoughts",
+      "• Texts can challenge the way we think",
+      "• Tackle difficult topics",
+      "• Texts can bring us to worlds we are unfamiliar with",
+      "• We can meet characters different to ourselves",
+      "Feelings",
+      "• Empathise with characters",
+      "• Fill us with suspense",
+      "• Anger us",
+      "• Dislike characters",
+      "• Etc"
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        23,
+        24,
+        25
+       ],
+       "guidance": [
+        "• Candidate analyses the long-lasting impact of a chosen text on their thoughts and feelings",
+        "• Very good analysis of text",
+        "• Ideas well developed",
+        "• Ideas well supported",
+        "• Clear expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Good ideas",
+        "• Some development",
+        "• Some support",
+        "• Reasonable expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task",
+        "• Limited development",
+        "• Limited support",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   17,
+   18
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q1-a",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q1(a)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-think-most-important-piece-advice-deirdre",
+  "questionText": "What do you think is the most important piece of advice Deirdre Sullivan gives to her readers in Message 1? Explain your answer.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "two messages from two famous authors",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1518,
+      0.9257,
+      0.8724
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.0678,
+      0.9257,
+      0.1786
+     ]
+    }
+   ],
+   "attribution": "Sullivan, Deirdre, published Irish Independent Magazine, 23/05/2020; Curtin, Judi, published Irish Independent Magazine, 23/05/2020. As printed in the SEC Junior Cycle English 2022 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "guidance": [
+      "Expect candidates to identify the piece of advice they think is most important from Message 1 and to explain why. Candidates may offer a range of suggestions. Reward focused answers, clearly expressed and well explained views.",
+      "Indicative points:",
+      "• Be your own friend",
+      "• Be easy on yourself",
+      "• Friendship is important",
+      "• Do exciting adventurous things",
+      "• You don’t have to ‘be’ anything special",
+      "• Candidates may offer a range of explanations",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   5
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q1-b",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q1(b)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-learn-about-life-reading-message-judy",
+  "questionText": "What do you learn about life from your reading of Message 2, by Judy Curtin?",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "two messages from two famous authors",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1518,
+      0.9257,
+      0.8724
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.0678,
+      0.9257,
+      0.1786
+     ]
+    }
+   ],
+   "attribution": "Sullivan, Deirdre, published Irish Independent Magazine, 23/05/2020; Curtin, Judi, published Irish Independent Magazine, 23/05/2020. As printed in the SEC Junior Cycle English 2022 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "guidance": [
+      "Candidates may offer a range of views in response. Expect them to address the idea that we can learn about life from what the writer says in the passage. Candidate may offer a range of answers. Reward focused answers, clearly expressed and well explained views.",
+      "Indicative points:",
+      "• You never quite know what you want to do",
+      "• Try out lots of different things",
+      "• Sometimes life / change is scary",
+      "• Take risks – be a rebel",
+      "• Life has many twists and turns",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   5
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q2",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q2",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-look-both-messages-again-messages-appeals",
+  "questionText": "Look at both messages again. Which one of the messages appeals to you most? Give reasons for your answer.",
+  "additionalTopicIds": [
+   "jc-english-1-5"
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "two messages from two famous authors",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1518,
+      0.9257,
+      0.8724
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.0678,
+      0.9257,
+      0.1786
+     ]
+    }
+   ],
+   "attribution": "Sullivan, Deirdre, published Irish Independent Magazine, 23/05/2020; Curtin, Judi, published Irish Independent Magazine, 23/05/2020. As printed in the SEC Junior Cycle English 2022 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 10",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Candidates are free to choose either message. Expect candidates to give reasons for their choice. Candidates may respond to the message as a whole or to focus on detailed aspects of the message. Reward focused answers, clearly expressed and well explained views.",
+      "Indicative points:",
+      "• Like the way it is written – humorous",
+      "• Like the writer’s outlook on life",
+      "• Like the writer’s personality",
+      "• Like / agree with, a particular aspect of what is said in the message",
+      "• Dislike / disagree with a view expressed in the other passage",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "• Candidate identifies the message that appeals to them most and gives clear reasons for their choice",
+        "• Ideas well developed",
+        "• Uses supporting evidence effectively",
+        "• Clear and lively expression / fluency, variety",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Limited development",
+        "• Some use of supporting reference",
+        "• Some flaws in expression - unconvincing",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   6,
+   7
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q3",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q3",
+  "topicId": "jc-english-2-0",
+  "conceptId": "jc-english-been-asked-write-four-top-tips",
+  "questionText": "You have been asked to write four top‐tips for students who are about to start first year in your school. Write your tips below, based on your own experience, and explain why you think that following these tips will help them to do well in school.",
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 10",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Expect candidates to come up with four top-tips for students who are about to start first year in their school. Expect a range of approaches to the task. Candidates may write generally or offer advice very particular to their own school. Candidates may not give equal treatment to each tip. Candidates’ advice could be offered positively or negatively. Candidates may take a serious or humorous approach, or both. Reward clear expression / well explained ideas.",
+      "Indicative points:",
+      "The tips could be about",
+      "• How to treat teacher, staff and fellow pupils",
+      "• How to behave in class",
+      "• How to behave in public spaces",
+      "• What to bring in each day",
+      "• Lunch / break times",
+      "• How to avoid getting in trouble",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "• Candidate offers four clear tips to incoming students",
+        "• Original content / clever ideas",
+        "• Ideas well developed",
+        "• Clear and lively expression / fluency, variety",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Limited development",
+        "• Some flaws in expression - unconvincing",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task",
+        "• Ideas undeveloped",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   7,
+   8
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q4",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2022 OL Q4",
+  "topicId": "jc-english-2-0",
+  "conceptId": "jc-english-message-deirdre-sullivan-says-can-push",
+  "questionText": "In Message 1, Deirdre Sullivan says,\nYou can push yourself and strive to do exciting, adventurous and wonderful things…\nImagine you have had an exciting, adventurous and wonderful experience. You have to give a talk to your class about it. Write the talk you would give in which you try to capture what the experience was like for you. The experience can be real or imaginary.",
+  "additionalTopicIds": [
+   "jc-english-2-1"
+  ],
+  "kind": "rubric",
+  "totalMarks": 15,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 15",
+     "maxMarks": 15,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "guidance": [
+      "Expect candidates to write a talk about an exciting adventurous and wonderful experience they have had – the terms may be taken as synonymous. The experience may be real or imaginary. Allow for a broad definition of the terms – allow for a broad range of approaches. Reward descriptive writing. Reward clear expression and a sense of register and engagement with audience. Reward coherent and well-structured writing.",
+      "Indicative material:",
+      "• The candidate may offer any experience as a wonderful / adventurous / exciting one",
+      "• Holidays – going to unknown destinations",
+      "• Experiencing places / activities for the first time",
+      "• Childhood experiences",
+      "• New experiences",
+      "• Meeting heroes",
+      "• Unexpected occurrences / encounters",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        14,
+        15
+       ],
+       "guidance": [
+        "• Candidate writes a talk capturing their experience in an engaging way",
+        "• Appropriate tone / awareness of audience - register",
+        "• Clear expression / well described / engaging writing",
+        "• Writing well organised / coherent",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        9,
+        10,
+        11,
+        12,
+        13
+       ],
+       "guidance": [
+        "• Some loss of focus on the task – less convincing",
+        "• Some sense of personal voice - register",
+        "• Some flaws in expression – less engaging",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task – lack of clarity",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   8,
+   9
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q5",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2022 OL Q5(a)–(e)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-words-bold-appear-extract-printed-pages",
+  "questionText": "(a) The following words in bold appear in the extract printed on pages 9 and 10. In the case of each word, show what the word means, as it is used in the passage, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nGathers\ncomes together\ngrows\ndisappears\n(b) The following words in bold appear in the extract printed on pages 9 and 10. In the case of each word, show what the word means, as it is used in the passage, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nEmbellished\nfalling apart\ndecorated with\ngrowing bigger\n(c) The following words in bold appear in the extract printed on pages 9 and 10. In the case of each word, show what the word means, as it is used in the passage, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nPausing\nbreathing\nstopping\npassing\n(d) The following words in bold appear in the extract printed on pages 9 and 10. In the case of each word, show what the word means, as it is used in the passage, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nEntire\nfunny\nangry\nwhole\n(e) The following words in bold appear in the extract printed on pages 9 and 10. In the case of each word, show what the word means, as it is used in the passage, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nSighed\nbreathed out\nshouted out loud\nlaughed out loud",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Strangeworlds Travel Agency",
+   "pages": [
+    9,
+    10
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.0739,
+      0.1533,
+      0.9257,
+      0.8828
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.0739,
+      0.0694,
+      0.9257,
+      0.2261
+     ]
+    }
+   ],
+   "attribution": "Lapinski, L.D., Orion Children’s Books, Published by Hodder and Stoughton, 2020. As printed in the SEC Junior Cycle English 2022 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  },
+  "schemePages": [
+   9,
+   10
+  ],
+  "partChoices": [
+   {
+    "part": "a",
+    "options": [
+     "comes together",
+     "grows",
+     "disappears"
+    ]
+   },
+   {
+    "part": "b",
+    "options": [
+     "falling apart",
+     "decorated with",
+     "growing bigger"
+    ]
+   },
+   {
+    "part": "c",
+    "options": [
+     "breathing",
+     "stopping",
+     "passing"
+    ]
+   },
+   {
+    "part": "d",
+    "options": [
+     "funny",
+     "angry",
+     "whole"
+    ]
+   },
+   {
+    "part": "e",
+    "options": [
+     "breathed out",
+     "shouted out loud",
+     "laughed out loud"
+    ]
+   }
+  ],
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "markingGuideNote": "",
+   "criteria": [
+    {
+     "id": "question",
+     "label": "Question 5",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "(a) Gathers",
+      "comes together",
+      "(b) Embellished",
+      "decorated with",
+      "(c) Pausing",
+      "stopping",
+      "(d) Entire",
+      "whole",
+      "(e) Sighed",
+      "breathed out"
+     ]
+    }
+   ],
+   "practiceNotes": [
+    "One card for the whole question: the scheme prints 10 marks for Question 5 and no mark for each part. Check your answers against the ticked answers, then give the question one mark out of 10."
+   ]
+  }
+ },
+ {
+  "id": "jc-english-2022-ol-q6-a",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2022 OL Q6(a)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-there-always-been-places-our-world",
+  "questionText": "“ There have always been places in our world where magic gathers.” Give one example the author uses in the first paragraph to show what she means by this.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Strangeworlds Travel Agency",
+   "pages": [
+    9,
+    10
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.0739,
+      0.1533,
+      0.9257,
+      0.8828
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.0739,
+      0.0694,
+      0.9257,
+      0.2261
+     ]
+    }
+   ],
+   "attribution": "Lapinski, L.D., Orion Children’s Books, Published by Hodder and Stoughton, 2020. As printed in the SEC Junior Cycle English 2022 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "guidance": [
+      "Reward clear expression and focus. Expect candidates to offer any one of the following as an example:",
+      "• an ancient horse and cart passing down a modern high street",
+      "• a cobbled alleyway that people walk into, but never out of",
+      "• someone who looks like they’ve stepped out of an old photograph",
+      "• someone whose bag seems to hover off the ground catches your eye in a coffee shop.",
+      "• Things disappearing."
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   10
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q6-b",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2022 OL Q6(b)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-was-unusual-about-strangeworlds-travel-agency",
+  "questionText": "What was unusual about The Strangeworlds Travel Agency?",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Strangeworlds Travel Agency",
+   "pages": [
+    9,
+    10
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.0739,
+      0.1533,
+      0.9257,
+      0.8828
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.0739,
+      0.0694,
+      0.9257,
+      0.2261
+     ]
+    }
+   ],
+   "attribution": "Lapinski, L.D., Orion Children’s Books, Published by Hodder and Stoughton, 2020. As printed in the SEC Junior Cycle English 2022 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "guidance": [
+      "Candidates may offer a variety of views in response. Allow for a broad range of approaches. Candidates may refer to what they are familiar with in terms of travel agencies. Reward focused and clearly expressed answers.",
+      "Indicative material:",
+      "• More like a magic shop",
+      "• Dirty and rundown",
+      "• No travel posters",
+      "• The suitcases",
+      "• Jonathan’s attitude",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   10,
+   11
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q6-c",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2022 OL Q6(c)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-describe-boy-reaction-when-enters-shop",
+  "questionText": "Describe the boy’s reaction when he enters the shop.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Strangeworlds Travel Agency",
+   "pages": [
+    9,
+    10
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.0739,
+      0.1533,
+      0.9257,
+      0.8828
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.0739,
+      0.0694,
+      0.9257,
+      0.2261
+     ]
+    }
+   ],
+   "attribution": "Lapinski, L.D., Orion Children’s Books, Published by Hodder and Stoughton, 2020. As printed in the SEC Junior Cycle English 2022 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "guidance": [
+      "Expect candidates to describe how the boy reacts when he enters the shop. Reward clearly expressed points.",
+      "Indicative points:",
+      "• He is disgusted",
+      "• He is confused",
+      "• He is annoyed",
+      "• He is nervous / unsettled / frightened",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   11
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q6-d",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2022 OL Q6(d)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-impression-did-get-jonathan-character-reading",
+  "questionText": "What impression did you get of Jonathan’s character, from your reading of the passage?",
+  "additionalTopicIds": [
+   "jc-english-1-5"
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Strangeworlds Travel Agency",
+   "pages": [
+    9,
+    10
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.0739,
+      0.1533,
+      0.9257,
+      0.8828
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.0739,
+      0.0694,
+      0.9257,
+      0.2261
+     ]
+    }
+   ],
+   "attribution": "Lapinski, L.D., Orion Children’s Books, Published by Hodder and Stoughton, 2020. As printed in the SEC Junior Cycle English 2022 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "guidance": [
+      "Expect candidates to draw inferences from what they read in the passage about Jonathan. Reward focused and clearly expressed views. Allow for a range of interpretations of his character.",
+      "Indicative points:",
+      "• He is rude and unhelpful",
+      "• He is sarcastic",
+      "• He is impatient with young people",
+      "• He is not a friendly shopkeeper",
+      "• He is mysterious",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   11
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q7",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2022 OL Q7",
+  "topicId": "jc-english-2-1",
+  "conceptId": "jc-english-but-was-saved-trouble-answering-suitcase",
+  "questionText": "“But he was saved the trouble of answering by the suitcase to his left springing open.”\n\nImagine that the boy doesn’t run out of the shop at the end of the extract. Write a passage, continuing the story, in which you reveal what you think happens next. You are not required to bring the story to an end.",
+  "additionalTopicIds": [
+   "jc-english-1-0"
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "The Strangeworlds Travel Agency",
+   "pages": [
+    9,
+    10
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.0739,
+      0.1533,
+      0.9257,
+      0.8828
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.0739,
+      0.0694,
+      0.9257,
+      0.2261
+     ]
+    }
+   ],
+   "attribution": "Lapinski, L.D., Orion Children’s Books, Published by Hodder and Stoughton, 2020. As printed in the SEC Junior Cycle English 2022 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 15,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 15",
+     "maxMarks": 15,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "guidance": [
+      "Expect candidates to write a passage following on from the unexpected opening of the suitcase. The boy has not fled from the shop. Allow for a range of approaches. Candidates are free to suggest that anything happens next. Reward imaginative responses. The piece does not need to be a completed narrative. Reward well written passages that attempt to write in a descriptive way modelling on the passage in terms of content and style."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        14,
+        15
+       ],
+       "guidance": [
+        "• Candidate continues the narrative in an engaging and fluent way.",
+        "• Appropriate tone",
+        "• Clear expression / well described / engaging writing",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        9,
+        10,
+        11,
+        12,
+        13
+       ],
+       "guidance": [
+        "• Less convincing – unsure of task",
+        "• Some sense of appropriate tone",
+        "• Some flaws in expression – less engaging",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task – lack of clarity",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   12
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q8",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2022 OL Q8(a)–(c)",
+  "topicId": "jc-english-1-2",
+  "conceptId": "jc-english-name-character-found-interesting-unusual-play",
+  "questionText": "(a) Name a character that you found interesting or unusual, from a play or film you studied.\n(b) Explain what made this character interesting or unusual for you. Use a key moment from the text to support your response.\n(c) Write a conversation between yourself and your chosen character. In this conversation you should share your views with him or her on something that he or she did in the play or film.",
+  "stem": "Read all parts of this question carefully before starting your answer.",
+  "kind": "rubric",
+  "totalMarks": 20,
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  },
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "a-1",
+     "label": "Title of play or film",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": [
+      "(a) Name a character that you found interesting or unusual, from a play or film you studied."
+     ]
+    },
+    {
+     "id": "a-2",
+     "label": "Name of character",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": []
+    },
+    {
+     "id": "b-impression",
+     "label": "Mark by impression Ex 9",
+     "maxMarks": 9,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "guidance": [
+      "(b) Explain what made this character interesting or unusual for you. Use a key moment from the text to support your response.",
+      "Candidates are free to choose either a play or a film they have studied. Candidate must nominate a character from their chosen text. Expect candidates to explain why they found their chosen character interesting or unusual. Allow for a broad range of approaches. Allow for a liberal interpretation of interesting / unusual. Expect candidates to select a key moment from their chosen text to support the view that the character is interesting or unusual.",
+      "Indicative points:",
+      "• Unusual / interesting opinions",
+      "• Unusual / interesting behaviour",
+      "• Unusual / interesting relationships with others",
+      "• Unusual / interesting things happen to them",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        8,
+        9
+       ],
+       "guidance": [
+        "• Candidate clearly explains why they found chosen character interesting, using a key moment from the text",
+        "• Ideas well developed",
+        "• Uses supporting evidence effectively",
+        "• Clear expression / well described / engaging writing",
+        "• Writing well organised"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        4,
+        5,
+        6,
+        7
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Limited development",
+        "• Some supporting evidence",
+        "• Some flaws in expression – less engaging",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task – lack of clarity",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c-impression",
+     "label": "Mark by impression Ex 9",
+     "maxMarks": 9,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "guidance": [
+      "(c) Write a conversation between yourself and your chosen character. In this conversation you should share your views with him or her on something that he or she did in the play or film.",
+      "Expect candidates to compose a conversation between themselves and the chosen character. Allow for a range of approaches to formatting. In the conversation the candidate should express their views on something the chosen character did in the play or film. The response does not have to focus on the key moment chosen in the previous part. Expect that the character responds to the candidate’s views. Reward well written, natural, flowing conversations.",
+      "Indicative points:",
+      "• Character did something candidate agreed / disagreed with",
+      "• Character expresses views candidate agreed / disagreed with",
+      "• Character treated others well / badly",
+      "• Character earned admiration / criticism",
+      "• Character changed for better / for worse",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        8,
+        9
+       ],
+       "guidance": [
+        "• Candidate writes a clear conversation between themselves and chosen character in line with the task",
+        "• Appropriate tone, sense of dialogue",
+        "• Clear expression / fluent dialogue / engaging writing",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        4,
+        5,
+        6,
+        7
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Less convincing dialogue",
+        "• Some flaws in expression – less engaging",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task – lack of clarity",
+        "• Little sense of dialogue",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "One card for the whole question: (b) and (c) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, and (b) and (c) each go in one band of their own grid.",
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   13,
+   14
+  ],
+  "additionalTopicIds": [
+   "jc-english-1-4",
+   "jc-english-2-1"
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q9",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2022 OL Q9(a)–(e)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-according-token-date-was-world-book",
+  "questionText": "(a) According to the token what date was World Book Day?\nMarch fifth\nFebruary twenty‐seventh\nMarch twenty‐ninth\n(b) According to the token who sponsors World Book Day?\nLego\nNational Book Tokens\nLocal booksellers\n(c) What is the value of the World Book Day token?\nOne euro and fifty cent\nOne hundred and fifty euro\nTen euro and fifty cent\n(d) Where will you be going if you win the prize of a family trip?\nThe library\nThe United Kingdom\nDenmark\n(e) If you don’t choose to use the token to get €1.50 off a book, what can you exchange it for?\nA set of pens and pencils\nLego toys\nA World Book Day Book",
+  "stem": "Look carefully at this token for World Book Day. Answer the questions below. Choose the correct answer by placing a tick ✓ in the appropriate box. Tick one box only in each case.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Token",
+   "title": "World Book Day token",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.0739,
+      0.2299,
+      0.9257,
+      0.584
+     ]
+    }
+   ],
+   "attribution": "World Book Day Ltd, 6 Bell Yard, London WC2A 2JR. As printed in the SEC Junior Cycle English 2022 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  },
+  "schemePages": [
+   15
+  ],
+  "partChoices": [
+   {
+    "part": "a",
+    "options": [
+     "March fifth",
+     "February twenty‐seventh",
+     "March twenty‐ninth"
+    ]
+   },
+   {
+    "part": "b",
+    "options": [
+     "Lego",
+     "National Book Tokens",
+     "Local booksellers"
+    ]
+   },
+   {
+    "part": "c",
+    "options": [
+     "One euro and fifty cent",
+     "One hundred and fifty euro",
+     "Ten euro and fifty cent"
+    ]
+   },
+   {
+    "part": "d",
+    "options": [
+     "The library",
+     "The United Kingdom",
+     "Denmark"
+    ]
+   },
+   {
+    "part": "e",
+    "options": [
+     "A set of pens and pencils",
+     "Lego toys",
+     "A World Book Day Book"
+    ]
+   }
+  ],
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "markingGuideNote": "",
+   "criteria": [
+    {
+     "id": "question",
+     "label": "Question 9",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "(a) According to the token what date was World Book Day?",
+      "March fifth",
+      "(b) According to the token who sponsors World Book Day?",
+      "Lego",
+      "(c) What is the value of the World Book Day token?",
+      "One euro and fifty cent",
+      "(d) Where will you be going if you win the prize of a family trip?",
+      "Denmark",
+      "(e) If you don’t choose to use the token to get €1.50 off a book, what can you exchange it for?",
+      "A World Book Day Book"
+     ]
+    }
+   ],
+   "practiceNotes": [
+    "One card for the whole question: the scheme prints 10 marks for Question 9 and no mark for each part. Check your answers against the ticked answers, then give the question one mark out of 10."
+   ]
+  },
+  "additionalTopicIds": [
+   "jc-english-1-6"
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q10-1",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2022 OL Q10 — title",
+  "topicId": "jc-english-1-1",
+  "conceptId": "jc-english-film-being-made-novel-studied-been-title",
+  "questionText": "A film is being made of a novel you have studied and you have been asked to design a poster to advertise it. Describe in words the three images you would use for your poster for the film. Based on your reading of the novel, explain why you would use these images.",
+  "additionalTopicIds": [
+   "jc-english-2-0"
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-1-1",
+    "kind": "criterion",
+    "verbatim": "Title of novel",
+    "marks": 1
+   },
+   {
+    "id": "q10-1-2",
+    "kind": "criterion",
+    "verbatim": "Author",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q10-2",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2022 OL Q10 — images",
+  "topicId": "jc-english-1-1",
+  "conceptId": "jc-english-film-being-made-novel-studied-been-images",
+  "questionText": "A film is being made of a novel you have studied and you have been asked to design a poster to advertise it. Describe in words the three images you would use for your poster for the film. Based on your reading of the novel, explain why you would use these images.",
+  "additionalTopicIds": [
+   "jc-english-2-0"
+  ],
+  "kind": "rubric",
+  "totalMarks": 13,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 13",
+     "maxMarks": 13,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "guidance": [
+      "Expect candidates to describe three images that they would put on a poster to advertise their chosen film. Expect them to choose images that best represent important aspects of the novel. Candidates may not treat each image equally. Candidates should not draw images. Reward clear focus on the task. Reward well expressed ideas that show good knowledge of the text.",
+      "Indicative points:",
+      "The chosen image:",
+      "• Shows a key moment in the novel",
+      "• Openings or endings",
+      "• Explains an aspect of character",
+      "• Demonstrates an important theme",
+      "• Would be eye-catching and encourage viewers",
+      "• Shows setting",
+      "• Would help to sell the film",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        12,
+        13
+       ],
+       "guidance": [
+        "• Candidate chooses three images for poster that clearly link with an important aspect of the text",
+        "• Ideas well developed",
+        "• Uses supporting evidence effectively",
+        "• Clear expression / well described / engaging writing",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Limited development",
+        "• Some supporting evidence",
+        "• Some flaws in expression – less engaging",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task – lack of clarity",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   16,
+   17
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q11-1",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2022 OL Q11 — title",
+  "topicId": "jc-english-1-1",
+  "conceptId": "jc-english-choose-novel-film-play-studied-explain-title",
+  "questionText": "Choose a novel or film or play that you have studied and explain two things that you found interesting about the world your chosen text was set in. You may reuse a novel or film or play that you have already answered on in an earlier question.",
+  "additionalTopicIds": [
+   "jc-english-1-2",
+   "jc-english-1-4"
+  ],
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-1-1",
+    "kind": "criterion",
+    "verbatim": "Title of novel or film or play",
+    "marks": 1
+   }
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q11-2",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2022 OL Q11 — explanation",
+  "topicId": "jc-english-1-1",
+  "conceptId": "jc-english-choose-novel-film-play-studied-explain-explanation",
+  "questionText": "Choose a novel or film or play that you have studied and explain two things that you found interesting about the world your chosen text was set in. You may reuse a novel or film or play that you have already answered on in an earlier question.",
+  "additionalTopicIds": [
+   "jc-english-1-2",
+   "jc-english-1-4"
+  ],
+  "kind": "rubric",
+  "totalMarks": 9,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 9",
+     "maxMarks": 9,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "guidance": [
+      "Expect candidates to choose either a novel or film or play they have studied and to explain two things about the world the text was set in that they found interesting. Expect a range of suggestions in response and allow for a broad interpretation of ‘interesting’. Reward clearly focused and well-expressed responses showing a good knowledge of the text.",
+      "Indicative points:",
+      "It could be interesting because:",
+      "• It is so different to the world we are familiar with",
+      "• It was a place would / would not like to visit",
+      "• It makes people behave in admirable / non-admirable ways",
+      "• Encounter interesting people in this world",
+      "• Exciting things happen here",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        8,
+        9
+       ],
+       "guidance": [
+        "• Candidate identifies two things they find interesting in their chosen text",
+        "• Ideas well developed",
+        "• Uses supporting evidence effectively",
+        "• Clear expression / fluent dialogue / engaging writing",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        4,
+        5,
+        6,
+        7
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Limited development",
+        "• Some supporting evidence",
+        "• Some flaws in expression – less engaging",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task – lack of clarity",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   17,
+   18
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q12-a",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2022 OL Q12(a)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-stanza-poet-uses-alliteration-write-out",
+  "questionText": "In stanza one, the poet uses alliteration. Write out the line with alliteration.",
+  "stem": "Read the following poem by Eleanor Farjeon, then answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Question 12",
+   "title": "Books",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.0739,
+      0.1287,
+      0.9257,
+      0.5044
+     ]
+    }
+   ],
+   "attribution": "Farjeon, Eleanor, Books, The Works 5, Paul Cookson, Macmillan Children’s Books, 2006. As printed in the SEC Junior Cycle English 2022 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q12-a-1",
+    "kind": "criterion",
+    "verbatim": "What worlds of wonder",
+    "marks": 2
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2022-ol-q12-b",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2022 OL Q12(b)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-effect-books-reader-according-poet-stanzas",
+  "questionText": "What effect do books have on the reader, according to the poet in stanzas two and three?",
+  "stem": "Read the following poem by Eleanor Farjeon, then answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Question 12",
+   "title": "Books",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.0739,
+      0.1287,
+      0.9257,
+      0.5044
+     ]
+    }
+   ],
+   "attribution": "Farjeon, Eleanor, Books, The Works 5, Paul Cookson, Macmillan Children’s Books, 2006. As printed in the SEC Junior Cycle English 2022 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 4,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "guidance": [
+      "Award up to 4 marks in line with table below based on the quality of the answer.",
+      "Indicative points:",
+      "• Allow you to escape",
+      "• Become your friend",
+      "• Entertain us",
+      "• Brings us to other worlds",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   19
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q12-c",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2022 OL Q12(c)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-agree-each-book-magic-explain-answer",
+  "questionText": "Do you agree that, ‘Each book is a magic box’? Explain your answer.",
+  "stem": "Read the following poem by Eleanor Farjeon, then answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Question 12",
+   "title": "Books",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.0739,
+      0.1287,
+      0.9257,
+      0.5044
+     ]
+    }
+   ],
+   "attribution": "Farjeon, Eleanor, Books, The Works 5, Paul Cookson, Macmillan Children’s Books, 2006. As printed in the SEC Junior Cycle English 2022 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 4,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "guidance": [
+      "Award up to 4 marks in line with table below based on the quality of the answer. Candidates may agree or disagree. Candidates must give a reason. Reward any reasonable suggestion."
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   19
+  ]
+ },
+ {
+  "id": "jc-english-2022-ol-q13",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2022 OL Q13(a)–(b)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-was-powerful-theme-message-explain-answer-name",
+  "questionText": "(a) What was the powerful theme or message? Explain your answer.\n(b) Choose an image from the poem that you think best helps you understand this theme or message. Explain why you have chosen this image.",
+  "stem": "Choose a poem you have studied that had a powerful theme or message. You may not use the poem printed on this paper.",
+  "kind": "rubric",
+  "totalMarks": 15,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "a-1",
+     "label": "Name of poem",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": [
+      "(a) What was the powerful theme or message? Explain your answer."
+     ]
+    },
+    {
+     "id": "a-2",
+     "label": "Name of poet",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": []
+    },
+    {
+     "id": "a-impression",
+     "label": "Mark by impression Ex 6",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": [
+      "Expect candidates to offer an explanation as to what they consider to be a powerful theme in their chosen poem. Reward clear understanding, good focus and clear expression."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "• Candidate clearly explains a powerful theme from the chosen poem",
+        "• Idea developed",
+        "• Uses supporting evidence",
+        "• Clear expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Limited development",
+        "• Some supporting evidence",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task – lack of clarity",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b-impression",
+     "label": "Mark by impression Ex 7",
+     "maxMarks": 7,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "guidance": [
+      "(b) Choose an image from the poem that you think best helps you understand this theme or message. Explain why you have chosen this image.",
+      "Expect candidates to choose an image from the poem and to explain why it helps readers to understand the theme. Allow for a liberal interpretation of ‘image’. Reward good understanding of the link between ideas and language use, where shown. Reward clear focus and expression."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        7
+       ],
+       "guidance": [
+        "• Candidate nominates an image from the poem and explains why it helps on understanding theme",
+        "• Ideas developed",
+        "• Uses supporting evidence",
+        "• Clear expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        4,
+        5,
+        6
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Limited development",
+        "• Some supporting evidence",
+        "• Some flaws in expression – less engaging",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task – lack of clarity",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "One card for the whole question: (b) asks about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, and (a) and (b) each go in one band of their own grid.",
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   19,
+   20,
+   21
+  ],
+  "qa": {
+   "gates": [
+    "parts-joined"
+   ]
+  }
+ },
+ {
+  "id": "jc-english-2022-ol-q14",
+  "subjectId": "jc-english",
+  "year": 2022,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2022 OL Q14",
+  "topicId": "jc-english-2-0",
+  "conceptId": "jc-english-found-envelope-short-letter-inside-front",
+  "questionText": "You have found an envelope with a short letter inside. On the front of the envelope are the words, A World of Wonder! The letter starts with the following sentence:\nDear Friend,\nNow that you have found this letter, you will not believe what I am about to tell you…\nContinue the letter.",
+  "additionalTopicIds": [
+   "jc-english-2-1"
+  ],
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 10",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Expect candidates to continue the letter explaining / describing something unbelievable. Expect a broad range of approaches to the task. Candidates are free to write about anything they consider to be unbelievable. Allow for a liberal interpretation of ‘believe’. Reward creative / imaginative responses. Reward clear, lively and engaging expression and a sense of register."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "• Candidate continues the letter outlining something unbelievable to the reader",
+        "• Convincing narrative / appropriate register",
+        "• Clear expression / fluent dialogue / engaging writing",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient."
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Some loss of focus on the task",
+        "• Less convincing narrative",
+        "• Some flaws in expression – less engaging",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task – lack of clarity",
+        "• Unconvincing narrative",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   21,
+   22
   ]
  }
 ]
