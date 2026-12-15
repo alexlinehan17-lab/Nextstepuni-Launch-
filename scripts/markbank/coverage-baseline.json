@@ -573,11 +573,11 @@
     "refsHash": "50136c98e350eaee"
   },
   "mandarin-chinese": {
-    "cards": 299,
-    "contentHash": "ed2eeff4da23e5b5",
+    "cards": 327,
+    "contentHash": "a3a12d328d6f9521",
     "coveragePct": 100.0,
-    "covered": 340,
-    "excluded": 363,
+    "covered": 376,
+    "excluded": 327,
     "leaves": 703,
     "open": 0,
     "orphans": 0,
@@ -585,7 +585,7 @@
       "count": 20,
       "hash": "a831dae7b231e378"
     },
-    "refsHash": "5f767a1774419976"
+    "refsHash": "42c9bbde2270c3ee"
   },
   "maths": {
     "cards": 5188,

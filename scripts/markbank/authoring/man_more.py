@@ -1241,7 +1241,7 @@ def listening_ready(year):
 
 # The sittings whose new cards have been reviewed and released, newest first
 # (lane rule: a small batch of sittings to a pull request).
-RELEASED = {(2025, 'ol'), (2026, 'ol'), (2023, 'ol'), (2024, 'ol'), (2025, 'hl'), (2023, 'hl'), (2026, 'hl'), (2024, 'hl')}
+RELEASED = {(2025, 'hl'), (2026, 'hl'), (2022, 'hl'), (2025, 'ol'), (2023, 'hl'), (2026, 'ol'), (2024, 'hl'), (2022, 'ol'), (2023, 'ol'), (2024, 'ol')}
 
 
 def sitting_cards(P, S, year, level):

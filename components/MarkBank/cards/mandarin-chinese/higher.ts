@@ -89,9 +89,9 @@ export const CARDS: SecCard[] = [
     id: "man-2022-hl-a-1-a", topicId: "mandarin-chinese-3-1", conceptId: "man-animals-nursery-rhyme",
     section: "A", questionRef: "2022 HL Section A Q1(a)",
     questionText: "Name any three animals mentioned in the nursery rhyme.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 3,
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "dog/cat/horse/bird", marks: null },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “(Any three of the four = 1 mark each)”.", group: {"claimMax":3,"perOption":1,"options":["dog","cat","horse","bird"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -101,7 +101,27 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.129145,
+                            0.915997,
+                            0.388052
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.420736,
+                            0.915997,
+                            0.54696
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -162,19 +182,40 @@ export const CARDS: SecCard[] = [
     id: "man-2022-hl-a-1-d", topicId: "mandarin-chinese-3-1", conceptId: "man-measure-nursery-rhyme",
     section: "A", questionRef: "2022 HL Section A Q1(d)",
     questionText: "List any four measure words used in the nursery rhyme. Answer in Chinese.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 4,
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "个/只/群/条/座", marks: null, contextNote: "The examination requires this answer in Mandarin Chinese. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “(Any four of the five)”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\".", group: {"claimMax":4,"perOption":1,"options":["个","只","群","条","座"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
           "label": "Question 1",
           "title": "The material this question is about",
           "pages": [
-                4
+                4,
+                5
           ],
           "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer. The examination requires this answer in Mandarin Chinese. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\""
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.129145,
+                            0.915997,
+                            0.388052
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.21924
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -231,10 +272,9 @@ export const CARDS: SecCard[] = [
     id: "man-2022-hl-a-2-c", topicId: "mandarin-chinese-3-2", conceptId: "man-activities-living-room",
     section: "A", questionRef: "2022 HL Section A Q2(c)",
     questionText: "Name any three activities that they do in the living room.",
-    tariffModel: {"kind":"orderedSplit","notation":"3 × 1"}, totalMarks: 3,
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Any three of the following:", marks: null },
-    { id: "r-2", kind: "point", verbatim: "To rest/listen to music/reading/watch TV", marks: null },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “Any three of the following:”.", group: {"claimMax":3,"perOption":1,"options":["To rest","listen to music","reading","watch TV"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -244,7 +284,27 @@ export const CARDS: SecCard[] = [
                 6
           ],
           "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.248743
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.724228,
+                            0.915997,
+                            0.850451
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -467,20 +527,40 @@ export const CARDS: SecCard[] = [
     id: "man-2022-hl-a-3-d", topicId: "mandarin-chinese-3-2", conceptId: "man-article-influences",
     section: "A", questionRef: "2022 HL Section A Q3(d)",
     questionText: "List two influences of 李小龙 mentioned in the article.",
-    tariffModel: {"kind":"orderedSplit","notation":"2 × 2"}, totalMarks: 4,
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "• Many people know Chinese Kung Fu because of Li Xiaolong. • Many people now like Chinese Kung Fu movies (because of Li Xiaolong).", marks: null },
-    { id: "r-2", kind: "point", verbatim: "• Every year, a lot of people come to China to learn Kung Fu.", marks: null },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “(Answer any two, 2 marks each)”.", group: {"claimMax":2,"perOption":2,"options":["Many people know Chinese Kung Fu because of Li Xiaolong.","Many people now like Chinese Kung Fu movies (because of Li Xiaolong).","Every year, a lot of people come to China to learn Kung Fu."]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
           "label": "Question 3",
           "title": "The material this question is about",
           "pages": [
-                8
+                8,
+                9
           ],
           "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.086389,
+                            0.915997,
+                            0.585225
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.06266,
+                            0.915997,
+                            0.219454
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -610,9 +690,9 @@ export const CARDS: SecCard[] = [
     id: "man-2022-hl-a-4-b", topicId: "mandarin-chinese-3-2", conceptId: "man-conor-learning-subjects",
     section: "A", questionRef: "2022 HL Section A Q4(b)",
     questionText: "List any two subjects which Conor is learning.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 2,
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Irish/English/Maths/Chinese/History/PE", marks: null },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, group: {"claimMax":2,"perOption":1,"options":["Irish","English","Maths","Chinese","History","PE"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -622,7 +702,27 @@ export const CARDS: SecCard[] = [
                 10
           ],
           "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.545962
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.652328,
+                            0.915997,
+                            0.755392
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -633,19 +733,40 @@ export const CARDS: SecCard[] = [
     id: "man-2022-hl-a-4-c", topicId: "mandarin-chinese-3-3", conceptId: "man-celebrate-day-letter",
     section: "A", questionRef: "2022 HL Section A Q4(c)",
     questionText: "The letter mentioned four ways to celebrate St. Patrick’s Day. List any two of them.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 2,
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Wearing Green clothes / take in a parade / eating together / playing together", marks: null },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, group: {"claimMax":2,"perOption":1,"options":["Wearing Green clothes","take in a parade","eating together","playing together"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
           "label": "Question 4",
           "title": "The material this question is about",
           "pages": [
-                10
+                10,
+                11
           ],
           "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.545962
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.086389,
+                            0.915997,
+                            0.189454
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -767,6 +888,958 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the material exactly as the examination printed it, then answer."
     },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC566ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Higher Level, pp.8-9 — © State Examinations Commission.",
+    id: "man-2022-hl-b-5-a", topicId: "mandarin-chinese-3-5", conceptId: "man-bring-come-feel",
+    section: "B", questionRef: "2022 HL Section B Q5(a)",
+    stem: "Answer part (a) OR (b) OR (c) in approximately 50 Chinese characters.",
+    questionText: "Your Chinese friend 李华 will come to Ireland for the first time soon. Write 李华 a message. Include answers to the following questions. ‐ How do you feel? ‐ What one important item should 李华 bring? ‐ Where will you meet?",
+    totalMarks: 40,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "The candidate must deal with three tasks.",
+                "Each task should be credited as soon as it is encountered in the answer by inserting 1, 2, 3 in the left‐hand margin.",
+                "The mark awarded under the two headings (communication and language) is then determined by reference to the marking grids below.",
+                "Typically a candidate will not go beyond band 2 if they only deal with two of the three tasks and band one if they only deal with one of the three tasks.",
+                "The bands are describing the typical characteristics of work in that band.",
+                "The consequence of the response falling short with respect to one of these criteria does not necessarily move the mark to the next band down if, for instance, the response is comfortably meeting or exceeding the standard with respect to the other characteristics."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication (Task Response & Coherence)",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [14,15,16,17,18,19,20],
+                                  "guidance": [
+                                        "Material easily comprehensible",
+                                        "Clearly conveyed intention and purpose",
+                                        "Good or excellent achievement of the task/s",
+                                        "Mostly relevant details provided in context"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [8,9,10,11,12,13],
+                                  "guidance": [
+                                        "Material slightly to reasonably comprehensible",
+                                        "Intention and purpose comprehensible",
+                                        "Adequate achievement of the task/s",
+                                        "Some relevant details provided"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "Material is incomprehensible or barely comprehensible",
+                                        "Intention and purpose barely comprehensible or not comprehensible at all",
+                                        "Barely adequate achievement of the task/s or not adequate at all"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language (Lexical Response, Accuracy & Grammatical Range)",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [14,15,16,17,18,19,20],
+                                  "guidance": [
+                                        "Sufficient or good range of lexis to complete the task/s",
+                                        "Simple but mostly correct grammatical structures",
+                                        "Mostly correct word order",
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g. pinyin, traditional characters, first language, other phonetic symbols …) (up to 3 substitutes for Q5, and up to 6 substitutes for Q6 )"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [8,9,10,11,12,13],
+                                  "guidance": [
+                                        "Limited range of lexis but adequate to complete the task/s",
+                                        "Limited use of repeated grammatical structures with occasional mistakes",
+                                        "Some mistakes in word order, but do not impede meaning",
+                                        "Frequent mistakes in characters which do not or slightly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …) (up to 5 substitutes for Q5, and up to 10 substitutes for Q6 )"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "Insufficient range of lexis, not adequate to complete the task/s",
+                                        "Limited use of repeated grammatical structures with many mistakes",
+                                        "Some or many mistakes in word order, which impede meaning",
+                                        "Frequent mistakes in characters, which impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means (e.g. pinyin, traditional characters, first language, other phonetic symbols …) (more than 5 substitutes for Q5, and more than 10 substitutes for Q6 )"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 5(a) — answer in Mandarin Chinese",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.160023
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.178955,
+                            0.915997,
+                            0.326769
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC566ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Higher Level, pp.8-9 — © State Examinations Commission.",
+    id: "man-2022-hl-b-5-b", topicId: "mandarin-chinese-3-5", conceptId: "man-about-activities-afterschool",
+    section: "B", questionRef: "2022 HL Section B Q5(b)",
+    stem: "Answer part (a) OR (b) OR (c) in approximately 50 Chinese characters.",
+    questionText: "A Chinese visiting student 王明 has just arrived at your school. Your teacher asked you to help 王明 get familiar with the school life here. You want to first ask what kind of help 王 明 needs. Write a short message to 王明. Include questions about the following topics: ‐ language ‐ lunch time ‐ afterschool activities",
+    totalMarks: 40,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "The candidate must deal with three tasks.",
+                "Each task should be credited as soon as it is encountered in the answer by inserting 1, 2, 3 in the left‐hand margin.",
+                "The mark awarded under the two headings (communication and language) is then determined by reference to the marking grids below.",
+                "Typically a candidate will not go beyond band 2 if they only deal with two of the three tasks and band one if they only deal with one of the three tasks.",
+                "The bands are describing the typical characteristics of work in that band.",
+                "The consequence of the response falling short with respect to one of these criteria does not necessarily move the mark to the next band down if, for instance, the response is comfortably meeting or exceeding the standard with respect to the other characteristics."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication (Task Response & Coherence)",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [14,15,16,17,18,19,20],
+                                  "guidance": [
+                                        "Material easily comprehensible",
+                                        "Clearly conveyed intention and purpose",
+                                        "Good or excellent achievement of the task/s",
+                                        "Mostly relevant details provided in context"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [8,9,10,11,12,13],
+                                  "guidance": [
+                                        "Material slightly to reasonably comprehensible",
+                                        "Intention and purpose comprehensible",
+                                        "Adequate achievement of the task/s",
+                                        "Some relevant details provided"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "Material is incomprehensible or barely comprehensible",
+                                        "Intention and purpose barely comprehensible or not comprehensible at all",
+                                        "Barely adequate achievement of the task/s or not adequate at all"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language (Lexical Response, Accuracy & Grammatical Range)",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [14,15,16,17,18,19,20],
+                                  "guidance": [
+                                        "Sufficient or good range of lexis to complete the task/s",
+                                        "Simple but mostly correct grammatical structures",
+                                        "Mostly correct word order",
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g. pinyin, traditional characters, first language, other phonetic symbols …) (up to 3 substitutes for Q5, and up to 6 substitutes for Q6 )"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [8,9,10,11,12,13],
+                                  "guidance": [
+                                        "Limited range of lexis but adequate to complete the task/s",
+                                        "Limited use of repeated grammatical structures with occasional mistakes",
+                                        "Some mistakes in word order, but do not impede meaning",
+                                        "Frequent mistakes in characters which do not or slightly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …) (up to 5 substitutes for Q5, and up to 10 substitutes for Q6 )"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "Insufficient range of lexis, not adequate to complete the task/s",
+                                        "Limited use of repeated grammatical structures with many mistakes",
+                                        "Some or many mistakes in word order, which impede meaning",
+                                        "Frequent mistakes in characters, which impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means (e.g. pinyin, traditional characters, first language, other phonetic symbols …) (more than 5 substitutes for Q5, and more than 10 substitutes for Q6 )"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 5(b) — answer in Mandarin Chinese",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.160023
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.394727,
+                            0.915997,
+                            0.560997
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC566ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Higher Level, pp.8-9 — © State Examinations Commission.",
+    id: "man-2022-hl-b-5-c", topicId: "mandarin-chinese-3-5", conceptId: "man-ask-during-feeling",
+    section: "B", questionRef: "2022 HL Section B Q5(c)",
+    stem: "Answer part (a) OR (b) OR (c) in approximately 50 Chinese characters.",
+    questionText: "You are feeling unwell and need to ask for time off. Please write a text message to your Chinese teacher 张文. Include answers to the following questions. ‐ Why do you ask for time off? ‐ What will you do during your time off? ‐ How long will you be off for?",
+    totalMarks: 40,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "The candidate must deal with three tasks.",
+                "Each task should be credited as soon as it is encountered in the answer by inserting 1, 2, 3 in the left‐hand margin.",
+                "The mark awarded under the two headings (communication and language) is then determined by reference to the marking grids below.",
+                "Typically a candidate will not go beyond band 2 if they only deal with two of the three tasks and band one if they only deal with one of the three tasks.",
+                "The bands are describing the typical characteristics of work in that band.",
+                "The consequence of the response falling short with respect to one of these criteria does not necessarily move the mark to the next band down if, for instance, the response is comfortably meeting or exceeding the standard with respect to the other characteristics."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication (Task Response & Coherence)",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [14,15,16,17,18,19,20],
+                                  "guidance": [
+                                        "Material easily comprehensible",
+                                        "Clearly conveyed intention and purpose",
+                                        "Good or excellent achievement of the task/s",
+                                        "Mostly relevant details provided in context"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [8,9,10,11,12,13],
+                                  "guidance": [
+                                        "Material slightly to reasonably comprehensible",
+                                        "Intention and purpose comprehensible",
+                                        "Adequate achievement of the task/s",
+                                        "Some relevant details provided"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "Material is incomprehensible or barely comprehensible",
+                                        "Intention and purpose barely comprehensible or not comprehensible at all",
+                                        "Barely adequate achievement of the task/s or not adequate at all"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language (Lexical Response, Accuracy & Grammatical Range)",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [14,15,16,17,18,19,20],
+                                  "guidance": [
+                                        "Sufficient or good range of lexis to complete the task/s",
+                                        "Simple but mostly correct grammatical structures",
+                                        "Mostly correct word order",
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g. pinyin, traditional characters, first language, other phonetic symbols …) (up to 3 substitutes for Q5, and up to 6 substitutes for Q6 )"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [8,9,10,11,12,13],
+                                  "guidance": [
+                                        "Limited range of lexis but adequate to complete the task/s",
+                                        "Limited use of repeated grammatical structures with occasional mistakes",
+                                        "Some mistakes in word order, but do not impede meaning",
+                                        "Frequent mistakes in characters which do not or slightly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …) (up to 5 substitutes for Q5, and up to 10 substitutes for Q6 )"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "Insufficient range of lexis, not adequate to complete the task/s",
+                                        "Limited use of repeated grammatical structures with many mistakes",
+                                        "Some or many mistakes in word order, which impede meaning",
+                                        "Frequent mistakes in characters, which impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means (e.g. pinyin, traditional characters, first language, other phonetic symbols …) (more than 5 substitutes for Q5, and more than 10 substitutes for Q6 )"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 5(c) — answer in Mandarin Chinese",
+          "pages": [
+                13
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.160023
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.621045,
+                            0.915997,
+                            0.768503
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC566ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Higher Level, pp.8-9 — © State Examinations Commission.",
+    id: "man-2022-hl-b-6-a", topicId: "mandarin-chinese-3-5", conceptId: "man-after-before-day",
+    section: "B", questionRef: "2022 HL Section B Q6(a)",
+    stem: "Answer part (a) OR (b) OR (c) in approximately 100 Chinese characters.",
+    questionText: "Write a short essay to describe a typical school day of yours. Include answers to the following questions. ‐ What do you do before going to school? ‐ What do you do at school? ‐ What do you do after school?",
+    totalMarks: 40,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "The candidate must deal with three tasks.",
+                "Each task should be credited as soon as it is encountered in the answer by inserting 1, 2, 3 in the left‐hand margin.",
+                "The mark awarded under the two headings (communication and language) is then determined by reference to the marking grids below.",
+                "Typically a candidate will not go beyond band 2 if they only deal with two of the three tasks and band one if they only deal with one of the three tasks.",
+                "The bands are describing the typical characteristics of work in that band.",
+                "The consequence of the response falling short with respect to one of these criteria does not necessarily move the mark to the next band down if, for instance, the response is comfortably meeting or exceeding the standard with respect to the other characteristics."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication (Task Response & Coherence)",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [14,15,16,17,18,19,20],
+                                  "guidance": [
+                                        "Material easily comprehensible",
+                                        "Clearly conveyed intention and purpose",
+                                        "Good or excellent achievement of the task/s",
+                                        "Mostly relevant details provided in context"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [8,9,10,11,12,13],
+                                  "guidance": [
+                                        "Material slightly to reasonably comprehensible",
+                                        "Intention and purpose comprehensible",
+                                        "Adequate achievement of the task/s",
+                                        "Some relevant details provided"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "Material is incomprehensible or barely comprehensible",
+                                        "Intention and purpose barely comprehensible or not comprehensible at all",
+                                        "Barely adequate achievement of the task/s or not adequate at all"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language (Lexical Response, Accuracy & Grammatical Range)",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [14,15,16,17,18,19,20],
+                                  "guidance": [
+                                        "Sufficient or good range of lexis to complete the task/s",
+                                        "Simple but mostly correct grammatical structures",
+                                        "Mostly correct word order",
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g. pinyin, traditional characters, first language, other phonetic symbols …) (up to 3 substitutes for Q5, and up to 6 substitutes for Q6 )"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [8,9,10,11,12,13],
+                                  "guidance": [
+                                        "Limited range of lexis but adequate to complete the task/s",
+                                        "Limited use of repeated grammatical structures with occasional mistakes",
+                                        "Some mistakes in word order, but do not impede meaning",
+                                        "Frequent mistakes in characters which do not or slightly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …) (up to 5 substitutes for Q5, and up to 10 substitutes for Q6 )"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "Insufficient range of lexis, not adequate to complete the task/s",
+                                        "Limited use of repeated grammatical structures with many mistakes",
+                                        "Some or many mistakes in word order, which impede meaning",
+                                        "Frequent mistakes in characters, which impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means (e.g. pinyin, traditional characters, first language, other phonetic symbols …) (more than 5 substitutes for Q5, and more than 10 substitutes for Q6 )"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 6(a) — answer in Mandarin Chinese",
+          "pages": [
+                15
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0.084003,
+                            0.135415,
+                            0.915997,
+                            0.281805
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC566ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Higher Level, pp.8-9 — © State Examinations Commission.",
+    id: "man-2022-hl-b-6-b", topicId: "mandarin-chinese-3-5", conceptId: "man-become-essay-friend",
+    section: "B", questionRef: "2022 HL Section B Q6(b)",
+    stem: "Answer part (a) OR (b) OR (c) in approximately 100 Chinese characters.",
+    questionText: "Write a short essay to introduce a friend of yours. Include answers to the following questions. ‐ When did you become friends? ‐ Why did you become friends? ‐ What do you like to do together?",
+    totalMarks: 40,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "The candidate must deal with three tasks.",
+                "Each task should be credited as soon as it is encountered in the answer by inserting 1, 2, 3 in the left‐hand margin.",
+                "The mark awarded under the two headings (communication and language) is then determined by reference to the marking grids below.",
+                "Typically a candidate will not go beyond band 2 if they only deal with two of the three tasks and band one if they only deal with one of the three tasks.",
+                "The bands are describing the typical characteristics of work in that band.",
+                "The consequence of the response falling short with respect to one of these criteria does not necessarily move the mark to the next band down if, for instance, the response is comfortably meeting or exceeding the standard with respect to the other characteristics."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication (Task Response & Coherence)",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [14,15,16,17,18,19,20],
+                                  "guidance": [
+                                        "Material easily comprehensible",
+                                        "Clearly conveyed intention and purpose",
+                                        "Good or excellent achievement of the task/s",
+                                        "Mostly relevant details provided in context"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [8,9,10,11,12,13],
+                                  "guidance": [
+                                        "Material slightly to reasonably comprehensible",
+                                        "Intention and purpose comprehensible",
+                                        "Adequate achievement of the task/s",
+                                        "Some relevant details provided"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "Material is incomprehensible or barely comprehensible",
+                                        "Intention and purpose barely comprehensible or not comprehensible at all",
+                                        "Barely adequate achievement of the task/s or not adequate at all"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language (Lexical Response, Accuracy & Grammatical Range)",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [14,15,16,17,18,19,20],
+                                  "guidance": [
+                                        "Sufficient or good range of lexis to complete the task/s",
+                                        "Simple but mostly correct grammatical structures",
+                                        "Mostly correct word order",
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g. pinyin, traditional characters, first language, other phonetic symbols …) (up to 3 substitutes for Q5, and up to 6 substitutes for Q6 )"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [8,9,10,11,12,13],
+                                  "guidance": [
+                                        "Limited range of lexis but adequate to complete the task/s",
+                                        "Limited use of repeated grammatical structures with occasional mistakes",
+                                        "Some mistakes in word order, but do not impede meaning",
+                                        "Frequent mistakes in characters which do not or slightly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …) (up to 5 substitutes for Q5, and up to 10 substitutes for Q6 )"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "Insufficient range of lexis, not adequate to complete the task/s",
+                                        "Limited use of repeated grammatical structures with many mistakes",
+                                        "Some or many mistakes in word order, which impede meaning",
+                                        "Frequent mistakes in characters, which impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means (e.g. pinyin, traditional characters, first language, other phonetic symbols …) (more than 5 substitutes for Q5, and more than 10 substitutes for Q6 )"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 6(b) — answer in Mandarin Chinese",
+          "pages": [
+                15
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0.084003,
+                            0.3519,
+                            0.915997,
+                            0.498289
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "higher",
+    paperFileid: "LC566ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Higher Level, pp.8-9 — © State Examinations Commission.",
+    id: "man-2022-hl-b-6-c", topicId: "mandarin-chinese-3-5", conceptId: "man-about-city-include",
+    section: "B", questionRef: "2022 HL Section B Q6(c)",
+    stem: "Answer part (a) OR (b) OR (c) in approximately 100 Chinese characters.",
+    questionText: "Write about a city you like. Include answers to the following questions. ‐ What is the city? ‐ Why do you like the city? ‐ What did you do there / will you do there?",
+    totalMarks: 40,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "The candidate must deal with three tasks.",
+                "Each task should be credited as soon as it is encountered in the answer by inserting 1, 2, 3 in the left‐hand margin.",
+                "The mark awarded under the two headings (communication and language) is then determined by reference to the marking grids below.",
+                "Typically a candidate will not go beyond band 2 if they only deal with two of the three tasks and band one if they only deal with one of the three tasks.",
+                "The bands are describing the typical characteristics of work in that band.",
+                "The consequence of the response falling short with respect to one of these criteria does not necessarily move the mark to the next band down if, for instance, the response is comfortably meeting or exceeding the standard with respect to the other characteristics."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication (Task Response & Coherence)",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [14,15,16,17,18,19,20],
+                                  "guidance": [
+                                        "Material easily comprehensible",
+                                        "Clearly conveyed intention and purpose",
+                                        "Good or excellent achievement of the task/s",
+                                        "Mostly relevant details provided in context"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [8,9,10,11,12,13],
+                                  "guidance": [
+                                        "Material slightly to reasonably comprehensible",
+                                        "Intention and purpose comprehensible",
+                                        "Adequate achievement of the task/s",
+                                        "Some relevant details provided"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "Material is incomprehensible or barely comprehensible",
+                                        "Intention and purpose barely comprehensible or not comprehensible at all",
+                                        "Barely adequate achievement of the task/s or not adequate at all"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language (Lexical Response, Accuracy & Grammatical Range)",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [14,15,16,17,18,19,20],
+                                  "guidance": [
+                                        "Sufficient or good range of lexis to complete the task/s",
+                                        "Simple but mostly correct grammatical structures",
+                                        "Mostly correct word order",
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g. pinyin, traditional characters, first language, other phonetic symbols …) (up to 3 substitutes for Q5, and up to 6 substitutes for Q6 )"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [8,9,10,11,12,13],
+                                  "guidance": [
+                                        "Limited range of lexis but adequate to complete the task/s",
+                                        "Limited use of repeated grammatical structures with occasional mistakes",
+                                        "Some mistakes in word order, but do not impede meaning",
+                                        "Frequent mistakes in characters which do not or slightly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …) (up to 5 substitutes for Q5, and up to 10 substitutes for Q6 )"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1,2,3,4,5,6,7],
+                                  "guidance": [
+                                        "Insufficient range of lexis, not adequate to complete the task/s",
+                                        "Limited use of repeated grammatical structures with many mistakes",
+                                        "Some or many mistakes in word order, which impede meaning",
+                                        "Frequent mistakes in characters, which impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means (e.g. pinyin, traditional characters, first language, other phonetic symbols …) (more than 5 substitutes for Q5, and more than 10 substitutes for Q6 )"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 6(c) — answer in Mandarin Chinese",
+          "pages": [
+                15
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0.084003,
+                            0.56646,
+                            0.915997,
+                            0.695463
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC566ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Higher Level — © State Examinations Commission.",
+    id: "man-2022-hl-a-4-e", topicId: "mandarin-chinese-3-3", conceptId: "man-between-day-difference",
+    section: "A", questionRef: "2022 HL Section A Q4(e)",
+    questionText: "Name one similarity OR one difference between St. Patrick’s Day and a Chinese festival which you know.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 2, contextNote: "The scheme prints “(Any reasonable answer)”.", permittedMarks: [0,2], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Question 4",
+          "title": "The material this question is about",
+          "pages": [
+                10,
+                11
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.545962
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.337719,
+                            0.915997,
+                            0.511615
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "higher",
+    paperFileid: "LC566ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Higher Level — © State Examinations Commission.",
+    id: "man-2022-hl-a-4-g", topicId: "mandarin-chinese-3-3", conceptId: "man-fill-find-first",
+    section: "A", questionRef: "2022 HL Section A Q4(g)",
+    questionText: "Fill in the blanks. You will find the characters for the first column in the above letter.\nCharacter in the letter (Answer in Chinese) | Meaning of the character (Answer in English) | Radical of the character (Answer in Chinese) | Meaning of the radical (Answer in English)\n语 | □ | □ | □\n□ | very | □ | □\n□ | □ | 饣 | □\n□ | □ | □ | grass",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "language", marks: 1, contextNote: "In the row where the paper prints “语”, the box under “Meaning of the character (Answer in English)”." },
+    { id: "r-2", kind: "point", verbatim: "讠", marks: 1, contextNote: "In the row where the paper prints “语”, the box under “Radical of the character (Answer in Chinese)”." },
+    { id: "r-3", kind: "point", verbatim: "language/speech/talk", marks: 1, contextNote: "In the row where the paper prints “语”, the box under “Meaning of the radical (Answer in English)”." },
+    { id: "r-4", kind: "point", verbatim: "很", marks: 1, contextNote: "In the row where the paper prints “very”, the box under “Character in the letter (Answer in Chinese)”." },
+    { id: "r-5", kind: "point", verbatim: "彳", marks: 1, contextNote: "In the row where the paper prints “very”, the box under “Radical of the character (Answer in Chinese)”." },
+    { id: "r-6", kind: "point", verbatim: "step/road/walk", marks: 1, contextNote: "In the row where the paper prints “very”, the box under “Meaning of the radical (Answer in English)”." },
+    { id: "r-7", kind: "point", verbatim: "饭", marks: 1, contextNote: "In the row where the paper prints “饣”, the box under “Character in the letter (Answer in Chinese)”." },
+    { id: "r-8", kind: "point", verbatim: "food/meal", marks: 1, contextNote: "In the row where the paper prints “饣”, the box under “Meaning of the character (Answer in English)”." },
+    { id: "r-9", kind: "point", verbatim: "food", marks: 1, contextNote: "In the row where the paper prints “饣”, the box under “Meaning of the radical (Answer in English)”." },
+    { id: "r-10", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "In the row where the paper prints “grass”, the box under “Character in the letter (Answer in Chinese)”.", group: {"claimMax":1,"perOption":1,"options":["英","节"]} },
+    { id: "r-11", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "In the row where the paper prints “grass”, the box under “Meaning of the character (Answer in English)”.", group: {"claimMax":1,"perOption":1,"options":["English/England/UK","festival"]} },
+    { id: "r-12", kind: "point", verbatim: "艹", marks: 1, contextNote: "In the row where the paper prints “grass”, the box under “Radical of the character (Answer in Chinese)”." },
+    ],
+    taskGroups: [{"sourceCardId":"man-2022-hl-a-4-g-table-row-1","label":"语","rowIds":["r-1","r-2","r-3"],"marks":3},{"sourceCardId":"man-2022-hl-a-4-g-table-row-2","label":"very","rowIds":["r-4","r-5","r-6"],"marks":3},{"sourceCardId":"man-2022-hl-a-4-g-table-row-3","label":"饣","rowIds":["r-7","r-8","r-9"],"marks":3},{"sourceCardId":"man-2022-hl-a-4-g-table-row-4","label":"grass","rowIds":["r-10","r-11","r-12"],"marks":3}],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Question 4(g)",
+          "title": "The printed question and table",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The table exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.079263,
+                            0.915997,
+                            0.38905
+                      ]
+                }
+          ],
+          "displayInline": true
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Question 4",
+                "title": "The material this question is about",
+                "pages": [
+                      10,
+                      11
+                ],
+                "attribution": "SEC Mandarin Chinese 2022 Higher Level examination paper — © State Examinations Commission.",
+                "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.084003,
+                                  0.061876,
+                                  0.915997,
+                                  0.469715
+                            ]
+                      },
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.084003,
+                                  0.527054,
+                                  0.915997,
+                                  0.557933
+                            ]
+                      }
+                ]
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",

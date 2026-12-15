@@ -43,28 +43,30 @@ export const CARDS: SecCard[] = [
     id: "man-2022-ol-a-1", topicId: "mandarin-chinese-3-3", conceptId: "man-case-corresponding-corresponds",
     section: "A", questionRef: "2022 OL Section A Q1",
     questionText: "Match the pictures with the corresponding words. Indicate your answers in each case by inserting the letter which corresponds in the boxes.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "书包 B", marks: null },
-    { id: "r-2", kind: "point", verbatim: "面包 D", marks: null },
-    { id: "r-3", kind: "point", verbatim: "火车 H", marks: null },
-    { id: "r-4", kind: "point", verbatim: "汽车 A", marks: null },
-    { id: "r-5", kind: "point", verbatim: "电脑 F", marks: null },
-    { id: "r-6", kind: "point", verbatim: "电灯 I", marks: null },
-    { id: "r-7", kind: "point", verbatim: "米饭 G", marks: null },
-    { id: "r-8", kind: "point", verbatim: "饭店 C", marks: null },
-    { id: "r-9", kind: "point", verbatim: "手机 J", marks: null },
-    { id: "r-10", kind: "point", verbatim: "飞机 E", marks: null },
+    { id: "r-1", kind: "point", verbatim: "B", marks: 1, contextNote: "For “书包”." },
+    { id: "r-2", kind: "point", verbatim: "D", marks: 1, contextNote: "For “面包”." },
+    { id: "r-3", kind: "point", verbatim: "H", marks: 1, contextNote: "For “火车”." },
+    { id: "r-4", kind: "point", verbatim: "A", marks: 1, contextNote: "For “汽车”." },
+    { id: "r-5", kind: "point", verbatim: "F", marks: 1, contextNote: "For “电脑”." },
+    { id: "r-6", kind: "point", verbatim: "I", marks: 1, contextNote: "For “电灯”." },
+    { id: "r-7", kind: "point", verbatim: "G", marks: 1, contextNote: "For “米饭”." },
+    { id: "r-8", kind: "point", verbatim: "C", marks: 1, contextNote: "For “饭店”." },
+    { id: "r-9", kind: "point", verbatim: "J", marks: 1, contextNote: "For “手机”." },
+    { id: "r-10", kind: "point", verbatim: "E", marks: 1, contextNote: "For “飞机”." },
     ],
+    taskGroups: [{"sourceCardId":"man-2022-ol-a-1-word-1","label":"书包","rowIds":["r-1"],"marks":1},{"sourceCardId":"man-2022-ol-a-1-word-2","label":"面包","rowIds":["r-2"],"marks":1},{"sourceCardId":"man-2022-ol-a-1-word-3","label":"火车","rowIds":["r-3"],"marks":1},{"sourceCardId":"man-2022-ol-a-1-word-4","label":"汽车","rowIds":["r-4"],"marks":1},{"sourceCardId":"man-2022-ol-a-1-word-5","label":"电脑","rowIds":["r-5"],"marks":1},{"sourceCardId":"man-2022-ol-a-1-word-6","label":"电灯","rowIds":["r-6"],"marks":1},{"sourceCardId":"man-2022-ol-a-1-word-7","label":"米饭","rowIds":["r-7"],"marks":1},{"sourceCardId":"man-2022-ol-a-1-word-8","label":"饭店","rowIds":["r-8"],"marks":1},{"sourceCardId":"man-2022-ol-a-1-word-9","label":"手机","rowIds":["r-9"],"marks":1},{"sourceCardId":"man-2022-ol-a-1-word-10","label":"飞机","rowIds":["r-10"],"marks":1}],
     sourceMaterial: {
-          "kind": "source-text",
+          "kind": "source-question",
           "label": "Question 1",
           "title": "The material this question is about",
           "pages": [
                 3
           ],
           "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "displayInline": true
     },
   } as SecCard,
   {
@@ -99,11 +101,10 @@ export const CARDS: SecCard[] = [
     id: "man-2022-ol-a-2-b", topicId: "mandarin-chinese-3-2", conceptId: "man-competition-place-take",
     section: "A", questionRef: "2022 OL Section A Q2(b)",
     questionText: "When will the competition take place?",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 16,
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Month and date: 1st of May", marks: null },
-    { id: "r-2", kind: "point", verbatim: "Time: 10:00 a.m.", marks: null },
-    { id: "r-3", kind: "point", verbatim: "each. Partial marks for each box =", marks: null },
+    { id: "r-1", kind: "criterion", verbatim: "1st of May", marks: 8, contextNote: "For “Month and date:”. The scheme prints “(8 marks each. Partial marks for each box = 4 marks)”.", permittedMarks: [0,4,8] },
+    { id: "r-2", kind: "criterion", verbatim: "10:00 a.m.", marks: 8, contextNote: "For “Time:”.", permittedMarks: [0,4,8] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -113,7 +114,27 @@ export const CARDS: SecCard[] = [
                 4
           ],
           "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.086389,
+                            0.915997,
+                            0.388836
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.4719,
+                            0.915997,
+                            0.567838
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -331,9 +352,9 @@ export const CARDS: SecCard[] = [
     id: "man-2022-ol-a-4-c", topicId: "mandarin-chinese-3-3", conceptId: "man-cards-diary-entry",
     section: "A", questionRef: "2022 OL Section A Q4(c)",
     questionText: "List two cards mentioned in the diary entry.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 2,
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Phone card (SIM card), bank card, bus card (leap card/transport card)", marks: null },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “(Any two of the above three types of cards = 1 mark each)”.", group: {"claimMax":2,"perOption":1,"options":["Phone card (SIM card)","bank card","bus card (leap card/transport card)"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -343,7 +364,27 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.086389,
+                            0.915997,
+                            0.393824
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.608432,
+                            0.915997,
+                            0.704371
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -400,24 +441,65 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
     id: "man-2022-ol-a-4-e-ii", topicId: "mandarin-chinese-3-2", conceptId: "man-author-before-box",
     section: "A", questionRef: "2022 OL Section A Q4(e)(ii)",
-    stem: "Write whether the following sentences are True or False. Tick (✓) the correct box.",
-    questionText: "This is the first time the author comes to China. The author never tried Chinese food before coming to",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 3,
+    questionText: "Write whether the following sentences are True or False. Tick (✓) the correct box. (ii) This is the first time the author comes to China.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "True", marks: null },
-    { id: "r-2", kind: "point", verbatim: "The author never tried Chinese food before coming", marks: null },
-    { id: "r-3", kind: "point", verbatim: "False", marks: null },
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "For “This is the first time the author comes to China.”" },
     ],
     sourceMaterial: {
-          "kind": "source-text",
-          "label": "Question 4",
-          "title": "The material this question is about",
+          "kind": "source-question",
+          "label": "Question 4(e)",
+          "title": "The printed question and table",
           "pages": [
-                7
+                8
           ],
           "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "The table exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.133325
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.16418,
+                            0.915997,
+                            0.195036
+                      ]
+                }
+          ],
+          "displayInline": true
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Question 4",
+                "title": "The material this question is about",
+                "pages": [
+                      7
+                ],
+                "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.084003,
+                                  0.086389,
+                                  0.915997,
+                                  0.393824
+                            ]
+                      }
+                ]
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
@@ -427,19 +509,40 @@ export const CARDS: SecCard[] = [
     id: "man-2022-ol-a-4-g", topicId: "mandarin-chinese-3-3", conceptId: "man-diary-opinion-please",
     section: "A", questionRef: "2022 OL Section A Q4(g)",
     questionText: "In your opinion, would the two types of 面条 mentioned in the diary taste the same? Please give one reason.",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 1,
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Open question: Any reasonable explanation gets full marks.", marks: null },
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 1, contextNote: "The scheme prints “Open question: Any reasonable explanation gets full marks.”", permittedMarks: [0,1], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-text",
           "label": "Question 4",
           "title": "The material this question is about",
           "pages": [
-                7
+                7,
+                8
           ],
           "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.086389,
+                            0.915997,
+                            0.393824
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.484014,
+                            0.915997,
+                            0.532565
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -449,12 +552,1551 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
     id: "man-2022-ol-a-4-i", topicId: "mandarin-chinese-3-2", conceptId: "man-find-include-meaning",
     section: "A", questionRef: "2022 OL Section A Q4(i)",
-    questionText: "There are four words in the text which include the character ‘study’. Find three of them, write the word in Chinese and provide the meaning in English. Word 1 Word 2 Word 3",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 3,
+    questionText: "There are four words in the text which include the character ‘study’. Find three of them, write the word in Chinese and provide the meaning in English.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "write them down in Chinese and provide the meaning of the words in English.", marks: null },
-    { id: "r-2", kind: "point", verbatim: "大学 – college/university 同学 – classmate", marks: null },
-    { id: "r-3", kind: "point", verbatim: "学习 – study/learn 学校 – school", marks: null },
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “(Any three Chinese words = 1 mark each)”.", group: {"claimMax":3,"perOption":1,"options":["大学","同学","学习","学校"]} },
+    { id: "r-2", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “(Any three English meanings of the Chinese words = 1 mark each)”.", group: {"claimMax":3,"perOption":1,"options":["大学 – college/university","同学 – classmate","学习 – study/learn","学校 – school"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Question 4",
+          "title": "The material this question is about",
+          "pages": [
+                7,
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.086389,
+                            0.915997,
+                            0.312802
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.092755
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.36266,
+                            0.915997,
+                            0.619644
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-b-5-a", topicId: "mandarin-chinese-3-5", conceptId: "man-missing",
+    section: "B", questionRef: "2022 OL Section B Q5(a)",
+    stem: "Write down the missing character in each sentence, use the options given. Each character should be used only once. Answer parts (a) to (c)",
+    questionText: "第 弟 (i) 他们两个是姐 □ 。 (ii) 这是我 □ 二次去学校。",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "弟", marks: 3, contextNote: "For “(i) 他们两个是姐 □ 。”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
+    { id: "r-2", kind: "point", verbatim: "第", marks: 3, contextNote: "For “(ii) 这是我 □ 二次去学校。”" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 5(a) — the options and the sentences",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The question exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.20905
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.228052,
+                            0.915997,
+                            0.357553
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-b-5-b", topicId: "mandarin-chinese-3-5", conceptId: "man-missing",
+    section: "B", questionRef: "2022 OL Section B Q5(b)",
+    stem: "Write down the missing character in each sentence, use the options given. Each character should be used only once. Answer parts (a) to (c)",
+    questionText: "朋 明 期 (i) 我 □ 天想看书。 (ii) 今天是星 □ 三。 (iii) 她是我的 □ 友。",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "明", marks: 3, contextNote: "For “(i) 我 □ 天想看书。”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
+    { id: "r-2", kind: "point", verbatim: "期", marks: 3, contextNote: "For “(ii) 今天是星 □ 三。”" },
+    { id: "r-3", kind: "point", verbatim: "朋", marks: 3, contextNote: "For “(iii) 她是我的 □ 友。”" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 5(b) — the options and the sentences",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The question exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.20905
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.373777,
+                            0.915997,
+                            0.55886
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-b-5-c", topicId: "mandarin-chinese-3-5", conceptId: "man-missing",
+    section: "B", questionRef: "2022 OL Section B Q5(c)",
+    stem: "Write down the missing character in each sentence, use the options given. Each character should be used only once. Answer parts (a) to (c)",
+    questionText: "快 块 筷 (i) 这本书五 □ 钱。 (ii) 我不会用 □ 子。 (iii) 我们很 □ 到家了。",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "块", marks: 3, contextNote: "For “(i) 这本书五 □ 钱。”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
+    { id: "r-2", kind: "point", verbatim: "筷", marks: 3, contextNote: "For “(ii) 我不会用 □ 子。”" },
+    { id: "r-3", kind: "point", verbatim: "快", marks: 3, contextNote: "For “(iii) 我们很 □ 到家了。”" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 5(c) — the options and the sentences",
+          "pages": [
+                10
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The question exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.20905
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.57494,
+                            0.915997,
+                            0.760523
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-b-5-d", topicId: "mandarin-chinese-3-5", conceptId: "man-missing",
+    section: "B", questionRef: "2022 OL Section B Q5(d)",
+    stem: "Write down the missing character in each sentence, use the options given. Each character should be used only once. Answer either part (d) OR (e)",
+    questionText: "牛 午 (i) 我喜欢吃 □ 肉。 (ii) 我下 □ 三点放学。",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "牛", marks: 3, contextNote: "For “(i) 我喜欢吃 □ 肉。”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
+    { id: "r-2", kind: "point", verbatim: "午", marks: 3, contextNote: "For “(ii) 我下 □ 三点放学。”" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 5(d) — the options and the sentences",
+          "pages": [
+                10,
+                11
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The question exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.177411
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.092755
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.106128,
+                            0.915997,
+                            0.235629
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-b-5-e", topicId: "mandarin-chinese-3-5", conceptId: "man-missing",
+    section: "B", questionRef: "2022 OL Section B Q5(e)",
+    stem: "Write down the missing character in each sentence, use the options given. Each character should be used only once. Answer either part (d) OR (e)",
+    questionText: "白 百 (i) 这个包是 □ 色的。 (ii) 我们有一 □ 个人。",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "白", marks: 3, contextNote: "For “(i) 这个包是 □ 色的。”. The paper states on its instruction page: \"Where answers are required in Mandarin Chinese, simplified Chinese characters must be used.\"" },
+    { id: "r-2", kind: "point", verbatim: "百", marks: 3, contextNote: "For “(ii) 我们有一 □ 个人。”" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 5(e) — the options and the sentences",
+          "pages": [
+                10,
+                11
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The question exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084003,
+                            0.104632,
+                            0.915997,
+                            0.177411
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.092755
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.084003,
+                            0.256057,
+                            0.915997,
+                            0.384988
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "man-2022-ol-b-6-a", topicId: "mandarin-chinese-3-5", conceptId: "man-writing",
+    section: "B", questionRef: "2022 OL Section B Q6(a)",
+    stem: "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese.",
+    questionText: "你最喜欢学习什么？",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Uses a full sentence to answer the question",
+                                        "Good or excellent achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Uses phrase/s to answer the question",
+                                        "Adequate achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Uses word/s to answer the question",
+                                        "Barely adequate or no achievement of the task"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "No mistakes in grammar and word order, or mistakes do not impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, but do not significantly impede meaning",
+                                        "Some mistakes in grammar and word order, but do not significantly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, which impede meaning",
+                                        "Mistakes in grammar and word order impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means ( e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 6(a) — answer in Mandarin Chinese",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.111686,
+                            0.915997,
+                            0.229287
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "man-2022-ol-b-6-b", topicId: "mandarin-chinese-3-5", conceptId: "man-writing",
+    section: "B", questionRef: "2022 OL Section B Q6(b)",
+    stem: "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese.",
+    questionText: "你最喜欢的运动是什么？",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Uses a full sentence to answer the question",
+                                        "Good or excellent achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Uses phrase/s to answer the question",
+                                        "Adequate achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Uses word/s to answer the question",
+                                        "Barely adequate or no achievement of the task"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "No mistakes in grammar and word order, or mistakes do not impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, but do not significantly impede meaning",
+                                        "Some mistakes in grammar and word order, but do not significantly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, which impede meaning",
+                                        "Mistakes in grammar and word order impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means ( e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 6(b) — answer in Mandarin Chinese",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.26076,
+                            0.915997,
+                            0.37829
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "man-2022-ol-b-6-c", topicId: "mandarin-chinese-3-5", conceptId: "man-writing",
+    section: "B", questionRef: "2022 OL Section B Q6(c)",
+    stem: "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese.",
+    questionText: "你最喜欢什么天气？",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Uses a full sentence to answer the question",
+                                        "Good or excellent achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Uses phrase/s to answer the question",
+                                        "Adequate achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Uses word/s to answer the question",
+                                        "Barely adequate or no achievement of the task"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "No mistakes in grammar and word order, or mistakes do not impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, but do not significantly impede meaning",
+                                        "Some mistakes in grammar and word order, but do not significantly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, which impede meaning",
+                                        "Mistakes in grammar and word order impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means ( e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 6(c) — answer in Mandarin Chinese",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.409762,
+                            0.915997,
+                            0.527363
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "man-2022-ol-b-6-d", topicId: "mandarin-chinese-3-5", conceptId: "man-writing",
+    section: "B", questionRef: "2022 OL Section B Q6(d)",
+    stem: "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese.",
+    questionText: "你最喜欢什么颜色？",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Uses a full sentence to answer the question",
+                                        "Good or excellent achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Uses phrase/s to answer the question",
+                                        "Adequate achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Uses word/s to answer the question",
+                                        "Barely adequate or no achievement of the task"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "No mistakes in grammar and word order, or mistakes do not impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, but do not significantly impede meaning",
+                                        "Some mistakes in grammar and word order, but do not significantly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, which impede meaning",
+                                        "Mistakes in grammar and word order impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means ( e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 6(d) — answer in Mandarin Chinese",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.558836,
+                            0.915997,
+                            0.676366
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "man-2022-ol-b-6-e", topicId: "mandarin-chinese-3-5", conceptId: "man-writing",
+    section: "B", questionRef: "2022 OL Section B Q6(e)",
+    stem: "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese.",
+    questionText: "你想做什么工作？",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Uses a full sentence to answer the question",
+                                        "Good or excellent achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Uses phrase/s to answer the question",
+                                        "Adequate achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Uses word/s to answer the question",
+                                        "Barely adequate or no achievement of the task"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "No mistakes in grammar and word order, or mistakes do not impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, but do not significantly impede meaning",
+                                        "Some mistakes in grammar and word order, but do not significantly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, which impede meaning",
+                                        "Mistakes in grammar and word order impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means ( e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 6(e) — answer in Mandarin Chinese",
+          "pages": [
+                12
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.707838,
+                            0.915997,
+                            0.825439
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "man-2022-ol-b-6-f", topicId: "mandarin-chinese-3-5", conceptId: "man-writing",
+    section: "B", questionRef: "2022 OL Section B Q6(f)",
+    stem: "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese.",
+    questionText: "你夏天想去哪儿玩？",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Uses a full sentence to answer the question",
+                                        "Good or excellent achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Uses phrase/s to answer the question",
+                                        "Adequate achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Uses word/s to answer the question",
+                                        "Barely adequate or no achievement of the task"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "No mistakes in grammar and word order, or mistakes do not impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, but do not significantly impede meaning",
+                                        "Some mistakes in grammar and word order, but do not significantly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, which impede meaning",
+                                        "Mistakes in grammar and word order impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means ( e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 6(f) — answer in Mandarin Chinese",
+          "pages": [
+                12,
+                13
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.06266,
+                            0.915997,
+                            0.180261
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "man-2022-ol-b-6-g", topicId: "mandarin-chinese-3-5", conceptId: "man-writing",
+    section: "B", questionRef: "2022 OL Section B Q6(g)",
+    stem: "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese.",
+    questionText: "你想和谁一起玩？",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Uses a full sentence to answer the question",
+                                        "Good or excellent achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Uses phrase/s to answer the question",
+                                        "Adequate achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Uses word/s to answer the question",
+                                        "Barely adequate or no achievement of the task"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "No mistakes in grammar and word order, or mistakes do not impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, but do not significantly impede meaning",
+                                        "Some mistakes in grammar and word order, but do not significantly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, which impede meaning",
+                                        "Mistakes in grammar and word order impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means ( e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 6(g) — answer in Mandarin Chinese",
+          "pages": [
+                12,
+                13
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.211662,
+                            0.915997,
+                            0.329264
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "man-2022-ol-b-6-h", topicId: "mandarin-chinese-3-5", conceptId: "man-writing",
+    section: "B", questionRef: "2022 OL Section B Q6(h)",
+    stem: "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese.",
+    questionText: "你今天怎么样？",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Uses a full sentence to answer the question",
+                                        "Good or excellent achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Uses phrase/s to answer the question",
+                                        "Adequate achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Uses word/s to answer the question",
+                                        "Barely adequate or no achievement of the task"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "No mistakes in grammar and word order, or mistakes do not impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, but do not significantly impede meaning",
+                                        "Some mistakes in grammar and word order, but do not significantly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, which impede meaning",
+                                        "Mistakes in grammar and word order impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means ( e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 6(h) — answer in Mandarin Chinese",
+          "pages": [
+                12,
+                13
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.360736,
+                            0.915997,
+                            0.478337
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "man-2022-ol-b-6-i", topicId: "mandarin-chinese-3-5", conceptId: "man-writing",
+    section: "B", questionRef: "2022 OL Section B Q6(i)",
+    stem: "Answer ANY 5 of the following 9 questions. Answer each question with full sentences in Chinese.",
+    questionText: "你每天几点吃晚饭？",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Uses a full sentence to answer the question",
+                                        "Good or excellent achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Uses phrase/s to answer the question",
+                                        "Adequate achievement of the task"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Uses word/s to answer the question",
+                                        "Barely adequate or no achievement of the task"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "language",
+                      "label": "Language",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "High level of achievement",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "Some or no mistakes in characters, but do not significantly impede meaning",
+                                        "No mistakes in grammar and word order, or mistakes do not impede meaning",
+                                        "Very few to no substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Moderate level of achievement",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, but do not significantly impede meaning",
+                                        "Some mistakes in grammar and word order, but do not significantly impede meaning",
+                                        "Some substitutes of characters using other languages or means (e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            },
+                            {
+                                  "label": "Low level of achievement",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "Frequent mistakes in characters, which impede meaning",
+                                        "Mistakes in grammar and word order impede meaning significantly",
+                                        "Frequent substitutes of characters using other languages or means ( e.g., pinyin, traditional characters, first language, other phonetic symbols …)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Mandarin Chinese, in simplified characters, then place it on the published grid: communication first, then language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B — Writing",
+          "title": "Question 6(i) — answer in Mandarin Chinese",
+          "pages": [
+                12,
+                13
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The task exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.117268
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0.084003,
+                            0.509738,
+                            0.915997,
+                            0.62734
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-a-3-d", topicId: "mandarin-chinese-3-3", conceptId: "man-coming-feel-hear",
+    section: "A", questionRef: "2022 OL Section A Q3(d)",
+    questionText: "When the parents hear that 张秋 is coming home, how do they feel?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "They miss her.", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Question 3",
+          "title": "The material this question is about",
+          "pages": [
+                5,
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.608955
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.06266,
+                            0.915997,
+                            0.128599
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-a-3-g", topicId: "mandarin-chinese-3-3", conceptId: "man-festival-its-know",
+    section: "A", questionRef: "2022 OL Section A Q3(g)",
+    questionText: "Answer one of the following questions, (i) or (ii). (i) Do you know any other festival that shares similar traditions to 中秋节? What is the festival and its tradition? (ii) Do you know any other tradition of 中秋节？What is it?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 8, contextNote: "The scheme prints “(Any reasonable explanation gets full marks.)”", permittedMarks: [0,8], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Question 3",
+          "title": "The material this question is about",
+          "pages": [
+                5,
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.608955
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.354608,
+                            0.915997,
+                            0.614513
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-a-4-e-iii", topicId: "mandarin-chinese-3-3", conceptId: "man-author-before-box",
+    section: "A", questionRef: "2022 OL Section A Q4(e)(iii)",
+    questionText: "Write whether the following sentences are True or False. Tick (✓) the correct box. (iii) The author never tried Chinese food before coming to China.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "False", marks: 3, contextNote: "For “The author never tried Chinese food before coming to China.”" },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Question 4(e)",
+          "title": "The printed question and table",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The table exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.061876,
+                            0.915997,
+                            0.133325
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.195036,
+                            0.915997,
+                            0.230508
+                      ]
+                }
+          ],
+          "displayInline": true
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Question 4",
+                "title": "The material this question is about",
+                "pages": [
+                      7
+                ],
+                "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.084003,
+                                  0.086389,
+                                  0.915997,
+                                  0.393824
+                            ]
+                      }
+                ]
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-a-4-f-i", topicId: "mandarin-chinese-3-3", conceptId: "man-general",
+    section: "A", questionRef: "2022 OL Section A Q4(f)(i)",
+    stem: "Translate the following sentences.",
+    questionText: "我在爱尔兰吃了中国的面条。",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "I ate Chinese noodles in Ireland.", marks: 1, contextNote: "The scheme prints “(Any correct translation = 1 mark)”." },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -464,8 +2106,127 @@ export const CARDS: SecCard[] = [
                 7
           ],
           "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the material exactly as the examination printed it, then answer."
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.086389,
+                            0.915997,
+                            0.393824
+                      ]
+                }
+          ]
     },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-a-4-f-ii", topicId: "mandarin-chinese-3-3", conceptId: "man-general",
+    section: "A", questionRef: "2022 OL Section A Q4(f)(ii)",
+    stem: "Translate the following sentences.",
+    questionText: "我明天去学校吃一吃面条。",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Tomorrow I will go to school to eat noodles.", marks: 1, contextNote: "The scheme prints “(Any correct translation = 1 mark)”." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Question 4",
+          "title": "The material this question is about",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.086389,
+                            0.915997,
+                            0.393824
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-a-4-h", topicId: "mandarin-chinese-3-3", conceptId: "man-down-meaning-radicals",
+    section: "A", questionRef: "2022 OL Section A Q4(h)",
+    questionText: "Write down the radicals of the following characters and the meaning of the radicals.\n– | Radical of the character (Answer in Chinese) | Meaning of the radical (Answer in English)\n很 | □ | □\n想 | □ | □\n菜 | □ | □",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "彳", marks: 1, contextNote: "In the row where the paper prints “很”, the box under “Radical of the character (Answer in Chinese)”." },
+    { id: "r-2", kind: "point", verbatim: "road/step/walk", marks: 1, contextNote: "In the row where the paper prints “很”, the box under “Meaning of the radical (Answer in English)”." },
+    { id: "r-3", kind: "point", verbatim: "心", marks: 1, contextNote: "In the row where the paper prints “想”, the box under “Radical of the character (Answer in Chinese)”." },
+    { id: "r-4", kind: "point", verbatim: "heart", marks: 1, contextNote: "In the row where the paper prints “想”, the box under “Meaning of the radical (Answer in English)”." },
+    { id: "r-5", kind: "point", verbatim: "艹", marks: 1, contextNote: "In the row where the paper prints “菜”, the box under “Radical of the character (Answer in Chinese)”." },
+    { id: "r-6", kind: "point", verbatim: "grass", marks: 1, contextNote: "In the row where the paper prints “菜”, the box under “Meaning of the radical (Answer in English)”." },
+    ],
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "Question 4(h)",
+          "title": "The printed question and table",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The table exactly as the examination printed it.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.09665,
+                            0.915997,
+                            0.346793
+                      ]
+                }
+          ],
+          "displayInline": true
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Question 4",
+                "title": "The material this question is about",
+                "pages": [
+                      7,
+                      9
+                ],
+                "attribution": "SEC Mandarin Chinese 2022 Ordinary Level examination paper — © State Examinations Commission.",
+                "presentationNote": "Read the material exactly as the examination printed it, then answer.",
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.084003,
+                                  0.086389,
+                                  0.915997,
+                                  0.312802
+                            ]
+                      },
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.084003,
+                                  0.061876,
+                                  0.915997,
+                                  0.092755
+                            ]
+                      }
+                ]
+          }
+    ],
   } as SecCard,
   {
     ...base, kind: "question",
