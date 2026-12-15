@@ -215,5 +215,9 @@
  "jc-english": {
   "higher": 17,
   "ordinary": 29
+ },
+ "jc-mathematics": {
+  "higher": 33,
+  "ordinary": 34
  }
 }

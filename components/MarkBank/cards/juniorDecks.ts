@@ -19,4 +19,8 @@ export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader
     higher: () => import('./jc-english/higher'),
     ordinary: () => import('./jc-english/ordinary'),
   },
+  'jc-mathematics': {
+    higher: () => import('./jc-mathematics/higher'),
+    ordinary: () => import('./jc-mathematics/ordinary'),
+  },
 };
