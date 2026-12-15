@@ -7,9 +7,9 @@
 .pat { padding-bottom: var(--space-8); color: var(--ink-primary); font-family: var(--font-ui); }
 .pat-title { max-width: 270px; margin: 0; padding: var(--space-5) 0 var(--space-4); outline: none; }
 .pat-choice { display: flex; gap: var(--space-2); }
-.pat-subject.ui-press { display: flex; flex: 1; align-items: center; gap: 10px; min-width: 0; height: 48px; padding: 0 14px 0 10px; border-radius: var(--r-ctl); text-align: left; }
+.pat-subject.ui-press { display: flex; flex: 1; align-items: center; gap: 10px; min-width: 0; min-height: 48px; padding: 3px 14px 3px 10px; border-radius: var(--r-ctl); text-align: left; }
 .pat-subject-art { display: grid; flex: none; place-items: center; width: 36px; }
-.pat-subject-name { flex: 1; min-width: 0; overflow: hidden; font-size: 16px; line-height: 24px; text-overflow: ellipsis; white-space: nowrap; }
+.pat-subject-name { flex: 1; min-width: 0; font-size: 16px; line-height: 20px; overflow-wrap: break-word; white-space: normal; }
 .pat-subject > svg { color: var(--ink-secondary); }
 .pat-search.ui-icon-btn { flex: none; width: 48px; height: 48px; border: 1px solid var(--outline-soft); border-radius: var(--r-ctl); background: var(--surface-paper); }
 .pat-search[aria-expanded='true'] { border-color: var(--ink-primary); box-shadow: inset 0 0 0 1px var(--ink-primary); }
@@ -33,8 +33,8 @@
 .pat-topic.ui-press:active { transform: none; background: var(--surface-soft); }
 .pat-topic > svg { flex: none; color: var(--ink-muted); }
 .pat-topic-body { flex: 1; min-width: 0; }
-.pat-topic-name { display: flex; align-items: baseline; gap: var(--space-3); margin-bottom: 7px; font-size: 16px; line-height: 24px; }
-.pat-topic-name > span:first-child { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pat-topic-name { display: flex; align-items: baseline; gap: var(--space-3); margin-bottom: 7px; font-size: 16px; line-height: 22px; }
+.pat-topic-name > span:first-child { flex: 1; min-width: 0; overflow-wrap: break-word; text-wrap: pretty; }
 .pat-topic-name > .t-meta { flex: none; }
 .pat-count { color: var(--ink-primary); font-variant-numeric: tabular-nums; }
 .pat-foot { margin: var(--space-4) 0 0; }

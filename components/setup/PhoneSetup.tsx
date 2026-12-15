@@ -66,7 +66,7 @@ export default function PhoneSetup({
   const { year, exam, northStar, subjects, points, week, studyDays, blockMinutes } = setup;
   return (
     <PhonePage title="Your setup" over="Your profile" onBack={onBack} className="psu">
-      <PhoneHead headline={<>Everything you<br />set up, in<br />one place.</>} art={<Drawing src="/assets/star-crew/companions/wayfinder.png" size={104} maxWidth={124} maxHeight={104} eager />} />
+      <PhoneHead headline={<>Everything you{' '}<br />set up, in{' '}<br />one place.</>} art={<Drawing src="/assets/star-crew/companions/wayfinder.png" size={104} maxWidth={124} maxHeight={104} eager />} />
 
       {!hasProfile && <section className="psu-empty" aria-labelledby="psu-empty-title">
         <h2 id="psu-empty-title" className="t-heading">You haven&apos;t finished setting up yet.</h2>
