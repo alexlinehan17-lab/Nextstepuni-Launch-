@@ -11,6 +11,7 @@ import {
 } from '../curriculumRegistry';
 import {
   SUBJECTS as MARK_BANK_SUBJECTS,
+  JUNIOR_SUBJECTS as MARK_BANK_JUNIOR_SUBJECTS,
   builtDecks,
   loadCards,
 } from '../components/MarkBank/deck';
@@ -263,7 +264,8 @@ describe('versioned curriculum registry', () => {
    * everything else, where a test that runs long really is hung. */
   it('resolves every Mark Bank card into the correct canonical specification', async () => {
     const subjectForTopic = new Map<string, string>();
-    for (const subject of MARK_BANK_SUBJECTS) {
+    // builtDecks() also lists built Junior Cycle decks, filed under their own jc- curriculum.
+    for (const subject of [...MARK_BANK_SUBJECTS, ...MARK_BANK_JUNIOR_SUBJECTS]) {
       for (const topic of subject.strands.flatMap((strand) => strand.topics)) {
         subjectForTopic.set(topic.id, subject.id);
       }

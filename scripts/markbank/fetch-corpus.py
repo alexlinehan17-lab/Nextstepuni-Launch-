@@ -328,6 +328,9 @@ FIELDS = {
 # twelve, with no error. The L is optional here; nothing else in the corpus
 # depends on it being present, and every well-formed id still matches.
 FILEID = re.compile(r'^LC(\d{3})([ACG])L?P([0-9A-Z]{3,4})([EIB])V\.pdf$', re.I)
+# A Junior Cycle subject (id 'jc-…', the Paper Trail id) is filed under
+# papers/jc/<id>/ and its SEC file ids read JC<subject><level>LP<component><language>V.
+JC_FILEID = re.compile(r'^JC(\d{3})([ACG])L?P([0-9A-Z]{3,4})([EIB])V\.pdf$', re.I)
 WANTED_LANGS = {'E', 'B'}
 # 'C' is not a third grade of difficulty: it is the SEC's marker for a subject
 # examined at ONE level. Without it here every LCVP file failed the match and
@@ -382,12 +385,13 @@ def _fetch_one(subject, slug, field, kinds, primary):
             if kind == 'scheme' and not primary:
                 continue        # one scheme covers both fields of study
             out_dir = 'papers' if kind == 'paper' else 'schemes'
-            names = listing(f'papers/lc/{slug}/{year}/{kind}/')
+            junior = subject.startswith('jc-')
+            names = listing(f"papers/{'jc' if junior else 'lc'}/{slug}/{year}/{kind}/")
             # Group by level so a subject printed across several booklets keeps
             # each one, and a single-booklet subject keeps its plain name.
             by_level = {}
             for name in names:
-                m = FILEID.match(name.rsplit('/', 1)[-1])
+                m = (JC_FILEID if junior else FILEID).match(name.rsplit('/', 1)[-1])
                 if not m or m.group(4).upper() not in WANTED_LANGS:
                     continue                       # skip the Irish-language versions
                 component = m.group(3)

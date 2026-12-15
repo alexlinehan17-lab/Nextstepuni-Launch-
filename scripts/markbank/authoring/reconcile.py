@@ -41,7 +41,7 @@ import sys
 import subprocess
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from paper_census import SUBJECTS, census_subject, irish_manifest_files, key_label, maths_booklet_label  # noqa: E402
+from paper_census import SUBJECTS, JUNIOR_SUBJECTS, census_subject, irish_manifest_files, key_label, maths_booklet_label  # noqa: E402
 from ja_review_refs import reviewed_japanese_refs, bind_japanese_ref  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(
@@ -1091,7 +1091,11 @@ def main():
     ap.add_argument('--accept-regression', action='store_true',
                     help='record a baseline even though coverage fell')
     args = ap.parse_args()
-    targets = sorted(SUBJECTS) if args.all else [args.subject]
+    # A Junior Cycle subject joins --all once it ships a deck, the point at
+    # which the coverage ratchet (test/markBankCoverage.test.ts) requires its
+    # baseline entry; until then --all reads only what it read before.
+    targets = (sorted(SUBJECTS) + sorted(s for s in JUNIOR_SUBJECTS if os.path.isdir(os.path.join(DECKS, s)))
+               if args.all else [args.subject])
     if not targets or targets == [None]:
         ap.error('name a subject or pass --all')
     results = []
