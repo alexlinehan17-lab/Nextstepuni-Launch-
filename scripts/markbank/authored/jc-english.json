@@ -10393,6 +10393,53 @@
   "schemePages": [
    6
   ],
+  "partChoices": [
+   {
+    "part": "a",
+    "options": [
+     "When he was one day old",
+     "When he was one month old",
+     "When he was one week old",
+     "When he was one"
+    ]
+   },
+   {
+    "part": "b",
+    "options": [
+     "fell off a mountain",
+     "broke his back in three places",
+     "fell into the ice",
+     "got lost in a jungle"
+    ]
+   },
+   {
+    "part": "c",
+    "options": [
+     "Exciting",
+     "Difficult",
+     "Dangerous",
+     "Lonely"
+    ]
+   },
+   {
+    "part": "d",
+    "options": [
+     "nine hundred feet",
+     "nineteen thousand feet",
+     "nine thousand feet",
+     "ninety thousand feet"
+    ]
+   },
+   {
+    "part": "e",
+    "options": [
+     "Nineteen ninety-eight",
+     "Nineteen eighty-three",
+     "Nineteen twenty-three",
+     "Nineteen ninety"
+    ]
+   }
+  ],
   "rubric": {
    "system": "french",
    "taskRequirements": [],
@@ -11523,6 +11570,53 @@
   "schemePages": [
    14,
    15
+  ],
+  "partChoices": [
+   {
+    "part": "a",
+    "options": [
+     "To run along the beach",
+     "To walk beside the pool",
+     "To take a brisk walk",
+     "To relax and sunbathe"
+    ]
+   },
+   {
+    "part": "b",
+    "options": [
+     "Mountains in summer sunshine",
+     "Mountains that are covered in ice",
+     "Mountains with lots of forests",
+     "Very cold valleys"
+    ]
+   },
+   {
+    "part": "c",
+    "options": [
+     "Hourly",
+     "Emergency",
+     "Immediately",
+     "Slowly"
+    ]
+   },
+   {
+    "part": "d",
+    "options": [
+     "Places in the world the poet has worked",
+     "Images that the poet has viewed on a computer",
+     "Places the poet would hate to visit",
+     "Places that don’t exist"
+    ]
+   },
+   {
+    "part": "e",
+    "options": [
+     "Dull and isolated places",
+     "Busy cities",
+     "The countryside",
+     "Exciting and distant lands"
+    ]
+   }
   ],
   "rubric": {
    "system": "french",
