@@ -152,7 +152,24 @@ def _piece(text, opts):
     return text
 
 
-def ledger_rows(u, spec, units=None):
+def _table_cells(scheme, u, page, boxes, formula=False, glyphs=None):
+    """Lift table cells with their printed headers; coordinates never supply answer text."""
+    if scheme is None or page not in u.pages:
+        raise ValueError(f'{u.label}: table cells must be on this unit\'s scheme page')
+    pg = scheme.doc[page - 1]
+    texts = []
+    for box in boxes:
+        rect = PCC.PS.fitz.Rect(box)
+        if rect.is_empty or not pg.rect.contains(rect):
+            raise ValueError(f'{u.label}: invalid table cell rectangle {box}')
+        text = PCC.PS.region_text(pg, box, inside=True, glyphs=glyphs or scheme.glyphs, single_line=formula).strip()
+        if not text:
+            raise ValueError(f'{u.label}: empty table cell rectangle {box}')
+        texts.append(text)
+    return (' ' if formula else ' — ').join(texts)
+
+
+def ledger_rows(u, spec, units=None, scheme=None):
     """Rows for a unit from its ledger entry (see the module docstring). In a split card (Sitting._ledger_split) a
     row's opts may name another unit whose lines it reads, {'unit': 'Q12(b)(iii)'}: a roman printed inline in the
     part's sentence, its rows merged into the part (`units`: those units by label)."""
@@ -189,6 +206,11 @@ def ledger_rows(u, spec, units=None):
             sels, claim, steps = item[1], item[2], item[3]
 
             def one(x):
+                if isinstance(x, dict) and 'cells' in x:
+                    return _table_cells(scheme, u, x['page'], x['cells'])
+                if isinstance(x, dict) and 'region' in x:
+                    source = units[x['unit']] if x.get('unit') else u
+                    return _table_cells(scheme, source, x['page'], x['region'], formula=True, glyphs=x.get('glyphs'))
                 # (F8) An option may be a line of another part of the same letter, {'unit': 'Q12(b)', 'line': 3}: one
                 # closing ("first correct…9, second correct…3") prices answers the scheme prints under two parts,
                 # "State (i) one physical property of CO₂," (a further ask of Q12(b)) and "(ii) one chemical property
@@ -204,7 +226,12 @@ def ledger_rows(u, spec, units=None):
             lines = [one(x) for x in sels]
             # (The scheme's margin closing glued to a line, "... tasteless, etc  any one" (S4), is no option's words.)
             lines = [re.sub(r'\s+any\s+(?:one|two|three|four)\s*$', '', t) for t in lines]
-            if opts.get('sep'):
+            table_options = (all(isinstance(x, dict) and 'cells' in x for x in sels)
+                             or any(isinstance(x, dict) and 'region' in x for x in sels))
+            if table_options:
+                # Commas or alternatives inside a table cell stay in that option.
+                opt_list = lines
+            elif opts.get('sep'):
                 opt_list = []
                 for t in lines:
                     opt_list += [o.strip(' /') for o in re.split(r'\s*' + re.escape(opts['sep']) + r'\s*', PCC.strip_any(t))
@@ -212,6 +239,8 @@ def ledger_rows(u, spec, units=None):
             else:
                 opt_list = PCC.options_of(lines)
             r = {'kind': 'anyN', 'options': opt_list, 'claim': claim, 'steps': steps, 'lines': lines}
+            if table_options:
+                r['joined'] = True
             if any(isinstance(x, (list, tuple)) and any(isinstance(p, int) and isinstance(q, int) and q != p + 1
                                                         for p, q in zip(x, x[1:])) for x in sels):
                 # (R7) An option joining lines the scheme does not print together (2015 Ordinary Q3: the rays' line and
@@ -224,9 +253,22 @@ def ledger_rows(u, spec, units=None):
                 r['notes'] = [opts['note'] if not isinstance(opts['note'], int) else
                               [a for a in u.answers if a.note][opts['note']].text]
             rows.append(r)
+        elif kind in ('cells', 'region'):
+            # A completed table: select its printed row/column headers and
+            # answer cell by PDF rectangles. Each cell remains a scored row;
+            # the ledger supplies coordinates, never replacement answer text.
+            page, boxes, marks = item[1:4]
+            r = {'kind': 'point', 'text': _table_cells(scheme, u, page, boxes, formula=kind == 'region', glyphs=opts.get('glyphs')), 'marks': marks, 'joined': True}
+            if 'route' in opts:
+                r['route'] = opts['route']
+            if 'note' in opts:
+                r['notes'] = [opts['note']]
+            rows.append(r)
         elif kind == 'rp':
             # The answer printed INSIDE the scheme's reprint (a completed equation set over the paper's own).
             r = {'kind': 'point', 'text': _piece(u.reprint[item[1]][1], opts), 'marks': item[2]}
+            if 'route' in opts:
+                r['route'] = opts['route']
             if 'note' in opts:
                 r['notes'] = [opts['note']]
             rows.append(r)
@@ -252,6 +294,21 @@ def ledger_rows(u, spec, units=None):
             rows.append({'kind': 'unprinted', 'marks': item[1], 'note': item[2]})
         else:
             raise ValueError(f'{u.label}: unknown ledger row kind {kind!r}')
+        if 'permittedMarks' in opts:
+            # 2013 Higher Q9(e), scheme p23, explicitly prices the acid-only
+            # answer and the volume/significant-figure deductions. Keep these
+            # source-defined awards selectable; do not infer them elsewhere.
+            if not (scheme and scheme.year == 2013 and scheme.level == 'hl'
+                    and not scheme.deferred and home.label == 'Q9(e)' and kind in ('pt', 'crit')):
+                raise ValueError(f'{home.label}: explicit partial awards require the reviewed 2013 Higher Q9(e) source')
+            permitted = opts['permittedMarks']
+            cap = rows[-1].get('marks')
+            if (not isinstance(permitted, list) or not permitted
+                    or any(type(n) is not int for n in permitted)
+                    or permitted != sorted(set(permitted)) or permitted[0] != 0
+                    or permitted[-1] != cap):
+                raise ValueError(f'{home.label}: partial awards must be sorted, unique and include 0 and {cap}')
+            rows[-1]['permittedMarks'] = permitted
     return rows
 
 
@@ -321,7 +378,7 @@ class Sitting:
                     d.in_joint[u.key] = None
                     continue
                 if 'rows' in spec:
-                    d.rows[u.key] = ledger_rows(u, spec)
+                    d.rows[u.key] = ledger_rows(u, spec, scheme=d.scheme)
         self.problems = []
         self.cards = []
         self.md_extra = []    # row texts a ledger cut from a line (pieces), for the provenance gate
@@ -1362,7 +1419,7 @@ class Sitting:
                 self.problems.append(f'{u.label}: split card {j + 1}\'s words hold a mark the paper prints inside them')
                 return []
             card_rows, total = self._rows(u, ledger_rows(u, g, {**{x.label: x for x in d.units if x.key[:2] == u.key[:2]},
-                                                                **merged}) if g.get('rows') else [])
+                                                                **merged}, scheme=d.scheme) if g.get('rows') else [])
             if card_rows is None:
                 return []
             acc, first = 0, ti
@@ -1655,6 +1712,8 @@ class Sitting:
                         return None, 0
             if note:
                 row['contextNote'] = note
+            if 'permittedMarks' in r:
+                row.update(kind='criterion', permittedMarks=r['permittedMarks'])
             if r.get('route'):
                 row['route'] = r['route']
                 routes[r['route']] = routes.get(r['route'], 0) + worth
@@ -1667,7 +1726,10 @@ class Sitting:
         # sum, the split said in a note. The first route keeps its split. Nothing is dropped or divided.
         if len(out) > 6 and routes and all(r['kind'] != 'anyN' for r in out):
             order = list(dict.fromkeys(r['route'] for r in out if r.get('route')))
-            for name in reversed(order[1:]):
+            # This pending sitting still has seven rows after its alternative
+            # is joined. Its first route also keeps all printed component marks.
+            join_order = order if self.year == 2013 and self.level == 'hl' and u.label == 'Q9(e)' else order[1:]
+            for name in reversed(join_order):
                 if len(out) <= 6:
                     break
                 grp = [r for r in out if r.get('route') == name]
@@ -1679,6 +1741,18 @@ class Sitting:
                           'marks': sum(r['marks'] for r in grp), 'route': name,
                           'contextNote': ' '.join(notes + [f'The scheme prices this answer in parts: '
                                                            f'{" + ".join(str(r["marks"]) for r in grp)}.'])}
+                if self.year <= 2013:
+                    # The existing criterion-parts controls preserve every
+                    # printed award when alternative routes exceed six rows.
+                    # Gate to this pending batch; shipped sittings stay exact.
+                    awards = {0}
+                    for part in grp:
+                        awards = {n + a for n in awards for a in part.get('permittedMarks', [0, part['marks']])}
+                    joined.update(kind='criterion', permittedMarks=sorted(awards),
+                                  parts=[{'id': f'p{j}', 'verbatim': part['verbatim'],
+                                          'marks': part['marks'],
+                                          'permittedMarks': part.get('permittedMarks', [0, part['marks']])}
+                                         for j, part in enumerate(grp, 1)])
                 at = out.index(grp[0])
                 out = [r for r in out if r not in grp]
                 out.insert(at, joined)
@@ -1953,6 +2027,63 @@ HEADING_VOCAB = {
 # Asks whose heading was decided by READING the part (CARD-STANDARD 9: the crosswalk and the words gave a
 # heading the part does not ask about), each with what it asks. 11 Dec 2026, from the StudyClix parity check.
 FILING_READ = {
+    # Read each 2012/2013 ask, 15 Dec 2026: choose its own operation or
+    # concept, including where the surrounding question concerns a compound.
+    'pc-2012-hl-q2-iv': ('p-work-energy-power', 'calculates power during braking'),
+    'pc-2012-hl-q7-e': ('c-chemical-equations', 'converts gas volume at STP to a number of molecules'),
+    'pc-2012-hl-q7-l': ('c-chemical-equations', 'calculates percentage composition from a formula'),
+    'pc-2012-hl-q8-c-5': ('c-bonding-and-molecular-theory', 'explains the molecular dipole of ammonia'),
+    'pc-2012-hl-q10-b': ('c-electrochemistry-and-the-activity-series', 'compares metal reactivities with water'),
+    'pc-2012-hl-q10-c': ('c-oxidation-and-reduction', 'defines oxidation by electron transfer'),
+    'pc-2012-hl-q10-d-3': ('c-electrochemistry-and-the-activity-series', 'writes the two electrode reactions in electrolysis'),
+    'pc-2012-hl-q10-d-i': ('c-electrochemistry-and-the-activity-series', 'calculates charge passed during electrolysis'),
+    'pc-2012-hl-q10-d-ii': ('c-electrochemistry-and-the-activity-series', 'calculates magnesium deposited during electrolysis'),
+    'pc-2012-hl-q12-c-2': ('c-oxides', 'explains the amphoteric character of aluminium oxide'),
+    'pc-2012-hl-q12-c-i': ('c-chemical-equations', 'calculates amount of aluminium oxide in a reaction'),
+    'pc-2012-hl-q12-c-iii': ('c-chemical-equations', 'calculates product mass using reaction stoichiometry'),
+    'pc-2012-ol-q2-iv': ('p-force-mass-momentum', 'calculates the net accelerating force'),
+    'pc-2012-ol-q7-f': ('c-chemical-equations', 'calculates percentage composition from a formula'),
+    'pc-2012-ol-q7-k': ('c-electrochemistry-and-the-activity-series', 'orders metals by increasing activity'),
+    'pc-2012-ol-q7-l': ('c-oxides', 'gives an example of an amphoteric oxide'),
+    'pc-2012-ol-q8-c': ('c-bonding-and-molecular-theory', 'identifies the most electronegative element'),
+    'pc-2012-ol-q8-c-2': ('c-bonding-and-molecular-theory', 'explains why argon has no electronegativity value'),
+    'pc-2012-ol-q12-a-2': ('c-the-elements', 'describes magnesium at room temperature'),
+    'pc-2012-ol-q12-a-3': ('c-the-elements', 'describes bromine at room temperature'),
+    'pc-2012-ol-q12-a-4': ('c-the-elements', 'gives a use of magnesium'),
+    'pc-2012-ol-q12-b-v': ('c-the-elements', 'describes the test for oxygen'),
+    'pc-2012-ol-q12-b-vi': ('c-the-elements', 'gives a commercial use of oxygen'),
+    'pc-2013-hl-q5-c': ('p-current-electricity', 'calculates shower current from electrical power and voltage'),
+    'pc-2013-hl-q8-a': ('c-bonding-and-molecular-theory', 'draws electron transfer forming an ionic bond'),
+    'pc-2013-hl-q8-a-2': ('c-bonding-and-molecular-theory', 'describes the arrangement of ions in an ionic crystal'),
+    'pc-2013-hl-q10-e': ('c-electrochemistry-and-the-activity-series', 'observes the joined zinc and copper electrodes in acid'),
+    'pc-2013-hl-q10-f-i': ('c-oxidation-and-reduction', 'defines oxidation by electron transfer'),
+    'pc-2013-hl-q12-b-3': ('c-electrochemistry-and-the-activity-series', 'writes the cathode reaction in electrolysis'),
+    'pc-2013-hl-q12-d': ('c-thermochemistry', 'states Hess law'),
+    'pc-2013-hl-q12-d-3': ('c-oxides', 'compares the environmental effects of exhaust gases and their converted products'),
+    'pc-2013-ol-q1-a': ('p-speed-displacement-velocity', 'calculates distance from constant speed and time'),
+    'pc-2013-ol-q1-b': ('p-force-mass-momentum', 'calculates force from mass and acceleration'),
+    'pc-2013-ol-q7-c': ('c-bonding-and-molecular-theory', 'compares electronegativity values'),
+    'pc-2013-ol-q7-d': ('c-electrochemistry-and-the-activity-series', 'identifies a low-activity metal found free in nature'),
+    'pc-2013-ol-q7-e': ('c-bonding-and-molecular-theory', 'identifies a molecule with a dipole moment'),
+    'pc-2013-ol-q7-f': ('c-chemical-equations', 'calculates atom count from mass and the Avogadro constant'),
+    'pc-2013-ol-q7-g': ('c-chemical-equations', 'calculates percentage composition from a formula'),
+    'pc-2013-ol-q7-k': ('c-thermochemistry', 'states Hess law'),
+    'pc-2013-ol-q7-n': ('c-organic-chemistry', 'gives a use of ethanoic acid'),
+    'pc-2013-ol-q8-a-2': ('c-the-elements', 'gives the molecular formula of elemental chlorine, not a chloride'),
+    'pc-2013-ol-q8-a-3': ('c-bonding-and-molecular-theory', 'draws the electron arrangement of covalently bonded chlorine'),
+    'pc-2013-ol-q11-c-2': ('c-thermochemistry', 'calculates energy released on combustion'),
+    'pc-2013-ol-q12-a': ('c-organic-chemistry', 'describes ethanol at room temperature'),
+    'pc-2013-ol-q12-a-2': ('c-the-elements', 'describes sodium at room temperature'),
+    # Read against the 2013/2012 papers: organic structures and preparation are
+    # not filed under Chemical Equations merely because their ask says formula.
+    'pc-2013-hl-q11-d': ('c-organic-chemistry', 'reagents and reaction for preparing ethyne'),
+    'pc-2013-hl-q7-l': ('c-organic-chemistry', 'water connection on a Liebig condenser used in preparation'),
+    'pc-2013-hl-q7-n': ('c-organic-chemistry', 'ultraviolet initiation of methane chlorination'),
+    'pc-2013-hl-q7-o': ('c-organic-chemistry', 'molecular structure of the ester methyl ethanoate'),
+    'pc-2013-ol-q7-o': ('c-organic-chemistry', 'chemical formula of benzene'),
+    'pc-2012-hl-q11-i': ('c-organic-chemistry', 'name and structural formula of ethyl ethanoate'),
+    'pc-2012-hl-q7-n': ('c-organic-chemistry', 'methane substitution with chlorine in sunlight'),
+    'pc-2012-ol-q11-iv': ('c-organic-chemistry', 'structural formula of butane'),
     'pc-2023-hl-q7-k': ('c-electrochemistry-and-the-activity-series',
                         'orders metals by how readily they give up electrons: the activity series'),
     'pc-2024-hl-q7-m': ('c-electrochemistry-and-the-activity-series', 'what rusting (corrosion) needs'),
