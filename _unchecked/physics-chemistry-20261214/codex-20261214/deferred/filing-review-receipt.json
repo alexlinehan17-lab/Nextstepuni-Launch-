@@ -1,0 +1,13 @@
+{
+  "status": "Personal first filing review complete; production not changed",
+  "cards": 144,
+  "topicRepairsProposed": 19,
+  "sourceSha256": "ccb41184068fb15f3cd722e08cd816485c9b36a68047df887fd3baa32c68c730",
+  "questionRowsAndMarksChanged": false,
+  "pending": [
+    "Compare proposed headings with canonical filing output",
+    "Lift topic repairs into deferred source ledger and verify exact expected generation",
+    "Actual app acceptance after ordinary deferred generation",
+    "Alex decision on linked indicator card remains pending and unapplied"
+  ]
+}

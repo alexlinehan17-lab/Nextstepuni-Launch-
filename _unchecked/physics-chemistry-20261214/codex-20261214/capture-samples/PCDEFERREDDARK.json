@@ -1,0 +1,421 @@
+{
+  "what": "2022 deferred Physics and Chemistry: all33 figures,12 source cuts and high-risk scoring/context controls. Indicator pair stays separate pending Alex decision.",
+  "cards": [
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q1-c",
+      "show": "revealed",
+      "why": "Watt partial awards0/3/5/6 and printed typo note",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q1-g",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q1-l",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q1-m",
+      "show": "revealed",
+      "why": "Reviewed printed-source cut: complete context, formulae and own ask",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q10-a-2",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q10-a-3",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q10-b-i",
+      "show": "revealed",
+      "why": "Strong-acid/weak-base indicator; user exception decision still pending",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q10-b-ii",
+      "show": "revealed",
+      "why": "Weak-acid/strong-base indicator; user exception decision still pending",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q11-b",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q11-b-2",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q11-b-3",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q11-b-4",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q11-c",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q11-c-2",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q11-d-i",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q11-d-ii",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q12-a-4",
+      "show": "revealed",
+      "why": "Matched molecule and shape5+1 tariff",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q12-b",
+      "show": "revealed",
+      "why": "Linked compound tariff3x6 then4x1",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q12-d-2",
+      "show": "revealed",
+      "why": "Both12-mark thermochemistry calculation methods",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q2-3",
+      "show": "revealed",
+      "why": "Reviewed printed-source cut: complete context, formulae and own ask",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q2-iii",
+      "show": "revealed",
+      "why": "Reviewed printed-source cut: complete context, formulae and own ask",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q2-iv",
+      "show": "revealed",
+      "why": "Reviewed printed-source cut: complete context, formulae and own ask",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q2-v",
+      "show": "revealed",
+      "why": "Reviewed printed-source cut: complete context, formulae and own ask",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q2-vi",
+      "show": "revealed",
+      "why": "Reviewed printed-source cut: complete context, formulae and own ask",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q3-iv",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q3-v",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q3-vi",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q3-vii",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q4-d",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q5-a",
+      "show": "revealed",
+      "why": "Alternative ampere definitions and partial component controls",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q5-a-2",
+      "show": "revealed",
+      "why": "Ohm-law alternatives and temperature-condition partial awards",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q5-a-3",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q5-b",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q6-a-ii",
+      "show": "revealed",
+      "why": "Measurements and formula-only partial credit in two routes",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q6-b-3",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q6-b-4",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q6-c",
+      "show": "revealed",
+      "why": "Momentum definition alternatives with component controls",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q6-c-3",
+      "show": "revealed",
+      "why": "Reviewed printed-source cut: complete context, formulae and own ask",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q6-c-i",
+      "show": "revealed",
+      "why": "Reviewed printed-source cut: complete context, formulae and own ask",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q6-c-ii",
+      "show": "revealed",
+      "why": "Reviewed printed-source cut: complete context, formulae and own ask",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q7-a",
+      "show": "revealed",
+      "why": "First correct5/second correct1 definition",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q7-e",
+      "show": "revealed",
+      "why": "Reviewed printed-source cut: complete context, formulae and own ask",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q7-f",
+      "show": "revealed",
+      "why": "Reviewed printed-source cut: complete context, formulae and own ask",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q7-j",
+      "show": "revealed",
+      "why": "Conjugate-pair charge deductions",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q7-n",
+      "show": "revealed",
+      "why": "Reviewed printed-source cut: complete context, formulae and own ask",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q7-q",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q7-r",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q8-a",
+      "show": "revealed",
+      "why": "Joined electronic configuration/energy-level/orbital tariff",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q8-b-i",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q8-b-ii",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q8-b-iii",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    },
+    {
+      "subject": "physics-and-chemistry",
+      "level": "higher",
+      "card": "pc-2022-hl-deferred-q9-b-iii",
+      "show": "revealed",
+      "why": "Every newly rendered question/solution figure and its full source context",
+      "theme": "dark"
+    }
+  ]
+}

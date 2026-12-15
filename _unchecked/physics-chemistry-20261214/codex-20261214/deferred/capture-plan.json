@@ -1,0 +1,9 @@
+{
+  "status": "Prepared, not captured",
+  "cards": 52,
+  "deviceThemeViews": 208,
+  "coversAllFigureCards": 28,
+  "allReviewedCutCards": 12,
+  "sourceCardsSha256": "ccb41184068fb15f3cd722e08cd816485c9b36a68047df887fd3baa32c68c730",
+  "pending": "Refresh if Alex indicator decision changes card IDs; copy samples and run only after canonical deferred generation."
+}

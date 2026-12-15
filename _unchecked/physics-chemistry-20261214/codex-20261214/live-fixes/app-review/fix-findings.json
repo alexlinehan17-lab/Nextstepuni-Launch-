@@ -4,5 +4,17 @@
     "finding": "Complete source cells/labels and correct own ask are present, but the question line shares the full-width diagram stack and renders small on phone. Split the exact own source ask into its own tighter region while retaining complete diagram/context. No shared UI/style change.",
     "observedPair": "PCLIVEPREVIEW-pc-2025-hl-q10-b-iv",
     "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  },
+  "pc-2025-hl-q11-b-iii": {
+    "status": "Source refinement preparation owed; preserve active preview until current captures finish",
+    "finding": "Actual app shows prior-context fragment without Draw and own question too small on phone. Include complete printed reference to prior structures and tighten own ask. No scoring change.",
+    "observedPair": "PCLIVEPREVIEW-pc-2025-hl-q11-b-iii",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a"
+  },
+  "pc-2025-hl-q11-b-ii": {
+    "status": "Expanded source-question figure queued for boundary and visual review",
+    "finding": "Actual original PNG ends on the bottom border of the reaction boxes. Expand only this card question figure from[85,436,502,476] to[83,436,504,482], preserving full diagram and text.",
+    "previewCommit": "859a766cc5b6fc80fb96faa244fa20ece1d09d5a",
+    "sourceReview": "live-cut-review/app-refinements-q11-review/question-figure-receipt.json"
   }
 }

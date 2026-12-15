@@ -1,0 +1,578 @@
+{
+  "pc-2022-hl-deferred-q1-a": [
+    "p-speed-displacement-velocity",
+    "The ask distinguishes speed from velocity, rather than asking general vector examples."
+  ],
+  "pc-2022-hl-deferred-q1-b": [
+    "p-gravitation",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-gravitation."
+  ],
+  "pc-2022-hl-deferred-q1-c": [
+    "p-work-energy-power",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-work-energy-power."
+  ],
+  "pc-2022-hl-deferred-q2-ii": [
+    "p-work-energy-power",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-work-energy-power."
+  ],
+  "pc-2022-hl-deferred-q2-vi": [
+    "p-work-energy-power",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-work-energy-power."
+  ],
+  "pc-2022-hl-deferred-q1-d": [
+    "p-heat",
+    "Gas-particle kinetic assumptions belong to heat, not conservation of momentum."
+  ],
+  "pc-2022-hl-deferred-q1-e": [
+    "p-heat",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat."
+  ],
+  "pc-2022-hl-deferred-q4-a": [
+    "p-heat",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat."
+  ],
+  "pc-2022-hl-deferred-q4-a-2": [
+    "p-heat",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat."
+  ],
+  "pc-2022-hl-deferred-q4-a-3": [
+    "p-heat",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat."
+  ],
+  "pc-2022-hl-deferred-q4-b": [
+    "p-heat",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat."
+  ],
+  "pc-2022-hl-deferred-q4-c": [
+    "p-heat",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat."
+  ],
+  "pc-2022-hl-deferred-q4-c-2": [
+    "p-heat",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat."
+  ],
+  "pc-2022-hl-deferred-q4-c-3": [
+    "p-heat",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat."
+  ],
+  "pc-2022-hl-deferred-q4-d": [
+    "p-heat",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-heat."
+  ],
+  "pc-2022-hl-deferred-q1-f": [
+    "p-reflection-and-mirrors",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-reflection-and-mirrors."
+  ],
+  "pc-2022-hl-deferred-q1-g": [
+    "p-reflection-and-mirrors",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-reflection-and-mirrors."
+  ],
+  "pc-2022-hl-deferred-q1-h": [
+    "p-light-waves-and-particles",
+    "Sound wave nature uses the existing combined-subject waves heading; no sound heading exists."
+  ],
+  "pc-2022-hl-deferred-q1-i": [
+    "p-light-waves-and-particles",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles."
+  ],
+  "pc-2022-hl-deferred-q1-j": [
+    "p-light-waves-and-particles",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles."
+  ],
+  "pc-2022-hl-deferred-q1-k": [
+    "p-light-waves-and-particles",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles."
+  ],
+  "pc-2022-hl-deferred-q1-p": [
+    "p-light-waves-and-particles",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles."
+  ],
+  "pc-2022-hl-deferred-q6-a-i": [
+    "p-light-waves-and-particles",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles."
+  ],
+  "pc-2022-hl-deferred-q6-a-ii": [
+    "p-light-waves-and-particles",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles."
+  ],
+  "pc-2022-hl-deferred-q6-a-iii": [
+    "p-light-waves-and-particles",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles."
+  ],
+  "pc-2022-hl-deferred-q6-a": [
+    "p-light-waves-and-particles",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-light-waves-and-particles."
+  ],
+  "pc-2022-hl-deferred-q1-l": [
+    "p-conductors-insulators-and-electric-fields",
+    "The conductor is electrically charged; the word conductor does not mean heat conduction here."
+  ],
+  "pc-2022-hl-deferred-q6-b-3": [
+    "p-conductors-insulators-and-electric-fields",
+    "The own ask is the electric-field pattern; the capacitor is its physical setting."
+  ],
+  "pc-2022-hl-deferred-q1-m": [
+    "p-current-electricity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity."
+  ],
+  "pc-2022-hl-deferred-q5-a": [
+    "p-current-electricity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity."
+  ],
+  "pc-2022-hl-deferred-q5-a-2": [
+    "p-current-electricity",
+    "Ohm law belongs to current electricity despite the old potential-difference topic crosswalk."
+  ],
+  "pc-2022-hl-deferred-q5-a-3": [
+    "p-current-electricity",
+    "The metallic-conductor experiment verifies current-voltage proportionality."
+  ],
+  "pc-2022-hl-deferred-q5-b": [
+    "p-current-electricity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity."
+  ],
+  "pc-2022-hl-deferred-q5-b-2": [
+    "p-current-electricity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity."
+  ],
+  "pc-2022-hl-deferred-q5-b-3": [
+    "p-current-electricity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity."
+  ],
+  "pc-2022-hl-deferred-q5-b-4": [
+    "p-current-electricity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity."
+  ],
+  "pc-2022-hl-deferred-q5-c": [
+    "p-current-electricity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-current-electricity."
+  ],
+  "pc-2022-hl-deferred-q1-n": [
+    "p-electromagnetic-induction-ac-dc-transformers",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-electromagnetic-induction-ac-dc-transformers."
+  ],
+  "pc-2022-hl-deferred-q1-o": [
+    "p-electromagnetic-induction-ac-dc-transformers",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-electromagnetic-induction-ac-dc-transformers."
+  ],
+  "pc-2022-hl-deferred-q1-q": [
+    "p-radioactivity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity."
+  ],
+  "pc-2022-hl-deferred-q1-r": [
+    "p-radioactivity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity."
+  ],
+  "pc-2022-hl-deferred-q6-d": [
+    "p-radioactivity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity."
+  ],
+  "pc-2022-hl-deferred-q6-d-i": [
+    "p-radioactivity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity."
+  ],
+  "pc-2022-hl-deferred-q6-d-ii": [
+    "p-radioactivity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity."
+  ],
+  "pc-2022-hl-deferred-q6-d-iii": [
+    "p-radioactivity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity."
+  ],
+  "pc-2022-hl-deferred-q6-d-2": [
+    "p-radioactivity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity."
+  ],
+  "pc-2022-hl-deferred-q6-d-3": [
+    "p-radioactivity",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-radioactivity."
+  ],
+  "pc-2022-hl-deferred-q2-i": [
+    "p-force-mass-momentum",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum."
+  ],
+  "pc-2022-hl-deferred-q2": [
+    "p-force-mass-momentum",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum."
+  ],
+  "pc-2022-hl-deferred-q2-2": [
+    "p-force-mass-momentum",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum."
+  ],
+  "pc-2022-hl-deferred-q2-3": [
+    "p-force-mass-momentum",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum."
+  ],
+  "pc-2022-hl-deferred-q2-iii": [
+    "p-force-mass-momentum",
+    "Weight and resultant force are Newtonian force calculations, not a vector/scalar definition."
+  ],
+  "pc-2022-hl-deferred-q6-c": [
+    "p-force-mass-momentum",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum."
+  ],
+  "pc-2022-hl-deferred-q6-c-2": [
+    "p-force-mass-momentum",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum."
+  ],
+  "pc-2022-hl-deferred-q6-c-i": [
+    "p-force-mass-momentum",
+    "Velocity is found from the supplied momentum; retain the momentum heading."
+  ],
+  "pc-2022-hl-deferred-q6-c-ii": [
+    "p-force-mass-momentum",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum."
+  ],
+  "pc-2022-hl-deferred-q6-c-3": [
+    "p-force-mass-momentum",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-force-mass-momentum."
+  ],
+  "pc-2022-hl-deferred-q2-iv": [
+    "p-acceleration",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-acceleration."
+  ],
+  "pc-2022-hl-deferred-q2-v": [
+    "p-acceleration",
+    "The elapsed-time calculation uses uniform acceleration from rest."
+  ],
+  "pc-2022-hl-deferred-q3-i": [
+    "p-refraction-and-lenses",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses."
+  ],
+  "pc-2022-hl-deferred-q3-ii": [
+    "p-refraction-and-lenses",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses."
+  ],
+  "pc-2022-hl-deferred-q3-iii": [
+    "p-refraction-and-lenses",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses."
+  ],
+  "pc-2022-hl-deferred-q3-iv": [
+    "p-refraction-and-lenses",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses."
+  ],
+  "pc-2022-hl-deferred-q3-v": [
+    "p-refraction-and-lenses",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses."
+  ],
+  "pc-2022-hl-deferred-q3-vi": [
+    "p-refraction-and-lenses",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses."
+  ],
+  "pc-2022-hl-deferred-q3-vii": [
+    "p-refraction-and-lenses",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-refraction-and-lenses."
+  ],
+  "pc-2022-hl-deferred-q6-b": [
+    "p-capacitor-and-capacitance",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-capacitor-and-capacitance."
+  ],
+  "pc-2022-hl-deferred-q6-b-2": [
+    "p-capacitor-and-capacitance",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-capacitor-and-capacitance."
+  ],
+  "pc-2022-hl-deferred-q6-b-4": [
+    "p-capacitor-and-capacitance",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to p-capacitor-and-capacitance."
+  ],
+  "pc-2022-hl-deferred-q7-a": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q7-b": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q7-c": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q7-d": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q8-a-i": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q8-a-ii": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q8-a-iii": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q8-a-iv": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q8-a": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q8-a-2": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q8-a-3": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q8-b": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q8-b-i": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q8-b-ii": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q8-b-iii": [
+    "c-atomic-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-atomic-theory."
+  ],
+  "pc-2022-hl-deferred-q7-e": [
+    "c-the-elements",
+    "Identifies a group of metallic elements with valency two."
+  ],
+  "pc-2022-hl-deferred-q9-a-2": [
+    "c-the-elements",
+    "The own ask is properties of transition elements."
+  ],
+  "pc-2022-hl-deferred-q7-f": [
+    "c-bonding-and-molecular-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-bonding-and-molecular-theory."
+  ],
+  "pc-2022-hl-deferred-q7-g": [
+    "c-bonding-and-molecular-theory",
+    "Electronegativity is defined through attraction for shared bonding electrons."
+  ],
+  "pc-2022-hl-deferred-q12-a": [
+    "c-bonding-and-molecular-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-bonding-and-molecular-theory."
+  ],
+  "pc-2022-hl-deferred-q12-a-2": [
+    "c-bonding-and-molecular-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-bonding-and-molecular-theory."
+  ],
+  "pc-2022-hl-deferred-q12-a-3": [
+    "c-bonding-and-molecular-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-bonding-and-molecular-theory."
+  ],
+  "pc-2022-hl-deferred-q12-a-4": [
+    "c-bonding-and-molecular-theory",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-bonding-and-molecular-theory."
+  ],
+  "pc-2022-hl-deferred-q12-b": [
+    "c-bonding-and-molecular-theory",
+    "The published first-three-at-six/next-four-at-one tariff requires one linked card. Its compound classification, ionic crystal structure and molecular polarity sit together under bonding; no artificial split or new tariff."
+  ],
+  "pc-2022-hl-deferred-q7-h": [
+    "c-chemical-equations",
+    "The mole definition belongs with quantitative chemical equations in the existing heading set."
+  ],
+  "pc-2022-hl-deferred-q7-i": [
+    "c-chemical-equations",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations."
+  ],
+  "pc-2022-hl-deferred-q7-m": [
+    "c-chemical-equations",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations."
+  ],
+  "pc-2022-hl-deferred-q7-n": [
+    "c-chemical-equations",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations."
+  ],
+  "pc-2022-hl-deferred-q12-c-i": [
+    "c-chemical-equations",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations."
+  ],
+  "pc-2022-hl-deferred-q12-c-ii": [
+    "c-chemical-equations",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations."
+  ],
+  "pc-2022-hl-deferred-q12-c-iii": [
+    "c-chemical-equations",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations."
+  ],
+  "pc-2022-hl-deferred-q12-c-iv": [
+    "c-chemical-equations",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-chemical-equations."
+  ],
+  "pc-2022-hl-deferred-q7-j": [
+    "c-acids-and-bases",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases."
+  ],
+  "pc-2022-hl-deferred-q7-k": [
+    "c-acids-and-bases",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases."
+  ],
+  "pc-2022-hl-deferred-q7-l": [
+    "c-acids-and-bases",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases."
+  ],
+  "pc-2022-hl-deferred-q10-a": [
+    "c-acids-and-bases",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases."
+  ],
+  "pc-2022-hl-deferred-q10-a-2": [
+    "c-acids-and-bases",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases."
+  ],
+  "pc-2022-hl-deferred-q10-a-3": [
+    "c-acids-and-bases",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases."
+  ],
+  "pc-2022-hl-deferred-q10-b": [
+    "c-acids-and-bases",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases."
+  ],
+  "pc-2022-hl-deferred-q10-b-i": [
+    "c-acids-and-bases",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases."
+  ],
+  "pc-2022-hl-deferred-q10-b-ii": [
+    "c-acids-and-bases",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases."
+  ],
+  "pc-2022-hl-deferred-q10-c-i": [
+    "c-acids-and-bases",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases."
+  ],
+  "pc-2022-hl-deferred-q10-c-ii": [
+    "c-acids-and-bases",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases."
+  ],
+  "pc-2022-hl-deferred-q10-c-iii": [
+    "c-acids-and-bases",
+    "The neutralisation equation belongs with this acid-base titration."
+  ],
+  "pc-2022-hl-deferred-q10-c-iv": [
+    "c-acids-and-bases",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-acids-and-bases."
+  ],
+  "pc-2022-hl-deferred-q7-o": [
+    "c-thermochemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-thermochemistry."
+  ],
+  "pc-2022-hl-deferred-q12-d": [
+    "c-thermochemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-thermochemistry."
+  ],
+  "pc-2022-hl-deferred-q12-d-2": [
+    "c-thermochemistry",
+    "The own ask is a heat-of-combustion calculation from formation enthalpies."
+  ],
+  "pc-2022-hl-deferred-q12-d-3": [
+    "c-thermochemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-thermochemistry."
+  ],
+  "pc-2022-hl-deferred-q7-p": [
+    "c-organic-chemistry",
+    "The distinguishing aldehyde/ketone test is organic chemistry."
+  ],
+  "pc-2022-hl-deferred-q7-q": [
+    "c-organic-chemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry."
+  ],
+  "pc-2022-hl-deferred-q7-r": [
+    "c-organic-chemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry."
+  ],
+  "pc-2022-hl-deferred-q11-a-i": [
+    "c-organic-chemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry."
+  ],
+  "pc-2022-hl-deferred-q11-a-ii": [
+    "c-organic-chemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry."
+  ],
+  "pc-2022-hl-deferred-q11-a": [
+    "c-organic-chemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry."
+  ],
+  "pc-2022-hl-deferred-q11-b": [
+    "c-organic-chemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry."
+  ],
+  "pc-2022-hl-deferred-q11-b-2": [
+    "c-organic-chemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry."
+  ],
+  "pc-2022-hl-deferred-q11-b-3": [
+    "c-organic-chemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry."
+  ],
+  "pc-2022-hl-deferred-q11-b-4": [
+    "c-organic-chemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry."
+  ],
+  "pc-2022-hl-deferred-q11-c": [
+    "c-organic-chemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry."
+  ],
+  "pc-2022-hl-deferred-q11-c-2": [
+    "c-organic-chemistry",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-organic-chemistry."
+  ],
+  "pc-2022-hl-deferred-q11-d-i": [
+    "c-organic-chemistry",
+    "Oxidation reagents and colour changes are for an organic alcohol conversion."
+  ],
+  "pc-2022-hl-deferred-q11-d-ii": [
+    "c-organic-chemistry",
+    "Names and draws the organic oxidation product."
+  ],
+  "pc-2022-hl-deferred-q9-a": [
+    "c-oxidation-and-reduction",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-oxidation-and-reduction."
+  ],
+  "pc-2022-hl-deferred-q9-a-iv": [
+    "c-oxidation-and-reduction",
+    "The own ask identifies the oxidised substance, so use oxidation and reduction."
+  ],
+  "pc-2022-hl-deferred-q9-a-3": [
+    "c-electrochemistry-and-the-activity-series",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series."
+  ],
+  "pc-2022-hl-deferred-q9-a-4": [
+    "c-electrochemistry-and-the-activity-series",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series."
+  ],
+  "pc-2022-hl-deferred-q9-a-i": [
+    "c-electrochemistry-and-the-activity-series",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series."
+  ],
+  "pc-2022-hl-deferred-q9-a-ii": [
+    "c-electrochemistry-and-the-activity-series",
+    "Sanding prepares metals for the activity-series displacement experiment."
+  ],
+  "pc-2022-hl-deferred-q9-a-iii": [
+    "c-electrochemistry-and-the-activity-series",
+    "The balanced equation describes the activity-series displacement experiment."
+  ],
+  "pc-2022-hl-deferred-q9-b": [
+    "c-electrochemistry-and-the-activity-series",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series."
+  ],
+  "pc-2022-hl-deferred-q9-b-i": [
+    "c-electrochemistry-and-the-activity-series",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series."
+  ],
+  "pc-2022-hl-deferred-q9-b-ii": [
+    "c-electrochemistry-and-the-activity-series",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series."
+  ],
+  "pc-2022-hl-deferred-q9-b-iii": [
+    "c-electrochemistry-and-the-activity-series",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series."
+  ],
+  "pc-2022-hl-deferred-q9-b-iv": [
+    "c-electrochemistry-and-the-activity-series",
+    "Read the complete own question, retained context and published rows; the assessed skill belongs to c-electrochemistry-and-the-activity-series."
+  ]
+}

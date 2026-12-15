@@ -1,0 +1,28 @@
+{
+  "pc-2025-hl-q11-b-iii": {
+    "regions": [
+      [
+        13,
+        0.0359,
+        0.4807,
+        0.9212,
+        0.5724
+      ],
+      [
+        13,
+        0.1394,
+        0.6105,
+        0.8283,
+        0.6318
+      ],
+      [
+        13,
+        0.1394,
+        0.6354,
+        0.6955,
+        0.6568
+      ]
+    ],
+    "why": "Preserve full reaction scheme. Keep the complete printed part(ii) sentence as necessary reference context for from(ii), including Draw; part(iii) remains the sole four-mark scored ask. Tight own-ask region improves phone readability without paraphrasing or changing rows."
+  }
+}
