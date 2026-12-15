@@ -217,8 +217,9 @@ def read(year, level):
             if inside(line, shapes['boxes']) or inside(line, shapes['strips']):
                 if STEP_PROMPT.match(line.text):
                     lines.append(line)
-                elif is_label(line) or any(is_label(k) and abs(k.y0 - line.y0) < 3 for k in lines[-1:]) and line.bold:
-                    # 2025 OL Q12(c) prints "(c)   Book Review" at the top of its own answer box.
+                elif is_label(line) or any(is_label(k) and abs(k.y0 - line.y0) < 3 for k in lines[-1:]):
+                    # 2025 OL Q12(c) prints "(c)   Book Review" at the top of its own answer box; 2022 HL Q3 prints
+                    # each sentence to be corrected beside its letter there ("(a)   I cannot except that ...").
                     lines.append(line)
                 continue
             if (len(line.text.split()) <= 4 and not line.text.endswith(('.', '?', '!')) and not line.text.startswith('•')

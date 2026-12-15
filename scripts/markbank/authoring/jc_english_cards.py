@@ -18,6 +18,8 @@ Card shapes (decided from the live types; see NOTES.md in the lane folder):
   tick-box part        question card, tariff fixed, the printed options as questionChoices, ONE row: the option
                        the scheme ticks, priced by "Award 2 marks for each correct answer" / "marks x 2".
   "Name of ..." part   question card, tariff fixed, one criterion row per "Name of X x N mark(s)" line.
+  capped matching      question card, tariff fixed, one anyN row: the scheme's table of matches as options, claim
+                       up to max / each of them ("Award each correct answer 2 marks up to a maximum of 10", 2022 HL Q7).
   impression / table   rubric card, system 'politics': one criterion per separately marked thing, its printed
                        bands (label, every mark the band prints), the expectation paragraphs as guidance; the
                        scheme's own answer sentences and indicative material in schemeGuidance, verbatim.
@@ -81,6 +83,15 @@ def join_lines(lines, verse=False):
             # a printed text to work on, set off by a blank line: no sentence of the ask starts lower-case
             # (2023 HL Q9 "tell me a story jane implored ..." under "... three lines of direct speech.")
             out += '\n\n' + t
+        elif prev.page == l.page and (l.x0 - prev.x0 > 20 and prev.text.endswith((',', ':'))
+                                      or prev.x0 - l.x0 > 20 and i > 1 and lines[i - 2].x0 < prev.x0 - 20):
+            # a quotation set off by indentation, and the ask resuming at the margin under it (2022 OL Q4
+            # "Deirdre Sullivan says," / "You can push yourself ..." / "Imagine you have had ...")
+            out += '\n' + t
+        elif prev.bold != l.bold or re.fullmatch(r'Dear [^,]{1,30},', prev.text):
+            # a set text printed in bold inside the ask, and a letter's salutation on its own line (2022 OL Q14
+            # "Dear Friend," / "Now that you have found this letter ..." / "Continue the letter.")
+            out += '\n' + t
         elif t.startswith(('•', '- ')) or verse or out.endswith(('’', ':')) and t[:1].isupper() or after_list:
             # a list item; or the instruction printed at the margin under a bullet list (2025 HL Q9 "Write the text ...")
             out += '\n' + t
@@ -113,6 +124,10 @@ def ack_for(paper_text_pages, key, kind='text'):
     "Text credits" (2025 HL) and "Text page 13, Name" / "Image on page 15 https://..." (2025 OL). A line that is
     only a web address gives that address, which the card leaves out."""
     under = False
+    if key.startswith('by:') and '&' in key:
+        # 2022 OL Section A prints messages by two authors, each credited on her own line
+        each = [ack_for(paper_text_pages, 'by:' + x, kind) for x in key[3:].split('&')]
+        return '; '.join(each) if all(x is not None for x in each) else None
     if key.startswith('by:'):
         # 2023 lists its texts by author with no page ("McGough, Roger. An Apology. Collected Poems. London: Penguin
         # Books, 2004"): the line that starts with the name, without the web address it ends on
@@ -120,7 +135,7 @@ def ack_for(paper_text_pages, key, kind='text'):
             if line.strip() in ACK_HEADS['text'] + ACK_HEADS['image']:
                 under = line.strip() in ACK_HEADS[kind]
             elif under and line.strip().startswith(key[3:]):
-                return re.sub(r'[:,]?\s*(?:https?://|www\.)\S*$|:\s*[\w-]+(?:\.[\w-]+)+$', '', line.strip())
+                return re.sub(r'\s+', ' ', re.sub(r'[:,]?\s*(?:https?://|www\.)\S*$|:\s*[\w-]+(?:\.[\w-]+)+$', '', line.strip()))
         return None
     page = key.split('.', 1)[1].strip()
     for i, line in enumerate(paper_text_pages):
@@ -133,8 +148,15 @@ def ack_for(paper_text_pages, key, kind='text'):
         if m:
             # 2023: "Image on page 22: Man in Hole (adapted from): www.washingtonpost.com", "Images on page 24:
             # shutterstock.com; stayglam.com": what stands before the addresses, or nothing when only addresses
-            pieces = [re.sub(r':?\s*(?:https?://|www\.)\S*$', '', x.strip()) for x in re.split(r'[;,]', m.group(1))]
-            return '; '.join(x for x in pieces if x and not re.fullmatch(r'[\w-]+(\.[\w-]+)+(/\S*)?', x))
+            # 2022 HL prints one address without its slashes ("https:rizandnorm.tumblr.com/..."); 2022 OL credits
+            # "World Book Day Ltd, 6 Bell Yard, London WC2A 2JR; kanturkcu.ie": the names keep their own commas
+            bits = re.split(r'(\s*[;,]\s*)', m.group(1))
+            kept = ''
+            for j in range(0, len(bits), 2):
+                piece = re.sub(r':?\s*(?:https?:/*|www\.)\S*$', '', bits[j].strip())
+                if piece and not re.fullmatch(r'[\w-]+(\.[\w-]+)+(/\S*)?', piece):
+                    kept += (bits[j - 1].strip() + ' ' if kept else '') + piece
+            return kept
         m = re.match(r'^(?:[Pp]\.\s*|Text page\s+|Image on page\s+)' + re.escape(page) + r'(?!\d)(?:\s+and\s+\d+)?'
                      r'\s*[,.]?\s*(.+)$', line.strip())
         if m:
@@ -168,8 +190,8 @@ def ack_for(paper_text_pages, key, kind='text'):
 
 def credit(ack):
     """The name an acknowledgement gives, or '' when it prints a web address only."""
-    if ack and ack.endswith('.\u201d'):
-        return ack + ' '  # 2023 OL: Hoban, Russell. \u201cSummer Goes.\u201d
+    if ack and ack.endswith(('.\u201d', '!\u201d', '?\u201d')):
+        return ack + ' '  # 2023 OL: Hoban, Russell. \u201cSummer Goes.\u201d; 2022 HL: Dr. Seuss. \u201cOh, the Places You\u2019ll Go!\u201d
     return '' if not ack or re.match(r'^(https?://|www\.)', ack) else ack.rstrip('.') + '. '
 
 
@@ -177,6 +199,9 @@ def build(year, crops_dir=None):
     sittings = json.load(open(SITTINGS))[str(year)]
     cards, leaves_out, refusals, question_tags = [], [], [], {}
     for level in ('higher', 'ordinary'):
+        # 2022: reading the Higher scheme and then the Ordinary paper in one process stops Python with no
+        # message (exit 133) unless MuPDF's store is emptied between them
+        fitz.TOOLS.store_shrink(100)
         cfg = sittings[level]
         tok = P.LEVEL_TOKEN[level]
         doc, pages, sections, questions, sources = P.census(year, level)
@@ -204,7 +229,20 @@ def build(year, crops_dir=None):
 
         def source_material(sec, address):
             spec = cfg['sources'][sec]
-            src = {'regions': [own_page(p) for p in spec['pages']]} if 'pages' in spec else src_regions[sec]
+            src = {'regions': [own_page(p) for p in spec['pages']]} if 'pages' in spec else src_regions.get(sec)
+            if 'cuts' in spec:
+                # 2022 HL Q7's poster fills page 16 under the question's own words, and its six film images and
+                # table fill page 17: each cut is [page, top, foot], so no other question's words come with it
+                src = {'regions': [{'p': p, 'y0': y0, 'y1': y1, 'w': pages[p - 1]['w'], 'h': pages[p - 1]['h']}
+                                   for p, y0, y1 in spec['cuts']]}
+            if 'inQuestion' in spec:
+                # 2022 OL Q12 prints its poem ("Books") inside the question, under one line of instruction and
+                # beside a picture: the poem and the picture are the source, cut from the question's own lines
+                body = next(x for x in questions if x['n'] == spec['inQuestion'])['stemLines'][spec['after']:]
+                pg = pages[body[0].page - 1]
+                top, foot = body[0].y0, body[-1].y1
+                foot = max([foot] + [r.y1 for r in pg['images'] if r.y0 < foot and r.y1 > top])
+                src = {'regions': [{'p': body[0].page, 'y0': top - 4, 'y1': foot, 'w': pg['w'], 'h': pg['h']}]}
             lifted(spec['title'], 'paper', f'{address} source title')
             ack = ack_for(ack_lines, spec['ack'], spec.get('ackKind', 'text'))  # 2023 OL credits its poster under Images only
             if ack is None:
@@ -218,6 +256,7 @@ def build(year, crops_dir=None):
             }
 
         by_ask = {(a['q'], a['label']): a for a in scheme['asks']}
+        in_question = {spec['inQuestion']: spec['after'] for spec in cfg['sources'].values() if 'inQuestion' in spec}
         own_text = {}
         scheme_doc = P.open_pdf(P.paper_path(year, level, 'markingschemes'))
         marks_by_q = {}
@@ -233,7 +272,10 @@ def build(year, crops_dir=None):
                 kind = S.kind(a)
                 # --- the ask's words, from the paper
                 if part:
-                    verse = (part['text'][0] if part['text'] else '').startswith('‘')
+                    first = part['text'][0] if part['text'] else ''
+                    # a quotation keeps its line breaks, unless the ask runs on after it on the same printed line
+                    # (2022 HL Q4(a) "‘it’s the greening ... gets to me.’ Do you think that this is a positive or a")
+                    verse = first.startswith('‘') and not re.search(r'’\s+[A-Z]', first)
                     text_lines = [P.Line(part['page'], (0, 0, 0, 0), t, False) for t in part['text']]
                     question_text = join_lines(text_lines, verse=verse)
                     lead = part.get('lead', 0)
@@ -243,7 +285,8 @@ def build(year, crops_dir=None):
                         LEADS[f'{SUBJECT}-{year}-{tok}-{address}'] = (join_lines(text_lines[:lead]),
                                                                        join_lines(text_lines[lead:], verse=verse))
                         question_text = '\n'.join(LEADS[f'{SUBJECT}-{year}-{tok}-{address}'])
-                    stem = join_lines(q['stemLines']) if q['stemLines'] else None
+                    stem_lines = q['stemLines'][:in_question.get(q['n'])]  # the poem printed in it is the source
+                    stem = join_lines(stem_lines) if stem_lines else None
                     rng = re.match(r'In the case of parts \(([a-h])\) to \(([a-h])\)', stem or '')
                     if rng and not rng.group(1) <= address.rsplit('-', 1)[-1] <= rng.group(2):
                         stem = None  # 2023 HL Q6: the tick instruction is for (a) to (c); (d) and (e) are not its
@@ -501,6 +544,22 @@ def build(year, crops_dir=None):
                     else:
                         extra = []
                     card = rubric_card
+                elif kind == 'capped':
+                    # 2022 HL Q7: "Award each correct answer 2 marks up to a maximum of 10 marks" over the scheme's
+                    # table of six matches. A student claims each match they made, up to the five the marks pay.
+                    c = a['capped']
+                    lifted(c['line'], 'scheme', f'{cid} price')
+                    opts = []
+                    for name, number in c['rows']:
+                        lifted(f'{name} {number}', 'scheme', f'{cid} match')
+                        opts.append(f'{name} \u2014 {number}')
+                    if c['max'] % c['each'] or c['max'] // c['each'] > len(opts):
+                        refusals.append(f'{cid}: {c["max"]} is not a whole number of {c["each"]}-mark matches')
+                    rows = [{'id': f'{address}-1', 'kind': 'anyN', 'verbatim': ' / '.join(opts), 'marks': None,
+                             'group': {'claimMax': c['max'] // c['each'], 'perOption': c['each'], 'options': opts}}]
+                    total = c['max']
+                    card = dict(base, kind='question', totalMarks=total, tariffModel={'kind': 'fixed'}, rows=rows,
+                                schemePages=pages_used, qa=qa)
                 else:
                     refusals.append(f'{cid}: scheme block not read ({kind})')
                     continue
@@ -679,7 +738,9 @@ def join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat):
     if len(parts) < 2:
         refusals.append(f'{prefix}*: fewer than two parts to join')
         return
-    labels = [c['id'][len(prefix):] for c in parts]
+    # a part carded as its names and its grid (2022 OL Q13(a) "— name", "— theme": q13-a-1, q13-a-2) keeps its
+    # printed letter on the joined card
+    labels = [re.sub(r'-\d+$', '', c['id'][len(prefix):]) for c in parts]
     stems = {c.get('stem') for c in parts}
     if len(stems) != 1:
         refusals.append(f'{prefix}*: the parts print different instructions')
@@ -693,7 +754,7 @@ def join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat):
         return
     if whole:
         labels = foci
-    criteria, pages, notes, gates, own_notes = [], [], [], [], {}
+    criteria, pages, notes, gates, own_notes, shown = [], [], [], [], {}, set()
     for label, c in zip(labels, parts):
         gates += [g for g in c.get('qa', {}).get('gates', []) if g not in gates]
         # Each part's lines open with the part as the scheme reprints it ("(b) Describe what is interesting ..."),
@@ -704,6 +765,9 @@ def join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat):
             # the scheme reprints the part in words of its own (2024 HL Q4(a) "Using a novel or a play ..."): its line
             reprint = flat(c.get('_echoDiff', '').replace(' / ', ' '))
             heading = [f'({label}) {reprint}'] if reprint and flat(f'({label}) {reprint}') in scheme_flat else []
+        if label in shown:
+            heading = []
+        shown.add(label)
         if c['kind'] == 'question':
             for i, r in enumerate(c['rows'], 1):
                 criteria.append({'id': f'{label}-{i}', 'label': r['verbatim'], 'maxMarks': r['marks'],
@@ -720,13 +784,13 @@ def join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat):
         notes = [listed([f'({l})' for l, v in own_notes.items() if x in v]) + ': ' + x for x in notes]
     graded = [l for l, c in zip(labels, parts) if c['kind'] == 'rubric' and any(k.get('bands') for k in c['rubric']['criteria'])]
     ungraded = [(l, c['totalMarks']) for l, c in zip(labels, parts) if c['kind'] == 'rubric' and l not in graded]
-    later = listed([f'({l})' for l in labels[1:]])
-    note = JOIN_NOTE.format(later=later, verb='ask' if len(labels) > 2 else 'asks',
+    later = listed([f'({l})' for l in dict.fromkeys(labels) if l != labels[0]])
+    note = JOIN_NOTE.format(later=later, verb='ask' if len(set(labels)) > 2 else 'asks',
                             grids=listed([f'({l})' for l in graded]),
                             go='goes' if len(graded) == 1 else 'each go', its='its' if len(graded) == 1 else 'their')
     if parts[0]['kind'] != 'question':
         # (a) names nothing on a line of its own (2024 HL Q4, Q8): every part is a grid, and the later ones build on it
-        note = JOIN_GRIDS_NOTE.format(later=later, verb='build' if len(labels) > 2 else 'builds',
+        note = JOIN_GRIDS_NOTE.format(later=later, verb='build' if len(set(labels)) > 2 else 'builds',
                                       grids=listed([f'({l})' for l in graded]),
                                       go='goes' if len(graded) == 1 else 'each go', its='its' if len(graded) == 1 else 'their')
     if ungraded:
@@ -746,7 +810,7 @@ def join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat):
         'questionRef': f"{year} {tok.upper()} Q{n}" if whole else f"{year} {tok.upper()} Q{n}({labels[0]})\u2013({labels[-1]})",
         'questionText': first['questionText'] if whole else '\n'.join(
             (LEADS[c['id']][0] + '\n' if c['id'] in LEADS else '') + f"({l}) {LEADS.get(c['id'], (None, c['questionText']))[1]}"
-            for l, c in zip(labels, parts)),
+            for k, (l, c) in enumerate(zip(labels, parts)) if l not in labels[:k]),
         'kind': 'rubric', 'totalMarks': sum(c['totalMarks'] for c in parts),
         'rubric': {'system': 'french', 'taskRequirements': [], 'criteria': criteria, 'markingGuideNote': '',
                    'practiceNotes': [note] + notes},
@@ -788,9 +852,12 @@ def write_crops(year, leaves, cards, out_dir):
         doc = docs.setdefault(level, P.open_pdf(P.paper_path(year, level)))
         c = leaf['crop']
         pix = doc[c['p'] - 1].get_pixmap(dpi=110, clip=fitz.Rect(*c['box']))
-        path = os.path.join(out_dir, f"{leaf['card']}.png")
+        # a joined card keeps every part's crop: the first as the card, the rest numbered after it
+        k = len(paths.get(leaf['card'], []))
+        path = os.path.join(out_dir, f"{leaf['card']}{'-' + str(k + 1) if k else ''}.png")
         pix.save(path)
-        paths[leaf['card']] = path
+        paths.setdefault(leaf['card'], []).append(path)
+        leaf['cropPath'] = path
     # every source and picture region, once
     done = set()
     for card in cards:
@@ -899,9 +966,7 @@ def main():
         os.makedirs(os.path.dirname(p), exist_ok=True)
         open(p, 'w').write(text)
     if crops:
-        paths = write_crops(year, leaves, cards, crops)
-        for leaf in leaves:
-            leaf['cropPath'] = paths[leaf['card']]
+        write_crops(year, leaves, cards, crops)
     if lane:
         packet = [{'card': l['card'], 'level': l['level'], 'question': l['question'], 'stem': l['stem'], 'focus': l['focus'],
                    'choices': l['choices'], 'crop': l.get('cropPath'),
