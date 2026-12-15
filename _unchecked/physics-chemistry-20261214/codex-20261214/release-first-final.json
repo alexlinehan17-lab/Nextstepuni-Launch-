@@ -1,0 +1,84 @@
+{
+  "completedAt": "2026-12-15 09:58 UTC",
+  "release": {
+    "stage": "live",
+    "pr": 597,
+    "head": "3cf12e48a8b9baba451e99cc9d41b52d59755f26",
+    "at": "2026-12-15T09:57:52.666980+00:00",
+    "checks": {
+      "analyse": "SUCCESS",
+      "serving-review": "SUCCESS",
+      "browser-integration": "SUCCESS",
+      "verify-web": "SUCCESS",
+      "approved-design-parents": "SUCCESS",
+      "verify-functions": "SUCCESS",
+      "deploy-backend": "SKIPPED",
+      "deploy-hosting": "SKIPPED",
+      "CodeQL": "SUCCESS"
+    },
+    "weekly_used": 96.0,
+    "merge_sha": "f1b2b2dcc85c83e01e46b8556c9cc817455fc551",
+    "deploy_run": 49506183588,
+    "jobs": {
+      "verify-functions": "success",
+      "verify-web": "success",
+      "deploy-backend": "success",
+      "deploy-hosting": "success"
+    }
+  },
+  "configuration": {
+    "head": "3cf12e48a8b9baba451e99cc9d41b52d59755f26",
+    "main": "effa1741e582f2beee789e56f1cbf26993796ef0",
+    "branch": "codex/release-finished-20261215",
+    "sourceProof": "reviewed-source-parity.json",
+    "localPassed": 555,
+    "sparseAssetFailuresForFullCI": 2,
+    "pr": 597,
+    "url": "https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/597"
+  },
+  "reviewedSourceParity": {
+    "main": "effa1741e582f2beee789e56f1cbf26993796ef0",
+    "noAwardHead": "0d549b39199bbb045307bf9ca690586475351d4c",
+    "noAwardAcceptedPathsExact": 10,
+    "noAwardAcceptedImages": 8,
+    "upstreamClassicalSupportPreservedIn": [
+      "scripts/markbank/build-deck.mjs",
+      "types/markBank.ts"
+    ],
+    "branches": {
+      "origin/claude/mandarin-chinese-writing-reading-2022-20261214": {
+        "head": "e581454de282772dd0461495c73b5f0c6c445d5d",
+        "unchangedReviewedPaths": [
+          "scripts/markbank/authored/mandarin-chinese.json",
+          "components/MarkBank/cards/mandarin-chinese/higher.ts",
+          "components/MarkBank/cards/mandarin-chinese/ordinary.ts",
+          "components/MarkBank/cards/pictures/mandarin-chinese.json",
+          "data/atlasModel/mandarin-chinese.json"
+        ]
+      },
+      "origin/codex/shared-fixes-english-printed-census-20261215": {
+        "head": "2a2503c0470994d3e928dd79aec4fd574550ee5c",
+        "unchangedReviewedPaths": [
+          "scripts/markbank/authored/english-printed-census.json",
+          "scripts/markbank/authoring/english_printed.py",
+          "scripts/markbank/authoring/paper_census.py",
+          "scripts/markbank/authoring/reconcile.py",
+          "test/englishPrintedCensus.test.ts"
+        ]
+      }
+    },
+    "changedCoverageEntries": [
+      "english",
+      "mandarin-chinese"
+    ]
+  },
+  "previewBranch": "wip/pc-live-preview-20261215",
+  "previewHead": "90ab70798de64a201668c7244c4f01b0b77de357",
+  "previewNeverMerge": true,
+  "holds": {
+    "physicsChemistry2012_2013": "26 independent third readings",
+    "arabic2016": "five-card source check"
+  },
+  "weeklyUsagePercent": 96,
+  "nextOwner": "Claude release terminal after source gates"
+}

@@ -1,3 +1,17 @@
+## Release-first complete — 2026-12-15 09:58 UTC
+
+Finished work released together in PR597: https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/597. Combined head 3cf12e48a8b9baba451e99cc9d41b52d59755f26; current main effa1741e5 integrated once; normal protected squash f1b2b2dcc85c83e01e46b8556c9cc817455fc551. All required latest-head CI checks passed. Matching main Verify and deploy run 49506183588 passed verify-web, verify-functions, deploy-backend and deploy-hosting. PR595/596 closed as superseded. Only one watcher ran; it exited0. No repeated successful checks or SEC requests.
+Mandarin2022, no-award/reference reporting and English printed census are live. Reviewed source/display parity retained, generated outputs rebuilt; no hand-edited card. Local555checks passed; both sparse asset checks were covered by the successful full CI.
+PC live preview remains stopped at90ab70798de64a201668c7244c4f01b0b77de357 on NEVERMERGE wip/pc-live-preview-20261215; groups0–3 complete/group4 partial. Source/app/review checkpoints remain preserved. PC2012–13 still needs26third readings; Arabic2016 still needs its five-card check. No held batch was started or bypassed.
+Weekly usage96% atcompletion. Codex stops after this finished release. Next owner: Claude's release terminal, once the outstanding source gates are cleared. Exact next step: read this lane's preserved source checkpoints and obtain the missing independent readings before preparing any further release; do not restart the live-fix preview as part of this completed release task. Release proofs/config/status are in release-finished-20261215/; final snapshot record is release-first-final.json below.
+
+## Release-first checkpoint — 2026-12-15 08:35 UTC
+
+Preview cleanly stopped; code branch wip/pc-live-preview-20261215 remains NEVERMERGE at90ab70798de64a201668c7244c4f01b0b77de357; final PC backup pushed4df9ea37d8. No more PC captures/crops/reviews. Groups0–3 complete,group4 partial.
+Release terminal combined reviewed595/596/English without hand-editing any card: https://github.com/alexlinehan17-lab/Nextstepuni-Launch-/pull/597, head3cf12e48a8b9baba451e99cc9d41b52d59755f26, base maineffa1741e582f2beee789e56f1cbf26993796ef0. Generated outputs rebuilt once;555localchecks passed;two sparse asset checks require fullCI. Reviewed Mandarin/no-award/English source parity recorded in ../release-finished-20261215/reviewed-source-parity.json.
+One watcher release-finished-20261215/release-watch.py owns latest-headCI, normal protected merge and matching backend/hosting deployment. Read release-state.json when it completes; do not duplicate it. On failure inspect the failed job once; no successful-check rerun. Source holds unchanged:PC26thirdreadings,Arabicfive-cardcheck. At98%weeklyusage save/push/next-step/stop under RELEASE-FIRST-20261215.md.
+Exact next step: collect this watcher; if live, record release outcome and keep unfinished lanes held. If held, address its named failure only within remaining allowance, otherwise leave a concrete handoff for Claude's next release terminal.
+
 
 
 ## Source/scoring continuation — 2026-12-15 05:12 UTC
