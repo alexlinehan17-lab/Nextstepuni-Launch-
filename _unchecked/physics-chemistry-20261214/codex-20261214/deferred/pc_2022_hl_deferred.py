@@ -82,7 +82,7 @@ LEDGER.update({
   {'question':t(170),'stem':[],'rows':sum(([('crit',[7,8],3,{'piece':i,'route':str(i),'note':1,'permittedMarks':[0,2,3]}),
                                          ('pt',9,3,{'piece':i,'route':str(i)})] for i in [1,2,3]),[])},
   {'question':t(172,173),'stem':[],'rows':[('pt',10,3),('pt',[11,12],3)]+[('pt',i,3) for i in range(13,17)],
-   'solution':fig(12,(70,296,241,402),'The scheme circuit has a battery, variable resistor, ammeter in series and voltmeter across the metallic conductor.')}
+   'solution':fig(12,(70,296,241,391),'The scheme circuit has a battery, variable resistor, ammeter in series and voltmeter across the metallic conductor.')}
  ],'picture':False},
  'Q5(b)':{'split':[
   {'question':t(183),'stem':[t(176)],'rows':[('pt',i,3) for i in range(3)],
@@ -188,10 +188,10 @@ for _r in ['i','ii','iii']:
 LEDGER['Q7(q)']['question']=t(305)
 _EQ10=fig(10,(165,94,400,117),'The printed equilibrium is hydroxide ion plus ammonium ion in equilibrium with water plus ammonia, including the charges and states.')
 _WXYZ=fig(10,(398,438,554,651),'Figure 13: W bromobenzene, X benzene, Y ethanol and Z ethyne are shown as structures.')
-_WX=fig(10,(398,438,554,546),'Figure 13 rows W and X: a brominated benzene ring and a benzene ring.')
-_W=fig(10,(398,438,554,493),'Figure 13 row W: a benzene ring bonded to Br.')
-_Y=fig(10,(398,544,554,610),'Figure 13 row Y: a two-carbon alcohol with every atom and bond drawn.')
-_Z=fig(10,(398,608,554,635),'Figure 13 row Z: HC≡CH.')
+_WX=fig(10,(398,438,554,547),'Figure 13 rows W and X: a brominated benzene ring and a benzene ring.',holes=[(398,545.5,554,547)])
+_W=fig(10,(398,438,554,496),'Figure 13 row W: a benzene ring bonded to Br.',holes=[(398,494.4,554,496)])
+_Y=fig(10,(398,542,554,612),'Figure 13 row Y: a two-carbon alcohol with every atom and bond drawn.',holes=[(398,542,554,543.8),(398,610.3,554,612)])
+_Z=fig(10,(398,607,554,635),'Figure 13 row Z: HC≡CH.',holes=[(398,607,554,608.8)])
 LEDGER.update({
  'Q10(a)':{'split':[
   {'question':t(398),'stem':[],'rows':[('pt',0,6),('pt',1,6)]},
@@ -243,7 +243,7 @@ LEDGER.update({
  'Q12(b)(i)':{'skip':True,'note':'The complete 22-mark joint answer is held on Q12(b).'},
  'Q12(b)(ii)':{'skip':True,'note':'The complete 22-mark joint answer is held on Q12(b).'},
 })
-# Final Q12(d): text/coordinate draft from physical scheme page30; visual review still owed.
+# Final Q12(d): text/coordinate draft from physical scheme page30; visual source review completed 2026-12-15 00:01 UTC.
 _HEAT=t(514,515,516)
 _HEATDATA=t(518,519,520,521,522,523,524,525)
 LEDGER['Q12(d)']={'split':[
@@ -258,7 +258,18 @@ LEDGER['Q12(d)']={'split':[
 # Final partial-award audit against inspected source notes. Draft controls only.
 LEDGER['Q1(g)']['rows']=[('crit',0,6,{'note':0,'permittedMarks':[0,3,6]})]
 LEDGER['Q3(vi)']['split'][0]['rows'][-1]=('crit',2,3,{'note':0,'permittedMarks':[0,2,3]})
+LEDGER['Q3(vi)']['split'][1]['rows']=[
+ ('pt',3,3,{'route':'180-degree path'}),('pt',4,3,{'route':'180-degree path'}),
+ ('pt',5,3,{'route':'180-degree path'}),
+ reg(10,(88,40,393,58),3,route='90-degree partial',alone=True,
+     note='The scheme allows this alternative for 3 marks in all; it is not added to the 180-degree route.')]
 LEDGER['Q6(c)(i)']['rows']=[('crit',0,3,{'note':0,'permittedMarks':[0,2,3]})]
 LEDGER['Q8(a)(iv)']['split'][0]['note']=('The scheme also allows a diagram showing both the ground and excited states for 6 marks overall. '
  'This card holds the separately printed 3-mark excited-state part; the ground-state part has its own 3-mark card.')
 LEDGER['Q12(a)']['split'][0]['note']='The scheme prints δ²⁻ for the partially charged oxygen atom; that notation is retained as published.'
+# Keep necessary noun context without repeating a neighbouring ask.
+LEDGER['Q4(a)']['split'][1]['stem']=['the Celsius scale']
+LEDGER['Q4(a)']['split'][2]['stem']=['the Celsius scale']
+LEDGER['Q5(b)']['split'][2]['stem']=['a moving-coil galvanometer']
+LEDGER['Q8(a)']['split'][2]['stem']=['In terms of atomic structure, what is meant by']
+LEDGER['Q8(a)(vi)']['split'][1]['stem']=['a flame test on a salt of potassium']

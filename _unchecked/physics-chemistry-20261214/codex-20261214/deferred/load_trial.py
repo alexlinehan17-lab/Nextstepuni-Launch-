@@ -24,6 +24,10 @@ def load():
                     or permitted[-1] != cap):
                 raise ValueError(f'{home.label}: partial awards must be sorted, unique and include 0 and {cap}')
             rows[-1]['permittedMarks'] = permitted
+        if opts.get('alone'):
+            if not (scheme and scheme.deferred and scheme.year == 2022 and opts.get('route')):
+                raise ValueError(f'{home.label}: a partial-only route requires the 2022 deferred source and a route')
+            rows[-1]['alone'] = True
     return rows
 """
  assert code.count(old)==1;code=code.replace(old,new)
@@ -35,7 +39,27 @@ def load():
                 row['contextNote'] = note
             if 'permittedMarks' in r:
                 row.update(kind='criterion', permittedMarks=r['permittedMarks'])
+            if r.get('alone'):
+                row['alone'] = True
             if r.get('route'):
+"""
+ assert code.count(old)==1;code=code.replace(old,new)
+ old="""        if routes:
+            vals = set(routes.values())
+            if len(vals) != 1:
+                self.problems.append(f'{u.label}: routes pay {routes}')
+                return None, 0
+            total += vals.pop()
+"""
+ new="""        if routes:
+            alone = {name for name in routes if all(r.get('alone') for r in out if r.get('route') == name)}
+            vals = {value for name, value in routes.items() if name not in alone}
+            valid_partial = (not alone or (self.deferred and self.year == 2022 and len(vals) == 1
+                             and all(0 < routes[name] < next(iter(vals)) for name in alone)))
+            if len(vals) != 1 or not valid_partial:
+                self.problems.append(f'{u.label}: routes pay {routes}')
+                return None, 0
+            total += vals.pop()
 """
  assert code.count(old)==1;code=code.replace(old,new)
  old="""                if self.year <= 2013:

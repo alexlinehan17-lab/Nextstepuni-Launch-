@@ -1,0 +1,255 @@
+{
+  "pc-2022-hl-deferred-q1-m": {
+    "regions": [
+      [
+        2,
+        0.13,
+        0.7218,
+        0.63,
+        0.7458
+      ]
+    ],
+    "why": "Only the fuse question. The automatic cut included the section rubric and the unrelated conductor in Figure 2."
+  },
+  "pc-2022-hl-deferred-q2-3": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.1565,
+        0.84,
+        0.1957
+      ],
+      [
+        3,
+        0.13,
+        0.1963,
+        0.72,
+        0.2167
+      ]
+    ],
+    "why": "Excavator force and mass followed by this force-diagram ask. The photograph adds no data; definitions, laboratory experiment and later calculations are separate asks."
+  },
+  "pc-2022-hl-deferred-q2-iii": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.1565,
+        0.84,
+        0.1957
+      ],
+      [
+        3,
+        0.13,
+        0.2197,
+        0.63,
+        0.2411
+      ],
+      [
+        3,
+        0.13,
+        0.245,
+        0.63,
+        0.266
+      ]
+    ],
+    "why": "The complete mass/force context, Calculate and only the weight/resultant-force ask. Omit the decorative photograph and all neighbouring asks."
+  },
+  "pc-2022-hl-deferred-q2-iv": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.1565,
+        0.84,
+        0.1957
+      ],
+      [
+        3,
+        0.13,
+        0.2197,
+        0.63,
+        0.2411
+      ],
+      [
+        3,
+        0.13,
+        0.2696,
+        0.63,
+        0.291
+      ]
+    ],
+    "why": "The complete mass/force context, Calculate and only the acceleration ask. Omit the decorative photograph and all neighbouring asks."
+  },
+  "pc-2022-hl-deferred-q2-v": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.1565,
+        0.84,
+        0.1957
+      ],
+      [
+        3,
+        0.13,
+        0.2197,
+        0.63,
+        0.2411
+      ],
+      [
+        3,
+        0.13,
+        0.2936,
+        0.63,
+        0.3331
+      ]
+    ],
+    "why": "The complete mass/force context, Calculate and only the lift-time ask including 1.5 m. Omit the decorative photograph and neighbouring asks."
+  },
+  "pc-2022-hl-deferred-q2-vi": {
+    "regions": [
+      [
+        3,
+        0.13,
+        0.1565,
+        0.84,
+        0.1957
+      ],
+      [
+        3,
+        0.13,
+        0.2197,
+        0.63,
+        0.2411
+      ],
+      [
+        3,
+        0.13,
+        0.3358,
+        0.63,
+        0.3753,
+        [
+          [
+            0.569,
+            0.354,
+            0.63,
+            0.375
+          ]
+        ]
+      ]
+    ],
+    "why": "The complete mass/force context, Calculate and only the potential-energy ask including 1.5 m. Blank the shared 27-mark total, not the question; omit the decorative photograph."
+  },
+  "pc-2022-hl-deferred-q6-c-i": {
+    "regions": [
+      [
+        6,
+        0.18,
+        0.5338,
+        0.95,
+        0.677,
+        [
+          [
+            0.18,
+            0.667,
+            0.64,
+            0.677
+          ]
+        ]
+      ]
+    ],
+    "why": "The snooker-ball data, complete Figure 8/caption, Calculate and only the initial-velocity ask. Blank the start of the neighbouring momentum ask."
+  },
+  "pc-2022-hl-deferred-q6-c-ii": {
+    "regions": [
+      [
+        6,
+        0.18,
+        0.5338,
+        0.95,
+        0.677,
+        [
+          [
+            0.18,
+            0.646,
+            0.64,
+            0.677
+          ]
+        ]
+      ],
+      [
+        6,
+        0.18,
+        0.6666,
+        0.64,
+        0.6876
+      ]
+    ],
+    "why": "The snooker-ball data, complete Figure 8/caption, Calculate and only the rebounding-momentum ask. Blank the initial-velocity ask in the shared context piece."
+  },
+  "pc-2022-hl-deferred-q6-c-3": {
+    "regions": [
+      [
+        6,
+        0.18,
+        0.5338,
+        0.95,
+        0.677,
+        [
+          [
+            0.18,
+            0.624,
+            0.64,
+            0.677
+          ]
+        ]
+      ],
+      [
+        6,
+        0.18,
+        0.6879,
+        0.84,
+        0.7102
+      ]
+    ],
+    "why": "The snooker-ball data and complete Figure 8/caption followed only by the conservation/explanation ask. No earlier experiment, calculation asks or shared 12-mark total."
+  },
+  "pc-2022-hl-deferred-q7-e": {
+    "regions": [
+      [
+        7,
+        0.13,
+        0.2919,
+        0.67,
+        0.3308
+      ]
+    ],
+    "why": "Only the periodic-table group question. The Atomium photograph belongs to the next item and the rubric is not this ask."
+  },
+  "pc-2022-hl-deferred-q7-f": {
+    "regions": [
+      [
+        7,
+        0.18,
+        0.3898,
+        0.65,
+        0.4121
+      ]
+    ],
+    "why": "Only the metallic-bonding ask. The introductory landmark photograph supplies no required chemistry data; omit the section rubric and decorative image."
+  },
+  "pc-2022-hl-deferred-q7-n": {
+    "regions": [
+      [
+        7,
+        0.13,
+        0.628,
+        0.67,
+        0.7399
+      ]
+    ],
+    "why": "The complete PbCrO4 context, percentage-by-mass ask and atomic masses. The sunflower painting adds no chemical data; omit it and the section rubric."
+  }
+}

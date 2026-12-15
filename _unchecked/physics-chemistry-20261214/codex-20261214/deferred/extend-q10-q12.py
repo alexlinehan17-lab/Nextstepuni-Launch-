@@ -5,10 +5,10 @@ s += '''# Source-reviewed Q10–Q12 (scheme24–29, paper10–11); Q12(d) still 
 LEDGER['Q7(q)']['question']=t(305)
 _EQ10=fig(10,(165,94,400,117),'The printed equilibrium is hydroxide ion plus ammonium ion in equilibrium with water plus ammonia, including the charges and states.')
 _WXYZ=fig(10,(398,438,554,651),'Figure 13: W bromobenzene, X benzene, Y ethanol and Z ethyne are shown as structures.')
-_WX=fig(10,(398,438,554,546),'Figure 13 rows W and X: a brominated benzene ring and a benzene ring.')
-_W=fig(10,(398,438,554,493),'Figure 13 row W: a benzene ring bonded to Br.')
-_Y=fig(10,(398,544,554,610),'Figure 13 row Y: a two-carbon alcohol with every atom and bond drawn.')
-_Z=fig(10,(398,608,554,635),'Figure 13 row Z: HC≡CH.')
+_WX=fig(10,(398,438,554,547),'Figure 13 rows W and X: a brominated benzene ring and a benzene ring.',holes=[(398,545.5,554,547)])
+_W=fig(10,(398,438,554,496),'Figure 13 row W: a benzene ring bonded to Br.',holes=[(398,494.4,554,496)])
+_Y=fig(10,(398,542,554,612),'Figure 13 row Y: a two-carbon alcohol with every atom and bond drawn.',holes=[(398,542,554,543.8),(398,610.3,554,612)])
+_Z=fig(10,(398,607,554,635),'Figure 13 row Z: HC≡CH.',holes=[(398,607,554,608.8)])
 LEDGER.update({
  'Q10(a)':{'split':[
   {'question':t(398),'stem':[],'rows':[('pt',0,6),('pt',1,6)]},

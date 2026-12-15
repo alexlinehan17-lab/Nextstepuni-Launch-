@@ -10,39 +10,28 @@
     "physics-and-chemistry-2022-hl-deferred-q3-vi-scheme",
     "physics-and-chemistry-2022-hl-deferred-q3-vi-paper",
     "physics-and-chemistry-2022-hl-deferred-q3-vii-scheme",
-    "physics-and-chemistry-2022-hl-deferred-q3-vii-paper"
+    "physics-and-chemistry-2022-hl-deferred-q3-vii-paper",
+    "physics-and-chemistry-2022-hl-deferred-q4-d-paper",
+    "physics-and-chemistry-2022-hl-deferred-q5-b-paper",
+    "physics-and-chemistry-2022-hl-deferred-q6-b-3-scheme",
+    "physics-and-chemistry-2022-hl-deferred-q6-b-4-paper",
+    "physics-and-chemistry-2022-hl-deferred-q7-q-scheme",
+    "physics-and-chemistry-2022-hl-deferred-q7-r-paper",
+    "physics-and-chemistry-2022-hl-deferred-q8-b-i-paper",
+    "physics-and-chemistry-2022-hl-deferred-q8-b-ii-paper",
+    "physics-and-chemistry-2022-hl-deferred-q8-b-iii-paper",
+    "physics-and-chemistry-2022-hl-deferred-q9-b-iii-paper",
+    "physics-and-chemistry-2022-hl-deferred-q10-a-2-paper",
+    "physics-and-chemistry-2022-hl-deferred-q10-a-3-paper",
+    "physics-and-chemistry-2022-hl-deferred-q11-b-paper",
+    "physics-and-chemistry-2022-hl-deferred-q11-d-ii-scheme"
   ],
   "newOrChanged": [
-    [
-      "physics-and-chemistry-2022-hl-deferred-q4-d-paper",
-      {
-        "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q4-d-paper.png",
-        "md5": "bf4f1e317e5224fd12037f6458d188e2",
-        "alt": "Figure 5: a liquid-in-glass thermometer with a graduated scale.",
-        "lettersVisible": [],
-        "labelMeanings": [],
-        "questionRef": "2022 HL Q4(d) — Deferred sitting",
-        "year": 2022,
-        "level": "higher",
-        "attribution": "SEC Leaving Certificate Physics and Chemistry 2022 Higher Level examination paper — © State Examinations Commission",
-        "sourceDocument": "LC023ALP000EV.pdf",
-        "sourcePage": 4,
-        "sourceRect": [
-          122,
-          482,
-          492,
-          516
-        ]
-      },
-      [
-        "physics-and-chemistry-2022-hl-deferred-q4-d-paper"
-      ]
-    ],
     [
       "physics-and-chemistry-2022-hl-deferred-q5-a-3-scheme",
       {
         "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q5-a-3-scheme.png",
-        "md5": "1d2b7bf8b2d0e0437c6fd5bb8a046d90",
+        "md5": "df6b3b986d9186a8316a184b4efc31ac",
         "alt": "The scheme circuit has a battery, variable resistor, ammeter in series and voltmeter across the metallic conductor.",
         "lettersVisible": [],
         "labelMeanings": [],
@@ -56,7 +45,7 @@
           70,
           296,
           241,
-          402
+          391
         ],
         "solution": true
       },
@@ -65,240 +54,10 @@
       ]
     ],
     [
-      "physics-and-chemistry-2022-hl-deferred-q5-b-paper",
-      {
-        "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q5-b-paper.png",
-        "md5": "189ce266512758feeaec772a03b715f3",
-        "alt": "Figure 6: the moving-coil galvanometer with parts A, B and C labelled and poles N and S.",
-        "lettersVisible": [],
-        "labelMeanings": [],
-        "questionRef": "2022 HL Q5(b) — Deferred sitting — Name the parts labelled A, B and C",
-        "year": 2022,
-        "level": "higher",
-        "attribution": "SEC Leaving Certificate Physics and Chemistry 2022 Higher Level examination paper — © State Examinations Commission",
-        "sourceDocument": "LC023ALP000EV.pdf",
-        "sourcePage": 5,
-        "sourceRect": [
-          200,
-          167,
-          417,
-          363
-        ]
-      },
-      [
-        "physics-and-chemistry-2022-hl-deferred-q5-b-paper"
-      ]
-    ],
-    [
-      "physics-and-chemistry-2022-hl-deferred-q6-b-3-scheme",
-      {
-        "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q6-b-3-scheme.png",
-        "md5": "1b03a92d0d2bd2dc8a7f82aa42434ca4",
-        "alt": "The scheme shows opposite charges on two plates and field lines directed from positive to negative.",
-        "lettersVisible": [],
-        "labelMeanings": [],
-        "questionRef": "2022 HL Q6(b) — Deferred sitting — Draw the electrical field pattern between the plates",
-        "year": 2022,
-        "level": "higher",
-        "attribution": "SEC Leaving Certificate Physics and Chemistry 2022 Higher Level marking scheme — © State Examinations Commission",
-        "sourceDocument": "LC023ALP000EV.pdf",
-        "sourcePage": 15,
-        "sourceRect": [
-          67,
-          265,
-          134,
-          398
-        ],
-        "solution": true
-      },
-      [
-        "physics-and-chemistry-2022-hl-deferred-q6-b-3-scheme"
-      ]
-    ],
-    [
-      "physics-and-chemistry-2022-hl-deferred-q6-b-4-paper",
-      {
-        "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q6-b-4-paper.png",
-        "md5": "9729ec336e773304d28ad94d5100fffc",
-        "alt": "Figure 7: 4 μF and 2 μF capacitors in parallel, in series with a 3 μF capacitor and a 6 V supply.",
-        "lettersVisible": [],
-        "labelMeanings": [],
-        "questionRef": "2022 HL Q6(b) — Deferred sitting — Calculate the effective capacitance of the three capacitors",
-        "year": 2022,
-        "level": "higher",
-        "attribution": "SEC Leaving Certificate Physics and Chemistry 2022 Higher Level examination paper — © State Examinations Commission",
-        "sourceDocument": "LC023ALP000EV.pdf",
-        "sourcePage": 6,
-        "sourceRect": [
-          388,
-          231,
-          558,
-          376
-        ]
-      },
-      [
-        "physics-and-chemistry-2022-hl-deferred-q6-b-4-paper"
-      ]
-    ],
-    [
-      "physics-and-chemistry-2022-hl-deferred-q7-q-scheme",
-      {
-        "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q7-q-scheme.png",
-        "md5": "14629ef3d9866963eda94988ac96edd0",
-        "alt": "The scheme gives four equivalent drawings of the ester functional group, with C double-bonded to O and single-bonded to O.",
-        "lettersVisible": [],
-        "labelMeanings": [],
-        "questionRef": "2022 HL Q7(q) — Deferred sitting",
-        "year": 2022,
-        "level": "higher",
-        "attribution": "SEC Leaving Certificate Physics and Chemistry 2022 Higher Level marking scheme — © State Examinations Commission",
-        "sourceDocument": "LC023ALP000EV.pdf",
-        "sourcePage": 19,
-        "sourceRect": [
-          70,
-          458,
-          501,
-          561
-        ],
-        "solution": true
-      },
-      [
-        "physics-and-chemistry-2022-hl-deferred-q7-q-scheme"
-      ]
-    ],
-    [
-      "physics-and-chemistry-2022-hl-deferred-q7-r-paper",
-      {
-        "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q7-r-paper.png",
-        "md5": "fb15d4bc824802076dda0ba431a7cfc9",
-        "alt": "Figure 11: a central CH bonded to three CH₃ groups.",
-        "lettersVisible": [],
-        "labelMeanings": [],
-        "questionRef": "2022 HL Q7(r) — Deferred sitting",
-        "year": 2022,
-        "level": "higher",
-        "attribution": "SEC Leaving Certificate Physics and Chemistry 2022 Higher Level examination paper — © State Examinations Commission",
-        "sourceDocument": "LC023ALP000EV.pdf",
-        "sourcePage": 7,
-        "sourceRect": [
-          420,
-          623,
-          542,
-          724
-        ]
-      },
-      [
-        "physics-and-chemistry-2022-hl-deferred-q7-r-paper"
-      ]
-    ],
-    [
-      "physics-and-chemistry-2022-hl-deferred-q8-b-i-paper",
-      {
-        "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q8-b-i-paper.png",
-        "md5": "8269a43931d33d2930816f5fed793cad",
-        "alt": "The printed table lists first ionisation energies for neon, sodium, magnesium and aluminium, and atomic radii for the last three.",
-        "lettersVisible": [],
-        "labelMeanings": [],
-        "questionRef": "2022 HL Q8(b)(i) — Deferred sitting",
-        "year": 2022,
-        "level": "higher",
-        "attribution": "SEC Leaving Certificate Physics and Chemistry 2022 Higher Level examination paper — © State Examinations Commission",
-        "sourceDocument": "LC023ALP000EV.pdf",
-        "sourcePage": 8,
-        "sourceRect": [
-          122,
-          311,
-          474,
-          397
-        ]
-      },
-      [
-        "physics-and-chemistry-2022-hl-deferred-q8-b-i-paper",
-        "physics-and-chemistry-2022-hl-deferred-q8-b-ii-paper",
-        "physics-and-chemistry-2022-hl-deferred-q8-b-iii-paper"
-      ]
-    ],
-    [
-      "physics-and-chemistry-2022-hl-deferred-q9-b-iii-paper",
-      {
-        "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q9-b-iii-paper.png",
-        "md5": "a379821b7f7f0c4eba9be13ffab50454",
-        "alt": "Figure 12: heated molten lead(II) bromide with inert electrodes X and Y connected to the supply, X positive and Y negative.",
-        "lettersVisible": [],
-        "labelMeanings": [],
-        "questionRef": "2022 HL Q9(b)(iii) — Deferred sitting",
-        "year": 2022,
-        "level": "higher",
-        "attribution": "SEC Leaving Certificate Physics and Chemistry 2022 Higher Level examination paper — © State Examinations Commission",
-        "sourceDocument": "LC023ALP000EV.pdf",
-        "sourcePage": 9,
-        "sourceRect": [
-          251,
-          479,
-          405,
-          657
-        ]
-      },
-      [
-        "physics-and-chemistry-2022-hl-deferred-q9-b-iii-paper"
-      ]
-    ],
-    [
-      "physics-and-chemistry-2022-hl-deferred-q10-a-2-paper",
-      {
-        "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q10-a-2-paper.png",
-        "md5": "013d3fcf3c3908a7ddaa9c60f87efe67",
-        "alt": "The printed equilibrium is hydroxide ion plus ammonium ion in equilibrium with water plus ammonia, including the charges and states.",
-        "lettersVisible": [],
-        "labelMeanings": [],
-        "questionRef": "2022 HL Q10(a) — Deferred sitting — Identify the two bases in this equilibrium",
-        "year": 2022,
-        "level": "higher",
-        "attribution": "SEC Leaving Certificate Physics and Chemistry 2022 Higher Level examination paper — © State Examinations Commission",
-        "sourceDocument": "LC023ALP000EV.pdf",
-        "sourcePage": 10,
-        "sourceRect": [
-          165,
-          94,
-          400,
-          117
-        ]
-      },
-      [
-        "physics-and-chemistry-2022-hl-deferred-q10-a-2-paper",
-        "physics-and-chemistry-2022-hl-deferred-q10-a-3-paper"
-      ]
-    ],
-    [
-      "physics-and-chemistry-2022-hl-deferred-q11-b-paper",
-      {
-        "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q11-b-paper.png",
-        "md5": "1ff6187697ba228f00ee3f54946eca8b",
-        "alt": "Figure 13: W bromobenzene, X benzene, Y ethanol and Z ethyne are shown as structures.",
-        "lettersVisible": [],
-        "labelMeanings": [],
-        "questionRef": "2022 HL Q11(b) — Deferred sitting — Identify which one of the compounds in Figure",
-        "year": 2022,
-        "level": "higher",
-        "attribution": "SEC Leaving Certificate Physics and Chemistry 2022 Higher Level examination paper — © State Examinations Commission",
-        "sourceDocument": "LC023ALP000EV.pdf",
-        "sourcePage": 10,
-        "sourceRect": [
-          398,
-          438,
-          554,
-          651
-        ]
-      },
-      [
-        "physics-and-chemistry-2022-hl-deferred-q11-b-paper"
-      ]
-    ],
-    [
       "physics-and-chemistry-2022-hl-deferred-q11-b-2-paper",
       {
         "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q11-b-2-paper.png",
-        "md5": "520cc2692318451f20f43597d3d23d49",
+        "md5": "7b85d8bc2783bf3c2f1d5846e1840515",
         "alt": "Figure 13 row W: a benzene ring bonded to Br.",
         "lettersVisible": [],
         "labelMeanings": [],
@@ -312,7 +71,7 @@
           398,
           438,
           554,
-          493
+          496
         ]
       },
       [
@@ -323,7 +82,7 @@
       "physics-and-chemistry-2022-hl-deferred-q11-b-3-paper",
       {
         "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q11-b-3-paper.png",
-        "md5": "5fbd81049ae6f55b770649a071dc4575",
+        "md5": "0ac3525b616438c17a1d889bd8d42d96",
         "alt": "Figure 13 row Z: HC≡CH.",
         "lettersVisible": [],
         "labelMeanings": [],
@@ -335,7 +94,7 @@
         "sourcePage": 10,
         "sourceRect": [
           398,
-          608,
+          607,
           554,
           635
         ]
@@ -350,7 +109,7 @@
       "physics-and-chemistry-2022-hl-deferred-q11-b-4-paper",
       {
         "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q11-b-4-paper.png",
-        "md5": "a6d3a6e5ea1aef3a461b87e65a8d3b95",
+        "md5": "567b58dc824c274890af9501f8773bcc",
         "alt": "Figure 13 rows W and X: a brominated benzene ring and a benzene ring.",
         "lettersVisible": [],
         "labelMeanings": [],
@@ -364,7 +123,7 @@
           398,
           438,
           554,
-          546
+          547
         ]
       },
       [
@@ -375,7 +134,7 @@
       "physics-and-chemistry-2022-hl-deferred-q11-d-i-paper",
       {
         "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q11-d-i-paper.png",
-        "md5": "1f981af504e0750f9579265731906069",
+        "md5": "7cf0c8b9301f93a5c618c42d4ec06abb",
         "alt": "Figure 13 row Y: a two-carbon alcohol with every atom and bond drawn.",
         "lettersVisible": [],
         "labelMeanings": [],
@@ -387,40 +146,14 @@
         "sourcePage": 10,
         "sourceRect": [
           398,
-          544,
+          542,
           554,
-          610
+          612
         ]
       },
       [
         "physics-and-chemistry-2022-hl-deferred-q11-d-i-paper",
         "physics-and-chemistry-2022-hl-deferred-q11-d-ii-paper"
-      ]
-    ],
-    [
-      "physics-and-chemistry-2022-hl-deferred-q11-d-ii-scheme",
-      {
-        "src": "/exam-figures/physics-and-chemistry/markbank/physics-and-chemistry-2022-hl-deferred-q11-d-ii-scheme.png",
-        "md5": "183d6fa04e10dd74f32d2c1552ba2e6b",
-        "alt": "The scheme shows full structural formulas for ethanal and ethanoic acid, each with all C, O and H atoms and bonds.",
-        "lettersVisible": [],
-        "labelMeanings": [],
-        "questionRef": "2022 HL Q11(d)(ii) — Deferred sitting",
-        "year": 2022,
-        "level": "higher",
-        "attribution": "SEC Leaving Certificate Physics and Chemistry 2022 Higher Level marking scheme — © State Examinations Commission",
-        "sourceDocument": "LC023ALP000EV.pdf",
-        "sourcePage": 27,
-        "sourceRect": [
-          60,
-          245,
-          219,
-          299
-        ],
-        "solution": true
-      },
-      [
-        "physics-and-chemistry-2022-hl-deferred-q11-d-ii-scheme"
       ]
     ]
   ]

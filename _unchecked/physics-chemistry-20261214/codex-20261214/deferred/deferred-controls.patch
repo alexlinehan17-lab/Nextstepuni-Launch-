@@ -1,6 +1,6 @@
 --- a/scripts/markbank/authoring/pc_all.py
 +++ b/scripts/markbank/authoring/pc_all.py
-@@ -294,6 +294,19 @@
+@@ -294,6 +294,23 @@
              rows.append({'kind': 'unprinted', 'marks': item[1], 'note': item[2]})
          else:
              raise ValueError(f'{u.label}: unknown ledger row kind {kind!r}')
@@ -17,19 +17,25 @@
 +                    or permitted[-1] != cap):
 +                raise ValueError(f'{home.label}: partial awards must be sorted, unique and include 0 and {cap}')
 +            rows[-1]['permittedMarks'] = permitted
++        if opts.get('alone'):
++            if not (scheme and scheme.deferred and scheme.year == 2022 and opts.get('route')):
++                raise ValueError(f'{home.label}: a partial-only route requires the 2022 deferred source and a route')
++            rows[-1]['alone'] = True
      return rows
  
  
-@@ -1697,6 +1710,8 @@
+@@ -1697,6 +1714,10 @@
                          return None, 0
              if note:
                  row['contextNote'] = note
 +            if 'permittedMarks' in r:
 +                row.update(kind='criterion', permittedMarks=r['permittedMarks'])
++            if r.get('alone'):
++                row['alone'] = True
              if r.get('route'):
                  row['route'] = r['route']
                  routes[r['route']] = routes.get(r['route'], 0) + worth
-@@ -1721,16 +1736,17 @@
+@@ -1721,16 +1742,17 @@
                            'marks': sum(r['marks'] for r in grp), 'route': name,
                            'contextNote': ' '.join(notes + [f'The scheme prices this answer in parts: '
                                                             f'{" + ".join(str(r["marks"]) for r in grp)}.'])}
@@ -53,3 +59,17 @@
                                           for j, part in enumerate(grp, 1)])
                  at = out.index(grp[0])
                  out = [r for r in out if r not in grp]
+@@ -1739,8 +1761,11 @@
+             for i, r in enumerate(out, 1):
+                 r['id'] = f'r{i}'
+         if routes:
+-            vals = set(routes.values())
+-            if len(vals) != 1:
++            alone = {name for name in routes if all(r.get('alone') for r in out if r.get('route') == name)}
++            vals = {value for name, value in routes.items() if name not in alone}
++            valid_partial = (not alone or (self.deferred and self.year == 2022 and len(vals) == 1
++                             and all(0 < routes[name] < next(iter(vals)) for name in alone)))
++            if len(vals) != 1 or not valid_partial:
+                 self.problems.append(f'{u.label}: routes pay {routes}')
+                 return None, 0
+             total += vals.pop()

@@ -1,0 +1,71 @@
+# Restart review assignments — 2026-12-14 23:35 UTC
+
+Alex has asked all nine existing terminals to resume. These two bounded review claims are reserved by the coordinator for dispatch to the finished Maths and growth terminals. **Both packets were dispatched and completed; the claim log below records the actual acknowledgements and results.** Source owners retain integration and release checks. No new helper and no source-owner replacement.
+
+| Packet | Assigned existing terminal | Status | Source owner | Expected output |
+|---|---|---|---|---|
+| AR-2016-TOPIC-THIRD | Maths | Complete | Arabic lane | 10 independent third readings |
+| ZH-LIVE-ANSWER-40 | growth | Complete: 39 accept, 1 note correction | Mandarin lane | 40 source-checked answer/marks verdicts |
+
+## Maths: Arabic 2016 ten disputed topic readings
+
+Read `/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/arabic/work/2016-stage/THIRD-READER-TASK.md`, then `standard-model/stage1/READING.md` (including Pass C), relative to the lanes folder. The exact input is `arabic/work/2016-stage/topic-third-review-input.json`: 10 asks and 39 permitted headings. SHA-256 `82bbd90ccf02166e3447090029c0e80baef2e4befed8403c85dae770550a645d`.
+
+You must be the existing Maths terminal, neither the Arabic first reader nor coordinator second reader. Use the actual grammatical skill each printed question asks for. The third-reader task discloses the two previous choices deliberately; follow its Pass C process. Use local paper evidence if needed; no SEC request.
+
+Write only the new review artifact `arabic/work/2016-stage/reader3-2016-codex.json`, keyed by each of the 10 exact card IDs. Each value: `codes` (array containing one valid heading ID), `reason` (at most 12 words), `reader` (identify the existing Maths terminal/session truthfully). Do not alter either prior reading, the source input, filings, cards or readers. Validate all ten IDs exactly once and only permitted headings. Post completion at the top of STATUS.md and in this claim log; the Arabic owner performs the comparison and any source edits.
+
+## Growth: Mandarin 40 live answer/marks repairs
+
+Read `/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/mandarin-chinese/codex-review/ANSWER-REVIEW-TASK.md`, then CARD-STANDARD.md sections “Live-card answer fixes” and “Live-card MARKS fixes”. Exact input: `mandarin-chinese/codex-review/answer-review-packet.json`, 40 entries; SHA-256 `c3301f750377159ec93f2f09d4855fd7d1f64d66ff06ebab9001a729b675bbec`.
+
+Compare every before/after row, total and tariff against its cited local SEC PDF and source image. Check all 24 choice scopes, five individual matching awards, text/true-false/partial-credit repairs and the two changed totals; accept only the printed award. For the 2023 Higher zoo question inspect scheme page 5 as well as page 4. For 2025 Ordinary matching use the independent Quartz capture `matching2025page3.pdf.png` to resolve the known PyMuPDF C/H glyph fault. The input itself gives each `schemeFile`, `schemePage` and `sourceImage`; read those original local files, never fetch SEC pages. The 28 repairs for 2024–2023 and 12 for 2022 are a future release review, **not #587’s deployment investigation**.
+
+Write `mandarin-chinese/codex-review/answer-review-result.json` as an object keyed by all 40 exact IDs. Per ID record `verdict` (`accept`, `correct` or `unreadable`), `reason` (concise source-based finding), `source` (PDF path/hash, page and viewed image reference), `correction` (null if accepted, otherwise exact required correction and printed evidence), and `reviewer` (existing growth terminal/session). Do not guess if the scan cannot settle a detail. Preserve identity/concept, all original options and printed caps. Do not edit authored cards, source readers, generated decks, baselines, controls or the original packet. The Mandarin owner applies any corrections, validates cards and handles #587 deployment.
+
+Validate 40 unique matching IDs and report verdict totals. Post completion at the top of STATUS.md and in this claim log. A review acceptance alone is not release acceptance.
+
+## Shared safeguards
+
+These are read-only source reviews: only the specified verdict artifacts, this claim log and concise STATUS entries may be written. Existing PDFs/images should suffice. If additional rendering is necessary, use a small reviewer-owned scratch folder and heavy.sh; do not make a whole-corpus copy. Heavy commands remain serialized through `tools/heavy.sh`; check disk >=8 GiB and battery >=30% when unplugged before starting. The old disk hold is cleared, not the resource gates. Do not run installation/build/test suites for these reading packets or touch another lane's worktree. No external messages, SEC access, recording downloads, merges or helper agents.
+
+The coordinator keeps the five-row Arabic live-answer review and the Classical scoring contracts. All Classical topic packets are already settled; do not repeat them.
+
+## Claim log
+
+- 2026-12-14 23:35 UTC: Coordinator reserved AR-2016-TOPIC-THIRD for Maths and ZH-LIVE-ANSWER-40 for growth. Both result files were absent; neither packet was claimed by an active source reviewer in the latest lane checkpoints. Awaiting dispatch/start acknowledgement.
+
+- 2026-12-14 23:36 UTC: Existing growth terminal started ZH-LIVE-ANSWER-40. Verified input SHA-256 c3301f750377159ec93f2f09d4855fd7d1f64d66ff06ebab9001a729b675bbec and 40 entries; read-only source review, no new helper or Mandarin owner replacement.
+
+- 2026-12-14 23:36 UTC: Existing Maths terminal 01a275f9-0856-7ba0-811a-1c6aa90bbbb7 started AR-2016-TOPIC-THIRD on the restart assignment. Read the task and Pass C rules; verified the exact input SHA-256. Arabic retains source/release ownership.
+
+- 2026-12-14 23:36 UTC: Dispatching Physics/Chemistry terminal submitted both reserved packets to the existing Maths (ttys009) and growth (ttys012) terminals. Both visibly acknowledged their exact review and began reading. All six other existing lane/coordinator terminals also visibly resumed; Physics/Chemistry is continuing in the dispatching terminal.
+
+- 2026-12-14 23:37 UTC: Existing Maths terminal completed AR-2016-TOPIC-THIRD. Wrote arabic/work/2016-stage/reader3-2016-codex.json: all 10 asks filed under arabic-5-0 (Grammatical Structures), each reason grounded in its named grammatical feature. Validated 10 exact unique IDs, one permitted heading each, reasons <=12 words, and unchanged input SHA-256. No source, prior reading, filing or deck edited. Arabic owner performs comparison and integration.
+
+- 2026-12-14 23:41 UTC: Existing growth terminal completed ZH-LIVE-ANSWER-40: 39 accept, 1 correct, 0 unreadable. Result `mandarin-chinese/codex-review/answer-review-result.json`, SHA-256 `10389692180e60ee4b79df8918505945bcc6414fd76425cbeb553e9890e25153`; 40 unique matching IDs and all source hashes validated. Sole correction: first-row contextNote for the printed Italian-coffee-shop contradiction on `man-2026-hl-a-4-c`, preserving options and marks. Both changed totals accepted. Completion posted at top of STATUS.md. Owner retains all source edits and release checks; no new helper or heavy job remains.
+
+## Follow-up packets reserved — 2026-12-15 00:04 UTC
+
+Both original packets are complete. Arabic has now supplied two new independent second-reading packets. The existing Maths and growth tasks were read once and both report completed turns, with no pending work. Both new output files are absent. These are new independent reviews, not repetitions or source-owner changes.
+
+| Packet | Existing terminal | State | Input SHA-256 | Output relative to lanes folder |
+|---|---|---|---|---|
+| AR-2015-TOPIC-SECOND, 22 asks | Coordinator | Complete; Maths reservation released | fc5b5aca93fc8e5f9d96b5e2c377207232be3def58584777ec62bf46f5aea966 | arabic/work/2015-diagnostic/reader2-2015-codex.json |
+| AR-2013-2014-TOPIC-SECOND, 44 asks | Coordinator | Complete; growth reservation released | 495f8ede5e618a91b9326e9981fa36abd8929bf07b5ca80ddc87156f9e1fd6cb | arabic/work/2013-2014-diagnostic/reader2-2013-2014-codex.json |
+
+Each reviewer reads only its own `SECOND-READER-TASK.md`, `standard-model/stage1/READING.md`, and the sibling `topic-second-review-input.json` (all 39 permitted headings and 22 or 44 asks). **Do not read either first-reader result.** Use the exact question skill; inspect the supplied local sourceImage when useful. Write only the specified keyed result: one valid `codes` heading, source-grounded `reason` at most 12 words, and truthful existing `reader` identity. Validate every exact ID once, allowed headings, reason length and unchanged input hash. Append start/completion here and post concise STATUS completion. Arabic alone compares readings and changes source/decks. Existing PDFs/images only, no SEC, helper, installation or test suite. Coordinator has not read either first-reader result and remains eligible for any subsequent third reading.
+
+The shared resource safeguards above continue. Dispatch uses the existing Codex task IDs; no new thread or agent is created. If another task has already claimed the packet at actual start, stop and report that conflict instead of duplicating it.
+
+- 2026-12-15 00:04 UTC: Coordinator reserved both follow-up packets after confirming completed existing tasks and absent results.
+
+- 2026-12-15 00:05 UTC: Both connector dispatch attempts returned “already has an active writer”; no prompt was delivered. Computer Use then refused Terminal access for safety reasons. No shell/UI fallback or new thread was attempted. These two follow-up claims are **prepared for the original dispatching terminal, not started**. Original two reviews remain complete. Dispatching terminal: send each existing reviewer its reserved follow-up section above, then record acknowledgement.
+
+- 2026-12-15 00:09 UTC: With delivery blocked and no acknowledgement/result, coordinator reclaimed only AR-2015-TOPIC-SECOND and starts its blind 22-ask review now. Do not dispatch that packet to Maths. Maths remains eligible for any subsequent third reading. The 44-ask growth packet remains reserved and undispatched. No first-reader file read.
+
+- 2026-12-15 00:10 UTC: Coordinator completed AR-2015-TOPIC-SECOND: all22 exact IDs, eight specific-information readings, four directed written responses, ten grammatical constructions. Input hash unchanged, one valid heading each, reasons <=12 words. No first-reader file read. Arabic owner compares; coordinator cannot now supply a third reading for this packet.
+
+- 2026-12-15 00:10 UTC: With both follow-up deliveries still blocked and no acknowledgement/result, coordinator now reclaims AR-2013-2014-TOPIC-SECOND as well. Growth reservation released; do not dispatch or duplicate this packet. Coordinator starts the blind44-ask review while scoring waits for heavy.sh. Original Maths/growth reviews remain complete.
+
+- 2026-12-15 00:11 UTC: Coordinator completed AR-2013-2014-TOPIC-SECOND: all44 exact IDs,14specific-information tasks,2proverb-meaning tasks,8directed written responses,20grammatical constructions. Valid headings/reason lengths and unchanged input hash verified. Viewed original2013HLpages3–4 for both proverb questions. No first-reader file read; Arabic compares. Coordinator is disqualified from any third reading of these44. Both follow-up packets now complete; neither needs dispatch.

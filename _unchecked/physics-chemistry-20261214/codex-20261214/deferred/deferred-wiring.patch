@@ -1,0 +1,90 @@
+--- a/scripts/markbank/authoring/paper.py
++++ b/scripts/markbank/authoring/paper.py
+@@ -1840,6 +1840,13 @@
+         for path in self.files:
+             deferred_physics = self.subject == 'physics' and '/deferredexams/' in str(path)
+             cuts = INLINE_SENTENCE_MARKERS.get((self.subject, self.year, self.level), [])
++            if (self.subject, self.year, self.level) == ('physics-and-chemistry', 2022, 'hl') and (
++                    os.path.basename(path) == '2022-hl-deferred-paper.pdf'
++                    or os.path.realpath(path).endswith('/deferredexams/2022/LC023ALP000EV.pdf')):
++                # The deferred paper's own Q2/Q3 roman runs, inspected on page 3.
++                # June 2022 has different questions and keeps its existing boundaries.
++                cuts = ['(i) weight,', '(ii) potential energy.',
++                        '(i) refractive index,', '(ii) total internal reflection.']
+             if deferred_physics:
+                 # 2022 deferred paper pp3/6/8/9/11/13/14: these lower-case
+                 # inline romans are individually priced in the scheme. Keep
+--- a/scripts/markbank/authoring/pc_scheme.py
++++ b/scripts/markbank/authoring/pc_scheme.py
+@@ -1536,7 +1536,8 @@
+         """The paper census's leaves as (q, letter, roman), read once (older era only)."""
+         if not hasattr(self, '_leaf3'):
+             import paper_census as CEN
+-            parts, texts, _ = CEN.census_merged(SUBJECT, self.year, self.level)
++            files = [paper_path(self.year, self.level, True)] if self.deferred else None
++            parts, texts, _ = CEN.census_merged(SUBJECT, self.year, self.level, files=files)
+             self._leaf3 = {tuple(k[-3:]) for k in CEN.leaves_of(parts)}
+             self._leaf_text = {tuple(k[-3:]): ' '.join(t) if isinstance(t, list) else (t or '')
+                                for k, t in texts.items()}
+--- a/scripts/markbank/authoring/paper_census.py
++++ b/scripts/markbank/authoring/paper_census.py
+@@ -5186,6 +5186,8 @@
+         papers.extend(census_home_economics_deferred())
+     if subject == 'chemistry':
+         papers.extend(census_chemistry_deferred())
++    if subject == 'physics-and-chemistry':
++        papers.extend(census_pc_deferred())
+     if subject == 'agricultural-science':
+         papers.extend(census_agri_deferred())
+     if subject == 'construction-studies':
+@@ -5317,6 +5319,21 @@
+ # June's reader, paper.Paper, never takes for a booklet of its own sitting). 2022 at both levels and 2023 Higher;
+ # nothing for 2024-2025.
+ CHEM_DEFERRED_SITTINGS = ((2022, 'hl'), (2022, 'ol'), (2023, 'hl'))
++
++
++def census_pc_deferred():
++    """The reviewed 2022 Higher deferred booklet, independently of June."""
++    subject, year, level = 'physics-and-chemistry', 2022, 'hl'
++    path = os.path.join(PP.papers_dir(subject), f'{year}-{level}-deferred-paper.pdf')
++    parts, texts, _ = census_merged(subject, year, level, files=[path])
++    leaves = leaves_of(parts)
++    flags = [f for f in continuity_flags(parts, texts, subject)
++             if not short_ask_ok(subject, year, level, f, sitting='deferred')]
++    return [{'year': year, 'level': level, 'paper': 'Deferred',
++             'leafCount': len(leaves),
++             'leaves': [{'key': list(k), 'label': key_label(k, subject),
++                         'text': texts.get(k, '')[:160]} for k in leaves],
++             'marksSum': None, 'marksQuestions': 0, 'flags': flags}]
+ 
+ 
+ def census_chemistry_deferred():
+--- a/scripts/markbank/deferredIds.mjs
++++ b/scripts/markbank/deferredIds.mjs
+@@ -27,6 +27,7 @@
+   german: /^de-\d{4}-(?:hl|ol)-deferred-/,
+   biology: /^bio-\d{4}-(?:hl|ol)-deferred-/,
+   physics: /^phys-\d{4}-(?:hl|ol)-deferred-/,
++  'physics-and-chemistry': /^pc-\d{4}-(?:hl|ol)-deferred-/,
+   'home-economics': /^he-\d{4}-(?:hl|ol)-deferred-/,
+   maths: /^maths-\d{4}-(?:hl|ol|fl)-deferred-/,
+   chemistry: /^chem-\d{4}-(?:hl|ol)-deferred-/,
+--- a/scripts/markbank/authoring/reconcile.py
++++ b/scripts/markbank/authoring/reconcile.py
+@@ -771,7 +771,7 @@
+                 ref['paper'] = 'Deferred'
+         if subject in ('economics', 'engineering', 'dcg', 'spanish', 'german', 'biology', 'physics', 'home-economics',
+                        'business', 'french', 'chemistry', 'agricultural-science', 'construction-studies',
+-                       'physical-education', 'lcvp'):
++                       'physical-education', 'lcvp', 'physics-and-chemistry'):
+             # A deferred sitting is its own census paper, 'Deferred', and its
+             # card says so twice: the id ("econ-2022-hl-deferred-...",
+             # "eng-2022-hl-deferred-...", "dcg-2022-hl-deferred-...", "bio-2022-hl-deferred-...",
+@@ -787,6 +787,7 @@
+                                       'german': r'^de-\d{4}-(?:hl|ol)-deferred-',
+                                       'biology': r'^bio-\d{4}-(?:hl|ol)-deferred-',
+                                       'physics': r'^phys-\d{4}-(?:hl|ol)-deferred-',
++                                      'physics-and-chemistry': r'^pc-\d{4}-(?:hl|ol)-deferred-',
+                                       'home-economics': r'^he-\d{4}-(?:hl|ol)-deferred-',
+                                       'business': r'^bus-\d{4}-(?:hl|ol)-deferred-',
+                                       'french': r'^fr-\d{4}-(?:hl|ol)-deferred-',

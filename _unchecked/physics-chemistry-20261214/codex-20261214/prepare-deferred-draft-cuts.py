@@ -1,8 +1,9 @@
 """Prepare draft cut review outside the release tree; compare with real runtime after generation."""
-import sys,os,json,subprocess
+import sys,os,json,subprocess,shutil
 from pathlib import Path
 ROOT=Path('/Users/alexlinehan/nsu-design-work/physics-chemistry')
 OUT=Path('/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/deferred-cuts')
+if shutil.disk_usage(ROOT).free < 8*1024**3: raise SystemExit(75)
 OUT.mkdir(exist_ok=True)
 os.chdir(ROOT)
 sys.path.insert(0,str(ROOT/'scripts/markbank/authoring'))

@@ -403,3 +403,29 @@ Ledger crop render/check job61714 queued viaheavy.sh with execution-time8GiBguar
 Source oddities preserved and noted: Q4triplepointprintswater,gas,steam and−273.16°C; Q9electrolysisaltrouteprints4320after1930C; Q12hydrogenbondrowprintsδ²−. Ground/excited-state drawingnoteallows6forboth; eachseparatelypriced3cardkeepsitsownpartandclarifyingnote. Remaining cross-card partial handling to inspect: Q10(b)(i)/(ii) indicator-reversal pair3award, Q3prismalternative3, and all final controls inapp.
 
 Livefix PREPARATION ONLY: organic-filing-candidates-pr586.json lists66current8-4cardsfiledChemicalEquations. DonotblindlymovealltoOrganic: methane bonding/forces, ethyne bond electron counts andBF3/CH4angles belongBonding;2021OLQ11d-2energy belongsThermochemistry;2018HLQ7i-2acidrain belongsOxides. Fullsource/defaultcandidates review owed. preview-ungated.py runs only in memory (LIVE_YEARS empty), disablesfigurewrites and recordsbefore/after/immutablechecks; itsoutputs areunreviewedandmustnotbeappliedwholesale.
+
+
+## PR586 merged / next batch — 2026-12-15 00:17 UTC
+
+PR586 latest f4a270f962 all checks PASS (web29m16, functions2m1, analyse17m37, serving/browser/design/CodeQL also PASS), ordinary match-head squash succeeded as c355aa7df87b6046bb1643b7bebbc0a6dca05fba at00:16:43Z. Watcher14920 completed0. STATUS MERGED line posted with deployment explicitly pending. Fetching main63416; next fresh branch for2013/2012. Need select this exact main commit's Verify and deploy run and one lightweight watcher.
+
+Deferred crop page30 and full33figure reviews completed (see deferred/Q4-Q12-REVIEW.md). Five W/X/Y/Z/circuit crop corrections reviewed. Five context refinements applied OUT-only and refresh_text succeeded. Prospective cut build16377 completed0:144cards12cutcards24pieces,0left/doubt/nothing_left/net_unknown. Original12cut stack rendering queued4932 viaheavy; inspect all then make hand proposals. Neither deferred reader patch nor release census/IDs/deck is applied.
+
+Livefix source-page render18218 completed44pages. Extension to actual remaining paper pages queued26623 (skips existing). source-review-decisions.json now records66of77 reviewed preview changes against original source images: several additions rejected as unrelated; explicit refined context/data/formula repairs recorded. This remains OUT-only, not production edits. Missing reaction/dilution data identified beyond the ungated preview. Finish11unreviewedchanges once later pages rendered, then full bad-cut and filing work in separate release after deferred.
+
+Disk26GiB free, battery76%AC charging; no deletion. Real index empty and only pending2010–13 pc_all/pc_scheme edits remain tracked unstaged. Snapshot51ea is still the latest pushed unchecked backup; subsequent crop/context fixes and review decisions need another backup later.
+
+
+## PR6 generation / deferred and live reviews — 2026-12-15 00:32 UTC
+
+Worktree now claude/pc-2012-2013-20261215 from c355aa7df8 (#586 merged). Sole main-deploy watcher39956 tracks Verify and deploy49427554308; not yet confirmed live. No new PR opened.
+
+PR6 allfourwrites clean:562added,4209authored, old3647cards byte-identical. Initial builder dropped2012OLQ3(ii) because two solution figures had identical bytes under different keys. Repaired each to keep only its own i/r answer label; both final images inspected. The first r-label hole clipped a ray and was narrowed toactual glyph ink (411,465.8,416.8,472.6); finalray intact. Onlytwo catalogue entries changed, no card text/marks. Bothactualdecklevels now4209cards,zero dropped. Helperfinish-2012-ol-review.py reproducible. Draftexpectedfigure metadata updated for these twoacceptedchanges only. Eight explicitly reviewed new organic-preparation/structure asks added to FILING_READ; no oldfilingchanged.
+
+Generation resume96508 queued viaheavy.sh: pr6-generate.py --resume-runtime, logpr6-generate-resume.log. It resumesafterwriter/deck, comparesactualruntime andautomaticcuts withrevieweddrafts, thenapplies28choicesandcanonicalbuild/filing/Atlas/showcase/landing/pictures/receipt/baseline. Runtime normalizations (md5->srcHash; omittedpresentationNote) handledexplicitly; sourcewords/imagebytes stillcompared. Needcollect,fixnamedfailureswithoutrepeatingcompletedphases. Completionmarkerpr6-generation-complete.jsonrequired beforepreparedcapture-pr6.sh orpr6-checks.py. PC6/PC6DARK now14samplesincludingboth2012OLangles; 56device/theme captures owed. Suiteexcludesalready-runAtlasModelChecks. Tests/pins/residue/parity/newheadCI/merge/deployremain.
+
+Deferred all12automaticcutstacksviewedandcorrected. All12finalproposals inonecontactsheet personallyinspected; boundarycheck16556completed0 with0faults. Thecheckerwasfixedtorespect reviewedholes at horizontaledges, consistentwithitsverticaledges; imagesunchanged. Receiptdeferred-cuts/REVIEW.md. Full144carddraft95/95 stillOUTonly. Q3(vii) nowusesexistingalonepartialroute: three3-mark rowsforthe180°path, separate3-mark-only90°route fromscheme10. OUTload_trial.pyaddsdeferred-onlyaloneemission/validation; all144cards964marksand33figurebytesunchanged afterrefresh. Newdeferred-wiring.patchpreparedfor5filesbutNOTAPPLIED; regenagainstfuturereleaseHEADandtestbeforeapply. Q10(b)(i)/(ii)reversepair3marksneedscoordinatordecision, exactsource/proposedjointshapeinSCORING-QUESTION.mdandSTATUS. Do notclaimscoresolved.
+
+All77livepreviewchangesnowpersonallysource-reviewed against2025/2026paperimages; per-carddecisionsinlive-fixes/source-review-decisions.json,receiptSOURCE-REVIEW.md. 21retain,31refine,17acceptwithcutreview,7accept,1filingreview. Wholesaleungatingrejected. Fullbadcutinventory/organicfilingandactualrepairrelease/appcapturesstillowed. No livecardeditapplied. Source-pageextensionsall60complete.
+
+Latestresources25GiB/89%AC. No deletion. Snapshotbackupnext; preservealluntrackedlaterledgers/crops.

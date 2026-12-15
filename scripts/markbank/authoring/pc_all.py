@@ -2006,6 +2006,16 @@ HEADING_VOCAB = {
 # Asks whose heading was decided by READING the part (CARD-STANDARD 9: the crosswalk and the words gave a
 # heading the part does not ask about), each with what it asks. 11 Dec 2026, from the StudyClix parity check.
 FILING_READ = {
+    # Read against the 2013/2012 papers: organic structures and preparation are
+    # not filed under Chemical Equations merely because their ask says formula.
+    'pc-2013-hl-q11-d': ('c-organic-chemistry', 'reagents and reaction for preparing ethyne'),
+    'pc-2013-hl-q7-l': ('c-organic-chemistry', 'water connection on a Liebig condenser used in preparation'),
+    'pc-2013-hl-q7-n': ('c-organic-chemistry', 'ultraviolet initiation of methane chlorination'),
+    'pc-2013-hl-q7-o': ('c-organic-chemistry', 'molecular structure of the ester methyl ethanoate'),
+    'pc-2013-ol-q7-o': ('c-organic-chemistry', 'chemical formula of benzene'),
+    'pc-2012-hl-q11-i': ('c-organic-chemistry', 'name and structural formula of ethyl ethanoate'),
+    'pc-2012-hl-q7-n': ('c-organic-chemistry', 'methane substitution with chlorine in sunlight'),
+    'pc-2012-ol-q11-iv': ('c-organic-chemistry', 'structural formula of butane'),
     'pc-2023-hl-q7-k': ('c-electrochemistry-and-the-activity-series',
                         'orders metals by how readily they give up electrons: the activity series'),
     'pc-2024-hl-q7-m': ('c-electrochemistry-and-the-activity-series', 'what rusting (corrosion) needs'),

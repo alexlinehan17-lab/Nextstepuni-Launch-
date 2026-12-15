@@ -1,0 +1,15 @@
+{
+  "reviewedAt": "2026-12-15 00:30 UTC",
+  "reviewer": "Codex coordinator 01a275f9-0971-79c2-8313-a5c120cba16b",
+  "status": "source verified; narrow split-rule decision pending Alex",
+  "images": [
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/deferred/paper10.png",
+      "sha256": "b7b3c7271f2b3083ac593b4bacd24ffd1a91c7091d17e0f6f0b448a4266b7603"
+    },
+    {
+      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/physics-chemistry/codex-20261214/deferred/scheme24.png",
+      "sha256": "4822e2978de94c9946be69f3a4c50db020ac45c05c00e5bd63baa9bd54a293ba"
+    }
+  ]
+}

@@ -27,7 +27,7 @@ LEDGER.update({
   {'question':t(170),'stem':[],'rows':sum(([('crit',[7,8],3,{'piece':i,'route':str(i),'note':1,'permittedMarks':[0,2,3]}),
                                          ('pt',9,3,{'piece':i,'route':str(i)})] for i in [1,2,3]),[])},
   {'question':t(172,173),'stem':[],'rows':[('pt',10,3),('pt',[11,12],3)]+[('pt',i,3) for i in range(13,17)],
-   'solution':fig(12,(70,296,241,402),'The scheme circuit has a battery, variable resistor, ammeter in series and voltmeter across the metallic conductor.')}
+   'solution':fig(12,(70,296,241,391),'The scheme circuit has a battery, variable resistor, ammeter in series and voltmeter across the metallic conductor.')}
  ],'picture':False},
  'Q5(b)':{'split':[
   {'question':t(183),'stem':[t(176)],'rows':[('pt',i,3) for i in range(3)],

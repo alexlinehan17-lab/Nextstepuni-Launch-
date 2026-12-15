@@ -1,0 +1,546 @@
+{
+  "pc-2025-hl-q2-b-iii": {
+    "paper": "2025 Higher",
+    "page": 3,
+    "decision": "retain",
+    "note": "The extra external-force sentence belongs to Q2(b)(ii). Existing stem supplies all collision data; do not extend it."
+  },
+  "pc-2025-hl-q2-b-iv": {
+    "paper": "2025 Higher",
+    "page": 3,
+    "decision": "retain",
+    "note": "The extra external-force sentence belongs to Q2(b)(ii). Existing stem supplies all collision data; do not extend it."
+  },
+  "pc-2025-hl-q2-b-v": {
+    "paper": "2025 Higher",
+    "page": 3,
+    "decision": "retain",
+    "note": "The extra external-force sentence belongs to Q2(b)(ii). Existing stem supplies all collision data; do not extend it."
+  },
+  "pc-2025-hl-q2-b-vi": {
+    "paper": "2025 Higher",
+    "page": 3,
+    "decision": "retain",
+    "note": "The extra external-force sentence belongs to Q2(b)(ii). Existing stem supplies all collision data; do not extend it."
+  },
+  "pc-2025-hl-q3-a-iii": {
+    "paper": "2025 Higher",
+    "page": 4,
+    "decision": "retain",
+    "note": "These general reflection/optic-fibre asks do not require the separate diamond calculation context."
+  },
+  "pc-2025-hl-q3-a-v": {
+    "paper": "2025 Higher",
+    "page": 4,
+    "decision": "retain",
+    "note": "These general reflection/optic-fibre asks do not require the separate diamond calculation context."
+  },
+  "pc-2025-hl-q4-a-iv": {
+    "paper": "2025 Higher",
+    "page": 5,
+    "decision": "accept-with-cut-review",
+    "note": "Restore the experiment and data table. Printed table and graph context must be readable in the actual card."
+  },
+  "pc-2025-hl-q4-a-v": {
+    "paper": "2025 Higher",
+    "page": 5,
+    "decision": "refine",
+    "note": "Restore the data table once, removing the duplicated experiment lead-in.",
+    "proposedFields": {
+      "stem": "An experiment to verify Boyle's law was carried out using 0.15 moles of a gas at a temperature, T and the following data obtained. V (× 10⁻³ m³) 1.81 2.01 2.58 3.61 4.48 5.16 P (× 10⁶ Pa) 0.20 0.18 0.14 0.10 0.08 0.07"
+    }
+  },
+  "pc-2025-hl-q5-a-iv": {
+    "paper": "2025 Higher",
+    "page": 6,
+    "decision": "retain",
+    "note": "Existing stem already holds the R/V data. Z belongs to the earlier variable-resistor ask."
+  },
+  "pc-2025-hl-q5-a-v": {
+    "paper": "2025 Higher",
+    "page": 6,
+    "decision": "refine",
+    "note": "Restore the complete R/V table, omit the unrelated Z sentence; repair table cuts separately.",
+    "proposedFields": {
+      "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8"
+    }
+  },
+  "pc-2025-hl-q5-a-vi": {
+    "paper": "2025 Higher",
+    "page": 6,
+    "decision": "refine",
+    "note": "Restore the complete R/V table, omit the unrelated Z sentence; repair table cuts separately.",
+    "proposedFields": {
+      "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8"
+    }
+  },
+  "pc-2025-hl-q5-a-vii": {
+    "paper": "2025 Higher",
+    "page": 6,
+    "decision": "refine",
+    "note": "Restore the complete R/V table, omit the unrelated Z sentence; repair table cuts separately.",
+    "proposedFields": {
+      "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 One of the data points is inconsistent with the other data points."
+    }
+  },
+  "pc-2025-hl-q5-a-viii": {
+    "paper": "2025 Higher",
+    "page": 6,
+    "decision": "refine",
+    "note": "Restore the complete R/V table, omit the unrelated Z sentence; repair table cuts separately.",
+    "proposedFields": {
+      "stem": "Using the circuit shown below, a constant current, I, was passed through different resistors with resistance R. The potential difference, V, across each resistor was measured and the data recorded. R (Ω) 0 3 5 6.5 8 10 12 V (Volts) 0 1.2 2.2 2.6 3.2 4.0 4.8 One of the data points is inconsistent with the other data points."
+    }
+  },
+  "pc-2025-hl-q6-a-iv": {
+    "paper": "2025 Higher",
+    "page": 7,
+    "decision": "retain",
+    "note": "The additional initial atom count belongs to Q6(a)(iii), not the penetration comparison."
+  },
+  "pc-2025-hl-q6-a-v": {
+    "paper": "2025 Higher",
+    "page": 7,
+    "decision": "refine",
+    "note": "Keep only the Cu—62 medical-imaging context for these asks; remove the unrelated Thulium calculation.",
+    "proposedFields": {
+      "stem": "Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted."
+    }
+  },
+  "pc-2025-hl-q6-a-vi": {
+    "paper": "2025 Higher",
+    "page": 7,
+    "decision": "refine",
+    "note": "Keep only the Cu—62 medical-imaging context for these asks; remove the unrelated Thulium calculation.",
+    "proposedFields": {
+      "stem": "Cu—62 is a radioisotope used for medical imaging. It is injected into the bloodstream and a scan is carried out to detect the gamma rays emitted."
+    }
+  },
+  "pc-2025-hl-q6-b-v": {
+    "paper": "2025 Higher",
+    "page": 7,
+    "decision": "accept-with-cut-review",
+    "note": "Correct the source page from 12 to 7, and retain only the sentence with underlined photons and its own ask."
+  },
+  "pc-2025-hl-q6-b-vii": {
+    "paper": "2025 Higher",
+    "page": 7,
+    "decision": "refine",
+    "note": "The wavelength is fully present in this ask; spectrum and preceding photoelectric sentence are unnecessary.",
+    "proposedFields": {
+      "stem": null
+    }
+  },
+  "pc-2025-hl-q6-b-viii": {
+    "paper": "2025 Higher",
+    "page": 7,
+    "decision": "refine",
+    "note": "The preview still omits the required wavelength. Restore the exact photon-data phrase from (vii); omit unrelated spectrum/photoelectric context.",
+    "proposedFields": {
+      "stem": "a UV photon with a wavelength of 2.54 × 10⁻⁹ m."
+    }
+  },
+  "pc-2025-hl-q9-c-iv": {
+    "paper": "2025 Higher",
+    "page": 11,
+    "decision": "accept",
+    "note": "Move the existing reaction into its stem; the actual printed reaction and quantities are preserved."
+  },
+  "pc-2025-ol-q10-b-iv": {
+    "paper": "2025 Ordinary",
+    "page": 12,
+    "decision": "accept-with-cut-review",
+    "note": "Restore the white-tile/Z sentence and source page. Keep the relevant B flask context; no neighbouring asks."
+  },
+  "pc-2025-ol-q10-b-v": {
+    "paper": "2025 Ordinary",
+    "page": 12,
+    "decision": "accept-with-cut-review",
+    "note": "Restore the white-tile/Z sentence and source page. Keep the relevant B flask context; no neighbouring asks."
+  },
+  "pc-2025-ol-q10-c-iii": {
+    "paper": "2025 Ordinary",
+    "page": 12,
+    "decision": "accept",
+    "note": "Remove the duplicate 0.18 M/25 cm³ sentence; quantities and table match the paper."
+  },
+  "pc-2025-ol-q10-c-iv": {
+    "paper": "2025 Ordinary",
+    "page": 12,
+    "decision": "refine",
+    "note": "Salt separation needs the reaction, not the titration table or extra concentration data.",
+    "proposedFields": {
+      "stem": "The equation for the reaction between hydrochloric acid (HCl) and potassium hydroxide (KOH) is: HCl + KOH → KCl + H₂O"
+    }
+  },
+  "pc-2025-ol-q2-a-iv": {
+    "paper": "2025 Ordinary",
+    "page": 3,
+    "decision": "refine",
+    "note": "Remove stray Define and recover the actual fraction 1/2; the preview flattening is not acceptable.",
+    "proposedFields": {
+      "stem": "Kinetic energy (K.E.) can be calculated using the equation below: K.E. = ½mv²"
+    }
+  },
+  "pc-2025-ol-q5-a-iv": {
+    "paper": "2025 Ordinary",
+    "page": 6,
+    "decision": "accept",
+    "note": "Restore the 0.40 N force provided before parts (iii)/(iv)."
+  },
+  "pc-2025-ol-q5-b-i": {
+    "paper": "2025 Ordinary",
+    "page": 6,
+    "decision": "refine",
+    "note": "Restore all four terms, including the printed parenthetical voltage omitted by the preview.",
+    "proposedFields": {
+      "stem": "The following terms are used in stating Ohm's law: potential difference (voltage)  constant  conductor  current"
+    }
+  },
+  "pc-2025-ol-q5-b-iv": {
+    "paper": "2025 Ordinary",
+    "page": 6,
+    "decision": "refine",
+    "note": "The SI-current-unit ask is self-contained; remove the unrelated word bank/circuit stem.",
+    "proposedFields": {
+      "stem": null
+    }
+  },
+  "pc-2025-ol-q6-a-v": {
+    "paper": "2025 Ordinary",
+    "page": 7,
+    "decision": "accept",
+    "note": "Restore the actual can masses and post-collision velocity."
+  },
+  "pc-2025-ol-q6-b-iii": {
+    "paper": "2025 Ordinary",
+    "page": 7,
+    "decision": "accept-with-cut-review",
+    "note": "Restore the time/energy table; omit decorative air-fryer photograph from cuts."
+  },
+  "pc-2025-ol-q6-b-iv": {
+    "paper": "2025 Ordinary",
+    "page": 7,
+    "decision": "accept-with-cut-review",
+    "note": "Restore the time/energy table; omit decorative air-fryer photograph from cuts."
+  },
+  "pc-2025-ol-q6-d-iii": {
+    "paper": "2025 Ordinary",
+    "page": 8,
+    "decision": "accept-with-cut-review",
+    "note": "Restore context for the radioactive housing; keep the housing diagram and only this ask."
+  },
+  "pc-2025-ol-q6-d-v": {
+    "paper": "2025 Ordinary",
+    "page": 8,
+    "decision": "retain",
+    "note": "The existing gamma-radiation observation fully supplies this reason question; alpha-path context is unrelated."
+  },
+  "pc-2025-ol-q9-b-ii": {
+    "paper": "2025 Ordinary",
+    "page": 11,
+    "decision": "accept-with-cut-review",
+    "note": "Remove electrode polarity glyphs from the actual question text. Repair the apparatus crop separately."
+  },
+  "pc-2025-ol-q9-b-iii": {
+    "paper": "2025 Ordinary",
+    "page": 11,
+    "decision": "retain",
+    "note": "Existing acidified-water stem identifies the process; this electrolyte ask does not need the apparatus figure."
+  },
+  "pc-2025-ol-q9-b-v": {
+    "paper": "2025 Ordinary",
+    "page": 11,
+    "decision": "accept-with-cut-review",
+    "note": "Restore apparatus context and keep gas A/polarity in a clean figure without neighbouring asks."
+  },
+  "pc-2026-hl-q2-a-i": {
+    "paper": "2026 Higher",
+    "page": 3,
+    "decision": "refine",
+    "note": "Actual question is text-only; its experimental stem suffices. Remove the unrelated attached picture page instead of adding the p3 decorative photographs.",
+    "proposedFields": {
+      "sourceMaterial": null
+    }
+  },
+  "pc-2026-hl-q4-b-iv": {
+    "paper": "2026 Higher",
+    "page": 5,
+    "decision": "accept-with-cut-review",
+    "note": "Restore the constant-volume-thermometer context and preserve the complete tube C figure."
+  },
+  "pc-2026-hl-q4-b-v": {
+    "paper": "2026 Higher",
+    "page": 5,
+    "decision": "accept-with-cut-review",
+    "note": "Restore the constant-volume gas-thermometer context; inspect whether a figure remains necessary for this general gas-selection ask."
+  },
+  "pc-2026-hl-q6-b-iii": {
+    "paper": "2026 Higher",
+    "page": 7,
+    "decision": "accept-with-cut-review",
+    "note": "Restore the full time/mass table required to estimate the half-life."
+  },
+  "pc-2026-hl-q6-b-iv": {
+    "paper": "2026 Higher",
+    "page": 7,
+    "decision": "retain",
+    "note": "The added Tl–201 decay table belongs to a different question; the original Tl–208 equation context is correct."
+  },
+  "pc-2026-hl-q6-b-v": {
+    "paper": "2026 Higher",
+    "page": 7,
+    "decision": "refine",
+    "note": "Use the Tl–208 equation context with the existing equation figure, not the unrelated Tl–201 decay table.",
+    "proposedFields": {
+      "stem": "The nuclear equation below represents the beta decay of another isotope of thallium, Tl–208."
+    }
+  },
+  "pc-2026-hl-q6-b-vi": {
+    "paper": "2026 Higher",
+    "page": 7,
+    "decision": "refine",
+    "note": "Use the Tl–208 equation context with the existing equation figure, not the unrelated Tl–201 decay table.",
+    "proposedFields": {
+      "stem": "The nuclear equation below represents the beta decay of another isotope of thallium, Tl–208."
+    }
+  },
+  "pc-2026-hl-q6-b-vii": {
+    "paper": "2026 Higher",
+    "page": 7,
+    "decision": "retain",
+    "note": "The gold alpha-decay ask is self-contained and does not require the separate Tl–201 table."
+  },
+  "pc-2026-hl-q6-c-iv": {
+    "paper": "2026 Higher",
+    "page": 8,
+    "decision": "accept-with-cut-review",
+    "note": "Restore the battery/capacitor context and retain the complete A/B/C circuit with all capacitances."
+  },
+  "pc-2026-hl-q6-c-v": {
+    "paper": "2026 Higher",
+    "page": 8,
+    "decision": "accept-with-cut-review",
+    "note": "Restore the battery/capacitor context and retain the complete A/B/C circuit with all capacitances."
+  },
+  "pc-2026-hl-q6-d-i": {
+    "paper": "2026 Higher",
+    "page": 8,
+    "decision": "accept-filing-review",
+    "note": "The monochromatic-light definition belongs with light/waves, subject to the final Atlas topic mapping audit."
+  },
+  "pc-2026-hl-q6-d-v": {
+    "paper": "2026 Higher",
+    "page": 8,
+    "decision": "accept-with-cut-review",
+    "note": "Restore the slit spacing and complete angle diagram required to obtain wavelength before photon energy; check the topic mapping."
+  },
+  "pc-2026-hl-q6-d-vi": {
+    "paper": "2026 Higher",
+    "page": 8,
+    "decision": "accept-with-cut-review",
+    "note": "Restore Young’s-slit context and inspect the necessity of the complete diagram."
+  },
+  "pc-2026-hl-q7-m": {
+    "paper": "2026 Higher",
+    "page": 9,
+    "decision": "refine",
+    "note": "No existing question figure supplies the equation. Restore the exact incomplete equation as text; avoid unnecessary page attachment.",
+    "proposedFields": {
+      "questionText": "Copy, complete and balance the following chemical equation: HCl + Mg(OH)₂ →",
+      "sourceMaterial": null
+    }
+  },
+  "pc-2026-hl-q9-c-ii": {
+    "paper": "2026 Higher",
+    "page": 11,
+    "decision": "refine",
+    "note": "Restore the titre table AND actual C₂H₅COOH + NaOH → C₂H₅COONa + H₂O equation; the preview leaves the equation lead-in dangling. Remove bottle slivers. Part (v) also needs the 200 cm³ to 1000 cm³ dilution context from (a)(i)."
+  },
+  "pc-2026-hl-q9-c-iii": {
+    "paper": "2026 Higher",
+    "page": 11,
+    "decision": "refine",
+    "note": "Restore the titre table AND actual C₂H₅COOH + NaOH → C₂H₅COONa + H₂O equation; the preview leaves the equation lead-in dangling. Remove bottle slivers. Part (v) also needs the 200 cm³ to 1000 cm³ dilution context from (a)(i)."
+  },
+  "pc-2026-hl-q9-c-iv": {
+    "paper": "2026 Higher",
+    "page": 11,
+    "decision": "refine",
+    "note": "Restore the titre table AND actual C₂H₅COOH + NaOH → C₂H₅COONa + H₂O equation; the preview leaves the equation lead-in dangling. Remove bottle slivers. Part (v) also needs the 200 cm³ to 1000 cm³ dilution context from (a)(i)."
+  },
+  "pc-2026-hl-q9-c-v": {
+    "paper": "2026 Higher",
+    "page": 11,
+    "decision": "refine",
+    "note": "Restore the titre table AND actual C₂H₅COOH + NaOH → C₂H₅COONa + H₂O equation; the preview leaves the equation lead-in dangling. Remove bottle slivers. Part (v) also needs the 200 cm³ to 1000 cm³ dilution context from (a)(i)."
+  },
+  "pc-2026-ol-q5-a-iv": {
+    "paper": "2026 Ordinary",
+    "page": 6,
+    "decision": "accept",
+    "note": "Remove duplicate standby sentence. Keep both power ratings; check the three-hour use period from (iii) remains apparent."
+  },
+  "pc-2026-ol-q5-b-i": {
+    "paper": "2026 Ordinary",
+    "page": 6,
+    "decision": "accept",
+    "note": "Restore the exact five-term word bank; no capacitor picture belongs to this part."
+  },
+  "pc-2026-ol-q5-b-iii": {
+    "paper": "2026 Ordinary",
+    "page": 6,
+    "decision": "refine",
+    "note": "Use only the charged parallel-plate capacitor context; omit the Coulomb word bank and check Atlas topic.",
+    "proposedFields": {
+      "stem": "The diagram shows the plates of a charged parallel-plate capacitor.",
+      "topicId": "physics-and-chemistry-6-7"
+    }
+  },
+  "pc-2026-ol-q5-b-iv": {
+    "paper": "2026 Ordinary",
+    "page": 6,
+    "decision": "refine",
+    "note": "The capacitance-factors ask is self-contained; omit Coulomb word bank and unrelated diagram reference.",
+    "proposedFields": {
+      "stem": null
+    }
+  },
+  "pc-2026-ol-q6-b-v": {
+    "paper": "2026 Ordinary",
+    "page": 7,
+    "decision": "refine",
+    "note": "Do not add the separate numerical transformer example. Preserve the existing stem and review the new transmission topic only.",
+    "proposedFields": {
+      "topicId": "physics-and-chemistry-6-18"
+    }
+  },
+  "pc-2026-ol-q6-d-v": {
+    "paper": "2026 Ordinary",
+    "page": 8,
+    "decision": "refine",
+    "note": "Use the source alpha-particle context; Voyager mission/half-life detail is not needed for this ask.",
+    "proposedFields": {
+      "stem": "During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted."
+    }
+  },
+  "pc-2026-ol-q6-d-vi": {
+    "paper": "2026 Ordinary",
+    "page": 8,
+    "decision": "refine",
+    "note": "Use the source alpha-particle context; Voyager mission/half-life detail is not needed for this ask.",
+    "proposedFields": {
+      "stem": "During the radioactive decay of plutonium-238 a stream of alpha-particles is emitted."
+    }
+  },
+  "pc-2026-ol-q7-c": {
+    "paper": "2026 Ordinary",
+    "page": 9,
+    "decision": "retain",
+    "note": "The fill-in statement is already fully present; no source illustration is needed."
+  },
+  "pc-2026-ol-q7-l": {
+    "paper": "2026 Ordinary",
+    "page": 9,
+    "decision": "refine",
+    "note": "Restore the actual unbalanced equation in the question text; no page image is required.",
+    "proposedFields": {
+      "questionText": "Balance the following equation: FeCl₂ + Cl₂ → FeCl₃",
+      "sourceMaterial": null
+    }
+  },
+  "pc-2026-ol-q8-b-iv": {
+    "paper": "2026 Ordinary",
+    "page": 10,
+    "decision": "retain",
+    "note": "The added crystal-diagram reference belongs to (iii). These conductivity/metallic-bonding asks are complete without it."
+  },
+  "pc-2026-ol-q8-b-v": {
+    "paper": "2026 Ordinary",
+    "page": 10,
+    "decision": "retain",
+    "note": "The added crystal-diagram reference belongs to (iii). These conductivity/metallic-bonding asks are complete without it."
+  },
+  "pc-2026-ol-q9-a-iii": {
+    "paper": "2026 Ordinary",
+    "page": 11,
+    "decision": "refine",
+    "note": "Use only the steam/magnesium reaction context and restore the missing equation; copper-oxide context belongs to previous asks.",
+    "proposedFields": {
+      "questionText": "Identify substance X.",
+      "stem": "Steam (H₂O) reacts with magnesium (Mg) according to the following equation H₂O + Mg → MgO + X"
+    }
+  },
+  "pc-2025-hl-q11-a-iv": {
+    "paper": "2025 Higher",
+    "page": 13,
+    "decision": "refine",
+    "note": "Remove duplicated permanganate sentence and unnecessary preparation-apparatus context.",
+    "proposedFields": {
+      "stem": "The ethene collected is passed through a solution of acidified KMnO₄."
+    }
+  },
+  "pc-2025-hl-q11-a-vi": {
+    "paper": "2025 Higher",
+    "page": 13,
+    "decision": "retain",
+    "note": "The added permanganate sentence is unrelated to combustion; do not extend the stem."
+  },
+  "pc-2025-hl-q11-b-ii": {
+    "paper": "2025 Higher",
+    "page": 13,
+    "decision": "accept-with-cut-review",
+    "note": "Restore the reaction scheme identifying A and B; preserve its full transformation arrows and labels."
+  },
+  "pc-2025-hl-q12-c-i": {
+    "paper": "2025 Higher",
+    "page": 14,
+    "decision": "accept",
+    "note": "Move the exact reaction from the question into the stem; preserve published wording and formula."
+  },
+  "pc-2026-hl-q10-b-vii": {
+    "paper": "2026 Higher",
+    "page": 12,
+    "decision": "retain",
+    "note": "The added silver/gold impurity sentence belongs to (vi). The existing blue-colour observation supplies this explanation."
+  },
+  "pc-2026-hl-q11-d-v": {
+    "paper": "2026 Higher",
+    "page": 13,
+    "decision": "refine",
+    "note": "Restore the ester-forming sentence AND compounds B/C from the original A–D table. The preview alone does not identify C. Retain only necessary B/C table rows and own ask."
+  },
+  "pc-2026-hl-q12-b-i": {
+    "paper": "2026 Higher",
+    "page": 14,
+    "decision": "retain",
+    "note": "All Zn mass/reaction data are already in the stem. Adding a page image is unnecessary."
+  },
+  "pc-2026-ol-q11-a-vi": {
+    "paper": "2026 Ordinary",
+    "page": 13,
+    "decision": "retain",
+    "note": "This unsaturated-hydrocarbon definition is self-contained; do not add an unrelated preparation diagram."
+  },
+  "pc-2026-hl-q12-d-iii": {
+    "paper": "2026 Higher",
+    "page": 15,
+    "decision": "refine",
+    "note": "The preview restores malformed formation data but omits the actual combustion reaction. Supply all source formulas with the correct ½ and subscripts plus the heptane combustion equation; inspect final notation in the app.",
+    "proposedFields": {
+      "stem": "C(s) + O₂(g) → CO₂(g)   ΔH = −393.5 kJ mol⁻¹\nH₂(g) + ½O₂(g) → H₂O(l)   ΔH = −285.8 kJ mol⁻¹\n8H₂(g) + 7C(s) → C₇H₁₆(l)   ΔH = −223.9 kJ mol⁻¹\nheat of combustion of heptane (C₇H₁₆) according to the following balanced chemical equation:\nC₇H₁₆(l) + 11O₂(g) → 7CO₂(g) + 8H₂O(l)"
+    }
+  },
+  "pc-2026-ol-q12-c-iv": {
+    "paper": "2026 Ordinary",
+    "page": 15,
+    "decision": "retain",
+    "note": "The H₂O molecule/solid-water ask is self-contained; the added three-state water sentence supplies no required data."
+  },
+  "pc-2026-ol-q12-c-v": {
+    "paper": "2026 Ordinary",
+    "page": 15,
+    "decision": "retain",
+    "note": "The H₂O molecule/solid-water ask is self-contained; the added three-state water sentence supplies no required data."
+  }
+}
