@@ -26,7 +26,7 @@ describe('Classical Studies ten-topic reader', () => {
     const result = execFileSync('python3', ['-c', String.raw`
 import sys
 sys.path.insert(0, 'scripts/markbank/authoring')
-from clt_all import Sitting
+from clt_all import Sitting, join_atoms
 for year,level,topic,part in [(2010,'ol','Topic 3(iv)',None),(2013,'hl','Topic 1(iv)','a')]:
     s = Sitting(year,level)
     ask = next(a for a in s.P.asks() if a.key == (topic,None,part,None))
@@ -35,11 +35,14 @@ for year,level,topic,part in [(2010,'ol','Topic 3(iv)',None),(2013,'hl','Topic 1
                   if year == 2013 else [{'source':text, 'marks':marks} for text,marks in
                     [('As a lover: 25 marks',25),('as a friend: 15 marks',15),('as a brother: 10 marks.',10)]])
     label = topic + (' (a)' if part else '')
-    s.ledger.setdefault('units',{})[label] = {'schemeTotalComponents':components,
+    s.ledger.setdefault('units',{})[label] = {'schemeTotalComponents':components, 'reference':True,
         'why':'Distinct printed named totals sum to the paper award.'}
     draft = s._draft(ask,[ask])
     assert not s.flags and draft['schemeTotal'] == ask.marks
     assert draft['total'] == (40 if year == 2013 else 50)
+    assert draft['shape'] == 'reference', 'a named discussion total is not a factual checkbox'
+    if year == 2013:
+        assert join_atoms(draft['atoms']).count('Two points (10+10)') == 2
     s.flags = []
     s.ledger['units'][label]['schemeTotalComponents'] = [components[0],components[0]]
     s._draft(ask,[ask])

@@ -2,7 +2,7 @@
   "counts": {
     "existing-contract-candidate": 429,
     "source-form-unsupported": 285,
-    "mixed-or-nested-allocation": 19,
+    "mixed-or-nested-allocation": 20,
     "source-conflict": 4,
     "published-cap-or-deduction": 10
   },
@@ -10283,6 +10283,20 @@
       "sourceGuide": "20 marks 7, 7, 6",
       "sourcePages": [
         19
+      ]
+    },
+    {
+      "id": "clas-2013-hl-t1iva",
+      "status": "mixed-or-nested-allocation",
+      "total": 40,
+      "allocations": [
+        10,
+        10
+      ],
+      "sourceGuide": "Two points (10+10) Two points (10+10)",
+      "sourcePages": [
+        6,
+        7
       ]
     }
   ]

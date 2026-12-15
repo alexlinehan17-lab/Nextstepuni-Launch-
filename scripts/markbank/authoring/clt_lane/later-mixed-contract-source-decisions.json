@@ -1,0 +1,158 @@
+{
+  "cases": [
+    {
+      "id": "clas-2017-hl-t2iib",
+      "publishedComponents": [
+        [
+          "A coherent account of the battle.",
+          [
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          "Explanation.",
+          [
+            5
+          ]
+        ]
+      ],
+      "total": 20
+    },
+    {
+      "id": "clas-2017-hl-t8ic",
+      "publishedComponents": [
+        [
+          "Three elements of the scene:",
+          [
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          "Decoration:",
+          [
+            5
+          ]
+        ]
+      ],
+      "total": 20
+    },
+    {
+      "id": "clas-2017-hl-t8iiid",
+      "publishedComponents": [
+        [
+          "Artistic style:",
+          [
+            8,
+            7
+          ]
+        ],
+        [
+          "Artistic quality:",
+          [
+            8,
+            7
+          ]
+        ]
+      ],
+      "total": 30
+    },
+    {
+      "id": "clas-2017-hl-t10ib",
+      "publishedComponents": [
+        [
+          "Description.",
+          [
+            6,
+            6,
+            6
+          ]
+        ],
+        [
+          "Difference.",
+          [
+            7
+          ]
+        ]
+      ],
+      "total": 25
+    },
+    {
+      "id": "clas-2017-hl-t10ivc",
+      "publishedComponents": [
+        [
+          "Three points of description",
+          [
+            7,
+            7,
+            6
+          ]
+        ],
+        [
+          "Artistic quality.",
+          [
+            10
+          ]
+        ]
+      ],
+      "total": 30
+    },
+    {
+      "id": "clas-2012-hl-t1ia",
+      "publishedComponents": [
+        [
+          "Cleon",
+          [
+            10,
+            10
+          ]
+        ],
+        [
+          "Diodotus",
+          [
+            10,
+            10
+          ]
+        ]
+      ],
+      "total": 40
+    },
+    {
+      "id": "clas-2013-hl-t1iva",
+      "publishedComponents": [
+        [
+          "Nicias",
+          [
+            10,
+            10
+          ]
+        ],
+        [
+          "Alcibiades",
+          [
+            10,
+            10
+          ]
+        ]
+      ],
+      "total": 40
+    },
+    {
+      "id": "clas-2016-hl-t8iid",
+      "factualEra": {
+        "text": "It dates from 460 BC so it is technically early classical temple.",
+        "marks": 5
+      },
+      "reasonAllocations": [
+        5,
+        5
+      ],
+      "total": 15
+    }
+  ],
+  "authoredWritten": false,
+  "releaseReady": false
+}

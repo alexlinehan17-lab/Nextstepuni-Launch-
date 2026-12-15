@@ -6,13 +6,13 @@ The resumed reader check produced all 1,431 later 2010–2018 drafts, with zero 
 
 ## Printed allocations
 
-`remaining-reviewed-preview/scoring-route-inventory.json` classifies the 747 reference drafts in which the source reader found at least two allocations. This is a source-format audit, not release acceptance.
+`remaining-reviewed-preview/scoring-route-inventory.json` classifies the 748 reference drafts in which the source reader found at least two allocations. This is a source-format audit, not release acceptance.
 
 | Route | Count |
 | --- | ---: |
 | Existing predicate candidate | 429 |
 | Original source form outside current predicate | 285 |
-| Mixed or nested allocation | 19 |
+| Mixed or nested allocation | 20 |
 | Published cap | 10 |
 | Source contradiction | 4 |
 | Source passages separated by a bad PDF space glyph | 0 (repaired) |
@@ -29,7 +29,7 @@ The 285 source forms must remain in their original order. Examples:
 - Most 2013/2014 entries print the direction and allocations before the answer, and a bare total after it; 2013 often uses plus signs. Most 2012 headings print the total, then a direction, then the allocation. Never rewrite any into the 2011 short heading.
 - 2011HL4(ii) has five10 allocations at the head; the existing opening-heading contract permits at most four. 2011HL6(iii) also prints the nested/alternative `(4+3/4+3)` rule; four top-level allocations must not erase it.
 
-The 19 mixed/nested and 10 explicit numeric-cap cases are individually listed in the inventory. It is not a comprehensive search for every named criterion: further named source divisions include 2013HL5(i) funny30/serious20, 2012HL5(i)(a) danger5/politicians5/poets15, 2010HL2(ii) preparations15/battle25/consequences10, 2010HL8(iv)(b) description15/unusual10 with overlap, 2010OL3(iv) lover25/friend15/brother10, and 2010OL10(ii)(d) variety15/depth10. The full source reviews remain authoritative.
+The 20 mixed/nested and 10 explicit numeric-cap cases are individually listed in the inventory. It is not a comprehensive search for every named criterion: further named source divisions include 2013HL5(i) funny30/serious20, 2012HL5(i)(a) danger5/politicians5/poets15, 2010HL2(ii) preparations15/battle25/consequences10, 2010HL8(iv)(b) description15/unusual10 with overlap, 2010OL3(iv) lover25/friend15/brother10, and 2010OL10(ii)(d) variety15/depth10. The full source reviews remain authoritative.
 
 ## Eighty-two later Engagement/Development/Overall Evaluation cases
 
@@ -69,3 +69,11 @@ The existing language-points allocationCap already supports a condition across t
 `remaining-reviewed-preview/choice-candidates.json` contains15 complete later choose-two-of-three candidates using existing language-points, with exact printed option labels and the original25-mark response allocations. Both source-conflicting questions (2014OL1(ii),2013OL4(iv)) are excluded. The2013OL2(iv) candidate omits only the unasked Bessus paragraph and keeps the remaining guidance as two original contiguous passages. Source decisions are in choice-candidate-source-decisions.json. The110-candidate tariff/source check (82named+15choice+13capped) passed, including all three legal option pairs and zero/partial states. Two2010 source matches initially failed because the general introductory note was appended to the question; it now remains a separate original passage. Only those two source checks and one2014 whitespace-only refresh were checked again. The110 successful tariff checks and15 successful scoring checks were retained. See prepared-rubric-final-proof.json; the initial failure record is preserved.
 
 The coordinator's first-batch PR is now#592; integration instructions are in coordinator-20261214/SCORING-FOLLOWUP.md. Do not copy its unmerged shared code. Later candidates still need the owner's scoped source acceptance, original anchor-table decisions where applicable, actual card checks and normal release gates.
+
+## Eight mixed contracts and the next batch packet
+
+The 2013Higher1(iv)(a) scratch ledger now explicitly retains the complete two named discussions as reference guidance. Correcting its total had exposed an automatic two-row factual classification that lost the two printed 10+10 directions. The focused regression and exact source refresh passed; no authored card changed. `2013-named-guidance-proof.json` records both 20-mark named responses and both inner splits. The route inventory consequently contains one more mixed case.
+
+`mixed-contract-candidates.json` and `mixed-contract-source-decisions.json` prepare eight exact contracts: five 2017Higher questions with distinct account/description/quality allocations, 2016Higher8(ii)(d)'s factual era5 plus reasons5/5, and the two named discussions in 2012Higher1(i)(a) and 2013Higher1(iv)(a). All eight pass the actual existing tariff and scoring functions, with complete original passages traced (`mixed-rubric-check.json`). The Hydaspes question allocates three parts of an account and one explanation; it does not price three battle names. No indicative example was assigned its own invented price. Shared source acceptance and actual app review are still required.
+
+`batch2-scoring-candidates.json` is the bounded next shared-owner packet after the first29: 34 named essays, five choose-two questions, five mixed questions and three unchanged published-row formats, all from2018/2017. Its47 unique candidates have not been authored. `BATCH2-SCORING-REVIEW.md` identifies the retained checks and exact remaining owner decisions. The first267 must be live before this batch is authored.

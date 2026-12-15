@@ -75,7 +75,8 @@
           "marks": 20
         }
       ],
-      "why": "The scheme gives Nicias20 and Alcibiades20 in two distinct complete passages. They sum to the paper’s40; the first20 is not the whole-question total. Preserve each inner10+10 allocation for the supported scoring route."
+      "why": "The scheme gives Nicias20 and Alcibiades20 in two distinct complete passages. They sum to the paper’s40; the first20 is not the whole-question total. Preserve each inner10+10 allocation for the supported scoring route. These are assessed character discussions, not two factual checkboxes: retain the complete original guidance and both10+10 instructions until the named rubric is applied.",
+      "reference": true
     }
   },
   "contextDependencies": {

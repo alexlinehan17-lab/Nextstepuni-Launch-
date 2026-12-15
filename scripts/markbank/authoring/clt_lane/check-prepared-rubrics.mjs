@@ -18,14 +18,15 @@ async function sourceModule(path){
   return import('data:text/javascript;base64,'+Buffer.from(compiled).toString('base64'));
 }
 const {tariffReconciles}=await sourceModule('types/markBank.ts');
-const {languageMarks,languageGroupId,languageScoreId}=await sourceModule('components/MarkBank/languageScoring.ts');
+const {languageMarks,languageGroupId,languageScoreId,languageRowId}=await sourceModule('components/MarkBank/languageScoring.ts');
 const {comparableScheme,claimMatches}=await import(pathToFileURL(resolve('scripts/markbank/schemeText.mjs')));
 const named=JSON.parse(readFileSync(join(preview,'named-criteria-candidates.json'),'utf8'));
 const choices=JSON.parse(readFileSync(join(preview,'choice-candidates.json'),'utf8'));
 const capped=[...JSON.parse(readFileSync(join(preview,'published-cap-candidates.json'),'utf8')),
   ...JSON.parse(readFileSync(join(lane,'modern-cap-candidates.json'),'utf8'))];
-const all=[...named,...choices,...capped];
-assert.equal(all.length,110);
+const mixedOnly=process.argv.includes('--mixed');
+const all=mixedOnly?JSON.parse(readFileSync(join(preview,'mixed-contract-candidates.json'),'utf8')):[...named,...choices,...capped];
+assert.equal(all.length,mixedOnly?8:110);
 const failures=[];
 const schemes=new Map();
 for(const card of all){
@@ -36,7 +37,7 @@ for(const card of all){
     if(!claimMatches(schemes.get(tag),text))failures.push({id:card.id,requirement:index,text});
   }
 }
-for(const card of choices){
+for(const card of mixedOnly?[]:choices){
   assert.equal(languageMarks(card,{}),0);
   assert.equal(card.rubric.count,2);
   assert.equal(card.rubric.groups.length,3);
@@ -55,10 +56,32 @@ for(const card of choices){
   for(const group of card.rubric.groups)stale[languageGroupId(group.id)]=1;
   assert.equal(languageMarks(card,stale),50,'stale selection cannot count a third response');
 }
-const proof={candidates:110,tariffsReconcile:110,choiceContractsChecked:15,
+if(mixedOnly)for(const card of all){
+  assert.equal(languageMarks(card,{}),0);
+  const scores={};
+  if(card.rubric.system==='language-writing'){
+    for(const c of card.rubric.criteria)scores[languageScoreId(c.id)]=c.maxMarks;
+    assert.equal(languageMarks(card,scores),card.totalMarks);
+    const first=card.rubric.criteria[0];
+    assert.equal(languageMarks(card,{...scores,[languageScoreId(first.id)]:0}),card.totalMarks-first.maxMarks);
+  }else{
+    const group=card.rubric.groups[0];
+    scores[languageGroupId(group.id)]=1;
+    for(const c of group.criteria)scores[languageScoreId(c.id)]=c.maxMarks;
+    for(const row of group.rows){
+      assert(claimMatches(schemes.get(card.year+'-hl'),row.text));
+      scores[languageRowId(group.id,row.id)]=1;
+    }
+    assert.equal(languageMarks(card,scores),15);
+    assert.equal(languageMarks(card,{...scores,[languageRowId('response','era')]:0}),10);
+    assert.equal(languageMarks(card,{[languageGroupId('response')]:1,[languageRowId('response','era')]:1}),5);
+    assert.equal(languageMarks(card,{...scores,[languageGroupId('response')]:0}),0);
+  }
+}
+const proof={candidates:all.length,tariffsReconcile:all.length,choiceContractsChecked:mixedOnly?0:15,mixedContractsChecked:mixedOnly?8:0,
   questionSpecificGuidanceTraced:failures.length===0,sourceFailures:failures,
   namedAppendixCells:'Separate exact PDF-cell evidence; anchor-table representation remains pending.',
   sourceGateAccepted:false,authoredWritten:false,visualAccepted:false,releaseReady:false};
-writeFileSync(join(preview,'prepared-rubric-check.json'),JSON.stringify(proof,null,2)+'\n');
+writeFileSync(join(preview,mixedOnly?'mixed-rubric-check.json':'prepared-rubric-check.json'),JSON.stringify(proof,null,2)+'\n');
 assert.equal(failures.length,0,`${failures.length} source requirements failed; see saved proof`);
-console.log('PASS: 110 rubric tariffs reconcile, all question-specific guidance traces, and all 15 choose-two contracts score correctly.');
+console.log(mixedOnly?'PASS: eight mixed/named tariffs, source passages and scoring behaviours checked.':'PASS: 110 rubric tariffs reconcile, all question-specific guidance traces, and all 15 choose-two contracts score correctly.');
