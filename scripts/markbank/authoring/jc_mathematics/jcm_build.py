@@ -76,6 +76,19 @@ def joined_suffix(sfxs):
     return out
 
 
+def group_suffix(group, paper):
+    """A joined card's suffix. Letters joined whole are named by their letters ('q9-a-b' for (a), (b)(i) and (b)(ii),
+    where joining 'q9-a-b' and 'q9-b-ii' by name would read 'q9-a-b-ii' and hide (b)(i)); else joined_suffix."""
+    names = [suffix(ps, paper) for _, ps in group]
+    if len(group) == 1:
+        return names[0]
+    parts = [pt for _, ps in group for pt in ps]
+    q, letters = parts[0][0], sorted({a for _, a, _ in parts if a})
+    whole = len(letters) > 1 and all(sorted(r for _, aa, r in parts if aa == a and r) == sorted(paper.romans_of(q, a))
+                                     for a in letters)
+    return suffix(parts, paper) if whole else joined_suffix(names)
+
+
 def unit_label(sfx):
     """'q8-b' -> 'Q8(b)', 'q7-a-ii' -> 'Q7(a)(ii)'."""
     q, *rest = sfx.split('-')
@@ -130,7 +143,7 @@ def build(year, lv, out_dir=FIG_DIR):
     units = [(u, S.parts_of(u, P)) for u in S.units]
     by_sfx = {suffix(parts, P): (u, parts) for u, parts in units}
     joins = [j['units'] for j in decl.get('joins', [])]
-    join_why = {joined_suffix(j['units']): j['why'] for j in decl.get('joins', [])}
+    join_why = {tuple(j['units']): j['why'] for j in decl.get('joins', [])}
     joined_of = {s: j for j in joins for s in j}
     for j in joins:
         if any(s not in by_sfx for s in j):
@@ -146,7 +159,7 @@ def build(year, lv, out_dir=FIG_DIR):
     for group in groups:
         u = group[0][0]
         parts = [pt for _, ps in group for pt in ps]
-        sfx = joined_suffix([suffix(ps, P) for _, ps in group])
+        sfx = group_suffix(group, P)
         cid = f'{SUBJECT}-{year}-{lv}-{sfx}'
         topic = decl['topics'].get(sfx)
         if topic is None:
@@ -239,7 +252,7 @@ def build(year, lv, out_dir=FIG_DIR):
                               bands=[[p, round(a, 1), round(b, 1)] + ([[round(x, 1) for x in xr]] if xr else []) for p, a, b, xr in bands],
                               topicId=card['topicId'], additionalTopicIds=card.get('additionalTopicIds', []),
                               reason=reason, notesQuoted=len(clean), notesInCropOnly=sum(len(gu.notes) for gu, _ in group) - len(clean),
-                              **({'joined': [suffix(ps, P) for _, ps in group], 'joinedBecause': join_why[sfx]} if len(group) > 1 else {})))
+                              **({'joined': [suffix(ps, P) for _, ps in group], 'joinedBecause': join_why[tuple(suffix(ps, P) for _, ps in group)]} if len(group) > 1 else {})))
     missing = [a for a in asks if a not in covered]
     twice = sorted({c for c in covered if covered.count(c) > 1})
     if missing or twice:
