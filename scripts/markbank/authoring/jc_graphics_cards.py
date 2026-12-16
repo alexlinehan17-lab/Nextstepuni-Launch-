@@ -12,7 +12,8 @@ the scheme's totals and to the paper's printed total. A card that fails any of t
 written.
 
 Marks are the scheme's steps as printed: a step printed as one value ("Triangle outline (3 marks)") is the examiner's
-to award up to that value; "(4 x 1 mark)" moves in ones; a printed list ("(2, 1, 1)") gives the sums of its own
+to award up to that value; "(4 x 1 mark)" moves in ones, and so does a count equal to its marks ("8 lines (8 marks)");
+a printed list ("(2, 1, 1)") gives the sums of its own
 items. Nothing finer is made up.
 
 Writes scripts/markbank/authored/jc-graphics.json (the sitting's cards replaced), the scheme's answer drawings and
@@ -43,6 +44,7 @@ ATTRIBUTION = 'As printed in the SEC Junior Cycle Graphics {year} Common Level p
 NOTE = 'The drawing as the examination printed it, with every given line, letter and measurement.'
 DPI = 200          # an answer drawing's resolution: the scheme draws in fine lines
 GREEN = 60         # a tick pixel: green above red and blue by this much
+COUNT = re.compile(r'(?<![\w.=])(\d+) (?!marks?\b)[a-z]+', re.I)   # a printed count of things: "8 lines"
 
 
 def norm(text):
@@ -140,6 +142,9 @@ def make_row(spec, ids):
         # "(2, 1, 1)": the sums of the printed items.
         assert sum(spec['list']) == spec['marks'], verbatim
         row['permittedMarks'] = sums(spec['list'])
+    elif (m := COUNT.search(verbatim)) and int(m.group(1)) == spec['marks'] > 1:
+        # "8 lines (8 marks)": a printed count equal to its marks is a mark a line, as "(8 x 1 mark)" is (desk, 16 Dec).
+        row['permittedMarks'] = list(range(0, spec['marks'] + 1))
     if spec.get('ask'):
         row['ask'] = True
     return row
@@ -266,8 +271,10 @@ def build(year):
             opts = spec['choices']
             if spec['text'][-len(opts):] != opts:
                 refusals.append(f'{cid}: the options are not the last lines of the question')
-            if len(rows) != 1 or rows[0]['verbatim'] not in opts:
-                refusals.append(f'{cid}: the answer {rows[0]["verbatim"]} is not one of the options')
+            # A tick printed only in a picture (2025 Q1(b)) is the card's ask row; its answer is the tick read below.
+            answer = (spec.get('tick') or {}).get('says') or rows[0]['verbatim']
+            if len(rows) != 1 or answer not in opts:
+                refusals.append(f'{cid}: the answer {answer} is not one of the options')
         if spec.get('tick'):
             t = spec['tick']
             if t['p'] not in ticks:

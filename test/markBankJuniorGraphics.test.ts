@@ -21,6 +21,7 @@ type Region = { p: number; r: number[] };
 type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
   additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string; stem?: string;
+  rows: { verbatim: string; marks: number; permittedMarks?: number[] }[];
   sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
 };
 type Figure = { src: string; solution?: boolean; questionRef: string; year: number; alt?: string };
@@ -102,7 +103,19 @@ describe('Junior Cycle Graphics deck', () => {
     }
     for (const part of ['i', 'ii', 'iii']) expect(choices[`jc-graphics-2024-cl-q1-b-${part}`]).toEqual(['True', 'False']);
     expect(choices['jc-graphics-2024-cl-q4-d-i']).toEqual(['Half the major axis', 'Half the minor axis', 'The major axis']);
-    expect(Object.keys(choices)).toHaveLength(11);
+    for (const part of ['i', 'ii', 'iii']) expect(choices[`jc-graphics-2025-cl-q1-b-${part}`]).toEqual(['True', 'False']);
+    expect(Object.keys(choices)).toHaveLength(14);
+  });
+
+  // A printed count equal to its marks ("8 lines (8 marks)") is a mark a line, as "(8 x 1 mark)" is (desk, 16 Dec).
+  it('a printed count equal to its marks moves in ones', () => {
+    const counted = authored.flatMap(card => card.rows
+      .filter(row => /(?<![\w.=])(\d+) (?!marks?\b)[a-z]+/i.exec(row.verbatim)?.[1] === String(row.marks) && row.marks > 1)
+      .map(row => [card.id, row.verbatim, row.permittedMarks]));
+    expect(counted).toEqual([
+      ['jc-graphics-2026-cl-q3-c', 'Complete – 3 lines', [0, 1, 2, 3]],
+      ['jc-graphics-2024-cl-q3-b', '8 lines (8 marks)', [0, 1, 2, 3, 4, 5, 6, 7, 8]],
+    ]);
   });
 
   // 2025 Q1(b): the scheme prints its ticks only in a picture, so the statement is the card's ask and the answer is
@@ -111,7 +124,7 @@ describe('Junior Cycle Graphics deck', () => {
     const said = { i: 'False', ii: 'False', iii: 'True' };
     for (const [part, tick] of Object.entries(said)) {
       const card = authored.find(c => c.id === `jc-graphics-2025-cl-q1-b-${part}`)!;
-      expect(card.questionChoices, card.id).toBeUndefined();
+      expect(card.questionChoices, card.id).toEqual(['True', 'False']);
       expect(figures[card.figureKey!]?.alt, card.id).toMatch(new RegExp(`\\(${part}\\): ${tick}\\.$`));
     }
   });

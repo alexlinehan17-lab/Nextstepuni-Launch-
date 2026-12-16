@@ -637,7 +637,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "divide-circle", kind: "criterion", verbatim: "Divide circle", marks: 1 },
     { id: "step-out-increments", kind: "criterion", verbatim: "Step out increments", marks: 2 },
-    { id: "complete-3-lines", kind: "criterion", verbatim: "Complete – 3 lines", marks: 3 },
+    { id: "complete-3-lines", kind: "criterion", verbatim: "Complete – 3 lines", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1598,7 +1598,8 @@ export const CARDS: SecCard[] = [
     id: "jc-graphics-2025-cl-q1-b-i", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-elevation-of-a-right-cone",
     section: "Q1", questionRef: "2025 CL Q1(b)(i)",
     stem: "Using a ✔ indicate whether each of these statements is true or false.",
-    questionText: "(i) The elevation of a right cone appears as a circle.",
+    questionText: "(i) The elevation of a right cone appears as a circle.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "i-the-elevation-of", kind: "criterion", verbatim: "(i) The elevation of a right cone appears as a circle.", marks: 2, ask: true },
@@ -1621,7 +1622,8 @@ export const CARDS: SecCard[] = [
     id: "jc-graphics-2025-cl-q1-b-ii", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-plan-of-a-right-cone",
     section: "Q1", questionRef: "2025 CL Q1(b)(ii)",
     stem: "Using a ✔ indicate whether each of these statements is true or false.",
-    questionText: "(ii) The plan of a right cone appears as an ellipse.",
+    questionText: "(ii) The plan of a right cone appears as an ellipse.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "ii-the-plan-of", kind: "criterion", verbatim: "(ii) The plan of a right cone appears as an ellipse.", marks: 2, ask: true },
@@ -1644,7 +1646,8 @@ export const CARDS: SecCard[] = [
     id: "jc-graphics-2025-cl-q1-b-iii", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-axis-of-a-right-cone",
     section: "Q1", questionRef: "2025 CL Q1(b)(iii)",
     stem: "Using a ✔ indicate whether each of these statements is true or false.",
-    questionText: "(iii) The axis of a right cone is perpendicular to its base.",
+    questionText: "(iii) The axis of a right cone is perpendicular to its base.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "iii-the-axis-of", kind: "criterion", verbatim: "(iii) The axis of a right cone is perpendicular to its base.", marks: 2, ask: true },
@@ -3435,7 +3438,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "rotating-points-about-o", kind: "criterion", verbatim: "Rotating points about O (2 marks)", marks: 2 },
     { id: "locations-2-marks", kind: "criterion", verbatim: "Locations (2 marks)", marks: 2 },
-    { id: "8-lines-8-marks", kind: "criterion", verbatim: "8 lines (8 marks)", marks: 8 },
+    { id: "8-lines-8-marks", kind: "criterion", verbatim: "8 lines (8 marks)", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",

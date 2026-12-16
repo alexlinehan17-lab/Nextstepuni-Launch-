@@ -953,7 +953,13 @@
     "id": "complete-3-lines",
     "kind": "criterion",
     "verbatim": "Complete – 3 lines",
-    "marks": 3
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
    }
   ],
   "schemePages": [
@@ -2622,7 +2628,11 @@
   "questionRef": "2025 CL Q1(b)(i)",
   "topicId": "jc-graphics-2-0",
   "conceptId": "jc-graphics-elevation-of-a-right-cone",
-  "questionText": "(i) The elevation of a right cone appears as a circle.",
+  "questionText": "(i) The elevation of a right cone appears as a circle.\nTrue\nFalse",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
   "stem": "Using a ✔ indicate whether each of these statements is true or false.",
   "kind": "question",
   "totalMarks": 2,
@@ -2661,7 +2671,11 @@
   "questionRef": "2025 CL Q1(b)(ii)",
   "topicId": "jc-graphics-2-0",
   "conceptId": "jc-graphics-plan-of-a-right-cone",
-  "questionText": "(ii) The plan of a right cone appears as an ellipse.",
+  "questionText": "(ii) The plan of a right cone appears as an ellipse.\nTrue\nFalse",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
   "stem": "Using a ✔ indicate whether each of these statements is true or false.",
   "kind": "question",
   "totalMarks": 2,
@@ -2700,7 +2714,11 @@
   "questionRef": "2025 CL Q1(b)(iii)",
   "topicId": "jc-graphics-2-0",
   "conceptId": "jc-graphics-axis-of-a-right-cone",
-  "questionText": "(iii) The axis of a right cone is perpendicular to its base.",
+  "questionText": "(iii) The axis of a right cone is perpendicular to its base.\nTrue\nFalse",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
   "stem": "Using a ✔ indicate whether each of these statements is true or false.",
   "kind": "question",
   "totalMarks": 2,
@@ -5686,7 +5704,18 @@
     "id": "8-lines-8-marks",
     "kind": "criterion",
     "verbatim": "8 lines (8 marks)",
-    "marks": 8
+    "marks": 8,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
    }
   ],
   "schemePages": [

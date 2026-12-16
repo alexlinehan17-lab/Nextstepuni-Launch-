@@ -573,7 +573,9 @@
    "concept": "elevation-of-a-right-cone",
    "about": "How a right cone appears in elevation.",
    "text": [
-    "(i) The elevation of a right cone appears as a circle."
+    "(i) The elevation of a right cone appears as a circle.",
+    "True",
+    "False"
    ],
    "sources": [],
    "schemePages": [
@@ -601,7 +603,11 @@
      468
     ],
     "alt": "The scheme's tick for statement (i): False."
-   }
+   },
+   "choices": [
+    "True",
+    "False"
+   ]
   },
   {
    "q": 1,
@@ -615,7 +621,9 @@
    "concept": "plan-of-a-right-cone",
    "about": "How a right cone appears in plan.",
    "text": [
-    "(ii) The plan of a right cone appears as an ellipse."
+    "(ii) The plan of a right cone appears as an ellipse.",
+    "True",
+    "False"
    ],
    "sources": [],
    "schemePages": [
@@ -653,7 +661,11 @@
       506
      ]
     ]
-   }
+   },
+   "choices": [
+    "True",
+    "False"
+   ]
   },
   {
    "q": 1,
@@ -667,7 +679,9 @@
    "concept": "axis-of-a-right-cone",
    "about": "The axis of a right cone and its base.",
    "text": [
-    "(iii) The axis of a right cone is perpendicular to its base."
+    "(iii) The axis of a right cone is perpendicular to its base.",
+    "True",
+    "False"
    ],
    "sources": [],
    "schemePages": [
@@ -705,7 +719,11 @@
       543
      ]
     ]
-   }
+   },
+   "choices": [
+    "True",
+    "False"
+   ]
   },
   {
    "q": 1,
