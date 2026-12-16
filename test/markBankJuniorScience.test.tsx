@@ -43,6 +43,7 @@ const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2024: { cards: 63, questions: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 30, 30, 30, 30, 30, 30, 30] },
   2023: { cards: 61, questions: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 30, 45, 45, 45, 45] },
   2022: { cards: 75, questions: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 30, 30, 45, 45, 60] },
+  2019: { cards: 74, questions: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 30, 30, 30, 30, 45, 45] },
 };
 
 // Cards whose answer, or one part's answer, is only the scheme's drawing.

@@ -20682,5 +20682,4465 @@
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-16"
   }
+ },
+ {
+  "id": "jc-science-2019-cl-q1-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2019 CL Q1(a)",
+  "topicId": "jc-science-3-0",
+  "conceptId": "jc-science-words-listed-below-label-parts-cell",
+  "questionText": "Use the words listed below to label the parts of the cell.\nCytoplasm\nCell membrane\nNucleus",
+  "stem": "The diagram shows an animal cell.",
+  "practiceNotes": [
+   "(a): the scheme's answers run from the top box down."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 1: the animal cell with three boxes to label",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.347,
+      0.27,
+      0.831,
+      0.531
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "nucleus",
+    "kind": "point",
+    "verbatim": "Nucleus",
+    "marks": 3
+   },
+   {
+    "id": "cytoplasm",
+    "kind": "point",
+    "verbatim": "Cytoplasm",
+    "marks": 3
+   },
+   {
+    "id": "cell-membrane",
+    "kind": "point",
+    "verbatim": "(Cell) membrane",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q1-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2019 CL Q1(b)",
+  "topicId": "jc-science-3-0",
+  "conceptId": "jc-science-named-parts-controls-activities-cell",
+  "questionText": "Which of the three named parts controls the activities of the cell?",
+  "stem": "The diagram shows an animal cell.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 1: the animal cell with three boxes to label",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.347,
+      0.27,
+      0.831,
+      0.531
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "nucleus",
+    "kind": "point",
+    "verbatim": "Nucleus",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q1-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2019 CL Q1(c)",
+  "topicId": "jc-science-0-3",
+  "conceptId": "jc-science-student-asked-examine-animal-cells-laboratory",
+  "questionText": "A student was asked to examine animal cells in the laboratory. Which of the following instruments should the student use? Place a tick (✓) in the correct box.\nTelescope\nMicroscope\nPeriscope",
+  "questionChoices": [
+   "Telescope",
+   "Microscope",
+   "Periscope"
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "microscope",
+    "kind": "point",
+    "verbatim": "Microscope",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-science-3-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q10-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2019 CL Q10(a)",
+  "topicId": "jc-science-4-0",
+  "conceptId": "jc-science-star-all-objects-orbit-it-called",
+  "questionText": "A star and all of the objects that orbit it is called a\nMoon\nSolar system\nGalaxy",
+  "stem": "Answer questions (a) and (b) by placing a tick (✓) in the correct box.",
+  "questionChoices": [
+   "Moon",
+   "Solar system",
+   "Galaxy"
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "solar-system",
+    "kind": "point",
+    "verbatim": "Solar system",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q10-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2019 CL Q10(b)",
+  "topicId": "jc-science-4-0",
+  "conceptId": "jc-science-system-billions-stars-called",
+  "questionText": "A system of billions of stars is called a\nMoon\nSolar system\nGalaxy",
+  "stem": "Answer questions (a) and (b) by placing a tick (✓) in the correct box.",
+  "questionChoices": [
+   "Moon",
+   "Solar system",
+   "Galaxy"
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "galaxy",
+    "kind": "point",
+    "verbatim": "Galaxy",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q10-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2019 CL Q10(c)",
+  "topicId": "jc-science-4-0",
+  "conceptId": "jc-science-image-below-shows-planet-passing-front",
+  "questionText": "The image below shows a planet passing in front of a star. This partial eclipse is called a transit. The brightness of the light detected from the star decreases as the planet transits the star and blocks its light.\nThe graphs below show how the brightness of a star changed over time as two planets, A and B, transited the same star.\nWhich planet, A or B, took the shortest time to transit the star?\nWhich planet, A or B, is the largest? Give a reason for your answer.",
+  "practiceNotes": [
+   "(c): the first line answers the shortest transit, the second the largest planet."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 10: a planet transiting a star, and the star's brightness against time",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.196,
+      0.293,
+      0.805,
+      0.483
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Graphs",
+    "title": "Question 10: the star's brightness as planets A and B transit it",
+    "pages": [
+     12
+    ],
+    "regions": [
+     {
+      "p": 12,
+      "r": [
+       0.129,
+       0.538,
+       0.871,
+       0.719
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "point",
+    "kind": "point",
+    "verbatim": "A",
+    "marks": 3
+   },
+   {
+    "id": "b",
+    "kind": "point",
+    "verbatim": "B",
+    "marks": 3
+   },
+   {
+    "id": "reason-greater-decrease-brightness",
+    "kind": "point",
+    "verbatim": "Reason: greater decrease in brightness / blocks more light",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q11-a-g",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2019 CL Q11(a), (g)",
+  "topicId": "jc-science-0-1",
+  "conceptId": "jc-science-write-suitable-hypothesis-investigation",
+  "questionText": "(a) Write a suitable hypothesis for this investigation.\nThe student collected the following data for the boiling point of the solutions made when various masses of salt were dissolved in 60 cm³ of water.\n(g) Does the data support the hypothesis you wrote in part (a)? Explain your answer.",
+  "stem": "Sodium chloride (table salt) is a white crystalline solid.\nWater is a solvent with a boiling point of 100 °C.\nSodium chloride can dissolve in water.\nA student was asked to investigate what effect adding salt has on the boiling point of water.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 11: sodium chloride",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.685,
+      0.141,
+      0.913,
+      0.246
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 11: the boiling points for each mass of salt, five times each, and their average",
+    "pages": [
+     15
+    ],
+    "regions": [
+     {
+      "p": 15,
+      "r": [
+       0.087,
+       0.103,
+       0.915,
+       0.314
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-valid-hypothesis",
+    "kind": "point",
+    "verbatim": "Any valid hypothesis",
+    "marks": 3
+   },
+   {
+    "id": "yes-no-linked",
+    "kind": "point",
+    "verbatim": "Yes / no – linked to (a)",
+    "marks": 3
+   },
+   {
+    "id": "valid-explanation-linked",
+    "kind": "point",
+    "verbatim": "Valid explanation – linked to (a)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q11-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2019 CL Q11(b)",
+  "topicId": "jc-science-2-4",
+  "conceptId": "jc-science-meant-boiling-point-substance",
+  "questionText": "What is meant by the boiling point of a substance?",
+  "stem": "Sodium chloride (table salt) is a white crystalline solid.\nWater is a solvent with a boiling point of 100 °C.\nSodium chloride can dissolve in water.\nA student was asked to investigate what effect adding salt has on the boiling point of water.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "temperature-at-liquid-turns",
+    "kind": "point",
+    "verbatim": "Temperature at which a liquid turns to vapour throughout",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q11-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2019 CL Q11(c)",
+  "topicId": "jc-science-0-3",
+  "conceptId": "jc-science-laboratory-instrument-used-measure-mass-salt",
+  "questionText": "The laboratory instrument used to measure the mass of the salt is shown in the photograph.\nIdentify this instrument.",
+  "stem": "Sodium chloride (table salt) is a white crystalline solid.\nWater is a solvent with a boiling point of 100 °C.\nSodium chloride can dissolve in water.\nA student was asked to investigate what effect adding salt has on the boiling point of water.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 11: the instrument used to measure the mass of the salt",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.73,
+      0.478,
+      0.913,
+      0.599
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "balance-scales",
+    "kind": "point",
+    "verbatim": "Balance / scales",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q11-d",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2019 CL Q11(d)",
+  "topicId": "jc-science-0-3",
+  "conceptId": "jc-science-space-below-draw-labelled-diagram-arrangement",
+  "questionText": "In the space below, draw a labelled diagram of the arrangement of the apparatus used to determine the boiling point of water.",
+  "stem": "Sodium chloride (table salt) is a white crystalline solid.\nWater is a solvent with a boiling point of 100 °C.\nSodium chloride can dissolve in water.\nA student was asked to investigate what effect adding salt has on the boiling point of water.",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "container",
+    "kind": "point",
+    "verbatim": "Container",
+    "marks": 3,
+    "contextNote": "[deduct 3 marks if no labels shown]"
+   },
+   {
+    "id": "source-heat-correct-position",
+    "kind": "point",
+    "verbatim": "Source of heat in correct position",
+    "marks": 3
+   },
+   {
+    "id": "thermometer-above-container",
+    "kind": "point",
+    "verbatim": "Thermometer in (or above) container",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-science-2-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q11-e",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2019 CL Q11(e)",
+  "topicId": "jc-science-0-5",
+  "conceptId": "jc-science-student-collected-data-boiling-point-solutions",
+  "questionText": "The student collected the following data for the boiling point of the solutions made when various masses of salt were dissolved in 60 cm³ of water.\nCalculate the average boiling point when 4 g of salt was dissolved in 60 cm³ of water.",
+  "stem": "Sodium chloride (table salt) is a white crystalline solid.\nWater is a solvent with a boiling point of 100 °C.\nSodium chloride can dissolve in water.\nA student was asked to investigate what effect adding salt has on the boiling point of water.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 11: the boiling points for each mass of salt, five times each, and their average",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.087,
+      0.103,
+      0.915,
+      0.314
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "105",
+    "kind": "point",
+    "verbatim": "105",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q11-f",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2019 CL Q11(f)",
+  "topicId": "jc-science-0-2",
+  "conceptId": "jc-science-student-collected-data-boiling-point-solutions",
+  "questionText": "The student collected the following data for the boiling point of the solutions made when various masses of salt were dissolved in 60 cm³ of water.\nSuggest a reason why the student repeated the investigation five times for each mass of salt used.",
+  "stem": "Sodium chloride (table salt) is a white crystalline solid.\nWater is a solvent with a boiling point of 100 °C.\nSodium chloride can dissolve in water.\nA student was asked to investigate what effect adding salt has on the boiling point of water.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 11: the boiling points for each mass of salt, five times each, and their average",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.087,
+      0.103,
+      0.915,
+      0.314
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reliability",
+    "kind": "point",
+    "verbatim": "Reliability",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q12-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2019 CL Q12(a)",
+  "topicId": "jc-science-0-4",
+  "conceptId": "jc-science-space-below-draw-graph-results-obtained",
+  "questionText": "In the space below, draw a graph of the results obtained.",
+  "stem": "When green light is shone into a red solution, such as blood, some of the light is absorbed, some is reflected and some passes straight through.\nA student set up the apparatus shown below to investigate the relationship between the concentration of a red solution and how much green light passes through it.\nOn one side of the test tube of red solution, green light was emitted from a light emitting diode (LED).\nOn the other side of the test tube, a light dependent resistor (LDR) was used to detect how much green light passed through the solution.\nThe student made different concentrations of a solution of red food dye by varying the number of drops of dye added to 20 cm³ of water. The resistance of the LDR was then determined using meter X. The following results were obtained.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 12: meter X, the LDR, the test tube of red solution, the LED and the battery",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.138,
+      0.253,
+      0.897,
+      0.478
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 12: resistance against the number of drops of food colouring",
+    "pages": [
+     16
+    ],
+    "regions": [
+     {
+      "p": 16,
+      "r": [
+       0.087,
+       0.537,
+       0.915,
+       0.612
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   },
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Graph paper",
+    "title": "Question 12: the grid for the graph",
+    "pages": [
+     16
+    ],
+    "regions": [
+     {
+      "p": 16,
+      "r": [
+       0.269,
+       0.642,
+       0.731,
+       0.9
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "points-plotted-9-1",
+    "kind": "criterion",
+    "verbatim": "Points plotted 9×1",
+    "marks": 9,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "id": "correct-line-drawn-points",
+    "kind": "point",
+    "verbatim": "Correct line drawn (for points plotted)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-science-1-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q12-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2019 CL Q12(b)",
+  "topicId": "jc-science-0-5",
+  "conceptId": "jc-science-conclusion-supported-results",
+  "questionText": "State one conclusion which is supported by the results.",
+  "stem": "When green light is shone into a red solution, such as blood, some of the light is absorbed, some is reflected and some passes straight through.\nA student set up the apparatus shown below to investigate the relationship between the concentration of a red solution and how much green light passes through it.\nOn one side of the test tube of red solution, green light was emitted from a light emitting diode (LED).\nOn the other side of the test tube, a light dependent resistor (LDR) was used to detect how much green light passed through the solution.\nThe student made different concentrations of a solution of red food dye by varying the number of drops of dye added to 20 cm³ of water. The resistance of the LDR was then determined using meter X. The following results were obtained.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 12: resistance against the number of drops of food colouring",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.087,
+      0.537,
+      0.915,
+      0.612
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "resistance-increases-number-drops",
+    "kind": "point",
+    "verbatim": "Resistance increases with number of drops (or concentration)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-science-1-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q12-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2019 CL Q12(c)",
+  "topicId": "jc-science-0-3",
+  "conceptId": "jc-science-meter-x-used-determine-resistance-ldr",
+  "questionText": "Name meter X, which was used to determine the resistance of the LDR.",
+  "stem": "When green light is shone into a red solution, such as blood, some of the light is absorbed, some is reflected and some passes straight through.\nA student set up the apparatus shown below to investigate the relationship between the concentration of a red solution and how much green light passes through it.\nOn one side of the test tube of red solution, green light was emitted from a light emitting diode (LED).\nOn the other side of the test tube, a light dependent resistor (LDR) was used to detect how much green light passed through the solution.\nThe student made different concentrations of a solution of red food dye by varying the number of drops of dye added to 20 cm³ of water. The resistance of the LDR was then determined using meter X. The following results were obtained.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 12: meter X, the LDR, the test tube of red solution, the LED and the battery",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.138,
+      0.253,
+      0.897,
+      0.478
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "ohmmeter",
+    "kind": "point",
+    "verbatim": "Ohmmeter",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-science-1-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q12-d",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2019 CL Q12(d)",
+  "topicId": "jc-science-0-3",
+  "conceptId": "jc-science-piece-equipment-student-could-have-used",
+  "questionText": "Name a piece of equipment the student could have used to accurately measure 20 cm³ of water.",
+  "stem": "When green light is shone into a red solution, such as blood, some of the light is absorbed, some is reflected and some passes straight through.\nA student set up the apparatus shown below to investigate the relationship between the concentration of a red solution and how much green light passes through it.\nOn one side of the test tube of red solution, green light was emitted from a light emitting diode (LED).\nOn the other side of the test tube, a light dependent resistor (LDR) was used to detect how much green light passed through the solution.\nThe student made different concentrations of a solution of red food dye by varying the number of drops of dye added to 20 cm³ of water. The resistance of the LDR was then determined using meter X. The following results were obtained.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 12: meter X, the LDR, the test tube of red solution, the LED and the battery",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.138,
+      0.253,
+      0.897,
+      0.478
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "pipette-burette-graduated-cylinder",
+    "kind": "point",
+    "verbatim": "Pipette / burette / graduated cylinder / syringe / volumetric flask",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-science-1-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q12-e",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2019 CL Q12(e)",
+  "topicId": "jc-science-1-6",
+  "conceptId": "jc-science-smart-watch-uses-green-led-measure",
+  "questionText": "A smart watch uses a green LED to measure a person’s pulse by shining green light into the red blood in the person’s wrist.\nDescribe one other technological application of physics that is used in everyday life.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 12: a smart watch",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.677,
+      0.333,
+      0.913,
+      0.509
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-valid-application-described",
+    "kind": "point",
+    "verbatim": "Any valid application described",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q12-f",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2019 CL Q12(f)",
+  "topicId": "jc-science-3-3",
+  "conceptId": "jc-science-chamber-heart-marked-x-pumps-blood",
+  "questionText": "The chamber of the heart marked X pumps blood around the body and generates a pulse.\nName chamber X.\nExplain why some of the tubes connected to the heart are coloured red and some of them are coloured blue.",
+  "questionFigureKey": "jc-science-2019-CL-paper-q12-f",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "X",
+    "meaning": "Left ventricle",
+    "askedInThisQuestion": true
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "left-ventricle",
+    "kind": "point",
+    "verbatim": "Left ventricle",
+    "marks": 3
+   },
+   {
+    "id": "red-oxygen-ated-blue",
+    "kind": "point",
+    "verbatim": "Red: oxygen(ated) / blue: deoxygenated",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q13-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2019 CL Q13(a)",
+  "topicId": "jc-science-1-3",
+  "conceptId": "jc-science-appliance-listed-table-uses-most-electrical",
+  "questionText": "Which appliance listed in the table uses the most electrical energy?",
+  "stem": "Electrical energy is one of the most important types of energy that we use in our daily lives. An electrical appliance has a power rating which tells you how much electricity it uses.\nThe table below shows the power rating of some common household appliances and the forms of energy that are produced in the appliances.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 13: power rating, forms of energy produced and current used for four appliances",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.087,
+      0.17,
+      0.915,
+      0.338
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "dishwasher",
+    "kind": "point",
+    "verbatim": "Dishwasher",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q13-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2019 CL Q13(b)",
+  "topicId": "jc-science-1-5",
+  "conceptId": "jc-science-select-appliances-table-above-useful-form",
+  "questionText": "Select one of the appliances from the table above and name a useful form of energy produced when the appliance is being used.\nName of appliance:\nUseful form of energy:\nFor the appliance you have selected, name an unwanted form of energy produced.\nFor the appliance you have selected, calculate the voltage applied across the appliance. Include the unit for your answer.",
+  "stem": "Electrical energy is one of the most important types of energy that we use in our daily lives. An electrical appliance has a power rating which tells you how much electricity it uses.\nThe table below shows the power rating of some common household appliances and the forms of energy that are produced in the appliances.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 13: power rating, forms of energy produced and current used for four appliances",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.087,
+      0.17,
+      0.915,
+      0.338
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 13(b): the marking scheme’s table of useful and unwanted forms of energy",
+    "pages": [
+     13
+    ],
+    "regions": [
+     {
+      "p": 13,
+      "r": [
+       0.087,
+       0.695,
+       0.92,
+       0.866
+      ]
+     }
+    ],
+    "sourceFileid": "JC057CLP000EV",
+    "attribution": "SEC Junior Cycle Science 2019 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme answers this part with the drawing shown, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "useful-form-energy-appliance",
+    "kind": "point",
+    "verbatim": "Useful form of energy (for appliance named)",
+    "marks": 3,
+    "contextNote": "[See table below]"
+   },
+   {
+    "id": "unwanted-form-energy-appliance",
+    "kind": "point",
+    "verbatim": "Unwanted form of energy (for appliance named)",
+    "marks": 3,
+    "contextNote": "[See table below]"
+   },
+   {
+    "id": "calculation-230",
+    "kind": "point",
+    "verbatim": "Calculation: 230",
+    "marks": 3
+   },
+   {
+    "id": "unit-v",
+    "kind": "point",
+    "verbatim": "Unit: V",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "additionalTopicIds": [
+   "jc-science-1-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q13-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2019 CL Q13(c)",
+  "topicId": "jc-science-1-3",
+  "conceptId": "jc-science-pattern-if-any-exists-between-power",
+  "questionText": "What pattern, if any, exists between the power rating of the appliance and the current used?",
+  "stem": "Electrical energy is one of the most important types of energy that we use in our daily lives. An electrical appliance has a power rating which tells you how much electricity it uses.\nThe table below shows the power rating of some common household appliances and the forms of energy that are produced in the appliances.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 13: power rating, forms of energy produced and current used for four appliances",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.087,
+      0.17,
+      0.915,
+      0.338
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "power-proportional-current",
+    "kind": "point",
+    "verbatim": "Power is proportional to current",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q13-d",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2019 CL Q13(d)",
+  "topicId": "jc-science-1-7",
+  "conceptId": "jc-science-do-understand-term-sustainability",
+  "questionText": "What do you understand by the term sustainability?",
+  "stem": "Sustainability issues arise from the generation and consumption of electricity.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "resource-so-it-does",
+    "kind": "point",
+    "verbatim": "The use of a resource so that it does not run out",
+    "marks": 6
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q13-e",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2019 CL Q13(e)",
+  "topicId": "jc-science-1-7",
+  "conceptId": "jc-science-suggest-way-we-can-reduce-much",
+  "questionText": "Suggest one way in which we can reduce how much electrical energy we use.",
+  "stem": "Sustainability issues arise from the generation and consumption of electricity.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-valid-suggestion-e",
+    "kind": "point",
+    "verbatim": "Any valid suggestion, e.g. turn off lights",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q13-f",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2019 CL Q13(f)",
+  "topicId": "jc-science-4-4",
+  "conceptId": "jc-science-electrical-energy-can-be-produced-using",
+  "questionText": "Electrical energy can be produced using renewable and non‐renewable sources. Identify two renewable sources of energy from the list below by placing a tick (✓) in each of the correct boxes.\nOil\nSolar\nNatural gas\nWind",
+  "questionChoices": [
+   "Oil",
+   "Solar",
+   "Natural gas",
+   "Wind"
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "solar",
+    "kind": "point",
+    "verbatim": "Solar",
+    "marks": 2
+   },
+   {
+    "id": "wind",
+    "kind": "point",
+    "verbatim": "Wind",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q14-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2019 CL Q14(a)",
+  "topicId": "jc-science-3-5",
+  "conceptId": "jc-science-type-food-high-fibre",
+  "questionText": "Name a type of food that is high in fibre.",
+  "stem": "Read the article below, adapted from an Irish newspaper, and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Article",
+   "title": "Question 14: UCC Study: High fibre foods ease stress effects",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.086,
+      0.111,
+      0.914,
+      0.405
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "grains-vegetables-any-high",
+    "kind": "point",
+    "verbatim": "Grains / vegetables / any high‐fibre food",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q14-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2019 CL Q14(b)",
+  "topicId": "jc-science-0-2",
+  "conceptId": "jc-science-study-involved-feeding-mice-fatty-acids",
+  "questionText": "The study involved feeding mice fatty acids and then subjecting them to stress. Describe a control experiment which the scientists could have used in this investigation.",
+  "stem": "Read the article below, adapted from an Irish newspaper, and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Article",
+   "title": "Question 14: UCC Study: High fibre foods ease stress effects",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.086,
+      0.111,
+      0.914,
+      0.405
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "mice-not-fed-fatty",
+    "kind": "point",
+    "verbatim": "Mice not fed fatty acids and subjected to stress / Mice fed fatty acids and not subjected to stress",
+    "marks": 6
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q14-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2019 CL Q14(c)",
+  "topicId": "jc-science-3-5",
+  "conceptId": "jc-science-observation-did-scientists-note-about-behaviour",
+  "questionText": "What observation did the scientists note about the behaviour of the mice after they had been fed fatty acids?",
+  "stem": "Read the article below, adapted from an Irish newspaper, and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Article",
+   "title": "Question 14: UCC Study: High fibre foods ease stress effects",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.086,
+      0.111,
+      0.914,
+      0.405
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "decreased-levels-depressive-like",
+    "kind": "point",
+    "verbatim": "Decreased levels of depressive‐like behaviour",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q14-d",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2019 CL Q14(d)",
+  "topicId": "jc-science-0-7",
+  "conceptId": "jc-science-do-agree-disagree-animals-such-as",
+  "questionText": "Do you agree or disagree with the use of animals (such as mice) in scientific research? Explain your answer.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "agree-plus-explanation-disagree",
+    "kind": "point",
+    "verbatim": "Agree plus explanation / disagree plus explanation",
+    "marks": 3,
+    "contextNote": "[agree or disagree may be inferred from explanation]"
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q14-e",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2019 CL Q14(e)",
+  "topicId": "jc-science-3-5",
+  "conceptId": "jc-science-human-health-affected-environmental-factors-such",
+  "questionText": "Human health is affected by environmental factors such as stress. Name another environmental factor which has an effect on human health.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-valid-factor-e",
+    "kind": "point",
+    "verbatim": "Any valid factor, e.g. pollution",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q14-f",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2019 CL Q14(f)",
+  "topicId": "jc-science-3-5",
+  "conceptId": "jc-science-article-highlights-beneficial-role-micro-organisms",
+  "questionText": "This article highlights a beneficial role of micro‐organisms in human health. State another example of how bacteria could have an effect on human health.",
+  "stem": "Read the article below, adapted from an Irish newspaper, and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Article",
+   "title": "Question 14: UCC Study: High fibre foods ease stress effects",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.086,
+      0.111,
+      0.914,
+      0.405
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-valid-example-e",
+    "kind": "point",
+    "verbatim": "Any valid example, e.g. cause disease",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q14-g",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2019 CL Q14(g)",
+  "topicId": "jc-science-3-1",
+  "conceptId": "jc-science-image-shows-bacterial-cells-dividing-order",
+  "questionText": "The image shows bacterial cells dividing in order to reproduce. This is an example of asexual reproduction.\nDescribe one difference between sexual and asexual reproduction.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Image",
+   "title": "Question 14: bacterial cells dividing",
+   "pages": [
+    21
+   ],
+   "regions": [
+    {
+     "p": 21,
+     "r": [
+      0.578,
+      0.319,
+      0.913,
+      0.5
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "sexual-involves-sex-cells",
+    "kind": "point",
+    "verbatim": "Sexual: involves sex cells (gametes) / two parents / genetic variation / fertilisation",
+    "marks": 3,
+    "contextNote": "[accept converse for asexual]"
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q14-h",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2019 CL Q14(h)",
+  "topicId": "jc-science-3-2",
+  "conceptId": "jc-science-over-time-bacterial-population-can-evolve",
+  "questionText": "Over time a bacterial population can evolve. Outline the theory of evolution by natural selection.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any",
+    "kind": "anyN",
+    "verbatim": "[any three]",
+    "marks": 6,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "options": [
+      "Genetic mutation",
+      "Variation between members of a species",
+      "Overproduction",
+      "Competition",
+      "Survival of the fittest",
+      "Beneficial genes passed on to offspring",
+      "New species formed / extinction"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q15-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2019 CL Q15(a)",
+  "topicId": "jc-science-2-3",
+  "conceptId": "jc-science-table-gas-component-earths-atmosphere-plentiful",
+  "questionText": "From the table, identify a gas which is a component of the Earth’s atmosphere and which is in plentiful supply.",
+  "stem": "The Periodic Table was developed by Dmitri Mendeleev. It was published 150 years ago in 1869. To celebrate the International Year of the Periodic Table, The European Chemical Society has designed a new kind of Periodic Table called the ‘90 Elements that make up everything’.\nThe table has been drawn so that the area occupied by each element indicates how much of that element is in the Earth’s crust and atmosphere.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Periodic Table",
+   "title": "Question 15: the ‘90 Elements that make up everything’ table and its key",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.086,
+      0.145,
+      0.913,
+      0.575
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "nitrogen-oxygen-argon-neon",
+    "kind": "point",
+    "verbatim": "Nitrogen / oxygen / argon / neon",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "additionalTopicIds": [
+   "jc-science-2-8"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q15-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2019 CL Q15(b)",
+  "topicId": "jc-science-2-8",
+  "conceptId": "jc-science-should-gas-helium-he-birthday-balloons",
+  "questionText": "Why should the use of the gas helium (He) in birthday balloons be avoided?",
+  "stem": "The Periodic Table was developed by Dmitri Mendeleev. It was published 150 years ago in 1869. To celebrate the International Year of the Periodic Table, The European Chemical Society has designed a new kind of Periodic Table called the ‘90 Elements that make up everything’.\nThe table has been drawn so that the area occupied by each element indicates how much of that element is in the Earth’s crust and atmosphere.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Periodic Table",
+   "title": "Question 15: the ‘90 Elements that make up everything’ table and its key",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.086,
+      0.145,
+      0.913,
+      0.575
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "availability-seriously-threatened",
+    "kind": "point",
+    "verbatim": "Availability is seriously threatened",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q15-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2019 CL Q15(c)",
+  "topicId": "jc-science-2-8",
+  "conceptId": "jc-science-element-indium-used-smart-phones-at",
+  "questionText": "The element indium (In) is used in smart phones. At current usage rates, indium will be used up in 50 years. Suggest one way humans could contribute to sustaining levels of this element for future generations.",
+  "stem": "The Periodic Table was developed by Dmitri Mendeleev. It was published 150 years ago in 1869. To celebrate the International Year of the Periodic Table, The European Chemical Society has designed a new kind of Periodic Table called the ‘90 Elements that make up everything’.\nThe table has been drawn so that the area occupied by each element indicates how much of that element is in the Earth’s crust and atmosphere.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Periodic Table",
+   "title": "Question 15: the ‘90 Elements that make up everything’ table and its key",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.086,
+      0.145,
+      0.913,
+      0.575
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "recycle-upgrade-less-often",
+    "kind": "point",
+    "verbatim": "Recycle / upgrade less often / repair / sell old phones",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q15-d",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2019 CL Q15(d)",
+  "topicId": "jc-science-2-2",
+  "conceptId": "jc-science-diagrams-right-show-arrangement-particles-elements",
+  "questionText": "The diagrams on the right show the arrangement of particles in the elements aluminium and chlorine at room temperature.\nWhat evidence is there in the diagrams to support the classification of these substances as elements?",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagrams",
+   "title": "Question 15: the particles of chlorine and aluminium",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.666,
+      0.059,
+      0.915,
+      0.148
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "particles-atoms-same-colour",
+    "kind": "point",
+    "verbatim": "Particles (or atoms) are the same (colour)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q15-e",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2019 CL Q15(e)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-diagrams-right-show-arrangement-particles-elements",
+  "questionText": "The diagrams on the right show the arrangement of particles in the elements aluminium and chlorine at room temperature.\nWhich of these elements is a solid at room temperature? Justify your answer.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagrams",
+   "title": "Question 15: the particles of chlorine and aluminium",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.666,
+      0.059,
+      0.915,
+      0.148
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "aluminium",
+    "kind": "point",
+    "verbatim": "Aluminium",
+    "marks": 3
+   },
+   {
+    "id": "particles-atoms-packed-particles",
+    "kind": "point",
+    "verbatim": "Particles (or atoms) packed / particles (or atoms) close together",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q15-f",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2019 CL Q15(f)",
+  "topicId": "jc-science-2-3",
+  "conceptId": "jc-science-aluminium-reacts-chlorine-form-compound-aluminium",
+  "questionText": "Aluminium reacts with chlorine to form the compound aluminium chloride. Use the Periodic Table on page 79 of the Formulae and Tables booklet to predict the ratio of aluminium to chlorine in this compound.\nHence write the chemical formula for aluminium chloride.",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "aluminium-group-3-13",
+    "kind": "point",
+    "verbatim": "Aluminium in group 3 (or 13)",
+    "marks": 3
+   },
+   {
+    "id": "chlorine-group-7-17",
+    "kind": "point",
+    "verbatim": "Chlorine in group 7 (or 17)",
+    "marks": 3
+   },
+   {
+    "id": "al-cl-1-3",
+    "kind": "point",
+    "verbatim": "Al:Cl is 1:3",
+    "marks": 3,
+    "contextNote": "[award 9 marks for correct ratio without formula]"
+   },
+   {
+    "id": "alcl",
+    "kind": "point",
+    "verbatim": "AlCl₃",
+    "marks": 3,
+    "contextNote": "[award 12 marks for correct formula]"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q15-g",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2019 CL Q15(g)",
+  "topicId": "jc-science-2-2",
+  "conceptId": "jc-science-elements-can-be-classified-as-metals",
+  "questionText": "Elements can be classified as metals or non‐metals.\nThe table shows some of the properties of three elements from the Periodic Table.\nWhich element (1, 2, or 3) is most likely to be a metal? Justify your answer.\nWhich element (1, 2, or 3) is a liquid at room temperature (20 °C)? Justify your answer.",
+  "practiceNotes": [
+   "(g): the first two lines answer the metal, the last three the liquid."
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 15: melting point, boiling point and conductivity of elements 1, 2 and 3",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.135,
+      0.501,
+      0.913,
+      0.638
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1",
+    "kind": "point",
+    "verbatim": "1",
+    "marks": 3
+   },
+   {
+    "id": "justify-conductor-electricity",
+    "kind": "point",
+    "verbatim": "Justify: conductor of electricity",
+    "marks": 3
+   },
+   {
+    "id": "2",
+    "kind": "point",
+    "verbatim": "2",
+    "marks": 3
+   },
+   {
+    "id": "justify-melting-point-below",
+    "kind": "point",
+    "verbatim": "Justify: melting point below room temperature (20 °C)",
+    "marks": 3
+   },
+   {
+    "id": "boiling-point-above-room",
+    "kind": "point",
+    "verbatim": "boiling point above room temperature (20 °C)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "additionalTopicIds": [
+   "jc-science-2-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q16-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(a)",
+  "topicId": "jc-science-4-2",
+  "conceptId": "jc-science-diagram-below-shows-earth-orbiting-sun",
+  "questionText": "The diagram below shows the Earth orbiting the Sun. Complete the diagram to show the shape, location and motion of the Moon in the Earth‐Sun‐Moon system.",
+  "stem": "2019 marks the 50th anniversary of man’s first landing on the Moon. Since then there have been a number of other missions to the Moon.",
+  "practiceNotes": [
+   "(a): the scheme's drawing is shown under the question."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 16: an astronaut on the Moon",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.604,
+      0.088,
+      0.913,
+      0.216
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Diagram",
+    "title": "Question 16: the Earth orbiting the Sun",
+    "pages": [
+     24
+    ],
+    "regions": [
+     {
+      "p": 24,
+      "r": [
+       0.293,
+       0.212,
+       0.765,
+       0.424
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "circular-moon",
+    "kind": "point",
+    "verbatim": "Circular Moon",
+    "marks": 3
+   },
+   {
+    "id": "closer-earth-than-sun",
+    "kind": "point",
+    "verbatim": "Closer to Earth than Sun",
+    "marks": 3
+   },
+   {
+    "id": "orbit-indicated-around-earth",
+    "kind": "point",
+    "verbatim": "Orbit indicated around Earth",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "figureKey": "jc-science-2019-CL-scheme-q16-a",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q16-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(b)",
+  "topicId": "jc-science-4-2",
+  "conceptId": "jc-science-at-time-first-landing-moon-waxing",
+  "questionText": "At the time of the first landing, the Moon was in a waxing crescent phase as seen from Earth. The images below show different phases of the Moon in sequence, from left to right. Place a tick (✓) in the box beneath the image which shows the Moon in a waxing crescent phase.\nShade in the image of the Moon on the left to illustrate the next phase of the Moon in the sequence above.",
+  "practiceNotes": [
+   "(b): the scheme's shaded Moon is shown under the question."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photographs",
+   "title": "Question 16: four phases of the Moon in sequence, left to right, with a box beneath each",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.135,
+      0.485,
+      0.913,
+      0.664
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Photograph",
+    "title": "Question 16: the Moon to shade",
+    "pages": [
+     24
+    ],
+    "regions": [
+     {
+      "p": 24,
+      "r": [
+       0.135,
+       0.663,
+       0.342,
+       0.811
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "first-image-image-left",
+    "kind": "point",
+    "verbatim": "First image (image on the left)",
+    "marks": 3
+   },
+   {
+    "id": "right-part-moon-shaded",
+    "kind": "point",
+    "verbatim": "Right part of moon shaded",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "figureKey": "jc-science-2019-CL-scheme-q16-b",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q16-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(c)",
+  "topicId": "jc-science-4-2",
+  "conceptId": "jc-science-january-2nd-2019-chinese-change-4",
+  "questionText": "On January 2nd 2019, the Chinese Chang’e‐4 lander touched down on the far side or ‘dark side’ of the Moon.\nExplain why this side of the Moon is never visible from Earth.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "moon-spins-axis",
+    "kind": "point",
+    "verbatim": "The Moon spins (on its axis)",
+    "marks": 3
+   },
+   {
+    "id": "at-same-rate-same",
+    "kind": "point",
+    "verbatim": "at same rate (in the same time) it takes to orbit the Earth",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q16-d",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(d)",
+  "topicId": "jc-science-4-0",
+  "conceptId": "jc-science-dark-circles-visible-moons-surface-craters",
+  "questionText": "The dark circles visible on the Moon’s surface are craters. Craters occur when objects with high speed strike the surface of the Moon. Examples of such objects are asteroids and comets.\nWhat is an asteroid?",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 16: craters on the Moon",
+   "pages": [
+    25
+   ],
+   "regions": [
+    {
+     "p": 25,
+     "r": [
+      0.691,
+      0.068,
+      0.905,
+      0.157
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "rock-orbiting-sun-rock",
+    "kind": "point",
+    "verbatim": "Rock orbiting the Sun / rock in space",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q16-e",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(e)",
+  "topicId": "jc-science-4-1",
+  "conceptId": "jc-science-many-investigations-carried-out-during-missions",
+  "questionText": "Many investigations were carried out during missions to the Moon. One investigation measured the temperature of the lunar surface at various depths. The graph shows the temperatures measured at different depths over a period of time.\nDescribe how the temperature on the surface of the Moon (red line) changed with time. Suggest an explanation for this pattern.\nDescribe the relationship between the depth below the surface of the Moon and the change in temperature. Suggest an explanation for this relationship.",
+  "practiceNotes": [
+   "(e): the first two lines answer the surface, the last two the depth."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 16: temperature against time at the surface and 15 cm and 30 cm below it",
+   "pages": [
+    25
+   ],
+   "regions": [
+    {
+     "p": 25,
+     "r": [
+      0.145,
+      0.31,
+      0.746,
+      0.564
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "temperature-increased-decreased",
+    "kind": "point",
+    "verbatim": "Describe: temperature increased and decreased",
+    "marks": 3
+   },
+   {
+    "id": "increased-sunlight-decreased-when",
+    "kind": "point",
+    "verbatim": "Explain: increased in sunlight / decreased when not in sunlight",
+    "marks": 3
+   },
+   {
+    "id": "greater-depth-smaller-change",
+    "kind": "point",
+    "verbatim": "Describe: the greater depth, the smaller the change in temperature",
+    "marks": 3
+   },
+   {
+    "id": "objects-at-depth-not",
+    "kind": "point",
+    "verbatim": "Explain: objects at depth not exposed to temperature extremes",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q16-f",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(f)",
+  "topicId": "jc-science-1-2",
+  "conceptId": "jc-science-diagrams-show-mass-weight-objects-b",
+  "questionText": "The diagrams show the mass and weight of four objects (A, B, C and D) on the Earth, Earth’s Moon, Jupiter and Venus.\nWhich object, A, B, C or D, has the smallest mass?\nHow can you tell that the force of gravity is less on Venus than it is on the Earth?",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagrams",
+   "title": "Question 16: the mass and weight of objects A, B, C and D",
+   "pages": [
+    26
+   ],
+   "regions": [
+    {
+     "p": 26,
+     "r": [
+      0.135,
+      0.114,
+      0.921,
+      0.333
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "c",
+    "kind": "point",
+    "verbatim": "C",
+    "marks": 3
+   },
+   {
+    "id": "object-same-mass-has",
+    "kind": "point",
+    "verbatim": "Object (of the same mass) has less weight on Venus than on Earth",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q16-g",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(g)",
+  "topicId": "jc-science-1-2",
+  "conceptId": "jc-science-during-apollo-15-mission-moon-1971",
+  "questionText": "During the Apollo 15 mission to the Moon in 1971, astronaut David Scott conducted the famous hammer and feather experiment.\nThe hammer and feather were dropped at the same time from the same height and hit the surface of the Moon at the same time.\nA hammer falls much faster on Earth than it does on the Moon. Explain why.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 16: the hammer and feather experiment",
+   "pages": [
+    26
+   ],
+   "regions": [
+    {
+     "p": 26,
+     "r": [
+      0.662,
+      0.523,
+      0.912,
+      0.753
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "gravitational-force-greater-earth",
+    "kind": "point",
+    "verbatim": "Gravitational force is greater on Earth than on Moon",
+    "marks": 3,
+    "contextNote": "[accept converse]"
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "additionalTopicIds": [
+   "jc-science-4-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q2-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2019 CL Q2(a)",
+  "topicId": "jc-science-1-0",
+  "conceptId": "jc-science-calculate-volume-block",
+  "questionText": "Calculate the volume of the block.",
+  "stem": "A student was asked to measure the density of a block.\nThe dimensions of the block are shown in the diagram.\nThe mass of the block is 128 g.",
+  "questionFigureKey": "jc-science-2019-CL-paper-q2-a",
+  "questionFigureIncludesPrompt": false,
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "64",
+    "kind": "point",
+    "verbatim": "64",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q2-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2019 CL Q2(b)",
+  "topicId": "jc-science-1-0",
+  "conceptId": "jc-science-calculate-density-block-include-unit-answer",
+  "questionText": "Calculate the density of the block. Include the unit for your answer.",
+  "stem": "A student was asked to measure the density of a block.\nThe dimensions of the block are shown in the diagram.\nThe mass of the block is 128 g.",
+  "questionFigureKey": "jc-science-2019-CL-paper-q2-b",
+  "questionFigureIncludesPrompt": false,
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2",
+    "kind": "point",
+    "verbatim": "2",
+    "marks": 3
+   },
+   {
+    "id": "units-g-cm",
+    "kind": "point",
+    "verbatim": "Units: g/cm³",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q2-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2019 CL Q2(c)",
+  "topicId": "jc-science-1-0",
+  "conceptId": "jc-science-photograph-below-shows-glasses-water-labelled",
+  "questionText": "The photograph below shows three glasses of water labelled A, B and C. An egg was placed into each glass. The photograph was taken when the eggs were stationary.\nWhich glass (A, B or C) contains the egg with the greatest density?\nGive a reason for your answer.",
+  "questionFigureKey": "jc-science-2019-CL-paper-q2-c",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "C",
+    "meaning": "sinks most / lowest / bottom",
+    "askedInThisQuestion": true
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "c",
+    "kind": "point",
+    "verbatim": "C",
+    "marks": 3
+   },
+   {
+    "id": "reason-sinks-most-lowest",
+    "kind": "point",
+    "verbatim": "Reason: sinks most / lowest / bottom",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q3-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2019 CL Q3(a)",
+  "topicId": "jc-science-4-3",
+  "conceptId": "jc-science-complete-table-below-using-numbers-1",
+  "questionText": "Complete the table below using the numbers 1, 2, 3 or 4 to match each of the labelled processes shown in the diagram with the correct description.",
+  "stem": "The diagram below illustrates the water cycle.\nSome of the key stages of the water cycle are labelled 1, 2, 3 and 4.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 3: the water cycle with stages 1, 2, 3 and 4",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.163,
+      0.152,
+      0.826,
+      0.483
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 3: the descriptions to number",
+    "pages": [
+     5
+    ],
+    "regions": [
+     {
+      "p": 5,
+      "r": [
+       0.135,
+       0.52,
+       0.915,
+       0.688
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "air-currents-cause-clouds",
+    "kind": "point",
+    "verbatim": "Air currents cause clouds to move onshore — 2",
+    "marks": 3
+   },
+   {
+    "id": "water-falls-earth-as",
+    "kind": "point",
+    "verbatim": "Water falls to the Earth as precipitation — 3",
+    "marks": 3
+   },
+   {
+    "id": "heat-sun-converts-liquid",
+    "kind": "point",
+    "verbatim": "Heat from the Sun converts liquid water into water vapour — 1",
+    "marks": 3
+   },
+   {
+    "id": "plants-lose-water-through",
+    "kind": "point",
+    "verbatim": "Plants lose water through the process of transpiration — 4",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q3-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2019 CL Q3(b)",
+  "topicId": "jc-science-4-3",
+  "conceptId": "jc-science-2018-ireland-experienced-low-rainfall-throughout",
+  "questionText": "In 2018 Ireland experienced low rainfall throughout the year. This led to water shortages and restrictions on water use.\nDescribe one way in which water usage in a home could be reduced.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-valid-answer-e",
+    "kind": "point",
+    "verbatim": "Any valid answer, e.g. turning off taps, reduce flushing",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q4-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2019 CL Q4(a)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-count-number-each-type-atom-products",
+  "questionText": "Count the number of each type of atom in the products to complete the table below.",
+  "stem": "Natural gas contains methane (CH₄). Methane is a fuel.\nMethane burns in oxygen to produce carbon dioxide and water.\nThe diagram below represents the reaction.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 4: the molecules of the reactants and the products",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.103,
+      0.16,
+      0.914,
+      0.393
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 4: the atoms to count",
+    "pages": [
+     6
+    ],
+    "regions": [
+     {
+      "p": 6,
+      "r": [
+       0.135,
+       0.432,
+       0.915,
+       0.652
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "carbon",
+    "kind": "point",
+    "verbatim": "Carbon — 1",
+    "marks": 1
+   },
+   {
+    "id": "hydrogen",
+    "kind": "point",
+    "verbatim": "Hydrogen — 4",
+    "marks": 1
+   },
+   {
+    "id": "oxygen",
+    "kind": "point",
+    "verbatim": "Oxygen — 4",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-science-2-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q4-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2019 CL Q4(b)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-mass-conserved-during-reaction-evidence-there",
+  "questionText": "Mass is conserved during this reaction. What evidence is there for this?",
+  "stem": "Natural gas contains methane (CH₄). Methane is a fuel.\nMethane burns in oxygen to produce carbon dioxide and water.\nThe diagram below represents the reaction.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 4: the molecules of the reactants and the products",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.103,
+      0.16,
+      0.914,
+      0.393
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "equal-numbers-each-type",
+    "kind": "point",
+    "verbatim": "Equal numbers of each type of atom on either side",
+    "marks": 6
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q4-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2019 CL Q4(c)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-burning-methane-example-chemical-change-difference",
+  "questionText": "The burning of methane is an example of a chemical change. Describe one difference between a physical change and a chemical change.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-valid-answer-e",
+    "kind": "point",
+    "verbatim": "Any valid answer, e.g. no new substance formed in a physical change",
+    "marks": 6
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q5-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2019 CL Q5(a)",
+  "topicId": "jc-science-3-1",
+  "conceptId": "jc-science-square-1-circle-2-married-couple",
+  "questionText": "Square 1 and circle 2 are a married couple. How many children did this couple have?",
+  "stem": "Sickle cell anaemia is an inherited human disease. It causes the body to produce red blood cells that have an irregular shape. The gene for the disease is passed on from generation to generation.\nExamine the pattern of inheritance for sickle cell anaemia shown in the family tree below and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 5: red blood cells, one of them sickle-shaped",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.71,
+      0.084,
+      0.912,
+      0.191
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Family tree",
+    "title": "Question 5: the family tree of persons 1 to 10, with its key",
+    "pages": [
+     7
+    ],
+    "regions": [
+     {
+      "p": 7,
+      "r": [
+       0.088,
+       0.197,
+       0.912,
+       0.432
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "point",
+    "kind": "point",
+    "verbatim": "Three",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q5-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2019 CL Q5(b)",
+  "topicId": "jc-science-3-1",
+  "conceptId": "jc-science-some-non-sufferers-may-be-carriers",
+  "questionText": "Some non‐sufferers may be carriers of the disease. This means that they have inherited the sickle cell gene, but they don’t suffer from the disease. What evidence is there from the diagram that persons 6 and 7 are both carriers?",
+  "stem": "Sickle cell anaemia is an inherited human disease. It causes the body to produce red blood cells that have an irregular shape. The gene for the disease is passed on from generation to generation.\nExamine the pattern of inheritance for sickle cell anaemia shown in the family tree below and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 5: red blood cells, one of them sickle-shaped",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.71,
+      0.084,
+      0.912,
+      0.191
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Family tree",
+    "title": "Question 5: the family tree of persons 1 to 10, with its key",
+    "pages": [
+     7
+    ],
+    "regions": [
+     {
+      "p": 7,
+      "r": [
+       0.088,
+       0.197,
+       0.912,
+       0.432
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "child-i-e-10",
+    "kind": "point",
+    "verbatim": "Child (i.e. 10) is a sufferer",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q5-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2019 CL Q5(c)",
+  "topicId": "jc-science-3-1",
+  "conceptId": "jc-science-suffering-sickle-cell-anaemia-example-genetically",
+  "questionText": "Suffering from sickle cell anaemia is an example of a genetically controlled characteristic. Classify the characteristics below as being either genetically controlled or not genetically controlled by placing a tick (✓) in the correct column in each case.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 5: the characteristics to classify",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.135,
+      0.673,
+      0.915,
+      0.777
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "eye-colour",
+    "kind": "point",
+    "verbatim": "Eye colour — Genetically controlled",
+    "marks": 3
+   },
+   {
+    "id": "cycle-bike",
+    "kind": "point",
+    "verbatim": "How to cycle a bike — Not genetically controlled",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q5-d",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2019 CL Q5(d)",
+  "topicId": "jc-science-3-3",
+  "conceptId": "jc-science-answer-question-placing-correct-box",
+  "questionText": "Answer the following question by placing a tick (✓) in the correct box.\nThe function of red blood cells is to\nFight infection\nClot blood\nCarry oxygen",
+  "questionChoices": [
+   "Fight infection",
+   "Clot blood",
+   "Carry oxygen"
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "carry-oxygen",
+    "kind": "point",
+    "verbatim": "Carry oxygen",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q6-a-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2019 CL Q6(a)–(b)",
+  "topicId": "jc-science-2-6",
+  "conceptId": "jc-science-ph-indicator-student-could-have-used",
+  "questionText": "(a) Name a pH indicator the student could have used during this investigation.\n(b) What colour is this indicator when placed in acid?",
+  "stem": "A student carried out an experiment to investigate the reaction between an acid and a base.\nA pH indicator and a thermometer were used to monitor changes in pH and temperature during the reaction.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "methyl-orange-litmus-universal",
+    "kind": "point",
+    "verbatim": "Methyl orange / litmus / universal indicator etc.",
+    "marks": 3
+   },
+   {
+    "id": "red-red-red-orange",
+    "kind": "point",
+    "verbatim": "Red / red / red, orange, yellow",
+    "marks": 3,
+    "contextNote": "[correct colour – linked to (a)]"
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q6-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2019 CL Q6(c)",
+  "topicId": "jc-science-2-6",
+  "conceptId": "jc-science-when-acid-base-react-they-neutralise",
+  "questionText": "When an acid and a base react, they neutralise each other to produce a neutral solution. On the pH scale, what number represents a neutral solution?",
+  "stem": "A student carried out an experiment to investigate the reaction between an acid and a base.\nA pH indicator and a thermometer were used to monitor changes in pH and temperature during the reaction.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "seven",
+    "kind": "point",
+    "verbatim": "Seven",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q6-d",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2019 CL Q6(d)",
+  "topicId": "jc-science-2-7",
+  "conceptId": "jc-science-student-noted-rise-temperature-as-acid",
+  "questionText": "The student noted a rise in temperature as the acid‐base reaction took place. Is this an example of an endothermic or an exothermic reaction?",
+  "stem": "A student carried out an experiment to investigate the reaction between an acid and a base.\nA pH indicator and a thermometer were used to monitor changes in pH and temperature during the reaction.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "exothermic",
+    "kind": "point",
+    "verbatim": "Exothermic",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q6-e",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2019 CL Q6(e)",
+  "topicId": "jc-science-2-7",
+  "conceptId": "jc-science-diagram-shows-energy-profile-diagram-reaction",
+  "questionText": "The diagram shows an energy profile diagram for the reaction between an acid and a base.\nOn the diagram, show the activation energy for this reaction.",
+  "stem": "A student carried out an experiment to investigate the reaction between an acid and a base.\nA pH indicator and a thermometer were used to monitor changes in pH and temperature during the reaction.",
+  "practiceNotes": [
+   "(e): the scheme's drawing of the activation energy is shown under the question."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 6: the energy profile diagram",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.6,
+      0.445,
+      0.902,
+      0.666
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "correct-vertical-distance-shown",
+    "kind": "point",
+    "verbatim": "Correct vertical distance shown between energy of reactants and max. energy",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "figureKey": "jc-science-2019-CL-scheme-q6-e",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q7-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2019 CL Q7(a)",
+  "topicId": "jc-science-0-3",
+  "conceptId": "jc-science-instrument-could-be-used-measure-time",
+  "questionText": "Name an instrument that could be used to measure the time taken for the journey.",
+  "stem": "The graph below represents the journey of a cyclist.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 7: distance against time for the cyclist, points A to E",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.185,
+      0.11,
+      0.815,
+      0.379
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "stopwatch-timer",
+    "kind": "point",
+    "verbatim": "Stopwatch / timer",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-science-1-1"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q7-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2019 CL Q7(b)",
+  "topicId": "jc-science-1-1",
+  "conceptId": "jc-science-calculate-average-speed-cyclist-as-he",
+  "questionText": "Calculate the average speed of the cyclist as he travelled from point A to point B.",
+  "stem": "The graph below represents the journey of a cyclist.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 7: distance against time for the cyclist, points A to E",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.185,
+      0.11,
+      0.815,
+      0.379
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-5",
+    "kind": "point",
+    "verbatim": "2.5",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q7-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2019 CL Q7(c)",
+  "topicId": "jc-science-1-1",
+  "conceptId": "jc-science-cyclists-motion-between-points-b-c",
+  "questionText": "Describe the cyclist’s motion between points B and C of his journey.",
+  "stem": "The graph below represents the journey of a cyclist.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 7: distance against time for the cyclist, points A to E",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.185,
+      0.11,
+      0.815,
+      0.379
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "stopped-speed-zero",
+    "kind": "point",
+    "verbatim": "Stopped / speed of zero",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q7-d",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2019 CL Q7(d)",
+  "topicId": "jc-science-1-1",
+  "conceptId": "jc-science-cyclists-speed-as-he-travelled-point",
+  "questionText": "The cyclist’s speed as he travelled from point A to point B was less than his speed as he travelled from point C to point D. What evidence is there in the graph to support this?",
+  "stem": "The graph below represents the journey of a cyclist.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 7: distance against time for the cyclist, points A to E",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.185,
+      0.11,
+      0.815,
+      0.379
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "b-line-less-steep",
+    "kind": "point",
+    "verbatim": "From A to B: line is less steep (smaller slope) / smaller distance in greater time",
+    "marks": 3,
+    "contextNote": "[accept converse from C to D]"
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q7-e",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2019 CL Q7(e)",
+  "topicId": "jc-science-1-1",
+  "conceptId": "jc-science-cyclist-did-at-point-d",
+  "questionText": "Describe what the cyclist did at point D.",
+  "stem": "The graph below represents the journey of a cyclist.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 7: distance against time for the cyclist, points A to E",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.185,
+      0.11,
+      0.815,
+      0.379
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "turned-back-returned",
+    "kind": "point",
+    "verbatim": "Turned back / returned",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q8-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2019 CL Q8(a)",
+  "topicId": "jc-science-4-5",
+  "conceptId": "jc-science-human-activity-has-led-global-warming",
+  "questionText": "Name a human activity which has led to global warming.",
+  "stem": "Global warming can cause the melting of ice sheets and glaciers, which is partly responsible for rising sea levels.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-valid-activity-e",
+    "kind": "point",
+    "verbatim": "Any valid activity e.g. burning fossil fuels (named fossil fuel) / deforestation",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q8-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2019 CL Q8(b)",
+  "topicId": "jc-science-4-5",
+  "conceptId": "jc-science-consequence-rising-sea-levels-coastal-areas",
+  "questionText": "State a consequence of rising sea levels on coastal areas.",
+  "stem": "Global warming can cause the melting of ice sheets and glaciers, which is partly responsible for rising sea levels.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-valid-consequence-e",
+    "kind": "point",
+    "verbatim": "Any valid consequence e.g. flooding / erosion / loss of habitats",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q8-c",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2019 CL Q8(c)",
+  "topicId": "jc-science-3-4",
+  "conceptId": "jc-science-ice-sheets-natural-habitat-animals-such",
+  "questionText": "Ice sheets are the natural habitat of animals such as polar bears. State one adaptation of polar bears that makes them suited to this habitat.",
+  "stem": "Global warming can cause the melting of ice sheets and glaciers, which is partly responsible for rising sea levels.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 8: a polar bear on melting sea ice",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.189,
+      0.086,
+      0.811,
+      0.383
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-valid-adaptation-e",
+    "kind": "point",
+    "verbatim": "Any valid adaptation e.g. white / fat under skin / fur / wide paws / claws / teeth",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q8-d",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2019 CL Q8(d)",
+  "topicId": "jc-science-3-4",
+  "conceptId": "jc-science-would-expect-population-polar-bears-increase",
+  "questionText": "Would you expect the population of polar bears to increase or decrease as ice sheets melt?",
+  "stem": "Global warming can cause the melting of ice sheets and glaciers, which is partly responsible for rising sea levels.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 8: a polar bear on melting sea ice",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.189,
+      0.086,
+      0.811,
+      0.383
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "decrease",
+    "kind": "point",
+    "verbatim": "Decrease",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-science-4-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q8-e",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2019 CL Q8(e)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-when-solid-ice-changes-become-liquid",
+  "questionText": "When solid ice changes state to become liquid water, this is called melting. What name is given to the change of state when liquid water becomes solid ice?",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "freezing",
+    "kind": "point",
+    "verbatim": "Freezing",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q9-a",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2019 CL Q9(a)",
+  "topicId": "jc-science-3-3",
+  "conceptId": "jc-science-complete-table-below-matching-words-letters",
+  "questionText": "Complete the table below by matching the words to the letters in the diagram.\nLung\nTrachea\nLiver\nOesophagus\nMouth",
+  "stem": "The diagram shows the human respiratory system.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 9: the respiratory system with parts A, B and C",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.326,
+      0.111,
+      0.746,
+      0.362
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 9: the letters to match",
+    "pages": [
+     11
+    ],
+    "regions": [
+     {
+      "p": 11,
+      "r": [
+       0.249,
+       0.437,
+       0.751,
+       0.574
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "point",
+    "kind": "point",
+    "verbatim": "A — Mouth",
+    "marks": 2
+   },
+   {
+    "id": "b",
+    "kind": "point",
+    "verbatim": "B — Trachea",
+    "marks": 2
+   },
+   {
+    "id": "c",
+    "kind": "point",
+    "verbatim": "C — Lung",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2019-cl-q9-b",
+  "subjectId": "jc-science",
+  "year": 2019,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2019 CL Q9(b)",
+  "topicId": "jc-science-3-3",
+  "conceptId": "jc-science-happens-respiratory-system-when-person-breathes",
+  "questionText": "Describe what happens in the respiratory system when a person breathes in.",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any",
+    "kind": "anyN",
+    "verbatim": "[any three]",
+    "marks": 9,
+    "group": {
+     "claimMax": 3,
+     "perOption": 3,
+     "options": [
+      "Diaphragm contracts / diaphragm lowers",
+      "Intercostal muscles contract / ribcage rises",
+      "Pressure decreases inside lungs",
+      "Lungs expand",
+      "Air taken in",
+      "Air travels through trachea",
+      "Oxygen leaves lungs / oxygen enters blood / gaseous exchange",
+      "Carbon dioxide leaves blood / carbon dioxide enters lungs / gaseous exchange"
+     ]
+    },
+    "contextNote": "[accept gaseous exchange once only]"
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
  }
 ]

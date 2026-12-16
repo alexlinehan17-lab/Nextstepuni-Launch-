@@ -176,6 +176,15 @@ def tick_answer(year, spec, statement):
         for key, text in texts.items():
             if col not in heads and ' ' in col and text == norm(col):
                 heads[col] = (min(w[0] for w in lines[key]) + max(w[2] for w in lines[key])) / 2
+        # ... or as two printed lines, one under the other, where the heading wraps in its cell ("Not genetically" /
+        # "controlled"; the scheme may print the second line as a block of its own)
+        for key, text in texts.items():
+            for nxt, below in texts.items():
+                a, b = lines[key], lines[nxt]
+                under = 0 <= min(w[1] for w in b) - max(w[3] for w in a) + 3 <= 8
+                across = min(w[0] for w in b) < max(w[2] for w in a) and max(w[2] for w in b) > min(w[0] for w in a)
+                if col not in heads and ' ' in col and under and across and text + below == norm(col):
+                    heads[col] = (min(w[0] for w in a + b) + max(w[2] for w in a + b)) / 2
     target = norm(statement)
     # a short statement ("Oil") is matched only by a whole printed line, so it cannot hit a longer row's text
     hit = [key for key, text in texts.items() if (len(text) >= 5 and text in target) or (text and text == target)]
@@ -220,6 +229,18 @@ def across_answer(pdf, page, heading, row, cell):
     return near[4] if abs((near[0] + near[2]) / 2 - xs[0]) < 30 else None
 
 
+def column_answers(year, spec):
+    """The scheme's answers to a table printed as one column, top to bottom, with no statement beside them (2019
+    Q3(a): "2 3 1 4"): read from inside the box on the scheme page, one answer per printed line."""
+    with fitz.open(scheme_pdf(year)) as doc:
+        words = doc[spec['page'] - 1].get_text('words', clip=fitz.Rect(*spec['box']))
+    lines = {}
+    for w in words:
+        lines.setdefault((w[5], w[6]), []).append(w)
+    rows = sorted(lines.values(), key=lambda ws: min(w[1] for w in ws))
+    return [' '.join(w[4] for w in sorted(ws, key=lambda w: w[0])) for ws in rows]
+
+
 def blank_answer(year, spec, statement):
     """The word the scheme writes on a statement's blank, read from where it sits on the scheme page: the
     statement's own printed line holds the blank (a run of underscores), and the answer is the print lying over
@@ -243,12 +264,22 @@ def blank_answer(year, spec, statement):
     return found_words[0] if len(found_words) == 1 else None
 
 
+def cut(pdf, spec):
+    """A box of a page at 200 dpi as PNG bytes. `erase` lists print of a neighbour that no rectangle can leave out
+    (2019 Q2: the corner of part (a)'s answer box beside the block), painted white on the cut, in page points."""
+    with fitz.open(pdf) as doc:
+        pix = doc[spec['p'] - 1].get_pixmap(clip=fitz.Rect(*spec['box']), dpi=200)
+    for e in spec.get('erase', []):
+        # A clipped pixmap keeps its place on the page: its own pixels are addressed from pix.irect, not from 0
+        pix.set_rect(fitz.IRect(*(round(v * 200 / 72) for v in e)) & pix.irect, (255, 255, 255))
+    return pix.tobytes('png')
+
+
 def solution_figure(year, key, sol):
     """The scheme's own print of an answer it gives as a drawing, cut from the scheme page and registered as the
     card's solution figure (held back until the answer is shown)."""
     path = os.path.join(FIGURE_DIR, f'{key}.png')
-    with fitz.open(scheme_pdf(year)) as doc:
-        png = doc[sol['p'] - 1].get_pixmap(clip=fitz.Rect(*sol['box']), dpi=200).tobytes('png')
+    png = cut(scheme_pdf(year), sol)
     return path, png, {
         'src': f'/exam-figures/{SUBJECT}/markbank/{key}.png', 'md5': hashlib.md5(png).hexdigest(),
         'alt': sol['alt'], 'solution': True, 'lettersVisible': [], 'labelMeanings': [],
@@ -261,8 +292,7 @@ def question_figure(year, key, src, labels):
     """A diagram whose lettered labels the question asks about, registered as the card's question figure so it
     can carry the key to its letters (a source region cannot). Cut from the paper exactly as the source region."""
     path = os.path.join(FIGURE_DIR, f'{key}.png')
-    with fitz.open(paper_path(year)) as doc:
-        png = doc[src['p'] - 1].get_pixmap(clip=fitz.Rect(*src['box']), dpi=200).tobytes('png')
+    png = cut(paper_path(year), src)
     return path, png, {
         'src': f'/exam-figures/{SUBJECT}/markbank/{key}.png', 'md5': hashlib.md5(png).hexdigest(),
         'alt': labels['alt'], 'lettersVisible': [k['letter'] for k in labels['labelKey']], 'labelMeanings': [],
@@ -378,6 +408,10 @@ def build(year):
         if choices and qtext.split('\n')[-len(choices):] != choices:
             refusals.append(f'{cid}: tick-box options are not the last lines of the question')
         ids, rows = set(), []
+        # A column of answers with no statement beside them pairs with the card's matching rows in printed order,
+        # and the paper must print those rows' statements in that same order.
+        column = column_answers(year, spec['column']) if spec.get('column') else None
+        col_k, col_at = 0, 0
         for r in spec['rows']:
             row = make_row(r, ids)
             if r.get('ask'):
@@ -417,6 +451,14 @@ def build(year):
                     col = tick_answer(year, spec['ticks'], re.sub(r'^\((?:[a-z]|[ivx]+)\)\s*', '', statement))
                     if col != answer:
                         refusals.append(f'{cid}: the scheme ticks {col!r}, the card says {answer!r}: {statement[:60]}')
+                elif column is not None:
+                    word = column[col_k] if col_k < len(column) else None
+                    if word is None or norm(word) != norm(answer):
+                        refusals.append(f'{cid}: the scheme\'s column gives {word!r} here, the card says {answer!r}: {statement[:60]}')
+                    at = pforms[1].find(norm(statement), col_at)
+                    if at < 0:
+                        refusals.append(f'{cid}: the paper does not print {statement[:60]!r} after the row before it')
+                    col_at, col_k = max(at, col_at), col_k + 1
                 elif not found(statement + answer, sforms):
                     refusals.append(f'{cid}: answer not the scheme\'s: {c[:90]}')
             if r['kind'] == 'anyN' and 'verbatim' in r:
@@ -427,6 +469,8 @@ def build(year):
                 if not found(c, sforms):
                     refusals.append(f'{cid}: not in the scheme: {c[:90]}')
             rows.append(row)
+        if column is not None and col_k != len(column):
+            refusals.append(f'{cid}: the scheme\'s column prints {len(column)} answers, the card pairs {col_k}')
         total = card_total(rows)
         per_q[q] = per_q.get(q, 0) + total
         for t in [spec['topic']] + spec.get('also', []):
@@ -459,7 +503,14 @@ def build(year):
             for k in labels['labelKey']:
                 if not found(k['meaning'], sforms):
                     refusals.append(f'{cid}: label meaning not in the scheme: {k["meaning"]}')
-        srcs = [source_material(year, qs['sources'][s]) for s in spec.get('sources', []) if not labels or s != labels['source']]
+        fig = spec.get('figure')
+        if fig:
+            # A diagram that must be cut as a picture (its source carries `erase`), shown as the question figure.
+            key = f'{SUBJECT}-{year}-CL-paper-q{q}-' + '-'.join(parts)
+            card.update({'questionFigureKey': key, 'questionFigureIncludesPrompt': False})
+            figures[key] = question_figure(year, key, qs['sources'][fig['source']], {'alt': fig['alt'], 'labelKey': [], 'ref': ref})
+        srcs = [source_material(year, qs['sources'][s]) for s in spec.get('sources', [])
+                if (not labels or s != labels['source']) and (not fig or s != fig['source'])]
         if srcs:
             card['sourceMaterial'] = srcs[0]
         if len(srcs) > 1:

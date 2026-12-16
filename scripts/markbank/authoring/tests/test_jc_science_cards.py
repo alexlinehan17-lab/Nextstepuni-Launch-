@@ -73,6 +73,39 @@ class AcrossTableTest(unittest.TestCase):
         self.assertEqual([j.tick_answer(2022, cols, s) for s in rows], ['False', 'True', 'False', 'True'])
 
 
+@unittest.skipUnless((PAPERS / 'schemes' / '2019-cl.pdf').exists(), 'the 2019 paper and scheme are kept on this Mac')
+class Scheme2019Test(unittest.TestCase):
+    """2019 prints answers the later schemes do not: a column of numbers with no statement beside it, a tick
+    table whose heading wraps onto two lines, and drawings with a neighbour's print to white out."""
+
+    def test_a_column_of_answers_reads_top_to_bottom(self):
+        # Q3(a) water cycle order and Q4(a) atoms in each molecule: the scheme's column, in the paper's row order
+        self.assertEqual(j.column_answers(2019, {'page': 6, 'box': [95, 558, 120, 668]}), ['2', '3', '1', '4'])
+        self.assertEqual(j.column_answers(2019, {'page': 7, 'box': [95, 88, 118, 163]}), ['1', '4', '4'])
+
+    def test_a_heading_on_two_lines_names_its_column(self):
+        # Q5(c): "Not genetically / controlled" wraps; its tick must not be read as "Genetically controlled"
+        cols = {'page': 7, 'columns': ['Genetically controlled', 'Not genetically controlled']}
+        self.assertEqual([j.tick_answer(2019, cols, s) for s in ('Eye colour', 'How to cycle a bike')],
+                         ['Genetically controlled', 'Not genetically controlled'])
+
+    def test_an_erase_whites_out_its_own_place_on_a_clipped_cut(self):
+        # Q16(a): the stray "th" of the left column's "Earth". A clipped pixmap keeps its place on the page, so an
+        # erase measured from the cut's own corner lands off the picture and whites out nothing
+        import fitz
+        spec = {'p': 16, 'box': [229, 86, 494, 225], 'erase': [[228, 186, 235, 202]]}
+        clip = fitz.Rect(*spec['box']) * fitz.Matrix(200 / 72, 200 / 72)
+        area = fitz.Rect(*spec['erase'][0]) * fitz.Matrix(200 / 72, 200 / 72)
+        area = (area & clip).irect - (clip.irect.x0, clip.irect.y0, clip.irect.x0, clip.irect.y0)
+
+        def ink(png):
+            pix = fitz.Pixmap(png)
+            return sum(1 for x in range(area.x0, area.x1) for y in range(area.y0, area.y1)
+                       if min(pix.pixel(x, y)[:3]) < 200)
+        self.assertGreater(ink(j.cut(j.scheme_pdf(2019), {**spec, 'erase': []})), 0)
+        self.assertEqual(ink(j.cut(j.scheme_pdf(2019), spec)), 0)
+
+
 if __name__ == '__main__':
     unittest.main()
 
