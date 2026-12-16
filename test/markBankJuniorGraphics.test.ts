@@ -127,6 +127,30 @@ describe('Junior Cycle Graphics deck', () => {
     ]);
   });
 
+  // One sum of 3 or more for a drawing judged as a whole ("Sketch (6 marks)", "Presentation (3 marks)") gives every
+  // whole mark up to it, so a half-right drawing is not nothing or everything (desk rule, 16 Dec). A single right
+  // answer (a name, a number, a letter, a tick) stays one tick whatever it is worth; so does a 1 or 2 mark row.
+  it('a drawing judged as a whole gives every mark up to its sum', () => {
+    const singles: Record<number, string[]> = {};
+    for (const card of authored) {
+      for (const row of card.rows.filter(r => r.marks >= 3)) {
+        if (!row.permittedMarks) {
+          (singles[card.year] ??= []).push(row.verbatim);
+          continue;
+        }
+        expect(row.permittedMarks[0], `${card.id}: ${row.verbatim}`).toBe(0);
+        expect(row.permittedMarks.at(-1), `${card.id}: ${row.verbatim}`).toBe(row.marks);
+        if (!/\(\d+ x \d+ marks?\)|\(\d+(, \d+)+\)/.test(row.verbatim)) {
+          expect(row.permittedMarks, `${card.id}: ${row.verbatim}`).toEqual(Array.from({ length: row.marks + 1 }, (_, i) => i));
+        }
+      }
+    }
+    expect(Object.fromEntries(Object.entries(singles).map(([year, rows]) => [year, rows.length]))).toEqual({
+      2023: 11, 2025: 1, 2026: 15,
+    });
+    expect(singles[2025]).toEqual(['Identify required surface — Correct surface']);
+  });
+
   // 2025 Q1(b): the scheme prints its ticks only in a picture, so the statement is the card's ask and the answer is
   // the scheme's own ticked row, after the reveal; the builder reads the tick and its description names it.
   it("a true-or-false the scheme ticks in a picture is answered by that picture", () => {

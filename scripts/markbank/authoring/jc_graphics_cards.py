@@ -13,8 +13,8 @@ written.
 
 Marks are the scheme's steps as printed: a step printed as one value ("Triangle outline (3 marks)") is the examiner's
 to award up to that value; "(4 x 1 mark)" moves in ones, and so does a count equal to its marks ("8 lines (8 marks)");
-a printed list ("(2, 1, 1)") gives the sums of its own
-items. Nothing finer is made up.
+a printed list ("(2, 1, 1)") gives the sums of its own items; one sum of 3 or more for a drawing judged as a whole
+("Sketch (6 marks)") gives every whole mark up to it; a single right answer stays one tick. Nothing finer is made up.
 
 Writes scripts/markbank/authored/jc-graphics.json (the sitting's cards replaced), the scheme's answer drawings and
 their entries in components/MarkBank/figures-jc-graphics.json (held back until the reveal), the Topic Atlas filings
@@ -144,6 +144,11 @@ def make_row(spec, ids):
         row['permittedMarks'] = sums(spec['list'])
     elif (m := COUNT.search(verbatim)) and int(m.group(1)) == spec['marks'] > 1:
         # "8 lines (8 marks)": a printed count equal to its marks is a mark a line, as "(8 x 1 mark)" is (desk, 16 Dec).
+        row['permittedMarks'] = list(range(0, spec['marks'] + 1))
+    elif spec['marks'] >= 3 and not spec.get('single') and not spec.get('ask'):
+        # One sum for a drawing judged as a whole ("Sketch (6 marks)", "Presentation (3 marks)"): every whole mark up
+        # to it, so a half-right drawing is not nothing or everything (desk rule, 16 Dec). A single right answer (a
+        # name, a number, a letter, a tick) is marked single in the sitting file and stays one tick, as do 1 and 2.
         row['permittedMarks'] = list(range(0, spec['marks'] + 1))
     if spec.get('ask'):
         row['ask'] = True

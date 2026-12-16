@@ -276,7 +276,7 @@ export const CARDS: SecCard[] = [
     questionText: "The image on the left below shows the birdseed company logo.\nThe design of the logo includes three triangles.\nAlso shown is an incomplete drawing of the logo.\nUsing the information provided in the image, complete the drawing of the logo.\nShow all constructions clearly.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "triangle-outline", kind: "criterion", verbatim: "Triangle outline", marks: 3 },
+    { id: "triangle-outline", kind: "criterion", verbatim: "Triangle outline", marks: 3, permittedMarks: [0,1,2,3] },
     { id: "angle-bisection", kind: "criterion", verbatim: "Angle bisection", marks: 2 },
     { id: "bisect-line-ab", kind: "criterion", verbatim: "Bisect Line AB", marks: 1 },
     { id: "semi-circle", kind: "criterion", verbatim: "Semi-Circle", marks: 1 },
@@ -323,7 +323,7 @@ export const CARDS: SecCard[] = [
     questionText: "Shown below is an arcade gaming machine.\nIn the space provided, draw a well proportioned freehand sketch of the end view of the gaming machine looking in the direction of arrow A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 6 },
+    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -434,7 +434,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "construction", kind: "criterion", verbatim: "Construction", marks: 2 },
-    { id: "completion", kind: "criterion", verbatim: "Completion", marks: 6 },
+    { id: "completion", kind: "criterion", verbatim: "Completion", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -545,7 +545,7 @@ export const CARDS: SecCard[] = [
     questionText: "The image on the left below shows the power display for the vacuum cleaner.\nShade the outline display on the right to show the power level at 75% charged.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "shading", kind: "criterion", verbatim: "Shading", marks: 4 },
+    { id: "shading", kind: "criterion", verbatim: "Shading", marks: 4, permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -682,8 +682,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
     { id: "divide-circle", kind: "criterion", verbatim: "Divide circle", marks: 1 },
-    { id: "projection-and-locate-points", kind: "criterion", verbatim: "Projection and Locate points in elevation", marks: 3 },
-    { id: "complete-curve-in-elevation", kind: "criterion", verbatim: "Complete curve in elevation", marks: 3 },
+    { id: "projection-and-locate-points", kind: "criterion", verbatim: "Projection and Locate points in elevation", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "complete-curve-in-elevation", kind: "criterion", verbatim: "Complete curve in elevation", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -738,8 +738,8 @@ export const CARDS: SecCard[] = [
     { id: "3-vertical-lines-3", kind: "criterion", verbatim: "End View — 3 vertical lines (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
     { id: "sloped-line", kind: "criterion", verbatim: "End View — Sloped line", marks: 2 },
     { id: "hidden-detail-2-lines", kind: "criterion", verbatim: "End View — Hidden detail – 2 lines", marks: 1 },
-    { id: "true-shape", kind: "criterion", verbatim: "True shape", marks: 4 },
-    { id: "presentation", kind: "criterion", verbatim: "Presentation", marks: 3 },
+    { id: "true-shape", kind: "criterion", verbatim: "True shape", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "presentation", kind: "criterion", verbatim: "Presentation", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -926,7 +926,7 @@ export const CARDS: SecCard[] = [
     questionText: "The image shows a design for an alien spaceship.\nThe elevation and end view of the steps for the spaceship are shown below.\nIn the space provided, draw a freehand pictorial sketch of the steps.\nColour or shade the sketch.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 6 },
+    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
     { id: "colour-or-shade", kind: "criterion", verbatim: "Colour or shade", marks: 2 },
     ],
     sourceMaterial: {
@@ -995,10 +995,10 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 26,
     rows: [
     { id: "r20-arcs-2-x", kind: "criterion", verbatim: "R20 arcs (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
-    { id: "semi-circle", kind: "criterion", verbatim: "Semi-circle", marks: 3 },
+    { id: "semi-circle", kind: "criterion", verbatim: "Semi-circle", marks: 3, permittedMarks: [0,1,2,3] },
     { id: "r100-arc", kind: "criterion", verbatim: "R100 arc", marks: 2 },
     { id: "r22-r12-circles-r35", kind: "criterion", verbatim: "R22 & R12 circles & R35 arc (3 x 2 marks)", marks: 6, permittedMarks: [0,2,4,6] },
-    { id: "tangent-construction", kind: "criterion", verbatim: "Tangent construction", marks: 5 },
+    { id: "tangent-construction", kind: "criterion", verbatim: "Tangent construction", marks: 5, permittedMarks: [0,1,2,3,4,5] },
     { id: "tangents-2-x-2", kind: "criterion", verbatim: "Tangents (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
     { id: "completion-lines-points-of", kind: "criterion", verbatim: "Completion lines & Points of contact", marks: 2 },
     ],
@@ -1079,17 +1079,17 @@ export const CARDS: SecCard[] = [
     { id: "establish-length-of-minor", kind: "criterion", verbatim: "Ellipse — Establish length of minor axis", marks: 2 },
     { id: "draw-minor-circle", kind: "criterion", verbatim: "Ellipse — draw minor circle", marks: 2 },
     { id: "locating-additional-points-on", kind: "criterion", verbatim: "Ellipse — Locating additional points on the curve (2, 2, 2)", marks: 6, permittedMarks: [0,2,4,6] },
-    { id: "draw-curve", kind: "criterion", verbatim: "Ellipse — Draw Curve", marks: 4 },
+    { id: "draw-curve", kind: "criterion", verbatim: "Ellipse — Draw Curve", marks: 4, permittedMarks: [0,1,2,3,4] },
     { id: "draw-ac", kind: "criterion", verbatim: "Ellipse — Draw AC", marks: 1 },
-    { id: "head", kind: "criterion", verbatim: "Head — Head", marks: 3 },
+    { id: "head", kind: "criterion", verbatim: "Head — Head", marks: 3, permittedMarks: [0,1,2,3] },
     { id: "eyes-r12-2-x", kind: "criterion", verbatim: "Head — Eyes R12 (2 x 2marks)", marks: 4, permittedMarks: [0,2,4] },
     { id: "parabola-construction-2-1", kind: "criterion", verbatim: "Parabola — Parabola construction (2,1,1,2,2)", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
-    { id: "draw-curve-2", kind: "criterion", verbatim: "Parabola — Draw curve", marks: 3 },
+    { id: "draw-curve-2", kind: "criterion", verbatim: "Parabola — Draw curve", marks: 3, permittedMarks: [0,1,2,3] },
     { id: "r12-circle", kind: "criterion", verbatim: "Parabola — R12 circle", marks: 2 },
     { id: "normal-construction-1-1", kind: "criterion", verbatim: "Normals — Normal construction (1,1,3)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
     { id: "draw-normals-2-x", kind: "criterion", verbatim: "Normals — Draw normals (2 x 1 mark)", marks: 2, permittedMarks: [0,1,2] },
     { id: "feet-2-x-2marks", kind: "criterion", verbatim: "Normals — Feet (2 x 2marks)", marks: 4, permittedMarks: [0,2,4] },
-    { id: "presentation", kind: "criterion", verbatim: "Presentation", marks: 3 },
+    { id: "presentation", kind: "criterion", verbatim: "Presentation", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1202,7 +1202,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Divide the line AB into 5 equal parts to complete the measuring scale on the beaker.\n(ii) Draw a horizontal line to indicate a level of 400 ml of liquid in the beaker. Colour or shade the liquid.\nShow all constructions clearly.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "division-of-line", kind: "criterion", verbatim: "Division of line", marks: 3 },
+    { id: "division-of-line", kind: "criterion", verbatim: "Division of line", marks: 3, permittedMarks: [0,1,2,3] },
     { id: "completion-4-lines-4", kind: "criterion", verbatim: "Completion – 4 lines (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
     { id: "horizontal-line", kind: "criterion", verbatim: "Horizontal line", marks: 1 },
     { id: "colour-or-shade", kind: "criterion", verbatim: "Colour or shade", marks: 2 },
@@ -1428,7 +1428,7 @@ export const CARDS: SecCard[] = [
     { id: "establish-translation-distance", kind: "criterion", verbatim: "Establish translation distance", marks: 1 },
     { id: "draw-arc", kind: "criterion", verbatim: "Draw arc", marks: 2 },
     { id: "completion-of-flask-b", kind: "criterion", verbatim: "Completion of flask B", marks: 2 },
-    { id: "completion-of-arm-a", kind: "criterion", verbatim: "Completion of arm A", marks: 5 },
+    { id: "completion-of-arm-a", kind: "criterion", verbatim: "Completion of arm A", marks: 5, permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1480,7 +1480,7 @@ export const CARDS: SecCard[] = [
     { id: "project-points-to-axonometric", kind: "criterion", verbatim: "Hotplate — Project points to axonometric", marks: 1 },
     { id: "locate-points-for-curve", kind: "criterion", verbatim: "Hotplate — Locate points for curve in axonometric", marks: 1 },
     { id: "draw-curve", kind: "criterion", verbatim: "Hotplate — Draw curve", marks: 2 },
-    { id: "presentation", kind: "criterion", verbatim: "Presentation", marks: 3 },
+    { id: "presentation", kind: "criterion", verbatim: "Presentation", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1673,7 +1673,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Locating the centre of the circle.\n(ii) Completing the drawing as shown in the image on the right.\nShow all constructions clearly.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "locating-centre-point", kind: "criterion", verbatim: "Locating centre point", marks: 4 },
+    { id: "locating-centre-point", kind: "criterion", verbatim: "Locating centre point", marks: 4, permittedMarks: [0,1,2,3,4] },
     { id: "draw-arcs-2-x", kind: "criterion", verbatim: "Draw arcs (2 x 1 mark)", marks: 2, permittedMarks: [0,1,2] },
     { id: "draw-arcs-on-base", kind: "criterion", verbatim: "Draw arcs on base (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
     { id: "5-lines-5-x", kind: "criterion", verbatim: "5 lines (5 x 1 mark)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
@@ -1803,7 +1803,7 @@ export const CARDS: SecCard[] = [
     { id: "perpendicular-projections", kind: "criterion", verbatim: "Perpendicular projections", marks: 2 },
     { id: "correct-heights-3-x", kind: "criterion", verbatim: "Correct heights (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
     { id: "locating-additional-points", kind: "criterion", verbatim: "Locating additional points", marks: 2 },
-    { id: "completion", kind: "criterion", verbatim: "Completion", marks: 3 },
+    { id: "completion", kind: "criterion", verbatim: "Completion", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1982,7 +1982,7 @@ export const CARDS: SecCard[] = [
     questionText: "The elevation and plan of a traffic cone are shown below.\nIn the space provided, draw a freehand pictorial sketch of the traffic cone.\nColour or shade the sketch.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 4 },
+    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 4, permittedMarks: [0,1,2,3,4] },
     { id: "appropriate-render", kind: "criterion", verbatim: "Appropriate render", marks: 2 },
     ],
     sourceMaterial: {
@@ -2027,7 +2027,7 @@ export const CARDS: SecCard[] = [
     questionText: "Shown on the right is a road sign.\nThe outline of a similar sign is shown below.\nDivide AB into six equal parts, and complete the drawing of the road sign below.\nColour or shade the completed drawing.",
     tariffModel: {"kind":"fixed"}, totalMarks: 11,
     rows: [
-    { id: "division-of-line", kind: "criterion", verbatim: "Division of line", marks: 3 },
+    { id: "division-of-line", kind: "criterion", verbatim: "Division of line", marks: 3, permittedMarks: [0,1,2,3] },
     { id: "lines-6-x-1", kind: "criterion", verbatim: "Lines (6 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
     { id: "appropriate-render", kind: "criterion", verbatim: "Appropriate render", marks: 2 },
     ],
@@ -2242,7 +2242,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "radiating-lines", kind: "criterion", verbatim: "Radiating lines", marks: 2 },
-    { id: "completion", kind: "criterion", verbatim: "Completion", marks: 6 },
+    { id: "completion", kind: "criterion", verbatim: "Completion", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2299,7 +2299,7 @@ export const CARDS: SecCard[] = [
     { id: "sloped-lines-2-marks", kind: "criterion", verbatim: "End View — Sloped lines (2 marks)", marks: 2 },
     { id: "hidden-detail-2-marks", kind: "criterion", verbatim: "End View — Hidden detail (2 marks)", marks: 2 },
     { id: "correct-surface", kind: "criterion", verbatim: "Identify required surface — Correct surface", marks: 3 },
-    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2343,7 +2343,7 @@ export const CARDS: SecCard[] = [
     questionText: "Shown below is a toy garage.\nIn the space provided, draw a well proportioned freehand sketch of the elevation of the garage looking in the direction of arrow A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 6 },
+    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2591,7 +2591,7 @@ export const CARDS: SecCard[] = [
     { id: "complete-front-section-6", kind: "criterion", verbatim: "Complete front section (6 x 2 marks)", marks: 12, permittedMarks: [0,2,4,6,8,10,12] },
     { id: "complete-side-section-2", kind: "criterion", verbatim: "Complete side section (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
     { id: "complete-top-section-3", kind: "criterion", verbatim: "Complete top section (3 x 2 marks)", marks: 6, permittedMarks: [0,2,4,6] },
-    { id: "presentation", kind: "criterion", verbatim: "Presentation", marks: 3 },
+    { id: "presentation", kind: "criterion", verbatim: "Presentation", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2637,7 +2637,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "correct-focus", kind: "criterion", verbatim: "Correct focus", marks: 2 },
     { id: "correct-lens", kind: "criterion", verbatim: "Correct lens", marks: 2 },
-    { id: "complete-barrel", kind: "criterion", verbatim: "Complete barrel", marks: 5 },
+    { id: "complete-barrel", kind: "criterion", verbatim: "Complete barrel", marks: 5, permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2682,8 +2682,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 13,
     rows: [
     { id: "parabola-construction-1-1", kind: "criterion", verbatim: "Parabola construction (1,1,2,2)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "draw-curve", kind: "criterion", verbatim: "Draw curve", marks: 3 },
-    { id: "draw-door", kind: "criterion", verbatim: "Draw door", marks: 4 },
+    { id: "draw-curve", kind: "criterion", verbatim: "Draw curve", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "draw-door", kind: "criterion", verbatim: "Draw door", marks: 4, permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2926,14 +2926,14 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "draw-minor-circle-2", kind: "criterion", verbatim: "Ellipse — Draw minor circle (2 marks), establish length of major axis and draw major circle (4 marks)", marks: 6, permittedMarks: [0,2,4,6] },
     { id: "locating-additional-points-on", kind: "criterion", verbatim: "Ellipse — Locating additional points on the curve (2, 2, 2)", marks: 6, permittedMarks: [0,2,4,6] },
-    { id: "draw-curve", kind: "criterion", verbatim: "Ellipse — Draw curve", marks: 4 },
+    { id: "draw-curve", kind: "criterion", verbatim: "Ellipse — Draw curve", marks: 4, permittedMarks: [0,1,2,3,4] },
     { id: "outline-verticals-2-marks", kind: "criterion", verbatim: "Completion — Outline: Verticals (2 marks), horizontals (2 marks), sloped line (2 marks)", marks: 6, permittedMarks: [0,2,4,6] },
     { id: "arc-qrs-centre-3", kind: "criterion", verbatim: "Completion — Arc QRS: centre (3 marks), arc (1 mark)", marks: 4, permittedMarks: [0,1,3,4] },
     { id: "wheel-circles-3-marks", kind: "criterion", verbatim: "Completion — Wheel: circles (3 marks), wheel arch (2 marks)", marks: 5, permittedMarks: [0,2,3,5] },
     { id: "windows-2-x-2", kind: "criterion", verbatim: "Completion — Windows: (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
     { id: "door-outline-2-marks", kind: "criterion", verbatim: "Completion — Door outline (2 marks), door window (3 marks)", marks: 5, permittedMarks: [0,2,3,5] },
     { id: "tangent-construction-5-marks", kind: "criterion", verbatim: "Completion — Tangent construction (5 marks), tangent line (2 marks)", marks: 7, permittedMarks: [0,2,5,7] },
-    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3162,7 +3162,7 @@ export const CARDS: SecCard[] = [
     questionText: "The elevation and plan of a whistle are shown below.\nIn the space provided, draw a freehand pictorial sketch of the whistle.\nColour or shade the sketch.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "sketch-4-marks", kind: "criterion", verbatim: "Sketch (4 marks)", marks: 4 },
+    { id: "sketch-4-marks", kind: "criterion", verbatim: "Sketch (4 marks)", marks: 4, permittedMarks: [0,1,2,3,4] },
     { id: "appropriate-render-2-marks", kind: "criterion", verbatim: "Appropriate render (2 marks)", marks: 2 },
     ],
     sourceMaterial: {
@@ -3315,8 +3315,8 @@ export const CARDS: SecCard[] = [
     { id: "locate-centre-of-r55", kind: "criterion", verbatim: "Locate centre of R55 arc (2 marks)", marks: 2 },
     { id: "draw-r55-arc-2", kind: "criterion", verbatim: "Draw R55 arc (2 marks)", marks: 2 },
     { id: "r30-circle-2-marks", kind: "criterion", verbatim: "R30 circle (2 marks)", marks: 2 },
-    { id: "partial-hexagon-4-marks", kind: "criterion", verbatim: "Partial hexagon (4 marks)", marks: 4 },
-    { id: "completion-4-marks", kind: "criterion", verbatim: "Completion (4 marks)", marks: 4 },
+    { id: "partial-hexagon-4-marks", kind: "criterion", verbatim: "Partial hexagon (4 marks)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "completion-4-marks", kind: "criterion", verbatim: "Completion (4 marks)", marks: 4, permittedMarks: [0,1,2,3,4] },
     { id: "points-of-contact-2", kind: "criterion", verbatim: "Points of contact (2 marks)", marks: 2 },
     ],
     sourceMaterial: {
@@ -3392,7 +3392,7 @@ export const CARDS: SecCard[] = [
     questionText: "Shown below is a stapler.\nIn the space provided, draw a well proportioned freehand sketch of the elevation of the stapler looking in the direction of arrow A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "sketch-6-marks", kind: "criterion", verbatim: "Sketch (6 marks)", marks: 6 },
+    { id: "sketch-6-marks", kind: "criterion", verbatim: "Sketch (6 marks)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3506,7 +3506,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "parabola-construction-1-1", kind: "criterion", verbatim: "Parabola construction (1,1,2,2)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "draw-curve-3-marks", kind: "criterion", verbatim: "Draw curve (3 marks)", marks: 3 },
+    { id: "draw-curve-3-marks", kind: "criterion", verbatim: "Draw curve (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3608,8 +3608,8 @@ export const CARDS: SecCard[] = [
     questionText: "(ii) Complete the elevation of the pen holder from the given plan.\n(iii) Find the true shape of the surface S.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "complete-elevation-6-marks", kind: "criterion", verbatim: "Complete elevation (6 marks)", marks: 6 },
-    { id: "true-shape-6-marks", kind: "criterion", verbatim: "True shape (6 marks)", marks: 6 },
+    { id: "complete-elevation-6-marks", kind: "criterion", verbatim: "Complete elevation (6 marks)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "true-shape-6-marks", kind: "criterion", verbatim: "True shape (6 marks)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3686,7 +3686,7 @@ export const CARDS: SecCard[] = [
     { id: "3-vertical-lines-3", kind: "criterion", verbatim: "End View — 3 vertical lines (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
     { id: "6-horizontal-lines-6", kind: "criterion", verbatim: "End View — 6 horizontal lines (6 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
     { id: "correct-indexing-6-x", kind: "criterion", verbatim: "Indexing — Correct indexing (6 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3818,7 +3818,7 @@ export const CARDS: SecCard[] = [
     questionText: "Shown below is a design for a helicopter landing pad.\nThe outline of a similar pad is also shown.\nDivide the line AB into 5 equal parts and complete the drawing of the landing pad.\nShow all constructions clearly.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "division-of-the-line", kind: "criterion", verbatim: "Division of the line AB (3 marks)", marks: 3 },
+    { id: "division-of-the-line", kind: "criterion", verbatim: "Division of the line AB (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
     { id: "circles-4-x-1", kind: "criterion", verbatim: "Circles (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
     ],
     sourceMaterial: {
@@ -3999,7 +3999,7 @@ export const CARDS: SecCard[] = [
     questionText: "(ii) Construct a tangent to the ellipse at point P.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "tangent-construction-5-marks", kind: "criterion", verbatim: "Tangent construction (5 marks)", marks: 5 },
+    { id: "tangent-construction-5-marks", kind: "criterion", verbatim: "Tangent construction (5 marks)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4045,13 +4045,13 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "draw-minor-circle-2", kind: "criterion", verbatim: "Ellipse — Draw minor circle (2 marks), establish length of major axis (2 marks), draw major circle (2 marks)", marks: 6, permittedMarks: [0,2,4,6] },
     { id: "locating-additional-points-on", kind: "criterion", verbatim: "Ellipse — Locating additional points on the curve (2, 2, 2)", marks: 6, permittedMarks: [0,2,4,6] },
-    { id: "draw-curve", kind: "criterion", verbatim: "Ellipse — Draw Curve", marks: 4 },
+    { id: "draw-curve", kind: "criterion", verbatim: "Ellipse — Draw Curve", marks: 4, permittedMarks: [0,1,2,3,4] },
     { id: "skid-vertical-lines-2", kind: "criterion", verbatim: "Completion — Skid: vertical lines (2 marks), horizontal line (2 marks), quadrants (2 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
     { id: "rotor-vertical-1-mark", kind: "criterion", verbatim: "Completion — Rotor: vertical (1 mark), sloped line (2 marks), horizontal (1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
     { id: "window-r30-arc-3", kind: "criterion", verbatim: "Completion — Window: R30 arc (3 marks), horizontal line (1 mark)", marks: 4, permittedMarks: [0,1,3,4] },
     { id: "tail-r30-2-marks", kind: "criterion", verbatim: "Completion — Tail: R30 (2 marks), R15 (2 marks), 3 lines (4 marks), horizontal line (1 mark)", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
     { id: "tangent-construction-5-marks", kind: "criterion", verbatim: "Completion — Tangent construction (5 marks), line (2 marks)", marks: 7, permittedMarks: [0,2,5,7] },
-    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4332,7 +4332,7 @@ export const CARDS: SecCard[] = [
     { id: "complete-base-section-3", kind: "criterion", verbatim: "Complete base section – 3 lines (3 x 2 marks)", marks: 6, permittedMarks: [0,2,4,6] },
     { id: "complete-belt-section-4", kind: "criterion", verbatim: "Complete belt section (4 x 2 marks)", marks: 8, permittedMarks: [0,2,4,6,8] },
     { id: "complete-top-section-2", kind: "criterion", verbatim: "Complete top section (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
-    { id: "presentation", kind: "criterion", verbatim: "Presentation", marks: 3 },
+    { id: "presentation", kind: "criterion", verbatim: "Presentation", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4492,9 +4492,9 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Locating the centre of the circle C.\n(ii) Completing the drawing as shown in the image on the right.\nShow all constructions clearly.",
     tariffModel: {"kind":"fixed"}, totalMarks: 11,
     rows: [
-    { id: "correct-centre-point-4", kind: "criterion", verbatim: "Correct centre-point (4 marks)", marks: 4 },
+    { id: "correct-centre-point-4", kind: "criterion", verbatim: "Correct centre-point (4 marks)", marks: 4, permittedMarks: [0,1,2,3,4] },
     { id: "2-lines-2-x", kind: "criterion", verbatim: "2 lines (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
-    { id: "circle-3-marks", kind: "criterion", verbatim: "Circle (3 marks)", marks: 3 },
+    { id: "circle-3-marks", kind: "criterion", verbatim: "Circle (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4727,7 +4727,7 @@ export const CARDS: SecCard[] = [
     questionText: "The elevation and plan of a Lego block are shown below.\nIn the space provided, draw a freehand pictorial sketch of this Lego block.\nColour or shade the sketch.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "sketch-6-marks", kind: "criterion", verbatim: "Sketch (6 marks)", marks: 6 },
+    { id: "sketch-6-marks", kind: "criterion", verbatim: "Sketch (6 marks)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
     { id: "appropriate-rendering-2-marks", kind: "criterion", verbatim: "Appropriate rendering (2 marks)", marks: 2 },
     ],
     sourceMaterial: {
@@ -4773,7 +4773,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "correct-vertical-at-b", kind: "criterion", verbatim: "Correct vertical at b₁ (2 marks)", marks: 2 },
     { id: "radiating-lines-2-marks", kind: "criterion", verbatim: "Radiating lines (2 marks)", marks: 2 },
-    { id: "completion-6-marks", kind: "criterion", verbatim: "Completion (6 marks)", marks: 6 },
+    { id: "completion-6-marks", kind: "criterion", verbatim: "Completion (6 marks)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4817,8 +4817,8 @@ export const CARDS: SecCard[] = [
     questionText: "The outline of the control panel is shown below.\nComplete the drawing of the control panel by dividing the line ab into five equal parts.\nColour or shade the completed drawing.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "division-of-line-3", kind: "criterion", verbatim: "Division of line (3 marks)", marks: 3 },
-    { id: "completion-4-marks", kind: "criterion", verbatim: "Completion (4 marks)", marks: 4 },
+    { id: "division-of-line-3", kind: "criterion", verbatim: "Division of line (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "completion-4-marks", kind: "criterion", verbatim: "Completion (4 marks)", marks: 4, permittedMarks: [0,1,2,3,4] },
     { id: "colour-or-shading-2", kind: "criterion", verbatim: "Colour or shading (2 marks)", marks: 2 },
     ],
     sourceMaterial: {
@@ -4894,7 +4894,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
     { id: "parabola-construction-1-1", kind: "criterion", verbatim: "Parabola construction (1,1,2,2)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
-    { id: "draw-curve-3-marks", kind: "criterion", verbatim: "Draw curve (3 marks)", marks: 3 },
+    { id: "draw-curve-3-marks", kind: "criterion", verbatim: "Draw curve (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
     { id: "2-lines-1-mark", kind: "criterion", verbatim: "2 lines (1 mark)", marks: 1 },
     ],
     sourceMaterial: {
@@ -5042,7 +5042,7 @@ export const CARDS: SecCard[] = [
     { id: "4-sloping-lines-4", kind: "criterion", verbatim: "End View — 4 sloping lines (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
     { id: "semi-circle-2-marks", kind: "criterion", verbatim: "End View — Semi-circle (2 marks)", marks: 2 },
     { id: "identification-of-true-shape", kind: "criterion", verbatim: "True Shape — Identification of true shape in elevation", marks: 3 },
-    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5085,7 +5085,7 @@ export const CARDS: SecCard[] = [
     questionText: "Shown below is a garden lantern.\nIn the space provided, draw a well-proportioned freehand sketch of the elevation of the lantern looking in the direction of arrow A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "sketch-6-marks", kind: "criterion", verbatim: "Sketch (6 marks)", marks: 6 },
+    { id: "sketch-6-marks", kind: "criterion", verbatim: "Sketch (6 marks)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5242,8 +5242,8 @@ export const CARDS: SecCard[] = [
     questionText: "Shown on the right is the roof of the garden lantern.\nThe roof is based on a square-based pyramid.\nShown below are the elevation and plan of the roof.\n(i) Complete the indexing of the elevation from the given plan.\n(ii) Find the true length of the line oc.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "correct-indexing-5-marks", kind: "criterion", verbatim: "Correct indexing (5 marks)", marks: 5 },
-    { id: "true-length-of-line", kind: "criterion", verbatim: "True length of line (3 marks)", marks: 3 },
+    { id: "correct-indexing-5-marks", kind: "criterion", verbatim: "Correct indexing (5 marks)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "true-length-of-line", kind: "criterion", verbatim: "True length of line (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5317,7 +5317,7 @@ export const CARDS: SecCard[] = [
     { id: "projection-of-points-to", kind: "criterion", verbatim: "Projection of points to axonometric (2 marks)", marks: 2 },
     { id: "locate-points-for-curve", kind: "criterion", verbatim: "Locate points for curve in axonometric (2 marks)", marks: 2 },
     { id: "draw-curve-2-marks", kind: "criterion", verbatim: "Draw curve (2 marks)", marks: 2 },
-    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5431,7 +5431,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 11,
     rows: [
     { id: "outline-2-marks-6", kind: "criterion", verbatim: "Outline (2 marks, 6 x 1 mark)", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
-    { id: "arc-3-marks", kind: "criterion", verbatim: "Arc (3 marks)", marks: 3 },
+    { id: "arc-3-marks", kind: "criterion", verbatim: "Arc (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5497,7 +5497,7 @@ export const CARDS: SecCard[] = [
     questionText: "Shown on the right is a design for a porthole window based on circles and a regular hexagon.\nThe incomplete drawing of a similar porthole window is shown below.\nComplete the drawing of the porthole window.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "construction-to-locate-centres", kind: "criterion", verbatim: "Construction to locate centres (5 marks)", marks: 5 },
+    { id: "construction-to-locate-centres", kind: "criterion", verbatim: "Construction to locate centres (5 marks)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
     { id: "circles-5-x-1", kind: "criterion", verbatim: "Circles (5 x 1 mark)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
     ],
     sourceMaterial: {
@@ -5583,15 +5583,15 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "draw-major-circle-draw", kind: "criterion", verbatim: "Ellipse — Draw major circle, Draw minor circle (2, 2)", marks: 4, permittedMarks: [0,2,4] },
     { id: "locating-additional-points-on", kind: "criterion", verbatim: "Ellipse — Locating additional points on the curve (2, 2, 2)", marks: 6, permittedMarks: [0,2,4,6] },
-    { id: "draw-curve", kind: "criterion", verbatim: "Ellipse — Draw Curve", marks: 4 },
+    { id: "draw-curve", kind: "criterion", verbatim: "Ellipse — Draw Curve", marks: 4, permittedMarks: [0,1,2,3,4] },
     { id: "correct-location-of-f", kind: "criterion", verbatim: "Tangents — Correct location of F₁ and F₂ (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
     { id: "vertical-at-f-1", kind: "criterion", verbatim: "Tangents — Vertical at F₁ (1 mark)", marks: 1 },
-    { id: "tangent-construction-5-marks", kind: "criterion", verbatim: "Tangents — Tangent construction (5 marks)", marks: 5 },
+    { id: "tangent-construction-5-marks", kind: "criterion", verbatim: "Tangents — Tangent construction (5 marks)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
     { id: "tangents-2-x-2", kind: "criterion", verbatim: "Tangents — Tangents (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
     { id: "normal-pq-2-marks", kind: "criterion", verbatim: "Tangents — Normal PQ (2 marks), R25 arc (2 marks), line (1 mark)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
     { id: "r40-semi-circle-2", kind: "criterion", verbatim: "Completion — R40 semi-circle (2 marks), line (1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
     { id: "r12-circles-1-x", kind: "criterion", verbatim: "Completion — R12 circles (1 x 1 mark, 2 x 2 marks)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
-    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",

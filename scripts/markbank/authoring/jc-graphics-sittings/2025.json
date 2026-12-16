@@ -1324,7 +1324,8 @@
      "kind": "criterion",
      "verbatim": "Identify required surface: Correct surface",
      "claim": "Correct surface",
-     "marks": 3
+     "marks": 3,
+     "single": true
     },
     {
      "kind": "criterion",

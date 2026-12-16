@@ -439,22 +439,26 @@
     {
      "kind": "point",
      "verbatim": "Equilateral",
-     "marks": 3
+     "marks": 3,
+     "single": true
     },
     {
      "kind": "point",
      "verbatim": "Scalene",
-     "marks": 3
+     "marks": 3,
+     "single": true
     },
     {
      "kind": "point",
      "verbatim": "Isosceles",
-     "marks": 3
+     "marks": 3,
+     "single": true
     },
     {
      "kind": "point",
      "verbatim": "Right Angled",
-     "marks": 3
+     "marks": 3,
+     "single": true
     }
    ],
    "answerPicture": {
@@ -494,17 +498,20 @@
     {
      "kind": "point",
      "verbatim": "Angle A = 47°",
-     "marks": 3
+     "marks": 3,
+     "single": true
     },
     {
      "kind": "point",
      "verbatim": "Length L = 29mm",
-     "marks": 3
+     "marks": 3,
+     "single": true
     },
     {
      "kind": "point",
      "verbatim": "Radius R = 14mm",
-     "marks": 3
+     "marks": 3,
+     "single": true
     }
    ]
   },
@@ -917,22 +924,26 @@
     {
      "kind": "point",
      "verbatim": "Hexagonal based prism",
-     "marks": 3
+     "marks": 3,
+     "single": true
     },
     {
      "kind": "point",
      "verbatim": "Cylinder",
-     "marks": 3
+     "marks": 3,
+     "single": true
     },
     {
      "kind": "point",
      "verbatim": "Triangular based prism",
-     "marks": 3
+     "marks": 3,
+     "single": true
     },
     {
      "kind": "point",
      "verbatim": "Square based pyramid",
-     "marks": 3
+     "marks": 3,
+     "single": true
     }
    ],
    "answerPicture": {
@@ -1210,7 +1221,8 @@
     {
      "kind": "point",
      "verbatim": "Diameter",
-     "marks": 3
+     "marks": 3,
+     "single": true
     }
    ]
   },
@@ -1248,7 +1260,8 @@
     {
      "kind": "point",
      "verbatim": "Circumference",
-     "marks": 3
+     "marks": 3,
+     "single": true
     }
    ]
   },
@@ -1286,7 +1299,8 @@
     {
      "kind": "point",
      "verbatim": "Chord",
-     "marks": 3
+     "marks": 3,
+     "single": true
     }
    ]
   },
@@ -1324,7 +1338,8 @@
     {
      "kind": "point",
      "verbatim": "Centres",
-     "marks": 3
+     "marks": 3,
+     "single": true
     }
    ]
   },
