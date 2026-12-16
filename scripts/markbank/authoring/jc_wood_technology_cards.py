@@ -60,10 +60,13 @@ def topics():
 
 
 def paper_forms(year):
-    """The paper's text in reading order, and without a picture's own letters (which sit among the lines)."""
+    """The paper's text in reading order, without a picture's own letters (which sit among the lines), and without
+    an answer space's printed label, which can sit level with an ask's broken lines (2024 Q5(a)(iii) "Defect name:")."""
     lines = P.lines(year)
+    label = re.compile(r'[A-Z][a-z]*( [a-z0-9]+)?:')
     return [''.join(norm(t) for (_, _, _, _, t) in lines),
-            ''.join(norm(t) for (_, _, _, _, t) in lines if len(norm(t)) > 3)]
+            ''.join(norm(t) for (_, _, _, _, t) in lines if len(norm(t)) > 3),
+            ''.join(norm(t) for (_, _, _, _, t) in lines if len(norm(t)) > 3 and not label.fullmatch(t.strip()))]
 
 
 def scheme_forms(year):
@@ -394,7 +397,13 @@ def answer_pictures(year, sit):
             key = paper_key(year, spec['q'], spec['parts'])
             src = sit['questions'][str(spec['q'])]['sources'][labels['source']]
             rel = f'exam-figures/{SUBJECT}/markbank/{key}.png'
-            md5 = save(rel, doc[src['p'] - 1].get_pixmap(dpi=DPI, clip=fitz.Rect(*src['box'])))
+            pix = doc[src['p'] - 1].get_pixmap(dpi=DPI, clip=fitz.Rect(*src['box']))
+            for hx0, hy0, hx1, hy1 in src.get('h', []):
+                # The source's holes, painted white here as the card paints them (2024 Q1(c): the ask beside tool C).
+                k = DPI / 72
+                pix.set_rect(fitz.IRect(int(hx0 * k), int(hy0 * k), int(hx1 * k) + 1, int(hy1 * k) + 1) & pix.irect,
+                             (255, 255, 255))
+            md5 = save(rel, pix)
             manifest[key] = {'src': '/' + rel, 'md5': md5, 'alt': labels['alt'],
                              'lettersVisible': [k['letter'] for k in labels['labelKey']], 'labelMeanings': [],
                              'questionRef': card_ref(year, spec['q'], spec['parts']), 'year': year, 'level': 'common',

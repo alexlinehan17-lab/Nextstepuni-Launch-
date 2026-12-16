@@ -567,7 +567,7 @@ export const CARDS: SecCard[] = [
     questionText: "In the space below, draw a neat freehand sketch of the elevation of the feeder looking in the direction of the arrow.\nNote: All wood material is 12 mm thick.\nHidden detail is not required.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "draw-neat-freehand-sketch", kind: "criterion", verbatim: "Draw a neat freehand sketch of the elevation of the feeder", marks: 5, ask: true },
+    { id: "draw-neat-freehand-sketch", kind: "criterion", verbatim: "Draw a neat freehand sketch of the elevation of the feeder", marks: 5, permittedMarks: [0,1,2,3,4,5], ask: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1123,7 +1123,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "other-possible-joint", kind: "anyN", verbatim: "Name of one other possible joint", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Haunched mortise and tenon","bridle joint","mitre halving joint","dovetail joint","mitre bridle joint","corner halving joint","dowel joint"]} },
-    { id: "sketch-other-possible-joint", kind: "criterion", verbatim: "Sketch one other possible joint that could be used to join the frame", marks: 4, ask: true },
+    { id: "sketch-other-possible-joint", kind: "criterion", verbatim: "Sketch one other possible joint that could be used to join the frame", marks: 4, permittedMarks: [0,1,2,3,4], ask: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1874,7 +1874,7 @@ export const CARDS: SecCard[] = [
     questionText: "The image shows the circular face of the clock marked-out on a piece of wood.\nDescribe, using notes and sketches, how you would shape the circular face of the clock.\nName any tools and machines used.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "using-notes-sketches-you", kind: "criterion", verbatim: "Describe, using notes and sketches, how you would shape the circular face of the clock", marks: 7, contextNote: "Cut out the circular face of the clock using a scroll saw (coping saw)\nSand the circle smooth to the circular outline using disk sander (sanding block and sand paper).\nAny other appropriate step.\nTool and machine used:\nCoping saw, scroll saw, band saw, sanding block, disk sander……" },
+    { id: "using-notes-sketches-you", kind: "criterion", verbatim: "Describe, using notes and sketches, how you would shape the circular face of the clock", marks: 7, contextNote: "Cut out the circular face of the clock using a scroll saw (coping saw)\nSand the circle smooth to the circular outline using disk sander (sanding block and sand paper).\nAny other appropriate step.\nTool and machine used:\nCoping saw, scroll saw, band saw, sanding block, disk sander……", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2436,7 +2436,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "other-timber-conversion-method", kind: "anyN", verbatim: "Name of one other timber conversion method", marks: 1, group: {"claimMax":1,"perOption":1,"options":["Through and through sawing","Tangental sawing."]} },
-    { id: "sketch-other-timber-conversion", kind: "criterion", verbatim: "sketch one other timber conversion method", marks: 4, ask: true },
+    { id: "sketch-other-timber-conversion", kind: "criterion", verbatim: "sketch one other timber conversion method", marks: 4, permittedMarks: [0,1,2,3,4], ask: true },
     ],
     figure: {
           "candId": "jc-wood-technology-2025-CL-scheme-q3-d-iii",
@@ -2657,7 +2657,7 @@ export const CARDS: SecCard[] = [
     questionText: "In the space below, draw a neat freehand sketch of the plan of the stand.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "draw-neat-freehand-sketch", kind: "criterion", verbatim: "draw a neat freehand sketch of the plan of the stand", marks: 4, ask: true },
+    { id: "draw-neat-freehand-sketch", kind: "criterion", verbatim: "draw a neat freehand sketch of the plan of the stand", marks: 4, permittedMarks: [0,1,2,3,4], ask: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2840,7 +2840,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "other-possible-joint", kind: "anyN", verbatim: "Name of one other possible joint", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Bridle joint","mortise and tenon joint","dovetail joint","dowel joint","biscuit","domino","slot/capped/countersunk screws"]} },
-    { id: "sketch-other-possible-joint", kind: "criterion", verbatim: "sketch one other possible joint that could be used to join the base", marks: 4, ask: true },
+    { id: "sketch-other-possible-joint", kind: "criterion", verbatim: "sketch one other possible joint that could be used to join the base", marks: 4, permittedMarks: [0,1,2,3,4], ask: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2918,6 +2918,1270 @@ export const CARDS: SecCard[] = [
                 }
           ],
           "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q1-a-i", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-why-use-oak",
+    section: "Q1", questionRef: "2024 CL Q1(a)(i)",
+    stem: "The image shows a stool which is made from native Irish oak.",
+    questionText: "Give one reason to use oak to make the stool.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason-use-oak-make", kind: "anyN", verbatim: "Reason to use oak to make the stool.", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Hardwearing wood","Environmentally friendly","Nice grain pattern","Wood is easy to work with"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A stool made from native Irish oak",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.6233,
+                            0.0653,
+                            0.8501,
+                            0.3159
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q1-a-ii", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-native-irish-woods",
+    section: "Q1", questionRef: "2024 CL Q1(a)(ii)",
+    questionText: "Oak is a native Irish hardwood. Using a tick (✓) indicate which of the following woods are native or non-native to Ireland.\nAsh\nMahogany\nSycamore\nBalsa",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "ash", kind: "criterion", verbatim: "Ash", marks: 1, ask: true },
+    { id: "mahogany", kind: "criterion", verbatim: "Mahogany", marks: 1, ask: true },
+    { id: "sycamore", kind: "criterion", verbatim: "Sycamore", marks: 1, ask: true },
+    { id: "balsa", kind: "criterion", verbatim: "Balsa", marks: 1, ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The table of woods, native or non-native to Ireland",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.2386,
+                            0.4727,
+                            0.7913,
+                            0.6318
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-wood-technology-2024-CL-scheme-q1-a-ii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q1-a-ii.png",
+          "srcHash": "e202077ac3db73a0e9756cd483f34507",
+          "alt": "The scheme’s ticked table. Ash: Native. Mahogany: Non-Native. Sycamore: Native. Balsa: Non-Native.",
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q1-a-iii", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-native-or-imported-hardwoods",
+    section: "Q1", questionRef: "2024 CL Q1(a)(iii)",
+    questionText: "The use of native Irish woods in Wood Technology can promote environmental sustainability.\nGive one reason for using native Irish hardwood instead of imported hardwoods.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason-using-native-irish", kind: "anyN", verbatim: "Give one reason for using native Irish hardwood instead of imported hardwoods.", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["More sustainable to use locally sourced timber","Planting local forest benefits the environment","Additional transport costs for imported timbers."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q1-b-i", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-dowel-joint-pros-cons",
+    section: "Q1", questionRef: "2024 CL Q1(b)(i)",
+    stem: "The image shows a dowel joint which is being considered to join the bottom rail to the leg of the stool.",
+    questionText: "Give one advantage and one disadvantage of using this dowel joint.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "advantage", kind: "anyN", verbatim: "Advantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Easy to make","Quick to assemble/disassemble"]} },
+    { id: "disadvantage", kind: "anyN", verbatim: "Disadvantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Difficult to drill the holes accurately","Weaker jointing method"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A dowel joint joining the bottom rail to the leg of the stool",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.5107,
+                            0.0653,
+                            0.8854,
+                            0.3112
+                      ],
+                      "h": [
+                            [
+                                  0.5074,
+                                  0.2637,
+                                  0.5544,
+                                  0.285
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q1-b-ii", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-frame-joints",
+    section: "Q1", questionRef: "2024 CL Q1(b)(ii)",
+    stem: "The image shows a dowel joint which is being considered to join the bottom rail to the leg of the stool.",
+    questionText: "Name and sketch one other possible joint that could be used to join the bottom rail to the leg.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "other-possible-joint", kind: "anyN", verbatim: "Name of one other possible joint", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Mortise and tenon joint","halving joint","dovetail joint","domino joint"]} },
+    { id: "sketch-other-possible-joint", kind: "criterion", verbatim: "sketch one other possible joint that could be used to join the bottom rail to the leg", marks: 4, permittedMarks: [0,1,2,3,4], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A dowel joint joining the bottom rail to the leg of the stool",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.5107,
+                            0.0653,
+                            0.8854,
+                            0.3112
+                      ],
+                      "h": [
+                            [
+                                  0.5074,
+                                  0.2637,
+                                  0.5544,
+                                  0.285
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-wood-technology-2024-CL-scheme-q1-b-ii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q1-b-ii.png",
+          "srcHash": "67cd6814a8044aa0b5795171c1047f3b",
+          "alt": "The scheme’s sketch of a mortise and tenon joint, the tenon on the rail drawn apart from the mortise in the leg.",
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q1-c-i", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-saws-for-curves",
+    section: "Q1", questionRef: "2024 CL Q1(c)(i)",
+    stem: "A cutting tool must be selected to cut the circular top of the stool as shown.",
+    questionText: "State the correct name for each of the cutting tools labelled A, B, and C below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "jigsaw", kind: "point", verbatim: "A – Jigsaw", marks: 1 },
+    { id: "b-scroll-saw", kind: "point", verbatim: "B – Scroll saw", marks: 1 },
+    { id: "c-bandsaw", kind: "point", verbatim: "C – Bandsaw", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The circular top of the stool",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.5292,
+                            0.0641,
+                            0.7291,
+                            0.1568
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    questionFigure: {
+          "candId": "jc-wood-technology-2024-CL-paper-q1-c-i",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-paper-q1-c-i.png",
+          "srcHash": "7cda5f922d46f6b6b4e7d88f90f254ad",
+          "alt": "Three cutting tools labelled A, B and C.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q1-c-ii", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-choosing-a-saw",
+    section: "Q1", questionRef: "2024 CL Q1(c)(ii)",
+    stem: "A cutting tool must be selected to cut the circular top of the stool as shown.",
+    questionText: "Recommend a preferred cutting tool from above and give a reason for your selection.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "recommendation", kind: "criterion", verbatim: "Recommendation", marks: 1 },
+    { id: "suitable-reason-tool-machine", kind: "criterion", verbatim: "Suitable reason for tool/machine choice.", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The circular top of the stool",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.5292,
+                            0.0641,
+                            0.7291,
+                            0.1568
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    questionFigure: {
+          "candId": "jc-wood-technology-2024-CL-paper-q1-c-ii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-paper-q1-c-ii.png",
+          "srcHash": "7cda5f922d46f6b6b4e7d88f90f254ad",
+          "alt": "Three cutting tools labelled A, B and C.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q1-c-iii", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-scroll-saw-safety",
+    section: "Q1", questionRef: "2024 CL Q1(c)(iii)",
+    questionText: "List two specific safety precautions that should be observed when using cutting tool B above.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "specific-safety-precautions-be", kind: "anyN", verbatim: "List two specific safety precautions to be observed when using cutting tool B.", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["Always wear correct eye protection","Always wear dust mask","Keep fingers and hands away from blade","Loose or long sleeves should be rolled up","Hold material firmly on the table when cutting."]} },
+    ],
+    questionFigure: {
+          "candId": "jc-wood-technology-2024-CL-paper-q1-c-iii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-paper-q1-c-iii.png",
+          "srcHash": "7cda5f922d46f6b6b4e7d88f90f254ad",
+          "alt": "Three cutting tools labelled A, B and C.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q2-a-i", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-manufactured-boards",
+    section: "Q2", questionRef: "2024 CL Q2(a)(i)",
+    stem: "The image on the right shows a design for a desk tidy which is to be made from a manufactured board.",
+    questionText: "Name two possible manufactured boards that could be used to make the desk tidy.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "possible-manufactured-boards", kind: "anyN", verbatim: "Name two possible manufactured boards.", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["Lamwood/Pineboard","Plywood","Medium Density Fibreboard (MDF)","Chipboard"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A design for a desk tidy made from a manufactured board",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.4654,
+                            0.0903,
+                            0.9089,
+                            0.3278
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q2-a-ii", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-manufactured-boards-pros-cons",
+    section: "Q2", questionRef: "2024 CL Q2(a)(ii)",
+    stem: "The image on the right shows a design for a desk tidy which is to be made from a manufactured board.",
+    questionText: "Give one advantage and one disadvantage of using a manufactured board to make this desk tidy.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "advantage", kind: "anyN", verbatim: "Advantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Available in large sheet sizes","Cheaper"]} },
+    { id: "disadvantage", kind: "anyN", verbatim: "Disadvantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Edges require additional edge finishing","Surface grain pattern not always attractive"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A design for a desk tidy made from a manufactured board",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.4654,
+                            0.0903,
+                            0.9089,
+                            0.3278
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q2-a-iii", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-manufactured-boards-true-or-false",
+    section: "Q2", questionRef: "2024 CL Q2(a)(iii)",
+    questionText: "Indicate with a tick (✓) whether each of the following statements is true or false.\nManufactured boards are normally less expensive than solid wood\nManufactured boards are more sustainable than using solid wood\nManufactured boards grow in all soil types\nManufactured boards are normally made from waste materials",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "manufactured-boards-normally-less", kind: "criterion", verbatim: "Manufactured boards are normally less expensive than solid wood", marks: 1, ask: true },
+    { id: "manufactured-boards-more-sustainable", kind: "criterion", verbatim: "Manufactured boards are more sustainable than using solid wood", marks: 1, ask: true },
+    { id: "manufactured-boards-grow-all", kind: "criterion", verbatim: "Manufactured boards grow in all soil types", marks: 1, ask: true },
+    { id: "manufactured-boards-normally-made", kind: "criterion", verbatim: "Manufactured boards are normally made from waste materials", marks: 1, ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The table of statements about manufactured boards",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.1344,
+                            0.6948,
+                            0.9055,
+                            0.8527
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-wood-technology-2024-CL-scheme-q2-a-iii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q2-a-iii.png",
+          "srcHash": "e07e6b8f1684842577dd877f0cb12713",
+          "alt": "The scheme’s ticked table. Manufactured boards are normally less expensive than solid wood: True. Manufactured boards are more sustainable than using solid wood: True. Manufactured boards grow in all soil types: False. Manufactured boards are normally made from waste materials: True.",
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q2-b-i", topicId: "jc-wood-technology-2-0", conceptId: "jc-wood-technology-completing-an-elevation",
+    section: "Q2", questionRef: "2024 CL Q2(b)(i)",
+    stem: "An incomplete working drawing of the desk tidy is shown below.\nAlso shown is a 3D graphic of the tidy.\nOn the drawing below:",
+    questionText: "Complete the elevation.\nNote: Hidden detail is not required.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "complete-elevation", kind: "criterion", verbatim: "Complete the elevation.", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A 3D graphic of the desk tidy",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.5007,
+                            0.0641,
+                            0.9089,
+                            0.3147
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "The incomplete working drawing of the desk tidy",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.0924,
+                                  0.4062,
+                                  0.9089,
+                                  0.7933
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-wood-technology-2024-CL-scheme-q2-b-i",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q2-b-i.png",
+          "srcHash": "a49c5f6ba77a56baf8ded484da861a79",
+          "alt": "The scheme’s completed elevation of the desk tidy, its completion in red, beside the end view.",
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q2-b-ii", topicId: "jc-wood-technology-2-0", conceptId: "jc-wood-technology-completing-a-plan",
+    section: "Q2", questionRef: "2024 CL Q2(b)(ii)",
+    stem: "An incomplete working drawing of the desk tidy is shown below.\nAlso shown is a 3D graphic of the tidy.\nOn the drawing below:",
+    questionText: "Complete the plan.\nNote: Hidden detail is not required.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "complete-plan", kind: "criterion", verbatim: "Complete the plan.", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A 3D graphic of the desk tidy",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.5007,
+                            0.0641,
+                            0.9089,
+                            0.3147
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "The incomplete working drawing of the desk tidy",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.0924,
+                                  0.4062,
+                                  0.9089,
+                                  0.7933
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-wood-technology-2024-CL-scheme-q2-b-ii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q2-b-ii.png",
+          "srcHash": "e863814665db837eee6791082626ccc9",
+          "alt": "The scheme’s completed drawing of the desk tidy, its completion in red: the plan is below the elevation.",
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q2-c-i", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-why-a-cutting-list",
+    section: "Q2", questionRef: "2024 CL Q2(c)(i)",
+    stem: "A cutting list should be prepared to make the desk tidy.",
+    questionText: "Give one reason why it is important to prepare a cutting list before making the tidy.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason-preparing-cutting", kind: "anyN", verbatim: "Give one reason for preparing a cutting list.", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Provides the list of all the materials and their sizes","Can be used when cutting/preparing material for a project","Used to find the cost a project","Reduces waste."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q2-c-ii", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-cutting-list",
+    section: "Q2", questionRef: "2024 CL Q2(c)(ii)",
+    stem: "A cutting list should be prepared to make the desk tidy.",
+    questionText: "The image below shows a dimensioned drawing of the desk tidy.\nComplete the cutting list given in the table below.\nNote: All material is 9 mm thick.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "complete-cutting-given-table", kind: "criterion", verbatim: "Complete the cutting list given in the table below.", marks: 4, permittedMarks: [0,1,2,3,4], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A dimensioned drawing of the desk tidy",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.3242,
+                            0.304,
+                            0.9089,
+                            0.6449
+                      ],
+                      "h": [
+                            [
+                                  0.3209,
+                                  0.3159,
+                                  0.4637,
+                                  0.3409
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "The cutting list for the desk tidy",
+                "pages": [
+                      8
+                ],
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.1781,
+                                  0.6805,
+                                  0.9106,
+                                  0.8551
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-wood-technology-2024-CL-scheme-q2-c-ii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q2-c-ii.png",
+          "srcHash": "b9ddd9c5d455fd9a75e33e9a68b55664",
+          "alt": "The scheme’s completed cutting list. Base length 240. Front thickness 9. Back width 100. Sides quantity 2.",
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q3-a", topicId: "jc-wood-technology-2-0", conceptId: "jc-wood-technology-designing-a-safe-toy",
+    section: "Q3", questionRef: "2024 CL Q3(a)",
+    stem: "The image on the right shows a child’s shape-sorting toy made from contrasting solid woods.",
+    questionText: "Give two considerations that should be taken into account when designing a child’s wooden toy.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "considerations-be-taken-into", kind: "anyN", verbatim: "Two considerations to be taken into account when designing child’s wooden toy.", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["Shape large enough that they cannot be swallowed","Non-toxic finish applied","No sharp edges","No loose parts","Fun to use/colourful."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A child’s shape-sorting toy made from contrasting solid woods",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.5376,
+                            0.0653,
+                            0.9072,
+                            0.2755
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q3-b", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-marking-gauge",
+    section: "Q3", questionRef: "2024 CL Q3(b)",
+    questionText: "The image on the right shows one side of the toy with a housing joint marked out on it.\nName the marking out tool shown which has been used to mark the depth of this joint.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "marking-gauge", kind: "point", verbatim: "Marking Gauge", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "One side of the toy with a housing joint marked out on it",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.588,
+                            0.5107,
+                            0.9089,
+                            0.6532
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "The marking out tool used to mark the depth of the joint",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.5242,
+                                  0.6627,
+                                  0.9072,
+                                  0.7957
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q3-c", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-cutting-a-housing-trench",
+    section: "Q3", questionRef: "2024 CL Q3(c)",
+    questionText: "Name and sketch one tool that could be used to remove the trench for the housing joint as shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "tool", kind: "anyN", verbatim: "Name of one tool", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Tenon saw","Dovetail saw","Firmer chisel","Mallet","Router."]} },
+    { id: "sketch-tool-could-be", kind: "criterion", verbatim: "sketch one tool that could be used to remove the trench for the housing joint", marks: 4, permittedMarks: [0,1,2,3,4], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The trench for the housing joint",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.5124,
+                            0.0653,
+                            0.9089,
+                            0.2411
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-wood-technology-2024-CL-scheme-q3-c",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q3-c.png",
+          "srcHash": "326046b673119a0fcac0f5a39c3d59b1",
+          "alt": "The scheme’s sketch of a mallet.",
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q3-d", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-finishes-for-a-toy",
+    section: "Q3", questionRef: "2024 CL Q3(d)",
+    stem: "The image on the right shows a child’s shape-sorting toy made from contrasting solid woods.",
+    questionText: "Suggest a suitable applied finish for the toy.\nGive one reason for your choice of finish.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "suitable-finish", kind: "anyN", verbatim: "Name a suitable finish", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Waterbased varnish","beeswax"]} },
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Non-toxic finish","Improves the surface finish of the toy"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A child’s shape-sorting toy made from contrasting solid woods",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.5376,
+                            0.0653,
+                            0.9072,
+                            0.2755
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q3-e", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-preparing-wood-for-a-finish",
+    section: "Q3", questionRef: "2024 CL Q3(e)",
+    questionText: "Describe, using notes and neat freehand sketches, two of the steps involved in preparing the wood for your chosen finish.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "steps-involved-preparing-wood", kind: "anyN", verbatim: "steps involved in preparing the wood for your chosen finish", marks: 8, openList: true, group: {"claimMax":2,"perOption":4,"options":["Use a scraper to remove pencil marks or scratches","Fill any holes or imperfections","Sand all surfaces smooth using an abrasive paper – moving from course to fine","Dust down the surfaces","Wipe surfaces with a damp cloth","Cut back the raised grain using a fine abrasive paper","Wipe down with white spirits"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The toy, ready for its finish",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.6283,
+                            0.0641,
+                            0.9005,
+                            0.2292
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-wood-technology-2024-CL-scheme-q3-e",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q3-e.png",
+          "srcHash": "d7f81b33bc6ef54734084cb51e1a3152",
+          "alt": "The scheme’s sketches of preparing the wood: a scraper on the surface, abrasive paper on a sanding block, and a cloth wiping the surface.",
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q4-a-i", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-forest-management",
+    section: "Q4", questionRef: "2024 CL Q4(a)(i)",
+    stem: "Coillte is the company which owns and manages most of Ireland’s forestry. Coillte seeks to create a sustainable future from our forests.",
+    questionText: "Give two reasons why it is necessary to manage Ireland’s forests.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "reasons-why-it-necessary", kind: "anyN", verbatim: "Give two reasons why it is necessary to manage Ireland’s forests.", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["Provide a steady supply of timber to meet needs","Make appropriate use of land","Maintain eco-systems and biodiversity","Provide employment","Appropriate species can be planted."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "An Irish forest managed by Coillte",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.42,
+                            0.0653,
+                            0.9072,
+                            0.2613
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q4-a-ii", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-benefits-of-forestry",
+    section: "Q4", questionRef: "2024 CL Q4(a)(ii)",
+    stem: "Coillte is the company which owns and manages most of Ireland’s forestry. Coillte seeks to create a sustainable future from our forests.",
+    questionText: "List two benefits of planting forestry.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "benefits-planting-forestry", kind: "anyN", verbatim: "List two benefits of planting forestry.", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["Produce oxygen for our environment","Absorb CO2 – reduce pollution","Provide for wellbeing – walking trials, green spaces, etc","Provide habitat from insects, animals and plants","Provide timber for timber industry","Provide employment","Appropriate species can be planted."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "An Irish forest managed by Coillte",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.42,
+                            0.0653,
+                            0.9072,
+                            0.2613
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q4-b", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-hardwood-and-softwood-leaves",
+    section: "Q4", questionRef: "2024 CL Q4(b)",
+    questionText: "The image shows a forest in Ireland which contains a mixture of hardwood and softwood trees.\nDescribe, using notes and freehand sketches, a characteristic of a hardwood leaf and a characteristic of a softwood leaf.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "hardwood-leaf", kind: "anyN", verbatim: "Hardwood Leaf", marks: 4, group: {"claimMax":1,"perOption":4,"options":["Leaves are broad","Change colour in the autumn","Fall off trees in the autumn."]} },
+    { id: "softwood-leaf", kind: "anyN", verbatim: "Softwood leaf", marks: 4, group: {"claimMax":1,"perOption":4,"options":["Narrow needle-shaped leaves","Have a waxy coating to protect","Stay on the trees in the winter."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A forest in Ireland with a mixture of hardwood and softwood trees",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.499,
+                            0.0641,
+                            0.9089,
+                            0.3504
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-wood-technology-2024-CL-scheme-q4-b",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q4-b.png",
+          "srcHash": "69fe603e0f1c3fec384706d79fc20534",
+          "alt": "The scheme’s sketches: a broad hardwood leaf and the narrow needles of a softwood.",
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q4-c-i", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-parts-of-a-tree-trunk",
+    section: "Q4", questionRef: "2024 CL Q4(c)(i)",
+    stem: "The image shows the cross-section of a hardwood tree trunk.",
+    questionText: "From the following list, identify each part of the cross-section:\nBast, Heartwood, Bark, Annual rings",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "heartwood", kind: "point", verbatim: "A - Heartwood", marks: 1 },
+    { id: "b-bast", kind: "point", verbatim: "B - Bast", marks: 1 },
+    { id: "c-bark", kind: "point", verbatim: "C - Bark", marks: 1 },
+    { id: "d-annual-rings", kind: "point", verbatim: "D - Annual rings", marks: 1 },
+    ],
+    questionFigure: {
+          "candId": "jc-wood-technology-2024-CL-paper-q4-c-i",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-paper-q4-c-i.png",
+          "srcHash": "6a8e5ecc8842a8005d422d79307cefe8",
+          "alt": "The cross-section of a hardwood tree trunk with four parts labelled A, B, C and D.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q4-c-ii", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-function-of-the-bark",
+    section: "Q4", questionRef: "2024 CL Q4(c)(ii)",
+    stem: "The image shows the cross-section of a hardwood tree trunk.",
+    questionText: "Describe the function of the bark.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "function-bark", kind: "anyN", verbatim: "Function of the bark", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Protects the trees from animals and insects","Prevents the trees from drying out","Insulates the tree against cold and heat."]} },
+    ],
+    questionFigure: {
+          "candId": "jc-wood-technology-2024-CL-paper-q4-c-ii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-paper-q4-c-ii.png",
+          "srcHash": "6a8e5ecc8842a8005d422d79307cefe8",
+          "alt": "The cross-section of a hardwood tree trunk with four parts labelled A, B, C and D.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "diagram",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q5-a-i", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-wood-defects",
+    section: "Q5", questionRef: "2024 CL Q5(a)(i)",
+    stem: "The image on the right shows a wooden egg cup which has been turned on a lathe.",
+    questionText: "Use a tick (✓) to identify the defect, labelled A, on the block of wood being considered to make the egg cup.\nVeneer\nStar shake",
+    questionChoices: ["Veneer","Star shake"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "use-tick-identify-defect", kind: "criterion", verbatim: "Use a tick (✓) to identify the defect, labelled A, on the block of wood being considered to make the egg cup.", marks: 1, ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A wooden egg cup turned on a lathe",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.7107,
+                            0.0641,
+                            0.84,
+                            0.2138
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    questionFigure: {
+          "candId": "jc-wood-technology-2024-CL-paper-q5-a-i",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-paper-q5-a-i.png",
+          "srcHash": "1c2b023e8bf7110d44deede72d40ec80",
+          "alt": "A block of wood with a defect on its end labelled A.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+    figure: {
+          "candId": "jc-wood-technology-2024-CL-scheme-q5-a-i",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q5-a-i.png",
+          "srcHash": "a466b1ec577af51dcfa63f07d474acac",
+          "alt": "The scheme ticks Star shake. A: Star shake.",
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": [
+                "A"
+          ]
+    },
+    labelKey: [{"letter":"A","meaning":"Star shake","askedInThisQuestion":true}],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q5-a-ii", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-effects-of-wood-defects",
+    section: "Q5", questionRef: "2024 CL Q5(a)(ii)",
+    questionText: "Describe the effect of this defect on wood.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "effect-defect-wood", kind: "anyN", verbatim: "Describe the effect of defect on wood.", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Reduce the strength of the wood","Affect the appearance of the wood","Wood is more difficult to work with"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The block of wood for the egg cup, with a defect labelled A",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.5511,
+                            0.2185,
+                            0.7359,
+                            0.3919
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q5-a-iii", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-wood-defects-named",
+    section: "Q5", questionRef: "2024 CL Q5(a)(iii)",
+    questionText: "Name and sketch one other wood defect.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "other-defect", kind: "anyN", verbatim: "Name of one other defect", marks: 1, group: {"claimMax":1,"perOption":1,"options":["Cup shake","Ring shake","Heart rot","Live knot."]} },
+    { id: "sketch-other-wood-defect", kind: "criterion", verbatim: "sketch one other wood defect", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    figure: {
+          "candId": "jc-wood-technology-2024-CL-scheme-q5-a-iii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q5-a-iii.png",
+          "srcHash": "250585f5bbf21c46393eba9a18664d29",
+          "alt": "The scheme’s sketches of wood defects in the end of a log.",
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q5-b", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-woodturning-safety-shield",
+    section: "Q5", questionRef: "2024 CL Q5(b)",
+    questionText: "Name the woodturning item below and give a specific use for it.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "safety-shield", kind: "point", verbatim: "Safety shield", marks: 2 },
+    { id: "use", kind: "anyN", verbatim: "Use", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Protect face when woodturning","Prevent wood shaving and dust getting into eyes when working"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A woodturning item",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.1327,
+                            0.7375,
+                            0.3595,
+                            0.899
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q5-c", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-preparing-a-block-for-the-lathe",
+    section: "Q5", questionRef: "2024 CL Q5(c)",
+    questionText: "The image on the left shows a block of wood.\nThis block is to be woodturned to form the egg cup as shown, on the right.\nWith the aid of notes and neat freehand sketches, describe two steps needed to prepare the block for mounting on the lathe.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "steps-needed-prepare-block", kind: "anyN", verbatim: "Describe two steps needed to prepare the block for mounting on the lathe.", marks: 8, openList: true, group: {"claimMax":2,"perOption":4,"options":["Find the centre of the block","Mark out a circle on the block using a compass or template","Using an appropriate plane or saw, shape the circle or cut off corners to form an octagon","Align centre of block with centre of faceplate","Screw the faceplate onto the block using appropriately sized screws."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The block of wood and the egg cup to be turned from it",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.5124,
+                            0.0594,
+                            0.9089,
+                            0.2637
+                      ],
+                      "h": [
+                            [
+                                  0.5091,
+                                  0.0677,
+                                  0.5309,
+                                  0.0867
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-wood-technology-2024-CL-scheme-q5-c",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q5-c.png",
+          "srcHash": "88fe58f4533d936714007775faf67832",
+          "alt": "The scheme’s sketches of preparing the block: the centre found from the diagonals, a circle marked, the corners cut off, and the faceplate screwed on.",
+          "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2024 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2024-cl-q5-d", topicId: "jc-wood-technology-2-0", conceptId: "jc-wood-technology-designing-an-egg-cup-stand",
+    section: "Q5", questionRef: "2024 CL Q5(d)",
+    questionText: "The image on the right shows a set of six egg cups.\nUsing a neat freehand sketch with annotations, to communicate your idea, design an attractive stand to hold and display the six egg cups on a kitchen table.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "presentation-design-solution", kind: "criterion", verbatim: "Presentation of design solution", marks: 8, contextNote: "1. Basic unit/stand without any consideration for holding and displaying of the six egg cups. (2 marks)\n2. Fair attempt to hold egg cups so that they are displayed and accessible in an attractive, suitable stand - to include annotations. (4 marks)\n3. Good well sketched design, showing some innovation and creativity to hold the egg cups so that they are displayed and accessible – to include annotations. (6 marks)\n4. An exceptional quality design sketch of the stand, showing original innovation and creativity to hold the egg cups so that they are displayed and accessible. The sketch must be rendered or shaded and include annotations. (8 marks)", permittedMarks: [0,2,4,6,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A set of six egg cups",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.5158,
+                            0.0653,
+                            0.9089,
+                            0.2494
+                      ],
+                      "h": [
+                            [
+                                  0.5091,
+                                  0.0653,
+                                  0.5679,
+                                  0.0891
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
           "presentationNote": "The picture as the examination printed it, with its labels."
     },
   } as SecCard,

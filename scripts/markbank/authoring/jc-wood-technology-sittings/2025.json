@@ -948,6 +948,16 @@
       "Any other appropriate step.",
       "Tool and machine used:",
       "Coping saw, scroll saw, band saw, sanding block, disk sander……"
+     ],
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
      ]
     }
    ],
@@ -1502,7 +1512,14 @@
      "kind": "criterion",
      "verbatim": "sketch one other timber conversion method",
      "marks": 4,
-     "ask": true
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
     }
    ],
    "answerPicture": {
@@ -1706,7 +1723,14 @@
      "kind": "criterion",
      "verbatim": "draw a neat freehand sketch of the plan of the stand",
      "marks": 4,
-     "ask": true
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
     }
    ],
    "answerPicture": {
@@ -1886,7 +1910,14 @@
      "kind": "criterion",
      "verbatim": "sketch one other possible joint that could be used to join the base",
      "marks": 4,
-     "ask": true
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
     }
    ],
    "answerPicture": {

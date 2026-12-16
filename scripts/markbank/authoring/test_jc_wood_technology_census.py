@@ -63,6 +63,33 @@ class JcWoodTechnologyCensusTest(unittest.TestCase):
         deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-wood-technology.json')))
         self.assertEqual([c for c in deck if c['year'] == 2025], sorted(cards, key=lambda c: c['id']))
 
+    def test_2024_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_wood_technology('jc-wood-technology', 2024, 'common')
+        self.assertEqual(total, 120)
+        self.assertEqual(len(keys), 31)
+        self.assertEqual(sorted({q for q, _, _ in keys}), [1, 2, 3, 4, 5])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (5, 'a')), ['i', 'ii', 'iii'])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2024-cl-paper.pdf'))
+
+    def test_2024_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2024)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 31)
+        self.assertEqual(sum(c['totalMarks'] for c in cards), 120)
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-wood-technology.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2024], sorted(cards, key=lambda c: c['id']))
+
+    # 2024 Q5(a)(iii): the answer space's label "Defect name:" sits level with the ask's broken lines, so the paper is
+    # also read without such labels; a word the paper does not print is still refused.
+    def test_an_ask_broken_by_an_answer_label_is_read_but_not_widened(self):
+        def words(sit):
+            card(sit, 5, ['a-iii'])['text'][0] += ' Name it twice.'
+        def label(sit):
+            card(sit, 5, ['a-iii'])['text'][0] = 'Defect name: ' + card(sit, 5, ['a-iii'])['text'][0]
+        for tamper in (words, label):
+            self.assertTrue(build_tampered(2024, tamper), tamper.__name__)
+
     # 2025 Q2(a) and Q1(b): the scheme answers only in its picture, a tick in a box and letters against a list.
     def test_an_answer_the_scheme_gives_only_in_its_picture_is_read_from_it(self):
         def ticked(sit):

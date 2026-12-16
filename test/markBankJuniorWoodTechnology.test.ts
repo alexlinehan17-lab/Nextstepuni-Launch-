@@ -4,7 +4,7 @@
  *
  * Junior Cycle Wood Technology in Mark Bank (jc/terminals/wood.md, 16 Dec 2026).
  *
- * One Common Level paper a sitting, 120 marks in four questions, every question answered. The cards are written by
+ * One Common Level paper a sitting, 120 marks in four questions (five in 2024), every question answered. The cards are written by
  * scripts/markbank/authoring/jc_wood_technology_cards.py, which refuses any card whose words are not the paper's or
  * whose rows are not the scheme's; this pins what it wrote, so a sitting that loses a part or a mark, shows the
  * scheme's sketch before the reveal, or cuts a picture through its own print fails here.
@@ -23,6 +23,7 @@ type Authored = {
   additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string; questionFigureKey?: string;
   labelKey?: { letter: string; meaning: string }[];
   sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
+  rows?: { id: string; kind: string; marks: number; permittedMarks?: number[] }[];
 };
 type Figure = { src: string; solution?: boolean; questionRef: string; year: number; alt?: string; lettersVisible?: string[] };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, `scripts/markbank/authored/${SUBJECT}.json`), 'utf8'));
@@ -33,6 +34,7 @@ const edges: Record<string, { edges: Record<string, number>; fills: boolean }> =
 
 // The scheme's total for each question, as it prints them ("Question 1 Total 34 marks").
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2024: { cards: 31, questions: [27, 22, 22, 22, 27] },
   2025: { cards: 35, questions: [31, 26, 27, 36] },
   2026: { cards: 36, questions: [34, 31, 33, 22] },
 };
@@ -55,34 +57,39 @@ describe('Junior Cycle Wood Technology deck', () => {
     });
   }
 
-  // 2025 and 2026 have no joined parts: every later part leans only on printed pictures and lead-ins, which its card
-  // carries.
+  // 2024, 2025 and 2026 have no joined parts: every later part leans only on printed pictures and lead-ins, which its
+  // card carries.
   it('ids and citations name one printed part each', () => {
     for (const card of authored) {
-      expect(card.id, card.id).toMatch(/^jc-wood-technology-\d{4}-cl-q[1-4](?:-[a-h])?(?:-[iv]+)?$/);
-      expect(card.questionRef, card.id).toMatch(/^\d{4} CL Q[1-4](?:\([a-h]\))?(?:\([iv]+\))?$/);
+      expect(card.id, card.id).toMatch(/^jc-wood-technology-\d{4}-cl-q[1-5](?:-[a-h])?(?:-[iv]+)?$/);
+      expect(card.questionRef, card.id).toMatch(/^\d{4} CL Q[1-5](?:\([a-h]\))?(?:\([iv]+\))?$/);
     }
   });
 
   it('a printed choice is offered as printed', () => {
     const choices = Object.fromEntries(authored.filter(card => card.questionChoices).map(card => [card.id, card.questionChoices]));
     expect(choices).toEqual({
+      'jc-wood-technology-2024-cl-q5-a-i': ['Veneer', 'Star shake'],
       'jc-wood-technology-2025-cl-q2-a': ['Waney edge', 'Broken edge'],
       'jc-wood-technology-2026-cl-q4-a': ['Intarsia', 'Laminating'],
     });
   });
 
-  // 2025 Q2(a): the scheme ticks its answer inside its picture and prints no words for it, so the choices are the
-  // paper's buttons and the answer is the scheme's ticked box, whose description names the ticked line.
+  // 2025 Q2(a) and 2024 Q5(a)(i): the scheme ticks its answer inside its picture and prints no words for it, so the
+  // choices are the paper's buttons and the answer is the scheme's ticked box, whose description names the ticked line.
   it('a choice the scheme ticks in a picture is answered by that picture', () => {
-    const card = authored.find(c => c.id === 'jc-wood-technology-2025-cl-q2-a')!;
-    expect(figures[card.figureKey!]?.alt).toMatch(/ticks Waney edge\./);
+    for (const [id, ticked] of [['jc-wood-technology-2025-cl-q2-a', /ticks Waney edge\./], ['jc-wood-technology-2024-cl-q5-a-i', /ticks Star shake\./]] as const) {
+      const card = authored.find(c => c.id === id)!;
+      expect(figures[card.figureKey!]?.alt, id).toMatch(ticked);
+    }
   });
 
   // The scheme prints its ticks only in a picture, so the table is the card's ask and the answer is the scheme's own
   // ticked table, after the reveal; the builder reads each tick and the picture's description names it.
   it('a tick table the scheme ticks in a picture is answered by that picture', () => {
     const said: Record<string, RegExp> = {
+      'jc-wood-technology-2024-cl-q1-a-ii': /Ash: Native\..*Mahogany: Non-Native\..*Sycamore: Native\..*Balsa: Non-Native\.$/,
+      'jc-wood-technology-2024-cl-q2-a-iii': /expensive than solid wood: True\..*using solid wood: True\..*all soil types: False\..*waste materials: True\.$/,
       'jc-wood-technology-2025-cl-q1-a-ii': /trees: True\..*softwood: True\..*growing: False\..*hardwoods: False\.$/,
       'jc-wood-technology-2026-cl-q1-a-i': /: Hardwoods\..*: Hardwoods\..*: Softwoods\.$/,
       'jc-wood-technology-2026-cl-q2-d-i': /plastic: False\..*reshaped: True\..*environment: True\.$/,
@@ -97,7 +104,7 @@ describe('Junior Cycle Wood Technology deck', () => {
   // The scheme's own sketch or table is the answer: it is drawn only after the reveal.
   it("the scheme's picture is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
-    expect(keyed).toHaveLength(21);
+    expect(keyed).toHaveLength(33);
     for (const card of keyed) {
       const figure = figures[card.figureKey!];
       expect(figure, card.id).toBeDefined();
@@ -112,6 +119,7 @@ describe('Junior Cycle Wood Technology deck', () => {
   it('a lettered picture is the paper\'s, with every letter it shows', () => {
     const lettered = authored.filter(card => card.questionFigureKey);
     expect(lettered.map(card => card.id.replace(`${SUBJECT}-`, '')).sort()).toEqual([
+      '2024-cl-q1-c-i', '2024-cl-q1-c-ii', '2024-cl-q1-c-iii', '2024-cl-q4-c-i', '2024-cl-q4-c-ii', '2024-cl-q5-a-i',
       '2025-cl-q1-b', '2025-cl-q1-d-ii', '2025-cl-q1-d-iii', '2025-cl-q2-a',
       '2026-cl-q1-b-i', '2026-cl-q1-b-ii', '2026-cl-q1-d-i', '2026-cl-q2-b-ii', '2026-cl-q4-d-iv',
     ]);
@@ -125,6 +133,20 @@ describe('Junior Cycle Wood Technology deck', () => {
     }
     const used = [...authored.flatMap(card => [card.figureKey, card.questionFigureKey]).filter(Boolean)].sort();
     expect(Object.keys(figures).sort()).toEqual(used);
+  });
+
+  // A drawing the scheme marks with one sum of three or more is judged as a whole, so any whole mark up to that sum
+  // may be given (desk rule, 16 Dec 2026); a design scale the scheme prints in steps keeps its steps.
+  it('a drawing marked as one sum takes any whole mark up to it', () => {
+    const steps = (id: string, row: string) => authored.find(c => c.id === id)!.rows!.find(r => r.id === row)!.permittedMarks;
+    const sketches = authored.flatMap(card => (card.rows ?? [])
+      .filter(row => row.kind === 'criterion' && row.marks >= 3 && /(?:^|-)(?:sketch\w*|elevation|plan)(?:-|$)/.test(row.id))
+      .map(row => [card.id, row] as const));
+    expect(sketches.length).toBeGreaterThan(10);
+    for (const [id, row] of sketches) {
+      expect(row.permittedMarks, `${id} ${row.id}`).toEqual(Array.from({ length: row.marks + 1 }, (_, i) => i));
+    }
+    expect(steps('jc-wood-technology-2024-cl-q5-d', 'presentation-design-solution')).toEqual([0, 2, 4, 6, 8]);
   });
 
   // No picture is cut through its own print (desk, 16 Dec 2026): a picture ends on white paper with its last line

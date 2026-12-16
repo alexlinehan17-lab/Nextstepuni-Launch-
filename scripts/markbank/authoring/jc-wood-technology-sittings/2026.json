@@ -1154,7 +1154,15 @@
      "kind": "criterion",
      "verbatim": "Draw a neat freehand sketch of the elevation of the feeder",
      "marks": 5,
-     "ask": true
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
     }
    ],
    "answerPicture": {
@@ -1680,7 +1688,14 @@
      "kind": "criterion",
      "verbatim": "Sketch one other possible joint that could be used to join the frame",
      "marks": 4,
-     "ask": true
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
     }
    ],
    "answerPicture": {
