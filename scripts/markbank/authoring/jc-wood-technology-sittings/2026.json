@@ -1596,7 +1596,10 @@
    },
    "schemePages": [
     9
-   ]
+   ],
+   "sketchNote": {
+    "noun": "step"
+   }
   },
   {
    "q": 3,
@@ -2105,7 +2108,10 @@
    },
    "schemePages": [
     12
-   ]
+   ],
+   "sketchNote": {
+    "noun": "step"
+   }
   }
  ]
 }

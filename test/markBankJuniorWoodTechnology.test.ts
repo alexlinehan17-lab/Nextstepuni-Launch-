@@ -14,6 +14,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
+import { stemKeepsPrintedBreaks } from '../components/MarkBank/stemText';
 
 const ROOT = resolve(__dirname, '..');
 const SUBJECT = 'jc-wood-technology';
@@ -21,6 +22,7 @@ type Region = { p: number; r: number[] };
 type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
   additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string; questionFigureKey?: string;
+  stem?: string; questionText: string; partChoices?: { part: string; options: string[] }[]; practiceNotes?: string[];
   labelKey?: { letter: string; meaning: string }[];
   sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
   rows?: { id: string; kind: string; marks: number; permittedMarks?: number[] }[];
@@ -120,6 +122,43 @@ describe('Junior Cycle Wood Technology deck', () => {
       expect(card.questionChoices, id).toBeUndefined();
       expect(figures[card.figureKey!]?.alt, id).toMatch(ticks);
     }
+    // Each row takes the table's printed column heads as its buttons, rows "1", "2", ... (release 5), and the
+    // instruction above the table is the stem's last line.
+    const heads: Record<string, string[]> = {
+      'jc-wood-technology-2022-cl-q2-a-iii': ['True', 'False'], 'jc-wood-technology-2022-cl-q3-c-i': ['Deciduous', 'Coniferous'],
+      'jc-wood-technology-2023-cl-q3-c-iv': ['True', 'False'], 'jc-wood-technology-2023-cl-q4-a-ii': ['Primary', 'Secondary'],
+      'jc-wood-technology-2024-cl-q1-a-ii': ['Native', 'Non-Native'], 'jc-wood-technology-2024-cl-q2-a-iii': ['True', 'False'],
+      'jc-wood-technology-2025-cl-q1-a-ii': ['True', 'False'], 'jc-wood-technology-2026-cl-q1-a-i': ['Hardwoods', 'Softwoods'],
+      'jc-wood-technology-2026-cl-q2-d-i': ['True', 'False'],
+    };
+    expect(authored.filter(card => card.partChoices).map(card => card.id).sort()).toEqual(Object.keys(heads).sort());
+    for (const [id, options] of Object.entries(heads)) {
+      const card = authored.find(c => c.id === id)!;
+      const rows = card.rows!.length;  // one scheme mark a row
+      expect(card.partChoices, id).toEqual(Array.from({ length: rows }, (_, i) => ({ part: String(i + 1), options })));
+      expect(card.questionText.split('\n').filter((_, i) => i % (options.length + 1) > 0), id)
+        .toEqual(Array.from({ length: rows }, () => options).flat());
+      expect(card.stem?.split('\n').at(-1), id).toMatch(/tick \(✓\)/);
+    }
+  });
+
+  // The scheme gives each step or characteristic one sum for its note and its sketch together, and each stays the
+  // scheme's own button; NextStepUni's one practice line says what to do with half an answer.
+  it('a notes-and-sketches answer carries the practice line', () => {
+    const line = (noun: string) => `Each ${noun} needs a note and a sketch. If you gave only one of the two, choose your own grade below.`;
+    const noted = Object.fromEntries(authored.filter(card => card.practiceNotes).map(card => [card.id, card.practiceNotes]));
+    const steps = ['2022-cl-q2-d', '2022-cl-q4-b', '2023-cl-q3-e', '2024-cl-q5-c', '2025-cl-q1-c', '2025-cl-q3-e', '2026-cl-q3-b', '2026-cl-q4-e'];
+    expect(noted).toEqual({
+      ...Object.fromEntries(steps.map(id => [`jc-wood-technology-${id}`, [line('step')]])),
+      'jc-wood-technology-2023-cl-q1-b-ii': [line('characteristic')],
+      'jc-wood-technology-2024-cl-q4-b': [line('characteristic')],
+      'jc-wood-technology-2024-cl-q3-d-e': [`In (e), e${line('step').slice(1)}`],
+    });
+  });
+
+  // Wood's stems are the paper's printed lines, one a line, so the card keeps them.
+  it('keeps the paper\'s line breaks in a stem', () => {
+    expect(stemKeepsPrintedBreaks(SUBJECT)).toBe(true);
   });
 
   // The scheme's own sketch or table is the answer: it is drawn only after the reveal.

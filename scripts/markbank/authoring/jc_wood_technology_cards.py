@@ -211,8 +211,8 @@ def build(year):
                 refusals.append(f'{cid}: Q{q}{paren(p)} is not a printed part')
             seen.append((q, p))
         qtext = '\n'.join(spec['text'])
-        # The question's introduction first, then the part's own lead-in. Wood is not yet in stemText.ts's
-        # stemKeepsPrintedBreaks, so the card shows them as one paragraph (NOTES.md).
+        # The question's introduction first, then the part's own lead-in, each printed line kept (Wood is in
+        # stemText.ts's stemKeepsPrintedBreaks since release 5).
         stem = [line for key in spec.get('stem', []) for line in sit['stems'][key]]
         for line in spec['text'] + stem:
             if not found(line.lstrip('• '), pforms):
@@ -239,6 +239,7 @@ def build(year):
             if not rows or (rows[0]['verbatim'] not in opts and not rows[0].get('ask')):
                 refusals.append(f'{cid}: the answer {rows[0]["verbatim"]} is not one of the options')
         read = {}  # letter -> meaning, read from the scheme's own picture where it prints no words for it
+        table, lead = None, len(spec['text'])  # a printed tick table's column heads; where its rows start
         if spec.get('tick'):
             t = spec['tick']
             grid = t.get('grid', str(t['p']))  # a page with two ticked pictures names each grid (2023 page 9)
@@ -267,6 +268,16 @@ def build(year):
                 alt = (spec.get('answerPicture') or {}).get('alt', '')
                 if len(asks) != len(said) or any(f'{r["verbatim"]}: {s}.' not in alt for r, s in zip(asks, said)):
                     refusals.append(f'{cid}: the answer picture\'s description does not give the scheme\'s ticks')
+                # Each row takes the table's column heads as buttons (partChoices, rows "1", "2", ...: Business
+                # Studies' form, release 5). The heads are the scheme grid's columns, each found in the paper; the
+                # rows are the question's last lines, one ask row each; the lead-in and instruction above the table
+                # join the stem.
+                table, lead = list(sit['tickGrids'][grid]['cols']), len(spec['text']) - len(asks)
+                if lead < 1 or spec['text'][lead:] != [r['verbatim'] for r in asks]:
+                    refusals.append(f'{cid}: a tick table\'s rows must be the question\'s last lines, one ask row each')
+                for col in table:
+                    if not found(col, pforms):
+                        refusals.append(f'{cid}: column head not in the paper: {col}')
         total = sum(r['marks'] for r in rows if not r.get('route') or r.get('route') == 'a')
         per_q[q] = per_q.get(q, 0) + total
         if spec['topic'] not in known:
@@ -277,6 +288,22 @@ def build(year):
             card['questionChoices'] = spec['choices']
         if spec.get('stem'):
             card['stem'] = '\n\n'.join('\n'.join(sit['stems'][key]) for key in spec['stem'])
+        if table:
+            card['questionText'] = '\n'.join(line for row in spec['text'][lead:] for line in [row, *table])
+            card['stem'] = '\n\n'.join(x for x in [card.get('stem'), '\n'.join(spec['text'][:lead])] if x)
+            card['partChoices'] = [{'part': str(i + 1), 'options': table} for i in range(len(spec['text']) - lead)]
+        if spec.get('sketchNote'):
+            # The scheme gives each step (or characteristic) one sum for its note and its sketch together, and the
+            # card keeps the scheme's words as one button each; our own line says what to do with half an answer.
+            n = spec['sketchNote']
+            # The noun is the paper's, or the scheme's where the paper asks for a "process" (2025 Q1(c): "Any other
+            # appropriate step").
+            asked = ' '.join(spec['text'])
+            if 'notes and' not in asked or not (n['noun'] in asked or found(f'Any other appropriate {n["noun"]}', sforms)):
+                refusals.append(f'{cid}: a sketch note belongs on a part that asks for notes and sketches of {n["noun"]}s')
+            each = f'In ({n["part"]}), each' if n.get('part') else 'Each'
+            card['practiceNotes'] = [f'{each} {n["noun"]} needs a note and a sketch. If you gave only one of the two, '
+                                     'choose your own grade below.']
         labels = spec.get('labels')
         if labels:
             # A picture whose letters the part names travels as the question figure with the key to its letters

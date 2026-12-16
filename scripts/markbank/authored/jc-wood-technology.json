@@ -8,7 +8,31 @@
   "questionRef": "2026 CL Q1(a)(i)",
   "topicId": "jc-wood-technology-3-0",
   "conceptId": "jc-wood-technology-hardwoods-and-softwoods",
-  "questionText": "Trees are divided into two groups: hardwoods and softwoods.\nUsing a tick (✓) indicate which of these groups the words on the left best relate to.\nGenerally slow growing\nBroad leaves\nSeeds are found in pine cones",
+  "questionText": "Generally slow growing\nHardwoods\nSoftwoods\nBroad leaves\nHardwoods\nSoftwoods\nSeeds are found in pine cones\nHardwoods\nSoftwoods",
+  "stem": "Trees are divided into two groups: hardwoods and softwoods.\nUsing a tick (✓) indicate which of these groups the words on the left best relate to.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Hardwoods",
+     "Softwoods"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Hardwoods",
+     "Softwoods"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Hardwoods",
+     "Softwoods"
+    ]
+   }
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -1170,8 +1194,31 @@
   "questionRef": "2026 CL Q2(d)(i)",
   "topicId": "jc-wood-technology-3-0",
   "conceptId": "jc-wood-technology-thermoplastics-and-thermosetting",
-  "questionText": "Indicate with a tick (✓) whether each of the following statements is true or false.\nAcrylic is a thermosetting plastic\nThermoplastics can be reheated and reshaped\nPlastics can be harmful to the environment",
-  "stem": "The front of the squirrel feeder is to have a clear acrylic panel, as shown.",
+  "questionText": "Acrylic is a thermosetting plastic\nTrue\nFalse\nThermoplastics can be reheated and reshaped\nTrue\nFalse\nPlastics can be harmful to the environment\nTrue\nFalse",
+  "stem": "The front of the squirrel feeder is to have a clear acrylic panel, as shown.\n\nIndicate with a tick (✓) whether each of the following statements is true or false.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "True",
+     "False"
+    ]
+   }
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -1736,6 +1783,9 @@
   "topicId": "jc-wood-technology-1-0",
   "conceptId": "jc-wood-technology-transferring-a-design",
   "questionText": "The image shows a veneer for the insert panel of the key rack and a sheet of paper with the heart shape.\nDescribe, using notes and sketches, two of the steps required to transfer the heart outline from the sheet of paper to the veneer.",
+  "practiceNotes": [
+   "Each step needs a note and a sketch. If you gave only one of the two, choose your own grade below."
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -2678,6 +2728,9 @@
   "topicId": "jc-wood-technology-1-0",
   "conceptId": "jc-wood-technology-shaping-a-curved-piece",
   "questionText": "The image opposite shows a piece of wood with the outline of the duck’s neck marked out.\nThe wood is to be cut out, as shown on the right.\nWith the aid of notes and sketches, describe two of the steps required to shape the piece of wood into the duck’s neck.",
+  "practiceNotes": [
+   "Each step needs a note and a sketch. If you gave only one of the two, choose your own grade below."
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -2819,7 +2872,38 @@
   "questionRef": "2025 CL Q1(a)(ii)",
   "topicId": "jc-wood-technology-3-0",
   "conceptId": "jc-wood-technology-softwoods-true-or-false",
-  "questionText": "Indicate with a tick (✓) whether each of the following statements is true or false.\nSoftwoods are normally obtained from coniferous trees\nSitka spruce is a softwood\nSoftwoods are slow growing\nSoftwoods are normally more expensive than hardwoods",
+  "questionText": "Softwoods are normally obtained from coniferous trees\nTrue\nFalse\nSitka spruce is a softwood\nTrue\nFalse\nSoftwoods are slow growing\nTrue\nFalse\nSoftwoods are normally more expensive than hardwoods\nTrue\nFalse",
+  "stem": "Indicate with a tick (✓) whether each of the following statements is true or false.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "4",
+    "options": [
+     "True",
+     "False"
+    ]
+   }
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -2964,6 +3048,9 @@
   "topicId": "jc-wood-technology-3-0",
   "conceptId": "jc-wood-technology-photosynthesis",
   "questionText": "Food for a scots pine tree is produced in its leaves by a process called photosynthesis.\nUsing notes and a neat freehand sketch, briefly describe the process of photosynthesis.",
+  "practiceNotes": [
+   "Each step needs a note and a sketch. If you gave only one of the two, choose your own grade below."
+  ],
   "kind": "question",
   "totalMarks": 6,
   "tariffModel": {
@@ -4425,6 +4512,9 @@
   "topicId": "jc-wood-technology-1-0",
   "conceptId": "jc-wood-technology-transferring-a-design",
   "questionText": "The image shows a piece of wood for the front of the holder and a sheet of paper with the owl design.\nDescribe, using notes and neat freehand sketches, two of the steps required to transfer the owl outline from the sheet of paper to the piece of wood.",
+  "practiceNotes": [
+   "Each step needs a note and a sketch. If you gave only one of the two, choose your own grade below."
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -5285,7 +5375,38 @@
   "questionRef": "2024 CL Q1(a)(ii)",
   "topicId": "jc-wood-technology-3-0",
   "conceptId": "jc-wood-technology-native-irish-woods",
-  "questionText": "Oak is a native Irish hardwood. Using a tick (✓) indicate which of the following woods are native or non-native to Ireland.\nAsh\nMahogany\nSycamore\nBalsa",
+  "questionText": "Ash\nNative\nNon-Native\nMahogany\nNative\nNon-Native\nSycamore\nNative\nNon-Native\nBalsa\nNative\nNon-Native",
+  "stem": "Oak is a native Irish hardwood. Using a tick (✓) indicate which of the following woods are native or non-native to Ireland.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Native",
+     "Non-Native"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Native",
+     "Non-Native"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Native",
+     "Non-Native"
+    ]
+   },
+   {
+    "part": "4",
+    "options": [
+     "Native",
+     "Non-Native"
+    ]
+   }
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -5983,7 +6104,38 @@
   "questionRef": "2024 CL Q2(a)(iii)",
   "topicId": "jc-wood-technology-3-0",
   "conceptId": "jc-wood-technology-manufactured-boards-true-or-false",
-  "questionText": "Indicate with a tick (✓) whether each of the following statements is true or false.\nManufactured boards are normally less expensive than solid wood\nManufactured boards are more sustainable than using solid wood\nManufactured boards grow in all soil types\nManufactured boards are normally made from waste materials",
+  "questionText": "Manufactured boards are normally less expensive than solid wood\nTrue\nFalse\nManufactured boards are more sustainable than using solid wood\nTrue\nFalse\nManufactured boards grow in all soil types\nTrue\nFalse\nManufactured boards are normally made from waste materials\nTrue\nFalse",
+  "stem": "Indicate with a tick (✓) whether each of the following statements is true or false.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "4",
+    "options": [
+     "True",
+     "False"
+    ]
+   }
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -6623,6 +6775,9 @@
   "conceptId": "jc-wood-technology-finish-for-a-toy-and-preparing-the-wood",
   "questionText": "(d) Suggest a suitable applied finish for the toy.\nGive one reason for your choice of finish.\n(e) Describe, using notes and neat freehand sketches, two of the steps involved in preparing the wood for your chosen finish.",
   "stem": "The image on the right shows a child’s shape-sorting toy made from contrasting solid woods.",
+  "practiceNotes": [
+   "In (e), each step needs a note and a sketch. If you gave only one of the two, choose your own grade below."
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -6892,6 +7047,9 @@
   "topicId": "jc-wood-technology-3-0",
   "conceptId": "jc-wood-technology-hardwood-and-softwood-leaves",
   "questionText": "The image shows a forest in Ireland which contains a mixture of hardwood and softwood trees.\nDescribe, using notes and freehand sketches, a characteristic of a hardwood leaf and a characteristic of a softwood leaf.",
+  "practiceNotes": [
+   "Each characteristic needs a note and a sketch. If you gave only one of the two, choose your own grade below."
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -7396,6 +7554,9 @@
   "topicId": "jc-wood-technology-1-0",
   "conceptId": "jc-wood-technology-preparing-a-block-for-the-lathe",
   "questionText": "The image on the left shows a block of wood.\nThis block is to be woodturned to form the egg cup as shown, on the right.\nWith the aid of notes and neat freehand sketches, describe two steps needed to prepare the block for mounting on the lathe.",
+  "practiceNotes": [
+   "Each step needs a note and a sketch. If you gave only one of the two, choose your own grade below."
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -7758,6 +7919,9 @@
   "topicId": "jc-wood-technology-3-0",
   "conceptId": "jc-wood-technology-coniferous-trees",
   "questionText": "Describe, using notes and freehand sketches, two characteristics of a coniferous tree.",
+  "practiceNotes": [
+   "Each characteristic needs a note and a sketch. If you gave only one of the two, choose your own grade below."
+  ],
   "kind": "question",
   "totalMarks": 8,
   "tariffModel": {
@@ -8997,7 +9161,38 @@
   "questionRef": "2023 CL Q3(c)(iv)",
   "topicId": "jc-wood-technology-3-0",
   "conceptId": "jc-wood-technology-seasoning-true-or-false",
-  "questionText": "Indicate with a tick (✓) whether each of the following statements is true or false.\nSeasoning reduces the moisture content in the wood\nWood is easier to work after seasoning\nSeasoning can cause insect and fungal attack in wood\nWood becomes heavier after it has been seasoned",
+  "questionText": "Seasoning reduces the moisture content in the wood\nTrue\nFalse\nWood is easier to work after seasoning\nTrue\nFalse\nSeasoning can cause insect and fungal attack in wood\nTrue\nFalse\nWood becomes heavier after it has been seasoned\nTrue\nFalse",
+  "stem": "Indicate with a tick (✓) whether each of the following statements is true or false.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "4",
+    "options": [
+     "True",
+     "False"
+    ]
+   }
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -9200,6 +9395,9 @@
   "topicId": "jc-wood-technology-1-0",
   "conceptId": "jc-wood-technology-preparing-a-block-for-the-lathe",
   "questionText": "The image on the left shows a block of wood.\nThis block is to be woodturned to form the pedestal, as shown on the right.\nWith the aid of notes and neat freehand sketches, describe two steps needed to prepare the block for mounting on the lathe.",
+  "practiceNotes": [
+   "Each step needs a note and a sketch. If you gave only one of the two, choose your own grade below."
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -9344,8 +9542,38 @@
   "questionRef": "2023 CL Q4(a)(ii)",
   "topicId": "jc-wood-technology-2-0",
   "conceptId": "jc-wood-technology-primary-and-secondary-research",
-  "questionText": "Using a tick (✓) indicate which of the following are primary research or secondary research.\nCarrying out an interview\nUsing the Internet to download images\nLooking up information in a Wood Technology book\nTaking pictures of other similar objects in a shop",
-  "stem": "Investigation/research should be carried out when designing a gaming headset stand in Wood Technology.",
+  "questionText": "Carrying out an interview\nPrimary\nSecondary\nUsing the Internet to download images\nPrimary\nSecondary\nLooking up information in a Wood Technology book\nPrimary\nSecondary\nTaking pictures of other similar objects in a shop\nPrimary\nSecondary",
+  "stem": "Investigation/research should be carried out when designing a gaming headset stand in Wood Technology.\n\nUsing a tick (✓) indicate which of the following are primary research or secondary research.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Primary",
+     "Secondary"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Primary",
+     "Secondary"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Primary",
+     "Secondary"
+    ]
+   },
+   {
+    "part": "4",
+    "options": [
+     "Primary",
+     "Secondary"
+    ]
+   }
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -10656,7 +10884,38 @@
   "questionRef": "2022 CL Q2(a)(iii)",
   "topicId": "jc-wood-technology-3-0",
   "conceptId": "jc-wood-technology-manufactured-boards-true-or-false",
-  "questionText": "Indicate with a tick (✓) whether each of the following statements is true or false.\nManufactured boards are available in large sheet sizes\nManufactured boards are very stable\nManufactured boards grow naturally\nManufactured boards are free from natural defects",
+  "questionText": "Manufactured boards are available in large sheet sizes\nTrue\nFalse\nManufactured boards are very stable\nTrue\nFalse\nManufactured boards grow naturally\nTrue\nFalse\nManufactured boards are free from natural defects\nTrue\nFalse",
+  "stem": "Indicate with a tick (✓) whether each of the following statements is true or false.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "4",
+    "options": [
+     "True",
+     "False"
+    ]
+   }
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -11046,6 +11305,9 @@
   "topicId": "jc-wood-technology-1-0",
   "conceptId": "jc-wood-technology-preparing-wood-for-a-finish",
   "questionText": "Describe, using notes and neat freehand sketches, two of the steps involved in preparing the wood for a clear applied finish.",
+  "practiceNotes": [
+   "Each step needs a note and a sketch. If you gave only one of the two, choose your own grade below."
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -11426,7 +11688,38 @@
   "questionRef": "2022 CL Q3(c)(i)",
   "topicId": "jc-wood-technology-3-0",
   "conceptId": "jc-wood-technology-deciduous-and-coniferous",
-  "questionText": "Trees are divided into two main groups: deciduous and coniferous.\nShow using a tick (✓) which of these groups the words on the left best relate to.\nNeedle shaped leaves\nProduce hardwood timber\nTrees grow quickly\nLose leaves in the Autumn",
+  "questionText": "Needle shaped leaves\nDeciduous\nConiferous\nProduce hardwood timber\nDeciduous\nConiferous\nTrees grow quickly\nDeciduous\nConiferous\nLose leaves in the Autumn\nDeciduous\nConiferous",
+  "stem": "Trees are divided into two main groups: deciduous and coniferous.\nShow using a tick (✓) which of these groups the words on the left best relate to.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Deciduous",
+     "Coniferous"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Deciduous",
+     "Coniferous"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Deciduous",
+     "Coniferous"
+    ]
+   },
+   {
+    "part": "4",
+    "options": [
+     "Deciduous",
+     "Coniferous"
+    ]
+   }
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -11880,6 +12173,9 @@
   "topicId": "jc-wood-technology-1-0",
   "conceptId": "jc-wood-technology-transferring-a-design",
   "questionText": "The image shows a veneer for the top of the coaster and a sheet of paper with the coffee cup design.\nDescribe, using notes and neat freehand sketches, two of the steps required to transfer the cup outline from the sheet of paper to the veneer.",
+  "practiceNotes": [
+   "Each step needs a note and a sketch. If you gave only one of the two, choose your own grade below."
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",

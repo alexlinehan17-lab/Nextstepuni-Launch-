@@ -176,6 +176,32 @@ class JcWoodTechnologyCensusTest(unittest.TestCase):
         for tamper in (says, alt):
             self.assertTrue(build_tampered(2026, tamper), tamper.__name__)
 
+    def test_a_tick_table_is_its_printed_rows_and_heads(self):
+        def row_moved(sit):
+            text = card(sit, 2, ['d-i'])['text']
+            text.insert(1, text.pop())
+        def head(sit):  # the grid, the ticks and the picture's description agree on a head the paper never prints
+            sit['tickGrids']['8']['cols'] = {'Untrue' if k == 'False' else k: v for k, v in sit['tickGrids']['8']['cols'].items()}
+            c = card(sit, 2, ['d-i'])
+            c['tick']['says'] = ['Untrue' if s == 'False' else s for s in c['tick']['says']]
+            c['answerPicture']['alt'] = c['answerPicture']['alt'].replace(': False.', ': Untrue.')
+        self.assertEqual([r.split(': ', 1)[1] for r in build_tampered(2026, row_moved)],
+                         ["a tick table's rows must be the question's last lines, one ask row each"])
+        self.assertEqual([r.split(': ', 1)[1] for r in build_tampered(2026, head)], ['column head not in the paper: Untrue'])
+        sit, cards, refusals = C.build(2026)
+        table = next(c for c in cards if c['id'].endswith('q2-d-i'))
+        self.assertEqual(table['partChoices'], [{'part': str(i), 'options': ['True', 'False']} for i in (1, 2, 3)])
+        self.assertEqual(table['questionText'].split('\n')[:3], ['Acrylic is a thermosetting plastic', 'True', 'False'])
+        self.assertTrue(table['stem'].endswith('whether each of the following statements is true or false.'))
+
+    def test_a_sketch_note_needs_a_part_that_asks_for_notes_and_sketches(self):
+        def no_sketch(sit):
+            card(sit, 2, ['a'])['sketchNote'] = {'noun': 'step'}
+        def wrong_noun(sit):
+            card(sit, 3, ['b'])['sketchNote'] = {'noun': 'characteristic'}
+        for tamper in (no_sketch, wrong_noun):
+            self.assertTrue(build_tampered(2026, tamper), tamper.__name__)
+
     def test_a_mark_a_word_or_a_label_not_printed_is_refused(self):
         def marks(sit):
             card(sit, 3, ['d'])['rows'][0]['marks'] += 1
