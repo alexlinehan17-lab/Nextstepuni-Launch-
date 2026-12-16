@@ -13,9 +13,10 @@
  * Listening Studio read it through components/MarkBank/deck.ts). A Junior
  * Cycle subject is shown to students, and counted on the landing page, only
  * once it is here, and it goes here only when every paper it has is carded and
- * the desk has reviewed it. Mathematics (2022 to 2026) is the first.
+ * the desk has reviewed it. Mathematics (2022 to 2026), English (2017 to 2026)
+ * and History (2022 to 2026).
  */
-export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics'];
+export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history'];
 
 /**
  * Junior Cycle subjects whose decks carry listening cards (cards with
