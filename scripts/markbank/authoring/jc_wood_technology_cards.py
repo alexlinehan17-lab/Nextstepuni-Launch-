@@ -235,14 +235,16 @@ def build(year):
             opts = spec['choices']
             if spec['text'][-len(opts):] != opts:
                 refusals.append(f'{cid}: the options are not the last lines of the question')
-            if len(rows) != 1 or (rows[0]['verbatim'] not in opts and not rows[0].get('ask')):
+            # The answer is the first row; a reason the part also asks for follows it (2023 Q3(a)).
+            if not rows or (rows[0]['verbatim'] not in opts and not rows[0].get('ask')):
                 refusals.append(f'{cid}: the answer {rows[0]["verbatim"]} is not one of the options')
         read = {}  # letter -> meaning, read from the scheme's own picture where it prints no words for it
         if spec.get('tick'):
             t = spec['tick']
-            if t['p'] not in ticks:
-                ticks[t['p']] = scheme_ticks(year, t['p'], sit['tickGrids'][str(t['p'])])
-            said = ticks[t['p']]
+            grid = t.get('grid', str(t['p']))  # a page with two ticked pictures names each grid (2023 page 9)
+            if grid not in ticks:
+                ticks[grid] = scheme_ticks(year, t['p'], sit['tickGrids'][grid])
+            said = ticks[grid]
             if said != t['says']:
                 refusals.append(f'{cid}: the scheme ticks {said}, the card says {t["says"]}')
             elif spec.get('choices'):

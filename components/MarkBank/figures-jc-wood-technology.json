@@ -1,4 +1,243 @@
 {
+ "jc-wood-technology-2023-CL-paper-q1-c-i": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-paper-q1-c-i.png",
+  "md5": "703e2d34a5a349a38dbb0becc72fdc98",
+  "alt": "A cross-section of a tree trunk with two parts labelled A and B.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q1(c)(i)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level examination paper — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-paper-q1-c-ii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-paper-q1-c-ii.png",
+  "md5": "703e2d34a5a349a38dbb0becc72fdc98",
+  "alt": "A cross-section of a tree trunk with two parts labelled A and B.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q1(c)(ii)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level examination paper — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-paper-q1-c-iii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-paper-q1-c-iii.png",
+  "md5": "703e2d34a5a349a38dbb0becc72fdc98",
+  "alt": "A cross-section of a tree trunk with two parts labelled A and B.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q1(c)(iii)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level examination paper — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-paper-q3-d-i": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-paper-q3-d-i.png",
+  "md5": "9c8127cdbe30e1b629b42a130b7d8ec7",
+  "alt": "A woodturning lathe with two parts labelled A and B.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q3(d)(i)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level examination paper — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-paper-q3-d-ii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-paper-q3-d-ii.png",
+  "md5": "9c8127cdbe30e1b629b42a130b7d8ec7",
+  "alt": "A woodturning lathe with two parts labelled A and B.",
+  "lettersVisible": [
+   "A",
+   "B"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q3(d)(ii)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level examination paper — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-scheme-q1-a-ii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-scheme-q1-a-ii.png",
+  "md5": "a6bddc730b1357b2a6770e81521f8c96",
+  "alt": "The scheme’s pictures of the three leaves, in the paper’s order: Scots Pine, Oak, Holly.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q1(a)(ii)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 5,
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-scheme-q1-b-ii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-scheme-q1-b-ii.png",
+  "md5": "13dee3d44a6c4419dde2dfd8f5a18a14",
+  "alt": "The scheme’s sketches of a coniferous tree: its cone-shaped crown, a pine cone and a branch of needle-shaped leaves.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q1(b)(ii)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 5,
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-scheme-q1-c-iii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-scheme-q1-c-iii.png",
+  "md5": "ab5934d64d2886045beb535fca9e1210",
+  "alt": "The scheme’s cross-section of a tree trunk, labelled Pith, Bast, Annual rings, Medullary rays and Sapwood.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q1(c)(iii)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 6,
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-scheme-q2-a": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-scheme-q2-a.png",
+  "md5": "83901d2e2dac1307bd6f888d3a6b8602",
+  "alt": "The scheme’s piece of wood with the face side and face edge marks drawn on it.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q2(a)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 7,
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-scheme-q2-b": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-scheme-q2-b.png",
+  "md5": "23665e35f0214235e859050c36263e12",
+  "alt": "The scheme’s sketch of a marking gauge.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q2(b)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 7,
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-scheme-q2-c-ii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-scheme-q2-c-ii.png",
+  "md5": "e0aa6e920c5b33c52b266cd99d7296bb",
+  "alt": "The scheme’s matched steps. The first picture, the damaged blade, is matched for you to: Check the damage on the cutting edge. The chisel flat on the oilstone: The burr is removed from the back of the blade. The chisel at the bench grinder: The damaged cutting edge is ground down using a bench grinder. The chisel held at an angle on the oilstone: An oilstone is used to hone the cutting edge sharp.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q2(c)(ii)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 7,
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-scheme-q3-a": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-scheme-q3-a.png",
+  "md5": "6f9b11df4616d1a5f83b28db5bc94780",
+  "alt": "The scheme ticks Chamfer.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q3(a)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 9,
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-scheme-q3-c-iv": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-scheme-q3-c-iv.png",
+  "md5": "3616f9fa0254dbec7dd9ac0c21b6fb25",
+  "alt": "The scheme’s ticked table. Seasoning reduces the moisture content in the wood: True. Wood is easier to work after seasoning: True. Seasoning can cause insect and fungal attack in wood: False. Wood becomes heavier after it has been seasoned: False.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q3(c)(iv)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 9,
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-scheme-q3-e": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-scheme-q3-e.png",
+  "md5": "8436b7fdd445f02f9e70634ca574c0c2",
+  "alt": "The scheme’s sketches of preparing the block: diagonals drawn on the end to find its centre, the largest circle drawn with a compass, an octagon drawn on the end, the corners planed off with the block in the vice, and the octagonal end.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q3(e)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 10,
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-scheme-q4-a-ii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-scheme-q4-a-ii.png",
+  "md5": "a5e3a77a6ae2d4425070b9d3da6d77fd",
+  "alt": "The scheme’s ticked table. Carrying out an interview: Primary. Using the Internet to download images: Secondary. Looking up information in a Wood Technology book: Secondary. Taking pictures of other similar objects in a shop: Primary.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q4(a)(ii)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 11,
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-scheme-q4-b-i": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-scheme-q4-b-i.png",
+  "md5": "84f21228c18cf014c917595e1e87e58c",
+  "alt": "The scheme’s sketch of the elevation of the headset stand.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q4(b)(i)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 11,
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-scheme-q4-b-ii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-scheme-q4-b-ii.png",
+  "md5": "e32b287aad940d6abc1b123a732e69cb",
+  "alt": "The scheme’s completed cutting list. Base length 180. Middle support length 280 / 300. Top of stand width 44.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q4(b)(ii)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 11,
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2023-CL-scheme-q4-c-iii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2023-CL-scheme-q4-c-iii.png",
+  "md5": "f666d1f580000d02295ea8f2457b7ecf",
+  "alt": "The scheme’s sketch of a mortice and tenon joint, the tenon on the middle support drawn apart from the mortice in the top.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q4(c)(iii)",
+  "year": 2023,
+  "level": "common",
+  "schemePage": 12,
+  "attribution": "SEC Junior Cycle Wood Technology 2023 Common Level marking scheme — © State Examinations Commission"
+ },
  "jc-wood-technology-2024-CL-paper-q1-c-i": {
   "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-paper-q1-c-i.png",
   "md5": "7cda5f922d46f6b6b4e7d88f90f254ad",
@@ -180,14 +419,14 @@
   "schemePage": 9,
   "attribution": "SEC Junior Cycle Wood Technology 2024 Common Level marking scheme — © State Examinations Commission"
  },
- "jc-wood-technology-2024-CL-scheme-q3-e": {
-  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q3-e.png",
+ "jc-wood-technology-2024-CL-scheme-q3-d-e": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q3-d-e.png",
   "md5": "d7f81b33bc6ef54734084cb51e1a3152",
   "alt": "The scheme’s sketches of preparing the wood: a scraper on the surface, abrasive paper on a sanding block, and a cloth wiping the surface.",
   "solution": true,
   "lettersVisible": [],
   "labelMeanings": [],
-  "questionRef": "2024 CL Q3(e)",
+  "questionRef": "2024 CL Q3(d)–(e)",
   "year": 2024,
   "level": "common",
   "schemePage": 9,

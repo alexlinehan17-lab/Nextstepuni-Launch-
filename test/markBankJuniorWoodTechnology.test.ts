@@ -34,7 +34,8 @@ const edges: Record<string, { edges: Record<string, number>; fills: boolean }> =
 
 // The scheme's total for each question, as it prints them ("Question 1 Total 34 marks").
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
-  2024: { cards: 31, questions: [27, 22, 22, 22, 27] },
+  2023: { cards: 31, questions: [29, 28, 30, 33] },
+  2024: { cards: 30, questions: [27, 22, 22, 22, 27] },
   2025: { cards: 35, questions: [31, 26, 27, 36] },
   2026: { cards: 36, questions: [34, 31, 33, 22] },
 };
@@ -57,18 +58,27 @@ describe('Junior Cycle Wood Technology deck', () => {
     });
   }
 
-  // 2024, 2025 and 2026 have no joined parts: every later part leans only on printed pictures and lead-ins, which its
-  // card carries.
-  it('ids and citations name one printed part each', () => {
+  // Every later part leans only on printed pictures and lead-ins, which its card carries, except the parts joined
+  // here: 2024 Q3(e) prepares the wood "for your chosen finish", the finish chosen in Q3(d) (desk, 16 Dec 2026).
+  const JOINED: Record<string, string> = {
+    'jc-wood-technology-2024-cl-q3-d-e': '2024 CL Q3(d)–(e)',
+  };
+  it('ids and citations name one printed part each, or a listed join', () => {
     for (const card of authored) {
+      if (card.id in JOINED) {
+        expect(card.questionRef, card.id).toBe(JOINED[card.id]);
+        continue;
+      }
       expect(card.id, card.id).toMatch(/^jc-wood-technology-\d{4}-cl-q[1-5](?:-[a-h])?(?:-[iv]+)?$/);
       expect(card.questionRef, card.id).toMatch(/^\d{4} CL Q[1-5](?:\([a-h]\))?(?:\([iv]+\))?$/);
     }
+    expect(authored.filter(card => card.id in JOINED).map(card => card.id).sort()).toEqual(Object.keys(JOINED).sort());
   });
 
   it('a printed choice is offered as printed', () => {
     const choices = Object.fromEntries(authored.filter(card => card.questionChoices).map(card => [card.id, card.questionChoices]));
     expect(choices).toEqual({
+      'jc-wood-technology-2023-cl-q3-a': ['Chamfer', 'Gauge'],
       'jc-wood-technology-2024-cl-q5-a-i': ['Veneer', 'Star shake'],
       'jc-wood-technology-2025-cl-q2-a': ['Waney edge', 'Broken edge'],
       'jc-wood-technology-2026-cl-q4-a': ['Intarsia', 'Laminating'],
@@ -77,8 +87,10 @@ describe('Junior Cycle Wood Technology deck', () => {
 
   // 2025 Q2(a) and 2024 Q5(a)(i): the scheme ticks its answer inside its picture and prints no words for it, so the
   // choices are the paper's buttons and the answer is the scheme's ticked box, whose description names the ticked line.
+  // 2023 Q3(a) also asks for a reason: the ticked name is its first button and the reason follows it, and the scheme's
+  // ticked box is shown after the reveal.
   it('a choice the scheme ticks in a picture is answered by that picture', () => {
-    for (const [id, ticked] of [['jc-wood-technology-2025-cl-q2-a', /ticks Waney edge\./], ['jc-wood-technology-2024-cl-q5-a-i', /ticks Star shake\./]] as const) {
+    for (const [id, ticked] of [['jc-wood-technology-2025-cl-q2-a', /ticks Waney edge\./], ['jc-wood-technology-2024-cl-q5-a-i', /ticks Star shake\./], ['jc-wood-technology-2023-cl-q3-a', /ticks Chamfer\./]] as const) {
       const card = authored.find(c => c.id === id)!;
       expect(figures[card.figureKey!]?.alt, id).toMatch(ticked);
     }
@@ -88,6 +100,8 @@ describe('Junior Cycle Wood Technology deck', () => {
   // ticked table, after the reveal; the builder reads each tick and the picture's description names it.
   it('a tick table the scheme ticks in a picture is answered by that picture', () => {
     const said: Record<string, RegExp> = {
+      'jc-wood-technology-2023-cl-q3-c-iv': /the wood: True\..*after seasoning: True\..*attack in wood: False\..*been seasoned: False\.$/,
+      'jc-wood-technology-2023-cl-q4-a-ii': /interview: Primary\..*images: Secondary\..*book: Secondary\..*shop: Primary\.$/,
       'jc-wood-technology-2024-cl-q1-a-ii': /Ash: Native\..*Mahogany: Non-Native\..*Sycamore: Native\..*Balsa: Non-Native\.$/,
       'jc-wood-technology-2024-cl-q2-a-iii': /expensive than solid wood: True\..*using solid wood: True\..*all soil types: False\..*waste materials: True\.$/,
       'jc-wood-technology-2025-cl-q1-a-ii': /trees: True\..*softwood: True\..*growing: False\..*hardwoods: False\.$/,
@@ -104,7 +118,7 @@ describe('Junior Cycle Wood Technology deck', () => {
   // The scheme's own sketch or table is the answer: it is drawn only after the reveal.
   it("the scheme's picture is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
-    expect(keyed).toHaveLength(33);
+    expect(keyed).toHaveLength(46);
     for (const card of keyed) {
       const figure = figures[card.figureKey!];
       expect(figure, card.id).toBeDefined();
@@ -119,6 +133,7 @@ describe('Junior Cycle Wood Technology deck', () => {
   it('a lettered picture is the paper\'s, with every letter it shows', () => {
     const lettered = authored.filter(card => card.questionFigureKey);
     expect(lettered.map(card => card.id.replace(`${SUBJECT}-`, '')).sort()).toEqual([
+      '2023-cl-q1-c-i', '2023-cl-q1-c-ii', '2023-cl-q1-c-iii', '2023-cl-q3-d-i', '2023-cl-q3-d-ii',
       '2024-cl-q1-c-i', '2024-cl-q1-c-ii', '2024-cl-q1-c-iii', '2024-cl-q4-c-i', '2024-cl-q4-c-ii', '2024-cl-q5-a-i',
       '2025-cl-q1-b', '2025-cl-q1-d-ii', '2025-cl-q1-d-iii', '2025-cl-q2-a',
       '2026-cl-q1-b-i', '2026-cl-q1-b-ii', '2026-cl-q1-d-i', '2026-cl-q2-b-ii', '2026-cl-q4-d-iv',
@@ -147,6 +162,9 @@ describe('Junior Cycle Wood Technology deck', () => {
       expect(row.permittedMarks, `${id} ${row.id}`).toEqual(Array.from({ length: row.marks + 1 }, (_, i) => i));
     }
     expect(steps('jc-wood-technology-2024-cl-q5-d', 'presentation-design-solution')).toEqual([0, 2, 4, 6, 8]);
+    expect(steps('jc-wood-technology-2023-cl-q4-d', 'presentation-design-solution')).toEqual([0, 2, 4, 6, 8]);
+    // 2023 Q2(f): a poster the scheme marks as one sum of 8.
+    expect(steps('jc-wood-technology-2023-cl-q2-f', 'design-poster-explain-any')).toEqual([0, 1, 2, 3, 4, 5, 6, 7, 8]);
   });
 
   // No picture is cut through its own print (desk, 16 Dec 2026): a picture ends on white paper with its last line

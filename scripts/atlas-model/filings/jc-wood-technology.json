@@ -15,6 +15,192 @@
   }
  ],
  "asks": {
+  "jc-wood-technology-2023-cl-q1-a-i": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q1-a-ii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q1-b-i": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q1-b-ii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q1-c-i": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q1-c-ii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q1-c-iii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q2-a": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q2-b": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q2-c-i": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q2-c-ii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q2-d": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q2-e": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q2-f": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q3-a": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q3-b": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q3-c-i": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q3-c-ii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q3-c-iii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q3-c-iv": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q3-d-i": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q3-d-ii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q3-e": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q4-a-i": [
+   [
+    "jc-wood-technology-2-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q4-a-ii": [
+   [
+    "jc-wood-technology-2-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q4-b-i": [
+   [
+    "jc-wood-technology-2-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q4-b-ii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q4-c-i": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q4-c-ii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q4-c-iii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2023-cl-q4-d": [
+   [
+    "jc-wood-technology-2-0"
+   ],
+   "r1"
+  ],
   "jc-wood-technology-2024-cl-q1-a-i": [
    [
     "jc-wood-technology-3-0"
@@ -123,13 +309,7 @@
    ],
    "r1"
   ],
-  "jc-wood-technology-2024-cl-q3-d": [
-   [
-    "jc-wood-technology-3-0"
-   ],
-   "r1"
-  ],
-  "jc-wood-technology-2024-cl-q3-e": [
+  "jc-wood-technology-2024-cl-q3-d-e": [
    [
     "jc-wood-technology-1-0"
    ],

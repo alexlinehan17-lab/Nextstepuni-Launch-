@@ -1307,20 +1307,23 @@
   {
    "q": 3,
    "parts": [
-    "d"
+    "d",
+    "e"
    ],
-   "topic": "jc-wood-technology-3-0",
-   "concept": "finishes-for-a-toy",
-   "about": "Choosing a finish for a child’s toy.",
+   "topic": "jc-wood-technology-1-0",
+   "concept": "finish-for-a-toy-and-preparing-the-wood",
+   "about": "Choosing a finish for a child’s toy and preparing the wood for it.",
    "stem": [
     "q3"
    ],
    "text": [
-    "Suggest a suitable applied finish for the toy.",
-    "Give one reason for your choice of finish."
+    "(d) Suggest a suitable applied finish for the toy.",
+    "Give one reason for your choice of finish.",
+    "(e) Describe, using notes and neat freehand sketches, two of the steps involved in preparing the wood for your chosen finish."
    ],
    "sources": [
-    "3"
+    "3",
+    "3e"
    ],
    "rows": [
     {
@@ -1348,27 +1351,7 @@
       ]
      },
      "openList": true
-    }
-   ],
-   "schemePages": [
-    9
-   ]
-  },
-  {
-   "q": 3,
-   "parts": [
-    "e"
-   ],
-   "topic": "jc-wood-technology-1-0",
-   "concept": "preparing-wood-for-a-finish",
-   "about": "Preparing wood before a finish.",
-   "text": [
-    "Describe, using notes and neat freehand sketches, two of the steps involved in preparing the wood for your chosen finish."
-   ],
-   "sources": [
-    "3e"
-   ],
-   "rows": [
+    },
     {
      "kind": "anyN",
      "verbatim": "steps involved in preparing the wood for your chosen finish",

@@ -63,6 +63,36 @@ class JcWoodTechnologyCensusTest(unittest.TestCase):
         deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-wood-technology.json')))
         self.assertEqual([c for c in deck if c['year'] == 2025], sorted(cards, key=lambda c: c['id']))
 
+    def test_2023_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_wood_technology('jc-wood-technology', 2023, 'common')
+        self.assertEqual(total, 120)
+        self.assertEqual(len(keys), 31)
+        self.assertEqual(sorted({q for q, _, _ in keys}), [1, 2, 3, 4])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (3, 'c')), ['i', 'ii', 'iii', 'iv'])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2023-cl-paper.pdf'))
+
+    def test_2023_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2023)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 31)
+        self.assertEqual(sum(c['totalMarks'] for c in cards), 120)
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-wood-technology.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2023], sorted(cards, key=lambda c: c['id']))
+
+    # 2023 scheme page 9 prints two ticked pictures, Q3(a)'s ticked box and Q3(c)(iv)'s table: each is read from its
+    # own named grid, and Q3(a)'s ticked name is its first button with the reason after it.
+    def test_two_ticked_pictures_on_one_page_are_read_apart(self):
+        def choice(sit):
+            card(sit, 3, ['a'])['tick']['says'] = [None, 'tick']
+        def answer(sit):
+            c = card(sit, 3, ['a'])
+            c['rows'][0], c['rows'][1] = c['rows'][1], c['rows'][0]
+        def table(sit):
+            card(sit, 3, ['c-iv'])['tick']['says'][3] = 'True'
+        for tamper in (choice, answer, table):
+            self.assertTrue(build_tampered(2023, tamper), tamper.__name__)
+
     def test_2024_census_is_the_paper_checked_by_eye(self):
         keys, texts, papers, total = census_jc_wood_technology('jc-wood-technology', 2024, 'common')
         self.assertEqual(total, 120)
@@ -75,7 +105,7 @@ class JcWoodTechnologyCensusTest(unittest.TestCase):
     def test_2024_build_matches_the_authored_deck(self):
         _, cards, refusals = C.build(2024)
         self.assertEqual(refusals, [])
-        self.assertEqual(len(cards), 31)
+        self.assertEqual(len(cards), 30)  # Q3(d) and (e) on one card (desk, 16 Dec 2026)
         self.assertEqual(sum(c['totalMarks'] for c in cards), 120)
         deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-wood-technology.json')))
         self.assertEqual([c for c in deck if c['year'] == 2024], sorted(cards, key=lambda c: c['id']))
