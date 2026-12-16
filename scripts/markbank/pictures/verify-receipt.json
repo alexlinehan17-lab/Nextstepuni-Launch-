@@ -1,7 +1,7 @@
 {
  "attached": {
   "missing": {},
-  "sources": 53722
+  "sources": 54212
  },
  "cuts": {
   "checked": 5663,
@@ -30,6 +30,8 @@
   "italian": "7dc4b8c318fd7375",
   "japanese": "ec32f166027fd8ed",
   "jc-english": "89360287723612a5",
+  "jc-history": "3360b48a06fee09d",
+  "jc-irish": "2116b0e2a39c4a03",
   "latin": "6e4193c71d104f9b",
   "lcvp": "2dbb22451f89d34f",
   "lithuanian": "2e4806653efecf05",

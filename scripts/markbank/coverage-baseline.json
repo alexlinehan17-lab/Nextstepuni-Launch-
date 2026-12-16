@@ -512,21 +512,6 @@
     },
     "refsHash": "419bed356bc8f2ce"
   },
-  "jc-irish": {
-    "cards": 174,
-    "contentHash": "ba32d469ec26f559",
-    "coveragePct": 64.2,
-    "covered": 176,
-    "excluded": 0,
-    "leaves": 274,
-    "open": 98,
-    "orphans": 0,
-    "papers": {
-      "count": 8,
-      "hash": "b4ea979087fe8b13"
-    },
-    "refsHash": "4b8a3c93acd307e6"
-  },
   "jc-history": {
     "cards": 74,
     "contentHash": "02bfb441908be10a",
@@ -542,6 +527,21 @@
     },
     "refsHash": "4ab05ebefe165464"
   },
+  "jc-irish": {
+    "cards": 174,
+    "contentHash": "ba32d469ec26f559",
+    "coveragePct": 64.2,
+    "covered": 176,
+    "excluded": 0,
+    "leaves": 274,
+    "open": 98,
+    "orphans": 0,
+    "papers": {
+      "count": 8,
+      "hash": "b4ea979087fe8b13"
+    },
+    "refsHash": "4b8a3c93acd307e6"
+  },
   "jc-mathematics": {
     "cards": 308,
     "contentHash": "95d622303c56e4af",
@@ -556,6 +556,21 @@
       "hash": "0d58d5dae80bb1fb"
     },
     "refsHash": "4eb3afd95de2f819"
+  },
+  "jc-science": {
+    "cards": 55,
+    "contentHash": "e3c40f5fb892c68a",
+    "coveragePct": 100.0,
+    "covered": 75,
+    "excluded": 0,
+    "leaves": 75,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 1,
+      "hash": "df49ac47314f0da7"
+    },
+    "refsHash": "742c23461f265c8a"
   },
   "latin": {
     "cards": 231,

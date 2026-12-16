@@ -201,6 +201,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-history',
     blocked: new Set(),
   },
+  'jc-science': {
+    title: 'Junior Cycle Science',
+    specVersion: 'jc-science-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Science specification.\n * One Common Level paper a sitting.',
+    figureDir: 'public/exam-figures/jc-science',
+    blocked: new Set(),
+  },
   chemistry: {
     title: 'Chemistry',
     /* The syllabus examined before the 2027 redevelopment. Named by what it is

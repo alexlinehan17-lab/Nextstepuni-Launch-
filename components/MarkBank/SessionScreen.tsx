@@ -3495,7 +3495,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
             ) : assessmentCard.partChoices ? (
               <PartQuestionChoices key={assessmentCard.id} text={assessmentCard.questionText} parts={assessmentCard.partChoices}
                 renderText={text => <QuestionText text={text} />} />
-            ) : (assessmentCard.subjectId === 'french' || assessmentCard.subjectId === 'jc-english') && assessmentCard.questionChoices ? <>
+            ) : (assessmentCard.subjectId === 'french' || assessmentCard.subjectId === 'jc-english' || assessmentCard.subjectId === 'jc-science') && assessmentCard.questionChoices ? <>
               <QuestionText text={assessmentCard.subjectId === 'french' ? assessmentCard.questionText.split('\n')[0]
                 : textBeforeChoices(assessmentCard.questionText, assessmentCard.questionChoices)} />
               <FrenchQuestionChoices key={assessmentCard.id} options={assessmentCard.questionChoices} />
