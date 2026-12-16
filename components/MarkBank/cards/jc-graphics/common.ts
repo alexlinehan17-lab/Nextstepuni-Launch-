@@ -4365,4 +4365,1286 @@ export const CARDS: SecCard[] = [
           "lettersVisible": []
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q1-a", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-types-of-angle",
+    section: "Q1", questionRef: "2023 CL Q1(a)",
+    questionText: "Using the list below, label each angle in the space provided.\n• Acute\n• Reflex\n• Obtuse\n• Supplementary",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "using-the-list-below", kind: "criterion", verbatim: "Using the list below, label each angle in the space provided.", marks: 12, permittedMarks: [0,3,6,9,12], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The four angles to label",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0487,
+                            0.2328,
+                            0.4752,
+                            0.3705
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q1-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q1-a.png",
+          "srcHash": "5e65d7bece517f0bc816e5439c480454",
+          "alt": "The scheme's four angles, labelled from left to right: Obtuse, Supplementary, Reflex and Acute.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q1-b-i", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-naming-regular-polygons",
+    section: "Q1", questionRef: "2023 CL Q1(b)(i)",
+    stem: "Shown below is a clock based on a regular polygon.",
+    questionText: "(i) Name the polygon used in the clock.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "hexagon", kind: "point", verbatim: "Hexagon", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The clock based on a regular polygon, with angle A, length L and radius R",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.3291,
+                            0.5653,
+                            0.5264,
+                            0.9026
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q1-b-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-measuring-angle-length-radius",
+    section: "Q1", questionRef: "2023 CL Q1(b)(ii)",
+    stem: "Shown below is a clock based on a regular polygon.",
+    questionText: "(ii) Use your drawing instruments to measure the following:\nAngle A =\nLength L =\nRadius R =",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "a-140", kind: "point", verbatim: "A = 140°", marks: 3 },
+    { id: "l-39mm", kind: "point", verbatim: "L = 39mm", marks: 3 },
+    { id: "r-26mm", kind: "point", verbatim: "R = 26mm", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The clock to measure (angle A, length L, radius R)",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.3291,
+                            0.5653,
+                            0.5264,
+                            0.9026
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement.",
+          "measurementRequired": true
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q1-c-i-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-centre-of-a-circle-and-arcs",
+    section: "Q1", questionRef: "2023 CL Q1(c)(i)–(ii)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image on the right shows a design for a computer game character based on circles.\nComplete the drawing of the computer game character below by:",
+    questionText: "(i) Locating the centre of the circle C.\n(ii) Completing the drawing as shown in the image on the right.\nShow all constructions clearly.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 11,
+    rows: [
+    { id: "correct-centre-point-4", kind: "criterion", verbatim: "Correct centre-point (4 marks)", marks: 4 },
+    { id: "2-lines-2-x", kind: "criterion", verbatim: "2 lines (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "circle-3-marks", kind: "criterion", verbatim: "Circle (3 marks)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The design for the computer game character",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.8128,
+                            0.0618,
+                            0.9689,
+                            0.2732
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The circle C to complete",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.6532,
+                                  0.2803,
+                                  0.8833,
+                                  0.5796
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q1-c-i-c-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q1-c-i-c-ii.png",
+          "srcHash": "2952f385c72bb5557ebd048901628f58",
+          "alt": "The scheme's completed game character: the constructions for the centre of circle C, the eye and the two lines of the mouth.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q1-d", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-circle-through-two-points",
+    section: "Q1", questionRef: "2023 CL Q1(d)",
+    questionText: "The image across shows a bowling ball sitting on a stand.\nShown on the left below is the elevation of a similar ball on a stand.\nComplete the elevation on the right below by drawing the bowling ball sitting on the stand so that the ball is in contact with points P and Q.\nShow all constructions clearly.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "construction-2-x-2", kind: "criterion", verbatim: "Construction (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "circle-2-marks", kind: "criterion", verbatim: "Circle (2 marks)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The bowling ball on its stand",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.8984,
+                            0.5724,
+                            0.9656,
+                            0.6983
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The elevation of the ball on its stand, and the stand with points P and Q",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.55,
+                                  0.7435,
+                                  0.9715,
+                                  0.9276
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q1-d",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q1-d.png",
+          "srcHash": "9a5ac3a8006c37629f73ecb497b44570",
+          "alt": "The scheme's ball drawn on the stand, touching it at p and q, with the construction for its centre.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q2-a", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-matching-a-plan-to-a-3d-image",
+    section: "Q2", questionRef: "2023 CL Q2(a)",
+    questionText: "The image across shows an arrangement of Lego blocks.\nShown below are similar arrangements of the same Lego blocks.\nUsing a ✔ indicate which one of the arrangements below matches the arrangement across.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "correct-arrangement-3-marks", kind: "criterion", verbatim: "Correct arrangement (3 marks)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The arrangement of Lego blocks",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.293,
+                            0.0855,
+                            0.5013,
+                            0.2542
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The three arrangements to choose from, each with its box",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.0378,
+                                  0.2565,
+                                  0.5013,
+                                  0.4192
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q2-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q2-a.png",
+          "srcHash": "bc880fc3ab9da42f5ccb39e926cfac75",
+          "alt": "The scheme's three arrangements, with the third ticked as the match.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q2-b", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-counting-blocks-in-a-stack",
+    section: "Q2", questionRef: "2023 CL Q2(b)",
+    questionText: "Shown below is an incomplete wall, built from Lego blocks.\nHow many blocks will it take to complete the wall?\nNumber of blocks =",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "correct-number-of-blocks", kind: "point", verbatim: "Correct number of blocks = 10 Blocks", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The incomplete Lego wall",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.0647,
+                            0.5903,
+                            0.4702,
+                            0.9276
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q2-c", topicId: "jc-graphics-3-0", conceptId: "jc-graphics-freehand-pictorial-sketch-and-render",
+    section: "Q2", questionRef: "2023 CL Q2(c)",
+    questionText: "The elevation and plan of a Lego block are shown below.\nIn the space provided, draw a freehand pictorial sketch of this Lego block.\nColour or shade the sketch.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "sketch-6-marks", kind: "criterion", verbatim: "Sketch (6 marks)", marks: 6 },
+    { id: "appropriate-rendering-2-marks", kind: "criterion", verbatim: "Appropriate rendering (2 marks)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The elevation and plan of the Lego block",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.5399,
+                            0.209,
+                            0.6986,
+                            0.3919
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q2-c",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q2-c.png",
+          "srcHash": "db0a1ac152a8be2d32aa702ebd32c599",
+          "alt": "The scheme's shaded freehand pictorial sketch of the Lego block.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q2-d", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-similar-figures-enlargement",
+    section: "Q2", questionRef: "2023 CL Q2(d)",
+    questionText: "The elevation of the same Lego block is shown below.\nDraw a new Lego block similar to the given block, with the length ab increased to ab₁.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "correct-vertical-at-b", kind: "criterion", verbatim: "Correct vertical at b₁ (2 marks)", marks: 2 },
+    { id: "radiating-lines-2-marks", kind: "criterion", verbatim: "Radiating lines (2 marks)", marks: 2 },
+    { id: "completion-6-marks", kind: "criterion", verbatim: "Completion (6 marks)", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The elevation of the Lego block, with the length ab and the new length ab₁",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.5777,
+                            0.6865,
+                            0.8791,
+                            0.8694
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q2-d",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q2-d.png",
+          "srcHash": "fd13fb2ae0145d543c4b0c8678a67594",
+          "alt": "The scheme's enlarged Lego block, drawn with radiating lines from a to the new length ab1.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q3-a", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-dividing-a-line-into-equal-parts",
+    section: "Q3", questionRef: "2023 CL Q3(a)",
+    stem: "Shown below is a 3D model of a coffee machine.\nAlso shown is an enlarged view of the control panel of the coffee machine.",
+    questionText: "The outline of the control panel is shown below.\nComplete the drawing of the control panel by dividing the line ab into five equal parts.\nColour or shade the completed drawing.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "division-of-line-3", kind: "criterion", verbatim: "Division of line (3 marks)", marks: 3 },
+    { id: "completion-4-marks", kind: "criterion", verbatim: "Completion (4 marks)", marks: 4 },
+    { id: "colour-or-shading-2", kind: "criterion", verbatim: "Colour or shading (2 marks)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The coffee machine and the enlarged control panel, with the line ab",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.0789,
+                            0.0998,
+                            0.461,
+                            0.3622
+                      ],
+                      "h": [
+                            [
+                                  0.0789,
+                                  0.0998,
+                                  0.1327,
+                                  0.1057
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The outline of the control panel, with the line ab",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.1436,
+                                  0.4466,
+                                  0.3854,
+                                  0.557
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q3-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q3-a.png",
+          "srcHash": "56e935ad735af1b52bee510edc5e1abf",
+          "alt": "The scheme's control panel, with the line ab divided into five equal parts by the construction below it.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q3-b", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-parabola-in-a-rectangle",
+    section: "Q3", questionRef: "2023 CL Q3(b)",
+    questionText: "Shown on the left below is the plan of the drip tray.\nThe design of the drip tray is based on a parabola aob with vertex at o.\nComplete the drawing of the drip tray in the given rectangle abcd.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "parabola-construction-1-1", kind: "criterion", verbatim: "Parabola construction (1,1,2,2)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "draw-curve-3-marks", kind: "criterion", verbatim: "Draw curve (3 marks)", marks: 3 },
+    { id: "2-lines-1-mark", kind: "criterion", verbatim: "2 lines (1 mark)", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The plan of the drip tray, with the parabola aob",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.0756,
+                            0.7352,
+                            0.2141,
+                            0.8943
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The rectangle abcd, with the vertex o",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.2662,
+                                  0.6781,
+                                  0.4861,
+                                  0.9181
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q3-b",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q3-b.png",
+          "srcHash": "d1d8f566e7be3a1a8e5cbc6145f49dae",
+          "alt": "The scheme's parabola aob constructed in the rectangle abcd, with the drip tray completed.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q3-c", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-surface-development-of-a-square-prism",
+    section: "Q3", questionRef: "2023 CL Q3(c)",
+    questionText: "Shown across is a box used to package the pods for the coffee machine.\nThe elevation, end view, and incomplete surface development of a similar box are shown below.\nThis box is based on a square-based prism and has the lid removed.\nA 3D graphic of this box is also shown.\nComplete the surface development of the box.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "stepping-out-down-correct", kind: "criterion", verbatim: "Stepping out/down correct distance (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "completion-7-lines-7", kind: "criterion", verbatim: "Completion – 7 lines (7 x 1 mark)", marks: 7, permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "fold-lines-3-x", kind: "criterion", verbatim: "Fold lines (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "circle-2-marks", kind: "criterion", verbatim: "Circle (2 marks)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The pod box and the 3D graphic of the box",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.8346,
+                            0.0891,
+                            0.9622,
+                            0.4691
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The elevation, end view and incomplete surface development of the box",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.492,
+                                  0.2019,
+                                  0.8312,
+                                  0.8195
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q3-c",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q3-c.png",
+          "srcHash": "2f47c176945b8833246ef0f2b53a3331",
+          "alt": "The scheme's completed surface development of the box, with the fold lines dashed and the circle in one face.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q3-d-i-ii-iii-iv", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-orthographic-views-and-true-shape",
+    section: "Q3", questionRef: "2023 CL Q3(d)(i)–(iv)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image shows the design of a similar coffee machine.\nDraw:",
+    questionText: "(i) An elevation in the direction of arrow A.\n(ii) A plan projected from the elevation.\n(iii) An end view in the direction of arrow B.\n(iv) In elevation, colour or shade the surface which is a true shape.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 42,
+    rows: [
+    { id: "5-vertical-lines-5", kind: "criterion", verbatim: "Elevation — 5 vertical lines (5 x 1 mark)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "5-horizontal-lines-5", kind: "criterion", verbatim: "Elevation — 5 horizontal lines (5 x 1 mark)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "1-sloping-line-1", kind: "criterion", verbatim: "Elevation — 1 sloping line (1 mark)", marks: 1 },
+    { id: "outline-6-lines-6", kind: "criterion", verbatim: "Plan — Outline – 6 lines (6 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "internal-lines-4-lines", kind: "criterion", verbatim: "Plan — Internal lines – 4 lines (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "hidden-detail-1-mark", kind: "criterion", verbatim: "Plan — Hidden detail (1 mark)", marks: 1 },
+    { id: "4-vertical-lines-4", kind: "criterion", verbatim: "End View — 4 vertical lines (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "4-horizontal-lines-4", kind: "criterion", verbatim: "End View — 4 horizontal lines (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "4-sloping-lines-4", kind: "criterion", verbatim: "End View — 4 sloping lines (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "semi-circle-2-marks", kind: "criterion", verbatim: "End View — Semi-circle (2 marks)", marks: 2 },
+    { id: "identification-of-true-shape", kind: "criterion", verbatim: "True Shape — Identification of true shape in elevation", marks: 3 },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The coffee machine design, with arrows A and B",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0319,
+                            0.2779,
+                            0.3459,
+                            0.6936
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q3-d-i-d-ii-d-iii-d-iv",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q3-d-i-d-ii-d-iii-d-iv.png",
+          "srcHash": "f0846f43a8bb184d56aa5439589c0476",
+          "alt": "The scheme's elevation in the direction of arrow A, the plan projected from it, the end view in the direction of arrow B, and the elevation with the true-shape surface shaded.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q4-a", topicId: "jc-graphics-3-0", conceptId: "jc-graphics-freehand-sketch-elevation",
+    section: "Q4", questionRef: "2023 CL Q4(a)",
+    questionText: "Shown below is a garden lantern.\nIn the space provided, draw a well-proportioned freehand sketch of the elevation of the lantern looking in the direction of arrow A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "sketch-6-marks", kind: "criterion", verbatim: "Sketch (6 marks)", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The garden lantern, with arrow A",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0378,
+                            0.1401,
+                            0.2217,
+                            0.405
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q4-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q4-a.png",
+          "srcHash": "a78fecdd202f36860ec0cd3cffc35549",
+          "alt": "The scheme's freehand sketch of the elevation of the lantern.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q4-b", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-tangents-and-points-of-contact",
+    section: "Q4", questionRef: "2023 CL Q4(b)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "Shown below is an outline drawing of a bulb to be used in the lantern.\nUsing the dimensions given, complete the drawing of the bulb on the given centreline.\nShow all construction lines and points of contact.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 13,
+    rows: [
+    { id: "3-lines-3-x", kind: "criterion", verbatim: "3 lines (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "r45-arcs-2-x", kind: "criterion", verbatim: "R45 arcs (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "locate-centre-of-r34", kind: "criterion", verbatim: "Locate centre of R34 arc (2 marks)", marks: 2 },
+    { id: "draw-r34-arc-2", kind: "criterion", verbatim: "Draw R34 arc (2 marks)", marks: 2 },
+    { id: "points-of-contact-2", kind: "criterion", verbatim: "Points of contact (2 marks)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The outline drawing of the bulb, with its dimensions",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0487,
+                            0.5855,
+                            0.2561,
+                            0.9062
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The given centreline and the base of the bulb",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.3359,
+                                  0.4976,
+                                  0.4425,
+                                  0.9192
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q4-b",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q4-b.png",
+          "srcHash": "7b5bc02c3a744650831dd68c20604bd9",
+          "alt": "The scheme's bulb drawn on the centreline, with the construction for the arc centres and the points of contact.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q4-c", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-perspective-drawing",
+    section: "Q4", questionRef: "2023 CL Q4(c)",
+    questionText: "Shown below is the incomplete perspective drawing of the lantern without the circular window.\nA 3D graphic is also shown. Complete the perspective drawing of the lantern.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "completion-10-lines-10", kind: "criterion", verbatim: "Completion – 10 lines (10 x 1 mark)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The incomplete perspective drawing with its two vanishing points, and the 3D graphic of the lantern",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.5189,
+                            0.1366,
+                            0.974,
+                            0.3919
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q4-c",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q4-c.png",
+          "srcHash": "31bce27c9c9a357ddb9553e3cd97f002",
+          "alt": "The scheme's completed perspective drawing of the lantern, with its lines run to VP1 and VP2.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q4-d-i-ii", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-indexing-and-true-length",
+    section: "Q4", questionRef: "2023 CL Q4(d)(i)–(ii)",
+    questionText: "Shown on the right is the roof of the garden lantern.\nThe roof is based on a square-based pyramid.\nShown below are the elevation and plan of the roof.\n(i) Complete the indexing of the elevation from the given plan.\n(ii) Find the true length of the line oc.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "correct-indexing-5-marks", kind: "criterion", verbatim: "Correct indexing (5 marks)", marks: 5 },
+    { id: "true-length-of-line", kind: "criterion", verbatim: "True length of line (3 marks)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The roof of the garden lantern",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.8203,
+                            0.4204,
+                            0.9723,
+                            0.5808
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The elevation and plan of the roof, with the plan lettered a, b, c, d and o",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.6331,
+                                  0.5701,
+                                  0.8573,
+                                  0.905
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q4-d-i-d-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q4-d-i-d-ii.png",
+          "srcHash": "4090167410a5846c6c42dfb9ad36923f",
+          "alt": "The scheme's elevation indexed d,a, c,b and o, and the plan with oc turned to find its true length.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q4-e", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-axonometric-projection",
+    section: "Q4", questionRef: "2023 CL Q4(e)",
+    questionText: "The axonometric axes required for the isometric projection of the garden lantern are shown.\nThe elevation, end view, and incomplete axonometric projection of the lantern are given.\nA 3D graphic of the lantern is also shown.\nComplete the axonometric projection of the lantern.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
+    rows: [
+    { id: "2-vertical-lines-2", kind: "criterion", verbatim: "2 vertical lines (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "4-horizontal-lines-4", kind: "criterion", verbatim: "4 horizontal lines (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "locate-apex-2-marks", kind: "criterion", verbatim: "Locate apex (2 marks)", marks: 2 },
+    { id: "4-sloping-lines-4", kind: "criterion", verbatim: "4 sloping lines (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "additional-points-on-curve", kind: "criterion", verbatim: "Additional points on curve in elevation (2 marks)", marks: 2 },
+    { id: "projection-of-points-to", kind: "criterion", verbatim: "Projection of points to axonometric (2 marks)", marks: 2 },
+    { id: "locate-points-for-curve", kind: "criterion", verbatim: "Locate points for curve in axonometric (2 marks)", marks: 2 },
+    { id: "draw-curve-2-marks", kind: "criterion", verbatim: "Draw curve (2 marks)", marks: 2 },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The axonometric axes, the elevation and end view, the incomplete projection and the 3D graphic of the lantern",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0621,
+                            0.1758,
+                            0.9505,
+                            0.8955
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q4-e",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q4-e.png",
+          "srcHash": "15f3d0abc8a61e9df908ce4590c5b410",
+          "alt": "The scheme's completed axonometric projection of the lantern, with the roof's apex and the circular window carried across from the elevation and end view.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q5-a", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-parts-of-an-ellipse",
+    section: "Q5", questionRef: "2023 CL Q5(a)",
+    stem: "The image below shows a toy submarine.\nThe body of the submarine is based on an ellipse.",
+    questionText: "The table below shows a number of parts of the ellipse indicated by arrows.\nComplete the table by matching each term with the correct letter.\nThe first term is completed for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "c", kind: "point", verbatim: "FOCAL POINTS — C", marks: 3 },
+    { id: "b", kind: "point", verbatim: "MAJOR AXIS — B", marks: 3 },
+    { id: "d", kind: "point", verbatim: "MINOR CIRCLE — D", marks: 3 },
+    { id: "a", kind: "point", verbatim: "MINOR AXIS — A", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The toy submarine",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.1579,
+                            0.114,
+                            0.3627,
+                            0.3468
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The table of terms, and the ellipses with the parts the arrows point to",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.0688,
+                                  0.4192,
+                                  0.4064,
+                                  0.9074
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q5-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q5-a.png",
+          "srcHash": "4e7d315a2827cce6bbf1227fbfbc9288",
+          "alt": "The scheme's table, each term matched with its letter.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q5-b", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-enlarging-a-design-in-a-square",
+    section: "Q5", questionRef: "2023 CL Q5(b)",
+    questionText: "Shown on the right is the outline of the periscope design inscribed in the square ABCD.\nDraw the enlarged design in the square ABCD below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 11,
+    rows: [
+    { id: "outline-2-marks-6", kind: "criterion", verbatim: "Outline (2 marks, 6 x 1 mark)", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "arc-3-marks", kind: "criterion", verbatim: "Arc (3 marks)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The periscope design in the square ABCD",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.838,
+                            0.0451,
+                            0.9656,
+                            0.2304
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The square ABCD to draw in",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.6205,
+                                  0.1496,
+                                  0.7943,
+                                  0.386
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q5-b",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q5-b.png",
+          "srcHash": "71fb562cd1b23f982f84e7bb3ede915b",
+          "alt": "The scheme's enlarged periscope design drawn in the square abcd.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q5-c", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-circles-on-a-regular-hexagon",
+    section: "Q5", questionRef: "2023 CL Q5(c)",
+    questionText: "Shown on the right is a design for a porthole window based on circles and a regular hexagon.\nThe incomplete drawing of a similar porthole window is shown below.\nComplete the drawing of the porthole window.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "construction-to-locate-centres", kind: "criterion", verbatim: "Construction to locate centres (5 marks)", marks: 5 },
+    { id: "circles-5-x-1", kind: "criterion", verbatim: "Circles (5 x 1 mark)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The design for the porthole window",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.8228,
+                            0.3943,
+                            0.9689,
+                            0.601
+                      ],
+                      "h": [
+                            [
+                                  0.8228,
+                                  0.3943,
+                                  0.8321,
+                                  0.4371
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The incomplete drawing of the porthole window",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.5432,
+                                  0.4988,
+                                  0.8497,
+                                  0.9276
+                            ],
+                            "h": [
+                                  [
+                                        0.8245,
+                                        0.4988,
+                                        0.8505,
+                                        0.6033
+                                  ]
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q5-c",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q5-c.png",
+          "srcHash": "1bb6544324cb067df843c39771e4d0ef",
+          "alt": "The scheme's completed porthole window, with the six small circles centred on the corners of a regular hexagon.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2023-cl-q5-d-i-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-ellipse-tangent-and-normal",
+    section: "Q5", questionRef: "2023 CL Q5(d)(i)–(ii)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "Shown on the right is a dimensioned drawing of the toy submarine.\nThe curve ABCD is an ellipse. AC is the major axis and BD is the minor axis of the ellipse.\nThe lines PT and RS are tangents to the ellipse at points P and R on the curve.\nThe line PQ is a normal to the tangent PT.\n(i) Given the lengths of the major axis AC and the minor axis BD below, draw the ellipse.\n(ii) Using the dimensions given, complete the drawing of the submarine.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 44,
+    rows: [
+    { id: "draw-major-circle-draw", kind: "criterion", verbatim: "Ellipse — Draw major circle, Draw minor circle (2, 2)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "locating-additional-points-on", kind: "criterion", verbatim: "Ellipse — Locating additional points on the curve (2, 2, 2)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "draw-curve", kind: "criterion", verbatim: "Ellipse — Draw Curve", marks: 4 },
+    { id: "correct-location-of-f", kind: "criterion", verbatim: "Tangents — Correct location of F₁ and F₂ (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "vertical-at-f-1", kind: "criterion", verbatim: "Tangents — Vertical at F₁ (1 mark)", marks: 1 },
+    { id: "tangent-construction-5-marks", kind: "criterion", verbatim: "Tangents — Tangent construction (5 marks)", marks: 5 },
+    { id: "tangents-2-x-2", kind: "criterion", verbatim: "Tangents — Tangents (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "normal-pq-2-marks", kind: "criterion", verbatim: "Tangents — Normal PQ (2 marks), R25 arc (2 marks), line (1 mark)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "r40-semi-circle-2", kind: "criterion", verbatim: "Completion — R40 semi-circle (2 marks), line (1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "r12-circles-1-x", kind: "criterion", verbatim: "Completion — R12 circles (1 x 1 mark, 2 x 2 marks)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The dimensioned drawing of the toy submarine",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.6448,
+                            0.057,
+                            0.9437,
+                            0.3444
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The major axis AC and the minor axis BD",
+                "pages": [
+                      10
+                ],
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.2149,
+                                  0.4703,
+                                  0.5911,
+                                  0.7933
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2023-CL-scheme-q5-d-i-d-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2023-CL-scheme-q5-d-i-d-ii.png",
+          "srcHash": "14074580d118a4018be25503cc361393",
+          "alt": "The scheme's completed submarine: the ellipse from its major and minor circles, the focal points F1 and F2, the tangents at P and R, the normal PQ and the circles.",
+          "attribution": "SEC Junior Cycle Graphics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
 ];

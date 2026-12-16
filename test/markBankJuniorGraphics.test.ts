@@ -33,6 +33,7 @@ const edges: Record<string, { edges: Record<string, number>; fills: boolean }> =
 
 // The scheme's total for each question, as it prints them.
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2023: { cards: 22, questions: [41, 24, 76, 62, 77] },
   2024: { cards: 26, questions: [26, 34, 81, 82, 57] },
   2025: { cards: 26, questions: [29, 32, 84, 43, 92] },
   2026: { cards: 28, questions: [36, 26, 65, 97, 56] },
@@ -40,6 +41,10 @@ const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
 
 // Parts that cannot be answered without an earlier part share one card (the join rule of 15 Dec 2026).
 const JOINS: Record<string, string> = {
+  'jc-graphics-2023-cl-q1-c-i-ii': '2023 CL Q1(c)(i)–(ii)',
+  'jc-graphics-2023-cl-q3-d-i-ii-iii-iv': '2023 CL Q3(d)(i)–(iv)',
+  'jc-graphics-2023-cl-q4-d-i-ii': '2023 CL Q4(d)(i)–(ii)',
+  'jc-graphics-2023-cl-q5-d-i-ii': '2023 CL Q5(d)(i)–(ii)',
   'jc-graphics-2024-cl-q1-c-i-ii': '2024 CL Q1(c)(i)–(ii)',
   'jc-graphics-2024-cl-q3-d-ii-iii': '2024 CL Q3(d)(ii)–(iii)',
   'jc-graphics-2024-cl-q3-e-i-ii-iii-iv': '2024 CL Q3(e)(i)–(iv)',
@@ -111,10 +116,14 @@ describe('Junior Cycle Graphics deck', () => {
   it('a printed count equal to its marks moves in ones', () => {
     const counted = authored.flatMap(card => card.rows
       .filter(row => /(?<![\w.=])(\d+) (?!marks?\b)[a-z]+/i.exec(row.verbatim)?.[1] === String(row.marks) && row.marks > 1)
-      .map(row => [card.id, row.verbatim, row.permittedMarks]));
-    expect(counted).toEqual([
-      ['jc-graphics-2026-cl-q3-c', 'Complete – 3 lines', [0, 1, 2, 3]],
-      ['jc-graphics-2024-cl-q3-b', '8 lines (8 marks)', [0, 1, 2, 3, 4, 5, 6, 7, 8]],
+      .map(row => ({ id: card.id, verbatim: row.verbatim, marks: row.marks, permitted: row.permittedMarks })));
+    for (const row of counted) {
+      expect(row.permitted, `${row.id}: ${row.verbatim}`).toEqual(Array.from({ length: row.marks + 1 }, (_, i) => i));
+    }
+    // The two the scheme prints without "(N x 1 mark)": the count alone says a mark a line.
+    expect(counted.filter(row => !/\(\d+ x \d+ marks?\)/.test(row.verbatim)).map(row => [row.id, row.verbatim])).toEqual([
+      ['jc-graphics-2026-cl-q3-c', 'Complete – 3 lines'],
+      ['jc-graphics-2024-cl-q3-b', '8 lines (8 marks)'],
     ]);
   });
 
@@ -132,7 +141,7 @@ describe('Junior Cycle Graphics deck', () => {
   // The scheme's finished drawing is the answer: it is drawn only after the reveal.
   it("the scheme's drawing is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
-    expect(keyed).toHaveLength(59);
+    expect(keyed).toHaveLength(78);
     for (const card of keyed) {
       const figure = figures[card.figureKey!];
       expect(figure, card.id).toBeDefined();

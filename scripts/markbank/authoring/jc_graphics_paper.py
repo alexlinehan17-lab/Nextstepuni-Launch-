@@ -38,7 +38,7 @@ COVER_TOTAL = re.compile(r'\b(\d{3}) marks\b')
 COLUMN = 596          # the right-hand column starts here
 FOOT = 780            # the page's running foot (page number, "Previous Page Running") sits below this
 ASK_MAX_X = 130       # ask lines start within this of the column's edge; lettering on a drawing sits further in
-FOLD = {'Ɵ': 'ti', 'Ʃ': 'tt', 'Ō': 'ft', 'ﬀ': 'ff', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬃ': 'ffi', 'ﬄ': 'ffl', '': ' ', '': '•', ' ': ' '}
+FOLD = {'Ɵ': 'ti', 'Ʃ': 'tt', 'ƫ': 'tti', 'Ō': 'ft', 'ﬀ': 'ff', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬃ': 'ffi', 'ﬄ': 'ffl', '': ' ', '': '•', ' ': ' '}
 
 
 def paper_path(year, level=LEVEL):

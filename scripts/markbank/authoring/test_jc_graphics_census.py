@@ -68,6 +68,26 @@ class JcGraphicsCensusTest(unittest.TestCase):
         deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-graphics.json')))
         self.assertEqual([c for c in deck if c['year'] == 2024], sorted(cards, key=lambda c: c['id']))
 
+    def test_2023_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_graphics('jc-graphics', 2023, 'common')
+        self.assertEqual(total, 280)
+        self.assertEqual(len(keys), 28)
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (1, 'b')), ['i', 'ii'])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (3, 'd')), ['i', 'ii', 'iii', 'iv'])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (5, 'd')), ['i', 'ii'])
+        # The 2023 paper sets "tti" as one ligature glyph ("sitting"); it is read as the three letters.
+        self.assertIn('sitting', texts[(1, 'd', None)])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2023-cl-paper.pdf'))
+
+    def test_2023_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2023)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 22)
+        self.assertEqual(sum(c['totalMarks'] for c in cards), 280)
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-graphics.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2023], sorted(cards, key=lambda c: c['id']))
+
     def test_a_tick_the_picture_does_not_name_is_refused(self):
         sit = json.load(open(os.path.join(C.SITTINGS, '2025.json')))
         for tamper in ('says', 'alt'):

@@ -1,4 +1,136 @@
 {
+ "2023 p10 0.215,0.470,0.591,0.793": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p10 0.645,0.057,0.944,0.344": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.049,0.233,0.475,0.370": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.329,0.565,0.526,0.903": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.550,0.744,0.972,0.928": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.653,0.280,0.883,0.580": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.813,0.062,0.969,0.273": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.898,0.572,0.966,0.698": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p4 0.038,0.257,0.501,0.419": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p4 0.065,0.590,0.470,0.928": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p4 0.293,0.086,0.501,0.254": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p4 0.540,0.209,0.699,0.392": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p4 0.578,0.686,0.879,0.869": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p5 0.076,0.735,0.214,0.894": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p5 0.079,0.100,0.461,0.362": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p5 0.144,0.447,0.385,0.557": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p5 0.266,0.678,0.486,0.918": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p5 0.492,0.202,0.831,0.820": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p5 0.835,0.089,0.962,0.469": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p6 0.032,0.278,0.346,0.694": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.038,0.140,0.222,0.405": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.049,0.586,0.256,0.906": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.336,0.498,0.443,0.919": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.519,0.137,0.974,0.392": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.633,0.570,0.857,0.905": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.820,0.420,0.972,0.581": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p8 0.062,0.176,0.951,0.895": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p9 0.069,0.419,0.406,0.907": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p9 0.158,0.114,0.363,0.347": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p9 0.543,0.499,0.850,0.928": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p9 0.621,0.150,0.794,0.386": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p9 0.823,0.394,0.969,0.601": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p9 0.838,0.045,0.966,0.230": {
+  "edges": {},
+  "fills": false
+ },
  "2024 p10 0.084,0.232,0.936,0.903": {
   "edges": {},
   "fills": false
@@ -388,6 +520,82 @@
   "fills": false
  },
  "2026 p9 0.771,0.055,0.961,0.430": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q1-a": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q1-c-i-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q1-d": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q2-a": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q2-c": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q2-d": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q3-a": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q3-b": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q3-c": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q3-d-i-d-ii-d-iii-d-iv": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q4-a": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q4-b": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q4-c": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q4-d-i-d-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q4-e": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q5-a": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q5-b": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q5-c": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2023-CL-scheme-q5-d-i-d-ii": {
   "edges": {},
   "fills": false
  },
