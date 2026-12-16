@@ -26556,7 +26556,7 @@
    ],
    "markingGuideNote": "",
    "practiceNotes": [
-    "One card for the whole question: (b), (c), (d), (e) and (f) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, (c) gets one mark out of 3, and (d), (e) and (f) each go in one band of their own grid.",
+    "One card for the whole question: (c), (d), (e) and (f) ask about what you name in (a) and (b). Mark each part on its own: the names in (a) and (b) earn their own marks, (c) gets one mark out of 3, and (d), (e) and (f) each go in one band of their own grid.",
     "(c): The scheme marks this answer by impression, out of the marks it prints, and prints no grid of bands: give your whole answer one mark. Its indicative material is examples of what can earn credit, not a checklist.",
     "(d), (e) and (f): The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
    ]
@@ -27408,7 +27408,7 @@
    ],
    "markingGuideNote": "",
    "practiceNotes": [
-    "One card for the whole question: (b), (c), (d), (e) and (f) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, and (c), (d), (e) and (f) each go in one band of their own grid.",
+    "One card for the whole question: (c), (d), (e) and (f) ask about what you name in (a) and (b). Mark each part on its own: the names in (a) and (b) earn their own marks, and (c), (d), (e) and (f) each go in one band of their own grid.",
     "(c) and (d): The scheme marks this answer on the table it prints: pick the one row that fits your whole answer.",
     "(e) and (f): The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
    ]
@@ -28017,7 +28017,7 @@
    ],
    "markingGuideNote": "",
    "practiceNotes": [
-    "One card for the whole question: (b), (c), (d) and (e) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, (c) gets one mark out of 5, (d) gets one mark out of 5, and (e) goes in one band of its own grid.",
+    "One card for the whole question: (c), (d) and (e) ask about what you name in (a) and (b). Mark each part on its own: the names in (a) and (b) earn their own marks, (c) gets one mark out of 5, (d) gets one mark out of 5, and (e) goes in one band of its own grid.",
     "(c) and (d): The scheme marks this answer by impression, out of the marks it prints, and prints no grid of bands: give your whole answer one mark. Its indicative material is examples of what can earn credit, not a checklist.",
     "(e): The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
    ]
@@ -28155,5 +28155,4025 @@
   "schemePages": [
    22
   ]
+ },
+ {
+  "id": "jc-english-2017-hl-q1",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2017 HL Q1",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-based-read-above-script-explain-whether",
+  "questionText": "Based on what you have read in the above script, explain whether you would or you would not like to listen to the entire documentary, Fantastic Beasts and the People who Love Them. Refer to aspects of the script to support your response.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "Fantastic Beasts and the People who Love Them",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1372,
+      0.9257,
+      0.8848
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.0762,
+      0.9257,
+      0.4489
+     ]
+    }
+   ],
+   "attribution": "Shane Dunphy, Fantastic Beasts and the People who Love Them. Transcript from RTÉ, Documentary on One. As printed in the SEC Junior Cycle English 2017 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 15,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 15.",
+     "maxMarks": 15,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "guidance": [
+      "Candidates are free to answer yes or no or a combination of both. Reward clear, focused and well expressed responses. Expect responses to be grounded in the transcript. Expect candidates to use supporting evidence from the text.",
+      "Indicative material:",
+      "Yes because –",
+      "- Interesting content",
+      "- Narrator seems like an interesting person",
+      "- Great sense of mystery arouses curiosity",
+      "- Like to see if he discovers anything",
+      "- Passage ends on a mystery, cliff hanger – entices you further",
+      "- Well put together",
+      "- Sound effects create intrigue",
+      "- Like a challenge",
+      "- Etc.",
+      "No because –",
+      "- Not interested in topic",
+      "- Don’t like fantasy",
+      "- Don’t like the narrator",
+      "- Agree with Marnie – they never find anything",
+      "- Clichéd",
+      "- Don’t believe in monsters",
+      "- Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        14,
+        15
+       ],
+       "guidance": [
+        "• Maintains focus on aspects of the transcript that would or would not make them want to listen to the entire documentary",
+        "• Develops ideas / thoughts",
+        "• Uses the transcript to illustrate ideas",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        9,
+        10,
+        11,
+        12,
+        13
+       ],
+       "guidance": [
+        "• Some loss of focus",
+        "• Limited development",
+        "• Some use of supporting ideas",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the question",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   6,
+   7
+  ]
+ },
+ {
+  "id": "jc-english-2017-hl-q2",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "A",
+  "questionRef": "2017 HL Q2",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-write-critical-analysis-poster-film-fantastic",
+  "questionText": "Write a critical analysis of the poster below for the film, Fantastic Beasts & Where To Find Them. In it you should consider:\n• The visual impact of the poster\nand\n• Whether or not the poster makes you want to see the film.",
+  "additionalTopicIds": [
+   "jc-english-1-6"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Poster",
+   "title": "Fantastic Beasts & Where To Find Them",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.0739,
+      0.2137,
+      0.9257,
+      0.8607
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle English 2017 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "rubric",
+  "totalMarks": 20,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 20.",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": [
+      "Expect candidates to analyse aspects of the poster for Fantastic Beasts & Where To Find Them. Candidates should deal with both of the given prompts but not necessarily equally. Allow for a global response where a candidate addresses both aspects simultaneously. Candidates may or may not want to see the film. Candidates are free to address other areas that they feel are appropriate to a piece of critical analysis. Reward clear, focused and well expressed responses.",
+      "Indicative material:",
+      "Visual Impact:",
+      "• Colour",
+      "• Areas of light / darkness",
+      "• Layout",
+      "• Characterisation / position of the character",
+      "• Other imagery – gothic / magical / fantastical",
+      "• Contrast",
+      "• Fonts",
+      "• Suggested, sinister presence",
+      "• The Ghostly Dogs",
+      "• Etc.",
+      "Whether the poster makes you want to see the film:",
+      "• Candidates are free to take either position",
+      "• Like / Don’t like fantasy content",
+      "• Imagery is / is not enticing / interesting",
+      "• Poster creates sense of the magical / imaginative",
+      "• Main character appeals / doesn’t appeal",
+      "• Like / don’t like the author / actor",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        19,
+        20
+       ],
+       "guidance": [
+        "• Analyses aspects of the poster’s visual impact and whether or not it would make them want to see the film",
+        "• High quality ideas and observations / interpretation of the visual",
+        "• Develops ideas / thoughts",
+        "• Uses detail from the poster to illustrate ideas",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ],
+       "guidance": [
+        "• Some loss of focus – description with limited analysis",
+        "• Limited development",
+        "• Some use of supporting reference",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the question",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   7,
+   8,
+   9
+  ]
+ },
+ {
+  "id": "jc-english-2017-hl-q3",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "B",
+  "questionRef": "2017 HL Q3(a)–(b)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-more-familiar-become-poem-deeper-understanding",
+  "questionText": "(a) ‘The more familiar you become with a poem, the deeper your understanding of that poem\nbecomes.’\nSelect a poem you have studied and explain how this statement applies to your\nunderstanding of this poem. Use the poem to support your ideas.\n(b) Identify at least two poetic techniques used in your chosen poem and explain how the poet makes effective use of these techniques in this poem. Support your ideas with reference to the poem.",
+  "kind": "rubric",
+  "totalMarks": 40,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "a-impression",
+     "label": "Mark by impression Ex 20",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": [
+      "(a) ‘The more familiar you become with a poem, the deeper your understanding of that poem\nbecomes.’\nSelect a poem you have studied and explain how this statement applies to your\nunderstanding of this poem. Use the poem to support your ideas.",
+      "Candidates are free to choose any poem. No marks are awarded explicitly for title / poet although error may impact upon your impression. Expect candidates to explain how their understanding of their chosen poem was enhanced over time and with a number of readings. Better candidates will show how deeper / more complex meaning / appreciation was achieved as the poem revealed itself through close reading. Candidates may explore the background to the poem as part of their deeper understanding but response should be grounded principally in the chosen poem. Reward the use of the text as support for ideas. Reward clear, focused, well expressed, well developed and supported responses.",
+      "Indicative material:",
+      "• Candidate may outline an initial interpretation",
+      "• Initial reading – superficial",
+      "• Over time more profound themes revealed",
+      "• Saw something not initially evident",
+      "• Poem elicited a different emotional response over time",
+      "• Reader’s perspective changes",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        19,
+        20
+       ],
+       "guidance": [
+        "• Analyses how a more profound /complex understanding of the poem was reached with greater engagement",
+        "• High quality ideas and observations / interpretation of the poem",
+        "• Develops ideas / thoughts",
+        "• Uses quotation to illustrate ideas",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ],
+       "guidance": [
+        "• Some loss of focus – drifting into summary",
+        "• Limited development",
+        "• Some use of supporting reference",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the question – heavily reliant on summary",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b-impression",
+     "label": "Mark by impression Ex 20.",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": [
+      "(b) Identify at least two poetic techniques used in your chosen poem and explain how the poet makes effective use of these techniques in this poem. Support your ideas with reference to the poem.",
+      "Expect candidates to identify at least two techniques used by the poet in their chosen poem and to discuss how these techniques were employed in an effective way by the poet. Weaker responses may not identify specific techniques. Reward knowledge of language techniques. Better responses will show an understanding of the relationship between language technique and meaning. Reward evidence of a deeper understanding of the impact of a poet’s language choices. Ideas should be supported with reference to the poem. Allow for a liberal interpretation of ‘effective’. The techniques may not be treated equally. Reward clear, focused, well expressed, well developed and supported responses, highly.",
+      "Indicative material:",
+      "Poet may employ",
+      "• Imagery",
+      "• Sound",
+      "• Assonance / Alliteration",
+      "• Personification",
+      "• Rhythm",
+      "• Rhyme",
+      "• Onomatopoeia",
+      "• Any other technique appropriate",
+      "• Etc.",
+      "…in an effective way."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        19,
+        20
+       ],
+       "guidance": [
+        "• Analyses how the poet uses at least two techniques in the chosen poem with effect.",
+        "• High quality ideas and observations",
+        "• Develops ideas / thoughts",
+        "• Uses quotation to illustrate ideas",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ],
+       "guidance": [
+        "• Some loss of focus – description with limited analysis",
+        "• Limited development",
+        "• Some use of supporting reference",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the question – heavily reliant on summary",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "One card for the whole question: (b) builds on your answer to (a). Mark each part on its own: (a) and (b) each go in one band of their own grid.",
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   9,
+   10,
+   11
+  ],
+  "qa": {
+   "gates": [
+    "parts-joined"
+   ]
+  }
+ },
+ {
+  "id": "jc-english-2017-hl-q4-a",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "B",
+  "questionRef": "2017 HL Q4(a)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-paul-collection-poems-will-published-summer",
+  "questionText": "Paul’s collection of poems will be published this summer.\nCorrect\nIncorrect",
+  "stem": "Indicate whether the use of apostrophes in each of the following sentences is:",
+  "kind": "question",
+  "questionChoices": [
+   "Correct",
+   "Incorrect"
+  ],
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-a-1",
+    "kind": "point",
+    "verbatim": "Correct",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2017-hl-q4-b",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "B",
+  "questionRef": "2017 HL Q4(b)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-difficult-understand-poems-were-written-before",
+  "questionText": "It’s difficult for me to understand poems that were written before my time.\nCorrect\nIncorrect",
+  "stem": "Indicate whether the use of apostrophes in each of the following sentences is:",
+  "kind": "question",
+  "questionChoices": [
+   "Correct",
+   "Incorrect"
+  ],
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-b-1",
+    "kind": "point",
+    "verbatim": "Correct",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2017-hl-q4-c",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "B",
+  "questionRef": "2017 HL Q4(c)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-correct-use-apostrophe-mystery",
+  "questionText": "The correct use of apostrophe’s is a mystery to me.\nCorrect\nIncorrect",
+  "stem": "Indicate whether the use of apostrophes in each of the following sentences is:",
+  "kind": "question",
+  "questionChoices": [
+   "Correct",
+   "Incorrect"
+  ],
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-c-1",
+    "kind": "point",
+    "verbatim": "Incorrect",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2017-hl-q4-d",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "B",
+  "questionRef": "2017 HL Q4(d)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-sun-was-magnificent-rays-were-sparkling",
+  "questionText": "The sun was magnificent, it’s rays were sparkling on the waves.\nCorrect\nIncorrect",
+  "stem": "Indicate whether the use of apostrophes in each of the following sentences is:",
+  "kind": "question",
+  "questionChoices": [
+   "Correct",
+   "Incorrect"
+  ],
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-d-1",
+    "kind": "point",
+    "verbatim": "Incorrect",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2017-hl-q4-e",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "B",
+  "questionRef": "2017 HL Q4(e)",
+  "topicId": "jc-english-2-3",
+  "conceptId": "jc-english-five-students-poems-will-printed-next",
+  "questionText": "Five students’ poems will be printed in the next newsletter.\nCorrect\nIncorrect",
+  "stem": "Indicate whether the use of apostrophes in each of the following sentences is:",
+  "kind": "question",
+  "questionChoices": [
+   "Correct",
+   "Incorrect"
+  ],
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-e-1",
+    "kind": "point",
+    "verbatim": "Correct",
+    "marks": 1
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2017-hl-q5",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "C",
+  "questionRef": "2017 HL Q5(a)–(e)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-word-best-describes-alonso-mood-start",
+  "questionText": "(a) Which word best describes Alonso’s mood at the start of the extract? (Lines 5‐11)\nA. Relieved\nB. Aggressive\nC. Disconsolate\n(b) Based on what you have read in the text and the extract above, which of the following characters are both villains?\nA. Alonso and Gonzalo\nB. Gonzalo and Antonio\nC. Antonio and Sebastian\n(c) Which one of the following is the best explanation of the lines,\n… they are oppressed with travel, they\nWill not, nor cannot, use such vigilance\nAs when they are fresh. (Lines 17‐19)?\nA. They are anxious to continue their journey.\nB. They are so tired that they can be easily caught off‐guard.\nC. With the Spirits’ help they are now prepared for anything.\n(d) Which one of the following is the best explanation of the lines,\nI cannot too much muse\nSuch shapes, such gesture, and such sound, expressing\n(Although they want the use of tongue) a kind\nOf excellent dumb discourse. (Lines 32‐35)?\nA. It’s remarkable how these forms can say so much without the use of speech.\nB. I don’t want to think about what I have just seen.\nC. I do not understand what these creatures mean at all.\n(e) Asides are used by Prospero in this extract. What is an aside?\nA. A position for an actor on the extreme left or right of the stage.\nB. Thoughts spoken out loud, largely for the benefit of the audience.\nC. A group of characters who comment on the action in a drama.",
+  "stem": "In the case of each of the following, write the letter corresponding to the correct answer in the appropriate box.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "The Tempest",
+   "pages": [
+    16,
+    17,
+    18
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.0739,
+      0.1235,
+      0.9257,
+      0.8789
+     ]
+    },
+    {
+     "p": 17,
+     "r": [
+      0.0739,
+      0.0701,
+      0.9257,
+      0.899
+     ]
+    },
+    {
+     "p": 18,
+     "r": [
+      0.0739,
+      0.0701,
+      0.9257,
+      0.4299
+     ]
+    }
+   ],
+   "attribution": "William Shakespeare, The Tempest (Arden). As printed in the SEC Junior Cycle English 2017 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  },
+  "schemePages": [
+   13
+  ],
+  "partChoices": [
+   {
+    "part": "a",
+    "options": [
+     "A. Relieved",
+     "B. Aggressive",
+     "C. Disconsolate"
+    ]
+   },
+   {
+    "part": "b",
+    "options": [
+     "A. Alonso and Gonzalo",
+     "B. Gonzalo and Antonio",
+     "C. Antonio and Sebastian"
+    ]
+   },
+   {
+    "part": "c",
+    "options": [
+     "A. They are anxious to continue their journey.",
+     "B. They are so tired that they can be easily caught off‐guard.",
+     "C. With the Spirits’ help they are now prepared for anything."
+    ]
+   },
+   {
+    "part": "d",
+    "options": [
+     "A. It’s remarkable how these forms can say so much without the use of speech.",
+     "B. I don’t want to think about what I have just seen.",
+     "C. I do not understand what these creatures mean at all."
+    ]
+   },
+   {
+    "part": "e",
+    "options": [
+     "A. A position for an actor on the extreme left or right of the stage.",
+     "B. Thoughts spoken out loud, largely for the benefit of the audience.",
+     "C. A group of characters who comment on the action in a drama."
+    ]
+   }
+  ],
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "markingGuideNote": "",
+   "criteria": [
+    {
+     "id": "question",
+     "label": "Question 5",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "(a) Which word best describes Alonso’s mood at the start of the extract? (Lines 5-11)",
+      "C. Disconsolate",
+      "(b) Based on what you have read in the text and the extract above, which of the following characters are both villains?",
+      "C. Antonio and Sebastian",
+      "(c) Which one of the following is the best explanation of the lines, … they are oppressed with travel, they Will not, nor cannot, use such vigilance As when they are fresh. (Lines 17-19)?",
+      "B. They are so tired that they can be easily caught off‐guard.",
+      "(d) Which one of the following is the best explanation of the lines, I cannot too much muse Such shapes, such gesture, and such sound, expressing (Although they want the use of tongue) a kind Of excellent dumb discourse. (Lines 32-35)",
+      "A. It’s remarkable how these forms can say so much without the use of speech.",
+      "(e) Asides are used by Prospero in this extract. What is an aside?",
+      "B. Thoughts spoken out loud, largely for the benefit of the audience."
+     ]
+    }
+   ],
+   "practiceNotes": [
+    "One card for the whole question: the scheme prints 10 marks for Question 5 and no mark for each part. Check your answers against the lettered answers, then give the question one mark out of 10."
+   ]
+  },
+  "additionalTopicIds": [
+   "jc-english-1-5"
+  ]
+ },
+ {
+  "id": "jc-english-2017-hl-q6",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "C",
+  "questionRef": "2017 HL Q6",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-magical-world-depicted-tempest-creates-opportunities",
+  "questionText": "The magical world depicted in The Tempest, creates opportunities for a director to stage the play in an imaginative way. Based on your reading of the above extract from The Tempest (Pages 17‐18), explain two things a director could do to stage this extract from the play in an imaginative way.",
+  "additionalTopicIds": [
+   "jc-english-1-5"
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "The Tempest",
+   "pages": [
+    16,
+    17,
+    18
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.0739,
+      0.1235,
+      0.9257,
+      0.8789
+     ]
+    },
+    {
+     "p": 17,
+     "r": [
+      0.0739,
+      0.0701,
+      0.9257,
+      0.899
+     ]
+    },
+    {
+     "p": 18,
+     "r": [
+      0.0739,
+      0.0701,
+      0.9257,
+      0.4299
+     ]
+    }
+   ],
+   "attribution": "William Shakespeare, The Tempest (Arden). As printed in the SEC Junior Cycle English 2017 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 20,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 20.",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": [
+      "Expect candidates to engage with aspects of staging and / or performance. Reward the demonstration of knowledge in relation to stagecraft. Allow a broad interpretation of ‘in an imaginative way’. Expect candidates to offer two suggestions related to the material in the extract. Candidates may not treat both equally. Reward innovative and original ideas that attempt to address some of the challenges presented by the content of this extract. Reward clear, focused and well expressed responses. Reward responses that explore the dramatic impact of the suggestions.",
+      "Indicative material:",
+      "A director could use:",
+      "• Various technologies to project imagery",
+      "• Lighting to control what the audience is seeing",
+      "• Interesting / innovative set design",
+      "• Movement / dance",
+      "• Musical / sound effects",
+      "• Costuming",
+      "• Mechanical interventions",
+      "• Suggestions could inform the action / characterisation / mood",
+      "• Props",
+      "• Etc.",
+      "All to address the magical content of the scene and how to stage it in an imaginative way."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        19,
+        20
+       ],
+       "guidance": [
+        "• Explains two imaginative approaches to staging the extract.",
+        "• High quality ideas and observations",
+        "• Develops ideas / thoughts",
+        "• Uses quotation to illustrate ideas",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ],
+       "guidance": [
+        "• Some loss of focus on staging",
+        "• Limited development",
+        "• Some use of supporting reference",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   14,
+   15
+  ]
+ },
+ {
+  "id": "jc-english-2017-hl-q7",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "C",
+  "questionRef": "2017 HL Q7",
+  "topicId": "jc-english-1-2",
+  "conceptId": "jc-english-select-character-shakespearean-play-studied-list",
+  "questionText": "Select one character from a Shakespearean play you have studied and list five adjectives that identify this character’s essential qualities.",
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": [
+      "(5 × 1 marks)",
+      "Expect candidates to nominate five adjectives that describe their chosen character’s essential qualities. Qualities may be positive or negative. Discriminate between character qualities and physical attributes."
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme prints (5 × 1 marks): 1 mark for each answer that fits its guidance, up to 5."
+   ]
+  },
+  "schemePages": [
+   15
+  ]
+ },
+ {
+  "id": "jc-english-2017-hl-q8",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "C",
+  "questionRef": "2017 HL Q8",
+  "topicId": "jc-english-1-2",
+  "conceptId": "jc-english-choose-qualities-identified-list-above-explain",
+  "questionText": "Question 7\nSelect one character from a Shakespearean play you have studied and list five adjectives that identify this character’s essential qualities.\n\nQuestion 8\nChoose one of the qualities identified in your list above. Explain how at least two key moments from the play highlight this quality in your chosen character. Use your knowledge of the play to justify your viewpoints.",
+  "kind": "rubric",
+  "totalMarks": 20,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": [
+      "Expect candidates to explain how at least two key moments in their chosen play demonstrate that their nominated character possesses the quality they have proposed. Candidates should only choose one character quality. Candidates should discuss at least two moments. They may refer to more. The key moments may not be treated equally. Reward clear, focused, well expressed, well developed and supported responses, highly. Allow a broad interpretation of ‘key moments’. Material offered will depend on the character / plays chosen. Expect the material to clearly demonstrate the nominated quality in the chosen character."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        19,
+        20
+       ],
+       "guidance": [
+        "• Analyses how the key moments they have chosen illustrate the character quality they have nominated from their list",
+        "• High quality ideas and observations",
+        "• Develops ideas / thoughts",
+        "• Uses quotation and reference to illustrate ideas",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ],
+       "guidance": [
+        "• Some loss of focus – Lapses into summary",
+        "• Limited development",
+        "• Some use of supporting reference",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the question – heavily relies on summary",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   15,
+   16
+  ]
+ },
+ {
+  "id": "jc-english-2017-hl-q9",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "C",
+  "questionRef": "2017 HL Q9",
+  "topicId": "jc-english-1-2",
+  "conceptId": "jc-english-film-version-being-made-shakespearean-play",
+  "questionText": "A film version is being made of the Shakespearean play you have studied. What would you include on a poster advertising the film, to represent what you think is important in the play and to create a sense of anticipation for its upcoming release? Explain your decisions with reference to the play.",
+  "kind": "rubric",
+  "totalMarks": 20,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": [
+      "Candidates should make suggestions as to what they think would be appropriate to put on a poster advertising their chosen Shakespearean play. Reward clear, focused, well expressed, well developed and supported responses, highly. Candidates are free to suggest anything they feel is relevant in their answer. Emphasis should be placed on why a candidate feels their suggestions are important in the play. Allow for a concrete / abstract approach. Allow for a collage approach. Reward answers that explore the idea that their suggestions for the poster would create a sense of anticipation for a film.",
+      "Indicative material:",
+      "• Visual images",
+      "• Dominant characters",
+      "• Text",
+      "• Dominant colours",
+      "• Shading",
+      "• Aspects that create a particular mood",
+      "• Responses could include taglines / slogan",
+      "• Responses could include quotes",
+      "• Responses could suggest ratings",
+      "• Etc.",
+      "All should link to their studied text and help to generate interest in the film."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        19,
+        20
+       ],
+       "guidance": [
+        "• Suggests content for the film poster and explains why it is important and how it would create anticipation for the film.",
+        "• High quality ideas and observations",
+        "• Develops ideas / thoughts",
+        "• Uses quotation to illustrate ideas",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ],
+       "guidance": [
+        "• Some loss of focus – description with limited analysis",
+        "• Limited development",
+        "• Some use of supporting reference",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   16,
+   17
+  ]
+ },
+ {
+  "id": "jc-english-2017-hl-q10",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "higher",
+  "section": "D",
+  "questionRef": "2017 HL Q10",
+  "topicId": "jc-english-2-1",
+  "conceptId": "jc-english-study-word-cloud-printed-complete-task",
+  "questionText": "Study the Word Cloud printed below. Complete the task that follows.\n\nUsing one or more of the words or phrases from the Word Cloud above, write the dialogue for a scene in a TV drama where an adult confronts a teenager or a teenager confronts an adult. Your dialogue may be serious or humorous or both. You may refer to location, the use of special effects and make suggestions for movement in your script. Indicate each speaker on the left‐hand side of the page.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Word Cloud",
+   "title": "Word Cloud",
+   "pages": [
+    27
+   ],
+   "regions": [
+    {
+     "p": 27,
+     "r": [
+      0.0739,
+      0.1936,
+      0.9257,
+      0.5861
+     ]
+    }
+   ],
+   "attribution": "State Examinations Commission. As printed in the SEC Junior Cycle English 2017 Higher Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "rubric",
+  "totalMarks": 25,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 25",
+     "maxMarks": 25,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ],
+     "guidance": [
+      "Expect candidates to write in dialogue format. Candidates may also refer to location, action, effects and movement. Candidate should use one, some or all of the words / phrases in the word cloud. The content of the script should involve confrontation at some level between a teenager and an adult. Reward originality, creativity and well written, developed dialogue. Allow for humorous and / or serious approaches. Allow that humour is subjective. The task requires that they write the dialogue for a scene; in this respect reward writing where there is a sense of a coherent unit. Allow for a broad range of approaches to this task."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        24,
+        25
+       ],
+       "guidance": [
+        "• Writes a coherent scene in script format where a confrontation takes place between a teenager/s and an adult/s.",
+        "• High quality ideas and observations",
+        "• Creates effective dialogue",
+        "• Has a strong sense of register / audience",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+       ],
+       "guidance": [
+        "• Scene lacks focus or completeness",
+        "• Dialogue not entirely fluent",
+        "• Limited sense of register / audience",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task",
+        "• Dialogue unconvincing",
+        "• Little sense of register / audience",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   17,
+   18
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q1-a",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2017 OL Q1(a)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-did-dublin-teenager-film-sing-street",
+  "questionText": "Why did the Dublin teenager in the film Sing Street form a band?\nA. To impress a girl\nB. To make money\nC. Because he was bored\nD. Because he liked U2",
+  "stem": "Base your answers on the text printed above. Place the correct letter in the box provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "Sing Street",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1175,
+      0.9257,
+      0.9027
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.064,
+      0.9257,
+      0.5837
+     ]
+    }
+   ],
+   "attribution": "Interview with John Carney. As printed in the SEC Junior Cycle English 2017 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "A. To impress a girl",
+   "B. To make money",
+   "C. Because he was bored",
+   "D. Because he liked U2"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-a-1",
+    "kind": "point",
+    "verbatim": "A. To impress a girl",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2017-ol-q1-b",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2017 OL Q1(b)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-when-john-carney-was-auditioning-actors",
+  "questionText": "When John Carney was auditioning actors for his film, what was he was looking for ‘most of all’?\nA. Kids with musical talent\nB. Handsome kids\nC. Kids from Dublin\nD. Kids who could make him laugh",
+  "stem": "Base your answers on the text printed above. Place the correct letter in the box provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "Sing Street",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1175,
+      0.9257,
+      0.9027
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.064,
+      0.9257,
+      0.5837
+     ]
+    }
+   ],
+   "attribution": "Interview with John Carney. As printed in the SEC Junior Cycle English 2017 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "A. Kids with musical talent",
+   "B. Handsome kids",
+   "C. Kids from Dublin",
+   "D. Kids who could make him laugh"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-b-1",
+    "kind": "point",
+    "verbatim": "D. Kids who could make him laugh",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2017-ol-q1-c",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2017 OL Q1(c)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-was-name-earlier-film-john-carney",
+  "questionText": "What was the name of the earlier film that John Carney directed?\nA. The Commitments\nB. Once\nC. Frozen\nD. The American Dream",
+  "stem": "Base your answers on the text printed above. Place the correct letter in the box provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "Sing Street",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1175,
+      0.9257,
+      0.9027
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.064,
+      0.9257,
+      0.5837
+     ]
+    }
+   ],
+   "attribution": "Interview with John Carney. As printed in the SEC Junior Cycle English 2017 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "A. The Commitments",
+   "B. Once",
+   "C. Frozen",
+   "D. The American Dream"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-c-1",
+    "kind": "point",
+    "verbatim": "B. Once",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2017-ol-q1-d",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2017 OL Q1(d)",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-difference-between-band-commitments-band-sing",
+  "questionText": "What is the difference between the band in The Commitments and the band in Sing Street?\nA. The band in The Commitments was American\nB. The band in Sing Street wrote their own songs\nC. The band in The Commitments wrote their own songs\nD. The band in The Commitments admired U2",
+  "stem": "Base your answers on the text printed above. Place the correct letter in the box provided.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "Sing Street",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1175,
+      0.9257,
+      0.9027
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.064,
+      0.9257,
+      0.5837
+     ]
+    }
+   ],
+   "attribution": "Interview with John Carney. As printed in the SEC Junior Cycle English 2017 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "A. The band in The Commitments was American",
+   "B. The band in Sing Street wrote their own songs",
+   "C. The band in The Commitments wrote their own songs",
+   "D. The band in The Commitments admired U2"
+  ],
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-d-1",
+    "kind": "point",
+    "verbatim": "B. The band in Sing Street wrote their own songs",
+    "marks": 5
+   }
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  }
+ },
+ {
+  "id": "jc-english-2017-ol-q2",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2017 OL Q2",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-were-members-helpful-john-carney-when",
+  "questionText": "How were the members of U2 helpful to John Carney when he was writing and directing the film Sing Street?",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section A",
+   "title": "Sing Street",
+   "pages": [
+    3,
+    4
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.0739,
+      0.1175,
+      0.9257,
+      0.9027
+     ]
+    },
+    {
+     "p": 4,
+     "r": [
+      0.0739,
+      0.064,
+      0.9257,
+      0.5837
+     ]
+    }
+   ],
+   "attribution": "Interview with John Carney. As printed in the SEC Junior Cycle English 2017 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 10",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Expect candidates to explain how U2 helped John Carney during the making of the film. Candidates may explain one or more reasons in answering. Reward clear, focused and developed ideas.",
+      "Indicative material:",
+      "Helped by,",
+      "• Pitching story ideas",
+      "• Talking about bands in the '80s",
+      "• Talking about youth, I’d be a fool not to pick their brains.",
+      "• Bono could give a good idea of what it’s like to succeed as a band",
+      "• They set up the ultimate pop band",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        10
+       ],
+       "guidance": [
+        "• Maintains focus on how helpful U2 were to John Carney throughout",
+        "• Develops thoughts",
+        "• Uses the passage to illustrate ideas",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        6,
+        7,
+        8,
+        9
+       ],
+       "guidance": [
+        "• Some loss of focus",
+        "• Limited development",
+        "• Some use of supporting ideas",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the question",
+        "• Ideas undeveloped",
+        "• Ideas unsupported",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   6,
+   7
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q3",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "A",
+  "questionRef": "2017 OL Q3(a)–(e)",
+  "topicId": "jc-english-1-2",
+  "conceptId": "jc-english-name-film-play-studied",
+  "questionText": "(a) Name the film or play that you studied:\n(b) Name an important character from your chosen film or play:\n(c) Describe a key moment in the film or play where your named character plays a significant role.\n(d) Did you like or dislike what your named character did in the key moment you have described? Give a reason for your answer.\n(e) Give one piece of advice to an actor playing the part of your named character, about how he or she should act during this key moment. Why do you think this piece of advice would help the actor to play the part well?",
+  "stem": "You have been given the job of directing a film or play that you studied.",
+  "kind": "rubric",
+  "totalMarks": 20,
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  },
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "a-1",
+     "label": "Name the film or play that you studied",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": []
+    },
+    {
+     "id": "b-1",
+     "label": "Name an important character from your chosen film or play.",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": []
+    },
+    {
+     "id": "c-impression",
+     "label": "Mark by Impression Ex 6.",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": [
+      "(c) Describe a key moment in the film or play where your chosen character plays a significant role.",
+      "Expect candidates to write a clear description of a key moment chosen from their play or film when their nominated character has an important role to play. Reward clarity and accuracy. Allow for a broad interpretation of key moment."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "• Candidate writes a clear description of the moment when their nominated character plays an important role.",
+        "• Response gives a sense of the moment being significant for some reason",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Response loses focus on the key moment and the role their character plays in it.",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the question.",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-impression",
+     "label": "Mark by Impression Ex 6.",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": [
+      "(d) Did you like or dislike what your chosen character did in the key moment you have described? Give a reason for your answer.",
+      "Candidates are free to say that they liked or disliked what their chosen character did in the key moment. Reward focus and clarity. Expect candidates to give a reason for their point of view."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "• Candidate clearly states why they liked or disliked what their chosen character did in the key moment.",
+        "• Response is well developed",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Response loses focus on task",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the question.",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e-impression",
+     "label": "Mark by Impression Ex 6.",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": [
+      "(e) Give one piece of advice to the actor playing the part of your named character, about how he or she should act during this key moment. Why do you think this piece of advice would help the actor to play the part well?",
+      "Candidates should make a suggestion to the actor playing the part of the nominated character from their play or film about how he or she should perform the role of the character in the key moment. Reward an awareness of aspects of performance. Allow for the inclusion of other theatrical, filmic techniques, as long as they are linked to performance, e.g. props, costume, lighting, effects, etc. Allow that there are differences between how an actor performs for film and how an actor performs for stage drama. Allow discussion in both areas.",
+      "Indicative material:",
+      "• Suggestions re movement",
+      "• Suggestions re gestures / expressions",
+      "• Suggestions re use of props",
+      "• Suggestions re line delivery",
+      "• Emotional displays",
+      "• Interactions with others",
+      "• All above could make the performance more convincing",
+      "• Could highlight an important aspect of the character",
+      "• Could help performer to engage with audience",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "• Candidate explains how the advice they give about how their actor acts helps the actor to play the part well",
+        "• Response is well developed",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Response loses focus on task",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the question.",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "One card for the whole question: (c), (d) and (e) ask about what you name in (a) and (b). Mark each part on its own: the names in (a) and (b) earn their own marks, and (c), (d) and (e) each go in one band of their own grid.",
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   7,
+   8,
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-english-1-4"
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q4",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2017 OL Q4",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-describe-happens-first-four-frames-story",
+  "questionText": "Describe what happens in the first four frames of this story (page 9).",
+  "additionalTopicIds": [
+   "jc-english-1-6"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "American Born Chinese",
+   "pages": [
+    9,
+    10,
+    11
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.0739,
+      0.1295,
+      0.9257,
+      0.8527
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.0739,
+      0.171,
+      0.9257,
+      0.7696
+     ]
+    },
+    {
+     "p": 11,
+     "r": [
+      0.0739,
+      0.177,
+      0.9257,
+      0.7672
+     ]
+    }
+   ],
+   "attribution": "Gene Luen Yang: American Born Chinese. As printed in the SEC Junior Cycle English 2017 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 10",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Candidates should give a clear description of what occurs in the first four frames of the novel. They may give a factual account of each frame or an insightful interpretation of events in the frames as a whole. Candidates are free to use the written and the visual elements of the text. Reward clarity, focus, accuracy, coherence and attention to detail. Good responses will observe finer details from the text."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        10
+       ],
+       "guidance": [
+        "• Candidate gives a clear description of what happens in the first four frames of the story.",
+        "• Candidate explores detail in terms of both visual and textual aspects of the story",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        6,
+        7,
+        8,
+        9
+       ],
+       "guidance": [
+        "• Candidate’s description is not entirely clear, perhaps some confusion.",
+        "• Candidate’s response lacks detail or depth",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Candidate’s account of what happens is incorrect or confused",
+        "• Candidate’s response is short and superficial",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   10
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q5",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2017 OL Q5",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-look-frames-two-words-think-best",
+  "questionText": "Look at frames 8 and 9. Which one of the following two words do you think best describes Wei‐Chen’s reaction when Jin tells him about Amelia?\n• Mean\nor\n• Funny\nGive a reason for your answer.",
+  "additionalTopicIds": [
+   "jc-english-1-6"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "American Born Chinese",
+   "pages": [
+    9,
+    10,
+    11
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.0739,
+      0.1295,
+      0.9257,
+      0.8527
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.0739,
+      0.171,
+      0.9257,
+      0.7696
+     ]
+    },
+    {
+     "p": 11,
+     "r": [
+      0.0739,
+      0.177,
+      0.9257,
+      0.7672
+     ]
+    }
+   ],
+   "attribution": "Gene Luen Yang: American Born Chinese. As printed in the SEC Junior Cycle English 2017 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by Impression Ex 5 marks using the marks as outlined in Table 1",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "guidance": [
+      "Candidates are free to choose either option. Candidates should outline a reason for their choice. Reward clarity and focus."
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   11
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q6",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2017 OL Q6",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-look-next-frame-story-shows-jin",
+  "questionText": "Look at the next frame in the story which shows Jin lying in bed the night he has discovered that his friend Wei‐Chen now has a girlfriend. Fill in the thought box with what you think Jin may have been thinking.",
+  "additionalTopicIds": [
+   "jc-english-1-6"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Question 6",
+   "title": "the next frame in the story",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.0739,
+      0.0523,
+      0.9257,
+      0.8884
+     ]
+    }
+   ],
+   "attribution": "Gene Luen Yang: American Born Chinese. As printed in the SEC Junior Cycle English 2017 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex10.",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Expect candidates to imagine what Jin might be thinking in light of his friend’s actions. Allow for a wide variety of responses. Expect candidates to use the first person. Reward clarity and coherence. Reward an appropriate register. Candidates may use colloquial language. Candidates may rely heavily on the stimulus material and / or may depart from the material in imagining what the character could be thinking. Allow for a variety of moods."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        10
+       ],
+       "guidance": [
+        "• Candidates clearly enters the thought process of Jin on the night in question",
+        "• Candidate’s response is original, clever, humorous, creative",
+        "• Candidate shows an awareness of register in the context of the task",
+        "• Candidate utilises the stimulus effectively",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        6,
+        7,
+        8,
+        9
+       ],
+       "guidance": [
+        "• Candidate’s stays on task but shows limited evidence of original or creative thinking, adequate response",
+        "• Candidate shows limited awareness of register in the context of the task",
+        "• Candidate’s response lacks detail or depth",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Candidate shows little understanding of the task and / or the material",
+        "• Candidate shows no awareness of register in the context of the task",
+        "• Candidate’s response is short and superficial",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   11,
+   12
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q7",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2017 OL Q7",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-extract-graphic-novel-graphic-novels-use",
+  "questionText": "This is an extract from a graphic novel. Graphic novels use a mixture of pictures and text to tell a story. Do you like this way of telling a story? Give a reason for your answer.",
+  "additionalTopicIds": [
+   "jc-english-1-6"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "American Born Chinese",
+   "pages": [
+    9,
+    10,
+    11
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.0739,
+      0.1295,
+      0.9257,
+      0.8527
+     ]
+    },
+    {
+     "p": 10,
+     "r": [
+      0.0739,
+      0.171,
+      0.9257,
+      0.7696
+     ]
+    },
+    {
+     "p": 11,
+     "r": [
+      0.0739,
+      0.177,
+      0.9257,
+      0.7672
+     ]
+    }
+   ],
+   "attribution": "Gene Luen Yang: American Born Chinese. As printed in the SEC Junior Cycle English 2017 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by Impression Ex 5 marks using the marks as outlined in Table 2",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "guidance": [
+      "Candidates are free to like or to dislike the genre. They should give a reason for their response. Allow for a range of responses.",
+      "Indicative material:",
+      "• Pictures add to / detract from the story",
+      "• Pictures are funny",
+      "• Prefer picture stories",
+      "• Get the best of both worlds",
+      "• Don’t like a lot of writing",
+      "• Don’t usually like reading, this would encourage me to read",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   12
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q8",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "B",
+  "questionRef": "2017 OL Q8(a)–(e)",
+  "topicId": "jc-english-1-1",
+  "conceptId": "jc-english-name-novel-short-story",
+  "questionText": "(a) Name of novel or short story:\n(b) Author:\n(c) Describe a moment in the story that you particularly enjoyed reading.\n(d) Why did you enjoy your chosen moment? Give reasons for your answer.\n(e) Do you think the author is a good writer? Give reasons for your answer.",
+  "stem": "Choose a novel or a short story you have studied.",
+  "kind": "rubric",
+  "totalMarks": 30,
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  },
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "a-1",
+     "label": "Name of novel or short story",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": [
+      "(a) Name of novel or short story:"
+     ]
+    },
+    {
+     "id": "b-1",
+     "label": "Author",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": [
+      "(b) Author:"
+     ]
+    },
+    {
+     "id": "c-impression",
+     "label": "Mark by impression Ex 8.",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "(c) Describe a moment in the story that you particularly enjoyed reading.",
+      "Expect candidates to give a clear description of the moment that they have chosen. Reward clarity, coherence and good expression. Allow for a broad interpretation of a moment."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        8
+       ],
+       "guidance": [
+        "• Candidate writes a clear description of what happens in their chosen moment",
+        "• Response is detailed",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        4,
+        5,
+        6,
+        7
+       ],
+       "guidance": [
+        "• Response loses focus on task",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the task.",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-impression",
+     "label": "Mark by impression Ex 10.",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "(d) Why did you enjoy your chosen moment? Give reasons for your answer.",
+      "Expect candidates to explain what aspect/s of the moment they have chosen, they enjoyed. They should explain and give more than one reason for their choice."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        10
+       ],
+       "guidance": [
+        "• Candidate clearly outlines the reasons why he/she enjoyed the moment chosen",
+        "• Response is developed, points of view are explained",
+        "• Response is supported by reference to the text",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        6,
+        7,
+        8,
+        9
+       ],
+       "guidance": [
+        "• Candidate partially addresses the task",
+        "• Response is developed to some degree",
+        "• Little or no supporting material is used",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Candidate’s response is confused and has little focus",
+        "• Response is not developed",
+        "• No supporting material is used – candidate may rely on summary without answering the question",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e-impression",
+     "label": "Mark by impression Ex 10.",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "(e) Do you think the author is a good writer? Give reasons for your answer.",
+      "Candidates are free to say yes or no in response. Candidates may also argue that the author’s writing had both strengths and weaknesses. Candidates must give more than one reason in their answer. Candidates are free to discuss both content and the style of writing in their chosen story. Reward clarity, focus, coherence and well expressed ideas.",
+      "Indicative material:",
+      "• Writer had interesting ideas, themes",
+      "• Writer created interesting characters",
+      "• Could empathise with character or events",
+      "• Interesting relationships",
+      "• Descriptive writing",
+      "• Boring, not something I’m interested in",
+      "• Un/Believable Story / characters",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        10
+       ],
+       "guidance": [
+        "• Candidate clearly explains why he / she believes that the writer is a good or bad writer",
+        "• Ideas are developed in some detail",
+        "• Response is supported by reference to the text",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        6,
+        7,
+        8,
+        9
+       ],
+       "guidance": [
+        "• Candidate loses focus on the task",
+        "• Response is developed to some degree",
+        "• Little or no supporting material is used",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Candidate’s response is confused and has little focus",
+        "• Response is not developed",
+        "• No supporting material is used – candidate may rely on summary without answering the question",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "One card for the whole question: (c), (d) and (e) ask about what you name in (a) and (b). Mark each part on its own: the names in (a) and (b) earn their own marks, and (c), (d) and (e) each go in one band of their own grid.",
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q9",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2017 OL Q9",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-broadsheet-tabloid-newspaper-reports-above-about",
+  "questionText": "The broadsheet and tabloid newspaper reports above are about the same event. State in one sentence what that event was.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "two newspaper reports",
+   "pages": [
+    18,
+    19
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.0739,
+      0.1152,
+      0.9257,
+      0.8694
+     ]
+    },
+    {
+     "p": 19,
+     "r": [
+      0.0739,
+      0.0546,
+      0.9257,
+      0.3539
+     ]
+    }
+   ],
+   "attribution": "The Irish Times, The Irish Daily Star. As printed in the SEC Junior Cycle English 2017 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by Impression Ex 5 marks using the marks as outlined in Table 3.",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "guidance": [
+      "Candidates should explain clearly what the reports are concerned with. Candidates must use a proper sentence for full marks.",
+      "The event was the defeat, by Ireland, of Italy in the Euro 2016 football tournament held in France or Robbie Brady scoring a goal for Ireland against Italy."
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   15,
+   16
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q10",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2017 OL Q10",
+  "topicId": "jc-english-1-0",
+  "conceptId": "jc-english-state-whether-true-false-writing-either",
+  "questionText": "State whether the following is true or false, by writing either T (true) or F (false) in the box provided.\n\nReport A is from a tabloid newspaper. Explain your choice.\n\nReport B is from a broadsheet newspaper. Explain your choice.",
+  "additionalTopicIds": [
+   "jc-english-1-5"
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "two newspaper reports",
+   "pages": [
+    18,
+    19
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.0739,
+      0.1152,
+      0.9257,
+      0.8694
+     ]
+    },
+    {
+     "p": 19,
+     "r": [
+      0.0739,
+      0.0546,
+      0.9257,
+      0.3539
+     ]
+    }
+   ],
+   "attribution": "The Irish Times, The Irish Daily Star. As printed in the SEC Junior Cycle English 2017 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "statement-1",
+     "label": "Report A is from a tabloid newspaper.",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": [
+      "T",
+      "(2 × 1 marks)"
+     ]
+    },
+    {
+     "id": "explain-1",
+     "label": "Explain your choice.",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "guidance": [
+      "In both cases candidates should explain the option they have taken. Responses can refer to headlines, sub-headlines and main body of text. Responses can refer to both content and style. A candidate could conceivably be incorrect in identifying the genre but make a valid observation in relation to style, thereby meriting some reward.",
+      "Indicative material:",
+      "• Formal / informal language / slang",
+      "• Emotive language",
+      "• Headlines",
+      "• Amount of information / facts / detail",
+      "• Vocabulary used",
+      "• Content",
+      "• Etc.",
+      "Mark each response by Impression Ex 4 marks using the marks as outlined in Table 4"
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "statement-2",
+     "label": "Report B is from a broadsheet newspaper.",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": [
+      "T"
+     ]
+    },
+    {
+     "id": "explain-2",
+     "label": "Explain your choice.",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme gives 1 mark for each statement's T or F, the answer under it, and marks each explanation by impression on the table it prints: place each explanation in one row of its own."
+   ]
+  },
+  "schemePages": [
+   16
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q11-1",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2017 OL Q11 — headline",
+  "topicId": "jc-english-2-0",
+  "conceptId": "jc-english-write-opening-paragraph-newspaper-report-about-headline",
+  "questionText": "Write an opening paragraph for a newspaper report about one of the topics below. You should include an appropriate headline.\n• Musician wins major award\n• Fan meets his or her hero\n• Sportsperson achieves huge success",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-1-1",
+    "kind": "criterion",
+    "verbatim": "Reports should include a headline",
+    "marks": 2
+   }
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q11-2",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2017 OL Q11 — opening paragraph",
+  "topicId": "jc-english-2-0",
+  "conceptId": "jc-english-write-opening-paragraph-newspaper-report-about-opening paragraph",
+  "questionText": "Write an opening paragraph for a newspaper report about one of the topics below. You should include an appropriate headline.\n• Musician wins major award\n• Fan meets his or her hero\n• Sportsperson achieves huge success",
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 8.",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Candidates are free to choose any of the topics offered. Reports should include a headline (2 marks) Reward an appropriate register and sense of audience. Candidates are free to write in any newspaper style. Reward the use of coherence in line with a news report. Reward originality of ideas and content. Reward clarity, focus, originality and good expression."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        8
+       ],
+       "guidance": [
+        "• Candidate writes a report in an appropriate newspaper style about one of the events listed",
+        "• Candidate’s response is original, clever, humorous, creative",
+        "• Candidate shows an awareness of register in the context of the task",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        4,
+        5,
+        6,
+        7
+       ],
+       "guidance": [
+        "• Candidate stays on task but shows limited evidence of original or creative thinking, adequate response.",
+        "• Candidate shows limited awareness of register in the context of the task",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "guidance": [
+        "• Candidate shows little understanding of the task",
+        "• Candidate shows no awareness of register in the context of the task",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   17
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q12",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "C",
+  "questionRef": "2017 OL Q12",
+  "topicId": "jc-english-2-0",
+  "conceptId": "jc-english-had-unpleasant-experience-big-public-event",
+  "questionText": "You have had an unpleasant experience at a big public event that you were really looking forward to, such as a concert or sports event. Write an email in which you describe your experience to either:\nA friend\nor\nThe organisers of the event. Your email should be written in a suitable style.",
+  "additionalTopicIds": [
+   "jc-english-2-1"
+  ],
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark by impression Ex 10.",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Candidates must choose one of the two audiences. Candidates should describe the experience they had; expect an account of an unpleasant experience. Reward clarity, focus, originality and good expression. Reward an appropriate register and sense of audience. Be cognizant of the difference in audiences according to option. Candidates may choose a humorous / exaggerated response. Allow for a wide interpretation of the format of an email. Expect candidates to write suitably."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        10
+       ],
+       "guidance": [
+        "• Candidate writes a clear account of his / her imagined experience",
+        "• Candidate’s response is original, clever, humorous, creative",
+        "• Candidate shows an awareness of register in the context of the task",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        6,
+        7,
+        8,
+        9
+       ],
+       "guidance": [
+        "• Candidate stays on task but shows limited evidence of original or creative thinking, adequate response.",
+        "• Candidate shows limited awareness of register in the context of the task",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Candidate shows little understanding of the task",
+        "• Candidate shows no awareness of register in the context of the task",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   18
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q13",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "D",
+  "questionRef": "2017 OL Q13",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-was-poet-shocked-discover-about-friend",
+  "questionText": "What was the poet shocked to discover about her friend?",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section D",
+   "title": "Sporty People",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.0739,
+      0.133,
+      0.9257,
+      0.6793
+     ]
+    }
+   ],
+   "attribution": "Cope, Wendy: Sporty People. As printed in the SEC Junior Cycle English 2017 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark each response by Impression Ex 5 marks using the marks as outlined in Table 5",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "guidance": [
+      "Expect clear expression for full marks. The poet was shocked to discover that her friend was Junior County tennis champion."
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   19
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q14",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "D",
+  "questionRef": "2017 OL Q14",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-think-poet-likes-sporty-people-give",
+  "questionText": "Do you think the poet likes sporty people? Give a reason for your answer.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Section D",
+   "title": "Sporty People",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.0739,
+      0.133,
+      0.9257,
+      0.6793
+     ]
+    }
+   ],
+   "attribution": "Cope, Wendy: Sporty People. As printed in the SEC Junior Cycle English 2017 Ordinary Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 5,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "impression",
+     "label": "Mark each response by Impression Ex 5 marks using the marks as outlined in Table 6",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "guidance": [
+      "Expect clear expression for full marks. Allow for a range of responses. Expect one clearly explained, valid reason.",
+      "Indicative material:",
+      "• She was shocked because she doesn’t normally like sporty people",
+      "• She thinks sporty people are stupid",
+      "• She expects to be bullied by sporty people",
+      "• At first she doesn’t but by the end of the poem she does",
+      "• Etc."
+     ],
+     "bands": [
+      {
+       "label": "Very Good Attempt",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Reasonable Attempt",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor Attempt",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Attempt of No Merit",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+   ]
+  },
+  "schemePages": [
+   19
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q15",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "D",
+  "questionRef": "2017 OL Q15(a)–(d)",
+  "topicId": "jc-english-1-3",
+  "conceptId": "jc-english-title-poem",
+  "questionText": "(a) Title of poem:\n(b) Name of poet:\n(c) Why would you recommend your chosen poem to others?\n(d) You are making a short film, based on your chosen poem, to put online. What would you show in this film to help others to enjoy the poem?",
+  "stem": "The theme of this paper is Following Your Passions. Choose a poem you have studied that you would recommend to others. You may not use the poem printed on this paper in your answers.",
+  "kind": "rubric",
+  "totalMarks": 15,
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  },
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "a-1",
+     "label": "Title of poem",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": [
+      "(a) Title of poem:"
+     ]
+    },
+    {
+     "id": "b-1",
+     "label": "Name of poet",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": [
+      "(b) Name of poet:"
+     ]
+    },
+    {
+     "id": "c-impression",
+     "label": "Mark",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": [
+      "(c) Why would you recommend your chosen poem to others?",
+      "Expect candidates to give a clear explanation of why they enjoyed the poem. Allow for a range of responses. Candidates may refer to any aspect of the poetry they have studied. Candidates may refer to content, theme, aspects of style, mood created etc. Expect knowledge of the poem to be demonstrated. Candidates may not use the poem printed on the examination paper. Impression Ex 6 marks."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "• Candidate explains why he / she would recommend the chosen poem to others",
+        "• Response is well developed",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Response loses focus on task",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the question.",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-impression",
+     "label": "Mark",
+     "maxMarks": 7,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "guidance": [
+      "(d) You are making a short film, based on your chosen poem, to put online. What would you show in this film to help others to enjoy the poem?",
+      "Expect candidates to base their responses on their chosen poem. Allow for a wide range of responses. Candidates may refer to any aspect of the poetry they have studied. This could include reference to a poem’s theme, language, imagery, mood etc. Expect candidates to justify their suggestions.",
+      "Impression Ex 7 marks."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        7
+       ],
+       "guidance": [
+        "• Candidate suggests appropriate content for the film that represents aspects of the chosen poem.",
+        "• Response is well developed",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        3,
+        4,
+        5,
+        6
+       ],
+       "guidance": [
+        "• Response loses focus on task",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2
+       ],
+       "guidance": [
+        "• Struggles to focus, may not appear to understand the question.",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "One card for the whole question: (c) and (d) ask about what you name in (a) and (b). Mark each part on its own: the names in (a) and (b) earn their own marks, and (c) and (d) each go in one band of their own grid.",
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   19,
+   20,
+   21
+  ]
+ },
+ {
+  "id": "jc-english-2017-ol-q16",
+  "subjectId": "jc-english",
+  "year": 2017,
+  "level": "ordinary",
+  "section": "D",
+  "questionRef": "2017 OL Q16(a)–(c)",
+  "topicId": "jc-english-2-1",
+  "conceptId": "jc-english-name-person-person-can-real-imaginary",
+  "questionText": "(a) Name the person: (The person can be real or imaginary.)\n(b) What is your chosen person passionate about?\n(c) Write a short text of the interview that you imagine takes place between you and your chosen person in which you discuss what they are passionate about. Use the following line as your opening:\nHost: Good evening, my guest on tonight’s show is a person I admire greatly, please welcome …",
+  "stem": "You are the host of a TV chat show, interviewing a person who has followed their own passion in life.",
+  "kind": "rubric",
+  "totalMarks": 10,
+  "schemePages": [
+   21,
+   22
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-15"
+  },
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "c-impression",
+     "label": "Mark by impression Ex 10 marks",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Expect candidates to use the format of an interview /dialogue / conversation. Reward freshness, clarity and appropriate expression. Allow for a broad choice of interviewee. The chosen person may be fictional. Allow for less formal / conversational register. Allow a liberal interpretation of ‘what they are passionate about’. Reward focused, clear, original, convincing responses."
+     ],
+     "bands": [
+      {
+       "label": "High",
+       "marks": [
+        10
+       ],
+       "guidance": [
+        "• Candidate writes an interview with a chosen person about his / her passion",
+        "• Ideas are interesting / original",
+        "• Register is appropriate / convincing dialogue",
+        "• Clear and lively expression",
+        "• Writing well organised",
+        "• Spelling and written punctuation proficient"
+       ]
+      },
+      {
+       "label": "Medium",
+       "marks": [
+        6,
+        7,
+        8,
+        9
+       ],
+       "guidance": [
+        "• Candidate loses focus on the task",
+        "• Good ideas demonstrated",
+        "• Some lapses in register- less convincing",
+        "• Some flaws in expression",
+        "• Writing organised in some respects",
+        "• Reasonably good spelling and written punctuation"
+       ]
+      },
+      {
+       "label": "Low",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "guidance": [
+        "• Candidate’s response is confused and has little focus on the task",
+        "• Register unconvincing",
+        "• Many flaws in expression",
+        "• Writing disorganised",
+        "• Many spelling and written punctuation errors"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "One card for the whole question: (c) asks about what you name in (a) and (b). The scheme gives no marks for (a) and (b): (c) goes in one band of its own grid.",
+    "No marks awarded for (a) and (b)",
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+   ]
+  }
  }
 ]

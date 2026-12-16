@@ -47,6 +47,220 @@
   }
  ],
  "asks": {
+  "jc-english-2017-hl-q1": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-hl-q10": [
+   [
+    "jc-english-2-1"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-hl-q2": [
+   [
+    "jc-english-1-0",
+    "jc-english-1-6"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-hl-q3": [
+   [
+    "jc-english-1-3"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-hl-q4-a": [
+   [
+    "jc-english-2-3"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-hl-q4-b": [
+   [
+    "jc-english-2-3"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-hl-q4-c": [
+   [
+    "jc-english-2-3"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-hl-q4-d": [
+   [
+    "jc-english-2-3"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-hl-q4-e": [
+   [
+    "jc-english-2-3"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-hl-q5": [
+   [
+    "jc-english-1-0",
+    "jc-english-1-5"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-hl-q6": [
+   [
+    "jc-english-1-0",
+    "jc-english-1-5"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-hl-q7": [
+   [
+    "jc-english-1-2"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-hl-q8": [
+   [
+    "jc-english-1-2"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-hl-q9": [
+   [
+    "jc-english-1-2"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q1-a": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q1-b": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q1-c": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q1-d": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q10": [
+   [
+    "jc-english-1-0",
+    "jc-english-1-5"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q11-1": [
+   [
+    "jc-english-2-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q11-2": [
+   [
+    "jc-english-2-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q12": [
+   [
+    "jc-english-2-0",
+    "jc-english-2-1"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q13": [
+   [
+    "jc-english-1-3"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q14": [
+   [
+    "jc-english-1-3"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q15": [
+   [
+    "jc-english-1-3"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q16": [
+   [
+    "jc-english-2-1"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q2": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q3": [
+   [
+    "jc-english-1-2",
+    "jc-english-1-4"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q4": [
+   [
+    "jc-english-1-0",
+    "jc-english-1-6"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q5": [
+   [
+    "jc-english-1-0",
+    "jc-english-1-6"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q6": [
+   [
+    "jc-english-1-0",
+    "jc-english-1-6"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q7": [
+   [
+    "jc-english-1-0",
+    "jc-english-1-6"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q8": [
+   [
+    "jc-english-1-1"
+   ],
+   "r1"
+  ],
+  "jc-english-2017-ol-q9": [
+   [
+    "jc-english-1-0"
+   ],
+   "r1"
+  ],
   "jc-english-2018-hl-q1": [
    [
     "jc-english-1-0"

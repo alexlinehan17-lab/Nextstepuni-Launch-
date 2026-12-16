@@ -667,5 +667,99 @@
         "q14": ["jc-english-2-1", null, "an opening-scene conversation for a play called ‘Freedom’, from one of three printed pictures"]
       }
     }
+  },
+  "2017": {
+    "higher": {
+      "sources": {
+        "A": {"label": "Section A", "title": "Fantastic Beasts and the People who Love Them", "ack": "by:Shane Dunphy", "kind": "source-text"},
+        "C": {"label": "Section C", "title": "The Tempest", "ack": "by:William Shakespeare", "kind": "source-text", "cuts": [[16, 106, 734], [17, 61, 751], [18, 61, 356]]}
+      },
+      "uses": {
+        "A": ["q1"],
+        "C": ["q5-a", "q5-b", "q5-c", "q5-d", "q5-e", "q6"]
+      },
+      "pictures": {
+        "q2": {"label": "Poster", "title": "Fantastic Beasts & Where To Find Them", "ack": "p.6", "above": 8, "below": 9},
+        "q10": {"label": "Word Cloud", "title": "Word Cloud", "ack": "p.27", "above": -6}
+      },
+      "notCarried": {
+        "q7": "The portrait of Shakespeare beside the list of adjectives (page 21) decorates it; the question asks about a character from the student’s own studied play."
+      },
+      "joined": [3], "context": {"q8": ["q7"]}, "foci": {},
+      "filing": {
+        "q1": ["jc-english-1-0", null, "whether the student would listen to the documentary, from the printed script"],
+        "q2": ["jc-english-1-0", "jc-english-1-6", "critical analysis of the printed film poster’s visual impact and appeal"],
+        "q3-a": ["jc-english-1-3", null, "how familiarity deepened understanding of a studied poem"],
+        "q3-b": ["jc-english-1-3", null, "two poetic techniques in the chosen studied poem and their effect"],
+        "q4-a": ["jc-english-2-3", null, "apostrophes: is the apostrophe in the printed sentence correct"],
+        "q4-b": ["jc-english-2-3", null, "apostrophes: is the apostrophe in the printed sentence correct"],
+        "q4-c": ["jc-english-2-3", null, "apostrophes: is the apostrophe in the printed sentence correct"],
+        "q4-d": ["jc-english-2-3", null, "apostrophes: is the apostrophe in the printed sentence correct"],
+        "q4-e": ["jc-english-2-3", null, "apostrophes: is the apostrophe in the printed sentence correct"],
+        "q5-a": ["jc-english-1-0", null, "Alonso’s mood at the start of the printed extract"],
+        "q5-b": ["jc-english-1-0", null, "which two characters are villains, from the printed text and extract"],
+        "q5-c": ["jc-english-1-0", null, "the best explanation of quoted lines from the printed extract"],
+        "q5-d": ["jc-english-1-0", null, "the best explanation of quoted lines from the printed extract"],
+        "q5-e": ["jc-english-1-0", "jc-english-1-5", "what an aside is, as Prospero uses them in the extract"],
+        "q6": ["jc-english-1-0", "jc-english-1-5", "two ways a director could stage the printed extract imaginatively"],
+        "q7": ["jc-english-1-2", null, "five adjectives for a character in a studied Shakespearean play"],
+        "q8": ["jc-english-1-2", null, "key moments in the studied play that show the chosen quality"],
+        "q9": ["jc-english-1-2", null, "a poster for a film of the studied Shakespearean play"],
+        "q10": ["jc-english-2-1", null, "dialogue for a TV drama scene using the printed word cloud"]
+      }
+    },
+    "ordinary": {
+      "sources": {
+        "A": {"label": "Section A", "title": "Sing Street", "ack": "by:Interview with John Carney", "kind": "source-text"},
+        "B": {"label": "Section B", "title": "American Born Chinese", "ack": "by:Gene Luen Yang", "kind": "source-illustration", "cuts": [[9, 111, 712], [10, 146, 642], [11, 151, 640]]},
+        "F": {"label": "Question 6", "title": "the next frame in the story", "ack": "by:Gene Luen Yang", "kind": "source-illustration", "cuts": [[14, 46, 742]]},
+        "C": {"label": "Section C", "title": "two newspaper reports", "ack": "by:The Irish Times", "kind": "source-text", "cuts": [[18, 99, 726], [19, 48, 292]]},
+        "D": {"label": "Section D", "title": "Sporty People", "ack": "by:Cope, Wendy", "kind": "source-text", "cuts": [[23, 114, 566]]}
+      },
+      "uses": {
+        "A": ["q1-a", "q1-b", "q1-c", "q1-d", "q2"],
+        "B": ["q4", "q5", "q7"],
+        "F": ["q6"],
+        "C": ["q9", "q10"],
+        "D": ["q13", "q14"]
+      },
+      "pictures": {},
+      "notCarried": {},
+      "joined": [3, 8, 15, 16], "foci": {"q11": ["headline", "opening paragraph"]},
+      "filing": {
+        "q1-a": ["jc-english-1-0", null, "why the teenager in Sing Street forms a band, from the interview"],
+        "q1-b": ["jc-english-1-0", null, "what John Carney looked for in auditions, from the interview"],
+        "q1-c": ["jc-english-1-0", null, "the name of Carney’s earlier film, from the interview"],
+        "q1-d": ["jc-english-1-0", null, "the difference between the two films’ bands, from the interview"],
+        "q2": ["jc-english-1-0", null, "how U2 helped John Carney, from the printed interview"],
+        "q3-a": ["jc-english-1-2", "jc-english-1-4", "names the film or play the student studied"],
+        "q3-b": ["jc-english-1-2", "jc-english-1-4", "names an important character from the chosen film or play"],
+        "q3-c": ["jc-english-1-2", "jc-english-1-4", "a key moment where the named character plays a significant role"],
+        "q3-d": ["jc-english-1-2", "jc-english-1-4", "whether the student liked what the character did in that moment"],
+        "q3-e": ["jc-english-1-2", "jc-english-1-4", "one piece of advice to an actor playing the named character"],
+        "q4": ["jc-english-1-0", "jc-english-1-6", "what happens in the first four frames of the printed graphic novel"],
+        "q5": ["jc-english-1-0", "jc-english-1-6", "which word best describes Wei‑Chen’s reaction in frames 8 and 9"],
+        "q6": ["jc-english-1-0", "jc-english-1-6", "what Jin may be thinking in the printed frame’s thought box"],
+        "q7": ["jc-english-1-0", "jc-english-1-6", "whether the student likes the graphic novel’s mix of pictures and text"],
+        "q8-a": ["jc-english-1-1", null, "names a studied novel or short story"],
+        "q8-b": ["jc-english-1-1", null, "names the author of the chosen novel or short story"],
+        "q8-c": ["jc-english-1-1", null, "a moment in the chosen story the student enjoyed reading"],
+        "q8-d": ["jc-english-1-1", null, "why the student enjoyed the chosen moment"],
+        "q8-e": ["jc-english-1-1", null, "whether the author of the chosen story is a good writer"],
+        "q9": ["jc-english-1-0", null, "the event both printed newspaper reports are about"],
+        "q10": ["jc-english-1-0", "jc-english-1-5", "true or false: which printed report is tabloid and which broadsheet"],
+        "q11": ["jc-english-2-0", null, "an opening paragraph and headline for a newspaper report"],
+        "q12": ["jc-english-2-0", "jc-english-2-1", "an email describing an unpleasant experience at a big public event"],
+        "q13": ["jc-english-1-3", null, "what the poet was shocked to discover, from the printed poem"],
+        "q14": ["jc-english-1-3", null, "whether the poet likes sporty people, from the printed poem"],
+        "q15-a": ["jc-english-1-3", null, "names a studied poem the student would recommend"],
+        "q15-b": ["jc-english-1-3", null, "names the poet of the chosen poem"],
+        "q15-c": ["jc-english-1-3", null, "why the student would recommend the chosen poem to others"],
+        "q15-d": ["jc-english-1-3", null, "what a short film of the chosen poem would show"],
+        "q16-a": ["jc-english-2-1", null, "names a person who followed their passion, for a chat show"],
+        "q16-b": ["jc-english-2-1", null, "what the chosen person is passionate about"],
+        "q16-c": ["jc-english-2-1", null, "a TV chat show interview with the chosen person"]
+      }
+    }
   }
 }
