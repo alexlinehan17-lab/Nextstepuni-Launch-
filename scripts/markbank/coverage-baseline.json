@@ -498,19 +498,19 @@
     "refsHash": "999ffad1ef9e4b50"
   },
   "jc-english": {
-    "cards": 246,
-    "contentHash": "c9cc95c4620e8461",
+    "cards": 280,
+    "contentHash": "308f086758bf171e",
     "coveragePct": 100.0,
-    "covered": 321,
+    "covered": 372,
     "excluded": 0,
-    "leaves": 321,
+    "leaves": 372,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 14,
-      "hash": "0eb99f8b955d43f0"
+      "count": 16,
+      "hash": "69a67393c81599b0"
     },
-    "refsHash": "02da3f262720d18d"
+    "refsHash": "f5c507117afb928f"
   },
   "jc-irish": {
     "cards": 216,
