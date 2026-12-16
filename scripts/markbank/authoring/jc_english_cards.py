@@ -131,11 +131,19 @@ def ack_for(paper_text_pages, key, kind='text'):
     if key.startswith('by:'):
         # 2023 lists its texts by author with no page ("McGough, Roger. An Apology. Collected Poems. London: Penguin
         # Books, 2004"): the line that starts with the name, without the web address it ends on
-        for line in paper_text_pages:
+        for i, line in enumerate(paper_text_pages):
             if line.strip() in ACK_HEADS['text'] + ACK_HEADS['image']:
                 under = line.strip() in ACK_HEADS[kind]
             elif under and line.strip().startswith(key[3:]):
-                return re.sub(r'\s+', ' ', re.sub(r'[:,]?\s*(?:https?://|www\.)\S*$|:\s*[\w-]+(?:\.[\w-]+)+$', '', line.strip()))
+                text = line.strip()
+                for nxt in paper_text_pages[i + 1:]:
+                    if not text.endswith(';'):
+                        break
+                    # 2019 HL credits Question 3's six lines of verse in one entry over two printed lines, the
+                    # first ending "The Rime of the Ancient Mariner;"
+                    text += ' ' + nxt.strip()
+                # 2019 HL "Popkin, Gabriel. New York Times; https://www.nobelprize.org/...": the address and its ";" go
+                return re.sub(r'\s+', ' ', re.sub(r'[:,;]?\s*(?:https?://|www\.)\S*$|:\s*[\w-]+(?:\.[\w-]+)+$', '', text))
         return None
     page = key.split('.', 1)[1].strip()
     for i, line in enumerate(paper_text_pages):
@@ -150,10 +158,14 @@ def ack_for(paper_text_pages, key, kind='text'):
             # shutterstock.com; stayglam.com": what stands before the addresses, or nothing when only addresses
             # 2022 HL prints one address without its slashes ("https:rizandnorm.tumblr.com/..."); 2022 OL credits
             # "World Book Day Ltd, 6 Bell Yard, London WC2A 2JR; kanturkcu.ie": the names keep their own commas
-            bits = re.split(r'(\s*[;,]\s*)', m.group(1))
+            # 2019 ends each line on the date the address was read ("(18/1/19)") and marks an adapted picture
+            # "(adapted)" before its address: neither names anyone
+            bits = re.split(r'(\s*[;,]\s*)', re.sub(r'\s*\(\d{1,2}/\d{1,2}/\d{2}\)$', '', m.group(1).strip()))
             kept = ''
             for j in range(0, len(bits), 2):
                 piece = re.sub(r':?\s*(?:https?:/*|www\.)\S*$', '', bits[j].strip())
+                if piece == '(adapted)':
+                    piece = ''
                 if piece and not re.fullmatch(r'[\w-]+(\.[\w-]+)+(/\S*)?', piece):
                     kept += (bits[j - 1].strip() + ' ' if kept else '') + piece
             return kept
@@ -235,7 +247,7 @@ def build(year, crops_dir=None):
                 # table fill page 17: each cut is [page, top, foot], so no other question's words come with it
                 src = {'regions': [{'p': p, 'y0': y0, 'y1': y1, 'w': pages[p - 1]['w'], 'h': pages[p - 1]['h']}
                                    for p, y0, y1 in spec['cuts']]}
-            if 'inQuestion' in spec:
+            if 'inQuestion' in spec and 'cuts' not in spec:
                 # 2022 OL Q12 prints its poem ("Books") inside the question, under one line of instruction and
                 # beside a picture: the poem and the picture are the source, cut from the question's own lines
                 body = next(x for x in questions if x['n'] == spec['inQuestion'])['stemLines'][spec['after']:]
@@ -244,13 +256,15 @@ def build(year, crops_dir=None):
                 foot = max([foot] + [r.y1 for r in pg['images'] if r.y0 < foot and r.y1 > top])
                 src = {'regions': [{'p': body[0].page, 'y0': top - 4, 'y1': foot, 'w': pg['w'], 'h': pg['h']}]}
             lifted(spec['title'], 'paper', f'{address} source title')
-            ack = ack_for(ack_lines, spec['ack'], spec.get('ackKind', 'text'))  # 2023 OL credits its poster under Images only
-            if ack is None:
+            # 2019 OL Q14's sentence and table are the examination's own words, credited to no one: "ack": null
+            ack = spec['ack'] and ack_for(ack_lines, spec['ack'], spec.get('ackKind', 'text'))  # 2023 OL credits its poster under Images only
+            if ack is None and spec['ack'] is not None:
                 refusals.append(f'{address}: no acknowledgement printed for {spec["ack"]}')
             regions = [{'p': r['p'], 'r': region((50, r['y0'] + 4, 545, r['y1']), r['w'], r['h'])} for r in src['regions']]  # 2 above: never the furniture line
             return {
                 'kind': spec['kind'], 'label': spec['label'], 'title': spec['title'],
-                'pages': [r['p'] for r in src['regions']], 'regions': regions,
+                # 2019 OL Q14 cuts its bold sentence and its table from one page: the page is listed once
+                'pages': list(dict.fromkeys(r['p'] for r in src['regions'])), 'regions': regions,
                 'attribution': f'{credit(ack)}As printed in the SEC Junior Cycle English {year} {lw} Level paper — © State Examinations Commission.',
                 'presentationNote': 'The printed material this question is about, exactly as the examination set it, cut where the questions begin.',
             }
@@ -298,7 +312,9 @@ def build(year, crops_dir=None):
                         pieces = [stem, question_text]
                         question_text, stem = stem + '\n' + question_text, None
                 else:
-                    question_text = join_lines(q['stemLines'])
+                    # 2019 HL Q3 and OL Q14 print a table in a question with no lettered parts: the table is the
+                    # source, the lines above it the question
+                    question_text = join_lines(q['stemLines'][:in_question.get(q['n'])])
                     stem = None
                     pieces = [question_text]
                 for t in pieces:
@@ -368,7 +384,7 @@ def build(year, crops_dir=None):
                             refusals.append(f'{cid}: no mark for the part, and the scheme prints {a.get("schemeQuestionMarks")} for the question')
                         unpriced[q['n']] = q['marks']
                         TICK_LEADS[cid] = flat(' '.join(a.get('echo') or []))
-                    opts = [o['text'] for o in part['options']]
+                    opts = [o['text'] for o in (part or q).get('options', [])]  # 2019 OL Q6 has no lettered parts
                     for o in opts:
                         lifted(o, 'paper', f'{cid} option')
                     # the scheme sets its tick mid-way down a two-line option (2024 HL Q1(d), (e)): read past it
@@ -387,7 +403,10 @@ def build(year, crops_dir=None):
                 elif kind == 'named':
                     rows = []
                     for i, r in enumerate(a['nameRows'], 1):
-                        lifted(r['line'], 'scheme', f'{cid} row')
+                        # a table row is lifted line by line: the scheme sets a one-line cell (2019 HL Q3's "Simile")
+                        # level with the middle of a three-line cell beside it, so the cells never read as one run
+                        for piece in r.get('cells') or [r['line']]:
+                            lifted(piece, 'scheme', f'{cid} row')
                         row = {'id': f'{address}-{i}', 'kind': 'criterion', 'verbatim': r['verbatim'], 'marks': r['marks']}
                         if r['note']:
                             m = (re.fullmatch(r'\((\d+) marks? for each (.+)\)', r['note'])

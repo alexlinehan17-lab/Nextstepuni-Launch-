@@ -29,8 +29,9 @@ different header and must be checked before they are read with this):
 
 Wingdings: the paper prints its tick as Wingdings 0xFC ("putting a tick (✓)").
 The text layer carries it as U+F0FC; it is read as U+2713, which is what the
-rendered page shows. Any OTHER Wingdings glyph stops the reader, so a later
-paper cannot slip a symbol through unread.
+rendered page shows. 2019's Ordinary scheme sets each tick with a Wingdings
+space after it (U+F020), read as a space. Any OTHER Wingdings glyph stops the
+reader, so a later paper cannot slip a symbol through unread.
 """
 import json
 import os
@@ -44,7 +45,7 @@ CORPUS = os.path.expanduser('~/Documents/Nextstepuni-Launch-/paper-trail-corpus'
 LEVEL_CODE = {'higher': 'A', 'ordinary': 'G'}
 LEVEL_TOKEN = {'higher': 'hl', 'ordinary': 'ol'}
 
-WINGDINGS = {0xF0FC: '✓'}
+WINGDINGS = {0xF0FC: '✓', 0xF020: ' '}
 
 QUESTION = re.compile(r'^Question\s+(\d+)(?:\s+\((\d+)\s*[Mm]arks?\))?$')  # 2025 HL Q5: "Question 5 (25 marks)" in one run
 MARKS = re.compile(r'^\((\d+)\s*[Mm]arks?\)$')  # 2025 HL Q8 prints "(15 Marks)"
@@ -54,7 +55,8 @@ FURNITURE = re.compile(
     r'^(Junior Cycle Final Examination \d{4}|English\s+[–-]\s+(Higher|Ordinary) [Ll]evel|\d{1,2}|'
     r'Additional writing space\..*|Optional Rough Work|Suggested time for Section [A-H]: \d+ minutes|'
     r'Answering space for this question continues on page \d+\.|Do not write on this page|'
-    r'This question continues on the next page\.?|Answer space for part \([a-h]\))$')  # 2023 HL Q5's box label
+    r'This question continues on the next page\.?|Answer space for part \([a-h]\)\.?)$'  # 2023 HL Q5's box label; 2019 HL Q8 ends it "."
+    r'|^\*\d{4}J\d{3}[AG]\d[A-Z]{2}\d*\*$')  # 2019 prints the booklet's barcode text at each page foot: "*2019J002G1EL2228*"
 # 2023 HL Q8: "Starting with Step 1 below" and its first answer box opens "Step 1: It was an ordinary day for Alex
 # until…": the opening line the answer starts from. The empty "Step 2:" and "Step 3:" are box labels.
 STEP_PROMPT = re.compile(r'^Step \d+: \S.*$')
@@ -222,7 +224,10 @@ def read(year, level):
                     # each sentence to be corrected beside its letter there ("(a)   I cannot except that ...").
                     lines.append(line)
                 continue
-            if (len(line.text.split()) <= 4 and not line.text.endswith(('.', '?', '!')) and not line.text.startswith('•')
+            # (2019 HL Q7 centres "Citation for the award‐winning novel" over (a)'s answer box: a centred heading of
+            # any length just above a box is the box's label)
+            if ((len(line.text.split()) <= 4 or line.x0 > 150) and not line.text.endswith(('.', '?', '!'))
+                    and not line.text.startswith('•')
                     and any(0 <= b.y0 - line.y1 < 16 and b.x0 - 5 <= line.x0 <= b.x1 for b in shapes['boxes'])
                     and not LABEL.match(line.text) and not QUESTION.match(line.text) and not MARKS.match(line.text)
                     and not any(LABEL.fullmatch(k.text) and is_label(k) and abs(k.y0 - line.y0) < 3 for k in lines[-1:])):
@@ -338,6 +343,14 @@ def census(year, level):
                 continue  # (2023 HL Q8's "Step 1: ..." opens its answer box on the next page: the ask's own line)
             if line.text.startswith('•'):
                 owner['bullets'].append(line.text)
+            squares = has_square_right(line, pg['squares'])
+            if squares and owner['stem']:
+                # 2019 OL Q6 is a tick-box question with no lettered parts: "Which one of the following statements
+                # is false?" over three statements, each with its box to the right
+                owner.setdefault('options', []).append({'text': line.text, 'page': pg['no'], 'y0': line.y0, 'y1': line.y1,
+                                                        'boxes': [[round(b.x0, 1), round(b.y0, 1), round(b.x1, 1), round(b.y1, 1)]
+                                                                  for b in squares]})
+                continue
             owner['stem'].append(line)
             continue
         part = owner
@@ -372,7 +385,7 @@ def census(year, level):
     for q in questions:
         q['stemLines'] = [l for l in q['stem']]
         q['stem'] = [l.text for l in q['stem']]
-        q['y1'] = max([l.y1 for l in q['stemLines']] or [q['y']])
+        q['y1'] = max([l.y1 for l in q['stemLines']] + [o['y1'] for o in q.get('options', [])] or [q['y']])  # 2019 OL Q6's three statements
 
     # Pictures printed inside an ask: Higher 2026 Q9's two posters, the
     # production stills under each Q5 quotation. A picture inside an answer
@@ -452,7 +465,8 @@ def summary(year, level):
                                'figures': p.get('figures', [])})
         else:
             leaves.append({'q': q['n'], 'label': None, 'section': q['section'], 'page': q['page'],
-                           'text': ' '.join(q['stem']), 'options': [], 'bullets': q['bullets'],
+                           'text': ' '.join(q['stem']), 'options': [o['text'] for o in q.get('options', [])],
+                           'bullets': q['bullets'],
                            'figures': q.get('figures', [])})
     return {
         'year': year, 'level': level, 'fileid': fileid(year, level), 'pages': doc.page_count,
