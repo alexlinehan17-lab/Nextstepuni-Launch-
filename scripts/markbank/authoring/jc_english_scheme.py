@@ -27,7 +27,8 @@ The join to the paper is on question number and letter, and it is then CHECKED
 on wording: the scheme's bold reprint of the ask must read as the paper's ask.
 A difference is reported, never repaired: the card keeps the paper's words.
 
-Stops at "Appendix" (the modified scheme for candidates with a spelling and
+Stops at "The Assessment Task" (2019: the written task of the Classroom-Based Assessment, marked after the
+paper's last question) and at "Appendix" (the modified scheme for candidates with a spelling and
 written punctuation waiver, Higher pages 22 to 29), which is reported, not read.
 """
 import json
@@ -52,8 +53,9 @@ TITLE_AWARD = re.compile(r'^Award (\d+) marks? for any reasonable (?:title|headi
 IMPRESSION = re.compile(r'^Mark\b.*?\b[Ee]x\s*(\d+)(?:\s*marks?\b.*|\s*x\s*(\d+)|\.)?$')
 TABLE_CUE = re.compile(r'^(Award in accordance with following table:|Mark .*in line with (?:the )?table below\.?'
                        r'|Mark Ex \d+ using the table below:'  # 2022 OL Q1, Q6, Q12
-                       r'|Award \d+ marks in line with (?:Table \d+|table below))$')  # 2024 OL Q5, Q9
-INDICATIVE = re.compile(r'^(Indicative (material|responses|points)|References may be made to):$')  # 2025 HL Q10: "References may be made to:"
+                       r'|Award \d+ marks in line with (?:Table \d+|table below)'  # 2024 OL Q5, Q9
+                       r'|Mark by impression Ex \d+ using only the marks as outlined in Table \d+\.?)$')  # 2019 HL Q5
+INDICATIVE = re.compile(r'^(Indicative (material|responses|[Pp]oints)|References may be made to):$')  # 2025 HL Q10: "References may be made to:"; 2019 "Indicative Points:"
 RANGE = re.compile(r'^(\d+)\s*[-–]\s*(\d+)$')
 CELL = re.compile(r'^(\d+)(?:\s*[-–]\s*(\d+))?$')  # a table cell: "6", or a range "4-5" (2023 HL Q6(d)), "8-7" (Q6(e))
 # 2023 HL Q6: "(a) – (c) Award 2 + 2 + 2 marks", one equal price per tick-box part
@@ -61,7 +63,8 @@ CELL = re.compile(r'^(\d+)(?:\s*[-–]\s*(\d+))?$')  # a table cell: "6", or a r
 # Neil Armstrong and Buzz Aldrin", "Award 2 marks for – first human mission to land on moon or words to that effect."
 AWARD_FOR = re.compile(r'^Award (\d+) marks?(?:\s*\((\d+(?:\s*\+\s*\d+)+)\))? for\s*(?:–\s*)?(.+?)\.?$')
 # 2023 OL Q5 "Tick one box only in each case. (5 x 1 mark)"; Q12's head "(5 x 1 marks)"
-TIMES_MARK = re.compile(r'\((\d+)\s*x\s*(\d+)\s*marks?\)$')
+# 2019 HL Q3 "(5 × 1 marks)", OL Q14 "(5 × 1 Marks)"
+TIMES_MARK = re.compile(r'\((\d+)\s*[x×]\s*(\d+)\s*[Mm]arks?\)$')
 CORRECTION = re.compile(r'^(.+?[.?!]”?)\s*\(([^()]+)\)$')  # 2022 HL Q3: the paper's sentence, its correction after it
 CAPPED = re.compile(r'^Award each correct answer (\d+) marks? up to a maximum of (\d+) marks?\.?$')  # 2022 HL Q7
 EX_ONLY = re.compile(r'^Ex (\d+) marks?\.$')  # 2023 OL Q4(b) "Ex 3 marks." after its guidance, no "Mark by"
@@ -151,6 +154,11 @@ def blocks(year, level):
     for pg in pages:
         if appendix and pg['no'] >= appendix:
             break
+        task = next((l for l in pg['lines'] if l.text.startswith('The Assessment Task')), None)
+        if task is not None:
+            # 2019 marks the Classroom-Based Assessment's written task after the paper's last question (HL page 21,
+            # OL page 25), under a banner of its own and with its own "Question 1" to "Question 3": not the paper's
+            pg = dict(pg, lines=[l for l in pg['lines'] if (l.y0, l.x0) < (task.y0, task.x0)])
         if pg['no'] < 5 and not any(QHEAD.match(l.text) for l in pg['lines']):
             continue  # cover, note to teachers, general indicators, the general levels grid
         for l in pg['lines']:
@@ -159,17 +167,19 @@ def blocks(year, level):
             m = QHEAD.match(l.text)
             if m and l.bold and l.x0 < 80:
                 q, key = int(m.group(1)), None
-                heads[q] = {'page': pg['no'], 'marks': int(m.group(2)) if m.group(2) else None}
+                heads[q] = {'page': pg['no'], 'marks': int(m.group(2)) if m.group(2) else None,
+                            'marksLine': l.text if m.group(2) else None}
                 qlevel[q] = []
                 continue
             if q is None:
                 continue
             mk = P.MARKS.match(l.text)
             if mk and heads[q]['marks'] is None and key is None:
-                heads[q]['marks'] = int(mk.group(1))
+                heads[q]['marks'], heads[q]['marksLine'] = int(mk.group(1)), l.text
                 continue
             tm = TIMES_MARK.fullmatch(l.text)
-            if tm and heads[q]['marks'] is None and key is None:
+            if tm and key is None and heads[q]['marks'] in (None, int(tm.group(1)) * int(tm.group(2))):
+                # (2019 OL Q7 heads its question "(10 marks)" and prints "(5 × 2 marks)" under the stem)
                 # 2023 OL Q12 heads its question "(5 x 1 marks)": five parts at one mark each
                 heads[q].update(marks=int(tm.group(1)) * int(tm.group(2)), each=int(tm.group(2)), eachLine=l.text)
                 continue
@@ -190,6 +200,8 @@ def blocks(year, level):
                     out[key].append(P.Line(l.page, (l.x0 + 18, l.y0, l.x1, l.y1), lab.group(2), True))
                 continue
             (out[key] if key else qlevel[q]).append(l)
+        if task is not None:
+            break
     return doc, pages, appendix, heads, qlevel, out
 
 
@@ -375,7 +387,7 @@ def appendix_marks(doc, appendix):
     return out
 
 
-BOX_LABEL = re.compile(r'^(?:Title|Name) of [A-Za-z ]+:$')  # 2024 HL Q3(b) "Title of play:": the paper's answer box
+BOX_LABEL = re.compile(r'^(?:(?:Title|Name) of [A-Za-z ]+|Author|Director):$')  # 2024 HL Q3(b) "Title of play:": the paper's answer box; 2019 HL Q7(a) "Author:"
 
 
 def reprint_lead(lines, used, asked):
@@ -396,6 +408,10 @@ def reprint_lead(lines, used, asked):
         if (not words or re.match(r'^(Expect|Reward|Candidates|Allow|Mark|Award|Indicative)\b', para[0].text)
                 or sum(w in asked for w in words) / len(words) < 0.75 or lead and len(words) < 6):
             # (a short line after the reprint is the paper's box, "Film/Novel:" in 2025 HL Q4, and stays the scheme's)
+            break
+        head = next((i for i, x in enumerate(para) if INDICATIVE.match(x.text)), None)
+        if head is not None:
+            lead += para[:head]  # 2019 HL Q2 sets "Indicative points:" 4pt under its reprint, in the same paragraph
             break
         lead += para
     return lead
@@ -469,8 +485,8 @@ def read_block(lines, paper_leaf, page_ticks):
     last_echo = None
     res['prose_started'] = False
     grid_at = min(((l.page, l.y0) for l in lines if id(l) in used and res['bands'] and not res['tick']), default=None)
-    lead = {id(x) for x in reprint_lead(lines, used, set(re.findall(r'[a-z]+', norm(
-        paper_leaf['text'] + ' ' + ' '.join(paper_leaf.get('stem') or [])))))}
+    asked_words = set(re.findall(r'[a-z]+', norm(paper_leaf['text'] + ' ' + ' '.join(paper_leaf.get('stem') or []))))
+    lead = {id(x) for x in reprint_lead(lines, used, asked_words)}
     capped = next((l for l in lines if CAPPED.match(l.text)), None)
     if capped is not None:
         # 2022 HL Q7 matches six camera shots to six numbers and pays 2 marks a match up to 10: the scheme's table
@@ -514,6 +530,24 @@ def read_block(lines, paper_leaf, page_ticks):
         bare = lambda t: re.sub(r"[ '\"]", '', norm(t))  # noqa: E731  quotes may differ: reported by echoMatches
         asked = bare(paper_leaf['text'] + ' ' + ' '.join(paper_leaf.get('stem') or []))
         follows_echo = last_echo is not None and l.page == last_echo.page and 0 <= l.y0 - last_echo.y1 < 8
+        line_words = re.findall(r'[a-z]+', norm(l.text))
+        beside_echo = last_echo is not None and l.page == last_echo.page and abs(l.y0 - last_echo.y0) < 3
+        if mode == 'prose' and not res['prose_started'] and (
+                beside_echo and re.fullmatch(r'\(\d+\)', l.text.strip()) or follows_echo and line_words
+                and l.text.rstrip().endswith(')') and sum(w in asked_words for w in line_words) / len(line_words) >= 0.75):
+            # 2019 HL Q7(a)'s reprint ends "(A citation is a statement" / "about the merits of a winner's work.) (5)"
+            # where the paper prints "about the qualities and merits": the reprint's last line, closed by its bracket,
+            # and the "(5)" set beside it
+            res['echo'].append(l.text)
+            last_echo = l
+            continue
+        if (mode == 'prose' and not res['prose_started'] and last_echo is None and len(bare(l.text)) > 20
+                and bare(l.text) in paper_leaf.get('paperBare', '')):
+            # 2019 HL Q5's block opens with the section's own lead-in, "Study the following text and answer question
+            # five. The text is an infographic ...", printed on the paper above the infographic, not in Q5
+            res['echo'].append(l.text)
+            last_echo = l
+            continue
         if bare(l.text) in asked and mode == 'prose' and (len(bare(l.text)) > (40 if res['prose_started'] else 3)
                                                           or follows_echo):
             # once the scheme's own prose has begun, a short line that ends on the question's words ("letter.", 2025
@@ -545,7 +579,8 @@ def read_block(lines, paper_leaf, page_ticks):
             else:
                 res['notes'].append(l.text)  # a bold examiner note
             continue
-        if BOX_LABEL.match(l.text) and l.x0 > 84:
+        if BOX_LABEL.match(l.text) and (l.x0 > 84 or not res.get('prose_started')):
+            # (2019 HL Q7(a) reprints "Title of novel:" and "Author:" at the margin, inside the question's reprint)
             # the paper's box, reprinted without a mark at x 87 (2024); 2025 HL Q3 sets its "Name of poet:" at x 80
             # inside its guidance, and that card is released as it reads
             res.setdefault('boxes', []).append(l.text)
@@ -602,6 +637,35 @@ def read_block(lines, paper_leaf, page_ticks):
     return res
 
 
+def answer_table(doc, lines):
+    """The rows of a two-column answer table the block prints, as (left cell, right cell) pairs, top to bottom: the
+    page's horizontal rules (under 2.5pt high, over 40 wide) between the block's first and last line split the rows,
+    and an inner vertical rule splits the columns. None when the block prints no such table on one page."""
+    if not lines or len({l.page for l in lines}) != 1:
+        return None
+    page = doc[lines[0].page - 1]
+    top, foot = min(l.y0 for l in lines), max(l.y1 for l in lines) + 30
+    draw = [d['rect'] for d in page.get_drawings()]
+    ys = sorted({round(r.y0) for r in draw if r.height < 2.5 and r.width > 40 and top <= r.y0 <= foot})
+    if len(ys) < 3:
+        return None
+    xs = sorted({round(r.x0) for r in draw if r.width < 2.5 and r.height > 8 and ys[0] - 2 <= r.y0 <= ys[-1]})
+    if len(xs) < 3:
+        return None
+    split = xs[1:-1]
+    if len(split) != 1:
+        return None  # a table of more than two columns is not this
+    rows = []
+    for y0, y1 in zip(ys, ys[1:]):
+        cell = [l for l in lines if y0 < (l.y0 + l.y1) / 2 < y1]
+        left = ' '.join(l.text for l in cell if l.x1 <= split[0])
+        right = ' '.join(l.text for l in cell if l.x0 >= split[0])
+        if not left or not right:
+            return None
+        rows.append((left, right, [l.text for l in cell]))
+    return rows
+
+
 def awards(res):
     """2023 OL prices a short answer in prose: "Award 1 mark for Todd Douglas Miller." Each sentence is a row of
     its marks. "(1 + 1)" over "Neil Armstrong and Buzz Aldrin" is a row for each name; over "any two nouns
@@ -640,11 +704,13 @@ def read(year, level, census=None):
     doc, pages, appendix, heads, qlevel, out = blocks(year, level)
     words = {pg['no']: doc[pg['no'] - 1].get_text('words') for pg in pages}
     ticks = [(pg['no'], t, words[pg['no']]) for pg in pages for t in pg['ticks']]
+    paper = P.open_pdf(P.paper_path(year, level))
+    paper_bare = re.sub(r"[ '\"]", '', norm(' '.join(pg.get_text() for pg in paper)))
     asks = []
     for leaf in census['leaves']:
         key = (leaf['q'], leaf['label'])
         qs = next(q for q in census['questions'] if q['n'] == leaf['q'])
-        leaf = dict(leaf, stem=[qs['stem']] if qs.get('stem') else [])
+        leaf = dict(leaf, stem=[qs['stem']] if qs.get('stem') else [], paperBare=paper_bare)
         own = out.get(key) if leaf['label'] else qlevel.get(leaf['q'])
         unlabelled = own is None and leaf['label'] == 'a' and (leaf['q'], 'b') in out
         if unlabelled:
@@ -690,6 +756,18 @@ def read(year, level, census=None):
         if res['tick'] and res['awardEach'] is None and h.get('each'):
             res['awardEach'], res['awardEachRow'] = h['each'], h['eachLine']
             res['pages'] = sorted(set(res['pages']) | {h['page']})
+        if res['tick'] and res['awardEach'] is None and res['label'] is None and h['marks'] == res['paperQuestionMarks']:
+            # 2019 OL Q6 is one tick with no lettered parts, under "Question 6 (5 marks)": the tick earns the question
+            res['awardEach'], res['awardEachRow'] = h['marks'], h['marksLine']
+        if kind(res) == 'UNREAD' and h.get('each'):
+            rows = answer_table(doc, qlevel.get(res['q']) if res['label'] is None else out[(res['q'], res['label'])])
+            if rows and len(rows) - 1 == h['marks'] // h['each']:
+                # 2019 HL Q3, OL Q14: "(5 × 1 marks)" over a two-column table, its first row the example the paper
+                # prints completed: each other row is a mark line, "left — right", lifted from that row's cells
+                res['nameRows'] = [{'verbatim': f'{a} — {b}', 'marks': h['each'], 'note': '', 'line': a, 'cells': cells}
+                                   for a, b, cells in rows[1:]]
+                res['awardEachRow'] = h['eachLine']
+                res['pages'] = sorted(set(res['pages']) | {h['page']})
     priced = appendix_marks(doc, appendix)
     for res in asks:
         if res['tick'] and res['awardEach'] is None and (res['q'], res['label']) in priced:

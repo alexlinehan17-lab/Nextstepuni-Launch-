@@ -132,6 +132,16 @@ const PAGE_MARKER = /^##\s*Page\s*\d+\s*$/gm;
 const PAGE_FOOTER = /\d+\s*\|\s*P\s*a\s*g\s*e/g;
 
 /**
+ * Junior Cycle English's older running footer, on two lines: "Junior Cycle 23" over "English – Ordinary level".
+ *
+ * The 2017-2019 schemes print it at the foot of every page, where 2022 on prints a bare page number (dropped as a
+ * marks-only line). A marking point carried over a page (2019 OL Q15's "... can create interest and encourage" /
+ * "readers to read further.") has the footer between its halves, so a card quoting the point whole could not be
+ * traced. Same reasoning as PAGE_FOOTER; held to English's own wording, so no other subject's text changes.
+ */
+const JC_ENGLISH_FOOTER = /^Junior Cycle \d{1,2}[ \t]*\nEnglish[ \t]*[–-][ \t]*(?:Higher|Ordinary) level[ \t]*$/gm;
+
+/**
  * Digits that are drawn differently but ARE digits.
  *
  * SEC PDFs extract formulae as plain ASCII — "H2SO4", not "H₂SO₄" — while an
@@ -528,6 +538,7 @@ const YEAR_LINE = /^(?:19|20)\d\d$/;
 
 export const comparableScheme = (raw) => {
   const sourceLines = raw.replace(MARKS_CELL, ' ').replace(PAGE_MARKER, ' ').replace(PAGE_FOOTER, ' ')
+    .replace(JC_ENGLISH_FOOTER, ' ')
     .split('\n');
   // A consecutive run of numeric-only lines can itself be the answer: the
   // 2025 OL flowchart outputs 0, 2, 4, 6, 8, 10, one value per scheme line.

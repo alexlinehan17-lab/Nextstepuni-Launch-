@@ -3275,8 +3275,6 @@ export const CARDS: SecCard[] = [
                       "maxMarks": 20,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
                       "guidance": [
-                            "Title of film:",
-                            "Director:",
                             "Expect candidates to describe how any two of the tips featured apply to a character or characters in a film they have studied. Expect candidates to describe how the tips relate to the actions and experiences of characters chosen. Reward focused, clear, developed and well-expressed writing.",
                             "Indicative material:",
                             "• Character(s) show great determination to try to succeed but may not",
@@ -4927,7 +4925,7 @@ export const CARDS: SecCard[] = [
                             0.0739,
                             0.0713,
                             0.9257,
-                            0.8622
+                            0.8812
                       ]
                 }
           ],
@@ -5232,6 +5230,1016 @@ export const CARDS: SecCard[] = [
           "practiceNotes": [
                 "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
           ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2019 Higher Level, pp.6-7 — © State Examinations Commission.",
+    id: "jc-english-2019-hl-q1", topicId: "jc-english-1-3", conceptId: "jc-english-find-poet-reaction-lamb-poem-surprising",
+    section: "A", questionRef: "2019 HL Q1",
+    questionText: "Do you find the poet’s reaction to the lamb in this poem surprising? Explain your answer with reference to the poem.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Candidates may or may not find the poet’s reaction surprising. Reward well focused and clear responses. Good responses will engage with an interpretation of the poem. Candidates are expected to support their view with reference to the poem.",
+                            "Indicative points:",
+                            "Yes because:",
+                            "• It turns a seemingly simple encounter into something more complex",
+                            "• His response seems exaggerated / overly dramatic",
+                            "• It makes you wonder why he refers to his grand-daughter",
+                            "• Why has he nowhere to hide? It suggests the theme of guilt / betraying trust",
+                            "• Why does he thinks of his grand-daughter?",
+                            "No because:",
+                            "• The lamb epitomises innocence",
+                            "• Not surprising that he thinks of his grand-daughter – given the lamb could represent innocence",
+                            "• Lots of people feel guilty about eating meat / lamb",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate clearly explains whether or not they found the poet’s reaction surprising, engaging with the meaning of the poem",
+                                        "• Original content / clever ideas",
+                                        "• Ideas well developed",
+                                        "• Uses supporting evidence effectively",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Caught Out",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1437,
+                            0.9257,
+                            0.4371
+                      ]
+                }
+          ],
+          "attribution": "Durcan, Paul. “Caught Out.” Irish writing today, The Irish Independent, (2/5/12). As printed in the SEC Junior Cycle English 2019 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2019 Higher Level, pp.7-8 — © State Examinations Commission.",
+    id: "jc-english-2019-hl-q2", topicId: "jc-english-1-3", conceptId: "jc-english-think-paul-durcan-uses-language-effectively",
+    section: "A", questionRef: "2019 HL Q2",
+    questionText: "Do you think Paul Durcan uses language effectively in his poem, ‘Caught Out’? Explain your answer with reference to any two examples chosen from the poem.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Indicative points:",
+                            "Candidates may think that the language used by the poet is or is not effective. Expect candidates to refer to two aspects of Durcan’s language use in their response. Reward candidates who demonstrate a knowledge of poetic language features and who explore the relationship between language choice and meaning. Reward clearly expressed and well-focused responses.",
+                            "Yes:",
+                            "• Clever use of imagery – the metaphor of a baby – reinforces the guilt",
+                            "• Clever use of contrast - Face to face – black / white – could suggest innocence and guilt",
+                            "• Clever use of colour",
+                            "• Repetition for emphasis",
+                            "• Metre – run-on lines - creates a particular mood – creates a lyrical momentum",
+                            "• Use of dramatic single statements",
+                            "• Alliteration",
+                            "• Vocabulary",
+                            "No:",
+                            "• Simplistic language – Don’t like it",
+                            "• Confusing language – Don’t understand it",
+                            "• Don’t like the imagery",
+                            "• Lack of controlled punctuation – not effective",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate discusses the effectiveness of the poet’s use of language with reference to two examples of same from the poem",
+                                        "• Candidate clearly appreciates the impact of language choice and meaning",
+                                        "• Original content / clever ideas",
+                                        "• Ideas well developed",
+                                        "• Uses supporting evidence effectively",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Merely identifies language features without exploring impact",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Caught Out",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1437,
+                            0.9257,
+                            0.4371
+                      ]
+                }
+          ],
+          "attribution": "Durcan, Paul. “Caught Out.” Irish writing today, The Irish Independent, (2/5/12). As printed in the SEC Junior Cycle English 2019 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2019, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2019 Higher Level — © State Examinations Commission.",
+    id: "jc-english-2019-hl-q3", topicId: "jc-english-1-3", conceptId: "jc-english-choose-list-poetic-terms-bold-complete",
+    section: "A", questionRef: "2019 HL Q3",
+    questionText: "Choose from the list of poetic terms in bold below to complete the table, by matching the term to the most appropriate line of verse. The first example is completed for you. (Use each word only once.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q3-1", kind: "criterion", verbatim: "What happens to a dream deferred? Does it dry up Like a raisin in the sun? — Simile", marks: 1 },
+    { id: "q3-2", kind: "criterion", verbatim: "The fair breeze blew, the white foam flew, The furrow followed free… — Alliteration", marks: 1 },
+    { id: "q3-3", kind: "criterion", verbatim: "All the world’s a stage, and all the men and women merely players. — Metaphor", marks: 1 },
+    { id: "q3-4", kind: "criterion", verbatim: "And a river of green is sliding unseen beneath the trees — Assonance", marks: 1 },
+    { id: "q3-5", kind: "criterion", verbatim: "But I would walk 500 miles, And I would walk 500 more, Just to be the man who walks a 1,000 miles to fall down at your door. — Hyperbole", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Question 3",
+          "title": "poetic terms",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0739,
+                            0.1532,
+                            0.9257,
+                            0.5154
+                      ]
+                }
+          ],
+          "attribution": "Browning, Robert. Meeting At Night; Hughes, Langston. Harlem; Coleridge, Samuel. The Rime of the Ancient Mariner; Shakespeare, William. As You Like It; Pink Floyd. Granchester Meadows; The Proclaimers. I’m Gonna Be. As printed in the SEC Junior Cycle English 2019 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2019 Higher Level, pp.9-12 — © State Examinations Commission.",
+    id: "jc-english-2019-hl-q4", topicId: "jc-english-1-3", conceptId: "jc-english-poems-often-explore-themes-challenge-stop",
+    section: "A", questionRef: "2019 HL Q4(a)–(b)",
+    stem: "Read parts (a) and (b) carefully before writing your answers in the appropriate spaces below. You may not use the poem printed on this paper when answering this question.",
+    questionText: "(a) Poems often explore themes that challenge us to stop and think. Select a poem you have studied and explain why a theme in this poem challenged you to stop and think. Use the poem to support your response.\n(b) Do you think the poet uses language effectively in your chosen poem? Explain your answer, supporting your response with suitable quotation from the poem.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-impression",
+                      "label": "Mark by impression Ex 10.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(a) Poems often explore themes that challenge us to stop and think. Select a poem you have studied and explain why a theme in this poem challenged you to stop and think. Use the poem to support your response.",
+                            "Candidates are free to nominate any poem of their choice. Expect good responses to explore the extent to which the chosen poem prompted them to reach new insights into a particular theme. Candidates may engage with the notion of being ‘challenge’-d to varying degrees. Reward focused, clear, developed and well organised writing.",
+                            "Indicative points:",
+                            "• Makes you think about something you haven’t considered before",
+                            "• Shows you the unfamiliar",
+                            "• Makes you think about a similar experience you encountered",
+                            "• Makes you change your point of view",
+                            "• Introduces you to powerful and important themes",
+                            "• Gives you a new insight",
+                            "• Challenged previously held views",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate explores the extent to which a theme in a chosen poem challenged them to stop and think",
+                                        "• Original content / clever ideas",
+                                        "• Engages very well with material",
+                                        "• Ideas well developed",
+                                        "• Uses supporting evidence effectively",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Less clear ideas",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "b-impression",
+                      "label": "Mark by impression Ex 10.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "(b) Do you think the poet uses language effectively in your chosen poem? Explain your answer, supporting your response with suitable quotation from the poem.",
+                            "Candidates are free to refer to any aspect/s of the poet’s use of language. Reward candidates who engage with the effectiveness with which language techniques are used. Reward candidates who show knowledge of poetic terminology and who also show appreciation of the relationship between language use and meaning. Reward focused, clear, developed and well organised writing.",
+                            "Indicative points:",
+                            "• Use of imagery – metaphors, similes, personification",
+                            "• Use of alliteration / assonance",
+                            "• Rhythm, rhyme metre",
+                            "• Tone",
+                            "• All of the above – enhancing meaning – having an impact",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate discusses the effectiveness of the poet’s use of language with reference to the poem chosen",
+                                        "• Candidate appreciates the impact of language choice and meaning",
+                                        "• Original content / clever ideas",
+                                        "• Ideas well developed",
+                                        "• Uses supporting evidence effectively",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Some loss of focus on the task – discussion of language use",
+                                        "• Merely identifies language features without exploring impact",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b) builds on your answer to (a). Mark each part on its own: (a) and (b) each go in one band of their own grid.",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2019 Higher Level, p.12 — © State Examinations Commission.",
+    id: "jc-english-2019-hl-q5", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6","jc-english-1-5"], conceptId: "jc-english-state-explain-reason-think-infographic-not",
+    section: "B", questionRef: "2019 HL Q5",
+    questionText: "State and explain one reason why you think the infographic is or is not effective in conveying advice about how to become more creative.",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,4,5],
+                      "guidance": [
+                            "Candidates may express the view that the infographic does or does not convey its message effectively. Candidates can refer to content and / or visual aspects of the text. Candidates should state and explain one reason based on their reading of the text",
+                            "Indicative points:",
+                            "Yes because:",
+                            "• The layout is effective",
+                            "• Effective use of warm and cold colours",
+                            "• Effective use of imagery",
+                            "• Good contrast Do / Don’t",
+                            "• Tone of instructions",
+                            "• The messages are clear and simple",
+                            "No because:",
+                            "• Colouring is weak",
+                            "• Too busy – difficult to read",
+                            "• Varying font sizes",
+                            "• Confusing",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Very Good Attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable Attempt",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor Attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of No Merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section B",
+          "title": "infographic that aims to convey advice about how to become more creative",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.0739,
+                            0.1321,
+                            0.9257,
+                            0.5966
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2019 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2019 Higher Level, pp.13-14 — © State Examinations Commission.",
+    id: "jc-english-2019-hl-q6", topicId: "jc-english-1-0", conceptId: "jc-english-winners-nobel-prize-literature-awarded-prize",
+    section: "B", questionRef: "2019 HL Q6",
+    questionText: "Winners of the Nobel Prize in Literature are awarded the prize by the Academy for various qualities in their writings. Based on your reading of part (2) of the article, identify any two of the qualities in the winners’ work, rewarded by the Academy in the past, and explain which one of these qualities, in your view, is more important in works of literature.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10.",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to identify two qualities from part 2 of the Article. Candidates may respond with specific qualities, particularly those identified in the citations – or give a more global response. Candidates should explain which one of the chosen qualities they think is more important in works of literature. Candidates may adopt a comparative approach. Candidates may offer a range of responses to the question that are equally valid if located in the text. Reward clarity, focus, coherence and development of ideas.",
+                            "Indicative Points:",
+                            "• Works of beauty/craft",
+                            "• Works that follow tradition",
+                            "• Works with emotional depth",
+                            "• Works that innovate",
+                            "• Works that explore fundamental human/life issues/relationships",
+                            "• Works that enhance human existence",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate clearly identifies qualities and explains which one of the qualities is more important in works of literature",
+                                        "• Ideas well developed",
+                                        "• Uses supporting evidence effectively",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "The Nobel Prize in Literature",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.8788
+                      ]
+                }
+          ],
+          "attribution": "Popkin, Gabriel. New York Times. As printed in the SEC Junior Cycle English 2019 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2019 Higher Level, pp.14-16 — © State Examinations Commission.",
+    id: "jc-english-2019-hl-q7", topicId: "jc-english-1-1", additionalTopicIds: ["jc-english-2-0"], conceptId: "jc-english-imagine-novels-studied-won-award-called",
+    section: "B", questionRef: "2019 HL Q7(a)–(b)",
+    stem: "Parts (a) and (b) of this question are linked. Read both parts carefully before beginning your answer.",
+    questionText: "(a) Imagine that one of the novels you have studied has won an award called, The Junior Cycle English, Best Read Award, 2019. Write a short citation for the novel receiving the award. In the citation you should identify the main reason why, in your view, the novel deserves the award. (A citation is a statement about the qualities and merits of a winner’s work.)\n(b) With reference to at least two key moments in your chosen novel, discuss why the citation you proposed in part (a) is justified.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-impression",
+                      "label": "Mark",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,4,5],
+                      "guidance": [
+                            "Expect candidates to write a clear statement identifying the main reason why their chosen novel deserves the award for The Junior Cycle English, Best Read Award, 2019. Reward clarity and succinct writing. Allow for a range of responses. Candidates may refer to thematic or linguistic qualities.",
+                            "Indicative Points:",
+                            "• Thematic reasons",
+                            "• Quality of writing",
+                            "• Characterisation",
+                            "• Plot",
+                            "• Insight into human nature / life",
+                            "• Interesting relationships",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Very Good Attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable Attempt",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor Attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of No Merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "b-impression",
+                      "label": "Mark by impression Ex 30.",
+                      "maxMarks": 30,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+                      "guidance": [
+                            "(b) With reference to at least two key moments in your chosen novel, discuss why the citation you proposed in part (a) is justified.",
+                            "Expect candidates to use at least two key moments from their chosen novel to analyse why the citation for the novel they have nominated is justified. Better responses will be convincing in justifying both the citation and the illustrative moments. Reward clarity, focus and coherence and development of ideas.",
+                            "Indicative material:",
+                            "• The moment chosen demonstrates the quality/ies",
+                            "• The moment clarifies an important idea",
+                            "• The moment gives a new insight",
+                            "• Points will be determined by the material chosen",
+                            "• The chosen moment demonstrates the writer’s skill / craft",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [27,28,29,30],
+                                  "guidance": [
+                                        "• Candidate uses the key moments chosen to clearly justify the qualities they have identified in the citation",
+                                        "• Ideas well developed",
+                                        "• Uses supporting evidence effectively",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [18,19,20,21,22,23,24,25,26],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task – drifts into unfocused summary",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b) builds on your answer to (a). Mark each part on its own: (a) and (b) each go in one band of their own grid.",
+                "(a): The scheme marks this answer on the table it prints: pick the one row that fits your whole answer.",
+                "(b): The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2019 Higher Level, pp.16-19 — © State Examinations Commission.",
+    id: "jc-english-2019-hl-q8", topicId: "jc-english-1-2", conceptId: "jc-english-reference-shakespearean-non-shakespearean-play-studied",
+    section: "C", questionRef: "2019 HL Q8(a)–(b)",
+    stem: "By creating characters that express strong views, playwrights can heighten the drama in plays.",
+    questionText: "(a) With reference to a Shakespearean or a non‐Shakespearean play you have studied, outline a key moment when a character expresses a strong view and explain how this heightens the drama in the play.\n(b) If you were to stage the key moment you have chosen, explain two things you would do in order to heighten the dramatic experience for the audience. You may refer to aspects of performance and / or stagecraft.",
+    totalMarks: 40,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-impression",
+                      "label": "Mark by impression Ex 20.",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Expect candidates to outline what takes place in a key moment from their chosen play where a character expresses a strong view. They should explain how the drama is heightened by the expression of this view at this point. Reward knowledge of the chosen drama. Reward focus, coherence, development and supporting material. Candidates may use a range of material.",
+                            "Indicative points:",
+                            "• Character reveals inner thoughts – good / bad – creates tension / rivalry",
+                            "• Airs strong emotions",
+                            "• Complex relationships revealed – attitudes towards others – contrasting characters",
+                            "• Conflicting views expressed",
+                            "• Plot intentions",
+                            "• Creates tension / suspense",
+                            "• Should explain how drama is heightened",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [19,20],
+                                  "guidance": [
+                                        "• Candidate clearly explores how a character expressing a strong view in a key moment heightens the drama",
+                                        "• Ideas well developed",
+                                        "• Uses supporting evidence effectively",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [12,13,14,15,16,17,18],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task – drifts into unfocused summary",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "b-impression",
+                      "label": "Mark by impression Ex 20.",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "(b) If you were to stage the key moment you have chosen, explain two things you would do in order to heighten the dramatic experience for the audience. You may refer to aspects of performance and / or stagecraft.",
+                            "Expect candidate to suggest two aspects of performance / stagecraft that they could introduce for the chosen key moment. Award evidence of the knowledge of dramatic technique. Expect candidates to explain how their suggestions would heighten the dramatic experience for the audience. Reward focus, coherence, development of ideas and use of supporting material.",
+                            "Indicative Points:",
+                            "• Costuming to reveal character",
+                            "• Sound / Lighting to create mood",
+                            "• Positioning on stage – to suggest relationships",
+                            "• Stress or emphasis of lines",
+                            "• Movement / body language",
+                            "• Gestures / Facial expressions",
+                            "• Set design",
+                            "• Use of props",
+                            "• All could contribute to the dramatic experience",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [19,20],
+                                  "guidance": [
+                                        "• Candidate suggests two aspects of staging / performance and explores how each of these would heighten the dramatic experience for the audience",
+                                        "• Ideas well developed",
+                                        "• Uses supporting evidence effectively",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [12,13,14,15,16,17,18],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task – drifts into unfocused summary",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b) builds on your answer to (a). Mark each part on its own: (a) and (b) each go in one band of their own grid.",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2019 Higher Level, pp.19-20 — © State Examinations Commission.",
+    id: "jc-english-2019-hl-q9", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-5"], conceptId: "jc-english-find-aoife-dooley-article-entertaining-explain",
+    section: "D", questionRef: "2019 HL Q9",
+    questionText: "Do you find Aoife Dooley’s article entertaining? Explain your answer with reference to the text. You may refer to the article’s content and / or its style.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15.",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Candidates may or may not believe that the writer’s article is entertaining. They should explain their point of view with reference to the article. Candidates may argue that parts of the article are, others are not. Candidates may refer to content and / or style. Reward clear, focused and developed writing.",
+                            "Indicative points:",
+                            "Yes because:",
+                            "• It is humorous – she writes in an entertaining way",
+                            "• She is insulting to others / rude – in a way that is entertaining",
+                            "• She exaggerates",
+                            "• She is talking about an everyday issue many of us have experienced - relatable",
+                            "• She uses colloquial language / slang appealing – like a conversation with reader",
+                            "• She understands human nature",
+                            "No because:",
+                            "• She is insulting to others / rude - unpleasant",
+                            "• Intolerant / mean",
+                            "• Her reactions are over the top",
+                            "• Don’t like slang in a published piece",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate clearly discusses the extent to which they do or do not find the article entertaining",
+                                        "• Ideas well developed",
+                                        "• Uses supporting evidence effectively",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task – drifts into unfocused summary",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section D",
+          "title": "Sound Off",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.0739,
+                            0.1414,
+                            0.9257,
+                            0.658
+                      ]
+                }
+          ],
+          "attribution": "Dooley, Aoife. Sound Off, The Irish Times, (11/11/17). As printed in the SEC Junior Cycle English 2019 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2019 Higher Level, pp.20-21 — © State Examinations Commission.",
+    id: "jc-english-2019-hl-q10", topicId: "jc-english-2-0", conceptId: "jc-english-having-read-aoife-dooley-article-decided",
+    section: "D", questionRef: "2019 HL Q10",
+    questionText: "Having read Aoife Dooley’s article, you have decided to “Sound Off” on some issue about which you have strong views. Write an email to magazine@irishtimes.com expressing your views.",
+    totalMarks: 25,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark",
+                      "maxMarks": 25,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],
+                      "guidance": [
+                            "Expect candidates to address a wide range of issues. Interpret ‘issues’ liberally. Allow for the personal voice within reason. Assess the content presented on its own merits. Allow for a liberal interpretation of the email format. Expect a broad range of approaches to the task, serious, humorous etc. Reward strongly expressed points-of-view. Reward elements of persuasive / engaging language."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [24,25],
+                                  "guidance": [
+                                        "• Candidate writes an engaging piece of writing on an issue of their choice",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Sense of a personal voice",
+                                        "• Persuasive",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [16,17,18,19,20,21,22,23],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Some flaws in expression / lacking fluency",
+                                        "• Less convincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task – drifts into unfocused summary",
+                                        "• Many flaws in expression",
+                                        "• Unconvincing",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section D",
+          "title": "Sound Off",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.0739,
+                            0.1414,
+                            0.9257,
+                            0.658
+                      ]
+                }
+          ],
+          "attribution": "Dooley, Aoife. Sound Off, The Irish Times, (11/11/17). As printed in the SEC Junior Cycle English 2019 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
     },
   } as SecCard,
 ];
