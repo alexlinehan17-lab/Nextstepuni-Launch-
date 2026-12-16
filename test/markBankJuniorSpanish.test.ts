@@ -39,6 +39,10 @@ const SITTINGS: Record<number, { cards: number; B: number; C: number; questions:
     cards: 33, B: 140, C: 80,
     questions: { Q9: 8, Q10: 12, Q11: 25, Q12: 19, Q13: 21, Q14: 37, Q15: 18, Q16: 10, Q17: 30, Q18: 40 },
   },
+  2024: {
+    cards: 34, B: 140, C: 80,
+    questions: { Q9: 8, Q10: 12, Q11: 25, Q12: 27, Q13: 23, Q14: 17, Q15: 28, Q16: 10, Q17: 30, Q18: 40 },
+  },
 };
 
 describe('Junior Cycle Spanish deck', () => {
@@ -65,18 +69,18 @@ describe('Junior Cycle Spanish deck', () => {
   }
 
   // The language to answer in is part of the question (spanish.md): Q11 prints SPANISH, Q12-Q15 ENGLISH, each above
-  // its text, so every part carries its own instruction.
-  for (const [year, english] of [[2026, 21], [2025, 24]]) {
+  // its text, so every part carries its own instruction (2024 prints it in small letters, "in Spanish.").
+  for (const [year, spanish, english] of [[2026, 4, 21], [2025, 4, 24], [2024, 5, 24]]) {
     it(`${year}: every reading part keeps the printed language to answer in`, () => {
       const parts = (q: string) => authored.filter(c => c.year === year && c.questionRef.startsWith(`${year} CL ${q}`));
-      expect(parts('Q11')).toHaveLength(4);
+      expect(parts('Q11')).toHaveLength(spanish);
       for (const c of parts('Q11')) {
-        expect(c.stem, c.id).toMatch(/answer the questions in SPANISH\.$/);
+        expect(c.stem, c.id).toMatch(/answer the questions in SPANISH\.$/i);
         expect(c.questionText, c.id).toMatch(/^¿.+\?$/);
       }
       const inEnglish = ['Q12', 'Q13', 'Q14', 'Q15'].flatMap(parts);
       expect(inEnglish).toHaveLength(english);
-      for (const c of inEnglish) expect(c.stem, c.id).toMatch(/answer the questions in ENGLISH\.$/);
+      for (const c of inEnglish) expect(c.stem, c.id).toMatch(/answer the questions in ENGLISH\.$/i);
     });
 
     it(`${year}: a reading text is on the card, drawn whole`, () => {
@@ -168,6 +172,55 @@ describe('Junior Cycle Spanish deck', () => {
       expect(card(`${year}-cl-q18`).rubric!.markingGuideNote).toContain('Points answered: 1 2 3 4 5 6 7\nMaximum marks awarded: 6m 7m 9m 11m 13m 15m 18m');
     });
   }
+
+  // 2024: Q9's grid prints F filled in as the example, so F has no row; Q10's phrases carry no letters, so the card has
+  // no part letters. Its scheme prints the numbers as one column, read as the key "5 3 1 6 2 4".
+  it('2024: each matching question is one card, a row per printed word or phrase with the scheme\'s number', () => {
+    expect(card('2024-cl-q9').rows!.map(row => row.verbatim)).toEqual([
+      'Bailar — 3', 'Ver arte — 7', 'Ir de vacaciones — 1', 'Ir en bicicleta — 6', 'Sacar un libro — 8', 'Esquiar — 5',
+      'Hacer piragüismo — 2', 'Jugar al fútbol — 4']);
+    expect(card('2024-cl-q10').rows!.map(row => [row.verbatim, row.marks])).toEqual([
+      ['Tener sueño — 5', 2], ['Cortarse el pelo — 3', 2], ['Tocar el piano — 1', 2], ['Hacer equitación — 6', 2],
+      ['Dar un paseo con el perro — 2', 2], ['Ir al gimnasio — 4', 2]]);
+  });
+
+  it('2024: "N of" answers are one row at the scheme\'s tariff; "First correct answer" is the uneven scale', () => {
+    const groups = (id: string) => card(id).rows!.filter(row => row.kind === 'anyN')
+      .map(row => [row.group!.claimMax, row.group!.perOption, row.group!.perOptionSteps ?? null]);
+    expect(groups('2024-cl-q11-c')).toEqual([[3, 3, [3, 1, 1]]]);
+    expect(groups('2024-cl-q12-e')).toEqual([[1, 3, null]]);
+    expect(groups('2024-cl-q14-d')).toEqual([[2, 2, null]]);
+    expect(groups('2024-cl-q15-c')).toEqual([[2, 2, null]]);
+  });
+
+  // Q12(c) asks two nationalities on two printed answer lines, "(i) Fonsi:" and "(ii) Águeda:": one part, one card,
+  // each row headed by its line. The census reads those lines as answer lines, not as part (i).
+  it('2024: Q12(c) is one card whose rows carry its two answer lines; Q15(d) offers the two printed boxes', () => {
+    expect(authored.filter(c => c.questionRef.startsWith('2024 CL Q12')).map(c => c.id.split('-q12-')[1])).toEqual(['a', 'b', 'c', 'd', 'e']);
+    expect(card('2024-cl-q12-c').rows!.map(row => [row.verbatim, row.marks])).toEqual([
+      ['(i) Fonsi — Puerto Rican', 3], ['(ii) Águeda — Spanish', 3]]);
+    expect(card('2024-cl-q15-d').questionChoices).toEqual(['true', 'false']);
+    expect(card('2024-cl-q15-d').rows!.map(row => [row.verbatim, row.marks])).toEqual([['true', 3]]);
+  });
+
+  // 2024 Q16 is a form filled from five sentences: one ask, one card, a two-mark row per field with the form's name for
+  // it in front.
+  it('2024: the form is one card, a row per field headed by the form\'s own word', () => {
+    expect(card('2024-cl-q16').rows!.map(row => [row.verbatim, row.marks])).toEqual([
+      ['Nombre y Apellido — Juan Ramos', 2], ['Dirección — (La) Calle San Andrés 15, 4(º) B, Zamora', 2], ['Edad — catorce', 2],
+      ['Fecha de nacimiento — 25 de marzo de 2009', 2], ['Tiempo Libre — jugar al balonmano', 2]]);
+  });
+
+  // 2024's Table B has three expression categories, not four, and its own Table A.
+  it('2024: each writing question is one card, content point by point and one expression mark', () => {
+    const grid = (id: string) => card(id).rubric!.criteria.map(c => [c.id, c.maxMarks, (c.bands ?? []).length]);
+    expect(grid('2024-cl-q17-abcde')).toEqual([
+      ['a', 2, 0], ['b', 2, 0], ['c', 2, 0], ['d', 2, 0], ['e', 2, 0], ['expression', 20, 4]]);
+    expect(grid('2024-cl-q18')).toEqual([
+      ['p1', 2, 0], ['p2', 2, 0], ['p3', 2, 0], ['p4', 2, 0], ['p5', 2, 0], ['p6', 2, 0], ['p7', 2, 0], ['p8', 2, 0], ['expression', 24, 4]]);
+    expect(card('2024-cl-q17-abcde').rubric!.markingGuideNote).toContain('Points answered 1 2 3 4\nMaximum marks awarded: 4m 8m 12m 15m');
+    expect(card('2024-cl-q18').rubric!.markingGuideNote).toContain('Points answered 1 2 3 4 5 6 7\nMaximum marks awarded: 4m 6m 9m 10m 12m 14m 17m');
+  });
 
   // A card's introduction never sends the student to a source the card does not show (desk, 15 Dec 2026).
   const SOURCE = '(?:article|account|sources?|extracts?|photographs?|posters?|documents?|pictures?|images?|illustrations?|diary(?: entry)?|letters?|email|blog|table|text|box|advertisements?|listings?|comments)';

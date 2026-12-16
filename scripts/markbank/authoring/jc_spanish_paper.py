@@ -156,8 +156,10 @@ def census(year, level=LEVEL):
                 continue
             m = LABEL.match(line.text)
             if m and q and (line.x0 < LABEL_MARGIN or ((line.bold or line.lead_bold) and line.x0 < RIGHT)):
-                if m.group(1) == 'i' and not m.group(2) and not (q['parts'] and q['parts'][-1]['label'] == 'h'):
-                    continue   # a roman (i) of the part above, not a letter
+                if m.group(1) == 'i' and not (q['parts'] and q['parts'][-1]['label'] == 'h'):
+                    # A roman (i) of the part above, not a letter: alone on its line, or an answer line with its
+                    # heading beside it (2024 Q12(c) prints "(i) Fonsi:" and "(ii) Águeda:" under its question).
+                    continue
                 beside = sorted((l for l in same_row if line.x0 < l.x0 < RIGHT), key=lambda l: l.x0)
                 words = m.group(2)
                 if not words or ROMAN.match(words):   # "(a) (i)" on one line, its question beside it (2026 Q16)
