@@ -11612,17 +11612,17 @@
   }
  },
  {
-  "id": "jc-home-economics-2022-cl-q13-d-i",
+  "id": "jc-home-economics-2022-cl-q13-d-i-ii",
   "subjectId": "jc-home-economics",
   "year": 2022,
   "level": "common",
   "section": "Q13",
-  "questionRef": "2022 CL Q13(d)(i)",
+  "questionRef": "2022 CL Q13(d)(i)–(ii)",
   "topicId": "jc-home-economics-4-6",
   "conceptId": "jc-home-economics-label-sketch-could-upcycle-white-cotton",
-  "questionText": "Label, sketch and describe how you could upcycle a white cotton t‐shirt for use on the family holiday. Include reference to: colour(s), and stitches in your answer.",
+  "questionText": "(i) Label, sketch and describe how you could upcycle a white cotton t‐shirt for use on the family holiday. Include reference to: colour(s), and stitches in your answer.\n(ii) List three pieces of sewing equipment you used to upcycle the t‐shirt.",
   "kind": "question",
-  "totalMarks": 18,
+  "totalMarks": 24,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -11680,40 +11680,7 @@
      3,
      6
     ]
-   }
-  ],
-  "schemePages": [
-   12
-  ],
-  "additionalTopicIds": [
-   "jc-home-economics-4-4"
-  ],
-  "qa": {
-   "gates": [
-    "paper-text-lift",
-    "scheme-text-lift",
-    "printed-tariff"
-   ],
-   "humanReviewedBy": "agent-verified",
-   "humanReviewedAt": "2026-12-16"
-  }
- },
- {
-  "id": "jc-home-economics-2022-cl-q13-d-ii",
-  "subjectId": "jc-home-economics",
-  "year": 2022,
-  "level": "common",
-  "section": "Q13",
-  "questionRef": "2022 CL Q13(d)(ii)",
-  "topicId": "jc-home-economics-4-1",
-  "conceptId": "jc-home-economics-list-pieces-sewing-equipment-used-upcycle",
-  "questionText": "List three pieces of sewing equipment you used to upcycle the t‐shirt.",
-  "kind": "question",
-  "totalMarks": 6,
-  "tariffModel": {
-   "kind": "fixed"
-  },
-  "rows": [
+   },
    {
     "id": "pieces-sewing-equipment-used",
     "kind": "criterion",
@@ -11761,13 +11728,16 @@
    12
   ],
   "additionalTopicIds": [
-   "jc-home-economics-4-6"
+   "jc-home-economics-4-4",
+   "jc-home-economics-4-1"
   ],
   "qa": {
    "gates": [
     "paper-text-lift",
     "scheme-text-lift",
-    "printed-tariff"
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
    ],
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-16"

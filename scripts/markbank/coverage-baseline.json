@@ -543,8 +543,8 @@
     "refsHash": "b29fa6a60b76dde7"
   },
   "jc-home-economics": {
-    "cards": 164,
-    "contentHash": "92f7204fd4a8d845",
+    "cards": 163,
+    "contentHash": "d3294a58368140c1",
     "coveragePct": 100.0,
     "covered": 172,
     "excluded": 0,
@@ -555,7 +555,7 @@
       "count": 5,
       "hash": "d868eaf0b85520e3"
     },
-    "refsHash": "a4f29906493411b4"
+    "refsHash": "7435edf9af99d691"
   },
   "jc-mathematics": {
     "cards": 308,

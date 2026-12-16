@@ -1334,7 +1334,8 @@
   {
    "q": 13,
    "parts": [
-    "d-i"
+    "d-i",
+    "d-ii"
    ],
    "sources": [],
    "schemePages": [
@@ -1342,8 +1343,10 @@
    ],
    "topic": "jc-home-economics-4-6",
    "also": [
-    "jc-home-economics-4-4"
+    "jc-home-economics-4-4",
+    "jc-home-economics-4-1"
    ],
+   "join": "Part (ii) asks for the sewing equipment you used to upcycle the t-shirt of part (i), so it cannot be answered apart from it.",
    "rows": [
     {
      "kind": "criterion",
@@ -1381,23 +1384,7 @@
      "contextNote": [
       "ref to colour and stitches"
      ]
-    }
-   ]
-  },
-  {
-   "q": 13,
-   "parts": [
-    "d-ii"
-   ],
-   "sources": [],
-   "schemePages": [
-    12
-   ],
-   "topic": "jc-home-economics-4-1",
-   "also": [
-    "jc-home-economics-4-6"
-   ],
-   "rows": [
+    },
     {
      "kind": "criterion",
      "verbatim": "three pieces of sewing equipment you used to upcycle the t-shirt",
