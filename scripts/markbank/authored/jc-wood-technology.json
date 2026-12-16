@@ -9887,5 +9887,2260 @@
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-16"
   }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q1-a-i",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(a)(i)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-wood-knots",
+  "questionText": "Name the wood defect, labelled A, on the base of the watch stand as shown.",
+  "stem": "The image shows a watch stand which is made from solid wood as shown.",
+  "questionFigureKey": "jc-wood-technology-2022-CL-paper-q1-a-i",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "A",
+    "meaning": "Wood knot",
+    "askedInThisQuestion": true
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "wood-knot-live-knot",
+    "kind": "point",
+    "verbatim": "Wood knot, live knot, dead knot, knot.",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q1-a-ii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(a)(ii)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-what-a-knot-does-to-wood",
+  "questionText": "Describe how this defect can affect wood.",
+  "stem": "The image shows a watch stand which is made from solid wood as shown.",
+  "questionFigureKey": "jc-wood-technology-2022-CL-paper-q1-a-ii",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "A",
+    "meaning": "Wood knot",
+    "askedInThisQuestion": false
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "defect-can-affect-wood",
+    "kind": "anyN",
+    "verbatim": "Describe how this defect can affect wood.",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Reduce the strength of the wood",
+      "Damage the appearance of the wood",
+      "Affects appearance/workability…"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q1-b",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(b)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-why-mark-out",
+  "questionText": "The image shows a piece of wood with the base of the watch stand marked-out on it.\nGive two reasons why marking out is an important process in the making of a Wood Technology project.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A piece of wood with the base of the watch stand marked out on it",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.5309,
+      0.4881,
+      0.8686,
+      0.6639
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reasons-why-marking-out",
+    "kind": "anyN",
+    "verbatim": "Give two reasons why marking out is an important process in the making of a Wood Technology project.",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "To provide a guide to processing",
+      "Ensure accuracy of work",
+      "Ensure materials fit together.",
+      "Reduces waste",
+      "Identify waste…"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q1-c-i",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(c)(i)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-tenon-saw",
+  "questionText": "Name the saw shown.",
+  "stem": "The image on the right shows the base of the watch stand after it has been cut.\nThe image below shows the saw which has been used to cut the front corners of the base.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The base of the watch stand after it has been cut",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.6267,
+      0.0879,
+      0.9072,
+      0.2399
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "The saw used to cut the front corners of the base, with a part labelled A",
+    "pages": [
+     4
+    ],
+    "regions": [
+     {
+      "p": 4,
+      "r": [
+       0.1462,
+       0.139,
+       0.6132,
+       0.2803
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "tenon-saw-back-saw",
+    "kind": "point",
+    "verbatim": "Tenon Saw, back saw.",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q1-c-ii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(c)(ii)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-back-of-a-tenon-saw",
+  "questionText": "State the function of part labelled A on the saw.",
+  "stem": "The image on the right shows the base of the watch stand after it has been cut.\nThe image below shows the saw which has been used to cut the front corners of the base.",
+  "questionFigureKey": "jc-wood-technology-2022-CL-paper-q1-c-ii",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "A",
+    "meaning": "the arrow points to the strip along the top edge of the blade, the part whose function this question asks for",
+    "askedInThisQuestion": true
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "strengthens-blade-improves-rigidity",
+    "kind": "point",
+    "verbatim": "Strengthens the blade, improves rigidity, keeps blade straight, adds weight, stiffens…",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q1-c-iii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(c)(iii)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-saws-for-cutting-corners",
+  "questionText": "Name and sketch one other suitable saw that could be used to cut the base as shown.",
+  "stem": "The image on the right shows the base of the watch stand after it has been cut.\nThe image below shows the saw which has been used to cut the front corners of the base.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The base of the watch stand after it has been cut",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.6267,
+      0.0879,
+      0.9072,
+      0.2399
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "The saw used to cut the front corners of the base, with a part labelled A",
+    "pages": [
+     4
+    ],
+    "regions": [
+     {
+      "p": 4,
+      "r": [
+       0.1462,
+       0.139,
+       0.6132,
+       0.2803
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-suitable-saw",
+    "kind": "anyN",
+    "verbatim": "Name one other suitable saw",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Dovetail saw",
+      "coping saw",
+      "scroll saw",
+      "bandsaw",
+      "jigsaw",
+      "hand saw",
+      "Japanese saw…"
+     ]
+    }
+   },
+   {
+    "id": "sketch-other-suitable-saw",
+    "kind": "criterion",
+    "verbatim": "sketch one other suitable saw that could be used to cut the base as shown",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "figureKey": "jc-wood-technology-2022-CL-scheme-q1-c-iii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q1-d-i",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(d)(i)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-screw-joint-pros-cons",
+  "questionText": "Give one advantage and one disadvantage of using this joint.",
+  "stem": "The image on the right shows a screw joint which is being considered for the watch stand.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A screw joint being considered for the watch stand",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.6082,
+      0.0641,
+      0.9089,
+      0.2019
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantage",
+    "kind": "anyN",
+    "verbatim": "Advantage",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Quick to assemble/disassemble",
+      "Easy to make…"
+     ]
+    }
+   },
+   {
+    "id": "disadvantage",
+    "kind": "anyN",
+    "verbatim": "Disadvantage",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Does not look well",
+      "Prone to splitting…"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q1-d-ii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(d)(ii)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-screw-heads",
+  "questionText": "Use a tick (✓) to identify the screw head used in the above joint and give one advantage of using this screw head.\nSlot\nPozidriv",
+  "questionChoices": [
+   "Slot",
+   "Pozidriv"
+  ],
+  "stem": "The image on the right shows a screw joint which is being considered for the watch stand.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A screw joint being considered for the watch stand",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.6082,
+      0.0641,
+      0.9089,
+      0.2019
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "The screw head used in the joint",
+    "pages": [
+     5
+    ],
+    "regions": [
+     {
+      "p": 5,
+      "r": [
+       0.5091,
+       0.386,
+       0.63,
+       0.4691
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "pozidriv",
+    "kind": "point",
+    "verbatim": "Pozidriv",
+    "marks": 1
+   },
+   {
+    "id": "advantage",
+    "kind": "anyN",
+    "verbatim": "Advantage",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Better grip when inserting/removing the screw",
+      "Screwdriver fits easier…"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q1-d-iii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(d)(iii)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-joints-for-a-small-box",
+  "questionText": "Name and sketch one other possible joint that could be used to joint the watch stand.",
+  "stem": "The image on the right shows a screw joint which is being considered for the watch stand.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A screw joint being considered for the watch stand",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.6082,
+      0.0641,
+      0.9089,
+      0.2019
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-possible-joint",
+    "kind": "anyN",
+    "verbatim": "Name one other possible joint",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Finger joint",
+      "dovetail joint",
+      "biscuit joint",
+      "dowels",
+      "domino joint",
+      "butt joint",
+      "lap joint…"
+     ]
+    }
+   },
+   {
+    "id": "sketch-other-possible-joint",
+    "kind": "criterion",
+    "verbatim": "sketch one other possible joint that could be used to joint the watch stand",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "figureKey": "jc-wood-technology-2022-CL-scheme-q1-d-iii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q2-a-i-ii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(a)(i)–(ii)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-choosing-a-manufactured-board",
+  "questionText": "(i) Name two possible manufactured boards that could be used to make the seat.\n(ii) Recommend a manufactured board from above to make the seat and give a reason for your selection.",
+  "stem": "The image shows a child’s seat made from a manufactured board as shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A child’s seat made from a manufactured board",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.6132,
+      0.0653,
+      0.9089,
+      0.2684
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 7,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "possible-manufactured-boards",
+    "kind": "anyN",
+    "verbatim": "Name two possible manufactured boards",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Plywood",
+      "Laminboard",
+      "Medium density fibreboard…"
+     ]
+    }
+   },
+   {
+    "id": "recommend-board",
+    "kind": "criterion",
+    "verbatim": "Recommend a board",
+    "marks": 1
+   },
+   {
+    "id": "suitable-reason-board-choice",
+    "kind": "criterion",
+    "verbatim": "Suitable reason for board choice",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q2-a-iii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(a)(iii)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-manufactured-boards-true-or-false",
+  "questionText": "Indicate with a tick (✓) whether each of the following statements is true or false.\nManufactured boards are available in large sheet sizes\nManufactured boards are very stable\nManufactured boards grow naturally\nManufactured boards are free from natural defects",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The table of statements about manufactured boards",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.1344,
+      0.6283,
+      0.9055,
+      0.785
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "manufactured-boards-available-large",
+    "kind": "criterion",
+    "verbatim": "Manufactured boards are available in large sheet sizes",
+    "marks": 1,
+    "ask": true
+   },
+   {
+    "id": "manufactured-boards-very-stable",
+    "kind": "criterion",
+    "verbatim": "Manufactured boards are very stable",
+    "marks": 1,
+    "ask": true
+   },
+   {
+    "id": "manufactured-boards-grow-naturally",
+    "kind": "criterion",
+    "verbatim": "Manufactured boards grow naturally",
+    "marks": 1,
+    "ask": true
+   },
+   {
+    "id": "manufactured-boards-free-natural",
+    "kind": "criterion",
+    "verbatim": "Manufactured boards are free from natural defects",
+    "marks": 1,
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "figureKey": "jc-wood-technology-2022-CL-scheme-q2-a-iii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q2-b-i",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(b)(i)",
+  "topicId": "jc-wood-technology-2-0",
+  "conceptId": "jc-wood-technology-completing-an-elevation",
+  "questionText": "Complete the elevation.\nNote: Hidden detail is not required.",
+  "stem": "An incomplete working drawing of the child’s seat is shown below.\nAlso shown is a 3D graphic of the seat.\nOn the drawing below:",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A 3D graphic of the child’s seat",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.583,
+      0.0677,
+      0.9089,
+      0.291
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "The incomplete working drawing of the seat: elevation, end view and plan",
+    "pages": [
+     7
+    ],
+    "regions": [
+     {
+      "p": 7,
+      "r": [
+       0.0974,
+       0.3314,
+       0.9089,
+       0.8931
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "complete-elevation",
+    "kind": "criterion",
+    "verbatim": "Complete the elevation.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "figureKey": "jc-wood-technology-2022-CL-scheme-q2-b-i",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q2-b-ii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(b)(ii)",
+  "topicId": "jc-wood-technology-2-0",
+  "conceptId": "jc-wood-technology-completing-a-plan",
+  "questionText": "Complete the plan.\nNote: Hidden detail is not required.",
+  "stem": "An incomplete working drawing of the child’s seat is shown below.\nAlso shown is a 3D graphic of the seat.\nOn the drawing below:",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A 3D graphic of the child’s seat",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.583,
+      0.0677,
+      0.9089,
+      0.291
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "The incomplete working drawing of the seat: elevation, end view and plan",
+    "pages": [
+     7
+    ],
+    "regions": [
+     {
+      "p": 7,
+      "r": [
+       0.0974,
+       0.3314,
+       0.9089,
+       0.8931
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "complete-plan",
+    "kind": "criterion",
+    "verbatim": "Complete the plan.",
+    "marks": 2,
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "figureKey": "jc-wood-technology-2022-CL-scheme-q2-b-ii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q2-c-i",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(c)(i)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-sanding-tools",
+  "questionText": "State the correct name for each of the sanding tools labelled A, B, and C below.",
+  "stem": "The surfaces of the seat must be sanded before a finish is applied.",
+  "questionFigureKey": "jc-wood-technology-2022-CL-paper-q2-c-i",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "A",
+    "meaning": "Sanding block",
+    "askedInThisQuestion": true
+   },
+   {
+    "letter": "B",
+    "meaning": "Palm, orbital, finishing, cordless, sander",
+    "askedInThisQuestion": true
+   },
+   {
+    "letter": "C",
+    "meaning": "Sanding machine, bench/disk/belt sander",
+    "askedInThisQuestion": true
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "sanding-block",
+    "kind": "point",
+    "verbatim": "A – Sanding block",
+    "marks": 1
+   },
+   {
+    "id": "b-palm-orbital-finishing",
+    "kind": "point",
+    "verbatim": "B – Palm, orbital, finishing, cordless, sander",
+    "marks": 1
+   },
+   {
+    "id": "c-sanding-machine-bench",
+    "kind": "point",
+    "verbatim": "C – Sanding machine, bench/disk/belt sander",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q2-c-ii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(c)(ii)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-sanding-machine-safety",
+  "questionText": "List two specific safety precautions that should be observed when using sanding tool C above.",
+  "stem": "The surfaces of the seat must be sanded before a finish is applied.",
+  "questionFigureKey": "jc-wood-technology-2022-CL-paper-q2-c-ii",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "A",
+    "meaning": "Sanding block",
+    "askedInThisQuestion": false
+   },
+   {
+    "letter": "B",
+    "meaning": "Palm, orbital, finishing, cordless, sander",
+    "askedInThisQuestion": false
+   },
+   {
+    "letter": "C",
+    "meaning": "Sanding machine, bench/disk/belt sander",
+    "askedInThisQuestion": false
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "specific-safety-precautions-should",
+    "kind": "anyN",
+    "verbatim": "List two specific safety precautions that should be observed when using sanding tool C above.",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Always wear correct eye protection",
+      "Always wear dust mask",
+      "Keep fingers and hands away from sanding disk",
+      "Loose or long sleeves should be rolled up",
+      "Hold material firmly against table when sanding…"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q2-d",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(d)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-preparing-wood-for-a-finish",
+  "questionText": "Describe, using notes and neat freehand sketches, two of the steps involved in preparing the wood for a clear applied finish.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The child’s seat",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.6283,
+      0.0653,
+      0.8652,
+      0.2268
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "steps-involved-preparing-wood",
+    "kind": "anyN",
+    "verbatim": "two of the steps involved in preparing the wood for a clear applied finish",
+    "marks": 8,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 4,
+     "options": [
+      "Use a scraper to remove pencil marks or scratches",
+      "Fill any holes or imperfections",
+      "Sand all surfaces smooth using an abrasive paper – moving from course to fine",
+      "Dust down the surfaces",
+      "Wipe surfaces with a damp cloth",
+      "Cut back the raised grain using a fine abrasive paper",
+      "Wipe down with white spirits…"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "figureKey": "jc-wood-technology-2022-CL-scheme-q2-d",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q3-a-i",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(a)(i)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-why-plant-trees",
+  "questionText": "Give two reasons why the Tree Council of Ireland promotes the planting of trees each year.",
+  "stem": "‘National Tree Week’ has been organised by the Tree Council of Ireland each year since 1989 in partnership with Coillte.  The week seeks to promote planting and celebrates all things trees through a programme of events each year.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The National Tree Week logo",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.7123,
+      0.0641,
+      0.9005,
+      0.2447
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reasons-why-tree-council",
+    "kind": "anyN",
+    "verbatim": "Give two reasons why the Tree Council of Ireland promotes the planting of trees each year.",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Provide for wellbeing – green spaces, lower stress, walking trails, etc",
+      "Produce oxygen absorbs CO2",
+      "Provide habitat for animals, plants and insects – reduce pollution",
+      "Reducing flooding…"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q3-a-ii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(a)(ii)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-life-cycle-of-a-tree",
+  "questionText": "The images show the stages in the life cycle of an oak tree.\nFrom the following list, identify each of the stages labelled A, B, C, and D.\nGermination, Tree, Seedling, Seed",
+  "questionFigureKey": "jc-wood-technology-2022-CL-paper-q3-a-ii",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "A",
+    "meaning": "Seed",
+    "askedInThisQuestion": true
+   },
+   {
+    "letter": "B",
+    "meaning": "Germination",
+    "askedInThisQuestion": true
+   },
+   {
+    "letter": "C",
+    "meaning": "Seedling",
+    "askedInThisQuestion": true
+   },
+   {
+    "letter": "D",
+    "meaning": "Tree",
+    "askedInThisQuestion": true
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "seed",
+    "kind": "point",
+    "verbatim": "A – Seed",
+    "marks": 1
+   },
+   {
+    "id": "b-germination",
+    "kind": "point",
+    "verbatim": "B – Germination",
+    "marks": 1
+   },
+   {
+    "id": "c-seedling",
+    "kind": "point",
+    "verbatim": "C – Seedling",
+    "marks": 1
+   },
+   {
+    "id": "d-tree",
+    "kind": "point",
+    "verbatim": "D – Tree",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q3-b-i",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(b)(i)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-parts-of-a-tree",
+  "questionText": "Name the parts of the tree labelled A, B, and C.",
+  "stem": "The image shows a deciduous tree.",
+  "questionFigureKey": "jc-wood-technology-2022-CL-paper-q3-b-i",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "A",
+    "meaning": "Crown",
+    "askedInThisQuestion": true
+   },
+   {
+    "letter": "B",
+    "meaning": "Trunk",
+    "askedInThisQuestion": true
+   },
+   {
+    "letter": "C",
+    "meaning": "Roots",
+    "askedInThisQuestion": true
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "crown",
+    "kind": "point",
+    "verbatim": "A – Crown",
+    "marks": 1
+   },
+   {
+    "id": "b-trunk",
+    "kind": "point",
+    "verbatim": "B – Trunk",
+    "marks": 1
+   },
+   {
+    "id": "c-roots",
+    "kind": "point",
+    "verbatim": "C – Roots",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q3-b-ii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(b)(ii)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-functions-of-the-parts-of-a-tree",
+  "questionText": "Give one function for each part labelled on the tree.",
+  "stem": "The image shows a deciduous tree.",
+  "questionFigureKey": "jc-wood-technology-2022-CL-paper-q3-b-ii",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "A",
+    "meaning": "Crown",
+    "askedInThisQuestion": false
+   },
+   {
+    "letter": "B",
+    "meaning": "Trunk",
+    "askedInThisQuestion": false
+   },
+   {
+    "letter": "C",
+    "meaning": "Roots",
+    "askedInThisQuestion": false
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "function",
+    "kind": "anyN",
+    "verbatim": "Function of A",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Produces the food for the tree to grow",
+      "Contains leaves to trap sunlight…"
+     ]
+    }
+   },
+   {
+    "id": "function-b",
+    "kind": "anyN",
+    "verbatim": "Function of B",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Support the branches and leaves",
+      "Transport water and minerals…"
+     ]
+    }
+   },
+   {
+    "id": "function-c",
+    "kind": "anyN",
+    "verbatim": "Function of C",
+    "marks": 2,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Anchors the tree to the ground",
+      "Absorbs water and minerals from the ground."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q3-c-i",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(c)(i)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-deciduous-and-coniferous",
+  "questionText": "Trees are divided into two main groups: deciduous and coniferous.\nShow using a tick (✓) which of these groups the words on the left best relate to.\nNeedle shaped leaves\nProduce hardwood timber\nTrees grow quickly\nLose leaves in the Autumn",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The table of words about trees",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.1781,
+      0.1188,
+      0.9039,
+      0.2755
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "needle-shaped-leaves",
+    "kind": "criterion",
+    "verbatim": "Needle shaped leaves",
+    "marks": 1,
+    "ask": true
+   },
+   {
+    "id": "produce-hardwood-timber",
+    "kind": "criterion",
+    "verbatim": "Produce hardwood timber",
+    "marks": 1,
+    "ask": true
+   },
+   {
+    "id": "trees-grow-quickly",
+    "kind": "criterion",
+    "verbatim": "Trees grow quickly",
+    "marks": 1,
+    "ask": true
+   },
+   {
+    "id": "lose-leaves-autumn",
+    "kind": "criterion",
+    "verbatim": "Lose leaves in the Autumn",
+    "marks": 1,
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "figureKey": "jc-wood-technology-2022-CL-scheme-q3-c-i",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q3-c-ii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(c)(ii)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-identifying-tree-leaves",
+  "questionText": "The images below show the leaves of three common Irish deciduous trees.\nName each tree.",
+  "questionFigureKey": "jc-wood-technology-2022-CL-paper-q3-c-ii",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "A",
+    "meaning": "Oak",
+    "askedInThisQuestion": true
+   },
+   {
+    "letter": "B",
+    "meaning": "Sycamore/Maple",
+    "askedInThisQuestion": true
+   },
+   {
+    "letter": "C",
+    "meaning": "Ash/Rowan",
+    "askedInThisQuestion": true
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "oak",
+    "kind": "point",
+    "verbatim": "A – Oak",
+    "marks": 1
+   },
+   {
+    "id": "b-sycamore-maple",
+    "kind": "point",
+    "verbatim": "B – Sycamore/Maple",
+    "marks": 1
+   },
+   {
+    "id": "c-ash-rowan",
+    "kind": "point",
+    "verbatim": "C – Ash/Rowan",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q3-c-iii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(c)(iii)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-photosynthesis",
+  "questionText": "Food for a tree is produced in its leaves by a process called photosynthesis.\nName any two of the raw materials necessary for photosynthesis to take place in a leaf.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-raw-materials-necessary",
+    "kind": "anyN",
+    "verbatim": "Name any two of the raw materials necessary for photosynthesis to take place in a leaf.",
+    "marks": 2,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Sunlight",
+      "Carbon dioxide",
+      "Sap (water and minerals)",
+      "Chlorophyll"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q3-d",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(d)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-photosynthesis-poster",
+  "questionText": "In the space below, design a poster to explain the process of photosynthesis in trees.\nOn your poster include notes on any three stages in the process of photosynthesis.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A tree",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.6166,
+      0.0641,
+      0.9089,
+      0.1817
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "design-poster-explain-process",
+    "kind": "criterion",
+    "verbatim": "Design a poster to explain the process of photosynthesis in trees.",
+    "marks": 8,
+    "contextNote": "• Sketch of process\n• Notes on three stages in process:\n– The roots draw up water and minerals\n– Water and minerals are transported up to the leaves\n– The leaves take in carbon dioxide from the air\n– The leaves trap energy from sunlight\n– The photosynthesis process take place in the leaves\n– The leaves release oxygen into the air\n– The glucose produced is used by the tree for growth.\nAny other appropriate step",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q4-a-i",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(a)(i)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-marquetry",
+  "questionText": "Name this veneering craft technique.",
+  "stem": "The image shows a table coaster.  The top is decorated with veneers cut in the design of a coffee cup.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A table coaster decorated with veneers in the design of a coffee cup",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.5225,
+      0.0653,
+      0.8719,
+      0.2043
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "marquetry",
+    "kind": "point",
+    "verbatim": "Marquetry",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q4-a-ii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(a)(ii)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-cutting-veneers",
+  "questionText": "Veneer is cut from a tree log as shown.\nIdentify the cutting method shown using a tick (✓).\nRotary cut\nFlat slicing",
+  "questionChoices": [
+   "Rotary cut",
+   "Flat slicing"
+  ],
+  "stem": "The image shows a table coaster.  The top is decorated with veneers cut in the design of a coffee cup.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Veneer being cut from a tree log",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.4704,
+      0.3753,
+      0.9022,
+      0.5558
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "identify-cutting-method-shown",
+    "kind": "criterion",
+    "verbatim": "Identify the cutting method shown using a tick (✓).",
+    "marks": 1,
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "figureKey": "jc-wood-technology-2022-CL-scheme-q4-a-ii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q4-a-iii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(a)(iii)",
+  "topicId": "jc-wood-technology-3-0",
+  "conceptId": "jc-wood-technology-veneers-and-sustainability",
+  "questionText": "The use of veneers in Wood Technology can promote environmental sustainability.\nGive two reasons for using veneers instead of solid wood.",
+  "stem": "The image shows a table coaster.  The top is decorated with veneers cut in the design of a coffee cup.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A table coaster decorated with veneers in the design of a coffee cup",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.5225,
+      0.0653,
+      0.8719,
+      0.2043
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reasons-using-veneers-instead",
+    "kind": "anyN",
+    "verbatim": "Give two reasons for using veneers instead of solid wood.",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Reduce the use of solid wood",
+      "Cheaper than solid wood",
+      "Sustainable use of wood/Good for the environment",
+      "Maximises the use of solid wood…"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q4-b",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(b)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-transferring-a-design",
+  "questionText": "The image shows a veneer for the top of the coaster and a sheet of paper with the coffee cup design.\nDescribe, using notes and neat freehand sketches, two of the steps required to transfer the cup outline from the sheet of paper to the veneer.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A veneer for the top of the coaster and the sheet of paper with the coffee cup design",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.4368,
+      0.0653,
+      0.9089,
+      0.2114
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "steps-required-transfer-cup",
+    "kind": "anyN",
+    "verbatim": "Two of the steps required to transfer the cup outline from the sheet of paper to the veneer",
+    "marks": 8,
+    "group": {
+     "claimMax": 2,
+     "perOption": 4,
+     "options": [
+      "Tape the drawing to one edge of the wood",
+      "Insert a sheet of carbon paper underneath the drawing",
+      "Trace over the design",
+      "Check all lines are visible on the wood before removing sheets"
+     ]
+    },
+    "route": "a"
+   },
+   {
+    "id": "steps-required-transfer-cup-2",
+    "kind": "anyN",
+    "verbatim": "Two of the steps required to transfer the cup outline from the sheet of paper to the veneer",
+    "marks": 8,
+    "group": {
+     "claimMax": 2,
+     "perOption": 4,
+     "options": [
+      "Cut around drawing",
+      "Tape this template to the wood",
+      "Trace around the template with a pencil",
+      "Sketch in missing parts as accurately as possible."
+     ]
+    },
+    "route": "b"
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "figureKey": "jc-wood-technology-2022-CL-scheme-q4-b",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q4-c-i",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(c)(i)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-window-method",
+  "questionText": "The images on the left below show some of the steps used in the window method to produce the coaster.  Shown on the right is the description for each step.\nMatch each of the steps shown on the left with its correct description on the right.\nThe first one is completed for you.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Steps of the window method, with their descriptions; the first is matched",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.1344,
+      0.1461,
+      0.8703,
+      0.6651
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "match-each-steps-shown",
+    "kind": "criterion",
+    "verbatim": "Match each of the steps shown on the left with its correct description on the right.",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "figureKey": "jc-wood-technology-2022-CL-scheme-q4-c-i",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q4-c-ii",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(c)(ii)",
+  "topicId": "jc-wood-technology-1-0",
+  "conceptId": "jc-wood-technology-g-clamp",
+  "questionText": "Name the tool shown, used to clamp the veneers to the coaster.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The tool used to clamp the veneers to the coaster",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.6804,
+      0.6722,
+      0.8299,
+      0.8824
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "g-clamp",
+    "kind": "point",
+    "verbatim": "G clamp",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-wood-technology-2022-cl-q4-d",
+  "subjectId": "jc-wood-technology",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(d)",
+  "topicId": "jc-wood-technology-2-0",
+  "conceptId": "jc-wood-technology-designing-a-coaster-holder",
+  "questionText": "Using a neat freehand sketch with annotations to communicate your idea, design a table top holder to store the six coasters shown.\nThe coasters should be easily stacked and accessible in the holder.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The table coaster",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.5863,
+      0.0653,
+      0.877,
+      0.215
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "presentation-design-solution",
+    "kind": "criterion",
+    "verbatim": "Presentation of design solution",
+    "marks": 8,
+    "contextNote": "1. Basic unit/box without any consideration for stacking and accessibility of the six coasters - sketch only (2 marks)\n2. Fair attempt to store coasters so that they are easily stacked and accessable in an attractive, suitable stand/unit - to include annotations (4 marks)\n3. Good well sketched design, showing some innovation and creativity in the storage of the coasters so that they are easily stacked and accessable – to include annotations (6 marks)\n4. An exceptional quality design sketch of the stand/unit, showing original innovation and creativity in the storage of the coasters so that they are easily stacked and accessable. The sketch must be rendered or shaded and include annotations (8 marks)",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
  }
 ]

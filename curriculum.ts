@@ -13269,16 +13269,6 @@ export const CURRICULUM: CurriculumSubject[] = [
     ],
     "strands": [
       {
-        "id": "jc-wood-technology-0",
-        "name": "Final Examination",
-        "subtopics": [
-          {
-            "id": "jc-wood-technology-0-0",
-            "name": "Structured questions (wood science, processes & design)"
-          }
-        ]
-      },
-      {
         "id": "jc-wood-technology-1",
         "name": "Principles and practices",
         "subtopics": [

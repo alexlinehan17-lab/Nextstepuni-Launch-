@@ -53,9 +53,9 @@ def norm(text):
 
 
 def topics():
-    """The strands' topics; the old placeholder (-0-0) stays in curriculum.ts only for the older sittings' tags."""
+    """The strands' topics, read from curriculum.ts."""
     src = open(os.path.join(ROOT, 'curriculum.ts')).read()
-    ids = set(re.findall(rf'"id": "({SUBJECT}-\d+-\d+)"', src)) - {f'{SUBJECT}-0-0'}
+    ids = set(re.findall(rf'"id": "({SUBJECT}-\d+-\d+)"', src))
     return sorted(ids, key=lambda t: [int(x) for x in t.split('-')[3:]])
 
 
@@ -294,7 +294,10 @@ def build(year):
                 # description of that picture names it.
                 printed = (k['meaning'] in spec['text'] and read.get(k['letter']) == k['meaning']
                            and f'{k["letter"]}: {k["meaning"]}.' in alt)
-                if not printed and not found(k['meaning'], sforms):
+                # A letter the scheme never names (2022 Q1(c)(ii): "the function of part labelled A on the saw") is
+                # keyed by where it points, and only on the part that asks about it, which never shows its own key.
+                unnamed = k['letter'] in labels.get('unnamed', []) and k['askedInThisQuestion']
+                if not printed and not unnamed and not found(k['meaning'], sforms):
                     refusals.append(f'{cid}: label meaning not in the scheme: {k["meaning"]}')
         srcs = [source_material(year, qs['sources'][s], paper) for s in spec['sources']
                 if not labels or s != labels['source']]

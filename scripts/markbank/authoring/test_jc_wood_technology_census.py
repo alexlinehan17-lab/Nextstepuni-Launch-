@@ -63,6 +63,37 @@ class JcWoodTechnologyCensusTest(unittest.TestCase):
         deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-wood-technology.json')))
         self.assertEqual([c for c in deck if c['year'] == 2025], sorted(cards, key=lambda c: c['id']))
 
+    # 2022 sets a roman's words at x 121, past the 2023-2026 ask column: the words on a marker's own row fix the column
+    # its later lines are read at, so Q2(b)(i) to Q3(c)(iii) keep their asks.
+    def test_2022_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_wood_technology('jc-wood-technology', 2022, 'common')
+        self.assertEqual(total, 120)
+        self.assertEqual(len(keys), 32)
+        self.assertEqual(sorted({q for q, _, _ in keys}), [1, 2, 3, 4])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (1, 'd')), ['i', 'ii', 'iii'])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertIn('Complete the elevation.', texts[(2, 'b', 'i')])
+        self.assertIn('place in a leaf.', texts[(3, 'c', 'iii')])
+        self.assertTrue(papers[0].endswith('2022-cl-paper.pdf'))
+
+    def test_2022_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2022)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 31)
+        self.assertEqual(sum(c['totalMarks'] for c in cards), 120)
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-wood-technology.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2022], sorted(cards, key=lambda c: c['id']))
+
+    # 2022 Q1(c)(ii) asks the function of the saw's part A, which the scheme never names: its key says where the arrow
+    # points, and is let through only as a listed unnamed letter on the part that asks about it.
+    def test_an_unnamed_letter_is_let_through_only_where_listed(self):
+        def unlisted(sit):
+            card(sit, 1, ['c-ii'])['labels'].pop('unnamed')
+        def not_asked(sit):
+            card(sit, 1, ['c-ii'])['labels']['labelKey'][0]['askedInThisQuestion'] = False
+        for tamper in (unlisted, not_asked):
+            self.assertTrue(build_tampered(2022, tamper), tamper.__name__)
+
     def test_2023_census_is_the_paper_checked_by_eye(self):
         keys, texts, papers, total = census_jc_wood_technology('jc-wood-technology', 2023, 'common')
         self.assertEqual(total, 120)

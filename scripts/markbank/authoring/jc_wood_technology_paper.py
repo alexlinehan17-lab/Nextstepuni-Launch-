@@ -98,6 +98,10 @@ def summary(year, level=LEVEL):
     nodes, order = {}, []
     q = letter = roman = None
     questions = []
+    # 2022 sets a roman's words at x 121, past the ask column (x 113 in 2023-2026): the words printed on a marker's
+    # own row fix that part's column, and its later lines at that x are its ask too ("(iii) Food for a tree ... /
+    # Name any two of the raw materials ... / place in a leaf.").
+    marker = col = None
 
     def node(key, pno):
         if key not in nodes:
@@ -113,6 +117,7 @@ def summary(year, level=LEVEL):
             if n != (q or 0) + 1:
                 raise AssertionError(f'{SUBJECT} {year}: Question {n} follows Question {q}')
             q, letter, roman = n, None, None
+            marker = col = None
             questions.append({'n': n, 'page': pno})
             node((q, None, None), pno)
             continue
@@ -121,6 +126,7 @@ def summary(year, level=LEVEL):
         m = LETTER.match(text)
         if bold and x < LEFT and m:
             letter, roman = m.group(1), None
+            marker, col = (pno, x, y), None
             node((q, letter, None), pno)
             if m.group(2):
                 nodes[(q, letter, None)]['text'].append(m.group(2))
@@ -128,11 +134,14 @@ def summary(year, level=LEVEL):
         m = ROMAN.match(text)
         if bold and m and ROMAN_X[0] <= x <= ROMAN_X[1]:
             roman = m.group(1)
+            marker, col = (pno, x, y), None
             node((q, letter, roman), pno)
             if m.group(2):
                 nodes[(q, letter, roman)]['text'].append(m.group(2))
             continue
-        if is_ask(x, text):
+        if marker and col is None and pno == marker[0] and x > marker[1] and abs(y - marker[2]) <= ROW_Y:
+            col = x
+        if is_ask(x, text) or (col is not None and pno == marker[0] and abs(x - col) <= 1 and text != '•'):
             nodes[(q, letter, roman)]['text'].append(text)
     leaves = []
     for key in order:
