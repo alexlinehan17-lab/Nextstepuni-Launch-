@@ -1332,6 +1332,15 @@ function partChoicesFault(card) {
   return null;
 }
 
+/** A row "Heading: answer" whose answer the scheme wraps around its heading (Junior Cycle Business Studies). */
+function wrappedHeadingMatches(scheme, claim) {
+  const at = claim.indexOf(': ');
+  if (at < 0) return false;
+  const heading = claim.slice(0, at + 1);
+  const said = claim.slice(at + 2).split(/\s+/).filter(Boolean);
+  return said.some((_, i) => i > 0 && claimMatches(scheme, [...said.slice(0, i), heading, ...said.slice(i)].join(' ')));
+}
+
 /* Every string on the card, not a list of the fields that were mangled the
  * last time someone looked. Naming them missed contextNote, which is where the
  * business deck kept its "the word set as GiOen is often" asides -- text that
@@ -2520,7 +2529,12 @@ for (const c of cards) {
       // here a heading that is one of the row's own options traces when each of its words does.
       const stacked = SUBJECT_ID === 'jc-business-studies' && c.partChoices?.some(p => p.options.includes(claim))
         && /\s/.test(String(claim).trim()) && String(claim).trim().split(/\s+/).every(word => claimMatches(scheme, word));
-      if (!claimMatches(scheme, claim) && !stacked
+      // Junior Cycle Business Studies: a heading and its answer are one row, heading first (the desk, 16 Dec 2026).
+      // Where the scheme wraps the answer over two lines beside a one-line heading, its text prints the answer
+      // around the heading ("Pension, interest on saving, rental / Source of income for a retired person: / income",
+      // 2025 Q16(a)(ii)): the row traces when the answer, split at one word, sits either side of the heading.
+      const headed = SUBJECT_ID === 'jc-business-studies' && wrappedHeadingMatches(scheme, String(claim));
+      if (!claimMatches(scheme, claim) && !stacked && !headed
         && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))) {
         untraceable.push(claim);
       }

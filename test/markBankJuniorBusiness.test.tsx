@@ -12,7 +12,8 @@
  */
 import { cleanup } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
@@ -41,7 +42,11 @@ const SECTIONS = [...Array(15).fill(6), 60, 60, 60];
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2026: { cards: 35, questions: SECTIONS },
   2025: { cards: 40, questions: SECTIONS },
+  2024: { cards: 35, questions: SECTIONS },
 };
+// The papers are not in the repository (.gitignore): the census is read only where they are on disk.
+const hasPyMuPDF = (() => { try { execFileSync('python3', ['-c', 'import fitz'], { stdio: 'ignore' }); return true; } catch { return false; } })();
+const canReadPapers = hasPyMuPDF && existsSync(resolve(ROOT, 'examiner-reports/jc-business-studies/papers/2024-cl-paper.pdf'));
 
 describe('Junior Cycle Business Studies deck', () => {
   it('is a Junior Cycle subject with one Common Level deck, read whole by the paper census', () => {
@@ -103,6 +108,8 @@ describe('Junior Cycle Business Studies deck', () => {
       'jc-business-studies-2026-cl-q18-c-ii', 'jc-business-studies-2026-cl-q3', 'jc-business-studies-2026-cl-q7']);
     expect(tables.map(card => card.id).filter(id => id.includes('-2025-')).sort()).toEqual(['jc-business-studies-2025-cl-q1',
       'jc-business-studies-2025-cl-q18-b-i', 'jc-business-studies-2025-cl-q6', 'jc-business-studies-2025-cl-q9']);
+    expect(tables.map(card => card.id).filter(id => id.includes('-2024-')).sort()).toEqual(['jc-business-studies-2024-cl-q1',
+      'jc-business-studies-2024-cl-q8']);
     // A heading printed one word over the other ("Visible" over "Export") is still one of the row's columns.
     const trade = authored.find(c => c.id === 'jc-business-studies-2025-cl-q18-b-i')!;
     expect(trade.rows.map(row => String(row.verbatim).split(' — ')[1])).toEqual(['Visible Export', 'Invisible Import', 'Visible Import']);
@@ -119,6 +126,31 @@ describe('Junior Cycle Business Studies deck', () => {
     // the sideways page is cropped as it is seen: 842 points wide, so the region's right edge is a fraction of that
     expect(book.sourceMaterial?.regions?.[0]).toMatchObject({ p: 13 });
     expect(book.sourceMaterial!.regions![0].r[2]).toBeLessThan(1);
+  });
+
+  it('turns the 2024 cash book, printed sideways on an upright page, a quarter clockwise on the card', () => {
+    const book = authored.find(c => c.id === 'jc-business-studies-2024-cl-q17-a')!;
+    const regions = [book.sourceMaterial, ...(book.additionalSourceMaterials ?? [])].flatMap(source => source?.regions ?? []);
+    // the transactions (p16) read upright; the blank cash book (p17) and the scheme's (p18) are turned
+    expect(regions.map(region => [region.p, (region as { rotate?: number }).rotate ?? 0])).toEqual([[16, 0], [17, 90], [18, 90]]);
+  });
+
+  it('joins 2024 Q18(b)(ii) to the budget it reads its October net cash from, and cites both parts apart', () => {
+    const card = authored.find(c => c.id === 'jc-business-studies-2024-cl-q18-a-b-ii')! as Authored & { questionRef: string };
+    expect(card.questionRef).toBe('2024 CL Q18(a), (b)(ii)');
+    expect(card.questionText).toContain('What effect would the monthly loan repayment have on her net cash figure in October?');
+    expect(card.rows.at(-1)?.verbatim).toMatch(/surplus of €15 to a deficit of €141\.45/);
+  });
+
+  it.skipIf(!canReadPapers)('the 2024 census reads all three numbered blanks of Question 6, (i) printed after a figure', () => {
+    const out = execFileSync('python3', ['-c', `
+import json, sys
+sys.path.insert(0, 'scripts/markbank/authoring')
+from paper_census import census_merged
+parts, texts, files = census_merged('jc-business-studies', 2024, 'cl')
+print(json.dumps(sorted(k[2] for k in parts if k[0] == 6)))
+`], { cwd: ROOT, encoding: 'utf8' });
+    expect(JSON.parse(out)).toEqual(['i', 'ii', 'iii']);
   });
 
   it('keeps the paper\'s line breaks in an introduction, and names the columns of a three-figure balance sheet row', () => {
@@ -166,6 +198,29 @@ describe('Junior Cycle Business Studies deck', () => {
       expect(topics.every(topic => /^jc-business-studies-\d+-\d+$/.test(topic)), card.id).toBe(true);
       expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
     }
+  });
+
+  it('a heading the scheme answers under reads as one row with its answer, heading first (the desk, 16 Dec)', async () => {
+    // A note is for remarks to the examiner only: no row is a bare heading ("Third Party:") with its answer as a note.
+    // The one heading that keeps a note is a form's, whose note names the columns its figures go in, not an answer.
+    const columnHeads = (row: { verbatim: unknown; contextNote?: string }) =>
+      String(row.verbatim) === 'Fixed Assets:' && row.contextNote === 'Cost Depr. N.B.V.';
+    for (const card of authored) {
+      for (const row of card.rows as (Row & { contextNote?: string })[]) {
+        const bareHeading = Boolean(row.contextNote && /:$/.test(String(row.verbatim).trim())) && !columnHeads(row);
+        expect(bareHeading, `${card.id}: ${row.verbatim}`).toBe(false);
+      }
+    }
+    const rows = (id: string) => authored.find(card => card.id === id)!.rows.map(row => String(row.verbatim));
+    expect(rows('jc-business-studies-2026-cl-q4')[0].split('\n').slice(0, 2))
+      .toEqual(['Third Party:', 'Covers injury and damage to the other motor vehicle and passengers in the other car and insured car involved in an accident.']);
+    expect(rows('jc-business-studies-2025-cl-q7').map(v => v.split('\n')[0])).toEqual(['Right:', 'Responsibility:']);
+    // The scheme wraps this answer around its heading; the build still traces it, so the card is not dropped.
+    const built = await loadCards('jc-business-studies', 'common');
+    expect(built.find(card => card.id === 'jc-business-studies-2025-cl-q16-a-ii')?.rows.map(row => row.verbatim)).toEqual([
+      'A want for a dependent/reliant person: Sweets, toys, holidays',
+      'Source of income for a retired person: Pension, interest on saving, rental income',
+    ]);
   });
 
   it('a card whose answer is the scheme\'s own print carries it, with a note marked as ours', async () => {

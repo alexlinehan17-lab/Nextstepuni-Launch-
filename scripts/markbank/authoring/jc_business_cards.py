@@ -56,6 +56,7 @@ NOTE = {
     'form': 'The blank form this question asks you to complete, exactly as the examination printed it.',
     'marking-scheme': 'The marking scheme answers this part with the drawing shown, as printed.',
     'scheme-form': 'The marking scheme\'s completed form for this part, with its marks, as printed.',
+    'scheme-working': 'The marking scheme\'s worked answer for this part, with its marks, as printed.',
 }
 # The scheme's marks column: a price at the end of a line (schemeText.mjs MARKS_COLUMN), and a tariff
 # printed inside a line ("correctly 11(1)").
@@ -105,12 +106,12 @@ def upright_texts(pdf):
     """A page printed sideways (2025 Q17(a)(i), the analysed cash book, is a landscape page) is read the way it is
     seen, turned upright: its words line by line, and its text blocks top to bottom. Unturned, PyMuPDF reads such a
     page's columns as lines, so neither the paper's words nor the scheme's marked lines are found in order."""
-    lines, blocks = [], []
+    lines, blocks, cells = [], [], []
     with fitz.open(pdf) as doc:
         for page in doc:
-            if not page.rotation:
+            m = page.rotation_matrix if page.rotation else sideways(page)
+            if m is None:
                 continue
-            m = page.rotation_matrix
             words = sorted(((fitz.Rect(w[:4]) * m, w[4]) for w in page.get_text('words')),
                            key=lambda w: ((w[0].y0 + w[0].y1) / 2, w[0].x0))
             rows = []
@@ -120,10 +121,53 @@ def upright_texts(pdf):
                 else:
                     rows.append([(r.y0 + r.y1) / 2, [(r.x0, t)]])
             lines += [' '.join(t for _, t in sorted(ws)) for _, ws in rows]
+            cells += folded(words)
             turned = sorted(((fitz.Rect(b[:4]) * m, b[4]) for b in page.get_text('blocks') if b[6] == 0),
                             key=lambda b: (round(b[0].y0), b[0].x0))
             blocks += [t for _, t in turned]
-    return ['\n'.join(lines), '\n'.join(blocks)]
+    return ['\n'.join(lines), '\n'.join(blocks), '\n'.join(cells)]
+
+
+def folded(words):
+    """The same turned words, a cell the table wraps over two lines read whole (2024 Q17(a): "Share / Capital",
+    "18,450 / OF"): a line printed close under another, with no date of its own, whose every word sits under a cell
+    of the line above, is put back into those cells."""
+    rows = []
+    for r, t in words:
+        y = (r.y0 + r.y1) / 2
+        if rows and abs(rows[-1]['y'] - y) < 2.5:
+            rows[-1]['w'].append([r.x0, r.x1, t])
+        else:
+            rows.append({'y': y, 'w': [[r.x0, r.x1, t]]})
+    out = []
+    for row in rows:
+        ws = sorted(row['w'])
+        prev = out[-1] if out else None
+        if prev and row['y'] - prev['y'] < 13 and not re.match(r'\d{1,2}/\d{1,2}', ws[0][2]):
+            cells = []  # the line above in runs of words, each run a cell
+            for w in prev['w']:
+                if cells and w[0] - cells[-1][-1][1] < 6:
+                    cells[-1].append(w)
+                else:
+                    cells.append([w])
+            home = [next((c for c in cells if min(w[1], c[-1][1]) - max(w[0], c[0][0]) > 0), None) for w in ws]
+            if all(home):
+                for w, c in zip(ws, home):
+                    c.append([c[-1][1], c[-1][1], w[2]])
+                prev['w'] = [w for c in cells for w in c]
+                prev['y'] = row['y']
+                continue
+        out.append({'y': row['y'], 'w': ws})
+    return [' '.join(w[2] for w in r['w']) for r in out]
+
+
+def sideways(page):
+    """A table printed sideways on an upright page (2024 Q17(a), the analysed cash book: the page is not turned, its
+    lines run up the page) is turned a quarter clockwise, the way the crop viewer's rotate 90 shows it."""
+    dirs = [tuple(round(v) for v in line['dir']) for b in page.get_text('dict')['blocks'] for line in b.get('lines', [])]
+    if dirs.count((0, -1)) <= dirs.count((1, 0)):
+        return None
+    return fitz.Matrix(0, 1, -1, 0, page.rect.height, 0)
 
 
 def page_size(pdf, p):
@@ -162,6 +206,14 @@ def found_interleaved(statement, answer, forms):
     return any(found(' '.join(said[:i] + [statement] + said[i:]), forms) for i in range(1, len(said)))
 
 
+def found_headed(claim, forms):
+    """A heading and its answer in one row (the desk, 16 Dec 2026: "Source of income for a retired person: Pension,
+    interest on saving, rental income"), where the scheme wraps the answer over two lines beside a one-line heading,
+    so its text prints the answer around the heading (2025 Q16(a)(ii))."""
+    heading, colon, answer = claim.partition(': ')
+    return bool(colon and answer) and found_interleaved(heading + ':', answer, forms)
+
+
 def cover_total(year):
     with fitz.open(paper_path(year)) as doc:
         text = ' '.join(doc[0].get_text().split())
@@ -192,9 +244,10 @@ def frag(part):
 def question_ref(year, q, parts):
     first, last = parts[0], parts[-1]
     a, b = first.split('-'), last.split('-')
-    if len(a) == 2 and len(b) == 2 and a[0] != b[0]:
+    if a[0] != b[0] and (len(a) == 2 or len(b) == 2):
         # sub-parts under more than one letter: one range per letter ("Q5(a)(i)–(iii), (b)(i)–(ii)"), since a range
-        # from (a)(i) to (b)(ii) names only its two ends
+        # from (a)(i) to (b)(ii) names only its two ends; a part and a later sub-part are listed apart ("Q18(a),
+        # (b)(ii)"), since "(a)–(b)(ii)" would claim (b)(i) too
         groups = {}
         for part in parts:
             groups.setdefault(part.split('-')[0], []).append(part)
@@ -326,6 +379,8 @@ def source_material(year, src):
     x0, y0, x1, y1 = src['box']
     w, h = page_size(scheme_pdf(year) if src.get('scheme') else paper_path(year), src['p'])
     region = {'p': src['p'], 'r': [round(x0 / w, 3), round(y0 / h, 3), round(x1 / w, 3), round(y1 / h, 3)]}
+    if src.get('rotate'):
+        region['rotate'] = src['rotate']  # a table printed sideways on an upright page: shown turned clockwise
     if src.get('scheme'):
         # The scheme's own drawing for an answer it prints as a picture: shown after the answer is revealed.
         return {'kind': 'marking-scheme', 'documentKind': 'scheme', 'displayInline': True, 'label': 'ORIGINAL MARKING GUIDANCE',
@@ -466,7 +521,8 @@ def build(year):
             for c in claims + notes + subset_words + [p['verbatim'] for p in r.get('parts', [])]:
                 # a note's answer may be printed around the row's own statement (2025 Q16(a)(ii), a two-column
                 # table whose answer wraps above and below the statement)
-                if not found(c, sforms) and not (c in notes and found_interleaved(r['verbatim'], c, sforms)):
+                if not found(c, sforms) and not (c in notes and found_interleaved(r['verbatim'], c, sforms)) \
+                        and not found_headed(c, sforms):
                     refusals.append(f'{cid}: not in the scheme: {c[:90]}')
             rows.append(row)
         total = spec['total'] if not priced else sum(r['marks'] for r in rows)

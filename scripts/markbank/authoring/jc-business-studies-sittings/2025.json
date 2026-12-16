@@ -518,21 +518,11 @@
    "rows": [
     {
      "kind": "point",
-     "verbatim": "Social Cost:",
-     "contextNote": [
-      "Less of a sense of community as people may work from home/ less social interaction with fellow employees.",
-      "Can affect work life balance as it may be difficult for employees to switch off.",
-      "Fewer job opportunities may be available which will increase/ extend the unemployment figures as existing jobs are being replaced with AI or alternative IT platforms.",
-      "Regular training for updates in technology may lead to increased stress levels for employees."
-     ]
+     "verbatim": "Social Cost:\nLess of a sense of community as people may work from home/ less social interaction with fellow employees.\nCan affect work life balance as it may be difficult for employees to switch off.\nFewer job opportunities may be available which will increase/ extend the unemployment figures as existing jobs are being replaced with AI or alternative IT platforms.\nRegular training for updates in technology may lead to increased stress levels for employees."
     },
     {
      "kind": "point",
-     "verbatim": "Environmental Cost:",
-     "contextNote": [
-      "Increased carbon footprint/air pollution due to increased emissions to power this technology which has a long- lasting detrimental effect on climate.",
-      "Increased e-waste produced when these items become obsolete quickly, this waste is hard to dispose of and will have an adverse effect on ozone depletion/deforestation/soil and water."
-     ]
+     "verbatim": "Environmental Cost:\nIncreased carbon footprint/air pollution due to increased emissions to power this technology which has a long- lasting detrimental effect on climate.\nIncreased e-waste produced when these items become obsolete quickly, this waste is hard to dispose of and will have an adverse effect on ozone depletion/deforestation/soil and water."
     }
    ],
    "total": 6,
@@ -666,26 +656,11 @@
    "rows": [
     {
      "kind": "point",
-     "verbatim": "Right:",
-     "contextNote": [
-      "A fair day’s pay for a fair day’s work.",
-      "Not be discriminated against i.e., religious belief, sexual orientation",
-      "To have safe working conditions i.e., ergonomic furniture.",
-      "To get a contract of employment i.e., written or oral.",
-      "To join a trade union to protect their rights.",
-      "To be paid at least the minimum wage."
-     ]
+     "verbatim": "Right:\nA fair day’s pay for a fair day’s work.\nNot be discriminated against i.e., religious belief, sexual orientation\nTo have safe working conditions i.e., ergonomic furniture.\nTo get a contract of employment i.e., written or oral.\nTo join a trade union to protect their rights.\nTo be paid at least the minimum wage."
     },
     {
      "kind": "point",
-     "verbatim": "Responsibility:",
-     "contextNote": [
-      "To do an honest day’s work for their pay.",
-      "To be loyal to the employer/ employer’s property.",
-      "To complete what is in their contract of employment.",
-      "To follow health and safety procedures in the workplace.",
-      "To attend work on time/ Be punctual to work at all times."
-     ]
+     "verbatim": "Responsibility:\nTo do an honest day’s work for their pay.\nTo be loyal to the employer/ employer’s property.\nTo complete what is in their contract of employment.\nTo follow health and safety procedures in the workplace.\nTo attend work on time/ Be punctual to work at all times."
     }
    ],
    "total": 6
@@ -1121,17 +1096,11 @@
    "rows": [
     {
      "kind": "point",
-     "verbatim": "A want for a dependent/reliant person:",
-     "contextNote": [
-      "Sweets, toys, holidays"
-     ]
+     "verbatim": "A want for a dependent/reliant person: Sweets, toys, holidays"
     },
     {
      "kind": "point",
-     "verbatim": "Source of income for a retired person:",
-     "contextNote": [
-      "Pension, interest on saving, rental income"
-     ]
+     "verbatim": "Source of income for a retired person: Pension, interest on saving, rental income"
     }
    ],
    "total": 6

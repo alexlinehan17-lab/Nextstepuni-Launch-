@@ -498,19 +498,19 @@
     "refsHash": "999ffad1ef9e4b50"
   },
   "jc-business-studies": {
-    "cards": 75,
-    "contentHash": "1704cc3fc7cf3675",
+    "cards": 110,
+    "contentHash": "a9203715bea23607",
     "coveragePct": 100.0,
-    "covered": 87,
+    "covered": 131,
     "excluded": 0,
-    "leaves": 87,
+    "leaves": 131,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 2,
-      "hash": "8a0fa3c901db94a8"
+      "count": 3,
+      "hash": "cd274e1d6f87883b"
     },
-    "refsHash": "86e1b441f2fa600a"
+    "refsHash": "da2a01de6937ea49"
   },
   "jc-english": {
     "cards": 191,

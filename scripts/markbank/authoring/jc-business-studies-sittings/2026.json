@@ -663,29 +663,15 @@
    "rows": [
     {
      "kind": "point",
-     "verbatim": "Third Party:",
-     "contextNote": [
-      "Covers injury and damage to the other motor vehicle and passengers in the other car and insured car involved in an accident.",
-      "You will not receive any compensation for injury or damage to yourself or your motor vehicle.",
-      "Is the cheapest form of motor insurance/ minimum type of motor insurance and covers damage to the other car/property involved in an accident."
-     ]
+     "verbatim": "Third Party:\nCovers injury and damage to the other motor vehicle and passengers in the other car and insured car involved in an accident.\nYou will not receive any compensation for injury or damage to yourself or your motor vehicle.\nIs the cheapest form of motor insurance/ minimum type of motor insurance and covers damage to the other car/property involved in an accident."
     },
     {
      "kind": "point",
-     "verbatim": "Third Party, Fire and Theft:",
-     "contextNote": [
-      "Covers injury/damage to a third party or their motor vehicle if stolen or destroyed by fire.",
-      "Covers the insured persons car also if stolen or destroyed by fire.",
-      "Is cheaper than comprehensive but the insured and their motor vehicle are not covered in an accident."
-     ]
+     "verbatim": "Third Party, Fire and Theft:\nCovers injury/damage to a third party or their motor vehicle if stolen or destroyed by fire.\nCovers the insured persons car also if stolen or destroyed by fire.\nIs cheaper than comprehensive but the insured and their motor vehicle are not covered in an accident."
     },
     {
      "kind": "point",
-     "verbatim": "Fully Comprehensive:",
-     "contextNote": [
-      "As well as covering third parties against injury/damage, it also covers the insured person and their vehicle if destroyed in an accident/fire or theft.",
-      "Is the most common/ expensive type of motor insurance which covers all parties involved in an accident."
-     ]
+     "verbatim": "Fully Comprehensive:\nAs well as covering third parties against injury/damage, it also covers the insured person and their vehicle if destroyed in an accident/fire or theft.\nIs the most common/ expensive type of motor insurance which covers all parties involved in an accident."
     }
    ],
    "total": 6
