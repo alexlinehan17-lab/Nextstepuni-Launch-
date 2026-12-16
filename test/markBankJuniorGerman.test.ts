@@ -32,6 +32,10 @@ const card = (id: string) => authored.find(c => c.id === `jc-german-${id}`)!;
 
 // The marks the scheme prints for each question, and the cards each sitting makes. Listening (Section A, 140) has no card.
 const SITTINGS: Record<number, { cards: number; B: number; C: number; questions: Record<string, number> }> = {
+  2023: {
+    cards: 34, B: 140, C: 80,
+    questions: { Q9: 15, Q10: 12, Q11: 5, Q12: 28, Q13: 24, Q14: 26, Q15: 30, Q16: 10, Q17: 20, Q18: 50 },
+  },
   2024: {
     cards: 28, B: 140, C: 80,
     questions: { Q12: 20, Q13: 16, Q14: 8, Q15: 15, Q16: 24, Q17: 30, Q18: 12, Q19: 15, Q20: 15, Q21: 15, Q22: 50 },
@@ -194,7 +198,8 @@ describe('Junior Cycle German deck', () => {
   // A true-or-false table is the paper's table: each statement a row of the card's own, its True and False under it,
   // the instruction above (the desk, 16 Dec 2026; release 5's partChoices). The answers stay a row per statement.
   const TABLES: Record<string, number> = {
-    '2026-cl-q14-a': 4, '2026-cl-q15-a': 4, '2025-cl-q17-a': 4, '2025-cl-q18-b': 3, '2024-cl-q15-a': 4, '2024-cl-q19-a': 3 };
+    '2026-cl-q14-a': 4, '2026-cl-q15-a': 4, '2025-cl-q17-a': 4, '2025-cl-q18-b': 3, '2024-cl-q15-a': 4, '2024-cl-q19-a': 3,
+    '2023-cl-q13-a': 4 };
   it('every true-or-false table offers True and False under each statement', () => {
     for (const [id, n] of Object.entries(TABLES)) {
       const c = card(id);

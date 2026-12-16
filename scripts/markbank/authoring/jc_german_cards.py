@@ -294,14 +294,19 @@ def build(year):
                     # More marked lines than a card's six fixed rows (2026 Q15's seven blanks, 2 marks each): one
                     # criterion row under the scheme's own heading, each line a part on 0 or its marks, in the
                     # order the paper prints the blanks. The row's steps are every sum the parts can make.
-                    head = lifted(r['v'], 'scheme', f'{cid} criterion')
+                    # (Named title, not head: a local head would hide the head() helper from every later row.)
+                    title = lifted(r['v'], 'scheme', f'{cid} criterion')
                     lines = [{'id': f'p{j}', 'verbatim': lifted(p['v'], 'scheme', f'{cid} part'), 'marks': p['m'],
                               'permittedMarks': [0, p['m']]} for j, p in enumerate(r['parts'], 1)]
                     sums = {0}
                     for p in lines:
                         sums |= {s + p['marks'] for s in sums}
-                    rows.append({'id': rid, 'kind': 'criterion', 'verbatim': head, 'marks': sum(p['marks'] for p in lines),
-                                 'permittedMarks': sorted(sums), 'parts': lines})
+                    row = {'id': rid, 'kind': 'criterion', 'verbatim': title, 'marks': sum(p['marks'] for p in lines),
+                           'permittedMarks': sorted(sums), 'parts': lines}
+                    if context(r, cid):
+                        # The scheme's allowance under the lines (2023 Q12 "(Allow: at weekends = 4)").
+                        row['contextNote'] = context(r, cid)
+                    rows.append(row)
                 else:
                     refusals.append(f'{cid}: unknown row kind {r["t"]}')
             if answers or c.get('matching'):

@@ -2948,7 +2948,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level, p.15 — © State Examinations Commission.",
     id: "jc-german-2025-cl-q21-abcdefghij", topicId: "jc-german-0-10", conceptId: "jc-german-want-write-blog-about-yourself-upcoming",
     section: "C", questionRef: "2025 CL Q21(a)–(j)",
-    questionText: "You want to write a blog about yourself for an upcoming exchange programme with a school in\nGermany. Write this blog in German, giving detailed answers to the following:\n(a) Wo wohnst du?\n(b) Hast du Geschwister?\n(c) Was machst du am Wochenende mit deiner Familie?\n(d) Welches Haustier magst du am liebsten?\n(e) Wofür gibst du dein Taschengeld aus?\n(f) Was findest du in der Schule gut? Warum?\n(g) Was isst du gerne in deiner Schulpause?\n(h) Wohin willst du mit deiner Klasse fahren?\n(i) Welche Sprachen sprichst du?\n(j) Was hast du in deinen letzten Weihnachtsferien gemacht?\n(Write approximately 200 words)",
+    questionText: "You want to write a blog about yourself for an upcoming exchange programme with a school in Germany. Write this blog in German, giving detailed answers to the following:\n(a) Wo wohnst du?\n(b) Hast du Geschwister?\n(c) Was machst du am Wochenende mit deiner Familie?\n(d) Welches Haustier magst du am liebsten?\n(e) Wofür gibst du dein Taschengeld aus?\n(f) Was findest du in der Schule gut? Warum?\n(g) Was isst du gerne in deiner Schulpause?\n(h) Wohin willst du mit deiner Klasse fahren?\n(i) Welche Sprachen sprichst du?\n(j) Was hast du in deinen letzten Weihnachtsferien gemacht?\n(Write approximately 200 words)",
     totalMarks: 50,
     rubric: {
           "system": "french",
@@ -3405,7 +3405,7 @@ export const CARDS: SecCard[] = [
                       "p": 16,
                       "r": [
                             0.071,
-                            0.102,
+                            0.063,
                             0.927,
                             0.713
                       ]
@@ -3441,7 +3441,7 @@ export const CARDS: SecCard[] = [
                       "p": 16,
                       "r": [
                             0.071,
-                            0.102,
+                            0.063,
                             0.927,
                             0.713
                       ]
@@ -3477,7 +3477,7 @@ export const CARDS: SecCard[] = [
                       "p": 16,
                       "r": [
                             0.071,
-                            0.102,
+                            0.063,
                             0.927,
                             0.713
                       ]
@@ -3514,7 +3514,7 @@ export const CARDS: SecCard[] = [
                       "p": 16,
                       "r": [
                             0.071,
-                            0.102,
+                            0.063,
                             0.927,
                             0.713
                       ]
@@ -3550,7 +3550,7 @@ export const CARDS: SecCard[] = [
                       "p": 16,
                       "r": [
                             0.071,
-                            0.102,
+                            0.063,
                             0.927,
                             0.713
                       ]
@@ -3918,9 +3918,9 @@ export const CARDS: SecCard[] = [
                       "p": 22,
                       "r": [
                             0.087,
-                            0.196,
+                            0.151,
                             0.907,
-                            0.333
+                            0.337
                       ]
                 }
           ],
@@ -3954,9 +3954,9 @@ export const CARDS: SecCard[] = [
                       "p": 22,
                       "r": [
                             0.087,
-                            0.196,
+                            0.151,
                             0.907,
-                            0.333
+                            0.337
                       ]
                 }
           ],
@@ -3990,9 +3990,9 @@ export const CARDS: SecCard[] = [
                       "p": 22,
                       "r": [
                             0.087,
-                            0.196,
+                            0.151,
                             0.907,
-                            0.333
+                            0.337
                       ]
                 }
           ],
@@ -4026,9 +4026,9 @@ export const CARDS: SecCard[] = [
                       "p": 22,
                       "r": [
                             0.087,
-                            0.196,
+                            0.151,
                             0.907,
-                            0.333
+                            0.337
                       ]
                 }
           ],
@@ -4062,9 +4062,9 @@ export const CARDS: SecCard[] = [
                       "p": 22,
                       "r": [
                             0.087,
-                            0.196,
+                            0.151,
                             0.907,
-                            0.333
+                            0.337
                       ]
                 }
           ],
@@ -4118,7 +4118,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level, p.15 — © State Examinations Commission.",
     id: "jc-german-2024-cl-q22-abcdefghij", topicId: "jc-german-0-10", conceptId: "jc-german-want-write-blog-about-yourself-upcoming",
     section: "C", questionRef: "2024 CL Q22(a)–(j)",
-    questionText: "You want to write a blog about yourself for an upcoming exchange programme with a school in\nGermany. Write this blog in German, giving detailed answers to the following:\n(a) Wie alt bist du?\n(b) Wo wohnst du?\n(c) Was machst du gern, wenn das Wetter schön ist?\n(d) Beschreibe deine Schule.\n(e) Was isst du gern in der Schulpause?\n(f) Was ist dein Lieblingshobby?\n(g) Wann hast du Zeit für dein Hobby?\n(h) Wie hilfst du zu Hause?\n(i) Was hast du letztes Wochenende mit deinen Freunden gemacht?\n(j) Was findest du an Deutschland interessant?\n(Write approximately 200 words)",
+    questionText: "You want to write a blog about yourself for an upcoming exchange programme with a school in Germany. Write this blog in German, giving detailed answers to the following:\n(a) Wie alt bist du?\n(b) Wo wohnst du?\n(c) Was machst du gern, wenn das Wetter schön ist?\n(d) Beschreibe deine Schule.\n(e) Was isst du gern in der Schulpause?\n(f) Was ist dein Lieblingshobby?\n(g) Wann hast du Zeit für dein Hobby?\n(h) Wie hilfst du zu Hause?\n(i) Was hast du letztes Wochenende mit deinen Freunden gemacht?\n(j) Was findest du an Deutschland interessant?\n(Write approximately 200 words)",
     totalMarks: 50,
     rubric: {
           "system": "french",
@@ -4288,6 +4288,1387 @@ export const CARDS: SecCard[] = [
           "markingGuideNote": "Content (C) 30 marks\nExpression (E) 20 marks\nAward content mark first.\nMake a global judgement of use of language, placing and refining it in the appropriate category as outlined below.",
           "practiceNotes": [
                 "One card for the whole blog: give each of the ten questions its content mark first (2 marks each; (d), (h) and (i) have two points of 2 marks), then up to 4 discretionary marks for elaboration, then place the whole blog in one expression category. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 15.",
+                "The scheme splits the middle category in two: 9 to 12 and 13 to 16 (7 to 9 and 10 to 12 on the smaller scale)."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q9", topicId: "jc-german-0-6", conceptId: "jc-german-match-words-pictures-filling-grid",
+    section: "B", questionRef: "2023 CL Q9",
+    questionText: "Match the following words and pictures by filling in the grid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "q9-1", kind: "point", verbatim: "A — 3", marks: 3, contextNote: "Tierarzt" },
+    { id: "q9-2", kind: "point", verbatim: "B — 4", marks: 3, contextNote: "Schloss" },
+    { id: "q9-3", kind: "point", verbatim: "D — 2", marks: 3, contextNote: "Schwimmbad" },
+    { id: "q9-4", kind: "point", verbatim: "E — 6", marks: 3, contextNote: "Geld" },
+    { id: "q9-5", kind: "point", verbatim: "F — 5", marks: 3, contextNote: "U-Bahn" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 9: the words, the pictures and the grid",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.074,
+                            0.164,
+                            0.927,
+                            0.886
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q10-a", topicId: "jc-german-1-0", additionalTopicIds: ["jc-german-0-4"], conceptId: "jc-german-freizeit",
+    section: "B", questionRef: "2023 CL Q10(a)",
+    stem: "Break up the following German compounds into their two parts. Write in English what these compounds mean, as in the example below.",
+    questionText: "Freizeit:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-a-1", kind: "point", verbatim: "Frei", marks: 1 },
+    { id: "q10-a-2", kind: "point", verbatim: "Zeit", marks: 1 },
+    { id: "q10-a-3", kind: "point", verbatim: "free time", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 10: the example",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.921,
+                            0.219
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q10-b", topicId: "jc-german-1-0", additionalTopicIds: ["jc-german-0-4"], conceptId: "jc-german-klassenarbeit",
+    section: "B", questionRef: "2023 CL Q10(b)",
+    stem: "Break up the following German compounds into their two parts. Write in English what these compounds mean, as in the example below.",
+    questionText: "Klassenarbeit:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-b-1", kind: "point", verbatim: "Klasse(n)", marks: 1 },
+    { id: "q10-b-2", kind: "point", verbatim: "Arbeit", marks: 1 },
+    { id: "q10-b-3", kind: "point", verbatim: "class test/exam", marks: 2, contextNote: "(class work = 0)" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 10: the example",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.921,
+                            0.219
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q10-c", topicId: "jc-german-1-0", additionalTopicIds: ["jc-german-0-4"], conceptId: "jc-german-bahnhof",
+    section: "B", questionRef: "2023 CL Q10(c)",
+    stem: "Break up the following German compounds into their two parts. Write in English what these compounds mean, as in the example below.",
+    questionText: "Bahnhof:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-c-1", kind: "point", verbatim: "Bahn", marks: 1 },
+    { id: "q10-c-2", kind: "point", verbatim: "Hof", marks: 1 },
+    { id: "q10-c-3", kind: "point", verbatim: "railway/train station", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 10: the example",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.921,
+                            0.219
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q11-a", topicId: "jc-german-0-7", conceptId: "jc-german-christmas-weihnachten-deutsch",
+    section: "B", questionRef: "2023 CL Q11(a)",
+    stem: "Daniel is staying with his German friend in Leipzig. In his blog he writes about Christmas in Germany. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+    questionText: "„Christmas“\nWeihnachten auf Deutsch.",
+    questionChoices: ["heiße","heißen","heist","heißt"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q11-a-1", kind: "point", verbatim: "heißt", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 11: the picture",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.127,
+                            0.911,
+                            0.266
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q11-b", topicId: "jc-german-0-7", conceptId: "jc-german-nikolaus-kommt",
+    section: "B", questionRef: "2023 CL Q11(b)",
+    stem: "Daniel is staying with his German friend in Leipzig. In his blog he writes about Christmas in Germany. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+    questionText: "Der Nikolaus kommt",
+    questionChoices: ["am 6. Dezember.","im 6. Dezember.","um 6. Dezember.","vom 6. Dezember."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q11-b-1", kind: "point", verbatim: "am 6. Dezember", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 11: the picture",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.127,
+                            0.911,
+                            0.266
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q11-c", topicId: "jc-german-0-7", conceptId: "jc-german-deutschen-gehen",
+    section: "B", questionRef: "2023 CL Q11(c)",
+    stem: "Daniel is staying with his German friend in Leipzig. In his blog he writes about Christmas in Germany. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+    questionText: "Die Deutschen gehen gern",
+    questionChoices: ["auf Weihnachtsmarkt.","zu Weihnachtsmarkt.","zum Weihnachtsmarkt.","zur Weihnachtsmarkt."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q11-c-1", kind: "point", verbatim: "zum Weihnachtsmarkt", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 11: the picture",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.127,
+                            0.911,
+                            0.266
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q11-d", topicId: "jc-german-0-7", conceptId: "jc-german-bringt-heiligabend-geschenke",
+    section: "B", questionRef: "2023 CL Q11(d)",
+    stem: "Daniel is staying with his German friend in Leipzig. In his blog he writes about Christmas in Germany. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+    questionText: "bringt am Heiligabend die Geschenke.",
+    questionChoices: ["Der Christkind","Die Christkind","Das Christkind","Den Christkind"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q11-d-1", kind: "point", verbatim: "Das Christkind", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 11: the picture",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.127,
+                            0.911,
+                            0.266
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q11-e", topicId: "jc-german-0-7", conceptId: "jc-german-freue-christkind-meine-geschenke",
+    section: "B", questionRef: "2023 CL Q11(e)",
+    stem: "Daniel is staying with his German friend in Leipzig. In his blog he writes about Christmas in Germany. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+    questionText: "Ich freue\nauf das Christkind und auf meine Geschenke!",
+    questionChoices: ["mich","dich","sich","uns"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q11-e-1", kind: "point", verbatim: "mich", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 11: the picture",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.127,
+                            0.911,
+                            0.266
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q12", topicId: "jc-german-0-4", conceptId: "jc-german-students-viktoria-joshua-have-prepared-pieces",
+    section: "B", questionRef: "2023 CL Q12",
+    questionText: "Two students, Viktoria and Joshua, have prepared pieces about their part-time jobs for German class. Read the texts and answer the questions in English.\nViktoria\nWhere does Viktoria work?\nWhen does she work?\nWhat does she do there?\nWhy does she like her job?\nJoshua\nWhere does Joshua work?\nWhen does he work?\nWhat does he do there?\nHow does he feel after work?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 28,
+    rows: [
+    { id: "q12-1", kind: "point", verbatim: "Where does Viktoria work? — ice cream parlour/café", marks: 2 },
+    { id: "q12-2", kind: "anyN", verbatim: "When does she work?", marks: null, group: {"claimMax":1,"perOption":4,"options":["Wednesday (2) afternoons (2)","school holidays","Wednesday","afternoons"],"optionMarks":[4,4,2,2],"optionOf":[null,null,0,0]} },
+    { id: "q12-3", kind: "anyN", verbatim: "What does she do there?", marks: null, group: {"claimMax":1,"perOption":4,"options":["serves ice cream/drinks","clears the tables"]} },
+    { id: "q12-4", kind: "anyN", verbatim: "Why does she like her job?", marks: null, group: {"claimMax":2,"perOption":2,"options":["pay/money is good/earns good (money)","(lots of) tips","her colleagues are nice/friendly","it’s fun"]} },
+    { id: "q12-5", kind: "criterion", verbatim: "Joshua", marks: 10, contextNote: "(Allow: at weekends = 4)", permittedMarks: [0,2,4,6,8,10], parts: [{"id":"p1","verbatim":"Where does Joshua work? Kids’ club","marks":2,"permittedMarks":[0,2]},{"id":"p2","verbatim":"in hotel","marks":2,"permittedMarks":[0,2]},{"id":"p3","verbatim":"When does he work? every Saturday/Saturdays","marks":2,"permittedMarks":[0,2]},{"id":"p4","verbatim":"every Sunday/Sundays","marks":2,"permittedMarks":[0,2]},{"id":"p5","verbatim":"How does he feel after work? (always/very) tired","marks":2,"permittedMarks":[0,2]}] },
+    { id: "q12-6", kind: "anyN", verbatim: "What does he do there?", marks: null, group: {"claimMax":1,"perOption":4,"options":["plays with the children","shows films//works in the kids’ cinema","bakes /baking cakes","dances at kids’ disco"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the texts by Viktoria and Joshua",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.133,
+                            0.914,
+                            0.375
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q13-a", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-0-7"], conceptId: "jc-german-text-statements-true-false-tick-correct",
+    section: "B", questionRef: "2023 CL Q13(a)",
+    stem: "According to the text, are the following statements true or false? Tick (✓) the correct box.",
+    questionText: "Germans prefer to spend their camping holidays abroad.\nTrue\nFalse\nActivities on campsites are only available to kids and teens.\nTrue\nFalse\nGermans like to stay in tents and caravans.\nTrue\nFalse\nCamping holidays are good value.\nTrue\nFalse",
+    partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]},{"part":"4","options":["True","False"]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q13-a-1", kind: "point", verbatim: "Germans prefer to spend their camping holidays abroad. — False", marks: 2 },
+    { id: "q13-a-2", kind: "point", verbatim: "Activities on campsites are only available to kids and teens. — False", marks: 2 },
+    { id: "q13-a-3", kind: "point", verbatim: "Germans like to stay in tents and caravans. — True", marks: 2 },
+    { id: "q13-a-4", kind: "point", verbatim: "Camping holidays are good value. — True", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Campingurlaub: Die kleine Freiheit!",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.914,
+                            0.378
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q13-b", topicId: "jc-german-0-4", conceptId: "jc-german-camping-holidays-popular-germany-activities-often",
+    section: "B", questionRef: "2023 CL Q13(b)",
+    questionText: "Answer the following questions in English:\n(i) Why are camping holidays so popular in Germany?\n(ii) What activities are often available to campers?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "q13-b-1", kind: "anyN", verbatim: "(i) Any 2", marks: null, group: {"claimMax":2,"perOption":4,"options":["lots of campsites/campsites everywhere// in the mountains/ by the sea/river","experience nature","forget (everyday) stress//de-stress","never boring","get to know/meet new people","you can sleep in/out/longer (in the morning)","have breakfast anytime","fantastic leisure activities","it’s good value/cheap"]} },
+    { id: "q13-b-2", kind: "anyN", verbatim: "(ii) Any 2", marks: null, group: {"claimMax":2,"perOption":4,"options":["Tennis","Badminton","Canoeing","Swimming"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Campingurlaub: Die kleine Freiheit!",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.914,
+                            0.378
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q14-a", topicId: "jc-german-0-4", conceptId: "jc-german-items-food-drink-recommended-breakfast",
+    section: "B", questionRef: "2023 CL Q14(a)",
+    stem: "Answer the following questions in English:",
+    questionText: "What items of food and drink are recommended for breakfast?\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q14-a-1", kind: "anyN", verbatim: "Any 3", marks: null, group: {"claimMax":3,"perOption":4,"options":["hot chocolate/cocoa","toast","muesli","wholemeal/brown roll","yoghurt","(boiled) egg"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Frühstück und Pausenbrot nicht vergessen!",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.914,
+                            0.373
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q14-b", topicId: "jc-german-0-4", conceptId: "jc-german-items-food-drink-recommended-break-time",
+    section: "B", questionRef: "2023 CL Q14(b)",
+    stem: "Answer the following questions in English:",
+    questionText: "What items of food and drink are recommended for break time?\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q14-b-1", kind: "anyN", verbatim: "Any 3", marks: null, contextNote: "(fruit only = 4)", group: {"claimMax":3,"perOption":4,"options":["cheese sandwich(es)","ham sandwich(es)","apples","pears","bananas","(bottle of) water"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Frühstück und Pausenbrot nicht vergessen!",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.914,
+                            0.373
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q14-c", topicId: "jc-german-0-4", conceptId: "jc-german-text-healthy-eating-important-students",
+    section: "B", questionRef: "2023 CL Q14(c)",
+    stem: "Answer the following questions in English:",
+    questionText: "According to the text, why is healthy eating so important for students?\n(paragraph 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q14-c-1", kind: "anyN", verbatim: "Any one", marks: null, group: {"claimMax":1,"perOption":2,"options":["you can get through the (school) day better","you can concentrate better","you feel/are happier"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Frühstück und Pausenbrot nicht vergessen!",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.914,
+                            0.373
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q15-a", topicId: "jc-german-0-4", conceptId: "jc-german-exactly-can-young-people-learn-during",
+    section: "B", questionRef: "2023 CL Q15(a)",
+    stem: "Answer the following questions in English.",
+    questionText: "What exactly can young people learn during their stay on this farm?\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q15-a-1", kind: "anyN", verbatim: "Any two", marks: null, group: {"claimMax":2,"perOption":3,"options":["about animals","about nature","about environment","where food comes from","how to take a break from mobile phone/digital devices"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Natur- und Erlebnisbauernhof",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.921,
+                            0.765
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q15-b", topicId: "jc-german-0-4", conceptId: "jc-german-kind-jobs-can-young-people-farm",
+    section: "B", questionRef: "2023 CL Q15(b)",
+    stem: "Answer the following questions in English.",
+    questionText: "What kind of jobs can young people do on this farm?\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q15-b-1", kind: "anyN", verbatim: "Any three", marks: null, group: {"claimMax":3,"perOption":2,"options":["feed (1) pigs/cows/sheep (1)","milk (1) cows (1)","collect/ sort (1) eggs (1)","clean/brush (1) horses (1)","cut/mow (1) the lawn/grass (1)","help out (1) in the vegetable/fruit garden/orchard (1)","feed","pigs/cows/sheep","milk","cows","collect/ sort","eggs","clean/brush","horses","cut/mow","the lawn/grass","help out","in the vegetable/fruit garden/orchard"],"optionMarks":[2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1],"optionOf":[null,null,null,null,null,null,0,0,1,1,2,2,3,3,4,4,5,5]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Natur- und Erlebnisbauernhof",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.921,
+                            0.765
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q15-c", topicId: "jc-german-0-4", conceptId: "jc-german-should-bring-farm",
+    section: "B", questionRef: "2023 CL Q15(c)",
+    stem: "Answer the following questions in English.",
+    questionText: "What should you bring with you to this farm?\n(paragraph 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q15-c-1", kind: "anyN", verbatim: "Any two", marks: null, group: {"claimMax":2,"perOption":3,"options":["old clothes","old shoes","rain gear","rubber boots/wellies","woolly hat","sun hat","sunscreen/cream"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Natur- und Erlebnisbauernhof",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.921,
+                            0.765
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q15-d", topicId: "jc-german-0-4", conceptId: "jc-german-activities-offered-afternoon",
+    section: "B", questionRef: "2023 CL Q15(d)",
+    stem: "Answer the following questions in English.",
+    questionText: "What activities are offered in the afternoon?\n(paragraph 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q15-d-1", kind: "anyN", verbatim: "Any three", marks: null, group: {"claimMax":3,"perOption":2,"options":["picnic","barbecue (grill = 0)","(horse) riding (lessons)","swimming/bathing","mountain biking/cycling"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Natur- und Erlebnisbauernhof",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.921,
+                            0.765
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q15-e", topicId: "jc-german-0-4", conceptId: "jc-german-people-who-help-out-farm-receive",
+    section: "B", questionRef: "2023 CL Q15(e)",
+    stem: "Answer the following questions in English.",
+    questionText: "What do people who help out on the farm receive in return?\n(paragraph 5)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q15-e-1", kind: "anyN", verbatim: "Any two", marks: null, group: {"claimMax":2,"perOption":3,"options":["no pay/money","tasty/delicious/fresh food// food from the farm","learn how to bake/make bread","learn how to make jam"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Natur- und Erlebnisbauernhof",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.921,
+                            0.765
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q16-a", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-meeting-friend-town-want-ask-would",
+    section: "C", questionRef: "2023 CL Q16(a)",
+    stem: "Complete the following phrases by writing the correct German word into the spaces below:",
+    questionText: "You are meeting a friend in town and want to ask: “How are you?” What would you say?\n____________________ geht’s?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q16-a-1", kind: "criterion", verbatim: "Wie", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 16: the picture and the example",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.159,
+                            0.921,
+                            0.425
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q16-b", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-want-say-happy-easter-friend-would",
+    section: "C", questionRef: "2023 CL Q16(b)",
+    stem: "Complete the following phrases by writing the correct German word into the spaces below:",
+    questionText: "You want to say “Happy Easter” to your German friend. What would you say?\nFrohe ____________________ !",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q16-b-1", kind: "criterion", verbatim: "Ostern", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 16: the picture and the example",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.159,
+                            0.921,
+                            0.425
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q16-c", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-shopping-vienna-want-know-price-shirt",
+    section: "C", questionRef: "2023 CL Q16(c)",
+    stem: "Complete the following phrases by writing the correct German word into the spaces below:",
+    questionText: "You are shopping in Vienna and want to know the price of a t-shirt. How would you ask “How much is the t-shirt?”\nWas ____________________ das T-Shirt?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q16-c-1", kind: "criterion", verbatim: "kostet", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 16: the picture and the example",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.159,
+                            0.921,
+                            0.425
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q16-d", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-want-find-out-swiss-friend-has",
+    section: "C", questionRef: "2023 CL Q16(d)",
+    stem: "Complete the following phrases by writing the correct German word into the spaces below:",
+    questionText: "You want to find out if your Swiss friend has any pets. How would you ask: “Do you have any pets?”\nHast du ____________________ !",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q16-d-1", kind: "criterion", verbatim: "Haustiere", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 16: the picture and the example",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.159,
+                            0.921,
+                            0.425
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q16-e", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-have-arrived-home-late-want-say",
+    section: "C", questionRef: "2023 CL Q16(e)",
+    stem: "Complete the following phrases by writing the correct German word into the spaces below:",
+    questionText: "You have arrived home late. You want to say: “I am sorry”. What would you say?\nEs tut mir ____________________!",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q16-e-1", kind: "criterion", verbatim: "leid", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 16: the picture and the example",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.159,
+                            0.921,
+                            0.425
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q17-a", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-daniel-bruhl-wurde-barcelona-geboren",
+    section: "C", questionRef: "2023 CL Q17(a)",
+    stem: "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+    questionText: "Daniel Brühl wurde 1978 in Barcelona, in _____________________ geboren.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q17-a-1", kind: "criterion", verbatim: "Spanien", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Daniel Brühl – ein deutsch-spanischer Schauspieler",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.921,
+                            0.589
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q17-b", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-sein-deutscher-mutter-spanierin",
+    section: "C", questionRef: "2023 CL Q17(b)",
+    stem: "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+    questionText: "Sein _____________________ ist Deutscher und _____________________ Mutter ist Spanierin.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q17-b-1", kind: "criterion", verbatim: "Vater", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    { id: "q17-b-2", kind: "criterion", verbatim: "seine", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Daniel Brühl – ein deutsch-spanischer Schauspieler",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.921,
+                            0.589
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q17-c", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-bruder",
+    section: "C", questionRef: "2023 CL Q17(c)",
+    stem: "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+    questionText: "Er_________________________ einen Bruder und eine ___________________________.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q17-c-1", kind: "criterion", verbatim: "hat", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    { id: "q17-c-2", kind: "criterion", verbatim: "Schwester", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Daniel Brühl – ein deutsch-spanischer Schauspieler",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.921,
+                            0.589
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q17-d", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-koln-besuchte",
+    section: "C", questionRef: "2023 CL Q17(d)",
+    stem: "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+    questionText: "In Köln besuchte er das __________________________________.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q17-d-1", kind: "criterion", verbatim: "(Dreikönigs)Gymnasium", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Daniel Brühl – ein deutsch-spanischer Schauspieler",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.921,
+                            0.589
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q17-e", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-spricht-sechs",
+    section: "C", questionRef: "2023 CL Q17(e)",
+    stem: "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+    questionText: "Er spricht sechs _____________________ .",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q17-e-1", kind: "criterion", verbatim: "Sprachen", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Daniel Brühl – ein deutsch-spanischer Schauspieler",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.921,
+                            0.589
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q17-f", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-daniel-bruhl-von-beruf",
+    section: "C", questionRef: "2023 CL Q17(f)",
+    stem: "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+    questionText: "Daniel Brühl ist _____________________ von Beruf.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q17-f-1", kind: "criterion", verbatim: "Schauspieler", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Daniel Brühl – ein deutsch-spanischer Schauspieler",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.921,
+                            0.589
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q17-g", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-seine-erste-groe-rolle-hatte-fernsehserie",
+    section: "C", questionRef: "2023 CL Q17(g)",
+    stem: "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+    questionText: "Seine erste große Rolle hatte ___________________ in der Fernsehserie Schlaraffenland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q17-g-1", kind: "criterion", verbatim: "er/Daniel/Brühl/ Daniel Brühl", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Daniel Brühl – ein deutsch-spanischer Schauspieler",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.921,
+                            0.589
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q17-h", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-sein-erfolg-war-good-bye-lenin",
+    section: "C", questionRef: "2023 CL Q17(h)",
+    stem: "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+    questionText: "Sein _____________________ Erfolg war ,,Good Bye, Lenin!“",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q17-h-1", kind: "criterion", verbatim: "größter", marks: 2, contextNote: "Incorrect capitalisation = 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Daniel Brühl – ein deutsch-spanischer Schauspieler",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.921,
+                            0.589
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level, p.14 — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q18-abcdefghij", topicId: "jc-german-0-10", conceptId: "jc-german-want-write-blog-about-yourself-student",
+    section: "C", questionRef: "2023 CL Q18(a)–(j)",
+    questionText: "You want to write a blog about yourself for your Student Language Portfolio.\nWrite this blog, in German, giving detailed answers to the following:\n(a) Wo wohnst du?\n(b) Was kannst du an deinem Wohnort machen?\n(c) Wie kommst du zur Schule?\n(d) Um wie viel Uhr beginnt die Schule?\n(e) Was ist dein Lieblingsfach? Warum?\n(f) Beschreibe deine Uniform.\n(g) Was machst du im Deutschunterricht?\n(h) Was machst du gern am Wochenende?\n(i) Was hast du letzten Sommer gemacht?\n(j) Was findest du an Deutschland/Österreich/an der Schweiz interessant?\n(Write approximately 200 words)",
+    totalMarks: 50,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a",
+                      "label": "Wo wohnst du?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "b",
+                      "label": "Was kannst du an deinem Wohnort machen?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "c",
+                      "label": "Wie kommst du zur Schule?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "d",
+                      "label": "Um wie viel Uhr beginnt die Schule?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "e",
+                      "label": "Was ist dein Lieblingsfach? Warum?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "f",
+                      "label": "Beschreibe deine Uniform.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "g",
+                      "label": "Was machst du im Deutschunterricht?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "h",
+                      "label": "Was machst du gern am Wochenende?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "i",
+                      "label": "Was hast du letzten Sommer gemacht?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "j",
+                      "label": "Was findest du an Deutschland/Österreich/an der Schweiz interessant?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Vocabulary use good – rich, idiomatic and appropriate.",
+                                  "marks": [17,18,19,20],
+                                  "guidance": [
+                                        "Few if any word order mistakes.",
+                                        "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+                                  ]
+                            },
+                            {
+                                  "label": "Vocabulary use quite good – generally adequate and appropriate.",
+                                  "marks": [9,10,11,12,13,14,15,16],
+                                  "guidance": [
+                                        "Occasional word order mistakes.",
+                                        "Not too many spelling mistakes. Few serious or frequent minor",
+                                        "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+                                  ]
+                            },
+                            {
+                                  "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+                                  ]
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Lower E: C ≤ 15",
+                            "maxMarks": 15,
+                            "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                            "bands": [
+                                  {
+                                        "label": "Vocabulary use good – rich, idiomatic and appropriate.",
+                                        "marks": [13,14,15],
+                                        "guidance": [
+                                              "Few if any word order mistakes.",
+                                              "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+                                        ]
+                                  },
+                                  {
+                                        "label": "Vocabulary use quite good – generally adequate and appropriate.",
+                                        "marks": [7,8,9,10,11,12],
+                                        "guidance": [
+                                              "Occasional word order mistakes.",
+                                              "Not too many spelling mistakes. Few serious or frequent minor",
+                                              "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+                                        ]
+                                  },
+                                  {
+                                        "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+                                        "marks": [0,1,2,3,4,5,6],
+                                        "guidance": [
+                                              "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+                                        ]
+                                  }
+                            ],
+                            "contentCriteria": [
+                                  "a",
+                                  "b",
+                                  "c",
+                                  "d",
+                                  "e",
+                                  "f",
+                                  "g",
+                                  "h",
+                                  "i",
+                                  "j"
+                            ],
+                            "contentAtMost": 15,
+                            "rule": "Lower E: If content mark is 15 or less, use the reduced scale for expression and select the annotation: (Lower E) to indicate this."
+                      }
+                }
+          ],
+          "markingGuideNote": "Content: 30 marks\nExpression: 20 marks\nAward content marks first.\nMake a global judgement of use of language, placing and refining it in the appropriate category as outlined below.",
+          "practiceNotes": [
+                "One card for the whole blog: give each of the ten questions its content mark first (2 marks each; (b), (e), (g), (h) and (i) have two points of 2 marks), then place the whole blog in one expression category. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 15.",
                 "The scheme splits the middle category in two: 9 to 12 and 13 to 16 (7 to 9 and 10 to 12 on the smaller scale)."
           ]
     },
