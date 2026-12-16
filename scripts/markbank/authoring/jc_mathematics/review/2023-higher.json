@@ -215,11 +215,11 @@
      136.7
     ]
    ],
-   "topicId": "jc-mathematics-3-6",
+   "topicId": "jc-mathematics-4-3",
    "additionalTopicIds": [
-    "jc-mathematics-4-3"
+    "jc-mathematics-3-6"
    ],
-   "reason": "Reads values and the greatest increase from two graphed functions.",
+   "reason": "Reads values and the greatest increase from a line chart of monthly sales and returns.",
    "notesQuoted": 2,
    "notesInCropOnly": 0
   },
@@ -275,9 +275,11 @@
      301.0
     ]
    ],
-   "topicId": "jc-mathematics-3-6",
-   "additionalTopicIds": [],
-   "reason": "Tabulates sold minus returned each month, then graphs it.",
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [
+    "jc-mathematics-3-6"
+   ],
+   "reason": "Tabulates sold minus returned each month, then adds it to the line chart.",
    "notesQuoted": 6,
    "notesInCropOnly": 0
   },
@@ -332,9 +334,9 @@
    ],
    "topicId": "jc-mathematics-1-4",
    "additionalTopicIds": [
-    "jc-mathematics-3-6"
+    "jc-mathematics-4-3"
    ],
-   "reason": "Compares percentage increases read from the graph, with justification.",
+   "reason": "Compares percentage increases read from the line chart, with justification.",
    "notesQuoted": 3,
    "notesInCropOnly": 0
   },

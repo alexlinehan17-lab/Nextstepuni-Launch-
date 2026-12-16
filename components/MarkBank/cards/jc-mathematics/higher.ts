@@ -2427,7 +2427,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "jc-mathematics-2025-HL-ask-q7-d",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2025-HL-ask-q7-d.png",
-          "srcHash": "2ace738271fec0c69749bf506f9a0917",
+          "srcHash": "96df6bf745b469f0204152741943d854",
           "alt": "The question as printed on the paper — One section of a golf course, shown in the diagram below, is in the shape of a rectangle with a semi-circle at one end. This shape has a width of 50 m and a total length of 300 m, as shown. 300 m The tank for spreading fertiliser is in the shape of a cylinder. The radius of the tank is 90 centimetres and its length is 4 metres, as shown in the diagram on the right. Work out the volume of the tank. Give your answer in m³, correct to 2 decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Junior Cycle Mathematics 2025 Higher Level — © State Examinations Commission"
@@ -2479,7 +2479,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "jc-mathematics-2025-HL-ask-q7-e",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2025-HL-ask-q7-e.png",
-          "srcHash": "eba3d18101e5c5bbba8fb6a652cea836",
+          "srcHash": "d2569de672ac21c668ebd61f8c4f19ed",
           "alt": "The question as printed on the paper — One section of a golf course, shown in the diagram below, is in the shape of a rectangle with a semi-circle at one end. This shape has a width of 50 m and a total length of 300 m, as shown. 300 m This diagram on the right shows a different cylindrical tank, which has a volume of 81𝜋/125 m³. Its length is three times as long as its radius, as shown. Work out the radius of this tank, in metres.",
           "lettersVisible": [],
           "attribution": "SEC Junior Cycle Mathematics 2025 Higher Level — © State Examinations Commission"
@@ -4362,7 +4362,7 @@ export const CARDS: SecCard[] = [
     year: 2023, level: "higher",
     paperFileid: "JC003ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission.",
-    id: "jc-mathematics-2023-hl-q2-a-b", topicId: "jc-mathematics-3-6", additionalTopicIds: ["jc-mathematics-4-3"], conceptId: "q2-a-b",
+    id: "jc-mathematics-2023-hl-q2-a-b", topicId: "jc-mathematics-4-3", additionalTopicIds: ["jc-mathematics-3-6"], conceptId: "q2-a-b",
     section: "A", questionRef: "2023 HL Q2(a)(i), Q2(a)(ii), Q2(b)",
     stem: "A company sells t-shirts on a website. Sometimes, when people buy a t-shirt, they return it again to get their money back. The diagram below shows the following information for an 8-month period: • S(n), the number of t-shirts sold on the website in month n, and • R(n), the number of t-shirts sold in month n that were returned, for n∈ℕ and n ≤ 8. All values are rounded to the nearest 50. Use the information in the diagram to answer the following questions.",
     questionText: "(a)(i) How many t-shirts were sold in Month 1? Answer = (a)(ii) How many t-shirts were returned in Month 2? Answer = (b) Which month had the greatest increase in the number of t-shirts sold, compared to the previous month? Answer =",
@@ -4407,7 +4407,7 @@ export const CARDS: SecCard[] = [
     year: 2023, level: "higher",
     paperFileid: "JC003ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission.",
-    id: "jc-mathematics-2023-hl-q2-c-d", topicId: "jc-mathematics-3-6", conceptId: "q2-c-d",
+    id: "jc-mathematics-2023-hl-q2-c-d", topicId: "jc-mathematics-4-3", additionalTopicIds: ["jc-mathematics-3-6"], conceptId: "q2-c-d",
     section: "A", questionRef: "2023 HL Q2(c), Q2(d)",
     stem: "A company sells t-shirts on a website. Sometimes, when people buy a t-shirt, they return it again to get their money back. The diagram below shows the following information for an 8-month period: • S(n), the number of t-shirts sold on the website in month n, and • R(n), the number of t-shirts sold in month n that were returned, for n∈ℕ and n ≤ 8. All values are rounded to the nearest 50. Use the information in the diagram to answer the following questions.",
     questionText: "(c) Complete the table below to show the number of t-shirts that were not returned each month. For example, 350 t-shirts were not returned in Month 6. (d) On the given diagram, draw a graph to show the number of t-shirts that were not returned each month for the 8 months. Use the same axes and scales.",
@@ -4444,7 +4444,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q2-c-d",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q2-c-d.png",
-          "srcHash": "7914efed43a21fddd79b8fa6e8fffda0",
+          "srcHash": "84f500486a23a16153c2cd483db7bef3",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q2(c), Q2(d), typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 8, 10). Low Partial Credit: Any 1 item correct. Mid Partial Credit: Any 7 items correct. High Partial Credit: Any 10 items correct. Full Credit −1: All items correct but points not joined or joined inappropriately. Full Credit −1: All items but 1 correct and points appropriately joined. Full Credit −1: Axes not scaled or incorrectly scaled, if graph is drawn in the box below the question.",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4456,7 +4456,7 @@ export const CARDS: SecCard[] = [
     year: 2023, level: "higher",
     paperFileid: "JC003ALP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission.",
-    id: "jc-mathematics-2023-hl-q2-e", topicId: "jc-mathematics-1-4", additionalTopicIds: ["jc-mathematics-3-6"], conceptId: "q2-e",
+    id: "jc-mathematics-2023-hl-q2-e", topicId: "jc-mathematics-1-4", additionalTopicIds: ["jc-mathematics-4-3"], conceptId: "q2-e",
     section: "A", questionRef: "2023 HL Q2(e)",
     stem: "A company sells t-shirts on a website. Sometimes, when people buy a t-shirt, they return it again to get their money back. The diagram below shows the following information for an 8-month period: • S(n), the number of t-shirts sold on the website in month n, and • R(n), the number of t-shirts sold in month n that were returned, for n∈ℕ and n ≤ 8. All values are rounded to the nearest 50. Use the information in the diagram to answer the following questions.",
     questionText: "Which month had the greater percentage increase in the number of t-shirts sold, compared to the previous month: Month 3 or Month 5? Justify your answer. Month 3 Month 5 Month with the greater percentage increase: (Tick (✓) one box only)",
@@ -4546,7 +4546,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q3-a-b-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q3-a-b-c.png",
-          "srcHash": "cd77362e38030556ed2c26e5c0c7f370",
+          "srcHash": "c95b546f9c6c5644835209ccec60b3e4",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q3(a), Q3(b), Q3(c), typeset as the State Examinations Commission set it. Scale 10B (0, 5, 10). Scale 15D (0, 4, 8, 12, 15). Accept correct answer without work. Partial Credit: Some correct substitution into a relevant formula. Full Credit −1: No units or incorrect units Note: Surface Area formula used in (b) merits MP at most. Accept answer from (a). Consider solution as requiring 5 steps: 1. Finds volume of cylinder in (b) 2. Finds the volume of wax used 3. Sets up equation correctly. 4. Finds r² 5. Finds r Low Partia",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -4787,7 +4787,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q6-a",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q6-a.png",
-          "srcHash": "17c7efbb81e155a568da77239e5b258d",
+          "srcHash": "82c170ca9282723d3488414aa684e2d4",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q6(a), typeset as the State Examinations Commission set it. Scale 5A (0, 5). ",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -5187,7 +5187,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q10-a-b-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q10-a-b-c.png",
-          "srcHash": "8af897aff5ed259d761f3568832e3fb1",
+          "srcHash": "7b39e8a65011b32d3182adee4f47f468",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q10(a), Q10(b), Q10(c), typeset as the State Examinations Commission set it. Scale 15D (0, 4, 8, 12, 15). Scale 5C (0, 2, 4, 5). Accept correct answers without work. Accept correct answers without unit. Low Partial Credit: Some work of merit, for example: 12 012 × 1∙5; 1∙5% = 3/200 , x × 5%; 5% = 1/20 . Mid Partial Credit: Work of merit in both parts. High Partial Credit: (a) correct High Partial Credit: (b) correct with work of merit in (a) Accept answers from parts (a) and (b). Accept correct answer without unit. Low ",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -5236,7 +5236,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q11-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q11-a-b.png",
-          "srcHash": "d2b3c34d1302e3f65fc6c71093e9eb5a",
+          "srcHash": "40ac7c84727fee17d92e8536ac6cda7a",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q11(a), Q11(b), typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 8, 10). Low Partial Credit: Some work of merit, for example: 6 refers to time or 21 000 refers to the number of people. Low Partial Credit: One correct coordinate, for example (x,0) or (20,y), where x ≠ 20 and y ≠ 0. Low Partial Credit: (b) correct and no work in (a). Mid Partial Credit: Work of merit in both parts. Mid Partial Credit: (a) correct and no work in (b). High Partial Credit: (a) correct and work of merit in (b). High Pa",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -5331,7 +5331,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q12-a",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q12-a.png",
-          "srcHash": "900eb69e4b532181744962c33197254d",
+          "srcHash": "1455d0e3d51587ac0ee4ffd8bd3ef5da",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q12(a), typeset as the State Examinations Commission set it. Scale 5B (0, 2, 5). Partial Credit: Work of merit, for example: a relevant construction arc drawn. Partial Credit: No construction lines. Full Credit −1: Axis of symmetry not fully drawn.",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -5433,7 +5433,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2023-HL-scheme-q13-a-b",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-HL-scheme-q13-a-b.png",
-          "srcHash": "e95722c0a1b4ba1fa035808e72077bb4",
+          "srcHash": "acdb97764362aa9d362c933e37d2b2dd",
           "alt": "The marking scheme's printed worked solution and marking notes for 2023 HL Q13(a), Q13(b), typeset as the State Examinations Commission set it. Scale 5D (0, 2, 3, 4, 5). Low Partial Credit: Some work of merit, for example: indicates that the height of the square image is x. Low Partial Credit: Incorrect operation, for example: x × 0·5 in (a). Low Partial Credit: Some work of merit in (b), for example: an area expression in x set equal to 50; indication that area = length × width. Low Partial Credit: (a) correct. Mid Partial Credit: Work of merit in both parts. High Partial Credit: (a) correct ",
           "attribution": "SEC Junior Cycle Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
@@ -6660,7 +6660,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-mathematics-2022-HL-scheme-q9-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2022-HL-scheme-q9-c.png",
-          "srcHash": "d6d42bd83cd53c9a27e07fcf080e92a5",
+          "srcHash": "b0e694da590302cd5a320d7bc96b6795",
           "alt": "The marking scheme's printed worked solution and marking notes for 2022 HL Q9(c), typeset as the State Examinations Commission set it. Scale 10D (0, 3, 5, 8, 10). Low Partial Credit: Work of merit, for example, correct common denominator, 2(3x + 5)−3(2x + 1) and no denominator −6x−10 + 6x + 3 and no denominator Low Partial Credit: (2(2x + 1)−3(3x + 5))/(2x + 1)(3x + 5) and continues Mid Partial Credit: Two terms correct out of 6x + 10−6x−3 in numerator and finishes correctly, assuming that the first line in the solution is not shown Mid Partial Credit: No or incorrect denominator but numerator",
           "attribution": "SEC Junior Cycle Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
