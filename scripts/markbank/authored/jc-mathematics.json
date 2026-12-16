@@ -18019,7 +18019,7 @@
  },
  {
   "id": "jc-mathematics-2024-ol-q10-b",
-  "topicId": "jc-mathematics-3-6",
+  "topicId": "jc-mathematics-2-5",
   "conceptId": "q10-b",
   "level": "ordinary",
   "year": 2024,
@@ -18027,7 +18027,7 @@
   "section": "A",
   "questionRef": "2024 OL Q10(b)",
   "additionalTopicIds": [
-   "jc-mathematics-2-5"
+   "jc-mathematics-3-6"
   ],
   "questionText": "On the co-ordinate diagram below, draw the graph of the line y = 2x−5, for −1 ≤ x ≤ 5, x∈ℝ.",
   "tariffModel": {
@@ -18714,7 +18714,7 @@
  },
  {
   "id": "jc-mathematics-2023-hl-q2-a-b",
-  "topicId": "jc-mathematics-3-6",
+  "topicId": "jc-mathematics-4-3",
   "conceptId": "q2-a-b",
   "level": "higher",
   "year": 2023,
@@ -18722,7 +18722,7 @@
   "section": "A",
   "questionRef": "2023 HL Q2(a)(i), Q2(a)(ii), Q2(b)",
   "additionalTopicIds": [
-   "jc-mathematics-4-3"
+   "jc-mathematics-3-6"
   ],
   "stem": "A company sells t-shirts on a website. Sometimes, when people buy a t-shirt, they return it again to get their money back. The diagram below shows the following information for an 8-month period: • S(n), the number of t-shirts sold on the website in month n, and • R(n), the number of t-shirts sold in month n that were returned, for n∈ℕ and n ≤ 8. All values are rounded to the nearest 50. Use the information in the diagram to answer the following questions.",
   "questionText": "(a)(i) How many t-shirts were sold in Month 1? Answer = (a)(ii) How many t-shirts were returned in Month 2? Answer = (b) Which month had the greatest increase in the number of t-shirts sold, compared to the previous month? Answer =",
@@ -18793,13 +18793,16 @@
  },
  {
   "id": "jc-mathematics-2023-hl-q2-c-d",
-  "topicId": "jc-mathematics-3-6",
+  "topicId": "jc-mathematics-4-3",
   "conceptId": "q2-c-d",
   "level": "higher",
   "year": 2023,
   "subjectId": "jc-mathematics",
   "section": "A",
   "questionRef": "2023 HL Q2(c), Q2(d)",
+  "additionalTopicIds": [
+   "jc-mathematics-3-6"
+  ],
   "stem": "A company sells t-shirts on a website. Sometimes, when people buy a t-shirt, they return it again to get their money back. The diagram below shows the following information for an 8-month period: • S(n), the number of t-shirts sold on the website in month n, and • R(n), the number of t-shirts sold in month n that were returned, for n∈ℕ and n ≤ 8. All values are rounded to the nearest 50. Use the information in the diagram to answer the following questions.",
   "questionText": "(c) Complete the table below to show the number of t-shirts that were not returned each month. For example, 350 t-shirts were not returned in Month 6. (d) On the given diagram, draw a graph to show the number of t-shirts that were not returned each month for the 8 months. Use the same axes and scales.",
   "tariffModel": {
@@ -18906,7 +18909,7 @@
   "section": "A",
   "questionRef": "2023 HL Q2(e)",
   "additionalTopicIds": [
-   "jc-mathematics-3-6"
+   "jc-mathematics-4-3"
   ],
   "stem": "A company sells t-shirts on a website. Sometimes, when people buy a t-shirt, they return it again to get their money back. The diagram below shows the following information for an 8-month period: • S(n), the number of t-shirts sold on the website in month n, and • R(n), the number of t-shirts sold in month n that were returned, for n∈ℕ and n ≤ 8. All values are rounded to the nearest 50. Use the information in the diagram to answer the following questions.",
   "questionText": "Which month had the greater percentage increase in the number of t-shirts sold, compared to the previous month: Month 3 or Month 5? Justify your answer. Month 3 Month 5 Month with the greater percentage increase: (Tick (✓) one box only)",
@@ -28400,6 +28403,9 @@
   "subjectId": "jc-mathematics",
   "section": "A",
   "questionRef": "2022 OL Q6(a), Q6(b)",
+  "additionalTopicIds": [
+   "jc-mathematics-4-3"
+  ],
   "stem": "All the students in fourth year in a school took part in a long-jump competition. The results are shown in the following frequency table. 200 −250 250 −300 300 −350 350 −400 400 −450 450 −500",
   "questionText": "(a) In total, how many students took part in the competition? Answer: (b) What is the modal group of the frequency table? Tick (✓) one box only. 300 −350 350 −400 400 −450 450 −500",
   "tariffModel": {

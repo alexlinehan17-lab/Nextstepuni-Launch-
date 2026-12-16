@@ -388,6 +388,82 @@ class Layout:
         return re.sub(r'\s+', ' ', text).strip()
 
 
+INK = 160          # a pixel darker than this is print; a line's light anti-aliased fringe is not
+PAPER_INK = 200    # on a question page even a fringe counts: a band ends clear of the next part's print
+
+
+def settle(page, clip, zoom=2.0, edges=('top', 'bottom', 'left', 'right'), cols=None, stubs=(), reach=8, dark=INK):
+    """No picture is cut through its own print (desk rule, 15 Dec 2026): a table or drawing ends on
+    white paper with its last line whole. An edge is cut when the pixel line just inside it and the
+    one just outside share ink. Such an edge moves a pixel at a time to the nearer clear line: out
+    when the print is the picture's own (a drawing's top stroke, a numerator above its line), in when
+    it is mostly the neighbour's (2023 OL Q9(c) ends where (d)'s numerator reaches up; a scheme row
+    whose neighbour prints onto the rule between them starts past that rule), out on a tie. `cols`
+    limits the check to a figure's x-range; `stubs` are page x-ranges of a table's column rules,
+    which rightly run on past a row's top and bottom. Returns the clip, unchanged when no edge was
+    cut, and stops the build when an edge cannot be cleared within `reach` points."""
+    m = fitz.Matrix(zoom, zoom)
+    ir = (clip * m).irect
+    grown = fitz.Rect(clip.x0 - reach, clip.y0 - reach, clip.x1 + reach, clip.y1 + reach) & page.rect
+    pm = page.get_pixmap(matrix=m, clip=grown, colorspace=fitz.csGRAY, alpha=False)
+    buf, stride, ox, oy = pm.samples, pm.stride, pm.x, pm.y
+
+    def ink(x, y):
+        x, y = x - ox, y - oy
+        return 0 <= x < pm.width and 0 <= y < pm.height and buf[y * stride + x] < dark
+
+    c0, c1 = (int(cols[0] * zoom), int(cols[1] * zoom)) if cols else (ir.x0, ir.x1)
+    skip = set()
+    for a, b in stubs:
+        skip.update(range(int(a * zoom) - 2, int(b * zoom) + 3))
+    xs = [x for x in range(max(c0, ir.x0), min(c1, ir.x1)) if x not in skip]
+    ys = list(range(ir.y0, ir.y1))
+
+    def cut(edge, at):
+        inner = {'top': at, 'bottom': at - 1, 'left': at, 'right': at - 1}[edge]
+        outer = {'top': at - 1, 'bottom': at, 'left': at - 1, 'right': at}[edge]
+        if edge in ('top', 'bottom'):
+            inside, outside = [ink(x, inner) for x in xs], [ink(x, outer) for x in xs]
+        else:
+            inside, outside = [ink(inner, y) for y in ys], [ink(outer, y) for y in ys]
+        if not any(i and o for i, o in zip(inside, outside)):
+            return False
+        # an edge lying along a rule's own outer side keeps the rule whole: past it only the
+        # rule's anti-aliased fringe and a corner pixel show. That rule is split only when it
+        # carries on outside as well (2023 HL scheme, whose right border is the crop's edge)
+        if sum(inside) >= 0.8 * len(inside):
+            return sum(outside) >= 0.5 * len(outside)
+        return True
+
+    at = {'top': ir.y0, 'bottom': ir.y1, 'left': ir.x0, 'right': ir.x1}
+    out = {'top': -1, 'bottom': 1, 'left': -1, 'right': 1}
+    moved = {}
+    limit = int(reach * zoom)
+
+    def clear(edge, step):
+        k = at[edge]
+        for n in range(limit + 1):
+            if not cut(edge, k):
+                return n, k
+            k += step
+        return None, None
+
+    for edge in edges:
+        if not cut(edge, at[edge]):
+            continue
+        n_out, k_out = clear(edge, out[edge])
+        n_in, k_in = clear(edge, -out[edge])
+        if n_out is None and n_in is None:
+            raise SystemExit(f'p{page.number + 1} {tuple(round(v, 1) for v in clip)}: print runs off the {edge} edge')
+        moved[edge] = (k_out if n_in is None or (n_out is not None and n_out <= n_in) else k_in) / zoom
+    if not moved:
+        return clip
+    r = fitz.Rect(clip)
+    r.y0, r.y1 = moved.get('top', r.y0), moved.get('bottom', r.y1)
+    r.x0, r.x1 = moved.get('left', r.x0), moved.get('right', r.x1)
+    return r
+
+
 def merge_bands(bands):
     """Join bands that touch on the same page (a stem running straight into its first part),
     so the picture shows no false cut; a figure's continuation is kept apart (it is clipped)."""
@@ -408,9 +484,14 @@ def render(doc, bands, out_png, zoom=2.0, gap_px=18, wide=()):
     `wide`: pages whose print runs past CLIP_X's right edge ("0·5 m" beside HL 2023 Q13's poster), shown to WIDE_X1."""
     bands = merge_bands(bands)
     pix = []
-    for p, y0, y1, xr in bands:
+    for i, (p, y0, y1, xr) in enumerate(bands):
         page = doc[p - 1]
         clip = fitz.Rect(CLIP_X[0], y0, WIDE_X1 if p in wide else CLIP_X[1], y1)
+        # a figure's continuation joins the band above it, so neither side of that join is an edge
+        joined_above = xr is not None and i > 0
+        joined_below = i + 1 < len(bands) and bands[i + 1][3] is not None
+        edges = [e for e, off in (('top', joined_above), ('bottom', joined_below)) if not off]
+        clip = settle(page, clip, zoom, edges + ([] if xr else ['left', 'right']), cols=xr, dark=PAPER_INK)
         pm = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=clip, alpha=False)
         if xr is not None:
             ox, oy = pm.x, pm.y                 # a clipped pixmap keeps the page's coordinates

@@ -4245,7 +4245,7 @@ export const CARDS: SecCard[] = [
     year: 2024, level: "ordinary",
     paperFileid: "JC003GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2024 Ordinary Level — © State Examinations Commission.",
-    id: "jc-mathematics-2024-ol-q10-b", topicId: "jc-mathematics-3-6", additionalTopicIds: ["jc-mathematics-2-5"], conceptId: "q10-b",
+    id: "jc-mathematics-2024-ol-q10-b", topicId: "jc-mathematics-2-5", additionalTopicIds: ["jc-mathematics-3-6"], conceptId: "q10-b",
     section: "A", questionRef: "2024 OL Q10(b)",
     questionText: "On the co-ordinate diagram below, draw the graph of the line y = 2x−5, for −1 ≤ x ≤ 5, x∈ℝ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
@@ -5340,7 +5340,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "jc-mathematics-2023-OL-ask-q9-a-b-c",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-OL-ask-q9-a-b-c.png",
-          "srcHash": "53cb48c66156f30b9ea432f0f2ca646f",
+          "srcHash": "8f4c5cc85f4bd506458f701c27d9e7d6",
           "alt": "The question as printed on the paper — The weight of each baby in a group was measured every 3 months, for the first 12 months of life. Some of the results are shown in Table 1 below. The points A(0,3) and B(6,7) are shown on the co-ordinate diagram below. Age of the babies (months) Assume that the mean weight of the babies in the group increased in a linear pattern over the first 18 months of life. (a) Draw the line AB on the co-ordinate diagram. (b) Complete the following sentence: “The point B represents the mean weight of the babies after months.” (c) Use the line AB to estimate the mean w",
           "lettersVisible": [],
           "attribution": "SEC Junior Cycle Mathematics 2023 Ordinary Level — © State Examinations Commission"
@@ -5384,7 +5384,7 @@ export const CARDS: SecCard[] = [
     questionFigure: {
           "candId": "jc-mathematics-2023-OL-ask-q9-d",
           "src": "/exam-figures/jc-mathematics/markbank/jc-mathematics-2023-OL-ask-q9-d.png",
-          "srcHash": "92476bf4b1c76bac92ae93608889c5be",
+          "srcHash": "b728fd69b26df07ff71c8e29d8a240c6",
           "alt": "The question as printed on the paper — The weight of each baby in a group was measured every 3 months, for the first 12 months of life. Some of the results are shown in Table 1 below. The points A(0,3) and B(6,7) are shown on the co-ordinate diagram below. Age of the babies (months) Assume that the mean weight of the babies in the group increased in a linear pattern over the first 18 months of life. The slope of the line AB is 2/3. Explain what this slope means in the context of this question.",
           "lettersVisible": [],
           "attribution": "SEC Junior Cycle Mathematics 2023 Ordinary Level — © State Examinations Commission"
@@ -6538,7 +6538,7 @@ export const CARDS: SecCard[] = [
     year: 2022, level: "ordinary",
     paperFileid: "JC003GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Mathematics 2022 Ordinary Level — © State Examinations Commission.",
-    id: "jc-mathematics-2022-ol-q6-a-b", topicId: "jc-mathematics-4-4", conceptId: "q6-a-b",
+    id: "jc-mathematics-2022-ol-q6-a-b", topicId: "jc-mathematics-4-4", additionalTopicIds: ["jc-mathematics-4-3"], conceptId: "q6-a-b",
     section: "A", questionRef: "2022 OL Q6(a), Q6(b)",
     stem: "All the students in fourth year in a school took part in a long-jump competition. The results are shown in the following frequency table. 200 −250 250 −300 300 −350 350 −400 400 −450 450 −500",
     questionText: "(a) In total, how many students took part in the competition? Answer: (b) What is the modal group of the frequency table? Tick (✓) one box only. 300 −350 350 −400 400 −450 450 −500",

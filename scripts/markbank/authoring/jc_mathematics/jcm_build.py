@@ -32,7 +32,7 @@ sys.path.insert(0, os.path.dirname(HERE))
 import fitz  # noqa: E402
 from jcm_paper import Paper, LEVEL_WORD  # noqa: E402
 from jcm_scheme import Scheme  # noqa: E402
-from jcm_layout import Layout, render, CLIP_X  # noqa: E402
+from jcm_layout import Layout, render, settle, CLIP_X  # noqa: E402
 from sittings import SITTINGS  # noqa: E402
 
 SUBJECT = 'jc-mathematics'
@@ -312,11 +312,25 @@ def _margin(page, r):
     return top, bottom
 
 
+def _column_rules(page):
+    """The page x-ranges of the table's vertical rules, stroke width included."""
+    out = []
+    for d in page.get_drawings():
+        half = (d.get('width') or 0) / 2
+        for it in d['items']:
+            if it[0] == 'l' and abs(it[1].x - it[2].x) < 0.6 and abs(it[1].y - it[2].y) > 15:
+                out.append((min(it[1].x, it[2].x) - half, max(it[1].x, it[2].x) + half))
+            elif it[0] == 're' and it[1].width < 2 and it[1].height > 15:
+                out.append((it[1].x0 - half, it[1].x1 + half))
+    return out
+
+
 def _render_rows(doc, regions, out_png, zoom=2.0):
     pix = []
     for p, r in regions:
         top, bottom = _margin(doc[p - 1], r)
         clip = fitz.Rect(r.x0 - 1, r.y0 - top, r.x1 + 1, r.y1 + bottom)
+        clip = settle(doc[p - 1], clip, zoom, stubs=_column_rules(doc[p - 1]))     # its rules whole
         pix.append(doc[p - 1].get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=clip, alpha=False))
     width = max(px.width for px in pix)
     height = sum(px.height for px in pix)

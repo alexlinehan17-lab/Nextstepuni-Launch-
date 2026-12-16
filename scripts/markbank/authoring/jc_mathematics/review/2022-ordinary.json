@@ -874,7 +874,9 @@
     ]
    ],
    "topicId": "jc-mathematics-4-4",
-   "additionalTopicIds": [],
+   "additionalTopicIds": [
+    "jc-mathematics-4-3"
+   ],
    "reason": "Total from a frequency table; ticks the modal group.",
    "notesQuoted": 3,
    "notesInCropOnly": 0
