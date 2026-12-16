@@ -230,6 +230,14 @@ def build(year):
         for r in spec['rows']:
             row = make_row(r, ids)
             claims = [r['verbatim']] if r['kind'] != 'anyN' or not r['group']['options'] else list(r['group']['options'])
+            if r['kind'] == 'anyN' and spec.get('ticks'):
+                # A true-or-false table claimed as one set (2023 Q9: any two at 3, the third at 2, whichever it
+                # is): each option is the scheme's statement, as the scheme words it ("helps us absorb" where the
+                # paper prints "helps to absorb"), and its answer, checked below against the scheme's ticks.
+                for option in r['group']['options']:
+                    if not found(option.rsplit(SEP, 1)[0], sforms):
+                        refusals.append(f'{cid}: not in the scheme: {option[:80]}')
+                claims = []
             if SEP in r['verbatim'] and r['kind'] in ('point', 'criterion'):
                 # A row named by the paper's own words (a nutrient, a dish, a statement): the name is the
                 # paper's, the answer the scheme's (a true-or-false answer is checked below against the ticks).
@@ -243,6 +251,7 @@ def build(year):
                     refusals.append(f'{cid}: not in the scheme: {c[:90]}')
             rows.append(row)
         given = [r['verbatim'].rsplit(SEP, 1) for r in spec['rows'] if r['kind'] == 'point' and SEP in r['verbatim']]
+        given += [o.rsplit(SEP, 1) for r in spec['rows'] if r['kind'] == 'anyN' for o in r['group']['options'] if SEP in o]
         if given and spec.get('ticks'):
             heads, ticks, srows = scheme_ticks(year, spec['ticks'])
             for statement, answer in given:

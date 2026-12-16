@@ -2501,9 +2501,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate with a tick (✓) whether each statement is true or false.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "vitamin-d-helps-absorb", kind: "point", verbatim: "Vitamin D helps to absorb calcium — True", marks: 3 },
-    { id: "meat-good-dietary-fibre", kind: "point", verbatim: "Meat is a good source of dietary fibre — False", marks: 3 },
-    { id: "vitamin-c-helps-prevent", kind: "point", verbatim: "Vitamin C helps to prevent night blindness — False", marks: 2 },
+    { id: "correctly-identified-statement", kind: "anyN", verbatim: "Correctly identified statement", marks: 8, group: {"claimMax":3,"perOption":3,"perOptionSteps":[3,3,2],"options":["Vitamin D helps us absorb calcium — True","Meat is a good source of dietary fibre — False","Vitamin C helps to prevent night blindness — False"]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",

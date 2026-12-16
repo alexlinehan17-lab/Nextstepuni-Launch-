@@ -17,9 +17,10 @@ import { resolve } from 'node:path';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
 import { CURRICULUM } from '../curriculum';
+import { ladderGroupMarks } from '../types/markBank';
 
 const ROOT = resolve(__dirname, '..');
-type AuthoredRow = { marks: number; route?: string; alone?: boolean; permittedMarks?: number[]; parts?: { marks: number; permittedMarks?: number[] }[] };
+type AuthoredRow = { kind: string; verbatim: string; group?: { claimMax: number; perOptionSteps?: number[] }; marks: number; route?: string; alone?: boolean; permittedMarks?: number[]; parts?: { marks: number; permittedMarks?: number[] }[] };
 type Region = { p: number; r: number[] };
 type Authored = { id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[]; rows: AuthoredRow[]; stem?: string; sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[] };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-home-economics.json'), 'utf8'));
@@ -78,6 +79,23 @@ describe('Junior Cycle Home Economics deck', () => {
         }
         if (row.permittedMarks) expect(Math.max(...row.permittedMarks), card.id).toBe(row.marks);
       }
+    }
+  });
+
+  // "2 correctly identified statements @ 3 marks each, 1 @ 2 marks" (2023 Q9) pays any two right at 3 and the third at 2,
+  // whichever it is (desk, 16 Dec 2026): one set with falling steps, never rows fixed at 3, 3 and 2, which would pay the
+  // first and third right 5 instead of 6. No true-or-false card in any year fixes unequal marks to its lines.
+  it('a true-or-false set pays its steps in falling order, whichever statements are right', () => {
+    const q9 = authored.find(card => card.id === 'jc-home-economics-2023-cl-q9')!;
+    expect(q9.rows.map(row => row.kind)).toEqual(['anyN']);
+    const group = { ...q9.rows[0].group!, perOptionSteps: q9.rows[0].group!.perOptionSteps! };
+    expect(group.perOptionSteps).toEqual([3, 3, 2]);
+    expect(ladderGroupMarks(group, [0, 2])).toBe(6);
+    expect(ladderGroupMarks(group, [2])).toBe(3);
+    expect(ladderGroupMarks(group, [0, 1, 2])).toBe(8);
+    for (const card of authored) {
+      const lines = card.rows.filter(row => row.kind === 'point' && / — (True|False)$/.test(row.verbatim));
+      expect(new Set(lines.map(row => row.marks)).size, card.id).toBeLessThanOrEqual(1);
     }
   });
 
