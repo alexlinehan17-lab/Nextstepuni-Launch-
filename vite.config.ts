@@ -1,3 +1,4 @@
+import { cardDataPlugin } from './vite/cardDataPlugin';
 import path from 'path';
 import type { IncomingMessage, ServerResponse } from 'http';
 import { createFilter, defineConfig, type Plugin } from 'vite';
@@ -125,6 +126,8 @@ const PRECACHE_IGNORES = [
   // Foundation decks are the same lazy subject corpora; the Irish
   // Foundation deck passed the 3 MiB precache ceiling with the 2010 paper.
   '**/higher-*.js', '**/ordinary-*.js', '**/foundation-*.js',
+  // Common Level decks (LCVP, and Junior Cycle subjects set at one level).
+  '**/common-*.js',
   // Subject factories and Atlas registries are fetched with their lazy
   // tools and cached by app-chunks; keep growing corpora out of install.
   '**/factory-*.js', '**/reviewed-*.js',
@@ -191,6 +194,7 @@ export default defineConfig(() => {
       },
       plugins: [
         react(),
+        cardDataPlugin(),
         landingRoute(),
         legalStaticPages(),
         pdfjsResources(),
