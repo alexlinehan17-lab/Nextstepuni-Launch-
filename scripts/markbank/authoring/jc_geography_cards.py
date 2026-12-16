@@ -64,13 +64,16 @@ TICK = ''            # the scheme's tick mark (Wingdings 2)
 
 
 SUPERSCRIPT = str.maketrans('⁰¹²³⁴⁵⁶⁷⁸⁹', '0123456789')
+# A lowered digit too (CO₂, 2022 Q5(b)(iv)): the scheme's text layer sets it as a plain "2" in a smaller size, and
+# schemeText.mjs reads ₀-₉ as 0-9.
+SUBSCRIPT = str.maketrans('₀₁₂₃₄₅₆₇₈₉', '0123456789')
 TICK_LINE = 'Tick (✓) the correct box.'
 
 
 def norm(text):
     """schemeText.mjs normalise(): the same characters survive on both sides."""
     # A raised digit is the printed unit's own (km², m³): read it as the text layer's plain digit.
-    text = text.replace('', '✓').translate(SUPERSCRIPT).lower()
+    text = text.replace('', '✓').translate(SUPERSCRIPT).translate(SUBSCRIPT).lower()
     text = re.sub(r'[‐-―]', '-', text)
     return re.sub(r'[^a-z0-9Ā-ſЀ-ӿ]+', '', text)
 
@@ -92,7 +95,18 @@ def paper_forms(year):
     # A box's heading beside a question ("Optional rough work", 2024 Q5(b)(ii)) reads in the middle of the question:
     # read past it too.
     no_rough = ''.join(norm(t) for (_, _, _, _, t) in lines if not re.fullmatch(r'(optional )?rough work', t.strip().lower()))
-    return [full, left, unlabelled, no_rough]
+    # The PDF's own block order: a table cell wrapped over two lines ("Shops and services / are nearby", 2022
+    # Q9(c)(i)) and an ask beside a photograph's printed label ("River", 2022 Q7(a)(i)) are each one block, which the
+    # row sort interleaves with their neighbours.
+    blocks = []
+    with fitz.open(P.paper_path(year, P.LEVEL)) as doc:
+        for page in doc:
+            for block in page.get_text('dict')['blocks']:
+                for line in block.get('lines', []):
+                    text = ''.join(s['text'] for s in line['spans'])
+                    if text.strip() and line['bbox'][1] <= P.FOOTER_Y:
+                        blocks.append(norm(P.fold(text)))
+    return [full, left, unlabelled, no_rough, ''.join(blocks)]
 
 
 def scheme_forms(year):

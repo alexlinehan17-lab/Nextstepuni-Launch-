@@ -17960,5 +17960,4353 @@
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-16"
   }
+ },
+ {
+  "id": "jc-geography-2022-cl-q1-a-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(a)(i)",
+  "topicId": "jc-geography-1-1",
+  "conceptId": "jc-geography-rock-types-can-be-found-at",
+  "questionText": "Which of the following rock types can be found at the location labelled A?\nTick (✓) the correct box.\nGranite\nLimestone\nQuartzite",
+  "stem": "Examine the map of Co. Mayo below showing the rock types found in the county and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP",
+   "title": "Rock Types in Co. Mayo",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.145,
+      0.142,
+      0.882,
+      0.41
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "quartzite",
+    "kind": "point",
+    "verbatim": "Quartzite",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "questionChoices": [
+   "Granite",
+   "Limestone",
+   "Quartzite"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q1-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(a)(ii)",
+  "topicId": "jc-geography-1-1",
+  "conceptId": "jc-geography-sedimentary-rock-found-area-marked-b",
+  "questionText": "Name the sedimentary rock found in the area marked B.",
+  "stem": "Examine the map of Co. Mayo below showing the rock types found in the county and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP",
+   "title": "Rock Types in Co. Mayo",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.145,
+      0.142,
+      0.882,
+      0.41
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "limestone",
+    "kind": "point",
+    "verbatim": "Limestone",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q1-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(a)(iii)",
+  "topicId": "jc-geography-1-1",
+  "conceptId": "jc-geography-type-igneous-rock-map",
+  "questionText": "Name one type of igneous rock shown on the map above.",
+  "stem": "Examine the map of Co. Mayo below showing the rock types found in the county and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP",
+   "title": "Rock Types in Co. Mayo",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.145,
+      0.142,
+      0.882,
+      0.41
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "granite",
+    "kind": "point",
+    "verbatim": "Granite",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q1-b-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(b)(i)",
+  "topicId": "jc-geography-2-7",
+  "conceptId": "jc-geography-many-people-estimated-visit-croagh-patrick",
+  "questionText": "How many people are estimated to visit Croagh Patrick each year?",
+  "stem": "Read the article below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "Plan to protect busy Croagh Patrick",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.083,
+      0.654,
+      0.91,
+      0.808
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "100-000",
+    "kind": "point",
+    "verbatim": "100,000",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q1-b-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(b)(ii)",
+  "topicId": "jc-geography-2-7",
+  "conceptId": "jc-geography-damage-weathering-erosion-may-lead-limit",
+  "questionText": "Damage from weathering and erosion may lead to a limit on the number of climbers allowed on Croagh Patrick meaning fewer tourists are likely visit the area. Briefly describe one economic impact this may have on the local area.",
+  "stem": "Read the article below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "Plan to protect busy Croagh Patrick",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.083,
+      0.654,
+      0.91,
+      0.808
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "naming",
+    "kind": "point",
+    "verbatim": "Naming",
+    "marks": 3,
+    "contextNote": "Impact named and one valid point of description\nN3 + VP3\nImpacts could include:\nLoss of income etc."
+   },
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "perOptionSteps": [
+      3
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q1-b-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2022 CL Q1(b)(iii)",
+  "topicId": "jc-geography-1-2",
+  "conceptId": "jc-geography-process-mechanical-weathering-have-studied-labelled",
+  "questionText": "Name and explain one process of mechanical weathering that you have studied. Use a labelled diagram to illustrate your answer.",
+  "kind": "question",
+  "totalMarks": 14,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "naming",
+    "kind": "point",
+    "verbatim": "Naming",
+    "marks": 2,
+    "contextNote": "Valid process named = 2m\nN2 + VP2 + VP2 + VP2 + VP2 + VP2 + Dg2\n5 Valid Points = 10m\nProcesses could include:\nFreeze thaw action (frost weathering), onion weathering, etc."
+   },
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 10,
+    "openList": true,
+    "group": {
+     "claimMax": 5,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   },
+   {
+    "id": "labelled-diagram-1-m",
+    "kind": "criterion",
+    "verbatim": "Labelled diagram (1 m if no labels) = 2m",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q2-a-i-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(a)(i)–(ii)",
+  "topicId": "jc-geography-2-4",
+  "conceptId": "jc-geography-i-factory-local-area-have-studied",
+  "questionText": "(i) Name a factory in your local area that you have studied.\n(ii) Using information from the factory named above, name two inputs, two processes and two outputs from that factory.",
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "factory-named",
+    "kind": "point",
+    "verbatim": "Factory named",
+    "marks": 3,
+    "contextNote": "If no factory named here can still receive full marks in part (ii)."
+   },
+   {
+    "id": "inputs-2-2",
+    "kind": "anyN",
+    "verbatim": "Two inputs 2 + 2",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [],
+     "unlistedAnswersOnly": true
+    }
+   },
+   {
+    "id": "processes-2-2",
+    "kind": "anyN",
+    "verbatim": "Two processes 2 + 2",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [],
+     "unlistedAnswersOnly": true
+    }
+   },
+   {
+    "id": "outputs-2-2",
+    "kind": "anyN",
+    "verbatim": "Two outputs 2 + 2",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [],
+     "unlistedAnswersOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q2-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(a)(iii)",
+  "topicId": "jc-geography-2-4",
+  "conceptId": "jc-geography-sentences-best-describes-footloose-industry",
+  "questionText": "Which of the following sentences best describes a footloose industry?\nTick (✓) the correct box.\nAn industry that can be located at a wide variety of places without being tied to the factors of production.\nAn industry that needs to locate near bulky raw materials.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "industry-can-be-located",
+    "kind": "point",
+    "verbatim": "An industry that can be located at a wide variety of places without being tied to the factors of production.",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "questionChoices": [
+   "An industry that can be located at a wide variety of places without being tied to the factors of production.",
+   "An industry that needs to locate near bulky raw materials."
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q2-b-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(b)(i)",
+  "topicId": "jc-geography-2-4",
+  "conceptId": "jc-geography-areas-photograph-can-industrial-buildings-be",
+  "questionText": "In which of the following areas of the photograph above can industrial buildings be seen?\nTick (✓) the correct box.\nNorth west\nSouth east\nSouth west",
+  "stem": "The aerial photograph below shows the area around Rosslare Harbour.\nA multinational company has factories in the area and has decided to build a new factory in the location marked X.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "AERIAL PHOTOGRAPH",
+   "title": "The area around Rosslare Harbour",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.11,
+      0.091,
+      0.886,
+      0.684
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "south-west",
+    "kind": "point",
+    "verbatim": "South west",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-3"
+  ],
+  "questionChoices": [
+   "North west",
+   "South east",
+   "South west"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q2-b-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(b)(ii)",
+  "topicId": "jc-geography-2-4",
+  "conceptId": "jc-geography-reasons-area-marked-x-would-be",
+  "questionText": "Explain two reasons why the area marked X would be a good location for a factory. Use evidence from the photograph to support each reason.",
+  "stem": "The aerial photograph below shows the area around Rosslare Harbour.\nA multinational company has factories in the area and has decided to build a new factory in the location marked X.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "AERIAL PHOTOGRAPH",
+   "title": "The area around Rosslare Harbour",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.11,
+      0.091,
+      0.886,
+      0.684
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 14,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reason",
+    "kind": "point",
+    "verbatim": "Reason",
+    "marks": 2,
+    "contextNote": "Two reasons explained @ 7m each\n(R2 + VP3 + Ev2) + (R2 + VP3 + Ev2)\nFor each: reason named, one valid point of explanation and one piece of evidence referred to:\nReasons could include:\nNear housing estates, access to roads, space to expand etc.\nDo not accept oblique locations for the evidence mark."
+   },
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "perOptionSteps": [
+      3
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   },
+   {
+    "id": "evidence",
+    "kind": "point",
+    "verbatim": "Evidence",
+    "marks": 2
+   },
+   {
+    "id": "reason-2",
+    "kind": "point",
+    "verbatim": "Reason",
+    "marks": 2
+   },
+   {
+    "id": "valid-point-2",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "perOptionSteps": [
+      3
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   },
+   {
+    "id": "evidence-2",
+    "kind": "point",
+    "verbatim": "Evidence",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q2-c-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(c)(i)",
+  "topicId": "jc-geography-3-7",
+  "conceptId": "jc-geography-impact-relocation-mentioned-article",
+  "questionText": "Name one impact of the relocation mentioned in the article above.",
+  "stem": "Examine the article below about a multinational company moving the location of one of its factories and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "A multinational company relocates a factory from Ireland to Vietnam",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.095,
+      0.104,
+      0.903,
+      0.286
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "loss-jobs",
+    "kind": "point",
+    "verbatim": "Loss of jobs",
+    "marks": 3,
+    "contextNote": "Answer must be about job losses."
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q2-c-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(c)(ii)",
+  "topicId": "jc-geography-3-7",
+  "conceptId": "jc-geography-reason-multinational-company-would-decide-move",
+  "questionText": "State one reason why a multinational company would decide to move a factory from a developed country, like Ireland, to a developing country, like Vietnam.",
+  "stem": "Examine the article below about a multinational company moving the location of one of its factories and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "A multinational company relocates a factory from Ireland to Vietnam",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.095,
+      0.104,
+      0.903,
+      0.286
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-statement",
+    "kind": "point",
+    "verbatim": "Valid statement",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "additionalTopicIds": [
+   "jc-geography-2-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q2-c-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2022 CL Q2(c)(iii)",
+  "topicId": "jc-geography-3-7",
+  "conceptId": "jc-geography-does-decision-multinational-company-move-factories",
+  "questionText": "How does this decision by the multinational company to move one of its factories to another country show that we live in a globalised and interconnected world?",
+  "stem": "Examine the article below about a multinational company moving the location of one of its factories and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "A multinational company relocates a factory from Ireland to Vietnam",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.095,
+      0.104,
+      0.903,
+      0.286
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "banded-descriptor-marking-8",
+    "kind": "criterion",
+    "verbatim": "Banded descriptor marking for 8 marks",
+    "marks": 8,
+    "contextNote": "Does not have to be a perfect answer to get 8 marks.\nOne well developed reason can get full marks e.g. transport, internet etc. Does not have to be both\nOnly marks listed in table should be awarded (0 or 2 or 5 or 8).\nWhen deciding on the mark read the answer and then decide which descriptor is the best fit.\nAward the mark for that descriptor.\nN/A (0 marks): If answer does not address the question in any way\nPoor (2 marks): Answer will lack detail and fail to show an understanding of globalisation.\nGood (5 marks): Answer will have some detail but will not demonstrate how the decision shows we live in a globalised and interconnected world.\nExcellent (8 marks): Will demonstrate an understanding of globalisation and may explain one way in detail or list multiple ways that decision shows that our world is globalised.",
+    "permittedMarks": [
+     0,
+     2,
+     5,
+     8
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q3-a-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(a)(i)",
+  "topicId": "jc-geography-1-4",
+  "conceptId": "jc-geography-match-each-labels-photograph-1-5",
+  "questionText": "Match each of the labels on the photograph 1 to 5 with the feature that best matches it in the table below. One has been completed for you.\nHeadland — 2\nSea stack\nBeach\nCliff\nBay",
+  "stem": "Examine the photograph of a coastal area shown below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "PHOTOGRAPH",
+   "title": "A coastal area",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.152,
+      0.129,
+      0.803,
+      0.439
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "sea-stack",
+    "kind": "point",
+    "verbatim": "Sea stack — 3",
+    "marks": 2,
+    "contextNote": "Each answer worth 2m each\nHeadland 2 (given in question)"
+   },
+   {
+    "id": "beach",
+    "kind": "point",
+    "verbatim": "Beach — 1",
+    "marks": 2
+   },
+   {
+    "id": "cliff",
+    "kind": "point",
+    "verbatim": "Cliff — 5",
+    "marks": 2
+   },
+   {
+    "id": "bay",
+    "kind": "point",
+    "verbatim": "Bay — 4",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q3-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(a)(ii)",
+  "topicId": "jc-geography-2-7",
+  "conceptId": "jc-geography-house-labelled-x-photograph-holiday-home",
+  "questionText": "The house labelled X on the photograph is a holiday home for tourists. Describe one reason why the area on the photograph would attract tourists.",
+  "stem": "Examine the photograph of a coastal area shown below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "PHOTOGRAPH",
+   "title": "A coastal area",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.152,
+      0.129,
+      0.803,
+      0.439
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "naming",
+    "kind": "point",
+    "verbatim": "Naming",
+    "marks": 3,
+    "contextNote": "Reason named and one valid point of description\nN3 + VP3\nReasons could include:\nNear a beach, beautiful scenery etc."
+   },
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "perOptionSteps": [
+      3
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q3-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(a)(iii)",
+  "topicId": "jc-geography-1-4",
+  "conceptId": "jc-geography-longshore-drift-transports-material-along-coast",
+  "questionText": "Explain how longshore drift transports material along the coast. You may also draw a diagram if you wish.",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 9,
+    "openList": true,
+    "group": {
+     "claimMax": 4,
+     "perOption": 3,
+     "perOptionSteps": [
+      3,
+      2,
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    },
+    "contextNote": "Four valid points of explanation\nVP3 + VP2 + VP2 + VP2\nA relevant labelled diagram can count as one VP or be combined with information in the written answer to make one full valid point."
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q3-b-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(b)(i)",
+  "topicId": "jc-geography-0-2",
+  "conceptId": "jc-geography-complete-sketch-map-rosslare-area-page",
+  "questionText": "Complete the sketch map of the Rosslare area on page 11 by showing and labelling each of the following:\nThe N25 national primary road\nThe railway line\nOne example of tourist accommodation\nOne named tourist attraction.",
+  "stem": "Examine the Ordnance Survey map and legend supplied with this paper. Answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "SKETCH MAP",
+   "title": "Sketch Map of the Rosslare Area, 2022",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.059,
+      0.062,
+      0.906,
+      0.608
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "OS MAP",
+    "title": "Ordnance Survey map, supplied separately to this paper: Rosslare",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Map",
+    "regions": [
+     {
+      "p": 1,
+      "r": [
+       0.03,
+       0.0171,
+       0.9685,
+       0.8814
+      ]
+     }
+    ],
+    "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet."
+   },
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "show-1m",
+    "kind": "criterion",
+    "verbatim": "Show = 1m",
+    "marks": 4,
+    "contextNote": "For each of the four items:",
+    "parts": [
+     {
+      "id": "n25-national-primary-road",
+      "verbatim": "The N25 national primary road",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "railway-line",
+      "verbatim": "The railway line",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "example-tourist-accommodation",
+      "verbatim": "One example of tourist accommodation",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "named-tourist-attraction",
+      "verbatim": "One named tourist attraction.",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "label-1m",
+    "kind": "criterion",
+    "verbatim": "Label = 1m",
+    "marks": 4,
+    "contextNote": "If item shown incorrectly can award label mark, expect reasonable accuracy for showing mark.\nIf item not shown, no mark for labelling.\nIf shown but not labelled in anyway cannot award mark for showing.",
+    "parts": [
+     {
+      "id": "n25-national-primary-road",
+      "verbatim": "The N25 national primary road",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "railway-line",
+      "verbatim": "The railway line",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "example-tourist-accommodation",
+      "verbatim": "One example of tourist accommodation",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "named-tourist-attraction",
+      "verbatim": "One named tourist attraction.",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q3-b-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(b)(ii)",
+  "topicId": "jc-geography-0-0",
+  "conceptId": "jc-geography-straight-line-distance-between-railway-stations",
+  "questionText": "What is the straight line distance between the two railway stations on the Ordnance Survey map?\nTick (✓) the correct box.\n2.8 kilometres\n4.5 kilometres\n9 kilometres",
+  "stem": "Examine the Ordnance Survey map and legend supplied with this paper. Answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OS MAP",
+   "title": "Ordnance Survey map, supplied separately to this paper: Rosslare and Rosslare Harbour",
+   "pages": [
+    1
+   ],
+   "sourceLabel": "Map",
+   "regions": [
+    {
+     "p": 1,
+     "r": [
+      0.4826,
+      0.1534,
+      0.9685,
+      0.4012
+     ]
+    }
+   ],
+   "measurementRequired": true,
+   "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "SCALE",
+    "title": "The scale bar printed on the Ordnance Survey legend",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "regions": [
+     {
+      "p": 1,
+      "r": [
+       0.0252,
+       0.9146,
+       0.9827,
+       0.9999
+      ]
+     }
+    ],
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   },
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "4-5-km",
+    "kind": "point",
+    "verbatim": "4.5 km",
+    "marks": 5
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "questionChoices": [
+   "2.8 kilometres",
+   "4.5 kilometres",
+   "9 kilometres"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q3-b-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2022 CL Q3(b)(iii)",
+  "topicId": "jc-geography-3-2",
+  "conceptId": "jc-geography-urban-functions-rosslare-area-evidence-each",
+  "questionText": "Name two urban functions in the Rosslare area and give evidence of each function from the map in the table below. One function and evidence of that function from the map has been included for you.\nUrban Function — Evidence of Function from Map\nTourist — Beach",
+  "stem": "Examine the Ordnance Survey map and legend supplied with this paper. Answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OS MAP",
+   "title": "Ordnance Survey map, supplied separately to this paper: Rosslare",
+   "pages": [
+    1
+   ],
+   "sourceLabel": "Map",
+   "regions": [
+    {
+     "p": 1,
+     "r": [
+      0.03,
+      0.0171,
+      0.9685,
+      0.8814
+     ]
+    }
+   ],
+   "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-functions-named-2m",
+    "kind": "anyN",
+    "verbatim": "Two valid functions named @ 2m each",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "For example:\nDefence (N2) - castle (Ev2)\nRecreation (N2) - golf course (Ev2)\nTransport (N2) - train station (Ev2)\nEducation (N2) - school (Ev2) etc.\nIf valid function only 2 marks can be awarded."
+   },
+   {
+    "id": "valid-evidence-named-function",
+    "kind": "anyN",
+    "verbatim": "two valid evidence of the named function @ 2m each",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "If function named correctly but evidence is incorrect award 2m for naming and mark evidence 0m.\nIf a grid ref is given as evidence this is ok 4 figure or 6 figure\nIf evidence only and no function then 0m."
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q4-a-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(a)(i)",
+  "topicId": "jc-geography-3-0",
+  "conceptId": "jc-geography-birth-rate-increasing-during-stage-3",
+  "questionText": "The birth rate is increasing during stage 3.\nTrue\nFalse",
+  "stem": "Examine the demographic transition model below and answer each of the following questions by ticking (✓) the correct box for each.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "DIAGRAM",
+   "title": "Demographic Transition Model",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.132,
+      0.133,
+      0.898,
+      0.424
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "false",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-4"
+  ],
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q4-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(a)(ii)",
+  "topicId": "jc-geography-3-0",
+  "conceptId": "jc-geography-death-rate-highest-stage-4",
+  "questionText": "The death rate is highest in stage 4.\nTrue\nFalse",
+  "stem": "Examine the demographic transition model below and answer each of the following questions by ticking (✓) the correct box for each.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "DIAGRAM",
+   "title": "Demographic Transition Model",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.132,
+      0.133,
+      0.898,
+      0.424
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "false",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-4"
+  ],
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q4-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(a)(iii)",
+  "topicId": "jc-geography-3-0",
+  "conceptId": "jc-geography-total-population-growth-stage-4-slower",
+  "questionText": "Total population growth in stage 4 is slower than in stage 2.\nTrue\nFalse",
+  "stem": "Examine the demographic transition model below and answer each of the following questions by ticking (✓) the correct box for each.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "DIAGRAM",
+   "title": "Demographic Transition Model",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.132,
+      0.133,
+      0.898,
+      0.424
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "true",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-4"
+  ],
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q4-a-iv",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(a)(iv)",
+  "topicId": "jc-geography-3-0",
+  "conceptId": "jc-geography-death-rate-being-lower-than-birth",
+  "questionText": "The death rate being lower than the birth rate is the only reason a population increases.\nTrue\nFalse",
+  "stem": "Examine the demographic transition model below and answer each of the following questions by ticking (✓) the correct box for each.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "DIAGRAM",
+   "title": "Demographic Transition Model",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.132,
+      0.133,
+      0.898,
+      0.424
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "false",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-4"
+  ],
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q4-b-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(b)(i)",
+  "topicId": "jc-geography-3-5",
+  "conceptId": "jc-geography-country-table-page-12-has-highest",
+  "questionText": "Which country from the table on page 12 has the highest mean years of schooling for males?\nTick (✓) the correct box.\nIreland\nSudan\nSierra Leone",
+  "stem": "Study the table below which shows data relating to birth and death rates, education and income for Ireland, Sudan and Sierra Leone and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "TABLE",
+   "title": "Ireland, Sudan and Sierra Leone: birth and death rates 2016, mean years of schooling and Gross National Income per capita",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084,
+      0.644,
+      0.916,
+      0.81
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "ireland",
+    "kind": "point",
+    "verbatim": "Ireland",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-4"
+  ],
+  "questionChoices": [
+   "Ireland",
+   "Sudan",
+   "Sierra Leone"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q4-b-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(b)(ii)",
+  "topicId": "jc-geography-3-5",
+  "conceptId": "jc-geography-gross-national-income-per-capita-us",
+  "questionText": "What was the Gross National Income per capita (in US$) for females in Sierra Leone?",
+  "stem": "Study the table below which shows data relating to birth and death rates, education and income for Ireland, Sudan and Sierra Leone and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "TABLE",
+   "title": "Ireland, Sudan and Sierra Leone: birth and death rates 2016, mean years of schooling and Gross National Income per capita",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084,
+      0.644,
+      0.916,
+      0.81
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "us-1-238",
+    "kind": "point",
+    "verbatim": "(US$) 1,238",
+    "marks": 3,
+    "contextNote": "Unit not required"
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q4-b-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(b)(iii)",
+  "topicId": "jc-geography-3-0",
+  "conceptId": "jc-geography-calculate-natural-increase-population-per-1",
+  "questionText": "Calculate the natural increase in population (per 1,000) in Sudan for 2016.",
+  "stem": "Study the table below which shows data relating to birth and death rates, education and income for Ireland, Sudan and Sierra Leone and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "TABLE",
+   "title": "Ireland, Sudan and Sierra Leone: birth and death rates 2016, mean years of schooling and Gross National Income per capita",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.084,
+      0.644,
+      0.916,
+      0.81
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "25-6-per-1",
+    "kind": "point",
+    "verbatim": "25.6 (per 1,000)",
+    "marks": 5,
+    "contextNote": "Per 1,000 not required for full marks"
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q4-c-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(c)(i)",
+  "topicId": "jc-geography-3-6",
+  "conceptId": "jc-geography-many-teachers-trained-as-part-aid",
+  "questionText": "How many teachers were trained as part of this aid project?",
+  "stem": "Read the article about aid in South Sudan below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "Aid Project in South Sudan",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.135,
+      0.416,
+      0.912,
+      0.555
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "130",
+    "kind": "point",
+    "verbatim": "130",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q4-c-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(c)(ii)",
+  "topicId": "jc-geography-3-6",
+  "conceptId": "jc-geography-type-aid-described-article-most-commonly",
+  "questionText": "What is the type of aid described in the article most commonly known as?\nTick (✓) the correct box.\nEmergency aid\nDevelopment aid",
+  "stem": "Read the article about aid in South Sudan below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "Aid Project in South Sudan",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.135,
+      0.416,
+      0.912,
+      0.555
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "development-aid",
+    "kind": "point",
+    "verbatim": "Development aid",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "questionChoices": [
+   "Emergency aid",
+   "Development aid"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q4-c-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2022 CL Q4(c)(iii)",
+  "topicId": "jc-geography-3-5",
+  "conceptId": "jc-geography-education-young-people-can-impact-gender",
+  "questionText": "Education for young people can impact on gender equality and life expectancy. Explain how providing young people with education can have an impact on either gender equality or life expectancy.",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 9,
+    "openList": true,
+    "group": {
+     "claimMax": 4,
+     "perOption": 3,
+     "perOptionSteps": [
+      3,
+      2,
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    },
+    "contextNote": "4 valid points\nVP3 + VP2 + VP2 + VP2\nIf both answered, mark both and award highest."
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q5-a-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2022 CL Q5(a)(i)",
+  "topicId": "jc-geography-1-3",
+  "conceptId": "jc-geography-terms-correctly-label-soil-profile-diagram",
+  "questionText": "Use the terms in the box to correctly label the soil profile diagram below. One has been completed for you.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "DIAGRAM",
+   "title": "Soil profile and the terms in the box",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.106,
+      0.129,
+      0.894,
+      0.437
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "topsoil",
+    "kind": "point",
+    "verbatim": "Topsoil",
+    "marks": 2,
+    "contextNote": "Each term inserted correctly @ 2m each\nThe order is as follows:\nHumus = provided in the question"
+   },
+   {
+    "id": "subsoil",
+    "kind": "point",
+    "verbatim": "Subsoil",
+    "marks": 2
+   },
+   {
+    "id": "bedrock",
+    "kind": "point",
+    "verbatim": "Bedrock",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q5-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2022 CL Q5(a)(ii)",
+  "topicId": "jc-geography-1-3",
+  "conceptId": "jc-geography-soil-type-have-studied",
+  "questionText": "Name one soil type you have studied.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-soil-type-named",
+    "kind": "point",
+    "verbatim": "Valid soil type named.",
+    "marks": 3,
+    "contextNote": "Examples could include:\nBrown earth soils, gley soils, podzols etc."
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q5-b-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2022 CL Q5(b)(i)",
+  "topicId": "jc-geography-2-3",
+  "conceptId": "jc-geography-types-forest-most-common-grid-square",
+  "questionText": "Which of the following types of forest is the most common in the grid square shown above?\nTick (✓) the correct box.\nConiferous plantation\nDeciduous woodland",
+  "stem": "Examine the aerial photograph and map extract below answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "AERIAL PHOTOGRAPH AND MAP EXTRACT",
+   "title": "Aerial photograph and map extract of the same grid square",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.161,
+      0.561,
+      0.817,
+      0.781
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "coniferous",
+    "kind": "point",
+    "verbatim": "Coniferous",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-3"
+  ],
+  "questionChoices": [
+   "Coniferous plantation",
+   "Deciduous woodland"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q5-b-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2022 CL Q5(b)(ii)",
+  "topicId": "jc-geography-2-2",
+  "conceptId": "jc-geography-example-primary-economic-activity-other-than",
+  "questionText": "Name one example of a primary economic activity, other than forestry.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "farming-growing-crops-fishing",
+    "kind": "point",
+    "verbatim": "Farming / growing crops / fishing / etc.",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q5-b-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2022 CL Q5(b)(iii)",
+  "topicId": "jc-geography-2-2",
+  "conceptId": "jc-geography-way-physical-landscape-has-influenced-development",
+  "questionText": "Explain one way the physical landscape has influenced the development of primary economic activities in the area shown in the aerial photograph and/or map extract on page 15.",
+  "stem": "Examine the aerial photograph and map extract below answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "AERIAL PHOTOGRAPH AND MAP EXTRACT",
+   "title": "Aerial photograph and map extract of the same grid square",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.161,
+      0.561,
+      0.817,
+      0.781
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reference",
+    "kind": "point",
+    "verbatim": "Reference",
+    "marks": 3,
+    "contextNote": "Reference to physical landscape and three valid points of explanation of how the reference to physical landscape influenced primary economic activities\nRef3 + VP2 + VP2 + VP2\nReference to the physical landscape could include:\nFlat land, river nearby, low altitude, etc.\nEvidence from the map/photograph is not required in this answer for full marks.\nDo not need to name activity for full marks."
+   },
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 6,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q5-b-iv",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2022 CL Q5(b)(iv)",
+  "topicId": "jc-geography-2-3",
+  "conceptId": "jc-geography-negative-impact-deforestation",
+  "questionText": "Explain one negative impact of deforestation.",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "naming",
+    "kind": "point",
+    "verbatim": "Naming",
+    "marks": 3,
+    "contextNote": "Impact named and three valid points of explanation\nN3 + VP2 + VP2 + VP2\nImpacts could include:\nClimate change, increase in CO₂, removal of animal habitats etc.\nAn example can be combined with a piece of explanation to be awarded a valid point."
+   },
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 6,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-geography-2-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q6-a-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2022 CL Q6(a)(i)",
+  "topicId": "jc-geography-1-6",
+  "conceptId": "jc-geography-article-percentage-irelands-energy-should-be",
+  "questionText": "According to the article, what percentage of Ireland’s energy should be renewable by 2030?",
+  "stem": "Read the article below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "Renewable energy in Ireland",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.095,
+      0.121,
+      0.9,
+      0.319
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "70",
+    "kind": "point",
+    "verbatim": "70 (%)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q6-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2022 CL Q6(a)(ii)",
+  "topicId": "jc-geography-1-6",
+  "conceptId": "jc-geography-ireland-currently-86-reliant-fossil-fuel",
+  "questionText": "Ireland is currently 86% reliant on fossil fuel. Which two of the following are examples of fossil fuels?\nTick (✓) the two correct boxes.\nSolar\nCoal\nHydro-electric power\nPeat",
+  "stem": "Read the article below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "Renewable energy in Ireland",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.095,
+      0.121,
+      0.9,
+      0.319
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "coal",
+    "kind": "point",
+    "verbatim": "Coal",
+    "marks": 3
+   },
+   {
+    "id": "peat",
+    "kind": "point",
+    "verbatim": "Peat",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q6-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2022 CL Q6(a)(iii)",
+  "topicId": "jc-geography-1-6",
+  "conceptId": "jc-geography-difference-between-renewable-energy-non-renewable",
+  "questionText": "Briefly explain the difference between renewable energy and non-renewable energy.",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "full-explanation-4-marks",
+    "kind": "criterion",
+    "verbatim": "Full explanation for 4 marks",
+    "marks": 4,
+    "contextNote": "Partial explanation for 2 marks",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q6-b-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2022 CL Q6(b)(i)",
+  "topicId": "jc-geography-2-1",
+  "conceptId": "jc-geography-many-homes-can-be-powered-bruckana",
+  "questionText": "How many homes can be powered by Bruckana Wind Farm per year?",
+  "stem": "Examine the Ordnance Survey map extract and information below showing the village of Templetouhy and Bruckana Wind Farm.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OS MAP",
+   "title": "Ordnance Survey map extract: Templetouhy and Bruckana Wind Farm",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.118,
+      0.103,
+      0.9,
+      0.603
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "25-000",
+    "kind": "point",
+    "verbatim": "25,000",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q6-b-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2022 CL Q6(b)(ii)",
+  "topicId": "jc-geography-0-0",
+  "conceptId": "jc-geography-approximate-area-bruckana-wind-farm",
+  "questionText": "What is the approximate area of Bruckana Wind Farm?\nTick (✓) the correct box.\n4 km²\n7 km²\n15 km²",
+  "stem": "Examine the Ordnance Survey map extract and information below showing the village of Templetouhy and Bruckana Wind Farm.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OS MAP",
+   "title": "Ordnance Survey map extract: Templetouhy and Bruckana Wind Farm",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.118,
+      0.103,
+      0.9,
+      0.603
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them.",
+   "measurementRequired": true
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "7-km2",
+    "kind": "point",
+    "verbatim": "7 km²",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "questionChoices": [
+   "4 km²",
+   "7 km²",
+   "15 km²"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q6-b-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2022 CL Q6(b)(iii)",
+  "topicId": "jc-geography-0-0",
+  "conceptId": "jc-geography-highest-area-land-inside-wind-farm",
+  "questionText": "The highest area of land inside the wind farm is shown on the map extract above as a spot height showing 133 metres. Give the location, as a six-figure grid reference, of this spot height.",
+  "stem": "Examine the Ordnance Survey map extract and information below showing the village of Templetouhy and Bruckana Wind Farm.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OS MAP",
+   "title": "Ordnance Survey map extract: Templetouhy and Bruckana Wind Farm",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.118,
+      0.103,
+      0.9,
+      0.603
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "s-223-4-698",
+    "kind": "criterion",
+    "verbatim": "S 223/4, 698/9",
+    "marks": 4,
+    "contextNote": "no subzone then 2m",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q6-b-iv",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2022 CL Q6(b)(iv)",
+  "topicId": "jc-geography-2-1",
+  "conceptId": "jc-geography-there-arguments-against-development-bruckana-wind",
+  "questionText": "There were arguments for and against the development of Bruckana Wind Farm from the people living in the nearby village of Templetouhy. Explain in detail one argument for or one argument against the development of the wind farm that the people of Templetuohy may have raised.",
+  "stem": "Examine the Ordnance Survey map extract and information below showing the village of Templetouhy and Bruckana Wind Farm.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OS MAP",
+   "title": "Ordnance Survey map extract: Templetouhy and Bruckana Wind Farm",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.118,
+      0.103,
+      0.9,
+      0.603
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "argument",
+    "kind": "point",
+    "verbatim": "Argument",
+    "marks": 2,
+    "contextNote": "Argument stated and three valid points of explanation\nArg2 + VP2 + VP2 + VP2\nExamples for could include:\nProvides jobs, clean energy source etc.\nExamples against could include:\nVisual pollution, disturbing local wildlife etc."
+   },
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 6,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q7-a-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2022 CL Q7(a)(i)",
+  "topicId": "jc-geography-1-4",
+  "conceptId": "jc-geography-river-photograph-upper-lower-course",
+  "questionText": "Is the river shown in the photograph in the upper or lower course?\nTick (✓) the correct box.\nUpper course\nLower course",
+  "stem": "Examine the aerial photograph below which shows the area around a town in Co. Cork and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "AERIAL PHOTOGRAPH",
+   "title": "The area around a town in Co. Cork",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.463,
+      0.128,
+      0.911,
+      0.481
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "lower-course",
+    "kind": "point",
+    "verbatim": "Lower course",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-3"
+  ],
+  "questionChoices": [
+   "Upper course",
+   "Lower course"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q7-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2022 CL Q7(a)(ii)",
+  "topicId": "jc-geography-1-4",
+  "conceptId": "jc-geography-river-feature-can-be-seen-photograph",
+  "questionText": "Name one river feature that can be seen in the photograph.",
+  "stem": "Examine the aerial photograph below which shows the area around a town in Co. Cork and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "AERIAL PHOTOGRAPH",
+   "title": "The area around a town in Co. Cork",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.463,
+      0.128,
+      0.911,
+      0.481
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-feature-named",
+    "kind": "point",
+    "verbatim": "Valid feature named.",
+    "marks": 3,
+    "contextNote": "Accept meander, ox bow lake, levee, floodplain."
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q7-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2022 CL Q7(a)(iii)",
+  "topicId": "jc-geography-3-2",
+  "conceptId": "jc-geography-reasons-towns-often-develop-near-rivers",
+  "questionText": "Explain two reasons why towns often develop near rivers.",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reason",
+    "kind": "point",
+    "verbatim": "Reason",
+    "marks": 2,
+    "contextNote": "Two reasons explained @ 6m each\n(R2 + VP2 + VP2) + (R2 + VP2 + VP2)\nFor each reason:\nReason stated and two valid points of explanation\nExamples of reasons could include:\nBridging points, transport, used for drinking water etc."
+   },
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   },
+   {
+    "id": "reason-2",
+    "kind": "point",
+    "verbatim": "Reason",
+    "marks": 2
+   },
+   {
+    "id": "valid-point-2",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q7-b-i-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2022 CL Q7(b)(i)–(ii)",
+  "topicId": "jc-geography-3-3",
+  "conceptId": "jc-geography-i-town-city-have-studied-has",
+  "questionText": "(i) Name one town or city that you have studied that has experienced urban change.\n(ii) Explain one negative effect of urban change in the town or city you named in part (i).",
+  "stem": "Towns and cities change over time. Urban change can have many different effects.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "PHOTOGRAPHS",
+   "title": "Urban change",
+   "pages": [
+    21
+   ],
+   "regions": [
+    {
+     "p": 21,
+     "r": [
+      0.09,
+      0.097,
+      0.897,
+      0.243
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "town-city",
+    "kind": "point",
+    "verbatim": "Name of town or city",
+    "marks": 3
+   },
+   {
+    "id": "naming",
+    "kind": "point",
+    "verbatim": "Naming",
+    "marks": 2,
+    "contextNote": "Negative effect named and two valid points of explanation\nN2 + VP2 + VP2\nExamples could include:\nUrban decline, urban sprawl, traffic congestion etc.\nIf no town named in (i) or anywhere in part (ii) then naming marks only."
+   },
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q8-a-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2022 CL Q8(a)(i)",
+  "topicId": "jc-geography-1-0",
+  "conceptId": "jc-geography-plates-ireland-located",
+  "questionText": "On which of the following plates is Ireland located?\nTick (✓) the correct box.\nNazca plate\nPacific plate\nEurasian plate\nAfrican plate",
+  "stem": "Study the map of the world below showing major plates and plate boundaries and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP",
+   "title": "Major plates and plate boundaries",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.16,
+      0.13,
+      0.838,
+      0.457
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "eurasian",
+    "kind": "point",
+    "verbatim": "Eurasian",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "questionChoices": [
+   "Nazca plate",
+   "Pacific plate",
+   "Eurasian plate",
+   "African plate"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q8-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2022 CL Q8(a)(ii)",
+  "topicId": "jc-geography-1-0",
+  "conceptId": "jc-geography-outer-layer-earth-made-up-plates",
+  "questionText": "What is the name for the outer layer of the earth that is made up of plates?",
+  "stem": "Study the map of the world below showing major plates and plate boundaries and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP",
+   "title": "Major plates and plate boundaries",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.16,
+      0.13,
+      0.838,
+      0.457
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "crust",
+    "kind": "point",
+    "verbatim": "Crust",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q8-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2022 CL Q8(a)(iii)",
+  "topicId": "jc-geography-1-0",
+  "conceptId": "jc-geography-plates-separating-each-other",
+  "questionText": "Name two plates that are separating from each other.",
+  "stem": "Study the map of the world below showing major plates and plate boundaries and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP",
+   "title": "Major plates and plate boundaries",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.16,
+      0.13,
+      0.838,
+      0.457
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-plates-named-6marks",
+    "kind": "anyN",
+    "verbatim": "Two valid plates named @ 6Marks",
+    "marks": 6,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q8-a-iv",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2022 CL Q8(a)(iv)",
+  "topicId": "jc-geography-1-0",
+  "conceptId": "jc-geography-landforms-created-when-plates-separate",
+  "questionText": "Name two landforms that are created when plates separate.",
+  "stem": "Study the map of the world below showing major plates and plate boundaries and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP",
+   "title": "Major plates and plate boundaries",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.16,
+      0.13,
+      0.838,
+      0.457
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-landforms-3m-each",
+    "kind": "anyN",
+    "verbatim": "Two valid landforms @ 3m each",
+    "marks": 6,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "For example volcano, mid ocean ridge, earthquake etc."
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q8-b-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2022 CL Q8(b)(i)",
+  "topicId": "jc-geography-1-0",
+  "conceptId": "jc-geography-example-range-fold-mountains-located-outside",
+  "questionText": "Name an example of a range of fold mountains located outside of Ireland that you have studied.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-mountain-range-outside",
+    "kind": "point",
+    "verbatim": "Valid mountain range outside of Ireland",
+    "marks": 3,
+    "contextNote": "Examples could include:\nThe Alps, the Andes, the Pennines etc."
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q8-b-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2022 CL Q8(b)(ii)",
+  "topicId": "jc-geography-1-0",
+  "conceptId": "jc-geography-draw-labelled-diagram-space-show-formation",
+  "questionText": "Draw a labelled diagram in the space below to show the formation of fold mountains at a colliding plate boundary. Label each of the following on your diagram:\nTwo colliding plates\nConvection currents\nMantle\nFold mountains.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "show-1m",
+    "kind": "criterion",
+    "verbatim": "Show = 1m",
+    "marks": 4,
+    "contextNote": "Each item correctly shown and labelled on diagram for 8m total",
+    "parts": [
+     {
+      "id": "colliding-plates",
+      "verbatim": "Two colliding plates",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "convection-currents",
+      "verbatim": "Convection currents",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "mantle",
+      "verbatim": "Mantle",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "fold-mountains",
+      "verbatim": "Fold mountains.",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "labelled-1m",
+    "kind": "criterion",
+    "verbatim": "Labelled = 1m",
+    "marks": 4,
+    "parts": [
+     {
+      "id": "colliding-plates",
+      "verbatim": "Two colliding plates",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "convection-currents",
+      "verbatim": "Convection currents",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "mantle",
+      "verbatim": "Mantle",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "fold-mountains",
+      "verbatim": "Fold mountains.",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q8-c-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2022 CL Q8(c)(i)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-complete-chart-using-information-table-missing",
+  "questionText": "Complete the chart above using the information from the table for the three missing bars.",
+  "stem": "Study the table and partially completed chart below showing information on the eight strongest earthquakes ever recorded and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "TABLE AND CHART",
+   "title": "Location and Year of the Eight Strongest Earthquakes on Record (by Magnitude)",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.088,
+      0.126,
+      0.912,
+      0.586
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "items-correctly-drawn-chart",
+    "kind": "criterion",
+    "verbatim": "Three items correctly drawn on chart @ 2/1/0 marks",
+    "marks": 6,
+    "parts": [
+     {
+      "id": "chile-2010",
+      "verbatim": "Chile 2010",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "russia-1952",
+      "verbatim": "Russia 1952",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "alaska-usa-1964",
+      "verbatim": "Alaska, USA 1964",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     }
+    ],
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q8-c-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2022 CL Q8(c)(ii)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-magnitude-earthquake-japan-2011",
+  "questionText": "What was the magnitude of the earthquake in Japan in 2011?",
+  "stem": "Study the table and partially completed chart below showing information on the eight strongest earthquakes ever recorded and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "TABLE AND CHART",
+   "title": "Location and Year of the Eight Strongest Earthquakes on Record (by Magnitude)",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.088,
+      0.126,
+      0.912,
+      0.586
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "9-1",
+    "kind": "point",
+    "verbatim": "9.1",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q8-c-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2022 CL Q8(c)(iii)",
+  "topicId": "jc-geography-1-0",
+  "conceptId": "jc-geography-instrument-used-measure-strength-earthquakes",
+  "questionText": "Name one instrument used to measure the strength of earthquakes.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "seismograph-seismometer",
+    "kind": "point",
+    "verbatim": "Seismograph / seismometer",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q8-c-iv",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2022 CL Q8(c)(iv)",
+  "topicId": "jc-geography-2-0",
+  "conceptId": "jc-geography-way-reduce-damage-caused-earthquakes",
+  "questionText": "Explain one way to reduce the damage caused by earthquakes.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "naming",
+    "kind": "point",
+    "verbatim": "Naming",
+    "marks": 3,
+    "contextNote": "Way to reduce impact named and two valid points\nN3 + VP3 + VP2\nExamples could include:\nUsing shock absorbers in foundations, using fire resistant building materials etc."
+   },
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 5,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "perOptionSteps": [
+      3,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q9-a-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2022 CL Q9(a)(i)",
+  "topicId": "jc-geography-1-5",
+  "conceptId": "jc-geography-match-each-photographs-labelled-d-weather",
+  "questionText": "Match each of the photographs below, labelled A to D, to the weather instrument that matches it by writing the correct letter for each instrument in the table below.\nWind/weather vane\nCampbell-Stokes recorder\nRain gauge\nAnemometer",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "PHOTOGRAPHS",
+   "title": "Weather instruments A, B, C and D",
+   "pages": [
+    25
+   ],
+   "regions": [
+    {
+     "p": 25,
+     "r": [
+      0.137,
+      0.487,
+      0.862,
+      0.64
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "wind-weather-vane",
+    "kind": "point",
+    "verbatim": "Wind/weather vane — C",
+    "marks": 3,
+    "contextNote": "Each image correctly labelled @ 3m each"
+   },
+   {
+    "id": "campbell-stokes-recorder",
+    "kind": "point",
+    "verbatim": "Campbell-Stokes recorder — B",
+    "marks": 3
+   },
+   {
+    "id": "rain-gauge",
+    "kind": "point",
+    "verbatim": "Rain gauge — D",
+    "marks": 3
+   },
+   {
+    "id": "anemometer",
+    "kind": "point",
+    "verbatim": "Anemometer — A",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q9-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2022 CL Q9(a)(ii)",
+  "topicId": "jc-geography-1-5",
+  "conceptId": "jc-geography-area-marked-x-map-experienced-200",
+  "questionText": "The area marked X on the map experienced 200-299 mm of rainfall in January 2020.\nTick (✓) the correct box.\nTrue\nFalse",
+  "stem": "Study the map of Ireland below showing the total monthly rainfall in Ireland for January 2020 and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP",
+   "title": "Total Monthly Rainfall (in mm) for January 2020",
+   "pages": [
+    26
+   ],
+   "regions": [
+    {
+     "p": 26,
+     "r": [
+      0.246,
+      0.104,
+      0.751,
+      0.359
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "false",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-4"
+  ],
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q9-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2022 CL Q9(a)(iii)",
+  "topicId": "jc-geography-1-5",
+  "conceptId": "jc-geography-weather-map-shows-highest-levels-rainfall",
+  "questionText": "The weather map above shows that the highest levels of rainfall were along the west coast of Ireland. Explain one reason why areas along the west coast of Ireland have more rainfall.",
+  "stem": "Study the map of Ireland below showing the total monthly rainfall in Ireland for January 2020 and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP",
+   "title": "Total Monthly Rainfall (in mm) for January 2020",
+   "pages": [
+    26
+   ],
+   "regions": [
+    {
+     "p": 26,
+     "r": [
+      0.246,
+      0.104,
+      0.751,
+      0.359
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reason",
+    "kind": "point",
+    "verbatim": "Reason",
+    "marks": 2,
+    "contextNote": "Reason named\nR2 + VP2 + VP2\nTwo valid points of explanation\nReasons could include:\nSouth westerly prevailing wind, beside the ocean, mountainous landscape etc."
+   },
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q9-b-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2022 CL Q9(b)(i)",
+  "topicId": "jc-geography-1-5",
+  "conceptId": "jc-geography-wind-speed-cyclone-kenneth-at-6",
+  "questionText": "What was the wind speed of Cyclone Kenneth at 6.00 on April 25th? Use the correct unit of measurement in your answer.",
+  "stem": "Study the map below showing the path of Cyclone Kenneth from 2019 and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP",
+   "title": "Cyclone Kenneth",
+   "pages": [
+    27
+   ],
+   "regions": [
+    {
+     "p": 27,
+     "r": [
+      0.167,
+      0.108,
+      0.832,
+      0.331
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "185-240-km-hr",
+    "kind": "criterion",
+    "verbatim": "185-240 km/hr",
+    "marks": 3,
+    "contextNote": "(If correct number but no unit then 1m)",
+    "permittedMarks": [
+     0,
+     1,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q9-b-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2022 CL Q9(b)(ii)",
+  "topicId": "jc-geography-1-5",
+  "conceptId": "jc-geography-direction-cyclone-kenneth-travelling-before-it",
+  "questionText": "What direction was Cyclone Kenneth travelling before it came ashore?\nTick (✓) the correct box.\nWesterly\nEasterly\nNortherly",
+  "stem": "Study the map below showing the path of Cyclone Kenneth from 2019 and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP",
+   "title": "Cyclone Kenneth",
+   "pages": [
+    27
+   ],
+   "regions": [
+    {
+     "p": 27,
+     "r": [
+      0.167,
+      0.108,
+      0.832,
+      0.331
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "westerly",
+    "kind": "point",
+    "verbatim": "Westerly",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "questionChoices": [
+   "Westerly",
+   "Easterly",
+   "Northerly"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q9-b-iii-iv",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2022 CL Q9(b)(iii)–(iv)",
+  "topicId": "jc-geography-1-5",
+  "conceptId": "jc-geography-iii-significant-weather-event-have-studied",
+  "questionText": "(iii) Name a significant weather event that you have studied, other than Cyclone Kenneth.\n(iv) List three effects of the significant weather event that you studied.",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-valid-weather-event",
+    "kind": "point",
+    "verbatim": "Any valid weather event",
+    "marks": 3
+   },
+   {
+    "id": "effects-listed-3m-per",
+    "kind": "anyN",
+    "verbatim": "Three effects listed @ 3m per effect",
+    "marks": 9,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "Effects of a significant event could include:\nRoads were closed / Schools were forced to teach online remotely / People were injured / Electricity was cut off etc."
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q9-c-i",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2022 CL Q9(c)(i)",
+  "topicId": "jc-geography-3-1",
+  "conceptId": "jc-geography-natural-disaster-example-push-factor-table",
+  "questionText": "A natural disaster is one example of a push factor. The table below lists other factors that affect migration. Circle the three push factors listed in the table.",
+  "stem": "Natural disasters can force people to move away from their homes.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "TABLE",
+   "title": "Factors that affect migration",
+   "pages": [
+    28
+   ],
+   "regions": [
+    {
+     "p": 28,
+     "r": [
+      0.136,
+      0.143,
+      0.865,
+      0.269
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "persecution",
+    "kind": "point",
+    "verbatim": "Persecution",
+    "marks": 3,
+    "contextNote": "Each push factor circled for 3m each"
+   },
+   {
+    "id": "unemployment",
+    "kind": "point",
+    "verbatim": "Unemployment",
+    "marks": 3
+   },
+   {
+    "id": "famine",
+    "kind": "point",
+    "verbatim": "Famine",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2022-cl-q9-c-ii",
+  "subjectId": "jc-geography",
+  "year": 2022,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2022 CL Q9(c)(ii)",
+  "topicId": "jc-geography-3-1",
+  "conceptId": "jc-geography-donor-region-place-person-moves-away",
+  "questionText": "A donor region is the place that a person moves away from when they migrate. Discuss one impact of outward migration on donor regions.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "naming",
+    "kind": "point",
+    "verbatim": "Naming",
+    "marks": 2,
+    "contextNote": "One impact named and three valid points of discussion\nN2 + VP2 + VP2 + VP2\nImpacts could include:\nAbandoned farmland, brain drain, closure of shops etc."
+   },
+   {
+    "id": "valid-point",
+    "kind": "anyN",
+    "verbatim": "Valid point",
+    "marks": 6,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
  }
 ]

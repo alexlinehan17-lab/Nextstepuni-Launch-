@@ -35,6 +35,7 @@ const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2025: { cards: 66, questions: [33, 45, 45, 48, 26, 30, 49, 44, 40] },
   2024: { cards: 70, questions: [40, 36, 53, 43, 58, 31, 29, 39, 31] },
   2023: { cards: 63, questions: [35, 52, 36, 26, 33, 32, 33, 31, 53, 29] },
+  2022: { cards: 64, questions: [32, 49, 44, 38, 33, 32, 27, 49, 56] },
 };
 
 describe('Junior Cycle Geography deck', () => {
@@ -151,6 +152,9 @@ describe('Junior Cycle Geography deck', () => {
   const WORDED: Record<string, string> = {
     'jc-geography-2025-cl-q7-b-iv': '3 mm – 6 mm',
     'jc-geography-2023-cl-q5-a-i': 'The left background', // the scheme prints "Left background"
+    'jc-geography-2022-cl-q3-b-ii': '4.5 kilometres', // the scheme prints "4.5 km"
+    'jc-geography-2022-cl-q5-b-i': 'Coniferous plantation', // the scheme prints "Coniferous"
+    'jc-geography-2022-cl-q8-a-i': 'Eurasian plate', // the scheme prints "Eurasian"
   };
   // 2023 Q3(b)(iv): "Answer can reference population rise or population fall, or both" (the scheme's bands).
   const EITHER = new Set(['jc-geography-2023-cl-q3-b-iv']);
