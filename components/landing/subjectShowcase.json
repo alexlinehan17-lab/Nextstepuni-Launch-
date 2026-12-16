@@ -676,9 +676,9 @@
     "name": "Home Economics",
     "artworkSubject": "home-economics",
     "cycle": "jc",
-    "markBankCards": 0,
-    "atlasQuestions": 52,
-    "atlasTopics": 2,
+    "markBankCards": 163,
+    "atlasQuestions": 65,
+    "atlasTopics": 41,
     "paperCount": 10,
     "firstYear": 2022,
     "lastYear": 2026

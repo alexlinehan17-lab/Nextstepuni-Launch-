@@ -527,6 +527,21 @@
     },
     "refsHash": "55f65afd07698a5b"
   },
+  "jc-home-economics": {
+    "cards": 163,
+    "contentHash": "d3294a58368140c1",
+    "coveragePct": 100.0,
+    "covered": 172,
+    "excluded": 0,
+    "leaves": 172,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "d868eaf0b85520e3"
+    },
+    "refsHash": "7435edf9af99d691"
+  },
   "jc-irish": {
     "cards": 216,
     "contentHash": "59b1a264097dc1f3",
