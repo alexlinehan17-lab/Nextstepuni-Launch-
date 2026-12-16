@@ -3950,5 +3950,3398 @@
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-16"
   }
+ },
+ {
+  "id": "jc-science-2025-cl-q1",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2025 CL Q1",
+  "topicId": "jc-science-4-5",
+  "conceptId": "jc-science-some-examples-these-factors-listed-table",
+  "questionText": "Some examples of these factors are listed in the table below.\nDecide if each of the factors are natural or mainly due to human activity by putting a tick (✓) in the correct column.",
+  "stem": "Many factors can influence the Earth’s climate. These factors can be natural (i.e. not caused by humans) or mainly due to human activity.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 1: the table to complete",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.086,
+      0.282,
+      0.914,
+      0.481
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Photographs",
+    "title": "Question 1: the photographs",
+    "pages": [
+     3
+    ],
+    "regions": [
+     {
+      "p": 3,
+      "r": [
+       0.087,
+       0.491,
+       0.913,
+       0.784
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "ocean-currents",
+    "kind": "point",
+    "verbatim": "Ocean currents — Natural",
+    "marks": 3
+   },
+   {
+    "id": "volcanic-eruptions",
+    "kind": "point",
+    "verbatim": "Volcanic eruptions — Natural",
+    "marks": 3
+   },
+   {
+    "id": "cutting-down-trees",
+    "kind": "point",
+    "verbatim": "Cutting down trees — Mainly due to human activity",
+    "marks": 3
+   },
+   {
+    "id": "movement-tectonic-plates",
+    "kind": "point",
+    "verbatim": "Movement of tectonic plates — Natural",
+    "marks": 3
+   },
+   {
+    "id": "burning-fossil-fuels",
+    "kind": "point",
+    "verbatim": "Burning of fossil fuels — Mainly due to human activity",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q10-a-b-c-d",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2025 CL Q10(a)–(d)",
+  "topicId": "jc-science-2-7",
+  "conceptId": "jc-science-reaction-b-c-do-reactants-have",
+  "questionText": "(a) In which reaction, A or B or C, do the reactants have the lowest energy?\n(b) Which reaction, A or B or C, gives out the most heat?\n(c) Which reaction, A or B or C, has the lowest activation energy (requires the least amount of energy to get started)?\n(d) Which of the following statements about activation energy is true?\nPut a tick (✓) in the correct box.\nA low activation energy results in a reaction which will be fast.\nA low activation energy results in a reaction which will be slow.",
+  "stem": "Energy profile diagrams for three different chemical reactions, A, B and C are shown below.",
+  "partChoices": [
+   {
+    "part": "a",
+    "options": []
+   },
+   {
+    "part": "b",
+    "options": []
+   },
+   {
+    "part": "c",
+    "options": []
+   },
+   {
+    "part": "d",
+    "options": [
+     "A low activation energy results in a reaction which will be fast.",
+     "A low activation energy results in a reaction which will be slow."
+    ]
+   }
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagrams",
+   "title": "Question 10: the energy profiles of reactions A, B and C",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.097,
+      0.162,
+      0.895,
+      0.364
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "6-3-3-3",
+    "kind": "anyN",
+    "verbatim": "6 + 3 + 3 + 3",
+    "marks": 15,
+    "group": {
+     "claimMax": 4,
+     "perOption": 6,
+     "perOptionSteps": [
+      6,
+      3,
+      3,
+      3
+     ],
+     "options": [
+      "(a) (Reaction) B",
+      "(b) (Reaction) C",
+      "(c) (Reaction) A",
+      "(d) A low activation energy results in a reaction which will be fast."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q11-a",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2025 CL Q11(a)",
+  "topicId": "jc-science-1-4",
+  "conceptId": "jc-science-component-x-circuit-may-symbols-pages",
+  "questionText": "Identify component X in the circuit. You may use the symbols on pages 72 – 78 of the Formulae and Tables booklet to help you answer this question.",
+  "stem": "A student set up the circuit shown to investigate the operation of a light emitting diode (LED).",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 11: the circuit",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.533,
+      0.16,
+      0.913,
+      0.302
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "battery",
+    "kind": "point",
+    "verbatim": "Battery",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q11-b",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2025 CL Q11(b)",
+  "topicId": "jc-science-1-4",
+  "conceptId": "jc-science-student-made-statements-about-circuit-above",
+  "questionText": "The student made the following statements about the circuit above.\nIndicate if each statement is true or false by putting a tick (✓) in the correct column.",
+  "stem": "A student set up the circuit shown to investigate the operation of a light emitting diode (LED).",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 11: the circuit",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.533,
+      0.16,
+      0.913,
+      0.302
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 11(b): the statements",
+    "pages": [
+     14
+    ],
+    "regions": [
+     {
+      "p": 14,
+      "r": [
+       0.135,
+       0.37,
+       0.915,
+       0.501
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "resistor-connected-series-led",
+    "kind": "point",
+    "verbatim": "The resistor is connected in series with the LED. — True",
+    "marks": 3
+   },
+   {
+    "id": "when-switch-closed-led",
+    "kind": "point",
+    "verbatim": "When the switch is closed, the LED will emit light. — False",
+    "marks": 3
+   },
+   {
+    "id": "resistor-increases-current-flowing",
+    "kind": "point",
+    "verbatim": "The resistor increases the current flowing in the LED. — False",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q11-c-i-c-ii",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2025 CL Q11(c)(i)–(ii)",
+  "topicId": "jc-science-1-3",
+  "conceptId": "jc-science-i-instrument-y-used-measure-current",
+  "questionText": "(i) Identify instrument Y which was used to measure the current in the circuit.\n(ii) Identify instrument Z which was used to measure the voltage across the thermistor.",
+  "stem": "A thermistor is a type of resistor.\nThe apparatus shown was used to collect the data needed to calculate the resistance of a thermistor at different temperatures.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Apparatus",
+   "title": "Question 11(c): the apparatus",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.529,
+      0.511,
+      0.914,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "ammeter",
+    "kind": "point",
+    "verbatim": "Ammeter",
+    "marks": 3
+   },
+   {
+    "id": "voltmeter",
+    "kind": "point",
+    "verbatim": "Voltmeter",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q11-d-i",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2025 CL Q11(d)(i)",
+  "topicId": "jc-science-1-3",
+  "conceptId": "jc-science-box-beside-statement-correctly-finishes-sentence",
+  "questionText": "Put a tick (✓) in the box beside the statement which correctly finishes the following sentence:\nWhen the thermistor was heated from 0 °C to 20 °C,\nits resistance increased by 14 kΩ\nits resistance decreased by 14 kΩ\nits resistance decreased by 26 kΩ\nits resistance decreased by 36 kΩ",
+  "stem": "A thermistor is a type of resistor.\nThe resistance of the thermistor was calculated using measurements for voltage and current taken at various temperatures. The graph below shows how the resistance varied with temperature.",
+  "questionChoices": [
+   "its resistance increased by 14 kΩ",
+   "its resistance decreased by 14 kΩ",
+   "its resistance decreased by 26 kΩ",
+   "its resistance decreased by 36 kΩ"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 11(d): resistance against temperature",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.163,
+      0.109,
+      0.83,
+      0.4
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "resistance-decreased-26-k",
+    "kind": "point",
+    "verbatim": "its resistance decreased by 26 kΩ",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q11-d-ii",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2025 CL Q11(d)(ii)",
+  "topicId": "jc-science-1-3",
+  "conceptId": "jc-science-at-stage-investigation-current-thermistor-0",
+  "questionText": "At one stage of the investigation, the current in the thermistor was 0.0004 A and the voltage across it was 8 V. Using this data, calculate the resistance of the thermistor at this stage. You may use page 61 of the Formulae and Tables booklet to help you answer this question.\nHence, use the graph above to determine the temperature of the thermistor when these readings were taken.",
+  "stem": "A thermistor is a type of resistor.\nThe resistance of the thermistor was calculated using measurements for voltage and current taken at various temperatures. The graph below shows how the resistance varied with temperature.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 11(d): resistance against temperature",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.163,
+      0.109,
+      0.83,
+      0.4
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "20-000-ohms-20",
+    "kind": "criterion",
+    "verbatim": "20 000 (ohms / Ω) or 20 (kΩ)",
+    "marks": 6,
+    "contextNote": "Award 3m for 8 ÷ 0.0004 or correct processing leading to an incorrect answer",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "12-c",
+    "kind": "point",
+    "verbatim": "12 (°C)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q12-a-i-a-ii",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2025 CL Q12(a)(i)–(ii)",
+  "topicId": "jc-science-1-0",
+  "conceptId": "jc-science-i-volume-either-these-objects-could",
+  "questionText": "(i) Explain how the volume of either of these objects could be calculated.\n(ii) The total surface area of object A is 96 cm². Calculate the total surface area of object B.",
+  "stem": "Objects can have the same volume but different surface areas.\nThe diagram shows two solid objects, A and B.\nBoth objects have a volume of 64 cm³.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 12(a): object A",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.567,
+      0.172,
+      0.759,
+      0.318
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Diagram",
+    "title": "Question 12(a): object B",
+    "pages": [
+     16
+    ],
+    "regions": [
+     {
+      "p": 16,
+      "r": [
+       0.766,
+       0.088,
+       0.914,
+       0.46
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "length-width-height",
+    "kind": "point",
+    "verbatim": "Length × width × height",
+    "marks": 3
+   },
+   {
+    "id": "ends-2-2-2",
+    "kind": "criterion",
+    "verbatim": "Ends: ([2 × 2] ×2) = 8 (cm²)",
+    "marks": 3,
+    "contextNote": "Award 1m for 2 × 2",
+    "permittedMarks": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "sides-16-2-4",
+    "kind": "criterion",
+    "verbatim": "Sides: ([16 × 2] × 4) = 128 (cm²)",
+    "marks": 3,
+    "contextNote": "Award 1m for 16 × 2",
+    "permittedMarks": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "total-8-128-136",
+    "kind": "point",
+    "verbatim": "Total: (8 + 128 =) 136 (cm²)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q12-b",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2025 CL Q12(b)",
+  "topicId": "jc-science-3-3",
+  "conceptId": "jc-science-using-knowledge-surface-area-people-who",
+  "questionText": "Using your knowledge of surface area, explain why people who have this disorder may be under-nourished.",
+  "stem": "Objects can have the same volume but different surface areas.\nThe diagram shows part of the small intestine.\nOne of the functions of the small intestine is to absorb digested nutrients into the blood.\nDiagram X shows a healthy small intestine.\nDiagram Y shows the small intestine of a person with a digestive disorder.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagrams",
+   "title": "Question 12(b): Diagram X and Diagram Y",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.619,
+      0.574,
+      0.914,
+      0.817
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "no-smaller-villi",
+    "kind": "point",
+    "verbatim": "No (smaller) villi",
+    "marks": 3
+   },
+   {
+    "id": "less-surface-area",
+    "kind": "point",
+    "verbatim": "less (surface) area",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-science-3-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q12-c-i",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2025 CL Q12(c)(i)",
+  "topicId": "jc-science-0-3",
+  "conceptId": "jc-science-instrument-could-be-used-measure-2",
+  "questionText": "Name an instrument that could be used to measure 2 g of marble chips.",
+  "stem": "The rate of chemical reactions is influenced by surface area.\nThe diagram shows three dishes, 1, 2 and 3.\nEach dish contains 2 g of marble chips.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 12(c): the three dishes",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.483,
+      0.061,
+      0.912,
+      0.155
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "balance-scales",
+    "kind": "point",
+    "verbatim": "Balance / scales",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-science-2-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q12-c-ii",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2025 CL Q12(c)(ii)",
+  "topicId": "jc-science-2-5",
+  "conceptId": "jc-science-dish-contains-marble-chips-largest-total",
+  "questionText": "Which dish contains marble chips with the largest total surface area?\nPut a tick (✓) in the correct box.\nDish 1\nDish 2\nDish 3",
+  "stem": "The rate of chemical reactions is influenced by surface area.\nThe diagram shows three dishes, 1, 2 and 3.\nEach dish contains 2 g of marble chips.",
+  "questionChoices": [
+   "Dish 1",
+   "Dish 2",
+   "Dish 3"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 12(c): the three dishes",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.483,
+      0.061,
+      0.912,
+      0.155
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "dish-2",
+    "kind": "point",
+    "verbatim": "Dish 2",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q12-d-i-d-ii",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2025 CL Q12(d)(i)–(ii)",
+  "topicId": "jc-science-0-2",
+  "conceptId": "jc-science-i-list-variables-students-should-have",
+  "questionText": "(i) From the list, identify three variables which the students should have kept constant during the investigation.\n(ii) From the list, identify one relevant variable which changed during the investigation.",
+  "stem": "Marble chips react with hydrochloric acid to produce carbon dioxide gas.\nA group of students was asked to investigate the effect of marble chip size on the rate of this reaction.\nThey used the apparatus shown on the right.\nSome of the variables that might change or be kept constant during this investigation are listed below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Apparatus",
+   "title": "Question 12(d): the apparatus",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.573,
+      0.325,
+      0.914,
+      0.532
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "List",
+    "title": "Question 12(d): the variables",
+    "pages": [
+     17
+    ],
+    "regions": [
+     {
+      "p": 17,
+      "r": [
+       0.086,
+       0.535,
+       0.914,
+       0.641
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "concentration-hydrochloric-acid",
+    "kind": "point",
+    "verbatim": "The concentration of hydrochloric acid",
+    "marks": 3
+   },
+   {
+    "id": "temperature-acid",
+    "kind": "point",
+    "verbatim": "The temperature of the acid",
+    "marks": 3
+   },
+   {
+    "id": "total-mass-marble-chips",
+    "kind": "point",
+    "verbatim": "The total mass of the marble chips",
+    "marks": 3
+   },
+   {
+    "id": "volume-gas-produced-each",
+    "kind": "point",
+    "verbatim": "The volume of gas produced each minute / the size of the marble chips",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-science-2-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q12-e-i-e-ii",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2025 CL Q12(e)(i)–(ii)",
+  "topicId": "jc-science-2-5",
+  "conceptId": "jc-science-i-curves-green-red-blue-graph",
+  "questionText": "(i) Which of the curves (green or red or blue) on the graph corresponds to the reaction with the slowest rate? Justify your answer.\n(ii) Which of the curves (green or red or blue) on the graph corresponds to the reaction which finished first? Justify your answer.",
+  "stem": "Marble chips react with hydrochloric acid to produce carbon dioxide gas.\nA group of students was asked to investigate the effect of marble chip size on the rate of this reaction.\nThe graph below shows the results obtained by the students.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 12(e): the students’ results",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.339,
+      0.094,
+      0.667,
+      0.261
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "blue",
+    "kind": "point",
+    "verbatim": "Blue",
+    "marks": 3
+   },
+   {
+    "id": "justify-less-steep",
+    "kind": "point",
+    "verbatim": "Justify: Less steep",
+    "marks": 3
+   },
+   {
+    "id": "green",
+    "kind": "point",
+    "verbatim": "Green",
+    "marks": 3
+   },
+   {
+    "id": "justify-levels-off-first",
+    "kind": "point",
+    "verbatim": "Justify: Levels off first",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q12-f",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2025 CL Q12(f)",
+  "topicId": "jc-science-2-2",
+  "conceptId": "jc-science-students-collected-carbon-dioxide-gas-investigation",
+  "questionText": "The students collected carbon dioxide gas in this investigation.\nDescribe how you would produce another common gas in the laboratory, including how you would test the gas to confirm its identity.",
+  "sourceMaterial": {
+   "kind": "marking-scheme",
+   "documentKind": "scheme",
+   "displayInline": true,
+   "label": "ORIGINAL MARKING GUIDANCE",
+   "title": "Question 12(f): the marking scheme’s table of gases",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.087,
+      0.061,
+      0.915,
+      0.403
+     ]
+    }
+   ],
+   "sourceFileid": "JC057CLP000EV",
+   "attribution": "SEC Junior Cycle Science 2025 Common Level marking scheme — © State Examinations Commission.",
+   "presentationNote": "The marking scheme answers this part with the drawing shown, as printed."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "method",
+    "kind": "point",
+    "verbatim": "Method",
+    "marks": 3
+   },
+   {
+    "id": "requirements-named",
+    "kind": "criterion",
+    "verbatim": "Two requirements named",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "test-gas-including-result",
+    "kind": "point",
+    "verbatim": "Test for gas including result",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11,
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-science-2-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q13-a",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2025 CL Q13(a)",
+  "topicId": "jc-science-4-1",
+  "conceptId": "jc-science-based-only-data-above-indicate-if",
+  "questionText": "Based only on the data above, indicate if each statement below is true or false by putting a tick (✓) in the correct column.",
+  "stem": "The table below shows data comparing four of the planets in our solar system – Venus, Mercury, Mars and Earth.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 13: data on four planets",
+   "pages": [
+    19
+   ],
+   "regions": [
+    {
+     "p": 19,
+     "r": [
+      0.087,
+      0.135,
+      0.915,
+      0.493
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 13(a): the statements",
+    "pages": [
+     19
+    ],
+    "regions": [
+     {
+      "p": 19,
+      "r": [
+       0.134,
+       0.538,
+       0.913,
+       0.86
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 24,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "acceleration-due-gravity-same",
+    "kind": "point",
+    "verbatim": "Acceleration due to gravity is the same on Mars and Mercury. — True",
+    "marks": 3
+   },
+   {
+    "id": "planet-smallest-density-has",
+    "kind": "point",
+    "verbatim": "The planet with the smallest density has the largest volume. — False",
+    "marks": 3
+   },
+   {
+    "id": "number-moons-orbiting-planets",
+    "kind": "point",
+    "verbatim": "The number of moons orbiting the planets decreases the further the planets are from the Sun. — False",
+    "marks": 3
+   },
+   {
+    "id": "mars-has-lowest-mean",
+    "kind": "point",
+    "verbatim": "Mars has the lowest mean surface temperature and is furthest from the Sun. — True",
+    "marks": 3
+   },
+   {
+    "id": "planet-smallest-mass-planet",
+    "kind": "point",
+    "verbatim": "The planet with the smallest mass is the planet furthest from the Sun. — False",
+    "marks": 3
+   },
+   {
+    "id": "planet-largest-diameter-planet",
+    "kind": "point",
+    "verbatim": "The planet with the largest diameter is the planet which takes the longest to orbit the Sun. — False",
+    "marks": 3
+   },
+   {
+    "id": "venus-takes-longer-rotate",
+    "kind": "point",
+    "verbatim": "Venus takes longer to rotate on its own axis compared to the time it takes to orbit the Sun. — True",
+    "marks": 3
+   },
+   {
+    "id": "eclipse-can-occur-mercury",
+    "kind": "point",
+    "verbatim": "An eclipse can occur on Mercury. — False",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q13-b",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2025 CL Q13(b)",
+  "topicId": "jc-science-4-2",
+  "conceptId": "jc-science-statement-correctly-describes-type-eclipse-occurring",
+  "questionText": "Which statement correctly describes the type of eclipse that was occurring and the position on Earth where this eclipse was observed? Put a tick (✓) in the correct box.\nA lunar eclipse was observed from position A.\nA lunar eclipse was observed from position B.\nA solar eclipse was observed from position A.\nA solar eclipse was observed from position B.",
+  "stem": "The diagram below shows the positions of the Sun, the Moon and Earth when an eclipse was observed from Earth (size and distance are not to scale).\nPositions A and B are locations on Earth’s surface.",
+  "questionChoices": [
+   "A lunar eclipse was observed from position A.",
+   "A lunar eclipse was observed from position B.",
+   "A solar eclipse was observed from position A.",
+   "A solar eclipse was observed from position B."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 13: the Sun, the Moon and Earth during an eclipse",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.198,
+      0.125,
+      0.802,
+      0.245
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "solar-eclipse-observed-position",
+    "kind": "point",
+    "verbatim": "A solar eclipse was observed from position A.",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q13-c",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2025 CL Q13(c)",
+  "topicId": "jc-science-4-2",
+  "conceptId": "jc-science-phase-moon-visible-earth-at-position",
+  "questionText": "Name the phase of the Moon visible from Earth at position A.",
+  "stem": "The diagram below shows the positions of the Sun, the Moon and Earth when an eclipse was observed from Earth (size and distance are not to scale).\nPositions A and B are locations on Earth’s surface.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 13: the Sun, the Moon and Earth during an eclipse",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.198,
+      0.125,
+      0.802,
+      0.245
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "new-moon",
+    "kind": "point",
+    "verbatim": "New (moon)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q13-d",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2025 CL Q13(d)",
+  "topicId": "jc-science-4-2",
+  "conceptId": "jc-science-diagram-sequence-below-shows-correct-order",
+  "questionText": "Which diagram sequence below shows the correct order of lunar phases as viewed from Earth for a period of one lunar cycle? Put a tick (✓) in the correct box.",
+  "practiceNotes": [
+   "(d): the scheme's answer is the drawing shown under the question."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagrams",
+   "title": "Question 13(d): the diagram sequences",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.133,
+      0.533,
+      0.82,
+      0.7
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "diagram-sequence-below-shows",
+    "kind": "point",
+    "verbatim": "Which diagram sequence below shows the correct order of lunar phases as viewed from Earth for a period of one lunar cycle?",
+    "ask": true,
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "figureKey": "jc-science-2025-CL-scheme-q13-d",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q13-e",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2025 CL Q13(e)",
+  "topicId": "jc-science-4-2",
+  "conceptId": "jc-science-many-complete-revolutions-does-moon-make",
+  "questionText": "How many complete revolutions does the Moon make around the Earth each month?",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "revolution",
+    "kind": "point",
+    "verbatim": "One (revolution)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q13-f",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2025 CL Q13(f)",
+  "topicId": "jc-science-4-2",
+  "conceptId": "jc-science-total-eclipses-do-not-occur-every",
+  "questionText": "Explain why total eclipses do not occur every time the Moon revolves around the Earth.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 13: the Sun, the Moon and Earth during an eclipse",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.198,
+      0.125,
+      0.802,
+      0.245
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "sun-moon-earth-not",
+    "kind": "point",
+    "verbatim": "The Sun, Moon and Earth are not always aligned / the Moon’s orbit is tilted",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q13-g",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2025 CL Q13(g)",
+  "topicId": "jc-science-1-6",
+  "conceptId": "jc-science-atomic-clocks-measure-time-using-vibration",
+  "questionText": "Atomic clocks measure time using the vibration of atoms.\nDiscuss another technological application of physics. In your answer, you should refer to the impact your example has on science, society and the environment.",
+  "stem": "Space agencies are working together to set up a lunar time zone using atomic clocks.",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "technological-application",
+    "kind": "point",
+    "verbatim": "Name of technological application",
+    "marks": 3
+   },
+   {
+    "id": "impact-science-named-object",
+    "kind": "point",
+    "verbatim": "Impact on science - how the named object has improved or developed or helped our scientific understanding",
+    "marks": 3
+   },
+   {
+    "id": "impact-society-named-object",
+    "kind": "point",
+    "verbatim": "Impact on society - how the named object has affected society – positive or negative",
+    "marks": 3
+   },
+   {
+    "id": "impact-environment-named-object",
+    "kind": "point",
+    "verbatim": "Impact on the environment - how the named object has affected the environment – positive or negative",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-7"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q13-h",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2025 CL Q13(h)",
+  "topicId": "jc-science-4-6",
+  "conceptId": "jc-science-discuss-using-examples-future-role-space",
+  "questionText": "Discuss, using three examples, the future role of space exploration in society.",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-examples-discussed",
+    "kind": "criterion",
+    "verbatim": "Three valid examples discussed",
+    "marks": 9,
+    "contextNote": "Different examples and discussion from one or more of the following headings:\nImprove our knowledge of the Universe / potential colonisation of other planets / creates jobs / space tourism / improves international relations / to obtain resources / advancements in climate science / development of new technologies / other valid examples\n1m for example, 2m for discussion",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-7"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q14-a",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2025 CL Q14(a)",
+  "topicId": "jc-science-3-6",
+  "conceptId": "jc-science-meant-term-biological",
+  "questionText": "What is meant by the term biological?",
+  "stem": "Photosynthesis and respiration are biological processes.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "living",
+    "kind": "point",
+    "verbatim": "Living",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q14-b-i-b-ii-b-iii",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2025 CL Q14(b)(i)–(iii)",
+  "topicId": "jc-science-3-6",
+  "conceptId": "jc-science-i-part-cell-where-photosynthesis-takes",
+  "questionText": "(i) Name the part of the cell where photosynthesis takes place.\n(ii) Name the part of the cell where respiration takes place.\n(iii) Glucose reacts with gas Z in the mitochondrion. Identify gas Z.",
+  "stem": "Photosynthesis and respiration are biological processes.\nThe diagram below shows the relationship between photosynthesis and respiration in a plant cell.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 14(b): photosynthesis and respiration in a plant cell",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.087,
+      0.271,
+      0.914,
+      0.571
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "chloroplast",
+    "kind": "point",
+    "verbatim": "Chloroplast",
+    "marks": 3
+   },
+   {
+    "id": "mitochondrion",
+    "kind": "point",
+    "verbatim": "Mitochondrion",
+    "marks": 3
+   },
+   {
+    "id": "oxygen",
+    "kind": "point",
+    "verbatim": "Oxygen",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "additionalTopicIds": [
+   "jc-science-3-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q14-c-i-c-ii",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2025 CL Q14(c)(i)–(ii)",
+  "topicId": "jc-science-3-6",
+  "conceptId": "jc-science-i-relationship-between-light-intensity-rate",
+  "questionText": "(i) Explain the relationship between light intensity and the rate of photosynthesis for plant B.\n(ii) Which plant, A or B, is better adapted to a habitat where there is low light intensity? Justify your answer.",
+  "stem": "The graph on the right shows the relationship between light intensity and the rate of photosynthesis for two different plants, A and B.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 14(c): rate of photosynthesis against light intensity",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.588,
+      0.093,
+      0.906,
+      0.295
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "as-light-intensity-increases",
+    "kind": "point",
+    "verbatim": "As light (intensity) increases",
+    "marks": 3
+   },
+   {
+    "id": "rate-photosynthesis-increases",
+    "kind": "point",
+    "verbatim": "(the rate of) photosynthesis increases",
+    "marks": 3,
+    "contextNote": "(Accept converse relationship)"
+   },
+   {
+    "id": "plant",
+    "kind": "point",
+    "verbatim": "(Plant) A",
+    "marks": 3
+   },
+   {
+    "id": "justify-higher-rate-photosynthesis",
+    "kind": "point",
+    "verbatim": "Justify: higher rate (of photosynthesis at lower light intensity)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q14-d",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2025 CL Q14(d)",
+  "topicId": "jc-science-3-6",
+  "conceptId": "jc-science-pattern-observed-either-plant-during-time",
+  "questionText": "Explain the pattern observed for either plant during this time frame.\nYou should refer to the tilt of the Earth in your answer.",
+  "stem": "The graph below shows how carbon dioxide uptake by two plants of the same species varied as the seasons changed.",
+  "practiceNotes": [
+   "(d): the scheme prints two columns, one for the Earth tilted towards the Sun and one for the Earth tilted away; each line pays 2 marks when your answer keeps to one column."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 14(d): carbon dioxide uptake through the year",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.149,
+      0.513,
+      0.823,
+      0.674
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "when-earth-tilted-towards",
+    "kind": "point",
+    "verbatim": "When the Earth is tilted towards the Sun or When the Earth is tilted away from the Sun",
+    "marks": 2
+   },
+   {
+    "id": "more-light-received-less",
+    "kind": "point",
+    "verbatim": "more light received / less light received",
+    "marks": 2
+   },
+   {
+    "id": "higher-rate-photosynthesis-lower",
+    "kind": "point",
+    "verbatim": "higher (rate of) photosynthesis / lower (rate of) photosynthesis",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "additionalTopicIds": [
+   "jc-science-4-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q14-e-i-e-ii-e-iii",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2025 CL Q14(e)(i)–(iii)",
+  "topicId": "jc-science-3-6",
+  "conceptId": "jc-science-i-it-important-flasks-do-not",
+  "questionText": "(i) Why is it important that the flasks do not allow heat in or out?\nThe temperature in each flask was monitored over a period of 18 hours. The student recorded the results, as shown in the table below.\n(ii) In the space below, draw line graphs for both sets of results.\n(iii) What should the student conclude from the results?",
+  "stem": "Photosynthesis and respiration are biological processes.\nA student carried out an experiment to investigate the process of respiration in peas.\nThey used the apparatus shown in the diagram.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Apparatus",
+   "title": "Question 14(e): the two flasks",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.616,
+      0.087,
+      0.914,
+      0.348
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 14(e): the student’s results",
+    "pages": [
+     24
+    ],
+    "regions": [
+     {
+      "p": 24,
+      "r": [
+       0.65,
+       0.409,
+       0.913,
+       0.683
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   },
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Grid",
+    "title": "Question 14(e): the space for the graphs",
+    "pages": [
+     24
+    ],
+    "regions": [
+     {
+      "p": 24,
+      "r": [
+       0.114,
+       0.341,
+       0.648,
+       0.757
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 21,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "show-temperature-increase-came",
+    "kind": "point",
+    "verbatim": "To show that the temperature increase came from the peas",
+    "marks": 3
+   },
+   {
+    "id": "graphs-points",
+    "kind": "criterion",
+    "verbatim": "Graphs – points",
+    "marks": 13,
+    "contextNote": "In question 14 (e) (ii), the increments on the y-axis are not consistent between the '30' and the '35' points, when compared to the other points on this axis.\nThere are four increments between the points '30' and '35', whereas there should be five.\nCandidates are to be given the marks available for the following points: (12,32), (15,35) and (18,37).",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "id": "lines-drawn-through-relevant",
+    "kind": "criterion",
+    "verbatim": "Two lines drawn through relevant points",
+    "marks": 2,
+    "contextNote": "One mark can be awarded for joining the first four data points for Flask A.",
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "respiration-occurred-flask-live",
+    "kind": "criterion",
+    "verbatim": "Respiration occurred in flask A (live peas) but not in flask B (dead peas)",
+    "marks": 3,
+    "contextNote": "Award 2m for reference to respiration and one result only (Flask A/live peas or Flask B/dead peas)",
+    "permittedMarks": [
+     0,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q14-f-i-f-ii-f-iii",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2025 CL Q14(f)(i)–(iii)",
+  "topicId": "jc-science-3-6",
+  "conceptId": "jc-science-i-graph-above-draw-circle-around",
+  "questionText": "(i) On the graph above, draw a circle around a point where the rate of respiration equals the rate of photosynthesis.\n(ii) What causes the day-night cycle on Earth?\n(iii) Explain why the rate of respiration remains relatively constant over 24 hours, compared to the rate of photosynthesis.",
+  "stem": "Photosynthesis and respiration are biological processes.\nThe graph below shows how the rates of photosynthesis and respiration for a plant varied over a period of 24 hours.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 14(f): rates of photosynthesis and respiration over 24 hours",
+   "pages": [
+    25
+   ],
+   "regions": [
+    {
+     "p": 25,
+     "r": [
+      0.16,
+      0.106,
+      0.839,
+      0.37
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "correct-circle-drawn",
+    "kind": "point",
+    "verbatim": "Correct circle drawn",
+    "marks": 3
+   },
+   {
+    "id": "rotation-earth-axis",
+    "kind": "point",
+    "verbatim": "The rotation of the Earth (on its axis)",
+    "marks": 3
+   },
+   {
+    "id": "respiration-light-independent-photosynthesis",
+    "kind": "criterion",
+    "verbatim": "Respiration is light independent, photosynthesis is light dependent",
+    "marks": 3,
+    "contextNote": "Award 2m for respiration is light independent or photosynthesis is light dependent",
+    "permittedMarks": [
+     0,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "additionalTopicIds": [
+   "jc-science-4-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q2-a",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2025 CL Q2(a)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-write-words-solid-liquid-gas-into",
+  "questionText": "Write the words Solid, Liquid and Gas into the correct circles to complete the diagram.",
+  "stem": "The diagram below shows the processes involved in the changes of state of matter.\nThe diagram is incomplete.",
+  "practiceNotes": [
+   "(a): the scheme's answer is the drawing shown under the question."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 2: the changes of state of matter",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.223,
+      0.179,
+      0.767,
+      0.54
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "write-words-solid-liquid",
+    "kind": "criterion",
+    "verbatim": "Write the words Solid, Liquid and Gas into the correct circles to complete the diagram.",
+    "ask": true,
+    "marks": 9,
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "figureKey": "jc-science-2025-CL-scheme-q2-a",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q2-b",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2025 CL Q2(b)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-processes-shown-diagram-examples-physical-chemical",
+  "questionText": "Are the processes shown in the diagram examples of physical or chemical changes?\nPut a tick (✓) in the correct box.\nJustify your answer.\nPhysical\nChemical",
+  "stem": "The diagram below shows the processes involved in the changes of state of matter.\nThe diagram is incomplete.",
+  "questionChoices": [
+   "Physical",
+   "Chemical"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 2: the changes of state of matter",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.223,
+      0.179,
+      0.767,
+      0.54
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "physical",
+    "kind": "point",
+    "verbatim": "Physical",
+    "marks": 3
+   },
+   {
+    "id": "justify-no-new-substance",
+    "kind": "point",
+    "verbatim": "Justify: no new substance formed / no change in (chemical) composition",
+    "marks": 3,
+    "contextNote": "Accept: can be reversed"
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-science-2-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q3-a",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2025 CL Q3(a)",
+  "topicId": "jc-science-3-3",
+  "conceptId": "jc-science-student-b-had-lower-heart-rate",
+  "questionText": "Which student, A or B, had a lower heart rate at the start of the investigation?",
+  "stem": "Two students, A and B, investigated the effect of exercise on heart rate (the number of heart beats per minute, bpm).\nThey monitored their heart rates at rest for 2 minutes. They then monitored their heart rates while exercising and for a number of minutes after exercising had stopped. The results of their investigation are shown in the graph below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 3: heart rate against time",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.177,
+      0.203,
+      0.796,
+      0.502
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "student-b",
+    "kind": "point",
+    "verbatim": "(Student) B",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q3-b",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2025 CL Q3(b)",
+  "topicId": "jc-science-3-3",
+  "conceptId": "jc-science-much-higher-heart-rate-student-compared",
+  "questionText": "How much higher was the heart rate of student A compared to student B after 6 minutes?",
+  "stem": "Two students, A and B, investigated the effect of exercise on heart rate (the number of heart beats per minute, bpm).\nThey monitored their heart rates at rest for 2 minutes. They then monitored their heart rates while exercising and for a number of minutes after exercising had stopped. The results of their investigation are shown in the graph below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 3: heart rate against time",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.177,
+      0.203,
+      0.796,
+      0.502
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "20-bpm",
+    "kind": "point",
+    "verbatim": "20 (bpm)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q3-c",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2025 CL Q3(c)",
+  "topicId": "jc-science-3-3",
+  "conceptId": "jc-science-many-minutes-did-students-exercise-correct",
+  "questionText": "For how many minutes did the students exercise? Put a tick (✓) in the correct box.\n2\n4\n6\n8",
+  "stem": "Two students, A and B, investigated the effect of exercise on heart rate (the number of heart beats per minute, bpm).\nThey monitored their heart rates at rest for 2 minutes. They then monitored their heart rates while exercising and for a number of minutes after exercising had stopped. The results of their investigation are shown in the graph below.",
+  "questionChoices": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 3: heart rate against time",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.177,
+      0.203,
+      0.796,
+      0.502
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "4-minutes",
+    "kind": "point",
+    "verbatim": "4 (minutes)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q3-d",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2025 CL Q3(d)",
+  "topicId": "jc-science-3-3",
+  "conceptId": "jc-science-general-heart-rate-returns-normal-more",
+  "questionText": "In general, heart rate returns to normal more quickly in people who exercise frequently.\nWhich student, A or B, do you think is likely to exercise more frequently?\nPut a tick (✓) in the correct box.\nStudent A\nStudent B",
+  "stem": "Two students, A and B, investigated the effect of exercise on heart rate (the number of heart beats per minute, bpm).\nThey monitored their heart rates at rest for 2 minutes. They then monitored their heart rates while exercising and for a number of minutes after exercising had stopped. The results of their investigation are shown in the graph below.",
+  "questionChoices": [
+   "Student A",
+   "Student B"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 3: heart rate against time",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.177,
+      0.203,
+      0.796,
+      0.502
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "student-b",
+    "kind": "point",
+    "verbatim": "Student B",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-science-3-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q3-e",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2025 CL Q3(e)",
+  "topicId": "jc-science-3-5",
+  "conceptId": "jc-science-other-than-frequent-exercise-lifestyle-factor",
+  "questionText": "Other than frequent exercise, name a lifestyle factor which contributes to good heart health.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-lifestyle-factor",
+    "kind": "point",
+    "verbatim": "Valid lifestyle factor",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q4-a",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2025 CL Q4(a)",
+  "topicId": "jc-science-1-2",
+  "conceptId": "jc-science-match-each-arrow-type-force-acting",
+  "questionText": "Match each arrow to the type of force acting on the ball as it moves through the air by writing the numbers 1, 2 and 3 in the correct boxes on the diagram.",
+  "stem": "The image shows a person throwing a football.\nThree forces act on the football as it moves through the air.\nThese forces are listed and numbered in the table below.",
+  "practiceNotes": [
+   "(a): the scheme's answer is the drawing shown under the question."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Image",
+   "title": "Question 4: a person throwing a football",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.604,
+      0.094,
+      0.913,
+      0.337
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 4: the forces and their numbers",
+    "pages": [
+     6
+    ],
+    "regions": [
+     {
+      "p": 6,
+      "r": [
+       0.087,
+       0.152,
+       0.593,
+       0.29
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   },
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Diagram",
+    "title": "Question 4(a): the football and its arrows",
+    "pages": [
+     6
+    ],
+    "regions": [
+     {
+      "p": 6,
+      "r": [
+       0.21,
+       0.359,
+       0.787,
+       0.669
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "match-each-arrow-type",
+    "kind": "criterion",
+    "verbatim": "Match each arrow to the type of force acting on the ball as it moves through the air by writing the numbers 1, 2 and 3 in the correct boxes on the diagram.",
+    "ask": true,
+    "marks": 9,
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "figureKey": "jc-science-2025-CL-scheme-q4-a",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q4-b",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2025 CL Q4(b)",
+  "topicId": "jc-science-1-2",
+  "conceptId": "jc-science-mass-football-0-4-kg-acceleration",
+  "questionText": "The mass of the football was 0.4 kg. Acceleration due to gravity is 9.8 m/s².\nCalculate the weight of the football. Include the unit for your answer.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "3-92",
+    "kind": "criterion",
+    "verbatim": "3.92",
+    "marks": 5,
+    "contextNote": "Accept 3.9 and 4\nAward 3m for incomplete processing",
+    "permittedMarks": [
+     0,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "newtons-n",
+    "kind": "point",
+    "verbatim": "Newtons / N",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q5-a-i-a-ii-a-iii-b-i-b-ii",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2025 CL Q5(a)(i)–(iii), (b)(i)–(ii)",
+  "topicId": "jc-science-2-1",
+  "conceptId": "jc-science-i-bohrs-model-subatomic-particle-s",
+  "questionText": "(a) (i) In Bohr’s model, subatomic particle S orbits the nucleus and has a negative charge.\nWhat is the name of this particle? Put a tick (✓) in the correct box.\nElectron\nNeutron\nProton\n(ii) Which subatomic particle is located in the nucleus of an atom and has no charge?\nPut a tick (✓) in the correct box.\nElectron\nNeutron\nProton\n(iii) Bohr’s model of the atom is often referred to as a ‘planetary model’.\nSuggest a reason for this.\n(b) Elements consist of atoms. The diagram below represents a chemical reaction between two elements. Element X reacts with hydrogen to form compound Y.\n(i) Identify element X by putting a tick (✓) in the correct box below. (You may use page 79 of the Formulae and Tables booklet to help you answer this question.)\nLithium\nMagnesium\nNitrogen\n(ii) Hence, write the chemical formula for compound Y.",
+  "stem": "Atoms contain subatomic particles. The diagram below represents the structure of the atom proposed by Niels Bohr in 1913.",
+  "partChoices": [
+   {
+    "part": "a-i",
+    "options": [
+     "Electron",
+     "Neutron",
+     "Proton"
+    ]
+   },
+   {
+    "part": "a-ii",
+    "options": [
+     "Electron",
+     "Neutron",
+     "Proton"
+    ]
+   },
+   {
+    "part": "a-iii",
+    "options": []
+   },
+   {
+    "part": "b-i",
+    "options": [
+     "Lithium",
+     "Magnesium",
+     "Nitrogen"
+    ]
+   },
+   {
+    "part": "b-ii",
+    "options": []
+   }
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 5: Bohr’s model of the atom",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.302,
+      0.127,
+      0.691,
+      0.263
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Diagram",
+    "title": "Question 5(b): element X reacting with hydrogen",
+    "pages": [
+     7
+    ],
+    "regions": [
+     {
+      "p": 7,
+      "r": [
+       0.172,
+       0.61,
+       0.874,
+       0.723
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "4-4-4-2",
+    "kind": "anyN",
+    "verbatim": "4 + 4 + 4 + 2 + 1",
+    "marks": 15,
+    "group": {
+     "claimMax": 5,
+     "perOption": 4,
+     "perOptionSteps": [
+      4,
+      4,
+      4,
+      2,
+      1
+     ],
+     "options": [
+      "(a) (i) Electron",
+      "(ii) Neutron",
+      "(iii) (Electrons orbit the nucleus) like planets orbit the Sun",
+      "(b) (i) Nitrogen",
+      "(ii) NH3"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-science-2-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q6-a",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2025 CL Q6(a)",
+  "topicId": "jc-science-2-6",
+  "conceptId": "jc-science-classify-each-substances-diagram-as-acidic",
+  "questionText": "Classify each of the substances in the diagram as acidic or basic or neutral.",
+  "stem": "The diagram below shows the pH of some common household substances.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 6: the pH of some household substances",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.087,
+      0.139,
+      0.913,
+      0.3
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 6(a): the table to complete",
+    "pages": [
+     8
+    ],
+    "regions": [
+     {
+      "p": 8,
+      "r": [
+       0.135,
+       0.334,
+       0.915,
+       0.471
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "lemon-juice",
+    "kind": "point",
+    "verbatim": "Lemon juice — Acidic",
+    "marks": 3
+   },
+   {
+    "id": "water",
+    "kind": "point",
+    "verbatim": "Water — Neutral",
+    "marks": 3
+   },
+   {
+    "id": "bleach",
+    "kind": "point",
+    "verbatim": "Bleach — Basic",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q6-b",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2025 CL Q6(b)",
+  "topicId": "jc-science-2-6",
+  "conceptId": "jc-science-some-insect-stings-acidic-some-basic",
+  "questionText": "Some insect stings are acidic and some are basic.\nA type of cream can be used to treat (by neutralisation) some insect stings. One of the ingredients in the cream is sodium bicarbonate, which is a base.\nWhich type of sting (acidic or basic) could this cream be used to treat?",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 6(b): an insect sting",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.579,
+      0.499,
+      0.914,
+      0.661
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "acidic",
+    "kind": "point",
+    "verbatim": "Acidic",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q6-c",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2025 CL Q6(c)",
+  "topicId": "jc-science-2-6",
+  "conceptId": "jc-science-product-list-below-commonly-formed-when",
+  "questionText": "Identify one product from the list below which is commonly formed when an acid and a base react.\nWater\nOxygen\nHydrogen",
+  "questionChoices": [
+   "Water",
+   "Oxygen",
+   "Hydrogen"
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "water",
+    "kind": "point",
+    "verbatim": "Water",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q7-a-b-c",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2025 CL Q7(a)–(c)",
+  "topicId": "jc-science-3-8",
+  "conceptId": "jc-science-way-humans-can-benefit-ecosystems",
+  "questionText": "(a) State one way in which humans can benefit from ecosystems.\nGlobal warming is threatening biodiversity (variety of life on Earth).\n(b) According to the chart, what is the relationship between global temperatures and the variety of life on Earth?\n(c) Other than reducing our use of fossil fuels, describe two ways in which humans can conserve biodiversity.",
+  "stem": "Organisms live in ecosystems.",
+  "practiceNotes": [
+   "(c): the scheme counts each of the two ways as one point, so tick its line once for each valid way you described."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Chart",
+   "title": "Question 7: predicted loss in biodiversity",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.086,
+      0.263,
+      0.917,
+      0.521
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "4-4-4-2",
+    "kind": "anyN",
+    "verbatim": "4 + 4 + 4 + 2 + 1",
+    "marks": 15,
+    "group": {
+     "claimMax": 5,
+     "perOption": 4,
+     "perOptionSteps": [
+      4,
+      4,
+      4,
+      2,
+      1
+     ],
+     "options": [
+      "(a) Valid benefit stated",
+      "(b) As (global) temperatures increase",
+      "Variety of life (biodiversity) decreases",
+      "(c) Two valid ways described",
+      "(c) Two valid ways described"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-science-4-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q8",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2025 CL Q8",
+  "topicId": "jc-science-3-3",
+  "conceptId": "jc-science-complete-table-matching-words-list-below",
+  "questionText": "Complete the table by matching the words in the list below to the letters in the diagram.\nDiaphragm\nTrachea\nBronchus\nLung\nAlveolus",
+  "stem": "The diagram shows the human breathing system.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 8: the human breathing system",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.216,
+      0.138,
+      0.784,
+      0.581
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 8: the table to complete",
+    "pages": [
+     10
+    ],
+    "regions": [
+     {
+      "p": 10,
+      "r": [
+       0.25,
+       0.669,
+       0.75,
+       0.858
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "point",
+    "kind": "point",
+    "verbatim": "A — Alveolus",
+    "marks": 3
+   },
+   {
+    "id": "b",
+    "kind": "point",
+    "verbatim": "B — Diaphragm",
+    "marks": 3
+   },
+   {
+    "id": "c",
+    "kind": "point",
+    "verbatim": "C — Bronchus",
+    "marks": 3
+   },
+   {
+    "id": "d",
+    "kind": "point",
+    "verbatim": "D — Trachea",
+    "marks": 3
+   },
+   {
+    "id": "e",
+    "kind": "point",
+    "verbatim": "E — Lung",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2025-cl-q9",
+  "subjectId": "jc-science",
+  "year": 2025,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2025 CL Q9",
+  "topicId": "jc-science-1-0",
+  "conceptId": "jc-science-passage-below-describes-these-properties",
+  "questionText": "The passage below describes these properties.\nThe following words are missing from the passage:\nDensity\nTemperature\nMass\nAcceleration\nTime\nWrite the missing words in the spaces provided.",
+  "stem": "Time, mass, temperature and density are fundamental properties of the physical world.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Passage",
+   "title": "Question 9: the passage",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.086,
+      0.271,
+      0.914,
+      0.586
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "measure-amount-matter-object",
+    "kind": "point",
+    "verbatim": "__________ is a measure of the amount of matter in an object — Mass",
+    "marks": 3
+   },
+   {
+    "id": "affects-objects-resistance",
+    "kind": "point",
+    "verbatim": "and affects an object’s resistance to __________. — Acceleration",
+    "marks": 3
+   },
+   {
+    "id": "measure-mass-per-unit",
+    "kind": "point",
+    "verbatim": "__________ is a measure of the mass per unit volume of an object — Density",
+    "marks": 3
+   },
+   {
+    "id": "dimension-events-unfold-continuously",
+    "kind": "point",
+    "verbatim": "__________ is a dimension in which events unfold continuously — Time",
+    "marks": 3
+   },
+   {
+    "id": "directly-proportional-kinetic-energy",
+    "kind": "point",
+    "verbatim": "__________ is directly proportional to the kinetic energy of the particles within a substance — Temperature",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-science-2-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
  }
 ]

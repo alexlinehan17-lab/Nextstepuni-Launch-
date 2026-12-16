@@ -558,19 +558,19 @@
     "refsHash": "4eb3afd95de2f819"
   },
   "jc-science": {
-    "cards": 55,
-    "contentHash": "e3c40f5fb892c68a",
+    "cards": 99,
+    "contentHash": "b1c901fad5bf0084",
     "coveragePct": 100.0,
-    "covered": 75,
+    "covered": 139,
     "excluded": 0,
-    "leaves": 75,
+    "leaves": 139,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 1,
-      "hash": "df49ac47314f0da7"
+      "count": 2,
+      "hash": "59f7091c794c2ab8"
     },
-    "refsHash": "742c23461f265c8a"
+    "refsHash": "3be9833c3ba9c566"
   },
   "latin": {
     "cards": 231,
