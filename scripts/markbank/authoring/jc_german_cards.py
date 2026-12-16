@@ -119,6 +119,15 @@ def build(year):
                 refusals.append(f'{label}: not found on the {where}: {t[:90]!r}')
         return ' '.join(flat(t) for t in pieces)
 
+    def head(r, cid):
+        """A row's heading in front of its answer, "Why — garden table too big" (the desk, 16 Dec 2026: the scheme's
+        headings go in front of the answer, not in the note under it). The heading is the paper's word for it
+        ("Why:", "(caretaker)"), lifted from the paper unless headFrom says the scheme; a closing colon is dropped
+        because the dash stands in its place. Build-deck traces the part after the dash."""
+        if not r.get('head'):
+            return ''
+        return lifted(r['head'], r.get('headFrom', 'paper'), f'{cid} row heading').rstrip(':').rstrip() + SEP
+
     def context(r, cid):
         """A row's note: the paper's words it answers ("Tokyo:", "Why:"), then the scheme's own notes under it."""
         notes = [lifted(r['note'], 'paper', f'{cid} row note')] if r.get('note') else []
@@ -181,8 +190,14 @@ def build(year):
             for i, r in enumerate(c['rows'], 1):
                 rid = f'{address}-{i}'
                 if r['t'] in ('point', 'match'):
-                    v = lifted(r['v'], 'scheme', f'{cid} row')
-                    verbatim = v
+                    if r.get('either'):
+                        # A true/false row the scheme ticks in both columns ("✓ or ✓", 2025 Q17(a)): either tick
+                        # earns the marks. The scheme's own line, statement and both ticks, is lifted.
+                        lifted(f"{r.get('schemeS') or r['s']} ✓ or ✓", 'scheme', f'{cid} either tick')
+                        v = 'True or False'
+                    else:
+                        v = lifted(r['v'], 'scheme', f'{cid} row')
+                    verbatim = head(r, cid) + v
                     if r['t'] == 'match':
                         # A matching row: the statement (or the picture's number) is the paper's, the answer the
                         # scheme's; build-deck traces the part after the dash.
@@ -196,7 +211,10 @@ def build(year):
                             # A true/false table (2024 Q9(c)): the scheme prints each statement again with its tick
                             # under "Vrai" or "Faux", which only the page shows. The statement is lifted from the
                             # scheme too; the column, read from the scheme page, is the scheme's own heading.
-                            lifted(r['s'], 'scheme', f'{cid} ticked statement')
+                            # Where the scheme words the statement its own way (2025 Q17(a) "The app focuses on
+                            # trips in East Germany exclusively." for the paper's "...only on trips in East
+                            # Germany."), the scheme's words are given as schemeS and lifted from the scheme.
+                            lifted(r.get('schemeS') or r['s'], 'scheme', f'{cid} ticked statement')
                         elif c.get('pairs'):
                             # A scheme that prints each pair on its own line (2025 Q9 "Laver la voiture 5"), not
                             # one key line: the phrase and its answer are lifted together, as printed. A phrase
@@ -219,7 +237,7 @@ def build(year):
                         refusals.append(f'{cid}: steps {steps} are not 0 .. {r["m"]}')
                     if not r.get('schemeNote'):
                         refusals.append(f'{cid}: a step row needs the scheme\'s words for its partial mark')
-                    rows.append({'id': rid, 'kind': 'criterion', 'verbatim': lifted(r['v'], 'scheme', f'{cid} row'),
+                    rows.append({'id': rid, 'kind': 'criterion', 'verbatim': head(r, cid) + lifted(r['v'], 'scheme', f'{cid} row'),
                                  'marks': r['m'], 'permittedMarks': steps, 'contextNote': context(r, cid)})
                 elif r['t'] == 'anyN':
                     opts = [lifted(o, 'scheme', f'{cid} option') for o in r['options']]
@@ -232,7 +250,9 @@ def build(year):
                         group['optionMarks'] = r['optionMarks']
                         group['optionOf'] = r.get('optionOf') or [None] * len(opts)
                     if r.get('label'):
-                        lifted(r['label'], 'scheme', f'{cid} group label')
+                        # The group's name: the scheme's opening words ("Any two"), or the heading the answers stand
+                        # under, as the paper prints it ("Ida:", "Table:"; the desk, 16 Dec 2026).
+                        lifted(r['label'], r.get('labelFrom', 'scheme'), f'{cid} group label')
                     row = {'id': rid, 'kind': 'anyN', 'verbatim': r.get('label') or 'The answers the scheme accepts in full',
                            'marks': None, 'group': group}
                     if context(r, cid):

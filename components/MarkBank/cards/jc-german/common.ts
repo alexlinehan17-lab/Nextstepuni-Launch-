@@ -489,8 +489,8 @@ export const CARDS: SecCard[] = [
     questionText: "What do we learn about the two main characters Ida and Benni?\n(paragraph 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q15-b-1", kind: "anyN", verbatim: "Any two", marks: null, contextNote: "Ida:", group: {"claimMax":2,"perOption":2,"options":["new in town/city","sits next to Benni","misses her old school/friends"]} },
-    { id: "q15-b-2", kind: "anyN", verbatim: "Any two", marks: null, contextNote: "Benni:", group: {"claimMax":2,"perOption":2,"options":["very/really quiet (still = 0 marks)","has not many friends","not the best skateboarder","sits next to Ida"]} },
+    { id: "q15-b-1", kind: "anyN", verbatim: "Ida:", marks: null, group: {"claimMax":2,"perOption":2,"options":["new in town/city","sits next to Benni","misses her old school/friends"]} },
+    { id: "q15-b-2", kind: "anyN", verbatim: "Benni:", marks: null, group: {"claimMax":2,"perOption":2,"options":["very/really quiet (still = 0 marks)","has not many friends","not the best skateboarder","sits next to Ida"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -599,12 +599,12 @@ export const CARDS: SecCard[] = [
     questionText: "What do Ida and Benni receive and why are they happy about it? Give details. (paragraph 4)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q15-e-1", kind: "point", verbatim: "fox", marks: 1, contextNote: "What:" },
-    { id: "q15-e-2", kind: "point", verbatim: "called Rabbat / 1 year old / from Norway", marks: 1, contextNote: "What:" },
-    { id: "q15-e-3", kind: "point", verbatim: "turtle", marks: 1, contextNote: "What:" },
-    { id: "q15-e-4", kind: "point", verbatim: "called Henrietta / 200 years old / from Australia", marks: 1, contextNote: "What:" },
-    { id: "q15-e-5", kind: "point", verbatim: "animals (soon) their best friends", marks: 2, contextNote: "Why:" },
-    { id: "q15-e-6", kind: "point", verbatim: "help them with (all) problems in school", marks: 2, contextNote: "Why:" },
+    { id: "q15-e-1", kind: "point", verbatim: "What — fox", marks: 1 },
+    { id: "q15-e-2", kind: "point", verbatim: "What — called Rabbat / 1 year old / from Norway", marks: 1 },
+    { id: "q15-e-3", kind: "point", verbatim: "What — turtle", marks: 1 },
+    { id: "q15-e-4", kind: "point", verbatim: "What — called Henrietta / 200 years old / from Australia", marks: 1 },
+    { id: "q15-e-5", kind: "point", verbatim: "Why — animals (soon) their best friends", marks: 2 },
+    { id: "q15-e-6", kind: "point", verbatim: "Why — help them with (all) problems in school", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -715,9 +715,9 @@ export const CARDS: SecCard[] = [
     questionText: "Which table do Grandad and Pia choose for the barbecue and why?\n(paragraph 2)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q16-c-1", kind: "anyN", verbatim: "Any three", marks: null, contextNote: "Table:", group: {"claimMax":3,"perOption":2,"options":["small","old","green","(was in back of) garage"]} },
-    { id: "q16-c-2", kind: "point", verbatim: "garden table too big", marks: 1, contextNote: "Why:" },
-    { id: "q16-c-3", kind: "point", verbatim: "kitchen table too heavy", marks: 1, contextNote: "Why:" },
+    { id: "q16-c-1", kind: "anyN", verbatim: "Table:", marks: null, group: {"claimMax":3,"perOption":2,"options":["small","old","green","(was in back of) garage"]} },
+    { id: "q16-c-2", kind: "point", verbatim: "Why — garden table too big", marks: 1 },
+    { id: "q16-c-3", kind: "point", verbatim: "Why — kitchen table too heavy", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -753,8 +753,8 @@ export const CARDS: SecCard[] = [
     questionText: "Who lights the barbecue and why?\n(paragraph 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "q16-d-1", kind: "point", verbatim: "the neighbour// Mr/Herr Becker", marks: 1, contextNote: "Who:" },
-    { id: "q16-d-2", kind: "point", verbatim: "Andreas is too young", marks: 1, contextNote: "Why:" },
+    { id: "q16-d-1", kind: "point", verbatim: "Who — the neighbour// Mr/Herr Becker", marks: 1 },
+    { id: "q16-d-2", kind: "point", verbatim: "Why — Andreas is too young", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -1532,6 +1532,1581 @@ export const CARDS: SecCard[] = [
           "markingGuideNote": "Content (C) 30 marks\nExpression (E) 20 marks\nMake a global judgement of use of language, placing and refining it in the appropriate category as outlined below.",
           "practiceNotes": [
                 "One card for the whole blog: give each of the ten questions its content mark first (2 marks each; (d), (h) and (j) have two points of 2 marks), then up to 4 discretionary marks for elaboration, then place the whole blog in one expression category. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 15.",
+                "The scheme splits the middle category in two: 9 to 12 and 13 to 16 (7 to 9 and 10 to 12 on the smaller scale)."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q11", topicId: "jc-german-0-6", conceptId: "jc-german-match-words-pictures-filling-grid",
+    section: "B", questionRef: "2025 CL Q11",
+    questionText: "Match the following words and pictures by filling in the grid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "q11-1", kind: "point", verbatim: "A — 4", marks: 3, contextNote: "Trinkflasche" },
+    { id: "q11-2", kind: "point", verbatim: "C — 1", marks: 3, contextNote: "Sonnenbrille" },
+    { id: "q11-3", kind: "point", verbatim: "D — 5", marks: 3, contextNote: "Kopfhörer" },
+    { id: "q11-4", kind: "point", verbatim: "E — 3", marks: 3, contextNote: "Hundeleine" },
+    { id: "q11-5", kind: "point", verbatim: "F — 2", marks: 3, contextNote: "Schlafsack" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 11: the words, the pictures and the grid",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.087,
+                            0.166,
+                            0.921,
+                            0.867
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q12", topicId: "jc-german-0-5", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-look-each-signs-question-each-sign",
+    section: "B", questionRef: "2025 CL Q12",
+    questionText: "Look at each of the following German signs and answer the question for each sign in German by choosing the correct word from the box. Beware of extra items!\nWas ist hier verboten?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "q12-1", kind: "criterion", verbatim: "a. — Handys", marks: 3, contextNote: "Incorrect capitalisation: 2 marks; Singular instead of plural: 2 marks", permittedMarks: [0,2,3] },
+    { id: "q12-2", kind: "criterion", verbatim: "b. — Eis", marks: 3, contextNote: "Incorrect capitalisation: 2 marks; Singular instead of plural: 2 marks", permittedMarks: [0,2,3] },
+    { id: "q12-3", kind: "criterion", verbatim: "c. — Rauchen", marks: 3, contextNote: "Incorrect capitalisation: 2 marks; Singular instead of plural: 2 marks", permittedMarks: [0,2,3] },
+    { id: "q12-4", kind: "criterion", verbatim: "d. — Autos", marks: 3, contextNote: "Incorrect capitalisation: 2 marks; Singular instead of plural: 2 marks", permittedMarks: [0,2,3] },
+    { id: "q12-5", kind: "criterion", verbatim: "e. — Klettern", marks: 3, contextNote: "Incorrect capitalisation: 2 marks; Singular instead of plural: 2 marks", permittedMarks: [0,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the box of words and the five signs",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.204,
+                            0.722,
+                            0.826
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q13-a", topicId: "jc-german-1-0", additionalTopicIds: ["jc-german-0-4"], conceptId: "jc-german-katzenhaare",
+    section: "B", questionRef: "2025 CL Q13(a)",
+    stem: "Break up the following German compounds into their two parts. Write in English what these compounds mean, as in the example below.",
+    questionText: "Katzenhaare:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-a-1", kind: "point", verbatim: "Katze(n)", marks: 1 },
+    { id: "q13-a-2", kind: "point", verbatim: "Haare", marks: 1 },
+    { id: "q13-a-3", kind: "point", verbatim: "cat hair(s) / fur", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the example",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.178,
+                            0.921,
+                            0.252
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q13-b", topicId: "jc-german-1-0", additionalTopicIds: ["jc-german-0-4"], conceptId: "jc-german-kartoffelsalat",
+    section: "B", questionRef: "2025 CL Q13(b)",
+    stem: "Break up the following German compounds into their two parts. Write in English what these compounds mean, as in the example below.",
+    questionText: "Kartoffelsalat:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-b-1", kind: "point", verbatim: "Kartoffel", marks: 1 },
+    { id: "q13-b-2", kind: "point", verbatim: "Salat", marks: 1 },
+    { id: "q13-b-3", kind: "point", verbatim: "potato salad", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the example",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.178,
+                            0.921,
+                            0.252
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q13-c", topicId: "jc-german-1-0", additionalTopicIds: ["jc-german-0-4"], conceptId: "jc-german-fuball",
+    section: "B", questionRef: "2025 CL Q13(c)",
+    stem: "Break up the following German compounds into their two parts. Write in English what these compounds mean, as in the example below.",
+    questionText: "Fußball:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-c-1", kind: "point", verbatim: "Fuß", marks: 1 },
+    { id: "q13-c-2", kind: "point", verbatim: "Ball", marks: 1 },
+    { id: "q13-c-3", kind: "point", verbatim: "(foot)ball / soccer", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the example",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.178,
+                            0.921,
+                            0.252
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q14-a", topicId: "jc-german-0-7", conceptId: "jc-german-sonntag-mai",
+    section: "B", questionRef: "2025 CL Q14(a)",
+    stem: "Thomas has come across an advertisement and sends an email to his sister informing her about it. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+    questionText: "Am Sonntag, den 14. Mai, ist",
+    questionChoices: ["Karneval","Muttertag","Vatertag","Weihnachten"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q14-a-1", kind: "point", verbatim: "Muttertag", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the advertisement",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.218,
+                            0.15,
+                            0.783,
+                            0.696
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q14-b", topicId: "jc-german-0-7", conceptId: "jc-german-wir-konnen-reservieren",
+    section: "B", questionRef: "2025 CL Q14(b)",
+    stem: "Thomas has come across an advertisement and sends an email to his sister informing her about it. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+    questionText: "Wir können\nreservieren.",
+    questionChoices: ["ein Abendessen","eine Bootsfahrt","ein Frühstück","einen Kochkurs"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q14-b-1", kind: "point", verbatim: "ein Frühstück", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the advertisement",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.218,
+                            0.15,
+                            0.783,
+                            0.696
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q14-c", topicId: "jc-german-0-7", conceptId: "jc-german-gibt-viel-man-mag",
+    section: "B", questionRef: "2025 CL Q14(c)",
+    stem: "Thomas has come across an advertisement and sends an email to his sister informing her about it. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+    questionText: "Es gibt\nso viel man mag.",
+    questionChoices: ["Apfelsaft","Orangensaft","Kaffee und Tee","Sekt"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q14-c-1", kind: "point", verbatim: "Kaffee und Tee", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the advertisement",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.218,
+                            0.15,
+                            0.783,
+                            0.696
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q14-d", topicId: "jc-german-0-7", conceptId: "jc-german-wir-feiern-cafe",
+    section: "B", questionRef: "2025 CL Q14(d)",
+    stem: "Thomas has come across an advertisement and sends an email to his sister informing her about it. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+    questionText: "Wir feiern im Café",
+    questionChoices: ["Die Kaffeekanne","Die Kaffeetasse","Das Käffchen","Kuchenparadies"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q14-d-1", kind: "point", verbatim: "Das Käffchen", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the advertisement",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.218,
+                            0.15,
+                            0.783,
+                            0.696
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q14-e", topicId: "jc-german-0-7", conceptId: "jc-german-kosten-sind-pro-person",
+    section: "B", questionRef: "2025 CL Q14(e)",
+    stem: "Thomas has come across an advertisement and sends an email to his sister informing her about it. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+    questionText: "Die Kosten sind\npro Person.",
+    questionChoices: ["8,90 Euro","18 Euro","18,90 Euro","20 Euro"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q14-e-1", kind: "point", verbatim: "18,90 Euro", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the advertisement",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.218,
+                            0.15,
+                            0.783,
+                            0.696
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q15-a", topicId: "jc-german-0-4", conceptId: "jc-german-problems-mentioned-beginning-article",
+    section: "B", questionRef: "2025 CL Q15(a)",
+    stem: "Answer the following questions in English.",
+    questionText: "What problems are mentioned at the beginning of the article?\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q15-a-1", kind: "anyN", verbatim: "Any two", marks: null, group: {"claimMax":2,"perOption":2,"options":["Children unable to swim // Fewer/Less children can swim","Long waiting lists for (swimming) lessons /courses","No (swimming) pool nearby"],"perOptionSteps":[2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Das Mini-Schwimmbad im mobilen Container",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.064,
+                            0.921,
+                            0.573
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q15-b", topicId: "jc-german-0-4", conceptId: "jc-german-solution-these-problems",
+    section: "B", questionRef: "2025 CL Q15(b)",
+    stem: "Answer the following questions in English.",
+    questionText: "What is the solution to these problems? Give details.\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q15-b-1", kind: "anyN", verbatim: "Any two", marks: null, group: {"claimMax":2,"perOption":2,"options":["A mobile / portable (swimming) pool/container","There are five in North Rhine Westphalia / Nordrhein Westfalen","They are for schools.","(Shipping) containers turned into (swimming) pools"],"perOptionSteps":[2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Das Mini-Schwimmbad im mobilen Container",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.064,
+                            0.921,
+                            0.573
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q15-c", topicId: "jc-german-0-4", conceptId: "jc-german-pool-containers-can-moved-around",
+    section: "B", questionRef: "2025 CL Q15(c)",
+    stem: "Answer the following questions in English.",
+    questionText: "Pool-containers can be moved around. Give details.\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q15-c-1", kind: "anyN", verbatim: "Any two", marks: null, group: {"claimMax":2,"perOption":2,"options":["Lorry/truck brings them (to schools)","they are moved again after 2 weeks / stay two weeks","transport/ travel /are brought to the next school","tour the country / for 2 years"],"perOptionSteps":[2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Das Mini-Schwimmbad im mobilen Container",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.064,
+                            0.921,
+                            0.573
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q15-d", topicId: "jc-german-0-4", conceptId: "jc-german-dimensions-pool-many-children-can-use",
+    section: "B", questionRef: "2025 CL Q15(d)",
+    stem: "Answer the following questions in English.",
+    questionText: "(i) What are the dimensions of the pool?\n(paragraph 3)\n(ii) How many children can use it at any given time?\n(paragraph 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q15-d-1", kind: "point", verbatim: "Length — 12 metres/m", marks: 3 },
+    { id: "q15-d-2", kind: "point", verbatim: "Width — 3 metres/m", marks: 3 },
+    { id: "q15-d-3", kind: "point", verbatim: "Depth — 1.35 metres/m", marks: 3 },
+    { id: "q15-d-4", kind: "point", verbatim: "(up to) 8", marks: 3, contextNote: "(ii)" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Das Mini-Schwimmbad im mobilen Container",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.064,
+                            0.921,
+                            0.573
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q15-e", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-0-7"], conceptId: "jc-german-swimming-lessons-free-charge-true-false",
+    section: "B", questionRef: "2025 CL Q15(e)",
+    stem: "Answer the following questions in English.",
+    questionText: "Swimming lessons are free of charge. True or false?\n(paragraph 3)",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q15-e-1", kind: "point", verbatim: "TRUE", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Das Mini-Schwimmbad im mobilen Container",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.064,
+                            0.921,
+                            0.573
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q15-f", topicId: "jc-german-0-4", conceptId: "jc-german-pool-container-called-narwali-where-name",
+    section: "B", questionRef: "2025 CL Q15(f)",
+    stem: "Answer the following questions in English.",
+    questionText: "The pool-container is called ‘Narwali’. Where does the name come from?\n(paragraph 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "q15-f-1", kind: "point", verbatim: "an animal/whale/narwhal", marks: 1, contextNote: "(accept wale)" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Das Mini-Schwimmbad im mobilen Container",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.064,
+                            0.921,
+                            0.573
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q16-a", topicId: "jc-german-0-4", conceptId: "jc-german-first-day-summer-holidays-begin-tamika",
+    section: "B", questionRef: "2025 CL Q16(a)",
+    stem: "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+    questionText: "(i) How does the first day of the summer holidays begin for Tamika?\n(paragraph 1)\n(ii) Why is Tamika disappointed with some suggested holiday activities?\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q16-a-1", kind: "anyN", verbatim: "Any two", marks: null, contextNote: "(i)", group: {"claimMax":2,"perOption":3,"options":["is in new apartment/flat","she sits/is at (breakfast) table","doesn’t (want to) eat her cornflakes","puts milk back into fridge","looks at/reads a list of /with tips for the summer holidays"]} },
+    { id: "q16-a-2", kind: "anyN", verbatim: "Any two", marks: null, contextNote: "(ii)", group: {"claimMax":2,"perOption":2,"options":["she doesn’t want to /can’t go bowling on her own / Go bowling alone?","you can’t build a sandcastle without a beach / A sand castle without a beach?","nowhere to go camping there/Where can one camp here"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 16: Tamika’s story",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.084,
+                            0.021,
+                            0.941,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q16-b", topicId: "jc-german-0-4", conceptId: "jc-german-tamika-angry-her-parents",
+    section: "B", questionRef: "2025 CL Q16(b)",
+    stem: "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+    questionText: "Why is Tamika angry at her parents? Give details.\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q16-b-1", kind: "anyN", verbatim: "Any two", marks: null, group: {"claimMax":2,"perOption":3,"options":["they moved to a new city/town/ a new apartment/flat","… at the start /beginning of her summer holidays","(She thinks it/ moving house) was a stupid idea","new apartment smaller","they don’t go / not going camping in France","there is no tree(s) in the yard / … no grass / everything/all grey"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 16: Tamika’s story",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.084,
+                            0.021,
+                            0.941,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q16-c", topicId: "jc-german-0-4", conceptId: "jc-german-she-meets-somebody-new",
+    section: "B", questionRef: "2025 CL Q16(c)",
+    stem: "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+    questionText: "She meets somebody new. Give details.\n(paragraph 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q16-c-1", kind: "anyN", verbatim: "Any three", marks: null, group: {"claimMax":3,"perOption":2,"options":["it’s a girl","in the yard","a list in her hand / a list that was on (Tamika’s) fridge","it’s the same list as the one on Tamika’s fridge","she looks up to Tamika (at window)","waves","rings doorbell (ten minutes later)","she says ‘It’s great that you live/stay here now’","she is the same age as her","called/her name is Louise/Lou"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 16: Tamika’s story",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.084,
+                            0.021,
+                            0.941,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q16-d", topicId: "jc-german-0-4", conceptId: "jc-german-everybody-helps-out-create-new-holiday",
+    section: "B", questionRef: "2025 CL Q16(d)",
+    stem: "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+    questionText: "Everybody helps out to create a new holiday adventure. Give examples.\n(paragraph 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q16-d-1", kind: "point", verbatim: "(caretaker) — rolls (out) lawn/grass/astro turf // palm tree", marks: 2 },
+    { id: "q16-d-2", kind: "point", verbatim: "(neighbour) — tent for two", marks: 2 },
+    { id: "q16-d-3", kind: "anyN", verbatim: "(Tamika)", marks: null, group: {"claimMax":2,"perOption":2,"options":["Dad’s guitar","(fairy) lights","2 bottles of lemonade"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 16: Tamika’s story",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.084,
+                            0.021,
+                            0.941,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q17-a", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-0-7"], conceptId: "jc-german-text-statements-true-false-tick-correct",
+    section: "B", questionRef: "2025 CL Q17(a)",
+    questionText: "According to the text, are the following statements true or false? Tick (✓) the correct box.\nGerman Railways have developed this app.\nIn the app, you can choose from over 300 trips.\nThe app focuses only on trips in East Germany.\nYou can download the app for free.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q17-a-1", kind: "point", verbatim: "German Railways have developed this app. — True", marks: 2 },
+    { id: "q17-a-2", kind: "point", verbatim: "In the app, you can choose from over 300 trips. — True or False", marks: 2 },
+    { id: "q17-a-3", kind: "point", verbatim: "The app focuses only on trips in East Germany. — False", marks: 2 },
+    { id: "q17-a-4", kind: "point", verbatim: "You can download the app for free. — True", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 17: the text about the DB Ausflug App",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.087,
+                            0.059,
+                            0.921,
+                            0.54
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q17-b", topicId: "jc-german-0-4", conceptId: "jc-german-additional-information-app-offer-each-tour",
+    section: "B", questionRef: "2025 CL Q17(b)",
+    questionText: "What additional information does the app offer for each tour? Answer in English.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q17-b-1", kind: "anyN", verbatim: "Any two", marks: null, group: {"claimMax":2,"perOption":3,"options":["cultural tips/suggestions/ideas","culinary tips/suggestions","navigation with GPS","offline maps (for orientation)","all / important travel information by train / rail"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 17: the text about the DB Ausflug App",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.087,
+                            0.059,
+                            0.921,
+                            0.54
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q18-a", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-2-0"], conceptId: "jc-german-special-occasion-selina-have-her-family",
+    section: "B", questionRef: "2025 CL Q18(a)",
+    stem: "Answer the following questions in English.",
+    questionText: "What special occasion does Selina have in her family? Give details.\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q18-a-1", kind: "anyN", verbatim: "Any two", marks: null, group: {"claimMax":2,"perOption":3,"options":["Stefan’s / her brother’s first school day","family//herself, parents/grandparents walked him to school","he has / carried /with his school cone"],"perOptionSteps":[3,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 18: the text about the Schultüte",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.087,
+                            0.059,
+                            0.921,
+                            0.363
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q18-b", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-0-7","jc-german-2-0"], conceptId: "jc-german-text-statements-true-false-tick-correct-2025-cl-q18-b",
+    section: "B", questionRef: "2025 CL Q18(b)",
+    stem: "Answer the following questions in English.",
+    questionText: "According to the text, are the following statements true or false? Tick (✓) the correct box.\n(paragraph 2)\nSchool cones are a German tradition.\nThey first appeared in West Germany one hundred years ago.\nChildren love going to school with their school cone.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q18-b-1", kind: "point", verbatim: "School cones are a German tradition. — True", marks: 2 },
+    { id: "q18-b-2", kind: "point", verbatim: "They first appeared in West Germany one hundred years ago. — False", marks: 2 },
+    { id: "q18-b-3", kind: "point", verbatim: "Children love going to school with their school cone. — True", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 18: the text about the Schultüte",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.087,
+                            0.059,
+                            0.921,
+                            0.363
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q18-c", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-2-0"], conceptId: "jc-german-apart-sweets-else-goes-into-school",
+    section: "B", questionRef: "2025 CL Q18(c)",
+    stem: "Answer the following questions in English.",
+    questionText: "(i) Apart from sweets, what else goes into a school cone? Give examples. (paragraph 3)\n(ii) Why should it only contain a few sweets?\n(paragraph 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q18-c-1", kind: "anyN", verbatim: "Any three", marks: null, contextNote: "(i); Accept plurals", group: {"claimMax":3,"perOption":2,"options":["pencil case","colouring pencil(s)","eraser/rubber","ruler","cuddly toy / soft toy / teddy","small toy(s)","book"]} },
+    { id: "q18-c-2", kind: "anyN", verbatim: "Any one", marks: null, contextNote: "(ii)", group: {"claimMax":1,"perOption":2,"options":["Dentists warn against /about too many sweets","bad/not healthy for teeth"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 18: the text about the Schultüte",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.087,
+                            0.059,
+                            0.921,
+                            0.363
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q19-a", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-gib-mir-bitte-schreiben",
+    section: "C", questionRef: "2025 CL Q19(a)",
+    stem: "Complete the following sentences. For each sentence, choose the correct German word from the box and insert it into the space. Beware of extra items.",
+    questionText: "Gib mir bitte den ________________ zum Schreiben!",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q19-a-1", kind: "criterion", verbatim: "Kuli", marks: 2, contextNote: "(If lower case: 1 mark)", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 19: the box of words",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.193,
+                            0.216,
+                            0.759,
+                            0.347
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q19-b", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-mach-bitte",
+    section: "C", questionRef: "2025 CL Q19(b)",
+    stem: "Complete the following sentences. For each sentence, choose the correct German word from the box and insert it into the space. Beware of extra items.",
+    questionText: "Mach bitte das ________________ zu!",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q19-b-1", kind: "criterion", verbatim: "Buch", marks: 2, contextNote: "(If lower case: 1 mark)", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 19: the box of words",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.193,
+                            0.216,
+                            0.759,
+                            0.347
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q19-c", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-trink-bitte",
+    section: "C", questionRef: "2025 CL Q19(c)",
+    stem: "Complete the following sentences. For each sentence, choose the correct German word from the box and insert it into the space. Beware of extra items.",
+    questionText: "Trink bitte die___________________!",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q19-c-1", kind: "criterion", verbatim: "Milch", marks: 2, contextNote: "(If lower case: 1 mark)", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 19: the box of words",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.193,
+                            0.216,
+                            0.759,
+                            0.347
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q19-d", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-komm",
+    section: "C", questionRef: "2025 CL Q19(d)",
+    stem: "Complete the following sentences. For each sentence, choose the correct German word from the box and insert it into the space. Beware of extra items.",
+    questionText: "Komm an die ____________________!",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q19-d-1", kind: "criterion", verbatim: "Tafel", marks: 2, contextNote: "(If lower case: 1 mark)", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 19: the box of words",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.193,
+                            0.216,
+                            0.759,
+                            0.347
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q19-e", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-schreib-dein-heft",
+    section: "C", questionRef: "2025 CL Q19(e)",
+    stem: "Complete the following sentences. For each sentence, choose the correct German word from the box and insert it into the space. Beware of extra items.",
+    questionText: "Schreib die __________________ in dein Heft!",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q19-e-1", kind: "criterion", verbatim: "Vokabeln", marks: 2, contextNote: "(If lower case: 1 mark)", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 19: the box of words",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.193,
+                            0.216,
+                            0.759,
+                            0.347
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q20-a", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-nina-nahe-von-geboren",
+    section: "C", questionRef: "2025 CL Q20(a)",
+    stem: "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+    questionText: "Nina ist in der Nähe von ________________ geboren.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q20-a-1", kind: "criterion", verbatim: "Hamburg", marks: 2, contextNote: "If incorrect capitalisation: 1 mark; Incorrect verb ending: 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Nina Chuba – eine deutsche Sängerin und Songwriterin",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.092,
+                            0.166,
+                            0.916,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q20-b", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-nina-chuba-ihr-kunstlername-heit-eigentlich",
+    section: "C", questionRef: "2025 CL Q20(b)",
+    stem: "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+    questionText: "Nina Chuba ist ihr Künstlername. Sie heißt eigentlich ________________ mit Nachnamen.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q20-b-1", kind: "criterion", verbatim: "Kaiser", marks: 2, contextNote: "If incorrect capitalisation: 1 mark; Incorrect verb ending: 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Nina Chuba – eine deutsche Sängerin und Songwriterin",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.092,
+                            0.166,
+                            0.916,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q20-c", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-hat",
+    section: "C", questionRef: "2025 CL Q20(c)",
+    stem: "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+    questionText: "Sie hat einen ________________ .",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q20-c-1", kind: "criterion", verbatim: "Bruder", marks: 2, contextNote: "If incorrect capitalisation: 1 mark; Incorrect verb ending: 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Nina Chuba – eine deutsche Sängerin und Songwriterin",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.092,
+                            0.166,
+                            0.916,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q20-d", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-nina-klavier-schon-als-kind-musikschule",
+    section: "C", questionRef: "2025 CL Q20(d)",
+    stem: "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+    questionText: "Nina ________________ Klavier und ________________ schon als Kind in der Musikschule.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q20-d-1", kind: "criterion", verbatim: "spielt/lernt", marks: 2, contextNote: "If incorrect capitalisation: 1 mark; Incorrect verb ending: 1 mark", permittedMarks: [0,1,2] },
+    { id: "q20-d-2", kind: "criterion", verbatim: "singt", marks: 2, contextNote: "If incorrect capitalisation: 1 mark; Incorrect verb ending: 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Nina Chuba – eine deutsche Sängerin und Songwriterin",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.092,
+                            0.166,
+                            0.916,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q20-e", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-film-pfefferkorner-hat",
+    section: "C", questionRef: "2025 CL Q20(e)",
+    stem: "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+    questionText: "Im Film Pfefferkörner hat sie die ________________ .",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q20-e-1", kind: "criterion", verbatim: "Hauptrolle", marks: 2, contextNote: "If incorrect capitalisation: 1 mark; Incorrect verb ending: 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Nina Chuba – eine deutsche Sängerin und Songwriterin",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.092,
+                            0.166,
+                            0.916,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q20-f", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-ihre-songs-waren-beginn-jetzt-auch",
+    section: "C", questionRef: "2025 CL Q20(f)",
+    stem: "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+    questionText: "Ihre Songs waren zu Beginn auf ________________ , jetzt auch auf ________________ .",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q20-f-1", kind: "criterion", verbatim: "Englisch", marks: 2, contextNote: "If incorrect capitalisation: 1 mark; Incorrect verb ending: 1 mark", permittedMarks: [0,1,2] },
+    { id: "q20-f-2", kind: "criterion", verbatim: "Deutsch", marks: 2, contextNote: "If incorrect capitalisation: 1 mark; Incorrect verb ending: 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Nina Chuba – eine deutsche Sängerin und Songwriterin",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.092,
+                            0.166,
+                            0.916,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q20-g", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-nina-ihrer-musik-platz-eins",
+    section: "C", questionRef: "2025 CL Q20(g)",
+    stem: "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+    questionText: "2022 und 2023 ________________ Nina mit ihrer Musik auf Platz Eins.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q20-g-1", kind: "criterion", verbatim: "war/ist/kommt/landet", marks: 2, contextNote: "If incorrect capitalisation: 1 mark; Incorrect verb ending: 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Nina Chuba – eine deutsche Sängerin und Songwriterin",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.092,
+                            0.166,
+                            0.916,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q20-h", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-trotz-ihrer-popularitat-sehr-naturlich-geblieben",
+    section: "C", questionRef: "2025 CL Q20(h)",
+    stem: "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+    questionText: "Trotz ihrer Popularität ist _____________ sehr natürlich geblieben.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q20-h-1", kind: "criterion", verbatim: "sie/Nina/Nina Chuba/Kaiser", marks: 2, contextNote: "If incorrect capitalisation: 1 mark; Incorrect verb ending: 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Nina Chuba – eine deutsche Sängerin und Songwriterin",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.092,
+                            0.166,
+                            0.916,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level, p.15 — © State Examinations Commission.",
+    id: "jc-german-2025-cl-q21-abcdefghij", topicId: "jc-german-0-10", conceptId: "jc-german-want-write-blog-about-yourself-upcoming",
+    section: "C", questionRef: "2025 CL Q21(a)–(j)",
+    questionText: "You want to write a blog about yourself for an upcoming exchange programme with a school in\nGermany. Write this blog in German, giving detailed answers to the following:\n(a) Wo wohnst du?\n(b) Hast du Geschwister?\n(c) Was machst du am Wochenende mit deiner Familie?\n(d) Welches Haustier magst du am liebsten?\n(e) Wofür gibst du dein Taschengeld aus?\n(f) Was findest du in der Schule gut? Warum?\n(g) Was isst du gerne in deiner Schulpause?\n(h) Wohin willst du mit deiner Klasse fahren?\n(i) Welche Sprachen sprichst du?\n(j) Was hast du in deinen letzten Weihnachtsferien gemacht?\n(Write approximately 200 words)",
+    totalMarks: 50,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a",
+                      "label": "Wo wohnst du?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "b",
+                      "label": "Hast du Geschwister?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "c",
+                      "label": "Was machst du am Wochenende mit deiner Familie?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "d",
+                      "label": "Welches Haustier magst du am liebsten?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "e",
+                      "label": "Wofür gibst du dein Taschengeld aus?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "f",
+                      "label": "Was findest du in der Schule gut? Warum?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "g",
+                      "label": "Was isst du gerne in deiner Schulpause?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "h",
+                      "label": "Wohin willst du mit deiner Klasse fahren?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "i",
+                      "label": "Welche Sprachen sprichst du?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "j",
+                      "label": "Was hast du in deinen letzten Weihnachtsferien gemacht?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "elaboration",
+                      "label": "Discretionary marks for elaboration",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Vocabulary use good - rich, idiomatic and appropriate.",
+                                  "marks": [17,18,19,20],
+                                  "guidance": [
+                                        "Few if any word order mistakes.",
+                                        "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+                                  ]
+                            },
+                            {
+                                  "label": "Vocabulary use quite good - generally adequate and appropriate.",
+                                  "marks": [9,10,11,12,13,14,15,16],
+                                  "guidance": [
+                                        "Occasional word order mistakes.",
+                                        "Not too many spelling mistakes. Few serious or frequent minor",
+                                        "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+                                  ]
+                            },
+                            {
+                                  "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+                                  ]
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Lower Exp: C ≤ 15",
+                            "maxMarks": 15,
+                            "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                            "bands": [
+                                  {
+                                        "label": "Vocabulary use good - rich, idiomatic and appropriate.",
+                                        "marks": [13,14,15],
+                                        "guidance": [
+                                              "Few if any word order mistakes.",
+                                              "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+                                        ]
+                                  },
+                                  {
+                                        "label": "Vocabulary use quite good - generally adequate and appropriate.",
+                                        "marks": [7,8,9,10,11,12],
+                                        "guidance": [
+                                              "Occasional word order mistakes.",
+                                              "Not too many spelling mistakes. Few serious or frequent minor",
+                                              "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+                                        ]
+                                  },
+                                  {
+                                        "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+                                        "marks": [0,1,2,3,4,5,6],
+                                        "guidance": [
+                                              "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+                                        ]
+                                  }
+                            ],
+                            "contentCriteria": [
+                                  "a",
+                                  "b",
+                                  "c",
+                                  "d",
+                                  "e",
+                                  "f",
+                                  "g",
+                                  "h",
+                                  "i",
+                                  "j",
+                                  "elaboration"
+                            ],
+                            "contentAtMost": 15,
+                            "rule": "Lower E: If content mark is 15 or less, use the reduced scale for expression and select the annotation: (Lower E) to indicate this."
+                      }
+                }
+          ],
+          "markingGuideNote": "Content (C) 30 marks\nExpression (E) 20 marks\nAward content mark first.\nMake a global judgement of use of language, placing and refining it in the appropriate category as outlined below.",
+          "practiceNotes": [
+                "One card for the whole blog: give each of the ten questions its content mark first (2 marks each; (c), (f) and (j) have two points of 2 marks), then up to 4 discretionary marks for elaboration, then place the whole blog in one expression category. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 15.",
                 "The scheme splits the middle category in two: 9 to 12 and 13 to 16 (7 to 9 and 10 to 12 on the smaller scale)."
           ]
     },

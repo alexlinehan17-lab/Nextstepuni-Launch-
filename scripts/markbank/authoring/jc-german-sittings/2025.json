@@ -1,0 +1,1746 @@
+{
+ "year": 2025,
+ "sources": {
+  "q11": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 11: the words, the pictures and the grid",
+   "ownTitle": true,
+   "p": 11,
+   "box": [
+    52,
+    140,
+    548,
+    730
+   ]
+  },
+  "q12": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 12: the box of words and the five signs",
+   "ownTitle": true,
+   "p": 12,
+   "box": [
+    52,
+    172,
+    430,
+    695
+   ]
+  },
+  "q13": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 13: the example",
+   "ownTitle": true,
+   "p": 13,
+   "box": [
+    52,
+    150,
+    548,
+    212
+   ]
+  },
+  "q14": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 14: the advertisement",
+   "ownTitle": true,
+   "p": 14,
+   "box": [
+    130,
+    126,
+    466,
+    586
+   ]
+  },
+  "q15": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Das Mini-Schwimmbad im mobilen Container",
+   "p": 16,
+   "box": [
+    52,
+    54,
+    548,
+    482
+   ]
+  },
+  "q16": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 16: Tamika’s story",
+   "ownTitle": true,
+   "p": 18,
+   "box": [
+    50,
+    18,
+    560,
+    462
+   ]
+  },
+  "q17": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 17: the text about the DB Ausflug App",
+   "ownTitle": true,
+   "p": 20,
+   "box": [
+    52,
+    50,
+    548,
+    455
+   ]
+  },
+  "q18": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 18: the text about the Schultüte",
+   "ownTitle": true,
+   "p": 21,
+   "box": [
+    52,
+    50,
+    548,
+    306
+   ]
+  },
+  "q19": {
+   "kind": "source-illustration",
+   "label": "Section C",
+   "title": "Question 19: the box of words",
+   "ownTitle": true,
+   "p": 22,
+   "box": [
+    115,
+    182,
+    452,
+    292
+   ]
+  },
+  "q20": {
+   "kind": "source-illustration",
+   "label": "Section C",
+   "title": "Nina Chuba – eine deutsche Sängerin und Songwriterin",
+   "p": 23,
+   "box": [
+    55,
+    140,
+    545,
+    462
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 11,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Match the following words and pictures by filling in the grid."
+   ],
+   "source": "q11",
+   "topic": "0-6",
+   "marks": 15,
+   "schemePage": 9,
+   "pairs": true,
+   "rows": [
+    {
+     "t": "match",
+     "s": "A",
+     "v": "4",
+     "m": 3,
+     "note": "Trinkflasche"
+    },
+    {
+     "t": "match",
+     "s": "C",
+     "v": "1",
+     "m": 3,
+     "note": "Sonnenbrille"
+    },
+    {
+     "t": "match",
+     "s": "D",
+     "v": "5",
+     "m": 3,
+     "note": "Kopfhörer"
+    },
+    {
+     "t": "match",
+     "s": "E",
+     "v": "3",
+     "m": 3,
+     "note": "Hundeleine"
+    },
+    {
+     "t": "match",
+     "s": "F",
+     "v": "2",
+     "m": 3,
+     "note": "Schlafsack"
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Look at each of the following German signs and answer the question for each sign in German by choosing the correct word from the box. Beware of extra items!",
+    "Was ist hier verboten?"
+   ],
+   "source": "q12",
+   "topic": "0-5",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 15,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "step",
+     "head": "a.",
+     "v": "Handys",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks",
+      "Singular instead of plural: 2 marks"
+     ]
+    },
+    {
+     "t": "step",
+     "head": "b.",
+     "v": "Eis",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks",
+      "Singular instead of plural: 2 marks"
+     ]
+    },
+    {
+     "t": "step",
+     "head": "c.",
+     "v": "Rauchen",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks",
+      "Singular instead of plural: 2 marks"
+     ]
+    },
+    {
+     "t": "step",
+     "head": "d.",
+     "v": "Autos",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks",
+      "Singular instead of plural: 2 marks"
+     ]
+    },
+    {
+     "t": "step",
+     "head": "e.",
+     "v": "Klettern",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks",
+      "Singular instead of plural: 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Break up the following German compounds into their two parts. Write in English what these compounds mean, as in the example below.",
+   "question": [
+    "Katzenhaare:"
+   ],
+   "source": "q13",
+   "topic": "1-0",
+   "extra": [
+    "0-4"
+   ],
+   "marks": 3,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Katze(n)",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "Haare",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "cat hair(s) / fur",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Break up the following German compounds into their two parts. Write in English what these compounds mean, as in the example below.",
+   "question": [
+    "Kartoffelsalat:"
+   ],
+   "source": "q13",
+   "topic": "1-0",
+   "extra": [
+    "0-4"
+   ],
+   "marks": 3,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Kartoffel",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "Salat",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "potato salad",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Break up the following German compounds into their two parts. Write in English what these compounds mean, as in the example below.",
+   "question": [
+    "Fußball:"
+   ],
+   "source": "q13",
+   "topic": "1-0",
+   "extra": [
+    "0-4"
+   ],
+   "marks": 3,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Fuß",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "Ball",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "(foot)ball / soccer",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Thomas has come across an advertisement and sends an email to his sister informing her about it. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "Am Sonntag, den 14. Mai, ist"
+   ],
+   "choices": [
+    "Karneval",
+    "Muttertag",
+    "Vatertag",
+    "Weihnachten"
+   ],
+   "source": "q14",
+   "topic": "0-7",
+   "marks": 3,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Muttertag",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Thomas has come across an advertisement and sends an email to his sister informing her about it. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "Wir können",
+    "reservieren."
+   ],
+   "choices": [
+    "ein Abendessen",
+    "eine Bootsfahrt",
+    "ein Frühstück",
+    "einen Kochkurs"
+   ],
+   "source": "q14",
+   "topic": "0-7",
+   "marks": 3,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "ein Frühstück",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Thomas has come across an advertisement and sends an email to his sister informing her about it. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "Es gibt",
+    "so viel man mag."
+   ],
+   "choices": [
+    "Apfelsaft",
+    "Orangensaft",
+    "Kaffee und Tee",
+    "Sekt"
+   ],
+   "source": "q14",
+   "topic": "0-7",
+   "marks": 3,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Kaffee und Tee",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Thomas has come across an advertisement and sends an email to his sister informing her about it. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "Wir feiern im Café"
+   ],
+   "choices": [
+    "Die Kaffeekanne",
+    "Die Kaffeetasse",
+    "Das Käffchen",
+    "Kuchenparadies"
+   ],
+   "source": "q14",
+   "topic": "0-7",
+   "marks": 3,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Das Käffchen",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Thomas has come across an advertisement and sends an email to his sister informing her about it. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "Die Kosten sind",
+    "pro Person."
+   ],
+   "choices": [
+    "8,90 Euro",
+    "18 Euro",
+    "18,90 Euro",
+    "20 Euro"
+   ],
+   "source": "q14",
+   "topic": "0-7",
+   "marks": 3,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "18,90 Euro",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "What problems are mentioned at the beginning of the article?",
+    "(paragraph 1)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 2,
+     "steps": [
+      2,
+      1
+     ],
+     "options": [
+      "Children unable to swim // Fewer/Less children can swim",
+      "Long waiting lists for (swimming) lessons /courses",
+      "No (swimming) pool nearby"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "What is the solution to these problems? Give details.",
+    "(paragraph 1)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 2,
+     "steps": [
+      2,
+      1
+     ],
+     "options": [
+      "A mobile / portable (swimming) pool/container",
+      "There are five in North Rhine Westphalia / Nordrhein Westfalen",
+      "They are for schools.",
+      "(Shipping) containers turned into (swimming) pools"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "Pool-containers can be moved around. Give details.",
+    "(paragraph 2)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 2,
+     "steps": [
+      2,
+      1
+     ],
+     "options": [
+      "Lorry/truck brings them (to schools)",
+      "they are moved again after 2 weeks / stay two weeks",
+      "transport/ travel /are brought to the next school",
+      "tour the country / for 2 years"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "(i) What are the dimensions of the pool?",
+    "(paragraph 3)",
+    "(ii) How many children can use it at any given time?",
+    "(paragraph 3)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 12,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "head": "Length:",
+     "v": "12 metres/m",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "head": "Width:",
+     "v": "3 metres/m",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "head": "Depth:",
+     "v": "1.35 metres/m",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "v": "(up to) 8",
+     "m": 3,
+     "note": "(ii)"
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "Swimming lessons are free of charge. True or false?",
+    "(paragraph 3)"
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 2,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "TRUE",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "The pool-container is called ‘Narwali’. Where does the name come from?",
+    "(paragraph 3)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 1,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "an animal/whale/narwhal",
+     "m": 1,
+     "schemeNote": [
+      "(accept wale)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "(i) How does the first day of the summer holidays begin for Tamika?",
+    "(paragraph 1)",
+    "(ii) Why is Tamika disappointed with some suggested holiday activities?",
+    "(paragraph 1)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 10,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "note": "(i)",
+     "options": [
+      "is in new apartment/flat",
+      "she sits/is at (breakfast) table",
+      "doesn’t (want to) eat her cornflakes",
+      "puts milk back into fridge",
+      "looks at/reads a list of /with tips for the summer holidays"
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 2,
+     "note": "(ii)",
+     "options": [
+      "she doesn’t want to /can’t go bowling on her own / Go bowling alone?",
+      "you can’t build a sandcastle without a beach / A sand castle without a beach?",
+      "nowhere to go camping there/Where can one camp here"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "Why is Tamika angry at her parents? Give details.",
+    "(paragraph 2)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "they moved to a new city/town/ a new apartment/flat",
+      "… at the start /beginning of her summer holidays",
+      "(She thinks it/ moving house) was a stupid idea",
+      "new apartment smaller",
+      "they don’t go / not going camping in France",
+      "there is no tree(s) in the yard / … no grass / everything/all grey"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "She meets somebody new. Give details.",
+    "(paragraph 3)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any three",
+     "claim": 3,
+     "per": 2,
+     "options": [
+      "it’s a girl",
+      "in the yard",
+      "a list in her hand / a list that was on (Tamika’s) fridge",
+      "it’s the same list as the one on Tamika’s fridge",
+      "she looks up to Tamika (at window)",
+      "waves",
+      "rings doorbell (ten minutes later)",
+      "she says ‘It’s great that you live/stay here now’",
+      "she is the same age as her",
+      "called/her name is Louise/Lou"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "Everybody helps out to create a new holiday adventure. Give examples.",
+    "(paragraph 4)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 8,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "head": "(caretaker)",
+     "v": "rolls (out) lawn/grass/astro turf // palm tree",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "head": "(neighbour)",
+     "v": "tent for two",
+     "m": 2
+    },
+    {
+     "t": "anyN",
+     "label": "(Tamika)",
+     "labelFrom": "paper",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "Dad’s guitar",
+      "(fairy) lights",
+      "2 bottles of lemonade"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "question": [
+    "According to the text, are the following statements true or false? Tick (✓) the correct box.",
+    "German Railways have developed this app.",
+    "In the app, you can choose from over 300 trips.",
+    "The app focuses only on trips in East Germany.",
+    "You can download the app for free."
+   ],
+   "source": "q17",
+   "topic": "0-4",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 8,
+   "schemePage": 12,
+   "ticks": true,
+   "rows": [
+    {
+     "t": "match",
+     "s": "German Railways have developed this app.",
+     "v": "True",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "In the app, you can choose from over 300 trips.",
+     "either": true,
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "The app focuses only on trips in East Germany.",
+     "schemeS": "The app focuses on trips in East Germany exclusively.",
+     "v": "False",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "You can download the app for free.",
+     "v": "True",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "question": [
+    "What additional information does the app offer for each tour? Answer in English."
+   ],
+   "source": "q17",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "cultural tips/suggestions/ideas",
+      "culinary tips/suggestions",
+      "navigation with GPS",
+      "offline maps (for orientation)",
+      "all / important travel information by train / rail"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "What special occasion does Selina have in her family? Give details.",
+    "(paragraph 1)"
+   ],
+   "source": "q18",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "steps": [
+      3,
+      1
+     ],
+     "options": [
+      "Stefan’s / her brother’s first school day",
+      "family//herself, parents/grandparents walked him to school",
+      "he has / carried /with his school cone"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "According to the text, are the following statements true or false? Tick (✓) the correct box.",
+    "(paragraph 2)",
+    "School cones are a German tradition.",
+    "They first appeared in West Germany one hundred years ago.",
+    "Children love going to school with their school cone."
+   ],
+   "source": "q18",
+   "topic": "0-4",
+   "extra": [
+    "0-7",
+    "2-0"
+   ],
+   "marks": 6,
+   "schemePage": 13,
+   "ticks": true,
+   "rows": [
+    {
+     "t": "match",
+     "s": "School cones are a German tradition.",
+     "v": "True",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "They first appeared in West Germany one hundred years ago.",
+     "v": "False",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Children love going to school with their school cone.",
+     "v": "True",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "(i) Apart from sweets, what else goes into a school cone? Give examples. (paragraph 3)",
+    "(ii) Why should it only contain a few sweets?",
+    "(paragraph 3)"
+   ],
+   "source": "q18",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 8,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any three",
+     "claim": 3,
+     "per": 2,
+     "note": "(i)",
+     "schemeNote": [
+      "Accept plurals"
+     ],
+     "options": [
+      "pencil case",
+      "colouring pencil(s)",
+      "eraser/rubber",
+      "ruler",
+      "cuddly toy / soft toy / teddy",
+      "small toy(s)",
+      "book"
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 2,
+     "note": "(ii)",
+     "options": [
+      "Dentists warn against /about too many sweets",
+      "bad/not healthy for teeth"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences. For each sentence, choose the correct German word from the box and insert it into the space. Beware of extra items.",
+   "question": [
+    "Gib mir bitte den ________________ zum Schreiben!"
+   ],
+   "source": "q19",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Kuli",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "(If lower case: 1 mark)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences. For each sentence, choose the correct German word from the box and insert it into the space. Beware of extra items.",
+   "question": [
+    "Mach bitte das ________________ zu!"
+   ],
+   "source": "q19",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Buch",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "(If lower case: 1 mark)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences. For each sentence, choose the correct German word from the box and insert it into the space. Beware of extra items.",
+   "question": [
+    "Trink bitte die___________________!"
+   ],
+   "source": "q19",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Milch",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "(If lower case: 1 mark)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences. For each sentence, choose the correct German word from the box and insert it into the space. Beware of extra items.",
+   "question": [
+    "Komm an die ____________________!"
+   ],
+   "source": "q19",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Tafel",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "(If lower case: 1 mark)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences. For each sentence, choose the correct German word from the box and insert it into the space. Beware of extra items.",
+   "question": [
+    "Schreib die __________________ in dein Heft!"
+   ],
+   "source": "q19",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Vokabeln",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "(If lower case: 1 mark)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+   "question": [
+    "Nina ist in der Nähe von ________________ geboren."
+   ],
+   "source": "q20",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Hamburg",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "If incorrect capitalisation: 1 mark",
+      "Incorrect verb ending: 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+   "question": [
+    "Nina Chuba ist ihr Künstlername. Sie heißt eigentlich ________________ mit Nachnamen."
+   ],
+   "source": "q20",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Kaiser",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "If incorrect capitalisation: 1 mark",
+      "Incorrect verb ending: 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+   "question": [
+    "Sie hat einen ________________ ."
+   ],
+   "source": "q20",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Bruder",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "If incorrect capitalisation: 1 mark",
+      "Incorrect verb ending: 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+   "question": [
+    "Nina ________________ Klavier und ________________ schon als Kind in der Musikschule."
+   ],
+   "source": "q20",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 4,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "spielt/lernt",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "If incorrect capitalisation: 1 mark",
+      "Incorrect verb ending: 1 mark"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "singt",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "If incorrect capitalisation: 1 mark",
+      "Incorrect verb ending: 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+   "question": [
+    "Im Film Pfefferkörner hat sie die ________________ ."
+   ],
+   "source": "q20",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Hauptrolle",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "If incorrect capitalisation: 1 mark",
+      "Incorrect verb ending: 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+   "question": [
+    "Ihre Songs waren zu Beginn auf ________________ , jetzt auch auf ________________ ."
+   ],
+   "source": "q20",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 4,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Englisch",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "If incorrect capitalisation: 1 mark",
+      "Incorrect verb ending: 1 mark"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "Deutsch",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "If incorrect capitalisation: 1 mark",
+      "Incorrect verb ending: 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "g"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+   "question": [
+    "2022 und 2023 ________________ Nina mit ihrer Musik auf Platz Eins."
+   ],
+   "source": "q20",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "war/ist/kommt/landet",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "If incorrect capitalisation: 1 mark",
+      "Incorrect verb ending: 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "h"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German singer Nina Chuba. Complete the following sentences in German based on the fact file below.",
+   "question": [
+    "Trotz ihrer Popularität ist _____________ sehr natürlich geblieben."
+   ],
+   "source": "q20",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "sie/Nina/Nina Chuba/Kaiser",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "If incorrect capitalisation: 1 mark",
+      "Incorrect verb ending: 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 21,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j"
+   ],
+   "kind": "rubric",
+   "question": [
+    "You want to write a blog about yourself for an upcoming exchange programme with a school in",
+    "Germany. Write this blog in German, giving detailed answers to the following:",
+    "(a) Wo wohnst du?",
+    "(b) Hast du Geschwister?",
+    "(c) Was machst du am Wochenende mit deiner Familie?",
+    "(d) Welches Haustier magst du am liebsten?",
+    "(e) Wofür gibst du dein Taschengeld aus?",
+    "(f) Was findest du in der Schule gut? Warum?",
+    "(g) Was isst du gerne in deiner Schulpause?",
+    "(h) Wohin willst du mit deiner Klasse fahren?",
+    "(i) Welche Sprachen sprichst du?",
+    "(j) Was hast du in deinen letzten Weihnachtsferien gemacht?",
+    "(Write approximately 200 words)"
+   ],
+   "topic": "0-10",
+   "marks": 50,
+   "schemePage": 15,
+   "joinReason": "One blog, marked as one: the scheme gives a content mark for each of the ten questions, discretionary marks for elaboration and one expression mark for the whole.",
+   "notes": [
+    "Content (C) 30 marks",
+    "Expression (E) 20 marks",
+    "Award content mark first.",
+    "Make a global judgement of use of language, placing and refining it in the appropriate category as outlined below."
+   ],
+   "practice": [
+    "One card for the whole blog: give each of the ten questions its content mark first (2 marks each; (c), (f) and (j) have two points of 2 marks), then up to 4 discretionary marks for elaboration, then place the whole blog in one expression category. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 15.",
+    "The scheme splits the middle category in two: 9 to 12 and 13 to 16 (7 to 9 and 10 to 12 on the smaller scale)."
+   ],
+   "criteria": [
+    {
+     "id": "a",
+     "label": "Wo wohnst du?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "b",
+     "label": "Hast du Geschwister?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "c",
+     "label": "Was machst du am Wochenende mit deiner Familie?",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "d",
+     "label": "Welches Haustier magst du am liebsten?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "e",
+     "label": "Wofür gibst du dein Taschengeld aus?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "f",
+     "label": "Was findest du in der Schule gut? Warum?",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "g",
+     "label": "Was isst du gerne in deiner Schulpause?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "h",
+     "label": "Wohin willst du mit deiner Klasse fahren?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "i",
+     "label": "Welche Sprachen sprichst du?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "j",
+     "label": "Was hast du in deinen letzten Weihnachtsferien gemacht?",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "elaboration",
+     "label": "Discretionary marks for elaboration",
+     "max": 4
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 20,
+     "bands": [
+      {
+       "label": "Vocabulary use good - rich, idiomatic and appropriate.",
+       "range": "17 – 20",
+       "guidance": [
+        "Few if any word order mistakes.",
+        "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+       ]
+      },
+      {
+       "label": "Vocabulary use quite good - generally adequate and appropriate.",
+       "range": "9 – 16",
+       "guidance": [
+        "Occasional word order mistakes.",
+        "Not too many spelling mistakes. Few serious or frequent minor",
+        "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+       ]
+      },
+      {
+       "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+       "range": "0 – 8",
+       "guidance": [
+        "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+       ]
+      }
+     ],
+     "lower": {
+      "label": "Lower Exp: C ≤ 15",
+      "rule": "Lower E: If content mark is 15 or less, use the reduced scale for expression and select the annotation: (Lower E) to indicate this.",
+      "max": 15,
+      "bands": [
+       {
+        "label": "Vocabulary use good - rich, idiomatic and appropriate.",
+        "range": "13 – 15",
+        "guidance": [
+         "Few if any word order mistakes.",
+         "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+        ]
+       },
+       {
+        "label": "Vocabulary use quite good - generally adequate and appropriate.",
+        "range": "7 – 12",
+        "guidance": [
+         "Occasional word order mistakes.",
+         "Not too many spelling mistakes. Few serious or frequent minor",
+         "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+        ]
+       },
+       {
+        "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+        "range": "0 – 6",
+        "guidance": [
+         "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+        ]
+       }
+      ],
+      "contentCriteria": [
+       "a",
+       "b",
+       "c",
+       "d",
+       "e",
+       "f",
+       "g",
+       "h",
+       "i",
+       "j",
+       "elaboration"
+      ],
+      "contentAtMost": 15
+     }
+    }
+   ]
+  }
+ ]
+}

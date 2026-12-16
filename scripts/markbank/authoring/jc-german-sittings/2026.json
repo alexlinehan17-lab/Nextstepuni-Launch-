@@ -598,10 +598,10 @@
    "rows": [
     {
      "t": "anyN",
-     "label": "Any two",
+     "label": "Ida:",
+     "labelFrom": "paper",
      "claim": 2,
      "per": 2,
-     "note": "Ida:",
      "options": [
       "new in town/city",
       "sits next to Benni",
@@ -610,10 +610,10 @@
     },
     {
      "t": "anyN",
-     "label": "Any two",
+     "label": "Benni:",
+     "labelFrom": "paper",
      "claim": 2,
      "per": 2,
-     "note": "Benni:",
      "options": [
       "very/really quiet (still = 0 marks)",
       "has not many friends",
@@ -693,37 +693,37 @@
      "t": "point",
      "v": "fox",
      "m": 1,
-     "note": "What:"
+     "head": "What:"
     },
     {
      "t": "point",
      "v": "called Rabbat / 1 year old / from Norway",
      "m": 1,
-     "note": "What:"
+     "head": "What:"
     },
     {
      "t": "point",
      "v": "turtle",
      "m": 1,
-     "note": "What:"
+     "head": "What:"
     },
     {
      "t": "point",
      "v": "called Henrietta / 200 years old / from Australia",
      "m": 1,
-     "note": "What:"
+     "head": "What:"
     },
     {
      "t": "point",
      "v": "animals (soon) their best friends",
      "m": 2,
-     "note": "Why:"
+     "head": "Why:"
     },
     {
      "t": "point",
      "v": "help them with (all) problems in school",
      "m": 2,
-     "note": "Why:"
+     "head": "Why:"
     }
    ]
   },
@@ -827,10 +827,10 @@
    "rows": [
     {
      "t": "anyN",
-     "label": "Any three",
+     "label": "Table:",
+     "labelFrom": "paper",
      "claim": 3,
      "per": 2,
-     "note": "Table:",
      "options": [
       "small",
       "old",
@@ -842,13 +842,13 @@
      "t": "point",
      "v": "garden table too big",
      "m": 1,
-     "note": "Why:"
+     "head": "Why:"
     },
     {
      "t": "point",
      "v": "kitchen table too heavy",
      "m": 1,
-     "note": "Why:"
+     "head": "Why:"
     }
    ]
   },
@@ -872,13 +872,13 @@
      "t": "point",
      "v": "the neighbour// Mr/Herr Becker",
      "m": 1,
-     "note": "Who:"
+     "head": "Who:"
     },
     {
      "t": "point",
      "v": "Andreas is too young",
      "m": 1,
-     "note": "Why:"
+     "head": "Why:"
     }
    ]
   },

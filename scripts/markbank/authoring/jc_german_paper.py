@@ -20,7 +20,9 @@ The denominator is the paper. Every printed ask is a leaf:
     Q11, matching grids; Q12, four reports to number).
 A part that prints roman sub-parts is one leaf: 2026 Q16 prints "(a) (i)" on
 one line and "(ii)" below it, and both are on the one card for (a). A "(i)"
-alone counts as a letter only straight after an (h) (2026 Q20's (i)).
+alone counts as a letter only straight after an (h) (2026 Q20's (i)). A letter
+printed alone on its line, with nothing beside it, reads the first line under
+it as its words (2025 Q19: each sentence in a box under its letter).
 
 Section A is Listening: those asks are answered from a recording. The census
 counts them like every other printed ask; they wait, open, for recordings.
@@ -158,6 +160,12 @@ def census(year, level=LEVEL):
                 words = m.group(2)
                 if not words or ROMAN.match(words):   # "(a) (i)" on one line, its question beside it (2026 Q16)
                     words = (words + ' ' + ' '.join(l.text for l in beside)).strip()
+                if not words:
+                    # A letter printed alone, its sentence in a box on the line under it (2025 Q19): the part's
+                    # words are the first line printed below the letter, unless that line is the next letter.
+                    below = [l for l in lines[i + 1:] if l.y0 > line.y0 + 4]
+                    if below and not LABEL.match(below[0].text) and not QUESTION.match(below[0].text):
+                        words = below[0].text
                 if any(p['label'] == m.group(1) for p in q['parts']):
                     raise AssertionError(f'{SUBJECT} {year}: Question {q["n"]} prints ({m.group(1)}) twice')
                 q['parts'].append({'label': m.group(1), 'page': pno, 'y': line.y0, 'first': words})

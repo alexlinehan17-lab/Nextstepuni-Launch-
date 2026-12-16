@@ -21,7 +21,7 @@ type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
   additionalTopicIds?: string[]; stem?: string; questionText: string; questionChoices?: string[];
   rows?: { kind: string; verbatim: string; marks: number | null; permittedMarks?: number[]; contextNote?: string;
-    group?: { claimMax: number; perOption: number } }[];
+    group?: { claimMax: number; perOption: number; perOptionSteps?: number[] } }[];
   rubric?: { criteria: { id: string; maxMarks: number }[] };
   sourceMaterial?: { regions?: Region[]; displayInline?: boolean }; additionalSourceMaterials?: { regions?: Region[] }[];
 };
@@ -31,6 +31,10 @@ const card = (id: string) => authored.find(c => c.id === `jc-german-${id}`)!;
 
 // The marks the scheme prints for each question, and the cards each sitting makes. Listening (Section A, 140) has no card.
 const SITTINGS: Record<number, { cards: number; B: number; C: number; questions: Record<string, number> }> = {
+  2025: {
+    cards: 39, B: 140, C: 80,
+    questions: { Q11: 15, Q12: 15, Q13: 9, Q14: 15, Q15: 24, Q16: 30, Q17: 14, Q18: 18, Q19: 10, Q20: 20, Q21: 50 },
+  },
   2026: {
     cards: 40, B: 140, C: 80,
     questions: { Q10: 15, Q11: 18, Q12: 12, Q13: 15, Q14: 18, Q15: 28, Q16: 19, Q17: 15, Q18: 10, Q19: 20, Q20: 50 },
@@ -99,11 +103,23 @@ describe('Junior Cycle German deck', () => {
     const groups = (id: string) => card(id).rows!.filter(row => row.kind === 'anyN')
       .map(row => [row.verbatim, row.group!.claimMax, row.group!.perOption]);
     expect(groups('2026-cl-q14-b')).toEqual([['Any 2', 2, 3]]);
-    expect(groups('2026-cl-q15-b')).toEqual([['Any two', 2, 2], ['Any two', 2, 2]]);
-    expect(groups('2026-cl-q16-c')).toEqual([['Any three', 3, 2]]);
+    // A group printed under a heading takes the heading as its name (the desk, 16 Dec 2026).
+    expect(groups('2026-cl-q15-b')).toEqual([['Ida:', 2, 2], ['Benni:', 2, 2]]);
+    expect(groups('2026-cl-q16-c')).toEqual([['Table:', 3, 2]]);
     expect(groups('2026-cl-q17-e')).toEqual([['Any 2', 2, 2]]);
     for (const id of ['2026-cl-q16-b', '2026-cl-q17-f']) {
       for (const row of card(id).rows!) expect([row.permittedMarks, Boolean(row.contextNote)], id).toEqual([[0, 1, 2], true]);
+    }
+  });
+
+  // The scheme's headings go in front of the answer, not in a note under it (the desk, 16 Dec 2026).
+  it('2026: an answer the scheme prints under a heading reads heading first', () => {
+    const points = (id: string) => card(id).rows!.filter(row => row.kind !== 'anyN').map(row => row.verbatim.split(' — ')[0]);
+    expect(points('2026-cl-q15-e')).toEqual(['What', 'What', 'What', 'What', 'Why', 'Why']);
+    expect(points('2026-cl-q16-c')).toEqual(['Why', 'Why']);
+    expect(card('2026-cl-q16-d').rows!.map(row => row.verbatim)).toEqual(['Who — the neighbour// Mr/Herr Becker', 'Why — Andreas is too young']);
+    for (const id of ['2026-cl-q15-e', '2026-cl-q16-c', '2026-cl-q16-d']) {
+      for (const row of card(id).rows!) expect(row.contextNote ?? '', id).not.toMatch(/^(What|Why|Who|Table):/);
     }
   });
 
@@ -119,6 +135,49 @@ describe('Junior Cycle German deck', () => {
   it('2026: the blog is one card, marked by the scheme\'s content points, elaboration and expression', () => {
     expect(card('2026-cl-q20-abcdefghij').rubric!.criteria.map(c => [c.id, c.maxMarks])).toEqual([
       ['a', 2], ['b', 2], ['c', 2], ['d', 4], ['e', 2], ['f', 2], ['g', 2], ['h', 4], ['i', 2], ['j', 4],
+      ['elaboration', 4], ['expression', 20]]);
+  });
+
+  it('2025: the parts printed "in English" keep it; a reading text is on the card, drawn whole', () => {
+    const english = authored.filter(c => c.year === 2025 && (/^2025 CL Q1[568]/.test(c.questionRef) || c.id === 'jc-german-2025-cl-q17-b'));
+    expect(english).toHaveLength(14);
+    for (const c of english) expect([c.stem ?? '', c.questionText].join('\n'), c.id).toMatch(/in English/);
+    for (const c of authored.filter(c => c.year === 2025 && c.section === 'B')) expect(c.sourceMaterial?.displayInline, c.id).toBe(true);
+    expect(card('2025-cl-q14-c').questionText).toBe('Es gibt\nso viel man mag.');
+    expect(card('2025-cl-q14-c').questionChoices).toEqual(['Apfelsaft', 'Orangensaft', 'Kaffee und Tee', 'Sekt']);
+    expect(card('2025-cl-q14-d').questionChoices).toEqual(['Die Kaffeekanne', 'Die Kaffeetasse', 'Das Käffchen', 'Kuchenparadies']);
+    expect(card('2025-cl-q15-e').questionChoices).toEqual(['True', 'False']);
+  });
+
+  it('2025: matching and true-or-false are a row each; the paper\'s example letter is not a row', () => {
+    expect(card('2025-cl-q11').rows!.map(row => row.verbatim)).toEqual(['A — 4', 'C — 1', 'D — 5', 'E — 3', 'F — 2']);
+    // The scheme ticks both boxes for the second statement ("✓ or ✓"): either answer earns its marks.
+    expect(card('2025-cl-q17-a').rows!.map(row => row.verbatim.split(' — ')[1])).toEqual(['True', 'True or False', 'False', 'True']);
+    expect(card('2025-cl-q18-b').rows!.map(row => row.verbatim.split(' — ')[1])).toEqual(['True', 'False', 'True']);
+  });
+
+  it('2025: headings in front of their answers; "Any two: 2,1" keeps its uneven marks', () => {
+    expect(card('2025-cl-q12').rows!.map(row => [row.verbatim, row.permittedMarks])).toEqual(
+      [['a. — Handys', [0, 2, 3]], ['b. — Eis', [0, 2, 3]], ['c. — Rauchen', [0, 2, 3]], ['d. — Autos', [0, 2, 3]], ['e. — Klettern', [0, 2, 3]]]);
+    expect(card('2025-cl-q15-d').rows!.map(row => row.verbatim)).toEqual(['Length — 12 metres/m', 'Width — 3 metres/m', 'Depth — 1.35 metres/m', '(up to) 8']);
+    expect(card('2025-cl-q16-d').rows!.map(row => row.verbatim)).toEqual(
+      ['(caretaker) — rolls (out) lawn/grass/astro turf // palm tree', '(neighbour) — tent for two', '(Tamika)']);
+    const steps = (id: string) => card(id).rows!.map(row => [row.verbatim, row.group?.perOptionSteps]);
+    for (const id of ['2025-cl-q15-a', '2025-cl-q15-b', '2025-cl-q15-c']) expect(steps(id), id).toEqual([['Any two', [2, 1]]]);
+    expect(steps('2025-cl-q18-a')).toEqual([['Any two', [3, 1]]]);
+  });
+
+  it('2025: the short German answers carry the scheme\'s deductions; the blog is one card', () => {
+    for (const c of authored.filter(c => /^2025 CL Q19/.test(c.questionRef))) {
+      for (const row of c.rows!) expect([row.permittedMarks, row.contextNote], c.id).toEqual([[0, 1, 2], '(If lower case: 1 mark)']);
+    }
+    for (const c of authored.filter(c => /^2025 CL Q20/.test(c.questionRef))) {
+      for (const row of c.rows!) {
+        expect([row.permittedMarks, row.contextNote], c.id).toEqual([[0, 1, 2], 'If incorrect capitalisation: 1 mark; Incorrect verb ending: 1 mark']);
+      }
+    }
+    expect(card('2025-cl-q21-abcdefghij').rubric!.criteria.map(c => [c.id, c.maxMarks])).toEqual([
+      ['a', 2], ['b', 2], ['c', 4], ['d', 2], ['e', 2], ['f', 4], ['g', 2], ['h', 2], ['i', 2], ['j', 4],
       ['elaboration', 4], ['expression', 20]]);
   });
 
