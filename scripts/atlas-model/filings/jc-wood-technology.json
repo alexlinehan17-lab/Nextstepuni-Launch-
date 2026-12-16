@@ -1,0 +1,235 @@
+{
+ "v": 1,
+ "subject": "jc-wood-technology",
+ "headingSource": "curriculum.ts jc-wood-technology outline (Junior Cycle Wood Technology: strands of the specification)",
+ "groups": [
+  {
+   "id": "jc-wood-technology-common",
+   "level": "common",
+   "label": "Common Level",
+   "topics": [
+    "jc-wood-technology-1-0",
+    "jc-wood-technology-2-0",
+    "jc-wood-technology-3-0"
+   ]
+  }
+ ],
+ "asks": {
+  "jc-wood-technology-2026-cl-q1-a-i": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q1-a-ii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q1-a-iii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q1-b-i": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q1-b-ii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q1-c-i": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q1-c-ii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q1-d-i": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q1-d-ii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q1-d-iii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q2-a": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q2-b-i": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q2-b-ii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q2-c-i": [
+   [
+    "jc-wood-technology-2-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q2-c-ii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q2-d-i": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q2-d-ii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q2-e-i": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q2-e-ii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q2-e-iii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q3-a-i": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q3-a-ii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q3-a-iii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q3-b": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q3-c-i": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q3-c-ii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q3-c-iii": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q3-d": [
+   [
+    "jc-wood-technology-2-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q4-a": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q4-b": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q4-c": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q4-d-i": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q4-d-ii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q4-d-iii": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q4-d-iv": [
+   [
+    "jc-wood-technology-3-0"
+   ],
+   "r1"
+  ],
+  "jc-wood-technology-2026-cl-q4-e": [
+   [
+    "jc-wood-technology-1-0"
+   ],
+   "r1"
+  ]
+ }
+}

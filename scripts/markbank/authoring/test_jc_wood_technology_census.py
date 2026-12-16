@@ -1,0 +1,71 @@
+"""Junior Cycle Wood Technology: the census walker in paper_census.py and the cards script's refusals."""
+import copy
+import json
+import os
+import tempfile
+import unittest
+
+import jc_wood_technology_cards as C
+from paper_census import census_jc_wood_technology
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+
+
+def build_tampered(year, tamper):
+    sit = json.load(open(os.path.join(C.SITTINGS, f'{year}.json')))
+    bad = copy.deepcopy(sit)
+    tamper(bad)
+    with tempfile.TemporaryDirectory() as tmp:
+        with open(os.path.join(tmp, f'{year}.json'), 'w') as f:
+            json.dump(bad, f)
+        saved, C.SITTINGS = C.SITTINGS, tmp
+        try:
+            return C.build(year)[2]
+        finally:
+            C.SITTINGS = saved
+
+
+def card(sit, q, parts):
+    return next(c for c in sit['cards'] if c['q'] == q and c['parts'] == parts)
+
+
+class JcWoodTechnologyCensusTest(unittest.TestCase):
+    def test_2026_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_wood_technology('jc-wood-technology', 2026, 'common')
+        self.assertEqual(total, 120)
+        self.assertEqual(len(keys), 36)
+        self.assertEqual(sorted({q for q, _, _ in keys}), [1, 2, 3, 4])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (4, 'd')), ['i', 'ii', 'iii', 'iv'])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2026-cl-paper.pdf'))
+
+    def test_2026_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2026)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 36)
+        self.assertEqual(sum(c['totalMarks'] for c in cards), 120)
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-wood-technology.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2026], sorted(cards, key=lambda c: c['id']))
+
+    def test_a_tick_the_scheme_does_not_print_is_refused(self):
+        def says(sit):
+            card(sit, 2, ['d-i'])['tick']['says'][0] = 'True'
+        def alt(sit):
+            c = card(sit, 2, ['d-i'])
+            c['answerPicture']['alt'] = c['answerPicture']['alt'].replace('plastic: False.', 'plastic: True.')
+        for tamper in (says, alt):
+            self.assertTrue(build_tampered(2026, tamper), tamper.__name__)
+
+    def test_a_mark_a_word_or_a_label_not_printed_is_refused(self):
+        def marks(sit):
+            card(sit, 3, ['d'])['rows'][0]['marks'] += 1
+        def words(sit):
+            card(sit, 3, ['d'])['text'][0] += ' Draw it twice.'
+        def label(sit):
+            card(sit, 1, ['b-i'])['labels']['labelKey'][1]['meaning'] = 'Pith'
+        for tamper in (marks, words, label):
+            self.assertTrue(build_tampered(2026, tamper), tamper.__name__)
+
+
+if __name__ == '__main__':
+    unittest.main()

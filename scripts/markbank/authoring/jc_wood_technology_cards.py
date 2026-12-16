@@ -1,0 +1,416 @@
+#!/usr/bin/env python3
+"""Junior Cycle Wood Technology: cards for one sitting, from the paper, the scheme and a sitting file.
+
+    python3 scripts/markbank/authoring/jc_wood_technology_cards.py 2026 [--check]
+
+The sitting file (jc-wood-technology-sittings/<year>.json) says how each printed part is carded: which printed
+pictures go with it (cut whole from the paper, labels and all), the scheme's marking points for it, the scheme's own
+sketch or ticked table that answers it (held back until the reveal) and where it is filed in the Topic Atlas. Nothing
+in it is trusted: every line of a card's question is looked for in the paper's own text, every answer in the
+scheme's, a ticked answer is read off the scheme's own ticks, and the marks must add up per question to the scheme's
+totals and to the paper's printed total. A card that fails any of these is refused and nothing is written.
+
+Marks are the scheme's as printed: "(1 each)" moves in ones; "(2 + 4)" is the first point at 2 and the second at 4,
+in the printed order; a design graded in levels gives only the levels' marks. Nothing finer is made up.
+
+Writes scripts/markbank/authored/jc-wood-technology.json (the sitting's cards replaced), the scheme's answer pictures
+and their entries in components/MarkBank/figures-jc-wood-technology.json, the Topic Atlas filings for the cards the
+deck build kept, and the sitting's entries in the Paper Trail topic tags (the English paper and, where Paper Trail
+holds it, the Irish version of the same paper). Run it again after build-deck.mjs so the filings follow the built deck.
+"""
+import hashlib
+import json
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fitz  # noqa: E402
+import jc_wood_technology_paper as P  # noqa: E402
+
+ROOT = P.ROOT
+SUBJECT = P.SUBJECT
+DECK = os.path.join(ROOT, f'scripts/markbank/authored/{SUBJECT}.json')
+FILINGS = os.path.join(ROOT, f'scripts/atlas-model/filings/{SUBJECT}.json')
+TAGS = os.path.join(ROOT, f'scripts/paper-trail/topic-tags/tags/{SUBJECT}.json')
+BUILT = os.path.join(ROOT, f'components/MarkBank/cards/{SUBJECT}/common.ts')
+FIGURES = os.path.join(ROOT, f'components/MarkBank/figures-{SUBJECT}.json')
+SITTINGS = os.path.join(os.path.dirname(os.path.abspath(__file__)), f'{SUBJECT}-sittings')
+CORPUS = os.path.join(ROOT, 'paper-trail-corpus/exampapers')
+SEP = ' — '
+ATTRIBUTION = 'As printed in the SEC Junior Cycle Wood Technology {year} Common Level paper — © State Examinations Commission.'
+NOTE = 'The picture as the examination printed it, with its labels.'
+DPI = 200          # an answer picture's resolution: the scheme sketches in fine lines
+DARK = 120         # a tick pixel: every channel below this (the scheme's ticks are black)
+ASKS = re.compile(r'(Name|State|Give|List|Describe|Draw|Complete|Indicate|Use|Using|With)\b')
+
+
+def norm(text):
+    """schemeText.mjs normalise(), with the tick and the subscripts the cards show read as the text layer has them."""
+    text = text.replace('', '✓').replace('₁', '1').replace('₂', '2').lower()
+    text = re.sub(r'[‐-―]', '-', text)
+    return re.sub(r'[^a-z0-9Ā-ſЀ-ӿ]+', '', text)
+
+
+def topics():
+    """The strands' topics; the old placeholder (-0-0) stays in curriculum.ts only for the older sittings' tags."""
+    src = open(os.path.join(ROOT, 'curriculum.ts')).read()
+    ids = set(re.findall(rf'"id": "({SUBJECT}-\d+-\d+)"', src)) - {f'{SUBJECT}-0-0'}
+    return sorted(ids, key=lambda t: [int(x) for x in t.split('-')[3:]])
+
+
+def paper_forms(year):
+    """The paper's text in reading order, and without a picture's own letters (which sit among the lines)."""
+    lines = P.lines(year)
+    return [''.join(norm(t) for (_, _, _, _, t) in lines),
+            ''.join(norm(t) for (_, _, _, _, t) in lines if len(norm(t)) > 3)]
+
+
+def scheme_forms(year):
+    md = open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl.md')).read()
+    md = re.sub(r'^## Page \d+\s*$', '', md, flags=re.M)
+    no_lone = '\n'.join(line for line in md.split('\n') if not re.fullmatch(r'\s*\d{1,3}\s*', line))
+    # The marks column printed on an answer's line ("• Brushing 2 marks").
+    no_column = re.sub(r'[ \t]+\d{1,3} marks?[ \t]*$', '', no_lone, flags=re.M)
+    return [norm(md), norm(no_lone), norm(no_column)]
+
+
+def found(text, forms):
+    n = norm(text)
+    return bool(n) and any(n in f for f in forms)
+
+
+def fractions(box, w, h):
+    x0, y0, x1, y1 = box
+    return [round(x0 / w, 4), round(y0 / h, 4), round(x1 / w, 4), round(y1 / h, 4)]
+
+
+def source_material(year, src, doc):
+    r = doc[src['p'] - 1].rect
+    region = {'p': src['p'], 'r': fractions(src['box'], r.width, r.height)}
+    if src.get('h'):
+        region['h'] = [fractions(hole, r.width, r.height) for hole in src['h']]
+    return {'kind': 'source-illustration', 'label': 'Image', 'title': src['title'], 'pages': [src['p']],
+            'regions': [region], 'attribution': ATTRIBUTION.format(year=year), 'presentationNote': NOTE}
+
+
+def slug(text, words=4):
+    stop = {'the', 'a', 'an', 'of', 'to', 'in', 'and', 'or', 'by', 'for', 'is', 'are', 'one', 'two', 'this', 'from',
+            'on', 'that', 'how', 'with', 'its', 'give', 'name', 'state', 'list', 'describe'}
+    kept = [w for w in re.findall(r'[a-z0-9]+', text.lower().replace('’', '')) if w not in stop]
+    return '-'.join(kept[:words])
+
+
+def make_row(spec, ids):
+    kind = spec['kind']
+    base = slug(spec['verbatim'].split(SEP)[0]) or kind
+    rid, n = base, 2
+    while rid in ids:
+        rid, n = f'{base}-{n}', n + 1
+    ids.add(rid)
+    row = {'id': rid, 'kind': kind, 'verbatim': spec['verbatim']}
+    if kind == 'anyN':
+        # "(2 + 4)": the points at their printed values, in the printed order (desk, 16 Dec 2026).
+        g = dict(spec['group'])
+        steps = g.get('perOptionSteps')
+        if steps:
+            assert len(steps) == g['claimMax'] and g['perOption'] == steps[0], spec['verbatim']
+        row['marks'] = sum(steps) if steps else g['claimMax'] * g['perOption']
+        if spec.get('openList'):
+            # The scheme's "Any other appropriate …" (or its list running on "…").
+            row['openList'] = True
+        row['group'] = g
+    else:
+        row['marks'] = spec['marks']
+    if spec.get('contextNote'):
+        row['contextNote'] = '\n'.join(spec['contextNote'])
+    if spec.get('each'):
+        # "(1 each)": the row moves in its printed unit.
+        assert spec['marks'] % spec['each'] == 0, spec['verbatim']
+        row['permittedMarks'] = list(range(0, spec['marks'] + 1, spec['each']))
+    elif spec.get('steps'):
+        # A design graded in levels: only the levels' marks.
+        row['permittedMarks'] = list(spec['steps'])
+    if spec.get('route'):
+        row['route'] = spec['route']
+    if spec.get('ask'):
+        row['ask'] = True
+    return row
+
+
+def part_key(lf):
+    return '-'.join(x for x in (lf['label'], lf['roman']) if x)
+
+
+def paren(p):
+    return ''.join(f'({x})' for x in p.split('-') if x)
+
+
+def card_id(year, q, parts):
+    if len(parts) > 1 and all('-' in p for p in parts) and len({p.split('-')[0] for p in parts}) == 1:
+        return f'{SUBJECT}-{year}-cl-q{q}-{parts[0]}-' + '-'.join(p.split('-')[1] for p in parts[1:])
+    return f'{SUBJECT}-{year}-cl-q{q}-' + '-'.join(parts)
+
+
+def card_ref(year, q, parts):
+    if len(parts) == 1:
+        return f'{year} CL Q{q}{paren(parts[0])}'
+    return f'{year} CL Q{q}{paren(parts[0])}–({parts[-1].split("-")[-1]})'
+
+
+def scheme_ticks(year, page, grid):
+    """The scheme's ticks, top to bottom: for each row of the sitting file's grid (page points), the column whose
+    cell holds the tick. The ticks are printed in black inside a picture, so they are counted as dark pixels."""
+    doc = fitz.open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl.pdf'))
+    pg = doc[page - 1]
+
+    def ink(x0, y0, x1, y1):
+        pix = pg.get_pixmap(dpi=300, clip=fitz.Rect(x0, y0, x1, y1))
+        s, n = pix.samples, pix.n
+        return sum(1 for i in range(0, len(s), n) if max(s[i:i + 3]) < DARK)
+    said = []
+    for y0, y1 in grid['rows']:
+        counts = {name: ink(x0, y0, x1, y1) for name, (x0, x1) in grid['cols'].items()}
+        best = max(counts, key=counts.get)
+        rest = max([v for k, v in counts.items() if k != best], default=0)
+        said.append(best if counts[best] > 50 and counts[best] > 4 * rest else None)
+    return said
+
+
+def build(year):
+    sit = json.load(open(os.path.join(SITTINGS, f'{year}.json')))
+    leaves = P.summary(year)['leaves']
+    leaf = {(int(lf['q']), part_key(lf)): lf for lf in leaves}
+    pforms, sforms = paper_forms(year), scheme_forms(year)
+    known = set(topics())
+    paper = fitz.open(P.paper_path(year))
+    cards, refusals, seen = [], [], []
+    per_q = {}
+    ticks = {}
+    for spec in sit['cards']:
+        q, parts = spec['q'], spec['parts']
+        qs = sit['questions'][str(q)]
+        cid, ref = card_id(year, q, parts), card_ref(year, q, parts)
+        for p in parts:
+            if (q, p) not in leaf:
+                refusals.append(f'{cid}: Q{q}{paren(p)} is not a printed part')
+            seen.append((q, p))
+        qtext = '\n'.join(spec['text'])
+        # The question's introduction first, then the part's own lead-in. Wood is not yet in stemText.ts's
+        # stemKeepsPrintedBreaks, so the card shows them as one paragraph (NOTES.md).
+        stem = [line for key in spec.get('stem', []) for line in sit['stems'][key]]
+        for line in spec['text'] + stem:
+            if not found(line.lstrip('• '), pforms):
+                refusals.append(f'{cid}: not in the paper: {line[:90]}')
+        ids, rows = set(), []
+        for r in spec['rows']:
+            row = make_row(r, ids)
+            if r.get('ask'):
+                # The part's own words, answered by the scheme's own picture (a ticked table, a sketch).
+                if norm(r['verbatim']) not in norm(qtext) or not spec.get('answerPicture'):
+                    refusals.append(f'{cid}: an ask row must be the card\'s own words, answered by the scheme\'s picture')
+            else:
+                claims = list(r['group']['options']) if r['kind'] == 'anyN' else [r['verbatim']]
+                claims += r.get('contextNote', [])
+                for c in claims:
+                    if not found(c, sforms):
+                        refusals.append(f'{cid}: not in the scheme: {c[:90]}')
+            rows.append(row)
+        if spec.get('choices'):
+            opts = spec['choices']
+            if spec['text'][-len(opts):] != opts:
+                refusals.append(f'{cid}: the options are not the last lines of the question')
+            if len(rows) != 1 or rows[0]['verbatim'] not in opts:
+                refusals.append(f'{cid}: the answer {rows[0]["verbatim"]} is not one of the options')
+        if spec.get('tick'):
+            t = spec['tick']
+            if t['p'] not in ticks:
+                ticks[t['p']] = scheme_ticks(year, t['p'], sit['tickGrids'][str(t['p'])])
+            said = ticks[t['p']]
+            if said != t['says']:
+                refusals.append(f'{cid}: the scheme ticks {said}, the card says {t["says"]}')
+            elif spec.get('choices'):
+                # A tick against one of the printed options: the ticked line is the card's answer.
+                marked = [i for i, s in enumerate(said) if s]
+                if len(marked) != 1 or spec['choices'][marked[0]] != rows[0]['verbatim']:
+                    refusals.append(f'{cid}: the scheme ticks line {marked}, the card answers {rows[0]["verbatim"]}')
+            else:
+                # One ask row a printed line: the picture's description gives each line's ticked column.
+                asks = [r for r in rows if r.get('ask')]
+                alt = (spec.get('answerPicture') or {}).get('alt', '')
+                if len(asks) != len(said) or any(f'{r["verbatim"]}: {s}.' not in alt for r, s in zip(asks, said)):
+                    refusals.append(f'{cid}: the answer picture\'s description does not give the scheme\'s ticks')
+        total = sum(r['marks'] for r in rows if not r.get('route') or r.get('route') == 'a')
+        per_q[q] = per_q.get(q, 0) + total
+        if spec['topic'] not in known:
+            refusals.append(f'{cid}: unknown topic {spec["topic"]}')
+        card = {'id': cid, 'subjectId': SUBJECT, 'year': year, 'level': 'common', 'section': f'Q{q}', 'questionRef': ref,
+                'topicId': spec['topic'], 'conceptId': f'{SUBJECT}-{spec["concept"]}', 'questionText': qtext}
+        if spec.get('choices'):
+            card['questionChoices'] = spec['choices']
+        if spec.get('stem'):
+            card['stem'] = '\n\n'.join('\n'.join(sit['stems'][key]) for key in spec['stem'])
+        labels = spec.get('labels')
+        if labels:
+            # A picture whose letters the part names travels as the question figure with the key to its letters
+            # (a source region cannot carry one); it is not shown again as a source.
+            card.update({'questionFigureKey': paper_key(year, q, parts), 'questionFigureIncludesPrompt': False,
+                         'labelKey': labels['labelKey']})
+            if labels['source'] not in spec['sources']:
+                refusals.append(f'{cid}: the lettered picture {labels["source"]} is not one of the card\'s sources')
+            for k in labels['labelKey']:
+                if not found(k['meaning'], sforms):
+                    refusals.append(f'{cid}: label meaning not in the scheme: {k["meaning"]}')
+        srcs = [source_material(year, qs['sources'][s], paper) for s in spec['sources']
+                if not labels or s != labels['source']]
+        if srcs:
+            card['sourceMaterial'] = srcs[0]
+        if len(srcs) > 1:
+            card['additionalSourceMaterials'] = srcs[1:]
+        card.update({'kind': 'question', 'totalMarks': total, 'tariffModel': {'kind': 'fixed'}, 'rows': rows,
+                     'schemePages': spec['schemePages']})
+        if spec.get('answerPicture'):
+            # The scheme's own sketch or ticked table, shown after the reveal.
+            card['figureKey'] = answer_key(year, q, parts)
+        gates = ['paper-text-lift', 'scheme-text-lift', 'printed-tariff']
+        if len(parts) > 1:
+            gates += ['wording-join', 'parts-joined']
+        card['qa'] = {'gates': gates, 'humanReviewedBy': 'agent-verified', 'humanReviewedAt': '2026-12-16'}
+        cards.append(card)
+    missing = sorted(set(leaf) - set(seen))
+    twice = sorted({k for k in seen if seen.count(k) > 1})
+    if missing:
+        refusals.append(f'printed parts with no card: {missing}')
+    if twice:
+        refusals.append(f'parts carded twice: {twice}')
+    for q, qs in sit['questions'].items():
+        if per_q.get(int(q)) != qs['schemeTotal']:
+            refusals.append(f'Q{q}: cards total {per_q.get(int(q))}, scheme {qs["schemeTotal"]}')
+    printed = P.cover_total(year)
+    if sum(per_q.values()) != printed:
+        refusals.append(f'cards total {sum(per_q.values())}, paper prints {printed}')
+    return sit, cards, refusals
+
+
+def update_tags(year, cards):
+    """The English paper's entry, and the same topics on the Irish version of the paper where Paper Trail holds it
+    (the same questions, set in Irish): both replace the sitting's old entries."""
+    tags = json.load(open(TAGS)) if os.path.exists(TAGS) else []
+    tags = [t for t in tags if t['year'] != year]
+    qs = []
+    for q in sorted({int(c['section'][1:]) for c in cards}):
+        counts = {}
+        for c in cards:
+            if c['section'] == f'Q{q}':
+                counts[c['topicId']] = counts.get(c['topicId'], 0) + c['totalMarks']
+        ranked = sorted(counts, key=lambda t: (-counts[t], t))
+        item = {'n': str(q), 'primary': ranked[0]}
+        if len(ranked) > 1:
+            item['secondary'] = ranked[1]
+        qs.append(item)
+    for lang in ('ev', 'iv'):
+        fileid = P.fileid(year)[:-2] + lang.upper()
+        if lang == 'iv' and not os.path.exists(os.path.join(CORPUS, str(year), f'{fileid}.pdf')):
+            continue
+        tags.append({'subjectId': SUBJECT, 'level': 'common', 'lang': lang, 'year': year, 'fileid': f'{fileid}.pdf',
+                     'paperKey': 'single', 'q': [dict(item) for item in qs]})
+    tags.sort(key=lambda t: (t['year'], t['lang']))
+    return tags
+
+
+def update_filings(year, cards):
+    if os.path.exists(FILINGS):
+        fil = json.load(open(FILINGS))
+    else:
+        fil = {'v': 1, 'subject': SUBJECT,
+               'headingSource': f'curriculum.ts {SUBJECT} outline (Junior Cycle Wood Technology: strands of the specification)',
+               'groups': [{'id': f'{SUBJECT}-common', 'level': 'common', 'label': 'Common Level', 'topics': topics()}],
+               'asks': {}}
+    for group in fil['groups']:
+        group['topics'] = topics()
+    built = set(re.findall(r'\bid: "([^"]+)"', open(BUILT).read())) if os.path.exists(BUILT) else set()
+    fil['asks'] = {k: v for k, v in fil['asks'].items() if f'-{year}-cl-' not in k}
+    for c in cards:
+        if c['id'] in built:
+            fil['asks'][c['id']] = [[c['topicId']], 'r1']
+    fil['asks'] = dict(sorted(fil['asks'].items()))
+    return fil
+
+
+def answer_key(year, q, parts):
+    return f'{SUBJECT}-{year}-CL-scheme-q{q}-' + '-'.join(parts)
+
+
+def paper_key(year, q, parts):
+    return f'{SUBJECT}-{year}-CL-paper-q{q}-' + '-'.join(parts)
+
+
+def save(rel, pix):
+    os.makedirs(os.path.join(ROOT, 'public', os.path.dirname(rel)), exist_ok=True)
+    pix.save(os.path.join(ROOT, 'public', rel))
+    return hashlib.md5(open(os.path.join(ROOT, 'public', rel), 'rb').read()).hexdigest()
+
+
+def answer_pictures(year, sit):
+    """Cut each answer picture from the scheme page, and each lettered question picture from the paper, and record
+    them in the subject's figure manifest."""
+    manifest = json.load(open(FIGURES)) if os.path.exists(FIGURES) else {}
+    manifest = {k: v for k, v in manifest.items() if v.get('year') != year}
+    with fitz.open(P.paper_path(year)) as doc:
+        for spec in sit['cards']:
+            labels = spec.get('labels')
+            if not labels:
+                continue
+            key = paper_key(year, spec['q'], spec['parts'])
+            src = sit['questions'][str(spec['q'])]['sources'][labels['source']]
+            rel = f'exam-figures/{SUBJECT}/markbank/{key}.png'
+            md5 = save(rel, doc[src['p'] - 1].get_pixmap(dpi=DPI, clip=fitz.Rect(*src['box'])))
+            manifest[key] = {'src': '/' + rel, 'md5': md5, 'alt': labels['alt'],
+                             'lettersVisible': [k['letter'] for k in labels['labelKey']], 'labelMeanings': [],
+                             'questionRef': card_ref(year, spec['q'], spec['parts']), 'year': year, 'level': 'common',
+                             'attribution': f'SEC Junior Cycle Wood Technology {year} Common Level examination paper — © State Examinations Commission'}
+    with fitz.open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl.pdf')) as doc:
+        for spec in sit['cards']:
+            pic = spec.get('answerPicture')
+            if not pic:
+                continue
+            key = answer_key(year, spec['q'], spec['parts'])
+            rel = f'exam-figures/{SUBJECT}/markbank/{key}.png'
+            pix = doc[pic['p'] - 1].get_pixmap(dpi=pic.get('dpi', DPI), clip=fitz.Rect(*pic['box']))
+            k = pic.get('dpi', DPI) / 72
+            for hx0, hy0, hx1, hy1 in pic.get('h', []):
+                # Print of another part inside the box: painted white, as a source hole is (page pixels: pix.irect).
+                hole = fitz.IRect(int(hx0 * k), int(hy0 * k), int(hx1 * k) + 1, int(hy1 * k) + 1) & pix.irect
+                pix.set_rect(hole, (255, 255, 255))
+            md5 = save(rel, pix)
+            manifest[key] = {'src': '/' + rel, 'md5': md5, 'alt': pic['alt'], 'solution': True, 'lettersVisible': [],
+                             'labelMeanings': [], 'questionRef': card_ref(year, spec['q'], spec['parts']), 'year': year,
+                             'level': 'common', 'schemePage': pic['p'],
+                             'attribution': f'SEC Junior Cycle Wood Technology {year} Common Level marking scheme — © State Examinations Commission'}
+    return dict(sorted(manifest.items()))
+
+
+def dump(obj):
+    return json.dumps(obj, ensure_ascii=False, indent=1) + '\n'
+
+
+def main():
+    year = int(sys.argv[1])
+    sit, cards, refusals = build(year)
+    for r in refusals:
+        print('REFUSED', r)
+    print(f'{year}: {len(cards)} cards, {sum(c["totalMarks"] for c in cards)} marks, {len(refusals)} refusals')
+    if refusals or '--check' in sys.argv:
+        sys.exit(1 if refusals else 0)
+    old = json.load(open(DECK)) if os.path.exists(DECK) else []
+    deck = sorted([c for c in old if c['year'] != year] + cards, key=lambda c: (-c['year'], c['id']))
+    writes = [(DECK, deck), (FILINGS, update_filings(year, cards)), (TAGS, update_tags(year, cards)),
+              (FIGURES, answer_pictures(year, sit))]
+    for path, obj in writes:
+        with open(path, 'w') as f:
+            f.write(dump(obj) if path != TAGS else dump(obj).rstrip('\n'))
+    print('wrote', *(os.path.relpath(p, ROOT) for p, _ in writes))
+
+
+if __name__ == '__main__':
+    main()

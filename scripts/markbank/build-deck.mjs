@@ -201,6 +201,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-history',
     blocked: new Set(),
   },
+  'jc-wood-technology': {
+    title: 'Junior Cycle Wood Technology',
+    specVersion: 'jc-wood-technology-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Wood Technology specification.\n * One Common Level paper a sitting; nearly every question has a picture.',
+    figureDir: 'public/exam-figures/jc-wood-technology',
+    blocked: new Set(),
+  },
   chemistry: {
     title: 'Chemistry',
     /* The syllabus examined before the 2027 redevelopment. Named by what it is

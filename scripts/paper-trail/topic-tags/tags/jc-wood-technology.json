@@ -214,5 +214,65 @@
     "primary": "jc-wood-technology-0-0"
    }
   ]
+ },
+ {
+  "subjectId": "jc-wood-technology",
+  "level": "common",
+  "lang": "ev",
+  "year": 2026,
+  "fileid": "JC126CLP000EV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-wood-technology-3-0",
+    "secondary": "jc-wood-technology-1-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-wood-technology-1-0",
+    "secondary": "jc-wood-technology-3-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-wood-technology-1-0",
+    "secondary": "jc-wood-technology-2-0"
+   },
+   {
+    "n": "4",
+    "primary": "jc-wood-technology-1-0",
+    "secondary": "jc-wood-technology-3-0"
+   }
+  ]
+ },
+ {
+  "subjectId": "jc-wood-technology",
+  "level": "common",
+  "lang": "iv",
+  "year": 2026,
+  "fileid": "JC126CLP000IV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-wood-technology-3-0",
+    "secondary": "jc-wood-technology-1-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-wood-technology-1-0",
+    "secondary": "jc-wood-technology-3-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-wood-technology-1-0",
+    "secondary": "jc-wood-technology-2-0"
+   },
+   {
+    "n": "4",
+    "primary": "jc-wood-technology-1-0",
+    "secondary": "jc-wood-technology-3-0"
+   }
+  ]
  }
 ]
