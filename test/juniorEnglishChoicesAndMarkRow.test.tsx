@@ -3,6 +3,8 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import SessionScreen, { textBeforeChoices } from '../components/MarkBank/SessionScreen';
 import FrenchRubricPanel from '../components/MarkBank/FrenchRubricPanel';
 import { CARDS as JC_ENGLISH_ORDINARY } from '../components/MarkBank/cards/jc-english/ordinary';
+import { CARDS as JC_IRISH_HIGHER } from '../components/MarkBank/cards/jc-irish/higher';
+import { CARDS as JC_IRISH_ORDINARY } from '../components/MarkBank/cards/jc-irish/ordinary';
 import { FRENCH_READING_CARDS } from '../components/MarkBank/cards/french/reading';
 import type { FrenchCriterion, FrenchRubric, SecRubricCard } from '../types/markBank';
 
@@ -32,6 +34,25 @@ describe('tick-box options on Junior Cycle English cards', () => {
   it('leaves a text with no trailing option lines whole', () => {
     expect(textBeforeChoices('Is this true?\nTrue\nFalse', ['True', 'False'])).toBe('Is this true?');
     expect(textBeforeChoices('One line only', ['True', 'False'])).toBe('One line only');
+  });
+});
+
+describe('tick-box options on Junior Cycle Irish cards', () => {
+  const ticks = [...JC_IRISH_HIGHER, ...JC_IRISH_ORDINARY].filter(card => card.questionChoices);
+
+  it('draws the options of every tick question as choices, each printed once', () => {
+    expect(ticks.length).toBeGreaterThanOrEqual(27);
+    for (const card of ticks) {
+      const options = card.questionChoices!;
+      const asked = textBeforeChoices(card.questionText, options).split('\n');
+      expect(card.questionText.split('\n').length - asked.length, card.id).toBe(options.length);
+      session(card);
+      const choices = screen.getByRole('group', { name: 'Select one answer' });
+      expect(within(choices).getAllByRole('radio'), card.id).toHaveLength(options.length);
+      for (const option of options) expect(within(choices).getAllByText(option), card.id).toHaveLength(1);
+      for (const option of options) expect(asked, card.id).not.toContain(option);
+      cleanup();
+    }
   });
 });
 
