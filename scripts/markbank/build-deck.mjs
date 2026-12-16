@@ -1316,7 +1316,12 @@ function brokenGlyphs(text) {
   // A Music scheme prints the forte dynamic as "ƒ" (U+0192), and its text
   // layer carries it so ("sudden ƒ", 2022 OL Q3(c)): a sign of the subject,
   // not a broken glyph. Music only; every other deck is checked as before.
-  const hits = (text.match(BROKEN) ?? []).filter(ch => !REAL.test(ch) && !(SUBJECT_ID === 'music' && ch === 'ƒ'));
+  // The 2022 Higher Junior Cycle Irish paper closes 'Amhrán Tí' (p7, Q4(b))
+  // with U+055A, which Calibri draws as its own glyph 6722 (rendered: a right
+  // single quote): the SEC's document holds the character itself, as Croatian's
+  // U+01C3 does. Junior Cycle Irish only; every other deck is checked as before.
+  const hits = (text.match(BROKEN) ?? []).filter(ch => !REAL.test(ch) && !(SUBJECT_ID === 'music' && ch === 'ƒ')
+    && !(SUBJECT_ID === 'jc-irish' && ch === '\u055A'));
   if (!hits.length) return null;
   const uniq = [...new Set(hits)];
   return `${hits.length} unreadable glyph(s) from a broken font subset, e.g. `
@@ -2404,8 +2409,14 @@ for (const c of cards) {
       // layer. It traces when each half does; a whole option still traces as
       // it always did.
       const halves = r.kind === 'anyN' ? String(claim).split(/\s—\s/) : [];
+      // Junior Cycle Irish's 2022 Higher scheme prints a tick answer's mark
+      // note at the end of the first of its two lines ("... do scoláirí = 6
+      // mharc √ / mar nach raibh ...", Q4(a)), so the answer is never
+      // contiguous. For jc-irish only, a point also traces in the scheme with
+      // its printed mark notes ("6 mharc") lifted out.
       if (!claimMatches(scheme, claim)
-        && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))) {
+        && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))
+        && !(SUBJECT_ID === 'jc-irish' && claimMatches(scheme.replace(/\d+mh?arc/g, ''), claim))) {
         untraceable.push(claim);
       }
     }

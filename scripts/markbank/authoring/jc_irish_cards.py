@@ -251,8 +251,11 @@ def build(year):
             for i, r in enumerate(c['rows'], 1):
                 rid = f'{address}-{i}'
                 if r['t'] == 'point':
-                    lifted(r['v'], level, 'scheme', f'{cid} row')
-                    row = {'id': rid, 'kind': 'point', 'verbatim': r['v'], 'marks': r['m']}
+                    # v is the scheme's answer as printed, or a list of its pieces when the scheme welds a
+                    # mark note into the middle of it (2022 Higher Q4(a)); each piece is lifted on its own.
+                    v = lifted(r['v'], level, 'scheme', f'{cid} row')
+                    row = {'id': rid, 'kind': 'point', 'verbatim': r['v'] if isinstance(r['v'], str) else v,
+                           'marks': r['m']}
                     if r.get('note'):
                         if not r.get('own'):
                             lifted(r['note'], level, 'paper', f'{cid} row note')

@@ -5,7 +5,8 @@ Junior Cycle Irish (Gaeilge T2): read a question paper into the asks it prints (
     python3 scripts/markbank/authoring/jc_irish_paper.py 2026 higher [--json]
 
 The denominator is the paper. Every printed ask is a leaf:
-  - a lettered part, (a) to (i), under a numbered "Ceist N"; or
+  - a lettered part, (a) to (j), under a numbered "Ceist N" (Ordinary 2022
+    Ceist 6 runs to (j)); or
   - the numbered question itself when it prints no lettered part (2026 Higher
     Ceist 6, Ordinary Ceist 5 and 9). Counting "(a)" labels alone misses these.
 Numbered items inside a part ("(i) Bíonn Electric Picnic ar siúl ...", the
@@ -44,7 +45,7 @@ SECTION = re.compile(r'^Roinn ([AB])$')
 SECTION_MARKS = re.compile(r'^(\d+) marc$')
 QUESTION = re.compile(r'^Ceist (\d+)$')
 MARKS = re.compile(r'^\((\d+) m(?:h)?arc\)$')
-LABEL = re.compile(r'^\(([a-i])\)\s*(.*)$')
+LABEL = re.compile(r'^\(([a-j])\)\s*(.*)$')
 ITEM = re.compile(r'^\((i|ii|iii|iv|v|vi|vii|viii)\)\s*(.*)$')
 FURNITURE = re.compile(r'^(Scrúdú Deiridh na Sraithe Sóisearaí, \d{4}|Gaeilge T2 - (Ard|Gnáth)leibhéal|\d{1,2})$')
 MARGIN = 65  # a part label sits at x 57; an item inside a part at x 71 or 85

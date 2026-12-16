@@ -3887,4 +3887,1001 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The pictures this question asks about, as the examination printed them."
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q4-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-cuir-iul-fior-breagach-habairti-leanas",
+    section: "B", questionRef: "2022 OL Q4(a)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cuir in iúl cé acu fíor nó bréagach atá na habairtí seo a leanas.\nCuir tic (✓) sa bhosca ceart.\n(i) Tá an siopa seo suite i gCorcaigh.\n(ii) Níl fóin phóca ar díol sa siopa.\n(iii) Tá caife ar díol sa siopa seo.\n(iv) Tá ríomhairí glúine ar díol ar €250.\n(v) Tá lacáiste 50% ar fáil.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q4-a-1", kind: "point", verbatim: "Fíor", marks: 2, contextNote: "(i) Tá an siopa seo suite i gCorcaigh." },
+    { id: "q4-a-2", kind: "point", verbatim: "Bréagach", marks: 2, contextNote: "(ii) Níl fóin phóca ar díol sa siopa." },
+    { id: "q4-a-3", kind: "point", verbatim: "Bréagach", marks: 2, contextNote: "(iii) Tá caife ar díol sa siopa seo." },
+    { id: "q4-a-4", kind: "point", verbatim: "Bréagach", marks: 2, contextNote: "(iv) Tá ríomhairí glúine ar díol ar €250." },
+    { id: "q4-a-5", kind: "point", verbatim: "Fíor", marks: 2, contextNote: "(v) Tá lacáiste 50% ar fáil." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "SplancTeic Chorcaí",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084,
+                            0.1603,
+                            0.9156,
+                            0.5796
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 6: www.currys.ie. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q4-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-luaigh-sampla-den-chabhair-fail-dhara",
+    section: "B", questionRef: "2022 OL Q4(b)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Luaigh sampla amháin den chabhair atá ar fáil ó Dhara Ó Sé.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q4-b-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":5,"options":["ríomhaire a chur ag obair","ceangal idirlín a shocrú","ríomhphoist a fháil","ríomhphoist a sheoladh","Zoom a úsáid","TikTok a úsáid"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "SplancTeic Chorcaí",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084,
+                            0.1603,
+                            0.9156,
+                            0.5796
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 6: www.currys.ie. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q4-c", topicId: "jc-irish-0-1", conceptId: "jc-irish-feidir-tuilleadh-eolais-fhail",
+    section: "B", questionRef: "2022 OL Q4(c)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Conas is féidir tuilleadh eolais a fháil?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q4-c-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":5,"options":["Facebook","www.splancteicchorcai.com"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "SplancTeic Chorcaí",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084,
+                            0.1603,
+                            0.9156,
+                            0.5796
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 6: www.currys.ie. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level, p.11 — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q5", topicId: "jc-irish-0-3", conceptId: "jc-irish-leigh-fogra-scriobh-teachtaireacht-chuig-cara",
+    section: "B", questionRef: "2022 OL Q5",
+    questionText: "Léigh an fógra seo.\nScríobh teachtaireacht chuig cara leat ag insint dó/di faoi chuairt Sam Bennett ar an siopa.\nTabhair cuireadh dó/di teacht leat chun bualadh leis.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "teachtaireacht",
+                      "label": "Leibhéal na bhfreagraí",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [17,18,19,20],
+                                  "guidance": [
+                                        "Is léir go bhfuil cuireadh á thabhairt ag an iarrthóir sa teachtaireacht atá bunaithe ar an bhfógra thuas",
+                                        "4 phointe luaite",
+                                        "Tuiscint shoiléir léirithe",
+                                        "Tagairtí maithe don bhfógra",
+                                        "Smaointe forbartha go maith",
+                                        "Cumas maith maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [10,11,12,13,14,15,16],
+                                  "guidance": [
+                                        "Scríbhneoireacht mheasartha: stór focal measartha",
+                                        "3-4 phointe luaite",
+                                        "Tuiscint réasúnta léirithe",
+                                        "Tagairtí don bhfógra",
+                                        "Smaointe measartha",
+                                        "Cumas measartha maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9],
+                                  "guidance": [
+                                        "1-4 phointe luaite",
+                                        "Iarracht ar achoimre ar na pointí",
+                                        "Eolas bearnach nó míchruinn nó lochtach",
+                                        "Cumas lag maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the grid it prints: pick the one band that fits your whole message, then a mark inside it."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Fógra",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.089,
+                            0.1164,
+                            0.9039,
+                            0.3682
+                      ]
+                }
+          ],
+          "attribution": "An íomhá ar leathanach 7: www.irishtimes.com. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q6-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-sort-aite-beili-bhaile",
+    section: "B", questionRef: "2022 OL Q6(a)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén sórt áite ‘Béilí sa Bhaile’?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-a-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":3,"options":["Bialann","siopa bia","comhlacht lónadóireachta"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Béilí sa Bhaile",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.919,
+                            0.6805
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.thetaste.ie. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q6-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-dtabharfaidh-beili-bhaile-bia-cuir-tic",
+    section: "B", questionRef: "2022 OL Q6(b)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cá dtabharfaidh 'Béilí sa Bhaile' an bia?\nCuir tic (✓) leis an bhfreagra ceart.\nChuig do theach\nChuig an scoil\nChuig an trá",
+    questionChoices: ["Chuig do theach","Chuig an scoil","Chuig an trá"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-b-1", kind: "point", verbatim: "Chuig do theach", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Béilí sa Bhaile",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.919,
+                            0.6805
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.thetaste.ie. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q6-c", topicId: "jc-irish-0-1", conceptId: "jc-irish-deirtear-phraghas-bhia-ait-cuir-tic",
+    section: "B", questionRef: "2022 OL Q6(c)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cad a deirtear faoi phraghas an bhia san áit seo?\nCuir tic (✓) leis an bhfreagra ceart.\nTá na praghsanna saor.\nTá na praghsanna daor.\nTá na praghsanna réasúnta.",
+    questionChoices: ["Tá na praghsanna saor.","Tá na praghsanna daor.","Tá na praghsanna réasúnta."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-c-1", kind: "point", verbatim: "Tá na praghsanna réasúnta.", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Béilí sa Bhaile",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.919,
+                            0.6805
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.thetaste.ie. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q6-d", topicId: "jc-irish-0-1", conceptId: "jc-irish-praghas-iasc-scealloga-cuir-tic-bhfreagra",
+    section: "B", questionRef: "2022 OL Q6(d)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén praghas atá ar 'Iasc agus Sceallóga'?\nCuir tic (✓) leis an bhfreagra ceart.\n€6.99\n€7.99\n€8.99",
+    questionChoices: ["€6.99","€7.99","€8.99"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-d-1", kind: "point", verbatim: "€6.99", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Béilí sa Bhaile",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.919,
+                            0.6805
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.thetaste.ie. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q6-e", topicId: "jc-irish-0-1", conceptId: "jc-irish-luaigh-deoch-fail",
+    section: "B", questionRef: "2022 OL Q6(e)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Luaigh deoch amháin atá ar fáil.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-e-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":3,"options":["Cannaí","Buidéil mhóra","Uisce","Sú","Oráiste","Sú Úll"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Béilí sa Bhaile",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.919,
+                            0.6805
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.thetaste.ie. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q6-f", topicId: "jc-irish-0-1", conceptId: "jc-irish-mhilseog-fail",
+    section: "B", questionRef: "2022 OL Q6(f)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén mhilseog atá ar fáil ar €2.50?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-f-1", kind: "point", verbatim: "Uachtar Reoite", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Béilí sa Bhaile",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.919,
+                            0.6805
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.thetaste.ie. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q6-g", topicId: "jc-irish-0-1", conceptId: "jc-irish-mhead-tseachtain-bhionn-beili-bhaile-oscailt",
+    section: "B", questionRef: "2022 OL Q6(g)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cé mhéad lá sa tseachtain a bhíonn ‘Béilí sa Bhaile’ ar oscailt?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-g-1", kind: "point", verbatim: "Seacht lá / 7", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Béilí sa Bhaile",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.919,
+                            0.6805
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.thetaste.ie. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q6-h", topicId: "jc-irish-0-1", conceptId: "jc-irish-bhfuil-biachlar-iomlan-feiceail",
+    section: "B", questionRef: "2022 OL Q6(h)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cá háit a bhfuil an biachlár iomlán le feiceáil?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-h-1", kind: "point", verbatim: "Ar líne / www.beilisabhaile.ie", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Béilí sa Bhaile",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.919,
+                            0.6805
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.thetaste.ie. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q6-i", topicId: "jc-irish-0-1", conceptId: "jc-irish-seoladh-beili-bhaile",
+    section: "B", questionRef: "2022 OL Q6(i)",
+    stem: "Léigh an fógra seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén seoladh atá ag 'Béilí sa Bhaile'?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-i-1", kind: "point", verbatim: "46a An Phríomhshráid, Dún Laoghaire.", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Béilí sa Bhaile",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.919,
+                            0.6805
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.thetaste.ie. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q6-j", topicId: "jc-irish-0-1", additionalTopicIds: ["jc-irish-0-3"], conceptId: "jc-irish-roghnaigh-bia-deoch-mhilseog-fhearr-bhfogra",
+    section: "B", questionRef: "2022 OL Q6(j)",
+    questionText: "Roghnaigh an bia, an deoch agus an mhilseog ab fhearr leat féin ón bhfógra thall.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-j-1", kind: "anyN", verbatim: "Bia amháin:", marks: null, group: {"claimMax":1,"perOption":1,"options":["Sicín","Prátaí","Glasraí","Iasc","Sceallóga","Sailéad","Curaithe","Spaigití Bolognaise","Píotsa","Burgar"]} },
+    { id: "q6-j-2", kind: "anyN", verbatim: "Deoch amháin:", marks: null, group: {"claimMax":1,"perOption":1,"options":["Cannaí","Buidéil mhóra","Uisce","Sú Oráiste","Sú Úll"]} },
+    { id: "q6-j-3", kind: "anyN", verbatim: "Milseog amháin:", marks: null, group: {"claimMax":1,"perOption":1,"options":["Pióg Úll","Císte Cáise","Uachtar Reoite","Cáca Seacláide"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Béilí sa Bhaile",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0806,
+                            0.1093,
+                            0.919,
+                            0.6805
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 8: www.thetaste.ie. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q7-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-bhliain-rugadh-greta-thunberg-alt",
+    section: "B", questionRef: "2022 OL Q7(a)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén bhliain a rugadh Greta Thunberg? (Alt 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q7-a-1", kind: "point", verbatim: "2003", marks: 8, contextNote: "The scheme also accepts the paragraph's sentence two (abairt a dó), written out, as the answer." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Greta Thunberg ag athrú an domhain",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1164,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.dailymail.co.uk, www.wired.co.uk. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q7-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-bhi-feiceail-scannan-chonaic-greta-scoil",
+    section: "B", questionRef: "2022 OL Q7(b)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cad a bhí le feiceáil sa scannán a chonaic Greta ar scoil? (Alt 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q7-b-1", kind: "point", verbatim: "Bruscar sna farraigí", marks: 8, contextNote: "The scheme also accepts the paragraph's sentence four (abairt a ceathair), written out, as the answer." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Greta Thunberg ag athrú an domhain",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1164,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.dailymail.co.uk, www.wired.co.uk. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q7-c", topicId: "jc-irish-0-1", conceptId: "jc-irish-aois-bhi-greta-nuair-bhuaigh-comortas",
+    section: "B", questionRef: "2022 OL Q7(c)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cén aois a bhí ag Greta nuair a bhuaigh sí an comórtas scríbhneoireachta? (Alt 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q7-c-1", kind: "point", verbatim: "15 bliana d’aois / 15", marks: 8, contextNote: "The scheme also accepts the paragraph's sentence two (abairt a dó), written out, as the answer." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Greta Thunberg ag athrú an domhain",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1164,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.dailymail.co.uk, www.wired.co.uk. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q7-d", topicId: "jc-irish-0-1", conceptId: "jc-irish-fhad-dfhan-greta-lena-fogra-taobh",
+    section: "B", questionRef: "2022 OL Q7(d)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Cá fhad a d’fhan Greta lena fógra taobh amuigh de Theach na Parlaiminte? (Alt 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q7-d-1", kind: "point", verbatim: "Trí seachtaine / 3 seachtaine", marks: 8, contextNote: "The scheme also accepts the paragraph's sentence six (abairt a sé), written out, as the answer." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Greta Thunberg ag athrú an domhain",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1164,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.dailymail.co.uk, www.wired.co.uk. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q7-e", topicId: "jc-irish-0-1", conceptId: "jc-irish-luaigh-ait-raibh-guth-sceal-greta",
+    section: "B", questionRef: "2022 OL Q7(e)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Luaigh áit amháin a raibh guth agus scéal Greta le cloisteáil. (Alt 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q7-e-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":8,"options":["Ar an nuacht","ar Facebook","ar Instagram"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Greta Thunberg ag athrú an domhain",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1164,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.dailymail.co.uk, www.wired.co.uk. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q7-f", topicId: "jc-irish-0-1", conceptId: "jc-irish-thaistil-greta-meiricea-alt",
+    section: "B", questionRef: "2022 OL Q7(f)",
+    stem: "Léigh an píosa seo a leanas agus freagair na ceisteanna a ghabhann leis.",
+    questionText: "Conas a thaistil Greta go Meiriceá? (Alt 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q7-f-1", kind: "point", verbatim: "Ar bhád (seoil)", marks: 8 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Greta Thunberg ag athrú an domhain",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0806,
+                            0.1164,
+                            0.919,
+                            0.6888
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 10: bunaithe ar fhoinsí éagsúla. Na híomhánna ar leathanach 10: www.dailymail.co.uk, www.wired.co.uk. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q7-g", topicId: "jc-irish-0-1", additionalTopicIds: ["jc-irish-0-3"], conceptId: "jc-irish-greta-thunberg-teacht-chuig-scoil-scriobh",
+    section: "B", questionRef: "2022 OL Q7(g)",
+    questionText: "Tá Greta Thunberg ag teacht chuig do scoil. Scríobh síos ceist amháin le cur uirthi agus inis di rud amháin faoi do scoil féin.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "q7-g-1", kind: "point", verbatim: "Ceist: Ceist chiallmhar ar bith.", marks: 8 },
+    { id: "q7-g-2", kind: "point", verbatim: "Rud amháin faoi do scoil féin: Glac le rud ciallmhar ar bith.", marks: 8 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level, p.15 — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q7-h", topicId: "jc-irish-0-3", conceptId: "jc-irish-scriobh-riomhphost-gairid-chuig-greta-thunberg",
+    section: "B", questionRef: "2022 OL Q7(h)",
+    questionText: "Scríobh ríomhphost gairid chuig Greta Thunberg. Luaigh na pointí seo a leanas i do ríomhphost:\n• pointe amháin eolais fút féin\n• pointe amháin faoi fhadhb an bhruscair i do cheantar\n• pointe amháin eolais faoi do cheantar\n• rud amháin a dhéantar chun an bruscar a ghlanadh suas.",
+    totalMarks: 16,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "riomhphost",
+                      "label": "Leibhéal na bhfreagraí",
+                      "maxMarks": 16,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [13,14,15,16],
+                                  "guidance": [
+                                        "Is léir go bhfuil ríomhphost bunaithe ar na pointí thuas.",
+                                        "Tuiscint shoiléir léirithe",
+                                        "Tagairtí maithe do 3-4 phointe",
+                                        "Smaointe forbartha go maith",
+                                        "Cumas maith maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [7,8,9,10,11,12],
+                                  "guidance": [
+                                        "2-4 phointe luaite",
+                                        "Tuiscint réasúnta léirithe",
+                                        "Tagairtí loma do na pointí",
+                                        "Smaointe laga",
+                                        "Cumas measartha maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [0,1,2,3,4,5,6],
+                                  "guidance": [
+                                        "1-4 phointe luaite",
+                                        "Iarracht ar achoimre ar na pointí",
+                                        "Eolas bearnach nó míchruinn nó lochtach",
+                                        "Cumas lag maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this email on the grid it prints: pick the one band that fits your whole answer, then a mark inside it."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q8-a", topicId: "jc-irish-0-1", conceptId: "jc-irish-leigh-habairti-meaitseail-iad-pictiuir-scriobh",
+    section: "B", questionRef: "2022 OL Q8(a)",
+    questionText: "Léigh na habairtí seo (1-6). Meaitseáil iad leis na pictiúir thíos.\nScríobh an uimhir cheart faoi gach pictiúr. Tá an chéad cheann déanta mar shampla duit.\n(1) Téann daoine ag snámh anseo.\n(2) Díoltar peitreal agus díosal do charranna anseo.\n(3) Is féidir buidéil leighis, maisc agus smideadh a cheannach anseo.\n(4) Bíonn bia do chait agus do mhadraí ar díol anseo.\n(5) Ceannaítear bróga peile agus bróga reatha san áit seo.\n(6) Bíonn stampaí ar díol anseo agus is féidir litreacha a sheoladh ann.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "q8-a-1", kind: "point", verbatim: "Abairt: 5", marks: 3, contextNote: "Top row, middle picture." },
+    { id: "q8-a-2", kind: "point", verbatim: "Abairt: 2", marks: 3, contextNote: "Top row, right-hand picture." },
+    { id: "q8-a-3", kind: "point", verbatim: "Abairt: 3", marks: 3, contextNote: "Bottom row, left-hand picture." },
+    { id: "q8-a-4", kind: "point", verbatim: "Abairt: 6", marks: 3, contextNote: "Bottom row, middle picture." },
+    { id: "q8-a-5", kind: "point", verbatim: "Abairt: 1", marks: 3, contextNote: "Bottom row, right-hand picture." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Ceist 8",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.131,
+                            0.3373,
+                            0.919,
+                            0.8029
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 12: Coimisiún na Scrúduithe Stáit. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q8-b", topicId: "jc-irish-0-1", conceptId: "jc-irish-scriobh-sios-ainm-haite-feiceail-ngach",
+    section: "B", questionRef: "2022 OL Q8(b)",
+    questionText: "Scríobh síos ainm na háite atá le feiceáil i ngach pictiúr thíos. Tá an chéad cheann déanta mar shampla duit.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q8-b-1", kind: "point", verbatim: "Áit: Siopa spóirt", marks: 2, contextNote: "Top row, middle picture." },
+    { id: "q8-b-2", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Top row, right-hand picture.", group: {"claimMax":1,"perOption":2,"options":["Áit: Stáisiún Peitril","Garáiste"]} },
+    { id: "q8-b-3", kind: "point", verbatim: "Áit: Siopa poitigéara / Cógaslann", marks: 2, contextNote: "Bottom row, left-hand picture." },
+    { id: "q8-b-4", kind: "point", verbatim: "Áit: Oifig an Phoist", marks: 2, contextNote: "Bottom row, middle picture." },
+    { id: "q8-b-5", kind: "point", verbatim: "Áit: Linn Snámha", marks: 2, contextNote: "Bottom row, right-hand picture." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Ceist 8",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.131,
+                            0.3373,
+                            0.919,
+                            0.8029
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 12: Coimisiún na Scrúduithe Stáit. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "ordinary",
+    paperFileid: "JC001GLP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish 2022 Ordinary Level, p.17 — © State Examinations Commission.",
+    id: "jc-irish-2022-ol-q9", topicId: "jc-irish-0-3", conceptId: "jc-irish-tusa-duine-daoine-oga-feiceail-pictiuir",
+    section: "B", questionRef: "2022 OL Q9",
+    questionText: "Is tusa duine de na daoine óga atá le feiceáil sna pictiúir thíos. Scríobh síos an scéal atá léirithe sa tsraith pictiúr. Is tusa atá ag insint an scéil.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "sceal",
+                      "label": "Leibhéal na bhfreagraí",
+                      "maxMarks": 35,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35],
+                      "guidance": [
+                            "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [30,31,32,33,34,35],
+                                  "guidance": [
+                                        "Scríobhann an t-iarrthóir scéal bunaithe ar na híomhánna agus ar na pointí atá luaite.",
+                                        "Fócas maith / Ábhar úrnua / smaointe cliste",
+                                        "4 phointe forbartha go maith",
+                                        "Soiléireacht agus léiriú cumasach / líofacht, éagsúlacht",
+                                        "Scríbhneoireacht eagraithe go maith",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán ard."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [18,19,20,21,22,23,24,25,26,27,28,29],
+                                  "guidance": [
+                                        "Cuid den fócas caillte / Ábhar cuí / smaointe réasúnta",
+                                        "Forbairt theoranta ar 3/4 phointe",
+                                        "Réasúnta soiléir ach lochtanna le sonrú",
+                                        "Scríbhneoireacht eagraithe de shaghas",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) in úsáid ar chaighdeán réasúnta."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "Ag streachailt leis an bhfócas, ní soiléir go tuigeadh an cheist",
+                                        "Iarracht forbairt a dhéanamh ar 1/4 phointe",
+                                        "Smaointe loma le fíor bheagán forbairt",
+                                        "Mí néata, mí eagraithe agus doiléir",
+                                        "Teanga theoranta bhriste",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán íseal."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this story on the grid it prints: pick the one band that fits your whole answer, then a mark inside it."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Ag siopadóireacht do Mhamó",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.0806,
+                            0.1259,
+                            0.919,
+                            0.3658
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 13: Coimisiún na Scrúduithe Stáit. As printed in the SEC Junior Cycle Irish 2022 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
 ];
