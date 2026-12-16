@@ -43,6 +43,7 @@ const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2026: { cards: 35, questions: SECTIONS },
   2025: { cards: 40, questions: SECTIONS },
   2024: { cards: 35, questions: SECTIONS },
+  2023: { cards: 36, questions: SECTIONS },
 };
 // The papers are not in the repository (.gitignore): the census is read only where they are on disk.
 const hasPyMuPDF = (() => { try { execFileSync('python3', ['-c', 'import fitz'], { stdio: 'ignore' }); return true; } catch { return false; } })();
@@ -226,6 +227,25 @@ print(json.dumps(sorted(k[2] for k in parts if k[0] == 6)))
     const budget = built.find(card => card.id === 'jc-business-studies-2026-cl-q16-c-ii-c-iii')?.rows[0];
     expect(budget?.verbatim).toBe('6,500 – 7,750 = -1,250\nAnswer: - €1,250 million\nDeficit');
     expect(budget?.contextNote).toBeUndefined();
+  });
+
+  // 2023 (batch 4): three ways the scheme prints an answer that jc_business_cards.py now reads, each Business-only.
+  it('2023: a credit note\'s figures beside their labels, a two-line tick column head, form labels the scheme wraps', async () => {
+    const built = await loadCards('jc-business-studies', 'common');
+    const card = (id: string) => built.find(c => c.id === id)!;
+    // Q3: the scheme drops the label "Total (including VAT)" and slips "23%" down a line; each figure is read
+    // beside the paper's own label at the same height (beside_answer), so the card keeps the paper's labels.
+    expect(card('jc-business-studies-2023-cl-q3').rows.map(row => [row.verbatim, row.marks])).toEqual([
+      ['Trade discount @ 10% — 200', 2], ['Subtotal — 1,800 O.F', 1], ['VAT @ 23% — 414 O.F', 2], ['Total (including VAT) — 2,214 O.F', 1]]);
+    // Q18(b)(iv): each column head is printed on two lines ("Increased supply of" / "Apple iPhone 14").
+    expect(card('jc-business-studies-2023-cl-q18-b-iv').rows.map(row => String(row.verbatim).split(' — ')[1])).toEqual([
+      'Increased supply of Apple iPhone 14', 'Decreased supply of Apple iPhone 14', 'Decreased supply of Apple iPhone 14']);
+    // Q17(a)-(b): a label wrapped over two lines with its figures beside the first (found_wrapped); 18 + 24 marks.
+    const accounts = card('jc-business-studies-2023-cl-q17-a-b');
+    const parts = accounts.rows.flatMap(row => row.parts ?? []);
+    expect(parts.map(part => part.marks).reduce((a, b) => a + b, 0)).toBe(42);
+    expect(parts.map(part => part.verbatim)).toContain('P&L balance 31/12/22 / Closing reserves/retained profit/earnings 48,360 OF');
+    expect(parts.map(part => part.verbatim)).toContain('Share Capital €1 Ordinary Shares 600,000 340,000');
   });
 
   it('a card whose answer is the scheme\'s own print carries it, with a note marked as ours', async () => {

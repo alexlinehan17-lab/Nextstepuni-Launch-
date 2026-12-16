@@ -9731,5 +9731,3094 @@
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-16"
   }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q1-i-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1(i)–(ii)",
+  "topicId": "jc-business-studies-0-1",
+  "conceptId": "jc-business-studies-pie-chart-below-shows-expenditure-savings",
+  "questionText": "The pie chart below shows the expenditure and savings for the Maher family for the month of September.\n(i) If total income for the month of September is €5,400 calculate how much money the Maher family save. Write your answer in the space provided.\n(ii) List three typical sources of household income.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Pie chart",
+   "title": "Question 1: the Maher Family Budget pie chart",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.308,
+      0.259,
+      0.649,
+      0.445
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "1-512-00",
+    "kind": "point",
+    "verbatim": "€ 1,512.00",
+    "marks": null,
+    "contextNote": "5,400 x .28 = €1,512"
+   },
+   {
+    "id": "wages-salary-overtime",
+    "kind": "point",
+    "verbatim": "Wages/ Salary/ Overtime",
+    "marks": null
+   },
+   {
+    "id": "jobseekers-benefit-social-protection",
+    "kind": "point",
+    "verbatim": "Jobseekers Benefit/Social Protection Payments",
+    "marks": null
+   },
+   {
+    "id": "child-benefit",
+    "kind": "point",
+    "verbatim": "Child Benefit",
+    "marks": null
+   },
+   {
+    "id": "pension",
+    "kind": "point",
+    "verbatim": "Pension",
+    "marks": null
+   },
+   {
+    "id": "commission",
+    "kind": "point",
+    "verbatim": "Commission",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-0-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q10",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2023 CL Q10",
+  "topicId": "jc-business-studies-0-4",
+  "conceptId": "jc-business-studies-types-insurance-family-might-purchase",
+  "questionText": "Identify three types of insurance a family might purchase.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "motor-car-van-vehicle",
+    "kind": "point",
+    "verbatim": "Motor/Car/Van/Vehicle",
+    "marks": null
+   },
+   {
+    "id": "house-home-buildings-property",
+    "kind": "point",
+    "verbatim": "House/Home/Buildings/Property",
+    "marks": null
+   },
+   {
+    "id": "health",
+    "kind": "point",
+    "verbatim": "Health",
+    "marks": null
+   },
+   {
+    "id": "pet",
+    "kind": "point",
+    "verbatim": "Pet",
+    "marks": null
+   },
+   {
+    "id": "travel",
+    "kind": "point",
+    "verbatim": "Travel",
+    "marks": null
+   },
+   {
+    "id": "dental",
+    "kind": "point",
+    "verbatim": "Dental",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q11",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2023 CL Q11",
+  "topicId": "jc-business-studies-1-5",
+  "conceptId": "jc-business-studies-advantages-business-recycling",
+  "questionText": "Explain two advantages to a business of recycling.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "reduces-raw-material-costs",
+    "kind": "point",
+    "verbatim": "Reduces raw material costs which maximizes profitability.",
+    "marks": null
+   },
+   {
+    "id": "can-help-create-positive",
+    "kind": "point",
+    "verbatim": "Can help create a positive workplace culture which leads to better staff morale.",
+    "marks": null
+   },
+   {
+    "id": "get-access-grants-off",
+    "kind": "point",
+    "verbatim": "Get/access to grants off the Government for having a recycling/eco‐friendly policy.",
+    "marks": null
+   },
+   {
+    "id": "company-could-reuse-their",
+    "kind": "point",
+    "verbatim": "The company could reuse their recycled products which will reduce business costs.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-2-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q12",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2023 CL Q12",
+  "topicId": "jc-business-studies-2-6",
+  "conceptId": "jc-business-studies-reasons-ireland-trades-other-countries",
+  "questionText": "Explain two reasons why Ireland trades with other countries.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "generate-funds-pay-imports",
+    "kind": "point",
+    "verbatim": "To generate funds to pay for imports",
+    "marks": null
+   },
+   {
+    "id": "small-domestic-market-international",
+    "kind": "point",
+    "verbatim": "Small domestic market, international trade gives Irish businesses access to a large market.",
+    "marks": null
+   },
+   {
+    "id": "acquire-goods-services-not",
+    "kind": "point",
+    "verbatim": "To acquire goods/services that are not available domestically/ more choice for consumers for example oil, coffee, bananas.",
+    "marks": null
+   },
+   {
+    "id": "improve-balance-payments-trade",
+    "kind": "point",
+    "verbatim": "To improve Balance of Payments/Trade.",
+    "marks": null
+   },
+   {
+    "id": "access-cheaper-goods-rather",
+    "kind": "point",
+    "verbatim": "Access to cheaper goods rather than producing them domestically.",
+    "marks": null
+   },
+   {
+    "id": "brings-revenue-into-ireland",
+    "kind": "point",
+    "verbatim": "Brings revenue into Ireland through trading relationship with other countries and boosts the economy.",
+    "marks": null
+   },
+   {
+    "id": "creates-employment-directly-benefits",
+    "kind": "point",
+    "verbatim": "Creates Employment which directly benefits the Government through taxation.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q13",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2023 CL Q13",
+  "topicId": "jc-business-studies-1-9",
+  "conceptId": "jc-business-studies-indicate-statements-true-false-placing-correct",
+  "questionText": "A Business Plan should include the aims and objectives of the company.\nTrue\nFalse\nThe government requires all companies to produce a Business Plan.\nTrue\nFalse\nA Business Plan should include details of the company’s competitors.\nTrue\nFalse",
+  "stem": "Indicate which of the following statements are true or false by placing a tick (✓) in the correct box.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "True",
+     "False"
+    ]
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "business-plan-should-include",
+    "kind": "point",
+    "verbatim": "A Business Plan should include the aims and objectives of the company. — True",
+    "marks": null
+   },
+   {
+    "id": "government-requires-all-companies",
+    "kind": "point",
+    "verbatim": "The government requires all companies to produce a Business Plan. — False",
+    "marks": null
+   },
+   {
+    "id": "business-plan-should-include-2",
+    "kind": "point",
+    "verbatim": "A Business Plan should include details of the company’s competitors. — True",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q14",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2023 CL Q14",
+  "topicId": "jc-business-studies-2-7",
+  "conceptId": "jc-business-studies-2023-50th-anniversary-ireland-joining-european",
+  "questionText": "2023 is the 50th anniversary of Ireland joining the European Union.\nOutline one economic benefit and one social benefit of Ireland’s membership of the European Union.\nEconomic benefit:\nSocial benefit:",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "economic-benefit-access-single",
+    "kind": "point",
+    "verbatim": "Economic benefit: Access to the Single Market/ The largest Trading Bloc in the world/ provides for the free movement of goods/services/capital/ labour/ makes Ireland more attractive to Foreign Direct Investment (FDI).",
+    "marks": null
+   },
+   {
+    "id": "social-benefit-greater-consumer",
+    "kind": "point",
+    "verbatim": "Social benefit: Greater Consumer Protection for Irish Citizens/Irish citizens have no roaming charges EU regulation with paternity leave/Minimum wage/ Irish citizens can live/ work/ study in any EU Country with no visas/ European Health International Card which helps people in EU countries with hospital/medical visits.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q15",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2023 CL Q15",
+  "topicId": "jc-business-studies-0-3",
+  "conceptId": "jc-business-studies-mary-would-like-buy-smart-tv",
+  "questionText": "Mary would like to buy a smart TV. The TV she wants to purchase is priced at €1,000.\nShe has seen the following information on www.ccpc.ie.\nMary has decided to get the loan from the bank.\nCalculate the interest and the total cost of the TV for Mary using the information provided above.",
+  "practiceNotes": [
+   "Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Loan information",
+   "title": "Question 15: the bank loan information from www.ccpc.ie",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.295,
+      0.143,
+      0.705,
+      0.286
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "much-will-mary-pay",
+    "kind": "criterion",
+    "verbatim": "How much will Mary pay for the television in total? € 1,046.88",
+    "marks": 3,
+    "contextNote": "12 x 87.24 = 1,046.88",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "much-interest-will-mary",
+    "kind": "criterion",
+    "verbatim": "How much interest will Mary pay? € 46.88 O.F.",
+    "marks": 3,
+    "contextNote": "1,046.88 – 1,000 = 46.88",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q16-a-i",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2023 CL Q16(a)(i)",
+  "topicId": "jc-business-studies-1-4",
+  "conceptId": "jc-business-studies-martin-ryan-18-years-old-has",
+  "questionText": "Martin Ryan is 18 years old and has just completed his Leaving Certificate. In September he hopes to go to college to study Accounting.\nHe has a part time job in his local supermarket. He wants to save money to help with college expenses.\n(i) Explain two rights and one responsibility Martin has as an employee.",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "rights-right-contract-employment",
+    "kind": "point",
+    "verbatim": "Rights\nRight to a contract of employment.\nRight to receive a fair day’s pay for a fair day’s work.\nTo receive at least the minimum wage.\nRight to work in a safe and healthy environment.\nTo join a trade union.\nTo be treated equally, with respect and dignity.\nBreaks during work hours/leave entitlements.\nUnder GDPR‐ Martin has the right for his personal data to be secure.",
+    "marks": null
+   },
+   {
+    "id": "responsibility-be-honest-when",
+    "kind": "point",
+    "verbatim": "Responsibility\nTo be honest when applying for a job.\nTo cooperate with fellow employees.\nTo comply with company policies and follow agreed procedures before taking industrial action.\nTo respect the employer’s property.\nTo do a fair day’s work for a fair day’s pay.\nNot to disclose confidential information.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q16-a-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2023 CL Q16(a)(ii)",
+  "topicId": "jc-business-studies-2-0",
+  "conceptId": "jc-business-studies-martin-would-like-go-holiday-his",
+  "questionText": "Martin would like to go on holiday with his friends at the end of the summer. He is also interested in buying a laptop which would be useful when he goes to college in September. His two options are shown below:\nMartin has decided to go ahead and purchase the laptop.\n(ii) Identify the financial cost and the opportunity cost of Martin’s choice:",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Options",
+   "title": "Question 16(a)(ii): Martin's two options",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.086,
+      0.12,
+      0.902,
+      0.188
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "financial-cost-450",
+    "kind": "point",
+    "verbatim": "Financial Cost: €450",
+    "marks": 3
+   },
+   {
+    "id": "opportunity-cost-holiday-spain",
+    "kind": "point",
+    "verbatim": "Opportunity Cost: Holiday in Spain",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-0-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q16-b-i",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2023 CL Q16(b)(i)",
+  "topicId": "jc-business-studies-0-6",
+  "conceptId": "jc-business-studies-b-martin-has-been-working-his",
+  "questionText": "(b) Martin has been working in his local supermarket.\nYou have been given the following information regarding his wages:\n(i) Using the above information complete Martin’s wage slip below.",
+  "practiceNotes": [
+   "(b)(i): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Wage information",
+   "title": "Question 16(b): the information on Martin's wages",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.087,
+      0.354,
+      0.913,
+      0.435
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Wage slip",
+    "title": "Question 16(b)(i): the wage slip to complete",
+    "pages": [
+     11
+    ],
+    "regions": [
+     {
+      "p": 11,
+      "r": [
+       0.135,
+       0.47,
+       0.901,
+       0.697
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+   },
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 16(b)(i): the marking scheme's completed wage slip and workings",
+    "pages": [
+     12
+    ],
+    "regions": [
+     {
+      "p": 12,
+      "r": [
+       0.134,
+       0.47,
+       0.938,
+       0.888
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2023 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "basic-390",
+    "kind": "point",
+    "verbatim": "Basic € 390",
+    "marks": 1,
+    "contextNote": "39x€10=€390"
+   },
+   {
+    "id": "overtime-90",
+    "kind": "point",
+    "verbatim": "Overtime € 90",
+    "marks": 1,
+    "contextNote": "6 x €15 = €90"
+   },
+   {
+    "id": "gross-pay-480-o",
+    "kind": "point",
+    "verbatim": "Gross Pay € 480 O.F",
+    "marks": 1,
+    "contextNote": "€390 + €90 = €480 O.F"
+   },
+   {
+    "id": "paye-62-00-o",
+    "kind": "criterion",
+    "verbatim": "PAYE € 62.00 O.F",
+    "marks": 2,
+    "contextNote": "€480 x .20 = €96 O.F\n€96 ‐ €34 = €62 O.F",
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "prsi-19-20-o",
+    "kind": "point",
+    "verbatim": "PRSI € 19.20 O.F",
+    "marks": 1,
+    "contextNote": "€480 x .04= €19.20 O.F"
+   },
+   {
+    "id": "usc-9-60-o",
+    "kind": "point",
+    "verbatim": "USC € 9.60 O.F",
+    "marks": 1,
+    "contextNote": "€480 x .02 =\n€9.60 O.F"
+   },
+   {
+    "id": "total-deductions-90-80",
+    "kind": "point",
+    "verbatim": "Total Deductions € 90.80 O.F",
+    "marks": 1
+   },
+   {
+    "id": "net-pay-389-20",
+    "kind": "point",
+    "verbatim": "Net Pay € 389.20 O.F",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q16-b-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2023 CL Q16(b)(ii)",
+  "topicId": "jc-business-studies-1-3",
+  "conceptId": "jc-business-studies-martin-volunteers-his-local-gaa-club",
+  "questionText": "Martin volunteers for his local GAA club for the summer months.\n(ii) Identify three benefits to Martin of volunteering with his local GAA Club Mount Rangers.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "helps-integrate-him-into",
+    "kind": "point",
+    "verbatim": "Helps to integrate him into the community and potentially make friends.",
+    "marks": null
+   },
+   {
+    "id": "helps-martin-develop-new",
+    "kind": "point",
+    "verbatim": "Helps Martin to develop new skills/experience.",
+    "marks": null
+   },
+   {
+    "id": "something-he-can-include",
+    "kind": "point",
+    "verbatim": "Something he can include in his CV.",
+    "marks": null
+   },
+   {
+    "id": "gives-sense-personal-wellbeing",
+    "kind": "point",
+    "verbatim": "Gives a sense of personal/wellbeing satisfaction.",
+    "marks": null
+   },
+   {
+    "id": "strengthen-his-ties-community",
+    "kind": "point",
+    "verbatim": "Strengthen his ties in the community.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q16-b-iii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2023 CL Q16(b)(iii)",
+  "topicId": "jc-business-studies-1-3",
+  "conceptId": "jc-business-studies-martin-volunteers-his-local-gaa-club",
+  "questionText": "Martin volunteers for his local GAA club for the summer months.\n(iii) Differentiate between employment and volunteerism for Martin.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "employment-involves-getting-paid",
+    "kind": "point",
+    "verbatim": "Employment involves getting paid for work done.",
+    "marks": null
+   },
+   {
+    "id": "volunteers-do-not-receive",
+    "kind": "point",
+    "verbatim": "Volunteers do not receive payment.",
+    "marks": null
+   },
+   {
+    "id": "there-differences-also-regard",
+    "kind": "point",
+    "verbatim": "There are differences also with regard to Time/Contract/Motivation/Profit.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q16-c-i-c-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2023 CL Q16(c)(i)–(ii)",
+  "topicId": "jc-business-studies-1-11",
+  "conceptId": "jc-business-studies-c-mount-rangers-gaa-club-prepare",
+  "questionText": "(c) Mount Rangers GAA Club prepare a cash flow budget each year.\n(i) Using the following information complete the cash flow budget below:\nEstimated Expenditure:\nPurchases; June €172, July €58, August €135\nNew equipment; June €450\nAdministration costs; June €20, July €26, August €18\n(ii) Based on your above cash flow budget, what advice would you give to the club regarding their closing cash position in June?",
+  "practiceNotes": [
+   "(c)(i): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Cash flow budget",
+   "title": "Question 16(c)(i): the cash flow budget to complete",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.159,
+      0.222,
+      0.871,
+      0.688
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 16(c)(i): the marking scheme's completed cash flow budget",
+    "pages": [
+     14
+    ],
+    "regions": [
+     {
+      "p": 14,
+      "r": [
+       0.157,
+       0.206,
+       0.873,
+       0.676
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2023 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 28,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "mount-rangers-cash-flow",
+    "kind": "criterion",
+    "verbatim": "Mount Rangers Cash Flow Budget",
+    "parts": [
+     {
+      "id": "purchases-172-58-135",
+      "verbatim": "Purchases 172 58 135 365",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "id": "new-equipment-450-450",
+      "verbatim": "New equipment 450 450",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "administration-20-26-18",
+      "verbatim": "Administration 20 26 18 64",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "id": "total-payments-642-84",
+      "verbatim": "Total payments 642 84 153 879",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "id": "net-cash-242-o",
+      "verbatim": "Net cash (242) O.F 516 O.F 347 O.F 621 O.F",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     {
+      "id": "opening-cash-175-67",
+      "verbatim": "Opening cash 175 (67) O.F 449 O.F 175",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "closing-cash-67-o",
+      "verbatim": "Closing cash (67) O.F 449 O.F 796 O.F 796",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     }
+    ],
+    "marks": 25,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "contextNote": "Details June July August Total (June‐August)"
+   },
+   {
+    "id": "advice",
+    "kind": "anyN",
+    "verbatim": "Advice:",
+    "marks": 3,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Avoid a deficit at the end of June by staggering the payments for the new equipment over a number of months/ Get a bank overdraft",
+      "Plan an additional fundraising initiative for June/ Apply for new grants/ shop around for better deals",
+      "Delay/ Reduce/ Postpone payment for purchases in June/ Seek an appropriate credit period."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q17-a-b",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2023 CL Q17(a)–(b)",
+  "topicId": "jc-business-studies-1-13",
+  "conceptId": "jc-business-studies-trial-balance-taken-books-cup-n",
+  "questionText": "The following trial balance was taken from the books of Cupán Eco Ltd, on 31/12/2022, the end of its financial year. The authorised share capital is 600,000 €1 ordinary shares.\nThe following information is also provided:\nStock 31/12/2022: €25,000\nDepreciation: Buildings 2%\nEquipment 20%\n(a) Complete the Income Statement for Cupán Eco Ltd for year ended 31/12/2022.\n(b) Prepare the Statement of Financial Position for Cupán Eco Ltd as at 31/12/2022.",
+  "practiceNotes": [
+   "(a): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Trial balance",
+   "title": "Question 17: the trial balance of Cupán Eco Ltd",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.143,
+      0.137,
+      0.841,
+      0.703
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The table this question works on, exactly as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Income Statement",
+    "title": "Question 17(a): the Income Statement to complete",
+    "pages": [
+     15
+    ],
+    "regions": [
+     {
+      "p": 15,
+      "r": [
+       0.143,
+       0.086,
+       0.888,
+       0.876
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+   },
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Statement of Financial Position",
+    "title": "Question 17(b): the Statement of Financial Position to prepare",
+    "pages": [
+     16
+    ],
+    "regions": [
+     {
+      "p": 16,
+      "r": [
+       0.138,
+       0.085,
+       0.882,
+       0.886
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+   },
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 17: the marking scheme's depreciation workings",
+    "pages": [
+     15
+    ],
+    "regions": [
+     {
+      "p": 15,
+      "r": [
+       0.144,
+       0.707,
+       0.867,
+       0.867
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2023 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   },
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 17(a): the marking scheme's Income Statement",
+    "pages": [
+     16
+    ],
+    "regions": [
+     {
+      "p": 16,
+      "r": [
+       0.143,
+       0.105,
+       0.889,
+       0.845
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2023 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   },
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 17(b): the marking scheme's Statement of Financial Position",
+    "pages": [
+     17
+    ],
+    "regions": [
+     {
+      "p": 17,
+      "r": [
+       0.138,
+       0.085,
+       0.882,
+       0.71
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2023 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 42,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "income-statement-cup-n",
+    "kind": "criterion",
+    "verbatim": "Income Statement of Cupán Eco Ltd for the year ended 31/12/2022",
+    "parts": [
+     {
+      "id": "less-expenses",
+      "verbatim": "Less Expenses:",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "insurance-6-600",
+      "verbatim": "Insurance 6,600",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "advertising-42-400",
+      "verbatim": "Advertising 42,400",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "wages-52-000",
+      "verbatim": "Wages 52,000",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "light-heat-15-000",
+      "verbatim": "Light and Heat 15,000",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "depreciation-buildings-5-480",
+      "verbatim": "Depreciation on Buildings 5,480 O.F",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "depreciation-equipment-18-560",
+      "verbatim": "Depreciation on Equipment 18,560 O.F 24,040",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "net-profit-9-560",
+      "verbatim": "Net Profit 9,560 OF",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "less-dividend-paid-9",
+      "verbatim": "Less Dividend Paid 9,200",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "add-profit-loss-balance",
+      "verbatim": "Add Profit and Loss Balance 01/01/22 / Opening reserves 48,000",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "p-l-balance-31",
+      "verbatim": "P&L balance 31/12/22 / Closing reserves/retained profit/earnings 48,360 OF",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     }
+    ],
+    "marks": 18,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "contextNote": "€274,000 x .02 = €5,480\n€92,800 x .20 = €18,560"
+   },
+   {
+    "id": "statement-financial-position-cup",
+    "kind": "criterion",
+    "verbatim": "Statement of Financial Position of Cupán Eco Ltd as at 31/12/2022",
+    "parts": [
+     {
+      "id": "fixed-assets",
+      "verbatim": "Fixed Assets",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "buildings-274-000-5",
+      "verbatim": "Buildings 274,000 5,480 OF 268,520 OF",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "equipment-92-800-18",
+      "verbatim": "Equipment 92,800 18,560 OF 74,240 OF",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "current-assets",
+      "verbatim": "Current Assets",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "cash-21-600",
+      "verbatim": "Cash 21,600",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "debtors-20-000",
+      "verbatim": "Debtors 20,000",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "closing-stock-31-12",
+      "verbatim": "Closing Stock 31/12/22 25,000 66,600",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "current-liabilities-creditors-amounts",
+      "verbatim": "Current Liabilities/Creditors amounts falling due within 1 year",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "creditors-14-000",
+      "verbatim": "Creditors 14,000",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "bank-overdraft-7-000",
+      "verbatim": "Bank Overdraft 7,000 21,000",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "working-capital-45-600",
+      "verbatim": "Working Capital 45,600 OF",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "total-net-assets-388",
+      "verbatim": "Total Net Assets 388,360 OF",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "financed",
+      "verbatim": "Financed by:",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "share-capital-1-ordinary",
+      "verbatim": "Share Capital €1 Ordinary Shares 600,000 340,000",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "profit-loss-balance-31",
+      "verbatim": "Profit & Loss Balance 31/12/22 / Closing reserves / Retained profit 48,360 OF",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "capital-employed-388-360",
+      "verbatim": "Capital Employed 388,360 OF",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     }
+    ],
+    "marks": 24,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "contextNote": "Cost Dep N.B.V.\nAuthorised Issued"
+   }
+  ],
+  "schemePages": [
+   15,
+   16,
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q17-c-i",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2023 CL Q17(c)(i)",
+  "topicId": "jc-business-studies-1-11",
+  "conceptId": "jc-business-studies-cup-n-eco-ltd-want-build",
+  "questionText": "Cupán Eco Ltd want to build a large extension to their premises.\n(i) Recommend a suitable source of finance that Cupán Eco Ltd could use to fund the expansion. Give a reason for your answer.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "suitable-source-finance-long",
+    "kind": "point",
+    "verbatim": "Suitable source of finance: Long Term loan/ Grant / Shares/ Reserves",
+    "marks": 2
+   },
+   {
+    "id": "reason",
+    "kind": "anyN",
+    "verbatim": "Reason:",
+    "marks": 4,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "Long‐term Loan must have collateral/security and is over 5 years or no dilution of control.",
+      "Apply for a Grant, this is a source of finance that doesn’t have to be repaid but comes with conditions.",
+      "Cupán Eco Ltd can raise €260,000 by issuing further shares. They would not have to pay interest on this source of finance.",
+      "Cupán Eco could use its own reserves/retained earnings to help fund the expansion project. No collateral/security needed & they do not have to get a loan to fund expansion."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q17-c-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2023 CL Q17(c)(ii)",
+  "topicId": "jc-business-studies-2-4",
+  "conceptId": "jc-business-studies-ii-outline-economic-benefits-irish-government",
+  "questionText": "(ii) Outline two economic benefits for the Irish government of the success of companies like ‘Cupán Eco Ltd’.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "generates-more-employment-leads",
+    "kind": "point",
+    "verbatim": "Generates more employment which leads to less Social Protection Payments and more income tax collected from workers.",
+    "marks": null
+   },
+   {
+    "id": "more-corporation-tax-v",
+    "kind": "point",
+    "verbatim": "More Corporation Tax/ V.A.T collected which increases Government Revenue.",
+    "marks": null
+   },
+   {
+    "id": "creates-culture-enterprise-irish",
+    "kind": "point",
+    "verbatim": "Creates a culture of enterprise in the Irish Economy which increases start‐up companies. This will lead to increased government revenue.",
+    "marks": null
+   },
+   {
+    "id": "more-spin-off-benefits",
+    "kind": "point",
+    "verbatim": "More Spin off benefits which generates employment that leads to increased revenue.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-2-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q17-c-iii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2023 CL Q17(c)(iii)",
+  "topicId": "jc-business-studies-1-5",
+  "conceptId": "jc-business-studies-iii-corporate-social-responsibility-concept-whereby",
+  "questionText": "(iii) ‘’Corporate Social Responsibility is a concept whereby businesses and other organisations integrate their social and environmental responsibilities into their mainstream business operations, and business decisions are made with reference to wider sustainability issues.’’ ‐ The Department of Enterprise, Trade and Employment, January 2023.\nOutline two social responsibilities Cupán Eco Ltd has to the local community.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "support-local-charities-financial",
+    "kind": "point",
+    "verbatim": "Support local charities with financial contributions/Support charities which may have been chosen by the company’s employees.",
+    "marks": null
+   },
+   {
+    "id": "sponsor-local-event-community",
+    "kind": "point",
+    "verbatim": "Sponsor a local event/community group.",
+    "marks": null
+   },
+   {
+    "id": "employ-locally-where-possible",
+    "kind": "point",
+    "verbatim": "Employ locally where possible or use local suppliers.",
+    "marks": null
+   },
+   {
+    "id": "not-pollute-congestion-play",
+    "kind": "point",
+    "verbatim": "Not to pollute/ congestion / Play a part for the climate in local area.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q18-a-i",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2023 CL Q18(a)(i)",
+  "topicId": "jc-business-studies-2-8",
+  "conceptId": "jc-business-studies-central-statistics-office-cso-conducts-inflation",
+  "questionText": "The Central Statistics Office (CSO) conducts inflation measurement in Ireland.\n(a) Using the information given below answer the questions that follow.\n(i) Identify which category of goods and services shows the largest increase in price.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Bar chart",
+   "title": "Question 18(a): the CSO bar chart of price changes",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.092,
+      0.162,
+      0.903,
+      0.446
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "housing-water-electricity-gas",
+    "kind": "point",
+    "verbatim": "Housing, Water, Electricity, Gas and Other Fuels",
+    "marks": 5
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q18-a-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2023 CL Q18(a)(ii)",
+  "topicId": "jc-business-studies-2-8",
+  "conceptId": "jc-business-studies-ii-official-measure-inflation-ireland",
+  "questionText": "(ii) State the official measure of inflation in Ireland.\nC_______________ P_____________ I______________",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "consumer-price-index",
+    "kind": "criterion",
+    "verbatim": "Consumer Price Index",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q18-a-iii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2023 CL Q18(a)(iii)",
+  "topicId": "jc-business-studies-2-8",
+  "conceptId": "jc-business-studies-iii-impact-rising-level-inflation-can",
+  "questionText": "(iii) Explain one impact a rising level of inflation can have on an individual and a business in your local area.\nAn individual:\nA business in your local area:",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "individual-it-reduces-individuals",
+    "kind": "point",
+    "verbatim": "An individual:\nIt reduces an individual’s spending power/ less disposable income/ struggle to pay bills\nIncreased cost of living which would reduce a person’s standard of living\nIt can make changes to an individual’s budget/Increase personal stress/ affect wellbeing.",
+    "marks": null
+   },
+   {
+    "id": "business-local-area-prices",
+    "kind": "point",
+    "verbatim": "A business in your local area\nPrices may have to be raised on goods and services/It may lead to a business becoming less competitive as prices go up/ It can impact on a business budgets.\nIncreased costs which result in businesses having to increase their prices e.g. A local bus company faced with higher fuel costs will have to increase consumer fares\nUncertainty, volitivity leads to lower capital investment.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q18-b-i",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2023 CL Q18(b)(i)",
+  "topicId": "jc-business-studies-2-2",
+  "conceptId": "jc-business-studies-b-apple-iphone-14",
+  "questionText": "(b) Apple iPhone 14\n(i) Use the above diagram to answer each of the following questions.\nWrite your answers in the spaces provided.\nIndicate the equilibrium quantity demanded of the ‘Apple iPhone 14’.\nIndicate the equilibrium price of the ‘Apple iPhone 14’.\nIndicate the quantity demanded of the ‘Apple iPhone 14’ at €1,600.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 18(b): the supply and demand graph for the Apple iPhone 14",
+   "pages": [
+    19
+   ],
+   "regions": [
+    {
+     "p": 19,
+     "r": [
+      0.17,
+      0.113,
+      0.878,
+      0.398
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "indicate-equilibrium-quantity-demanded",
+    "kind": "point",
+    "verbatim": "Indicate the equilibrium quantity demanded of the ‘Apple iPhone 14’. 80 m Units",
+    "marks": null
+   },
+   {
+    "id": "indicate-equilibrium-price-apple",
+    "kind": "point",
+    "verbatim": "Indicate the equilibrium price of the ‘Apple iPhone 14’. € 1,000",
+    "marks": null
+   },
+   {
+    "id": "indicate-quantity-demanded-apple",
+    "kind": "point",
+    "verbatim": "Indicate the quantity demanded of the ‘Apple iPhone 14’ at €1,600. 20 m Units",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   20
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q18-b-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2023 CL Q18(b)(ii)",
+  "topicId": "jc-business-studies-2-2",
+  "conceptId": "jc-business-studies-ii-term-substitute-good-example-substitute",
+  "questionText": "(ii) Explain the term substitute good and give an example of a substitute good for the ‘Apple iPhone 14’.",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "explanation-substitute-good-alternative",
+    "kind": "point",
+    "verbatim": "Explanation:\nA Substitute good is an alternative/similar/replacement good that could be used for the same purpose.",
+    "marks": 3
+   },
+   {
+    "id": "example-samsung-galaxy-google",
+    "kind": "point",
+    "verbatim": "Example:\nSamsung Galaxy, Google Pixel 7, Google Pixel 6a, Android, iPhone 13, iPad, laptop",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   20
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q18-b-iii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2023 CL Q18(b)(iii)",
+  "topicId": "jc-business-studies-2-2",
+  "conceptId": "jc-business-studies-iii-if-there-reduction-supply-apple",
+  "questionText": "(iii) If there was a reduction in supply of Apple iPhones, what impact would this have on the price of Apple iPhones? Give a reason for your answer.",
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "impact-prices-would-increase",
+    "kind": "point",
+    "verbatim": "Impact: Prices would increase.",
+    "marks": null
+   },
+   {
+    "id": "reason-due-reduction-supply",
+    "kind": "point",
+    "verbatim": "Reason: Due to the reduction in supply, prices will increase due to scarcity/rarity/ less goods available.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   21
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q18-b-iv",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2023 CL Q18(b)(iv)",
+  "topicId": "jc-business-studies-2-2",
+  "conceptId": "jc-business-studies-iv-impact-would-have-supply-apple",
+  "questionText": "Decrease in the cost of producing an Apple iPhone 14\nIncreased supply of Apple iPhone 14\nDecreased supply of Apple iPhone 14\nIndustrial action by Apple employees\nIncreased supply of Apple iPhone 14\nDecreased supply of Apple iPhone 14\nA storm blew the roof off a factory producing the Apple iPhone 14\nIncreased supply of Apple iPhone 14\nDecreased supply of Apple iPhone 14",
+  "stem": "(iv) What impact would the following have on the supply of the Apple iPhone 14?\nPlace a tick (✓) in the correct box.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Increased supply of Apple iPhone 14",
+     "Decreased supply of Apple iPhone 14"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Increased supply of Apple iPhone 14",
+     "Decreased supply of Apple iPhone 14"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Increased supply of Apple iPhone 14",
+     "Decreased supply of Apple iPhone 14"
+    ]
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "decrease-cost-producing-apple",
+    "kind": "point",
+    "verbatim": "Decrease in the cost of producing an Apple iPhone 14 — Increased supply of Apple iPhone 14",
+    "marks": null
+   },
+   {
+    "id": "industrial-action-apple-employees",
+    "kind": "point",
+    "verbatim": "Industrial action by Apple employees — Decreased supply of Apple iPhone 14",
+    "marks": null
+   },
+   {
+    "id": "storm-blew-roof-off",
+    "kind": "point",
+    "verbatim": "A storm blew the roof off a factory producing the Apple iPhone 14 — Decreased supply of Apple iPhone 14",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   21
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q18-c-i",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2023 CL Q18(c)(i)",
+  "topicId": "jc-business-studies-2-3",
+  "conceptId": "jc-business-studies-c-figures-below-presented-budget-day",
+  "questionText": "(c) The figures below were presented on budget day for a country as projections for the following year.\n(i) Using the information from the pie chart above prepare the National Budget for the following year.\nIs the government budget for the year a deficit or surplus?",
+  "practiceNotes": [
+   "(c)(i): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Pie chart",
+   "title": "Question 18(c): the National Budget Planned Expenditure pie chart",
+   "pages": [
+    21
+   ],
+   "regions": [
+    {
+     "p": 21,
+     "r": [
+      0.151,
+      0.148,
+      0.907,
+      0.389
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "National Budget",
+    "title": "Question 18(c)(i): the National Budget to prepare",
+    "pages": [
+     21
+    ],
+    "regions": [
+     {
+      "p": 21,
+      "r": [
+       0.181,
+       0.438,
+       0.89,
+       0.871
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+   },
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 18(c)(i): the marking scheme's completed National Budget",
+    "pages": [
+     22
+    ],
+    "regions": [
+     {
+      "p": 22,
+      "r": [
+       0.181,
+       0.438,
+       0.89,
+       0.886
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2023 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 11,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "expenditure",
+    "kind": "criterion",
+    "verbatim": "Expenditure",
+    "parts": [
+     {
+      "id": "health-24",
+      "verbatim": "Health 24",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "transport-4",
+      "verbatim": "Transport 4",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "other-17",
+      "verbatim": "Other 17",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "social-protection-23",
+      "verbatim": "Social Protection 23",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "education-10",
+      "verbatim": "Education 10",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "justice-3",
+      "verbatim": "Justice 3",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "debt-servicing-eu-payments",
+      "verbatim": "Debt Servicing & EU Payments 14",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "total-expenditure-95",
+      "verbatim": "Total Expenditure 95",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "marks": 8,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "id": "answer-10-o-f",
+    "kind": "point",
+    "verbatim": "Answer: € 10 O.F",
+    "marks": 1
+   },
+   {
+    "id": "government-budget-year-deficit",
+    "kind": "criterion",
+    "verbatim": "Is the government budget for the year a deficit or surplus? Surplus O.F",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "schemePages": [
+   22
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q18-c-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2023 CL Q18(c)(ii)",
+  "topicId": "jc-business-studies-2-3",
+  "conceptId": "jc-business-studies-c-figures-below-presented-budget-day",
+  "questionText": "(c) The figures below were presented on budget day for a country as projections for the following year.\n(ii) Using the pie chart of National Budget Planned Expenditure, on the previous page, identify the sector the government plans to spend most money on next year.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Pie chart",
+   "title": "Question 18(c): the National Budget Planned Expenditure pie chart",
+   "pages": [
+    21
+   ],
+   "regions": [
+    {
+     "p": 21,
+     "r": [
+      0.151,
+      0.148,
+      0.907,
+      0.389
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "health",
+    "kind": "point",
+    "verbatim": "Health",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   23
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q18-c-iii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2023 CL Q18(c)(iii)",
+  "topicId": "jc-business-studies-2-3",
+  "conceptId": "jc-business-studies-iii-event-surplus-national-budget-advise",
+  "questionText": "(iii) In the event of a surplus in the National Budget, advise the Minister for Finance what to do with the surplus money?",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "repay-some-national-debt",
+    "kind": "point",
+    "verbatim": "Repay some of the National Debt.",
+    "marks": null
+   },
+   {
+    "id": "increase-government-spending-any",
+    "kind": "point",
+    "verbatim": "Increase Government spending on any Government Dept. e.g., Education.",
+    "marks": null
+   },
+   {
+    "id": "some-surplus-improve-public",
+    "kind": "point",
+    "verbatim": "Use some of the surplus to improve public services e.g., build more hospitals and employ more doctors",
+    "marks": null
+   },
+   {
+    "id": "invest-surplus-money",
+    "kind": "point",
+    "verbatim": "Invest the surplus money.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   23
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q18-c-iv",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2023 CL Q18(c)(iv)",
+  "topicId": "jc-business-studies-2-3",
+  "conceptId": "jc-business-studies-iv-example-capital-expenditure-example-current",
+  "questionText": "(iv) Identify one example of capital expenditure and one example of current expenditure for the Department of Education.\nCapital expenditure:\nCurrent expenditure:",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "capital-expenditure-building-schools",
+    "kind": "point",
+    "verbatim": "Capital expenditure: Building schools/colleges/buying school equipment, school chairs/school tables.",
+    "marks": null
+   },
+   {
+    "id": "current-expenditure-paying-teachers",
+    "kind": "point",
+    "verbatim": "Current expenditure: Paying teachers/ staff/ lecturers/SNA’s wages.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   23
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q2",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2",
+  "topicId": "jc-business-studies-1-7",
+  "conceptId": "jc-business-studies-whether-each-example-primary-field-secondary",
+  "questionText": "Conducting a door‐to‐door survey\nPrimary (Field)\nSecondary (Desk)\nReading reports and statistics online\nPrimary (Field)\nSecondary (Desk)\nFocus Group\nPrimary (Field)\nSecondary (Desk)",
+  "stem": "Use a tick (✓) to identify whether each of the following is an example of Primary (Field) or Secondary (Desk) Research.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Primary (Field)",
+     "Secondary (Desk)"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Primary (Field)",
+     "Secondary (Desk)"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Primary (Field)",
+     "Secondary (Desk)"
+    ]
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "conducting-door-door-survey",
+    "kind": "point",
+    "verbatim": "Conducting a door‐to‐door survey — Primary (Field)",
+    "marks": null
+   },
+   {
+    "id": "reading-reports-statistics-online",
+    "kind": "point",
+    "verbatim": "Reading reports and statistics online — Secondary (Desk)",
+    "marks": null
+   },
+   {
+    "id": "focus-group",
+    "kind": "point",
+    "verbatim": "Focus Group — Primary (Field)",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q3",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2023 CL Q3",
+  "topicId": "jc-business-studies-1-10",
+  "conceptId": "jc-business-studies-complete-extract-credit-note-issued-monty",
+  "questionText": "Complete the following extract from a Credit Note issued by Monty Petcare Ltd.",
+  "practiceNotes": [
+   "Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Credit note",
+   "title": "Question 3: the credit note extract to complete",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.099,
+      0.351,
+      0.919,
+      0.629
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 3: the marking scheme's completed credit note extract",
+    "pages": [
+     5
+    ],
+    "regions": [
+     {
+      "p": 5,
+      "r": [
+       0.099,
+       0.351,
+       0.924,
+       0.629
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2023 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "trade-discount-10",
+    "kind": "criterion",
+    "verbatim": "Trade discount @ 10% — 200",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "subtotal",
+    "kind": "point",
+    "verbatim": "Subtotal — 1,800 O.F",
+    "marks": 1
+   },
+   {
+    "id": "vat-23",
+    "kind": "criterion",
+    "verbatim": "VAT @ 23% — 414 O.F",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "total-including-vat",
+    "kind": "point",
+    "verbatim": "Total (including VAT) — 2,214 O.F",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q4",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4",
+  "topicId": "jc-business-studies-1-1",
+  "conceptId": "jc-business-studies-ed-odonnell-entrepreneur-tipperary",
+  "questionText": "Ed O’Donnell is an entrepreneur from Tipperary.\nSince 2007 he makes crisps from potatoes grown on his farm.\nExplain the term entrepreneur.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "person-who-takes-initiative",
+    "kind": "point",
+    "verbatim": "A person who takes the initiative, sets up a business, sees a gap in a market and exploits it, taking a personal and financial risk in the hope of making a profit.\ne.g., Ed O Donnell is an entrepreneur making crisps in Tipperary.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q5",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2023 CL Q5",
+  "topicId": "jc-business-studies-0-7",
+  "conceptId": "jc-business-studies-outline-rights-consumers-when-shopping-online",
+  "questionText": "Outline two rights of consumers when shopping online.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "right-redress-refund-replacement",
+    "kind": "point",
+    "verbatim": "Right to redress/refund/replacement/repair for faulty goods.",
+    "marks": null
+   },
+   {
+    "id": "right-change-mind-cancel",
+    "kind": "point",
+    "verbatim": "The right to change your mind/ cancel / 14 days cooling off period.",
+    "marks": null
+   },
+   {
+    "id": "right-all-personal-data",
+    "kind": "point",
+    "verbatim": "The right that all personal data used online be secure/safe.",
+    "marks": null
+   },
+   {
+    "id": "right-refund-delayed-non",
+    "kind": "point",
+    "verbatim": "The right to a refund for delayed or non‐delivery of goods.",
+    "marks": null
+   },
+   {
+    "id": "information-after-buying-must",
+    "kind": "point",
+    "verbatim": "Information after buying. You must get a copy of the signed contract/receipt or confirmation/ authorisation/ order number of your purchase.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-0-10"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q6",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2023 CL Q6",
+  "topicId": "jc-business-studies-0-9",
+  "conceptId": "jc-business-studies-fyffes-fairtrade-1-99-per-kg",
+  "questionText": "Fyffes Fairtrade €1.99 per kg\nFyffes Non Fairtrade €1.39 per kg\nOutline two reasons a consumer would purchase Fairtrade products, considering Fairtrade products are more expensive.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "fairtrade-promotes-fair-pay",
+    "kind": "point",
+    "verbatim": "Fairtrade promotes fair pay which enhances/increases the standard of living for farmers/producers/workers",
+    "marks": null
+   },
+   {
+    "id": "fairtrade-promotes-fair-working",
+    "kind": "point",
+    "verbatim": "Fairtrade promotes fair working conditions which enhances/increases standard of living for farmers/producers/workers",
+    "marks": null
+   },
+   {
+    "id": "quality-higher-quality-goods",
+    "kind": "point",
+    "verbatim": "Quality/Higher quality goods which consumers feel is value for money/ achieves more consumer satisfaction",
+    "marks": null
+   },
+   {
+    "id": "fair-trade-better-environment",
+    "kind": "point",
+    "verbatim": "Fair trade is better for the environment because it promotes the production of sustainable goods/agriculture.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q7",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2023 CL Q7",
+  "topicId": "jc-business-studies-1-12",
+  "conceptId": "jc-business-studies-balance-bank-account-bring-down-balance",
+  "questionText": "Balance the following bank account and bring down the balance at the end of the month.",
+  "practiceNotes": [
+   "Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Bank account",
+   "title": "Question 7: the bank account to balance",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.089,
+      0.12,
+      0.912,
+      0.369
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 7: the marking scheme's balanced bank account",
+    "pages": [
+     7
+    ],
+    "regions": [
+     {
+      "p": 7,
+      "r": [
+       0.087,
+       0.117,
+       0.938,
+       0.419
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2023 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "31-balance-c-d",
+    "kind": "criterion",
+    "verbatim": "31 Balance c/d 280 O.F",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "1-090-1-090",
+    "kind": "criterion",
+    "verbatim": "1,090 1,090",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "1-6-balance-b",
+    "kind": "criterion",
+    "verbatim": "1/6 Balance b/d 280 O.F",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q8",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2023 CL Q8",
+  "topicId": "jc-business-studies-1-0",
+  "conceptId": "jc-business-studies-galway-arts-festival-example-cultural-enterprise",
+  "questionText": "The Galway Arts Festival is an example of a cultural enterprise and is held in July. The festival programme includes Irish and international work of the highest quality, featuring theatre, music, comedy, visual arts, opera, street spectacle, dance, discussion and comedy.\nOutline two reasons why cultural enterprise is important in society.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "sense-community-pride-enhances",
+    "kind": "point",
+    "verbatim": "Sense of community pride which enhances/increases wellbeing",
+    "marks": null
+   },
+   {
+    "id": "attract-tourists-local-area",
+    "kind": "point",
+    "verbatim": "Attract tourists to local area which increases cash flow",
+    "marks": null
+   },
+   {
+    "id": "create-employment-local-area",
+    "kind": "point",
+    "verbatim": "Create employment to local area which increases the standard of living of locals.",
+    "marks": null
+   },
+   {
+    "id": "provides-entertainment-local-area",
+    "kind": "point",
+    "verbatim": "Provides entertainment in local area which increases community spirit",
+    "marks": null
+   },
+   {
+    "id": "helps-promote-culture-traditions",
+    "kind": "point",
+    "verbatim": "Helps promote culture/traditions (past)/sponsor local event i.e., Galway Arts Festival",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2023-cl-q9-i-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2023 CL Q9(i)–(ii)",
+  "topicId": "jc-business-studies-1-8",
+  "conceptId": "jc-business-studies-i-complete-missing-elements-marketing-mix",
+  "questionText": "(i) Complete the missing elements of the marketing mix below.\n(ii) Outline one factor that a business should consider when deciding on the place to sell their product / service.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 9(i): the marketing mix to complete",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.095,
+      0.109,
+      0.891,
+      0.275
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "1-product",
+    "kind": "point",
+    "verbatim": "1. Product",
+    "marks": null
+   },
+   {
+    "id": "2-price",
+    "kind": "point",
+    "verbatim": "2. Price",
+    "marks": null
+   },
+   {
+    "id": "3-promotion",
+    "kind": "point",
+    "verbatim": "3. Promotion",
+    "marks": null
+   },
+   {
+    "id": "nature-product-type-product",
+    "kind": "point",
+    "verbatim": "The nature of the product/ type of product, i.e., is the good perishable?",
+    "marks": null
+   },
+   {
+    "id": "target-market-location-nature",
+    "kind": "point",
+    "verbatim": "Target market/Location or nature of target market e.g. demographics/ age/income/interests",
+    "marks": null
+   },
+   {
+    "id": "cost-transport-product",
+    "kind": "point",
+    "verbatim": "The cost of transport of the product.",
+    "marks": null
+   },
+   {
+    "id": "choosing-proper-distribution-channel",
+    "kind": "point",
+    "verbatim": "Choosing the proper distribution channel to use i.e., online.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
  }
 ]

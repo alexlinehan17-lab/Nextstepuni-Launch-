@@ -271,6 +271,94 @@
   "subjectId": "jc-business-studies",
   "level": "common",
   "lang": "ev",
+  "year": 2023,
+  "fileid": "JC042CLP000EV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-business-studies-0-1",
+    "secondary": "jc-business-studies-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-business-studies-1-7"
+   },
+   {
+    "n": "3",
+    "primary": "jc-business-studies-1-10"
+   },
+   {
+    "n": "4",
+    "primary": "jc-business-studies-1-1"
+   },
+   {
+    "n": "5",
+    "primary": "jc-business-studies-0-7",
+    "secondary": "jc-business-studies-0-10"
+   },
+   {
+    "n": "6",
+    "primary": "jc-business-studies-0-9"
+   },
+   {
+    "n": "7",
+    "primary": "jc-business-studies-1-12"
+   },
+   {
+    "n": "8",
+    "primary": "jc-business-studies-1-0"
+   },
+   {
+    "n": "9",
+    "primary": "jc-business-studies-1-8"
+   },
+   {
+    "n": "10",
+    "primary": "jc-business-studies-0-4"
+   },
+   {
+    "n": "11",
+    "primary": "jc-business-studies-1-5",
+    "secondary": "jc-business-studies-2-5"
+   },
+   {
+    "n": "12",
+    "primary": "jc-business-studies-2-6"
+   },
+   {
+    "n": "13",
+    "primary": "jc-business-studies-1-9"
+   },
+   {
+    "n": "14",
+    "primary": "jc-business-studies-2-7"
+   },
+   {
+    "n": "15",
+    "primary": "jc-business-studies-0-3"
+   },
+   {
+    "n": "16",
+    "primary": "jc-business-studies-1-11",
+    "secondary": "jc-business-studies-0-6"
+   },
+   {
+    "n": "17",
+    "primary": "jc-business-studies-1-13",
+    "secondary": "jc-business-studies-1-11"
+   },
+   {
+    "n": "18",
+    "primary": "jc-business-studies-2-2",
+    "secondary": "jc-business-studies-2-3"
+   }
+  ]
+ },
+ {
+  "subjectId": "jc-business-studies",
+  "level": "common",
+  "lang": "ev",
   "year": 2022,
   "fileid": "JC042CLP000EV.pdf",
   "paperKey": "single",

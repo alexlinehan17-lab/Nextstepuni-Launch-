@@ -222,6 +222,14 @@ def found_lines(claim, forms):
     return len(lines) > 1 and all(found(line, forms) for line in lines)
 
 
+
+def found_wrapped(claim, forms):
+    """A form's line whose label the scheme wraps over two lines, its figures printed beside the first (2023 Q17(a):
+    "P&L balance 31/12/22 / Closing 48,360 1m OF" over "reserves/retained profit/earnings"): the claim, label then
+    figures, traces when its figures sit at one word boundary of its label."""
+    m = re.match(r'(.*?[^\d\s,.()])\s+([\d(][\d,.()\s]*(?:O\.?F\.?)?)$', claim)
+    return bool(m) and found_interleaved(m.group(1), m.group(2).strip(), forms)
+
 def cover_total(year):
     with fitz.open(paper_path(year)) as doc:
         text = ' '.join(doc[0].get_text().split())
@@ -291,6 +299,14 @@ def tick_answer(year, spec, statement):
             if ' ' in col and text == norm(col):
                 cands[col].append(((min(w[0] for w in lines[key]) + max(w[2] for w in lines[key])) / 2,
                                    min(w[1] for w in lines[key])))
+        # a heading printed over two lines of one block, the second under the first ("Increased supply of" over
+        # "Apple iPhone 14", 2023 Q18(b)(iv)): the two lines read as one
+        for (b1, l1), ws1 in lines.items():
+            ws2 = lines.get((b1, l1 + 1))
+            if ' ' in col and ws2 and texts[(b1, l1)] + texts[(b1, l1 + 1)] == norm(col) \
+                    and abs(min(w[0] for w in ws1) - min(w[0] for w in ws2)) < 20:
+                cands[col].append(((min(w[0] for w in ws1 + ws2) + max(w[2] for w in ws1 + ws2)) / 2,
+                                   min(w[1] for w in ws1)))
         # a two-word heading printed one word over the other ("Current" over "Revenue"): a pair stacked on a
         # shared centre
         if len(col.split()) == 2:
@@ -353,6 +369,29 @@ def blank_answer(year, spec, statement):
             if over:
                 found_words.append(' '.join(w[4] for w in sorted(over, key=lambda w: w[0])))
     return found_words[0] if len(found_words) == 1 else None
+
+
+def beside_answer(year, spec, statement):
+    """The figure the scheme prints beside a form's label, read at the label's printed height: the paper's own line
+    gives the height and where the label ends, and the answer is the scheme's print to the right of it on that
+    height, its marks left out. Used where the scheme's copy of the form loses a label (2023 Q3, the credit note:
+    the scheme prints no "Total (including VAT)", its "23%" slipped down beside the total), so its text no longer
+    puts the answer after the label. The scheme's form must sit where the paper's does (it is the same page)."""
+    with fitz.open(paper_path(year)) as doc:
+        pwords = doc[spec['paper'] - 1].get_text('words')
+    with fitz.open(scheme_pdf(year)) as doc:
+        swords = doc[spec['page'] - 1].get_text('words')
+    lines = {}
+    for w in pwords:
+        lines.setdefault((w[5], w[6]), []).append(w)
+    target = norm(statement)
+    hit = [ws for ws in lines.values() if norm(' '.join(w[4] for w in sorted(ws, key=lambda w: w[0]))) == target]
+    if len(hit) != 1:
+        return None
+    y0, y1, x1 = min(w[1] for w in hit[0]), max(w[3] for w in hit[0]), max(w[2] for w in hit[0])
+    beside = [w for w in swords if w[0] > x1 and y0 - 6 <= (w[1] + w[3]) / 2 <= y1 + 6]
+    text = BARE_MARK.sub(' ', ' '.join(w[4] for w in sorted(beside, key=lambda w: w[0])))
+    return ' '.join(text.split()) or None
 
 
 def solution_figure(year, key, sol):
@@ -515,6 +554,10 @@ def build(year):
                     word = blank_answer(year, spec['blanks'], statement)
                     if word is None or norm(word) != norm(answer):
                         refusals.append(f'{cid}: the scheme writes {word!r} on this blank, the card says {answer!r}: {statement[:60]}')
+                elif spec.get('beside'):
+                    word = beside_answer(year, spec['beside'], statement)
+                    if word is None or norm(word) != norm(answer):
+                        refusals.append(f'{cid}: the scheme prints {word!r} beside this label, the card says {answer!r}: {statement[:60]}')
                 elif spec.get('ticks'):
                     col = tick_answer(year, spec['ticks'], re.sub(r'^\((?:[a-z]|[ivx]+)\)\s*', '', statement))
                     if col != answer:
@@ -530,7 +573,8 @@ def build(year):
                 # a note's answer may be printed around the row's own statement (2025 Q16(a)(ii), a two-column
                 # table whose answer wraps above and below the statement)
                 if not found(c, sforms) and not (c in notes and found_interleaved(r['verbatim'], c, sforms)) \
-                        and not found_headed(c, sforms) and not found_lines(c, sforms):
+                        and not found_headed(c, sforms) and not found_lines(c, sforms) \
+                        and not found_wrapped(c, sforms):
                     refusals.append(f'{cid}: not in the scheme: {c[:90]}')
             rows.append(row)
         total = spec['total'] if not priced else sum(r['marks'] for r in rows)
