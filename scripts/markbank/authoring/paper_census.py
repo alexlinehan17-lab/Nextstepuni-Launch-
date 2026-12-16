@@ -1032,6 +1032,9 @@ SHORT_ASKS = {
     # "Answer the following questions on the form in French." (p20); the field is the whole of the ask.
     ('jc-french', 2024, 'cl', 'Q16(a)'): ('Nom :', 'p20: the form field "Nom :" under Q16\'s lead-in "Answer the '
                                                   'following questions on the form in French."'),
+    # Junior Cycle Italian 2025 Q18(a): the job form prints "(a)" over its four fields, "Nome" the first (p23), under
+    # Q18's lead-in "Fill in the form below in ITALIAN"; the fields are the whole of the ask.
+    ('jc-italian', 2025, 'cl', 'Q18(a)'): ('Nome', 'p23: the form field "Nome" under "(a)", the first of four fields'),
 }
 
 
@@ -1132,6 +1135,21 @@ PRINTED_EXAMPLES = {
         'Poliziotto',
         'paper p12: the grid prints 8 in the box beside (f) Poliziotto ("One answer is given"); scheme p9 strikes '
         '"F – 8" through and pays "14 marks 2 each" to the other seven.'),
+    # Junior Cycle Italian 2025 (Italian lane, 16 Dec 2026): three matching grids each print one answer for the
+    # candidate ("One example is given."), and the scheme marks that row "ESEMPIO".
+    # jc_italian_paper.py reads each example off the page too.
+    ('jc-italian', 2025, 'cl', 'Q9(e)'): (
+        'Felice anno nuovo!',
+        'paper p10: the grid prints 2 in the box under (e) ("One example is given"); scheme p8 prints "(e) ESEMPIO 2" '
+        'and pays "10 marks 2 marks each" to the other five.'),
+    ('jc-italian', 2025, 'cl', 'Q11(f)'): (
+        'BANCOMAT',
+        'paper p12: the grid prints 3 in the box beside (f) BANCOMAT; scheme p8 prints "(f) ESEMPIO 3" and pays '
+        '"14 marks 2 marks each" to the other seven.'),
+    ('jc-italian', 2025, 'cl', 'Q12(a)'): (
+        'Ciao! Sono Maria.',
+        'paper p13: the grid prints 6 in the box under (a); scheme p8 prints "(a) ESEMPIO 6" and pays "12 marks 2 '
+        'marks each" to the other six.'),
 }
 
 

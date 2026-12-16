@@ -23,7 +23,8 @@ type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
   additionalTopicIds?: string[]; stem?: string; questionText: string; questionChoices?: string[];
   rows?: { kind: string; verbatim: string; marks: number | null; contextNote?: string; group?: Group }[];
-  rubric?: { criteria: { id: string; label: string; maxMarks: number; bands?: { label: string; marks: number[] }[];
+  rubric?: { criteria: { id: string; label: string; maxMarks: number; permittedMarks?: number[];
+    bands?: { label: string; marks: number[] }[];
     lowerScale?: { maxMarks: number; contentAtMost: number; contentCriteria: string[]; bands: { marks: number[] }[] } }[] };
   sourceMaterial?: { regions?: Region[]; displayInline?: boolean }; additionalSourceMaterials?: { regions?: Region[] }[];
 };
@@ -37,6 +38,10 @@ const SITTINGS: Record<number, { cards: number; B: number; C: number; questions:
   2026: {
     cards: 30, B: 140, C: 80,
     questions: { Q9: 10, Q10: 14, Q11: 14, Q12: 16, Q13: 17, Q14: 29, Q15: 40, Q16: 46, Q17: 23, Q18: 11 },
+  },
+  2025: {
+    cards: 24, B: 140, C: 80,
+    questions: { Q9: 10, Q10: 16, Q11: 14, Q12: 12, Q13: 38, Q14: 15, Q15: 35, Q16: 50, Q17: 22, Q18: 8 },
   },
 };
 
@@ -63,13 +68,17 @@ describe('Junior Cycle Italian deck', () => {
     });
   }
 
-  // The census (paper_census.py, walker 'jit') reads 78 printed asks off the 2026 paper: 28 Listening, 37 Reading,
-  // 13 Writing. Q11(f) "Poliziotto" is answered on the paper ("One answer is given", 8 in its box), so it is no ask.
-  it('2026: the census counts 78 asks; every Reading and Writing ask is on a card; the 28 Listening asks wait', () => {
+  // The census (paper_census.py, walker 'jit') reads 78 printed asks off the 2026 paper (28 Listening, 37 Reading,
+  // 13 Writing) and 73 off the 2025 paper (32 Listening, 41 Reading and Writing). A grid row the paper answers ("One
+  // example is given": 2026 Q11(f), 2025 Q9(e), Q11(f), Q12(a)) is no ask.
+  it('the census counts 151 asks over 2025 and 2026; every Reading and Writing ask is on a card; 60 Listening asks wait', () => {
     const baseline = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/coverage-baseline.json'), 'utf8'))['jc-italian'];
-    expect([baseline.leaves, baseline.covered, baseline.open, baseline.orphans]).toEqual([78, 50, 28, 0]);
+    expect([baseline.leaves, baseline.covered, baseline.open, baseline.orphans]).toEqual([151, 91, 60, 0]);
     expect(card('2026-cl-q11-abcdegh').questionRef).toBe('2026 CL Q11(a), (b), (c), (d), (e), (g), (h)');
-    expect(authored.some(c => /Q11\(f\)/.test(c.questionRef))).toBe(false);
+    expect(authored.some(c => /^2026 .*Q11\(f\)/.test(c.questionRef))).toBe(false);
+    expect(card('2025-cl-q9-abcdf').questionRef).toBe('2025 CL Q9(a), (b), (c), (d), (f)');
+    expect(card('2025-cl-q11-abcdegh').questionRef).toBe('2025 CL Q11(a), (b), (c), (d), (e), (g), (h)');
+    expect(card('2025-cl-q12-bcdefg').questionRef).toBe('2025 CL Q12(b)–(g)');
   });
 
   it('2026: every reading part keeps the printed "write the answers in ITALIAN / ENGLISH"', () => {
@@ -86,7 +95,7 @@ describe('Junior Cycle Italian deck', () => {
       expect(c.sourceMaterial?.displayInline, c.id).toBe(true);
       expect(c.sourceMaterial?.regions?.length, c.id).toBeGreaterThan(0);
     }
-    const ticks = authored.filter(c => c.questionChoices).map(c => [c.id.replace('jc-italian-2026-cl-', ''), c.questionChoices, c.rows!.map(r => r.verbatim)]);
+    const ticks = authored.filter(c => c.year === 2026 && c.questionChoices).map(c => [c.id.replace('jc-italian-2026-cl-', ''), c.questionChoices, c.rows!.map(r => r.verbatim)]);
     expect(ticks).toEqual([
       ['q10-d', ['Vero', 'Falso'], ['Vero']],
       ['q12-a', ['Rainbow', 'Wind'], ['Rainbow']],
@@ -160,6 +169,79 @@ describe('Junior Cycle Italian deck', () => {
     expect(lower17.bands.map(band => band.marks)).toEqual([[4], [3], [2], [1], [0]]);
   });
 
+  it('2025: every reading part keeps the printed "write the answer(s) in ITALIAN / ENGLISH"', () => {
+    const governed = authored.filter(c => c.year === 2025 && /^2025 CL Q1[035]/.test(c.questionRef));
+    expect(governed).toHaveLength(16);
+    for (const c of governed) {
+      const language = c.questionRef.startsWith('2025 CL Q10') ? 'ITALIAN' : 'ENGLISH';
+      expect(c.stem ?? '', c.id).toMatch(new RegExp(`answers? in\\s+${language}\\.$`));
+    }
+  });
+
+  it('2025: a reading text is on the card, drawn whole; a tick part offers the printed choices as buttons', () => {
+    for (const c of authored.filter(c => c.year === 2025 && (c.section === 'B' || /Q18/.test(c.questionRef)))) {
+      expect(c.sourceMaterial?.displayInline, c.id).toBe(true);
+      expect(c.sourceMaterial?.regions?.length, c.id).toBeGreaterThan(0);
+    }
+    const ticks = authored.filter(c => c.year === 2025 && c.questionChoices).map(c => [c.id.replace('jc-italian-2025-cl-', ''), c.questionChoices, c.rows!.map(r => r.verbatim)]);
+    expect(ticks).toEqual([
+      ['q10-a', ['Fumetto', 'Cucina', 'Musica'], ['Fumetto']],
+      ['q10-c', ['Vero', 'Falso'], ['Vero']],
+      ['q13-ai', ['True', 'False'], ['True']],
+      ['q13-d', ['Vita', 'Famiglia', 'Nonno', 'Peperoni'], ['Nonno']],
+      ['q15-di', ['True', 'False'], ['False']],
+    ]);
+  });
+
+  // 2025's own rule for one right answer: 4 marks in the three grids, 6 in Q14 (scheme pp. 8 and 10).
+  it('2025: each matching is one card; one right answer alone earns 4 (Q14: 6), then 2 (Q14: 3) for each more', () => {
+    expect(group('2025-cl-q9-abcdf')).toMatchObject({ claimMax: 5, options: ['(a) 6', '(b) 4', '(c) 5', '(d) 1', '(f) 3'],
+      perOptionSteps: [4, 0, 2, 2, 2] });
+    expect(group('2025-cl-q11-abcdegh')).toMatchObject({ claimMax: 7, perOptionSteps: [4, 0, 2, 2, 2, 2, 2] });
+    expect(group('2025-cl-q12-bcdefg')).toMatchObject({ claimMax: 6, perOptionSteps: [4, 0, 2, 2, 2, 2] });
+    for (const id of ['2025-cl-q9-abcdf', '2025-cl-q11-abcdegh', '2025-cl-q12-bcdefg']) {
+      expect(card(id).rows![0].contextNote, id).toContain('* 1 correct answer only = 4 marks');
+    }
+    // The scheme prints each question beside its name: the button carries both, joined by the dash.
+    expect(group('2025-cl-q14')).toMatchObject({ claimMax: 5, perOptionSteps: [6, 0, 3, 3, 3] });
+    expect(group('2025-cl-q14').options[0]).toBe('Who plays in a band? — Daria');
+    expect(card('2025-cl-q14').rows![0].contextNote).toContain('1 correct answer only = 6 marks');
+    expect(card('2025-cl-q14').questionText).toContain('Example: Who will be going to Austria? Veronica');
+  });
+
+  it('2025: uneven splits pay as printed; a partial or lesser answer is priced at its own marks under its point', () => {
+    expect(group('2025-cl-q13-b')).toMatchObject({ claimMax: 6, perOptionSteps: [2, 1, 1, 1, 1, 6] });
+    expect(group('2025-cl-q15-cii')).toMatchObject({ claimMax: 4, perOptionSteps: [4, 2, 2, 2] });
+    expect(group('2025-cl-q13-aii')).toMatchObject({ claimMax: 4, perOption: 3, optionMarks: [3, 3, 3, 3, 1, 1, 1, 1],
+      optionOf: [null, null, null, null, 0, 1, 2, 3] });
+    expect(group('2025-cl-q13-aii').options[4]).toBe('Her grandmother sold clothing — Partial answer');
+    expect(group('2025-cl-q15-ci')).toMatchObject({ claimMax: 1, perOption: 3, optionMarks: [3, 2, 2], optionOf: [null, 0, 0] });
+    expect(card('2025-cl-q18-a').rows!.map(r => [r.verbatim, r.marks])).toEqual(
+      [['Nome', 2], ['Cognome', 2], ['Data di nascita', 1], ['Nazionalità', 1]]);
+  });
+
+  // The 2025 grids leave marks out: Q16's point out of 4 is 4, 2, 1 or 0; Q17's out of 4 is 4, 3 or 0 and out of 3 is
+  // 3, 1 or 0 (scheme pp. 12, 15-16). A criterion is placed only on the marks its grid prints.
+  it('2025: a writing point is placed only on the marks its grid prints, then expression on its full or smaller scale', () => {
+    const q16 = card('2025-cl-q16');
+    const k16 = q16.rubric!.criteria;
+    expect(k16.map(k => [k.id, k.maxMarks])).toEqual([['p1', 3], ['p2', 3], ['p3', 3], ['p4', 3], ['p5', 3], ['p6', 3],
+      ['p7', 3], ['p8', 4], ['p9', 3], ['expression', 22]]);
+    expect(k16[7].bands!.map(band => band.marks)).toEqual([[4], [2], [1], [0]]);
+    expect(k16[7].permittedMarks).toEqual([0, 1, 2, 4]);
+    expect(k16[0].permittedMarks).toEqual([0, 1, 2, 3]);
+    // The scheme misprints the first point ("Dettaglie personali"): its label is the paper's line, and the build
+    // (build-deck.mjs, Italian only) traces it there.
+    expect(k16[0].label).toBe('Dettagli personali (nome, età, data di nascita).');
+    expect(k16.slice(0, 9).every(k => q16.questionText.split('\n').includes(k.label))).toBe(true);
+    expect([k16[9].lowerScale!.maxMarks, k16[9].lowerScale!.contentAtMost, k16[9].lowerScale!.contentCriteria.length]).toEqual([11, 14, 9]);
+    const k17 = card('2025-cl-q17').rubric!.criteria;
+    expect(k17.map(k => [k.id, k.maxMarks, k.permittedMarks])).toEqual([
+      ['p1', 2, [0, 1, 2]], ['p2', 3, [0, 1, 3]], ['p3', 3, [0, 1, 3]], ['p4', 2, [0, 1, 2]], ['p5', 4, [0, 3, 4]],
+      ['expression', 8, [0, 1, 2, 3, 4, 5, 6, 7, 8]]]);
+    expect([k17[5].lowerScale!.maxMarks, k17[5].lowerScale!.contentAtMost]).toEqual([4, 7]);
+  });
+
   // A card's introduction never sends the student to a source the card does not show (desk, 15 Dec 2026).
   const SOURCE = '(?:article|account|sources?|extracts?|photographs?|posters?|documents?|pictures?|images?|illustrations?|diary(?: entry)?|letters?|email|blog|table|text|box|advertisements?|listings?|comments|poem|conversation|grid)';
   const POINTS_AT = new RegExp(`\\bfollowing (?:(?:two|three|four|\\d+) )?(?:text )?${SOURCE}\\b|\\b${SOURCE} (?:below|above|on the (?:previous|next|opposite) page)\\b`, 'i');
@@ -182,7 +264,7 @@ describe('Junior Cycle Italian deck', () => {
     const shown = new Set(authored.flatMap(c => [c.sourceMaterial, ...(c.additionalSourceMaterials ?? [])]
       .flatMap(source => source?.regions ?? [])
       .map(region => `${c.year} p${region.p} ${region.r.map(v => v.toFixed(3)).join(',')}`)));
-    expect(shown.size).toBe(8);
+    expect(shown.size).toBe(16);
     for (const key of shown) {
       expect(edges[key], `${key}: run scripts/markbank/authoring/jc_italian_edges.py`).toBeDefined();
       expect(edges[key].fills || Object.keys(edges[key].edges).length === 0, `${key}: ${JSON.stringify(edges[key].edges)}`).toBe(true);

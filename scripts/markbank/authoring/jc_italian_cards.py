@@ -147,6 +147,9 @@ def build(year):
         s = spec['sources'][key]
         if not s.get('ownTitle'):
             lifted(s['title'], 'paper', f'{label} source title')
+        # An acknowledgement the paper wraps (2025 Q10: "Adattato da:" beside the article, its web address broken
+        # over two lines) is given in its printed pieces, each lifted, joined exactly as given.
+        acks = [''.join(a) if isinstance(a, list) else a for a in s.get('ack', [])]
         for a in s.get('ack', []):
             lifted(a, 'paper', f'{label} acknowledgement')
         # A source may add cuts after its own (2024 Q10(a): the text conversation, then the four pictures the part
@@ -155,7 +158,7 @@ def build(year):
         out = {'kind': s['kind'], 'label': s['label'], 'title': s['title'],
                'pages': list(dict.fromkeys(cut['p'] for cut in cuts)),
                'regions': [{'p': cut['p'], 'r': region(cut['box'], pw, ph)} for cut in cuts],
-               'attribution': ''.join(f'{a}. ' for a in s.get('ack', [])) + ATTRIBUTION.format(year=year),
+               'attribution': ''.join(f'{a}. ' for a in acks) + ATTRIBUTION.format(year=year),
                'presentationNote': PRESENT[s['kind']]}
         # Drawn on the card under the question: the reading text and pictures a part sends the student to, never
         # behind a button (italian.md: the reading text goes whole on the card).
@@ -249,7 +252,11 @@ def build(year):
                         row['contextNote'] = '; '.join(lifted(x, 'scheme', f'{cid} scheme note') for x in r['schemeNote'])
                     rows.append(row)
                 elif r['t'] == 'anyN':
-                    opts = [lifted(o, 'scheme', f'{cid} option') for o in r['options']]
+                    # A key the scheme prints as a table, the question in one column and its answer in the next
+                    # (2025 Q14 "Who plays in a band?" | "Daria"), is given as its two halves, each lifted, joined by
+                    # the dash; build-deck traces each half.
+                    opts = [SEP.join(lifted(x, 'scheme', f'{cid} option') for x in o) if isinstance(o, list)
+                            else lifted(o, 'scheme', f'{cid} option') for o in r['options']]
                     group = {'claimMax': r['claim'], 'perOption': r['per'], 'options': opts}
                     if r.get('steps'):
                         group['perOptionSteps'] = r['steps']
@@ -316,6 +323,7 @@ def build(year):
                         'permittedMarks': list(range(0, k['max'] + 1)), 'guidance': guidance}
                 if k.get('bands'):
                     crit['bands'] = bands_of(k['bands'], k['max'], cid, k['id'], lifted, refusals)
+                    crit['permittedMarks'] = placed_on(crit['bands'], k['max'])
                 if k.get('lower'):
                     lo = k['lower']
                     lifted([lo['label'], lo['rule']], 'scheme', f'{cid} lower scale')
@@ -377,9 +385,20 @@ def bands_of(spec_bands, top, cid, which, lifted, refusals):
             continue
         bands.append({'label': label, 'marks': marks, 'guidance': [flat(g) for g in b.get('guidance', [])]})
     spans = sorted(m for b in bands for m in b['marks'])
-    if spans != list(range(0, top + 1)):
+    # A grid the scheme prints as single marks may skip some ("4 | 2 | 1 | 0", 2025 Q16 p. 12; "4 | 3 | 0",
+    # Q17 p. 15): it is placed on exactly those marks, 0 and the top printed, each once (build-deck.mjs).
+    gapped = all(len(b['marks']) == 1 for b in bands) and len(set(spans)) == len(spans) and spans[:1] == [0] \
+        and spans[-1:] == [top]
+    if spans != list(range(0, top + 1)) and not gapped:
         refusals.append(f'{cid}: {which} bands cover {spans}, not 0 to {top} once')
     return sorted(bands, key=lambda b: -b['marks'][0])
+
+
+def placed_on(bands, top):
+    """The marks a criterion is placed on: every mark 0 to the top, or a gapped grid's printed marks."""
+    spans = sorted(m for b in bands for m in b['marks'])
+    return spans if bands and all(len(b['marks']) == 1 for b in bands) and spans != list(range(0, top + 1)) \
+        else list(range(0, top + 1))
 
 
 def write_crops(year, cards, out_dir):

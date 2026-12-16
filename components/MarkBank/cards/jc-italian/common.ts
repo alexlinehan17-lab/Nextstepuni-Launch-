@@ -1675,4 +1675,1436 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q9-abcdf", topicId: "jc-italian-0-6", conceptId: "jc-italian-match-each-sentence-image-one-example",
+    section: "B", questionRef: "2025 CL Q9(a), (b), (c), (d), (f)",
+    questionText: "Match each sentence to the correct image. One example is given.\nEach answer can be used only once.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q9-abcdf-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "10 marks; 2 marks each; * 1 correct answer only = 4 marks", group: {"claimMax":5,"perOption":4,"options":["(a) 6","(b) 4","(c) 5","(d) 1","(f) 3"],"perOptionSteps":[4,0,2,2,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 9: the six greetings, the six pictures and the grid",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.091,
+                            0.184,
+                            0.922,
+                            0.795
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q10-a", topicId: "jc-italian-0-5", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-tema-dellevento",
+    section: "B", questionRef: "2025 CL Q10(a)",
+    stem: "Read the following article. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+    questionText: "Qual è il tema dell’evento?",
+    questionChoices: ["Fumetto","Cucina","Musica"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-a-1", kind: "point", verbatim: "Fumetto", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Festival del fumetto",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.092,
+                            0.128,
+                            0.911,
+                            0.5
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.quotidianodeibambini.it/Eventi/Esploso/2106/PESCARA-COMIX--GAMES. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q10-b", topicId: "jc-italian-0-5", additionalTopicIds: ["jc-italian-2-0"], conceptId: "jc-italian-avra-luogo-levento",
+    section: "B", questionRef: "2025 CL Q10(b)",
+    stem: "Read the following article. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+    questionText: "Dove avrà luogo l’evento?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-b-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Alternative linked answer = 4 marks", group: {"claimMax":1,"perOption":4,"options":["Centro Congressi","Pala Dean (Martin)","Montesilvano","Pescara"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Festival del fumetto",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.092,
+                            0.128,
+                            0.911,
+                            0.5
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.quotidianodeibambini.it/Eventi/Esploso/2106/PESCARA-COMIX--GAMES. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q10-c", topicId: "jc-italian-0-5", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-puoi-mostrare-tue-illustrazioni-allo-spazio",
+    section: "B", questionRef: "2025 CL Q10(c)",
+    stem: "Read the following article. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+    questionText: "Puoi mostrare le tue illustrazioni allo spazio Self Area.",
+    questionChoices: ["Vero","Falso"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-c-1", kind: "point", verbatim: "Vero", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Festival del fumetto",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.092,
+                            0.128,
+                            0.911,
+                            0.5
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.quotidianodeibambini.it/Eventi/Esploso/2106/PESCARA-COMIX--GAMES. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q10-d", topicId: "jc-italian-0-5", additionalTopicIds: ["jc-italian-2-0"], conceptId: "jc-italian-vengono-visitatori",
+    section: "B", questionRef: "2025 CL Q10(d)",
+    stem: "Read the following article. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+    questionText: "Da dove vengono i visitatori?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-d-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":4,"options":["(Tutta) Italia","Da molti Paesi","(dell’)Europa","Spagna","Portogallo"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Festival del fumetto",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.092,
+                            0.128,
+                            0.911,
+                            0.5
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.quotidianodeibambini.it/Eventi/Esploso/2106/PESCARA-COMIX--GAMES. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q11-abcdegh", topicId: "jc-italian-0-6", conceptId: "jc-italian-match-each-word-right-picture-table",
+    section: "B", questionRef: "2025 CL Q11(a), (b), (c), (d), (e), (g), (h)",
+    questionText: "Match each word with the right picture in the table below. One example is given.\nEach answer can be used only once.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "q11-abcdegh-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "14 marks; 2 marks each; * 1 correct answer only = 4 marks", group: {"claimMax":7,"perOption":4,"options":["(a) 4","(b) 6","(c) 1","(d) 8","(e) 7","(g) 5","(h) 2"],"perOptionSteps":[4,0,2,2,2,2,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 11: the words, the pictures and the grid",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.092,
+                            0.131,
+                            0.927,
+                            0.784
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q12-bcdefg", topicId: "jc-italian-0-6", conceptId: "jc-italian-match-sentences-create-dialogue-one-example",
+    section: "B", questionRef: "2025 CL Q12(b)–(g)",
+    questionText: "Match the sentences to create the correct dialogue. One example is given.\nEach answer can be used only once.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q12-bcdefg-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "12 marks; 2 marks each; * 1 correct answer only = 4 marks", group: {"claimMax":6,"perOption":4,"options":["(b) 5","(c) 7","(d) 1","(e) 2","(f) 4","(g) 3"],"perOptionSteps":[4,0,2,2,2,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the two halves of the dialogue and the grid",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.092,
+                            0.134,
+                            0.857,
+                            0.735
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q13-ai", topicId: "jc-italian-0-4", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-article-italy-means-lot-lady-gaga",
+    section: "B", questionRef: "2025 CL Q13(a)(i)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "According to the article, Italy means a lot to Lady Gaga.\n(paragraph 1)",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q13-ai-1", kind: "point", verbatim: "True", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Lady Gaga, il nonno siciliano e le origini italiane che non ha mai dimenticato.",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.092,
+                            0.157,
+                            0.934,
+                            0.685
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: www.vanityfair.it. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q13-aii", topicId: "jc-italian-0-4", conceptId: "jc-italian-details-given-article-about-lady-gagas",
+    section: "B", questionRef: "2025 CL Q13(a)(ii)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "What details are given in the article about Lady Gaga’s grandparents?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q13-aii-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "(3+3+3+3); - Partial answer = 1 mark", group: {"claimMax":4,"perOption":3,"options":["Her grandmother sold clothing","Her grandfather fixed shoes","Immigrant Italians / Sicily / Lazio / Naso / Frosinone","Went to USA for a better life","Her grandmother sold clothing — Partial answer","Her grandfather fixed shoes — Partial answer","Immigrant Italians / Sicily / Lazio / Naso / Frosinone — Partial answer","Went to USA for a better life — Partial answer"],"optionMarks":[3,3,3,3,1,1,1,1],"optionOf":[null,null,null,null,0,1,2,3]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Lady Gaga, il nonno siciliano e le origini italiane che non ha mai dimenticato.",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.092,
+                            0.157,
+                            0.934,
+                            0.685
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: www.vanityfair.it. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q13-b", topicId: "jc-italian-0-4", conceptId: "jc-italian-name-ingredients-dish-mentioned",
+    section: "B", questionRef: "2025 CL Q13(b)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "Name the ingredients of the dish mentioned.\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q13-b-1", kind: "anyN", verbatim: "Six of:", marks: null, contextNote: "(2+1+1+1+1+6)", group: {"claimMax":6,"perOption":2,"options":["Meat / Meatball / Beef","Tomatoes","Fennel","Onions","Aubergine / eggplant","Peppers","Spices / oregano","Salt","Pepper"],"perOptionSteps":[2,1,1,1,1,6]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Lady Gaga, il nonno siciliano e le origini italiane che non ha mai dimenticato.",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.092,
+                            0.157,
+                            0.934,
+                            0.685
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: www.vanityfair.it. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q13-c", topicId: "jc-italian-0-4", conceptId: "jc-italian-article-special-about-day-she-played",
+    section: "B", questionRef: "2025 CL Q13(c)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "According to the article, what was so special about the day she played in Milan?\n(paragraph 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q13-c-1", kind: "anyN", verbatim: "Three of:", marks: null, group: {"claimMax":3,"perOption":3,"options":["Her Italian/Sicilian family","Reunited/met her","For the first time","(The reunion) made her emotional","(The reunion) made her think of her grandad"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Lady Gaga, il nonno siciliano e le origini italiane che non ha mai dimenticato.",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.092,
+                            0.157,
+                            0.934,
+                            0.685
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: www.vanityfair.it. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q13-d", topicId: "jc-italian-1-0", additionalTopicIds: ["jc-italian-0-4","jc-italian-0-7"], conceptId: "jc-italian-words-chosen-article-masculine-singular-noun",
+    section: "B", questionRef: "2025 CL Q13(d)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "Which of the following words, chosen from the article, is a masculine singular noun?",
+    questionChoices: ["Vita","Famiglia","Nonno","Peperoni"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-d-1", kind: "point", verbatim: "Nonno", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Lady Gaga, il nonno siciliano e le origini italiane che non ha mai dimenticato.",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.092,
+                            0.157,
+                            0.934,
+                            0.685
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: www.vanityfair.it. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q14", topicId: "jc-italian-0-4", conceptId: "jc-italian-students-have-written-their-school-magazine",
+    section: "B", questionRef: "2025 CL Q14",
+    questionText: "The following students have written for their school magazine about the things they are looking forward to doing next year. Write the correct name of the person in the space provided. One example is given. Each answer can be used only once.\nExample: Who will be going to Austria? Veronica\nWho plays in a band?\nWho will go to Switzerland to learn German?\nWho does not like waiting for the train?\nWho will work in a clothes shop?\nWho will be travelling to the United States?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "q14-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "15 marks; 3 marks each; 1 correct answer only = 6 marks", group: {"claimMax":5,"perOption":6,"options":["Who plays in a band? — Daria","Who will go to Switzerland to learn German? — Vito","Who does not like waiting for the train? — Marco","Who will work in a clothes shop? — Martina","Who will be travelling to the United States? — Alessio"],"perOptionSteps":[6,0,3,3,3]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: what the six students wrote",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.059,
+                            0.19,
+                            0.966,
+                            0.933
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q15-a", topicId: "jc-italian-0-4", additionalTopicIds: ["jc-italian-2-0"], conceptId: "jc-italian-name-regions-mentioned",
+    section: "B", questionRef: "2025 CL Q15(a)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "Name two Italian regions mentioned.\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q15-a-1", kind: "anyN", verbatim: "Two of:", marks: null, contextNote: "(3+3)", group: {"claimMax":2,"perOption":3,"options":["Toscana / Tuscany","Liguria","Emilia-Romagna","Marche","Umbria","Lazio"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Un itinerario alla scoperta di Pisa",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.092,
+                            0.145,
+                            0.911,
+                            0.743
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://www.discovertuscany.com/it/pisa/itinerario-di-un-giorno.htm. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q15-b", topicId: "jc-italian-0-4", conceptId: "jc-italian-travel-advice-given",
+    section: "B", questionRef: "2025 CL Q15(b)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "What travel advice is given?\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q15-b-1", kind: "anyN", verbatim: "Any of:", marks: null, contextNote: "*Allow “autobus”", group: {"claimMax":1,"perOption":6,"options":["Leave the car at home","Use public transport / Bus / Train"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Un itinerario alla scoperta di Pisa",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.092,
+                            0.145,
+                            0.911,
+                            0.743
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://www.discovertuscany.com/it/pisa/itinerario-di-un-giorno.htm. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q15-ci", topicId: "jc-italian-0-4", conceptId: "jc-italian-ideal-number-days-visit-pisa",
+    section: "B", questionRef: "2025 CL Q15(c)(i)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "What is the ideal number of days to visit Pisa?\n(paragraph 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q15-ci-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "-2 = lesser answer = 2 marks; -3 = lesser answer = 2 marks", group: {"claimMax":1,"perOption":3,"options":["2 or 3 (days)","2 = lesser answer","3 = lesser answer"],"optionMarks":[3,2,2],"optionOf":[null,0,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Un itinerario alla scoperta di Pisa",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.092,
+                            0.145,
+                            0.911,
+                            0.743
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://www.discovertuscany.com/it/pisa/itinerario-di-un-giorno.htm. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q15-cii", topicId: "jc-italian-0-4", conceptId: "jc-italian-article-best-walk-around-city-give",
+    section: "B", questionRef: "2025 CL Q15(c)(ii)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "According to the article, why is it best to walk around the city? Give full details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q15-cii-1", kind: "anyN", verbatim: "Any four of:", marks: null, contextNote: "(4+2+2+2)", group: {"claimMax":4,"perOption":4,"options":["Easily accessible","Short / pleasant walk","beautiful / little / narrow / small streets","Shops","Restaurants","Locali/ bars / café","(Taste excellent) coffee","(famous Italian) ice cream/gelato"],"perOptionSteps":[4,2,2,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Un itinerario alla scoperta di Pisa",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.092,
+                            0.145,
+                            0.911,
+                            0.743
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://www.discovertuscany.com/it/pisa/itinerario-di-un-giorno.htm. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q15-di", topicId: "jc-italian-0-4", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-tower-has-always-been-open-public",
+    section: "B", questionRef: "2025 CL Q15(d)(i)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "The tower has always been open to the public.\n(paragraph 4)",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q15-di-1", kind: "point", verbatim: "False", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Un itinerario alla scoperta di Pisa",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.092,
+                            0.145,
+                            0.911,
+                            0.743
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://www.discovertuscany.com/it/pisa/itinerario-di-un-giorno.htm. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q15-diidiii", topicId: "jc-italian-0-4", conceptId: "jc-italian-advice-regard-buying-tickets-tower-iii",
+    section: "B", questionRef: "2025 CL Q15(d)(ii), (d)(iii)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "(ii) What is the advice with regard to buying tickets for the tower?\n(iii) What is the reason for this advice?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q15-diidiii-1", kind: "point", verbatim: "(ii) Buy tickets in advance / early / beforehand", marks: 2 },
+    { id: "q15-diidiii-2", kind: "anyN", verbatim: "(iii) Any one of:", marks: null, group: {"claimMax":1,"perOption":4,"options":["The number of places / spaces / access is limited","There is a risk of not to be able to get in"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Un itinerario alla scoperta di Pisa",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.092,
+                            0.145,
+                            0.911,
+                            0.743
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://www.discovertuscany.com/it/pisa/itinerario-di-un-giorno.htm. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q15-eieii", topicId: "jc-italian-2-0", additionalTopicIds: ["jc-italian-0-4"], conceptId: "jc-italian-other-than-pisa-name-one-city",
+    section: "B", questionRef: "2025 CL Q15(e)(i), (e)(ii)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "(i) Other than Pisa, name one Italian city that you know.\n(ii) What do you know about this Italian city?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q15-eieii-1", kind: "point", verbatim: "(i) Accept any Italian city other than Pisa", marks: 1 },
+    { id: "q15-eieii-2", kind: "point", verbatim: "(ii) Any reasonable explanation", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Un itinerario alla scoperta di Pisa",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.092,
+                            0.145,
+                            0.911,
+                            0.743
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://www.discovertuscany.com/it/pisa/itinerario-di-un-giorno.htm. As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level, p.12 — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q16", topicId: "jc-italian-0-11", conceptId: "jc-italian-have-decided-student-exchange-naples-next",
+    section: "C", questionRef: "2025 CL Q16",
+    questionText: "You have decided to go on a student exchange to Naples next year. In order for you to be placed with a suitable exchange partner you must fill in the following form in ITALIAN. (Write a total of approximately 200 words)\nDettagli personali (nome, età, data di nascita).\nDescrivi la tua personalità.\nDescrivi la tua famiglia.\nDove abiti? Descrivi la tua zona.\nDescrivi la tua scuola (le materie, le attività).\nQuali sono i tuoi passatempi?\nQuali lingue parli? Secondo te le lingue sono importanti?\nCosa farai l’anno prossimo in Italia con lo studente di scambio?\nPerché hai deciso di imparare la lingua italiana?",
+    totalMarks: 50,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "p1",
+                      "label": "Dettagli personali (nome, età, data di nascita).",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p2",
+                      "label": "Descrivi la tua personalità.",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p3",
+                      "label": "Descrivi la tua famiglia.",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p4",
+                      "label": "Dove abiti? Descrivi la tua zona.",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p5",
+                      "label": "Descrivi la tua scuola (le materie, le attività).",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p6",
+                      "label": "Quali sono i tuoi passatempi?",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p7",
+                      "label": "Quali lingue parli? Secondo te le lingue sono importanti?",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p8",
+                      "label": "Cosa farai l’anno prossimo in Italia con lo studente di scambio?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p9",
+                      "label": "Perché hai deciso di imparare la lingua italiana?",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 22,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression",
+                                  "marks": [17,18,19,20,21,22],
+                                  "guidance": [
+                                        "Few / very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+                                        "Few / very few grammatical errors / spelling mistakes",
+                                        "Basic grammatical rules must be respected throughout",
+                                        "Extremely good to excellent use of other elements e.g. adjectives, adverbs, prepositions, negation"
+                                  ]
+                            },
+                            {
+                                  "label": "Very good vocabulary",
+                                  "marks": [11,12,13,14,15,16],
+                                  "guidance": [
+                                        "Verbs and tenses sometimes wrong",
+                                        "Some grammatical / spelling mistakes",
+                                        "Produces more than lists of vocabulary"
+                                  ]
+                            },
+                            {
+                                  "label": "Reasonably good vocabulary",
+                                  "marks": [6,7,8,9,10],
+                                  "guidance": [
+                                        "Verbs and tenses often incorrect",
+                                        "Many grammatical / spelling mistakes",
+                                        "Produces some lists of vocabulary"
+                                  ]
+                            },
+                            {
+                                  "label": "Poor to limited vocabulary",
+                                  "marks": [1,2,3,4,5],
+                                  "guidance": [
+                                        "Possible to extract some meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "Incomprehensible, nothing communicated",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Content mark ≤ 14",
+                            "maxMarks": 11,
+                            "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11],
+                            "bands": [
+                                  {
+                                        "label": "Excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression",
+                                        "marks": [9,10,11],
+                                        "guidance": [
+                                              "Few / very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+                                              "Few / very few grammatical errors / spelling mistakes",
+                                              "Basic grammatical rules must be respected throughout",
+                                              "Extremely good to excellent use of other elements e.g. adjectives, adverbs, prepositions, negation"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Very good vocabulary",
+                                        "marks": [7,8],
+                                        "guidance": [
+                                              "Verbs and tenses sometimes wrong",
+                                              "Some grammatical / spelling mistakes",
+                                              "Produces more than lists of vocabulary"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Reasonably good vocabulary",
+                                        "marks": [5,6],
+                                        "guidance": [
+                                              "Verbs and tenses often incorrect",
+                                              "Many grammatical / spelling mistakes",
+                                              "Produces some lists of vocabulary"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Poor to limited vocabulary",
+                                        "marks": [1,2,3,4],
+                                        "guidance": [
+                                              "Possible to extract some meaning"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Incomprehensible, nothing communicated",
+                                        "marks": [0],
+                                        "guidance": []
+                                  }
+                            ],
+                            "contentCriteria": [
+                                  "p1",
+                                  "p2",
+                                  "p3",
+                                  "p4",
+                                  "p5",
+                                  "p6",
+                                  "p7",
+                                  "p8",
+                                  "p9"
+                            ],
+                            "contentAtMost": 14,
+                            "rule": "Content mark ≤ 14"
+                      }
+                }
+          ],
+          "markingGuideNote": "Maximum marks available for Content: (8 x 3 marks) + (1 x 4 marks) = 28 marks\nMaximum marks available for Expression: 22 marks\nEach individual point needs to be fully expressed to get full marks.\nNote: The second to last point is marked out of max 4 marks. Correct tenses required to fully communicate this point.\nRepetition of phrases may impact marks for content\nProducing lists of vocabulary may impact marks for content\nPoints must be fully developed to be awarded full marks\nWhere a candidate uses relevant sentence / phrase without manipulation from Reading or Writing section, this will impact the mark for content.",
+          "practiceNotes": [
+                "Our practice note: one card for the whole form. Give each of the nine points its content mark first: 0 to 3, except the point about next year in Italy, which the scheme marks 0, 1, 2 or 4. Then place the whole form in one expression band. If your content marks add to 14 or less, the scheme places expression on its smaller scale, out of 11."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level, p.15 — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q17", topicId: "jc-italian-0-10", conceptId: "jc-italian-going-have-party-house-celebrate-cousins",
+    section: "C", questionRef: "2025 CL Q17",
+    questionText: "You are going to have a party in your house to celebrate your cousin’s birthday. Send a text to your friends inviting them to the party in ITALIAN. Mention the following details:\n• Dettagli dell’evento (compleanno, di chi)\n• Quando (giorno, ora)\n• Cose da mangiare\n• Musica\n• Regalo (per esempio: cosa, prezzo)",
+    totalMarks: 22,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "p1",
+                      "label": "Point 1: Dettagli dell’evento",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p2",
+                      "label": "Point 2: Quando (giorno, ora)",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p3",
+                      "label": "Point 3: Cose da mangiare",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p4",
+                      "label": "Point 4: Musica",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p5",
+                      "label": "Point 5: Regalo (p.e. cosa, prezzo)",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression.",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "Few / very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+                                        "Few / very few grammatical errors / spelling mistakes",
+                                        "Basic grammatical rules must be respected throughout",
+                                        "Excellent use of other elements e.g. adjectives, adverbs, prepositions, negation"
+                                  ]
+                            },
+                            {
+                                  "label": "Very good vocabulary",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "Verbs and tenses sometimes wrong",
+                                        "Some grammatical / spelling mistakes",
+                                        "Produces more than lists of vocabulary"
+                                  ]
+                            },
+                            {
+                                  "label": "Reasonably good vocabulary",
+                                  "marks": [3,4],
+                                  "guidance": [
+                                        "Verbs and tenses often incorrect",
+                                        "Many grammatical / spelling mistakes",
+                                        "Produces lists of vocabulary"
+                                  ]
+                            },
+                            {
+                                  "label": "Poor vocabulary",
+                                  "marks": [1,2],
+                                  "guidance": [
+                                        "Possible to extract some meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "Incomprehensible, nothing communicated",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Content mark ≤ 7",
+                            "maxMarks": 4,
+                            "permittedMarks": [0,1,2,3,4],
+                            "bands": [
+                                  {
+                                        "label": "Excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression.",
+                                        "marks": [4],
+                                        "guidance": [
+                                              "Few / very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+                                              "Few / very few grammatical errors / spelling mistakes",
+                                              "Basic grammatical rules must be respected throughout",
+                                              "Excellent use of other elements e.g. adjectives, adverbs, prepositions, negation"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Very good vocabulary",
+                                        "marks": [3],
+                                        "guidance": [
+                                              "Verbs and tenses sometimes wrong",
+                                              "Some grammatical / spelling mistakes",
+                                              "Produces more than lists of vocabulary"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Reasonably good vocabulary",
+                                        "marks": [2],
+                                        "guidance": [
+                                              "Verbs and tenses often incorrect",
+                                              "Many grammatical / spelling mistakes",
+                                              "Produces lists of vocabulary"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Poor vocabulary",
+                                        "marks": [1],
+                                        "guidance": [
+                                              "Possible to extract some meaning"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Incomprehensible, nothing communicated",
+                                        "marks": [0],
+                                        "guidance": []
+                                  }
+                            ],
+                            "contentCriteria": [
+                                  "p1",
+                                  "p2",
+                                  "p3",
+                                  "p4",
+                                  "p5"
+                            ],
+                            "contentAtMost": 7,
+                            "rule": "Content mark ≤ 7"
+                      }
+                }
+          ],
+          "markingGuideNote": "Maximum marks available for Content: 14 marks\nMaximum marks available for Expression: 8 marks\nEach individual point needs to be fully expressed to get full marks.",
+          "practiceNotes": [
+                "Our practice note: one card for the whole text. Give each of the five points its content mark on its own scale first (the event and the music out of 2, when and the food out of 3, the present out of 4, on the marks the scheme prints), then place the whole text in one expression band. If your content marks add to 7 or less, the scheme places expression on its smaller scale, out of 4."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q18-a", topicId: "jc-italian-0-11", conceptId: "jc-italian-see-advertisement-online-job-working-childrens",
+    section: "C", questionRef: "2025 CL Q18(a)",
+    questionText: "You see an advertisement online for a job working in the children’s club in a campsite in Italy. Fill in the following application form in ITALIAN.\n(a) Nome\nCognome\nData di nascita\nNazionalità",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q18-a-1", kind: "point", verbatim: "Nome", marks: 2 },
+    { id: "q18-a-2", kind: "point", verbatim: "Cognome", marks: 2 },
+    { id: "q18-a-3", kind: "point", verbatim: "Data di nascita", marks: 1 },
+    { id: "q18-a-4", kind: "point", verbatim: "Nazionalità", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Campeggio Mirasole",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.21,
+                            0.15,
+                            0.776,
+                            0.318
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2025 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2025-cl-q18-b", topicId: "jc-italian-0-11", conceptId: "jc-italian-see-advertisement-online-job-working-childrens-2025-cl-q18-b",
+    section: "C", questionRef: "2025 CL Q18(b)",
+    questionText: "You see an advertisement online for a job working in the children’s club in a campsite in Italy. Fill in the following application form in ITALIAN.\n(b) Perché vuoi lavorare in questo campeggio?\nIn quale periodo puoi lavorare? Perché?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q18-b-1", kind: "point", verbatim: "Perché vuoi lavorare in questo campeggio?", marks: 1 },
+    { id: "q18-b-2", kind: "point", verbatim: "In quale periodo puoi lavorare? Perché?", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Campeggio Mirasole",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.21,
+                            0.15,
+                            0.776,
+                            0.318
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
 ];

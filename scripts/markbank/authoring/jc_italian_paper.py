@@ -65,6 +65,7 @@ QUESTION = re.compile(r'^Question (\d{1,2})$')
 LABEL = re.compile(r'^\(([a-h])\)\s*(.*)$')
 ROMAN = re.compile(r'^\((i|ii|iii|iv)\)\s*(.*)$')
 LETTER_ROMAN = re.compile(r'^\(([a-h])\)\s*\((i|ii|iii|iv)\)\s*(.*)$')   # 2026 Q6 "(a) (i) Why can't Angela ..."
+GRID_LABEL = re.compile(r'^\([a-h]\)$')   # a bare letter: an answer grid's label
 GIVEN = re.compile(r'^(\d{1,2}|[A-H])$')   # a printed answer in an answer grid's box
 COVER_TOTAL = re.compile(r'\b(\d{3}) marks\b')
 MARGIN = 80      # a question head and a section banner sit at x 57
@@ -192,11 +193,18 @@ def census(year, level=LEVEL):
                 continue
             if not q:
                 continue
-            if line.x0 >= LABEL_MARGIN:
-                # An answer grid's own label with a printed answer on its row (2026 Q11: "8" in the box beside "(f)",
-                # under "One answer is given."): that part is the paper's example.
+            # A row of bare letters is an answer grid laid out across the page, wherever it starts (2025 Q12's
+            # grid opens at x 82, under the parts it answers; Q9's at x 119).
+            across = GRID_LABEL.match(line.text) and sum(1 for l in same_row if GRID_LABEL.match(l.text)) >= 2
+            if line.x0 >= LABEL_MARGIN or across:
+                # An answer grid's own label with a printed answer in its box: that part is the paper's example.
+                # The box is beside the label in a grid set down the page (2026 Q11: "8" beside "(f)", under "One
+                # answer is given."), under it in a grid set across (2025 Q9: "2" under "(e)"; Q12: "6" under "(a)").
                 m = LABEL.match(line.text)
                 given = sorted((l for l in same_row if l.x0 > line.x1), key=lambda l: l.x0)
+                if across:
+                    given = sorted((l for l in lines if line.y1 < l.y0 < line.y1 + 40
+                                    and line.x0 - 4 <= (l.x0 + l.x1) / 2 <= line.x1 + 4), key=lambda l: l.y0)
                 if m and not m.group(2) and given and GIVEN.match(given[0].text):
                     q['examples'].append(m.group(1))
                 continue
@@ -215,6 +223,11 @@ def census(year, level=LEVEL):
             m = LABEL.match(line.text)
             if m:
                 words = m.group(2) or ' '.join(l.text for l in beside if not ROMAN.match(l.text))
+                if not words:
+                    # A letter alone on its row heads a block of the page under it: its first line is the ask's
+                    # first words (2025 Q18: "(a)" over the form's fields "Nome", "Cognome" ...).
+                    under = [l for l in lines if line.y1 < l.y0 < line.y1 + 40 and l.x0 > line.x0]
+                    words = under[0].text if under else ''
                 add_part(q, m.group(1), pno, line.y0, words, year)
     return doc, sections, questions
 

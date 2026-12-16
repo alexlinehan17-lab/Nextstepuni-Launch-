@@ -981,7 +981,9 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
     // marks ("Good attempt 5 | Reasonable attempt 3 | Poor attempt 2 | Attempt of no merit 0"): there is no 4
     // or 1 to place an answer on. Such a criterion is placed on exactly its printed marks, 0 and the top
     // included, one band per mark. Junior Cycle English only (jc/groundwork/REQUESTS.md, 15 Dec 2026).
-    if (SUBJECT_ID === 'jc-english' && k.bands?.length && k.bands.every(b => b.marks?.length === 1)) {
+    // Junior Cycle Italian too: its 2025 scheme prints a writing point's grid as 4 | 2 | 1 | 0 (Q16, p. 12) and
+    // as 4 | 3 | 0 and 3 | 1 | 0 (Q17, pp. 15-16), with no 3, or 2 and 1, to give.
+    if ((SUBJECT_ID === 'jc-english' || SUBJECT_ID === 'jc-italian') && k.bands?.length && k.bands.every(b => b.marks?.length === 1)) {
       const printed = k.bands.map(b => b.marks[0]).sort((a, b) => a - b);
       const placed = [...allowed].sort((a, b) => a - b);
       if (new Set(printed).size !== printed.length || printed[0] !== 0 || printed[printed.length - 1] !== k.maxMarks
@@ -1064,6 +1066,13 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
       ...(k.lowerScale ? [k.lowerScale.rule, ...k.lowerScale.bands.flatMap(b => b.guidance)] : [])]),
   ];
   const bandNames = new Set(criteria.flatMap(k => (k.bands ?? []).map(b => b.label)));
+  // Junior Cycle Italian names a content point as the paper prints it when the
+  // scheme misprints it (2025 Q16: the scheme's "Dettaglie personali", the
+  // paper's "Dettagli personali (nome, età, data di nascita)."): such a label
+  // is one whole line of the card's own question, which the authoring step
+  // lifted from the paper.
+  const paperLines = new Set(SUBJECT_ID === 'jc-italian' ? String(c.questionText ?? '').split('\n') : []);
+  const paperLabels = new Set(criteria.filter(k => k.bands && paperLines.has(k.label)).map(k => k.label));
   // A grid line traces in the scheme as compared everywhere, or in one of its
   // two grid-only added forms (schemeText.mjs ADDED FORMS): the marks cells
   // kept (bands named by their printed range, rung prices, penalties printed
@@ -1072,7 +1081,8 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const untraced = lifted.find(text => !String(text).trim()
     || !(claimMatches(scheme, text) || (schemeCells && claimMatches(schemeCells, text))
       || (schemeRanges && claimMatches(schemeRanges, text))
-      || (bandNames.has(text) && bandNameTraces(scheme, text))));
+      || (bandNames.has(text) && bandNameTraces(scheme, text))
+      || paperLabels.has(text)));
   if (untraced !== undefined) return `a marking line not found in the ${c.year} ${c.level} scheme, "${String(untraced).slice(0, 60)}"`;
   return null;
 }
