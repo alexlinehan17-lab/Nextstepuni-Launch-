@@ -21,12 +21,19 @@ export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics',
 /**
  * Released subjects whose listening questions are still to come, with how many
  * printed parts that is. They wait for their recordings; the subject opens
- * without them and its Mark Bank page says so (Alex, 16 Dec 2026). The number
- * is the subject's whole open count in scripts/markbank/coverage-baseline.json
- * (test/markBankJuniorDecks.test.ts), so nothing else can be missing. Take a
- * subject out when its listening cards are in.
+ * without them and its Mark Bank page says so (Alex, 16 Dec 2026). `parts` is
+ * the subject's whole open count in scripts/markbank/coverage-baseline.json
+ * (test/markBankJuniorDecks.test.ts), so nothing else can be missing. `topicId`
+ * is its listening topic in Topic Atlas, which says "Still to come" in place of
+ * "0 of 5 years". Take a subject out when its listening cards are in.
  */
-export const JUNIOR_LISTENING_TO_COME: Readonly<Record<string, number>> = { 'jc-irish': 122 };
+export const JUNIOR_LISTENING_TO_COME: Readonly<Record<string, { parts: number; topicId: string }>> = {
+  'jc-irish': { parts: 122, topicId: 'jc-irish-0-0' },
+};
+
+/** Whether a Topic Atlas topic is a released subject's listening topic, still to come. */
+export const isTopicToCome = (topicId: string): boolean =>
+  Object.values(JUNIOR_LISTENING_TO_COME).some(item => item.topicId === topicId);
 
 /**
  * Junior Cycle subjects whose decks carry listening cards (cards with

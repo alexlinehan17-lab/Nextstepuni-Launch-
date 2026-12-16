@@ -17,6 +17,7 @@ import { PressBox } from '../ui/List';
 import { Sheet } from '../ui/Sheet';
 import { isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
 import type { TopicMastery } from './topicMastery';
+import { isTopicToCome } from '../MarkBank/juniorRelease';
 import { defaultOrder, LEVEL_WORD, ORDER_WORD, topicMap, type TopicOrder } from './topicMap';
 import { topicsForSubject, type SubjectAtlasStats, type SubjectTopic } from './topics';
 import '../ui/phone-page.css';
@@ -104,12 +105,12 @@ export function PhoneAtlas({ subjectId, subjects, mineIds, subjectLabel, heading
                     <PressBox className="pat-topic" onPress={() => onOpenTopic(topic.subtopicId)}>
                       <span className="pat-topic-body">
                         <span className="pat-topic-name"><span>{topic.label}</span>{mastery ? <span className="t-meta">{mastery.mastery}% mastery</span> : null}</span>
-                        <span className="pat-line">
+                        {isTopicToCome(topic.subtopicId) ? <span className="t-meta">Still to come</span> : <span className="pat-line">
                           <span className="pat-marks" role="img" aria-label={`Asked in ${topic.years} of ${totalYears} years`}>
                             {years.map(year => <i key={year} data-on={inked?.has(year) ? '' : undefined} />)}
                           </span>
                           <span className="t-meta pat-count">{topic.count}<span className="sr-only"> {topic.count === 1 ? 'question' : 'questions'}</span></span>
-                        </span>
+                        </span>}
                       </span>
                       <Glyph icon={ChevronRight} size={20} />
                     </PressBox>
