@@ -123,8 +123,10 @@ def summary(year, level=LEVEL):
         if q is None:
             continue
         m = LETTER_ROMAN.match(text)
-        if bold and ROMAN_X[0] <= x <= ROMAN_X[1] and m:
-            letter, roman, set_in = m.group(1), m.group(2), True
+        # A bold "(d) (i)" sets letter and roman together: at the roman column (2023 Q12(d), whose "(ii)" is then
+        # set in at x 108-118) or at the letter margin (2022 Q12(a), whose "(ii)" sits at the roman column).
+        if bold and m and (ROMAN_X[0] <= x <= ROMAN_X[1] or x < LEFT):
+            letter, roman, set_in = m.group(1), m.group(2), ROMAN_X[0] <= x
             node((q, letter, None), pno)
             node((q, letter, roman), pno)
             if m.group(3):

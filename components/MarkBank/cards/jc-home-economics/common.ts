@@ -2526,4 +2526,644 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The pictures this question asks about, as the examination printed them."
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q1-a", topicId: "jc-home-economics-3-4", conceptId: "jc-home-economics-safety-rules-follow-when-storing-cleaning",
+    section: "Q1", questionRef: "2022 CL Q1(a)",
+    stem: "Safety in the home is essential in order to prevent injury.",
+    questionText: "Describe two safety rules to follow when storing cleaning agents in the home.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "safety-rules-follow-when", kind: "criterion", verbatim: "two safety rules to follow when storing cleaning agents in the home", marks: 6, contextNote: "store out of reach of children or locked in a press; store in a cool dry place; store in original container; if unable to use original container store in a clear glass/plastic container clearly labelled; use containers with child proof locks; etc.", permittedMarks: [0,2,3,4,5,6], parts: [{"id":"rule-1","verbatim":"Rule 1","marks":3,"permittedMarks":[0,2,3]},{"id":"rule-2","verbatim":"Rule 2","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q1-b", topicId: "jc-home-economics-3-4", additionalTopicIds: ["jc-home-economics-3-10"], conceptId: "jc-home-economics-state-information-symbol-shown-bottle-gives",
+    section: "Q1", questionRef: "2022 CL Q1(b)",
+    stem: "Safety in the home is essential in order to prevent injury.",
+    questionText: "State what information the symbol shown on the bottle gives to the consumer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "hazard-symbol-it-means", kind: "criterion", verbatim: "this is a hazard symbol; it means that a product is toxic.", marks: 2, permittedMarks: [0,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Bottle",
+          "title": "Bottle: the bottle and its symbol printed with part (b)",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.8,
+                            0.456,
+                            0.899,
+                            0.601
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q10", topicId: "jc-home-economics-2-16", additionalTopicIds: ["jc-home-economics-3-8"], conceptId: "jc-home-economics-food-waste-can-be-reduced-when",
+    section: "Q10", questionRef: "2022 CL Q10",
+    questionText: "‘One third of the food we buy ends up in the bin.’\n(www.stopfoodwaste.ie)\nExplain how food waste can be reduced when selecting, preparing and storing food.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "food-waste-can-be", kind: "criterion", verbatim: "how food waste can be reduced when selecting, preparing and storing food", marks: 8, contextNote: "Selecting food: Plan meals and make a list before shopping; avoid special offers if they are not planned for; check best before date; buy the amount you need; buy loose foods; check the quality of the food; etc.\nPreparing food: Prepare correct quantities; avoid peeling where possible; follow the use by dates and best before dates; freeze foods that are not going to be used; etc\nStoring food: Store the oldest to the front of the fridge; use a stock rotation plan; keep perishable foods correctly stored in the fridge; cover foods in the fridge; follow storage instructions on the package; etc.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"answer-1","verbatim":"Answer 1","marks":3,"permittedMarks":[0,2,3]},{"id":"answer-2","verbatim":"Answer 2","marks":3,"permittedMarks":[0,2,3]},{"id":"answer-3","verbatim":"Answer 3","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q11-a", topicId: "jc-home-economics-3-3", additionalTopicIds: ["jc-home-economics-3-2"], conceptId: "jc-home-economics-benefits-sharing-family-meals-together",
+    section: "Q11", questionRef: "2022 CL Q11(a)",
+    questionText: "Describe two benefits of sharing family meals together.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "benefits-sharing-family-meals", kind: "criterion", verbatim: "two benefits of sharing family meals together", marks: 12, contextNote: "connect with one another; improves relationships; allows for conversations; improves communication; improves wellbeing; share stories/traditions; improves social skills; gives children a sense of security and stability; share responsibilities; establish good eating habits; etc.", permittedMarks: [0,3,6,9,12], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":6,"permittedMarks":[0,3,6]},{"id":"benefit-2","verbatim":"Benefit 2","marks":6,"permittedMarks":[0,3,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q11-b-i", topicId: "jc-home-economics-2-5", conceptId: "jc-home-economics-identify-food-safety-guidelines-follow-when",
+    section: "Q11", questionRef: "2022 CL Q11(b)(i)",
+    stem: "Family meals can be low‐cost and sustainable when using leftover foods.",
+    questionText: "Identify two food safety guidelines to follow when re‐using leftover foods.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "food-safety-points-follow", kind: "criterion", verbatim: "two food safety points to follow when re-using leftover foods", marks: 8, contextNote: "cool quickly and place into fridge within two hours; store covered in the fridge; use within two days; store left over foods in the freezer for no more than two months; thaw frozen leftovers in fridge; should be cooked until piping hot; do not reheat twice; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q11-b-ii", topicId: "jc-home-economics-2-10", additionalTopicIds: ["jc-home-economics-2-2"], conceptId: "jc-home-economics-increase-vitamin-content-meals-when-using",
+    section: "Q11", questionRef: "2022 CL Q11(b)(ii)",
+    stem: "Family meals can be low‐cost and sustainable when using leftover foods.\nWhen leftover foods are re‐heated they can lose water‐soluble vitamins.",
+    questionText: "Describe how to increase the vitamin content of meals when using leftover foods.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "increase-vitamin-content-meals", kind: "criterion", verbatim: "how to increase the vitamin content of meals when using leftover foods", marks: 6, contextNote: "serve with fresh vegetables/side salads; serve with sauces/drinks; e.g. Shepherd’s Pie with side salad; fish cakes with a salsa; quiche and smoothie; etc.", permittedMarks: [0,3,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q11-c", topicId: "jc-home-economics-2-7", conceptId: "jc-home-economics-choose-appliance-pictured-above-assess-appliance",
+    section: "Q11", questionRef: "2022 CL Q11(c)",
+    questionText: "Choose one appliance pictured above. Assess how the appliance you have chosen could assist you when preparing food.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "appliance", kind: "criterion", verbatim: "Name of appliance", marks: 2, permittedMarks: [0,2] },
+    { id: "it-helps-preparing-food", kind: "criterion", verbatim: "how it helps preparing food", marks: 10, contextNote: "Food Processor – dicing vegetable for soup; blending soup; grating cheese for pizza; making base for pizza; chopping nuts for cakes; making breadcrumbs for fish cakes; etc.\nMicrowave – melting butter/chocolate for baking; defrosting food; cooking vegetables; cooking rice/pasta/potatoes; combination microwave can brown food/grill; etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"way-1","verbatim":"Way 1","marks":5,"permittedMarks":[0,3,5]},{"id":"way-2","verbatim":"Way 2","marks":5,"permittedMarks":[0,3,5]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Appliances",
+          "title": "Appliances: the food processor and the microwave pictured with part (c)",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.235,
+                            0.325,
+                            0.739,
+                            0.442
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q11-d-i", topicId: "jc-home-economics-2-7", additionalTopicIds: ["jc-home-economics-3-9"], conceptId: "jc-home-economics-state-ways-family-could-internet-when",
+    section: "Q11", questionRef: "2022 CL Q11(d)(i)",
+    questionText: "State two ways the family could use the internet when planning family meals.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "ways-family-could-internet", kind: "criterion", verbatim: "two ways the family could use the internet when planning family meals", marks: 6, contextNote: "finding recipes; making shopping list; online shopping; learning a new dish/skill; setting reminders; calculating costs; checking allergy information, YouTube videos; etc.", permittedMarks: [0,3,6], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q11-d-ii", topicId: "jc-home-economics-3-4", additionalTopicIds: ["jc-home-economics-3-9"], conceptId: "jc-home-economics-discuss-guidelines-parents-should-follow-protect",
+    section: "Q11", questionRef: "2022 CL Q11(d)(ii)",
+    questionText: "Discuss three guidelines parents should follow to protect their children when they are using the internet.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "guidelines-parents-should-follow", kind: "criterion", verbatim: "three guidelines parents should follow to protect their children when they are using the internet", marks: 12, contextNote: "Set parental controls on all devices search engines platforms; password protect devices; check and research apps before children use them; install antivirus on all devices; check social media; ensure location and tracking is turned off; have regular discussions with children on the safe use of apps and the internet; limit the time on devices at an age-appropriate level; follow children on social media; etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q11-e", topicId: "jc-home-economics-3-9", additionalTopicIds: ["jc-home-economics-2-8"], conceptId: "jc-home-economics-world-health-organisation-who-recommend-hour",
+    section: "Q11", questionRef: "2022 CL Q11(e)",
+    questionText: "The World Health Organisation (WHO) recommend one‐hour maximum screen time per day for children under five.\nJustify three reasons for this recommendation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "reasons-recommendation", kind: "criterion", verbatim: "three reasons for this recommendation", marks: 12, contextNote: "encourages inactivity; may lead to overweight/obesity; affects sleep; less time spent outside/playing; eye strain; poor social skills; poor gross motor skills; behaviour problems; exposed to advertising; brain overactive; etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,2,4]},{"id":"reason-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,2,4]},{"id":"reason-3","verbatim":"Reason 3","marks":4,"permittedMarks":[0,2,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q11-f", topicId: "jc-home-economics-3-12", conceptId: "jc-home-economics-law-protects-consumer-when-shopping-online",
+    section: "Q11", questionRef: "2022 CL Q11(f)",
+    questionText: "‘Online shopping continues to grow.’ RTÉ April 2019\nName one law that protects the consumer when shopping online. Describe how the law you have named protects the consumer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "law", kind: "criterion", verbatim: "Name of Law", marks: 2, contextNote: "Sale of Goods and Supply of Services Act, 1980; Consumer protection Act, 2007; Electronic Commerce Act, 2000; The Consumer Rights Directive, 2014; etc.", permittedMarks: [0,1,2] },
+    { id: "it-protects-consumer", kind: "criterion", verbatim: "Describe how it protects the consumer", marks: 10, contextNote: "Sale of Goods and Supply of Services Act 1980 - good and services are of merchantable quality; fit for purpose; as described, same as sample shown; redress; etc.\nConsumer protection Act 2007 - Protects the consumer against false or misleading claims about goods, services or prices. Forbids false or misleading information about the price, previous price or recommended retail price; etc.\nElectronic Commerce Act 2000; all electronic signatures/contract/doc have same recognition as written contract; etc.\nThe Consumer Rights Directive 2014 – clear info before you buy; refund if undelivered; return If changed your mind/faulty; cancel a service; cancel digital purchases; cooling off period; etc.", permittedMarks: [0,2,4,5,7,10], parts: [{"id":"point-1","verbatim":"Point 1","marks":5,"permittedMarks":[0,2,5]},{"id":"point-2","verbatim":"Point 2","marks":5,"permittedMarks":[0,2,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q12-a-i-ii", topicId: "jc-home-economics-2-2", additionalTopicIds: ["jc-home-economics-2-12"], conceptId: "jc-home-economics-design-healthy-balanced-course-breakfast-menu",
+    section: "Q12", questionRef: "2022 CL Q12(a)(i)–(ii)",
+    stem: "Colm is a physically active, Junior Cycle student. He follows a healthy, balanced diet and drinks two litres of water every day.",
+    questionText: "(i) Design a healthy balanced three‐course breakfast menu for Colm to eat at the weekend.\n(ii) Describe three meal planning guidelines you followed when planning Colm’s breakfast menu.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "3-courses", kind: "criterion", verbatim: "3 courses", marks: 12, contextNote: "(unhealthy -1m, no drink -1m)", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"course-1","verbatim":"Course 1","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"course-2","verbatim":"Course 2","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"course-3","verbatim":"Course 3","marks":4,"permittedMarks":[0,1,2,3,4]}] },
+    { id: "balanced", kind: "criterion", verbatim: "Balanced", marks: 3, permittedMarks: [0,3] },
+    { id: "correct-format", kind: "criterion", verbatim: "Correct format", marks: 3, permittedMarks: [0,1,3] },
+    { id: "meal-planning-guidelines-followed", kind: "criterion", verbatim: "three meal planning guidelines you followed when planning this breakfast menu", marks: 12, contextNote: "balanced meal (3 out of 4 food groups); follow the healthy eating guidelines -give a description; accept name of nutrient/ food / function; follow the food pyramid; quick to make; variety of colour/texture/flavours; liked by a teenager; etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q12-b-i-ii", topicId: "jc-home-economics-2-19", additionalTopicIds: ["jc-home-economics-2-10"], conceptId: "jc-home-economics-bearing-mind-healthy-eating-guidelines-using",
+    section: "Q12", questionRef: "2022 CL Q12(b)(i)–(ii)",
+    stem: "Colm is a physically active, Junior Cycle student. He follows a healthy, balanced diet and drinks two litres of water every day.\nColm eats a cereal bar as a snack. Below are food labels for two cereal bars.",
+    questionText: "(i) Bearing in mind the healthy eating guidelines and using the information in the food labels above, recommend one cereal bar for Colm.\n(ii) Justify three reasons for your choice.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 22,
+    rows: [
+    { id: "honey-oat-bar-apple", kind: "criterion", verbatim: "Honey and oat bar; Apple and raisin bar", marks: 1, permittedMarks: [0,1] },
+    { id: "justify-reasons-choice", kind: "criterion", verbatim: "Justify three reasons for your choice", marks: 21, contextNote: "Honey and Oat bar - higher energy count which is good for Colm who is very active; higher in protein good for growth for Colm who is a growing teenager; Lower in sugar extra sugar leads to tooth decay; etc.\nApple and raisin bar - lower amount of saturated fat; higher amount of carbohydrates for heat and energy; Colm might be a vegan so it could be suitable for him as well; etc.", permittedMarks: [0,3,6,7,9,10,13,14,17,21], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":7,"permittedMarks":[0,3,7]},{"id":"reason-2","verbatim":"Reason 2","marks":7,"permittedMarks":[0,3,7]},{"id":"reason-3","verbatim":"Reason 3","marks":7,"permittedMarks":[0,3,7]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Food labels",
+          "title": "Food labels: the table of two cereal bars printed with part (b)",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.134,
+                            0.083,
+                            0.914,
+                            0.335
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q12-c", topicId: "jc-home-economics-2-19", additionalTopicIds: ["jc-home-economics-2-14"], conceptId: "jc-home-economics-information-does-symbol-shown-consumer",
+    section: "Q12", questionRef: "2022 CL Q12(c)",
+    questionText: "What information does the symbol shown give to the consumer?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "v-label-international-vegan", kind: "criterion", verbatim: "V label - international vegan and vegetarian label; suitable for a vegan; no animal products; eat plant foods; etc.", marks: 6, permittedMarks: [0,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Symbol",
+          "title": "Symbol: the symbol printed with part (c)",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.8,
+                            0.805,
+                            0.909,
+                            0.883
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q12-d", topicId: "jc-home-economics-2-10", conceptId: "jc-home-economics-outline-benefits-including-water-diet",
+    section: "Q12", questionRef: "2022 CL Q12(d)",
+    questionText: "Outline two benefits of including water in the diet.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "benefits-including-water-diet", kind: "criterion", verbatim: "two benefits of including water in the diet", marks: 8, contextNote: "prevents dehydration; helps the digestive system; helps remove waste from the body; quenches thirst; essential for all body fluids; transports nutrients etc around the body; regulates body temperature; hard water a source of minerals such as calcium or magnesium and vitamins; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":4,"permittedMarks":[0,2,4]},{"id":"benefit-2","verbatim":"Benefit 2","marks":4,"permittedMarks":[0,2,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q12-e-i", topicId: "jc-home-economics-4-7", conceptId: "jc-home-economics-identify-guidelines-colm-should-follow-before",
+    section: "Q12", questionRef: "2022 CL Q12(e)(i)",
+    stem: "Colm is a physically active, Junior Cycle student. He follows a healthy, balanced diet and drinks two litres of water every day.\nColm has a new sports kit.",
+    questionText: "Identify two guidelines Colm should follow before he washes his sports kit.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "guidelines-colm-should-follow", kind: "criterion", verbatim: "two guidelines Colm should follow before he washes his sports kit", marks: 6, contextNote: "check care label; remove stains; close all zips/tie drawstrings; empty pockets; sort colours; check for rips; turn inside out; etc.", permittedMarks: [0,3,6], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,3]},{"id":"guideline-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q12-e-ii", topicId: "jc-home-economics-4-7", additionalTopicIds: ["jc-home-economics-3-8"], conceptId: "jc-home-economics-ways-colm-can-be-environmentally-friendly",
+    section: "Q12", questionRef: "2022 CL Q12(e)(ii)",
+    stem: "Colm is a physically active, Junior Cycle student. He follows a healthy, balanced diet and drinks two litres of water every day.\nColm has a new sports kit.",
+    questionText: "Describe two ways Colm can be environmentally friendly when washing clothes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "ways-colm-can-be", kind: "criterion", verbatim: "two ways Colm can be environmentally friendly when washing clothes", marks: 8, contextNote: "use an eco-friendly detergent/make your own; use correct amount of detergent; use lower temp; wash in a full load; use special washing bags for fleece; line dry/clothes horse; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"way-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,2,4]},{"id":"way-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,2,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q13-a", topicId: "jc-home-economics-2-8", conceptId: "jc-home-economics-discuss-benefits-including-cycling-activity-during",
+    section: "Q13", questionRef: "2022 CL Q13(a)",
+    stem: "‘Cycling has become a popular family holiday activity.’\n(The Irish Times, August 2020)",
+    questionText: "Discuss three benefits of including a cycling activity during a family holiday.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "benefits-including-cycling-activity", kind: "criterion", verbatim: "three benefits of including a cycling activity during a family holiday", marks: 15, contextNote: "sustainable activity; form of exercise; good bonding with the family; reduces stress; safe pathways; out in the fresh air; suitable for all the family/family bikes; etc.", permittedMarks: [0,3,5,6,8,9,10,11,13,15], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":5,"permittedMarks":[0,3,5]},{"id":"benefit-2","verbatim":"Benefit 2","marks":5,"permittedMarks":[0,3,5]},{"id":"benefit-3","verbatim":"Benefit 3","marks":5,"permittedMarks":[0,3,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q13-b-i", topicId: "jc-home-economics-2-10", conceptId: "jc-home-economics-recommend-food-sources-vitamin-d",
+    section: "Q13", questionRef: "2022 CL Q13(b)(i)",
+    stem: "Sunny weather is expected for the holiday. Sunshine is a source of vitamin D.",
+    questionText: "Recommend two food sources of vitamin D.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "food-sources-vitamin-d", kind: "criterion", verbatim: "two food sources of vitamin D", marks: 4, contextNote: "dairy products; cod liver oil; oily fish; eggs; tinned fish; margarine; fortified breakfast cereals/spreads; mushrooms; etc." },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q13-b-ii", topicId: "jc-home-economics-2-10", conceptId: "jc-home-economics-state-function-deficiency-associated-vitamin-d",
+    section: "Q13", questionRef: "2022 CL Q13(b)(ii)",
+    stem: "Sunny weather is expected for the holiday. Sunshine is a source of vitamin D.",
+    questionText: "State one function and one deficiency associated with Vitamin D.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "function-strong-teeth-bones", kind: "criterion", verbatim: "Function: strong teeth and bones; etc.", marks: 4, permittedMarks: [0,4] },
+    { id: "deficiency-dental-disease-rickets", kind: "criterion", verbatim: "Deficiency: dental disease; rickets; osteomalacia; osteoporosis/brittle bones; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q13-c", topicId: "jc-home-economics-2-8", conceptId: "jc-home-economics-recommend-ways-families-could-protect-themselves",
+    section: "Q13", questionRef: "2022 CL Q13(c)",
+    questionText: "Recommend three ways that families could protect themselves from the sun.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "ways-families-could-protect", kind: "criterion", verbatim: "three ways that families could protect themselves from the sun", marks: 9, contextNote: "wear a high SPF sun cream; wear long sleeve tops; wear a hat; wear sunglasses; stay in the shade between 11am-3pm; reapply sun cream after swimming/sweating a lot; etc.", permittedMarks: [0,3,6,9], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"way-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q13-d-i", topicId: "jc-home-economics-4-6", additionalTopicIds: ["jc-home-economics-4-4"], conceptId: "jc-home-economics-label-sketch-could-upcycle-white-cotton",
+    section: "Q13", questionRef: "2022 CL Q13(d)(i)",
+    questionText: "Label, sketch and describe how you could upcycle a white cotton t‐shirt for use on the family holiday. Include reference to: colour(s), and stitches in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 6, permittedMarks: [0,3,6] },
+    { id: "any-labels", kind: "criterion", verbatim: "Any labels", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"label-1","verbatim":"Label 1","marks":3,"permittedMarks":[0,3]},{"id":"label-2","verbatim":"Label 2","marks":3,"permittedMarks":[0,3]}] },
+    { id: "description", kind: "criterion", verbatim: "Description", marks: 6, contextNote: "ref to colour and stitches", permittedMarks: [0,3,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q13-d-ii", topicId: "jc-home-economics-4-1", additionalTopicIds: ["jc-home-economics-4-6"], conceptId: "jc-home-economics-list-pieces-sewing-equipment-used-upcycle",
+    section: "Q13", questionRef: "2022 CL Q13(d)(ii)",
+    questionText: "List three pieces of sewing equipment you used to upcycle the t‐shirt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "pieces-sewing-equipment-used", kind: "criterion", verbatim: "three pieces of sewing equipment you used to upcycle the t-shirt", marks: 6, contextNote: "needles; pins; ripper; scissors; iron; thimble; measuring tape; embroidery thread; etc.", permittedMarks: [0,2,4,6], parts: [{"id":"piece-1","verbatim":"Piece 1","marks":2,"permittedMarks":[0,2]},{"id":"piece-2","verbatim":"Piece 2","marks":2,"permittedMarks":[0,2]},{"id":"piece-3","verbatim":"Piece 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q13-e", topicId: "jc-home-economics-4-9", conceptId: "jc-home-economics-information-does-each-symbol-consumer",
+    section: "Q13", questionRef: "2022 CL Q13(e)",
+    questionText: "The fabric care label on the t‐shirt contains two symbols shown below.\nWhat information does each symbol give to the consumer?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "do-not-bleach", kind: "criterion", verbatim: "Do not bleach", marks: 4, permittedMarks: [0,4] },
+    { id: "tumble-dry", kind: "criterion", verbatim: "Tumble dry", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Care symbols",
+          "title": "Care symbols: the two symbols printed with part (e)",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.134,
+                            0.249,
+                            0.27,
+                            0.464
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q13-f", topicId: "jc-home-economics-3-13", conceptId: "jc-home-economics-identify-different-ways-family-could-make",
+    section: "Q13", questionRef: "2022 CL Q13(f)",
+    questionText: "Identify four different ways the family could make regular savings in order pay for a family holiday.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "different-ways-family-could", kind: "criterion", verbatim: "four different ways the family could make regular savings in order pay for a family holiday", marks: 12, contextNote: "bring your own packed lunch; cut down on take away coffees/take-away; walk/cycle instead of taking the car/bus; cancel subscriptions/ membership to unused gym or tv providers; collect lose change; shop around/ use comparison sites; etc", permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,2,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,2,3]},{"id":"way-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,2,3]},{"id":"way-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q2", topicId: "jc-home-economics-2-5", conceptId: "jc-home-economics-term-cross-contamination-example-it-can",
+    section: "Q2", questionRef: "2022 CL Q2",
+    questionText: "Explain the term cross‐contamination and give one example of how it can be prevented when preparing or storing food.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "cross-contamination-transfer-bacteria", kind: "criterion", verbatim: "Cross contamination: transfer of bacteria from raw food to cooked food.", marks: 4, permittedMarks: [0,2,4] },
+    { id: "prevent-cross-contamination-store", kind: "criterion", verbatim: "Prevent cross contamination: store food correctly in the fridge e.g. store raw meat and poultry at the bottom of the fridge below ready to eat foods.; never wash raw meat or poultry as this could spread bacteria onto surfaces; wash hands thoroughly after handling raw meat or poultry; wash chopping boards and equipment; use colour coded chopping boards when preparing raw meat, raw fish, cooked meat, vegetables and fruit; wash all surfaces and utensils in hot soapy water or in a dishwasher so cleanse; wash dishcloths and tea towels daily; clean and disinfect surfaces regularly; etc.", marks: 4, permittedMarks: [0,2,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q3-a", topicId: "jc-home-economics-2-9", conceptId: "jc-home-economics-identify-ways-persons-diet-can-affect",
+    section: "Q3", questionRef: "2022 CL Q3(a)",
+    stem: "Healthy teeth start with a healthy diet.",
+    questionText: "Identify two ways in which a person’s diet can affect their teeth.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "ways-persons-diet-can", kind: "criterion", verbatim: "two ways in which a person’s diet can affect their teeth", marks: 4, contextNote: "Foods rich in calcium, phosphorous and vitamin D such as milk or cheese help to strengthen the teeth; crunchy foods such as raw carrots can help to clean the teeth; too much sugary foods and drinks can cause tooth decay; acid foods; etc.", permittedMarks: [0,2,4], parts: [{"id":"way-1","verbatim":"Way 1","marks":2,"permittedMarks":[0,2]},{"id":"way-2","verbatim":"Way 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q3-b", topicId: "jc-home-economics-2-8", conceptId: "jc-home-economics-state-guidelines-follow-when-caring-teeth",
+    section: "Q3", questionRef: "2022 CL Q3(b)",
+    stem: "Healthy teeth start with a healthy diet.",
+    questionText: "State two guidelines to follow when caring for the teeth.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "guidelines-follow-when-caring", kind: "criterion", verbatim: "two guidelines to follow when caring for the teeth", marks: 4, contextNote: "brush twice a day using fluoride toothpaste; replace toothbrush when necessary; use dental floss; use mouthwash; visit dentist twice a year; do not use teeth to open bottles; etc.", permittedMarks: [0,2,4], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":2,"permittedMarks":[0,2]},{"id":"guideline-2","verbatim":"Guideline 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q4", topicId: "jc-home-economics-2-3", conceptId: "jc-home-economics-heat-transfer-statements-true-or-false",
+    section: "Q4", questionRef: "2022 CL Q4",
+    questionText: "Indicate with a tick (✓) whether each of the following statements is true or false.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "correctly-identified-statement", kind: "anyN", verbatim: "Correctly identified statement", marks: 8, group: {"claimMax":3,"perOption":3,"perOptionSteps":[3,3,2],"options":["Conduction is the method of heat transfer used when frying food — True","Radiation is the method of heat transfer used when boiling food — False","Convection is the method of heat transfer used when baking — True"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Cooking",
+          "title": "Cooking: the table printed with Question 4",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.134,
+                            0.732,
+                            0.897,
+                            0.866
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q5-a", topicId: "jc-home-economics-2-13", conceptId: "jc-home-economics-health-problem-associated-high-cholesterol",
+    section: "Q5", questionRef: "2022 CL Q5(a)",
+    stem: "John has been told by his doctor that his cholesterol level is high.",
+    questionText: "Name one health problem associated with high cholesterol.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "health-problem-associated-high", kind: "criterion", verbatim: "Name one health problem associated with high cholesterol", marks: 2, contextNote: "coronary heart disease; heart attack; high blood pressure; stroke; diabetes; etc.", permittedMarks: [0,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q5-b", topicId: "jc-home-economics-2-13", conceptId: "jc-home-economics-meal-planning-guidelines-follow-when-planning",
+    section: "Q5", questionRef: "2022 CL Q5(b)",
+    stem: "John has been told by his doctor that his cholesterol level is high.",
+    questionText: "Explain two meal planning guidelines to follow when planning meals for a person with high cholesterol.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "meal-planning-guidelines-follow", kind: "criterion", verbatim: "two meal planning guidelines to follow when planning meals for a person with high cholesterol", marks: 6, contextNote: "follow the food pyramid; reduce consumption of foods high in saturated fats; cut down on salt and salty foods; use lean meat and poultry; meat free days; include a wide variety of fresh fruit and vegetables into the diet; include food high in omega 3; use healthy cooking methods; cut down on take away meals and processed foods; consume high fibre diet; etc", permittedMarks: [0,2,3,4,5,6], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,2,3]},{"id":"guideline-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q6", topicId: "jc-home-economics-2-11", conceptId: "jc-home-economics-digestion-words-to-complete-sentences",
+    section: "Q6", questionRef: "2022 CL Q6",
+    questionText: "Identify the correct word from the following list to complete each of the following sentences.\nAmylase    Pepsin    Peristalsis    Bile\n1. __________ helps to break down starch in the mouth.\n2. __________ is the muscular movement in the digestive tract.\n3. __________ begins the breakdown of protein in the stomach.\n4. __________ breaks fats into droplets in the stomach.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "1-amylase-helps-break", kind: "criterion", verbatim: "1. Amylase helps to break down starch in the mouth.", marks: 2, permittedMarks: [0,2] },
+    { id: "2-peristalsis-muscular-movement", kind: "criterion", verbatim: "2. Peristalsis is the muscular movement in the digestive tract.", marks: 2, permittedMarks: [0,2] },
+    { id: "3-pepsin-begins-breakdown", kind: "criterion", verbatim: "3. Pepsin begins the breakdown of protein in the stomach.", marks: 2, permittedMarks: [0,2] },
+    { id: "4-bile-breaks-fats", kind: "criterion", verbatim: "4. Bile breaks fats into droplets in the stomach.", marks: 2, contextNote: "All candidates who attempted Q.6 part 4 were awarded 2 marks for that question due to a technical issue with the phrasing of the question.", permittedMarks: [0,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q7", topicId: "jc-home-economics-4-8", conceptId: "jc-home-economics-factors-can-influence-persons-choice-clothing",
+    section: "Q7", questionRef: "2022 CL Q7",
+    questionText: "Explain how the following factors can influence a person’s choice of clothing:\n1. Where clothes are made\n2. Other people",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "where-clothes-made-made", kind: "criterion", verbatim: "Where clothes are made: made locally/support Irish business; transport costs and effects; avoid countries with poor worker rights/working conditions etc.", marks: 4, permittedMarks: [0,2,4] },
+    { id: "other-people-family-friends", kind: "criterion", verbatim: "Other people: family and friends; famous people; fashion designers; social media influencers; sporting people; etc.", marks: 4, permittedMarks: [0,2,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q8", topicId: "jc-home-economics-3-6", conceptId: "jc-home-economics-design-principle-emphasis-achieved-room-pictured",
+    section: "Q8", questionRef: "2022 CL Q8",
+    questionText: "Explain how the design principle of ‘emphasis’ is achieved in the room pictured above.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "feature", kind: "criterion", verbatim: "Name of feature", marks: 4, permittedMarks: [0,4] },
+    { id: "emphasis-achieved", kind: "criterion", verbatim: "How emphasis is achieved", marks: 4, contextNote: "drawing attention to a feature in the room; use of colour, lighting, shape or pattern.", permittedMarks: [0,2,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Room",
+          "title": "Room: the room pictured with Question 8",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.277,
+                            0.458,
+                            0.706,
+                            0.637
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2022-cl-q9", topicId: "jc-home-economics-3-8", conceptId: "jc-home-economics-water-usage-home-could-be-reduced",
+    section: "Q9", questionRef: "2022 CL Q9",
+    questionText: "Water is one of Ireland’s most valuable resources.\nDescribe how water usage in the home could be reduced in each of the following areas:\n1. Kitchen\n2. Bathroom\n3. Garden",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "water-usage-home-could", kind: "criterion", verbatim: "how water usage in the home could be reduced in each of the following areas", marks: 8, contextNote: "Kitchen: Don’t wash items under running water; fix faulty dripping taps; use economy wash cycles; Keep a jug of water in the fridge instead of running the tap; use the plug when washing dishes; don’t overfill the kettle; re-use water for watering plants; etc\nBathroom: Have a short shower instead of a bath; do not leave the tap running when washing teeth; use an eco-shower head; use correct toilet flush; etc.\nGarden: Install a rain barrel to collect rainwater; use a watering can and not a hose to water plants; choose drought tolerant plants; water plants in the evening to prevent evaporation; fix any leaking hoses; etc", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"answer-1","verbatim":"Answer 1","marks":3,"permittedMarks":[0,2,3]},{"id":"answer-2","verbatim":"Answer 2","marks":3,"permittedMarks":[0,2,3]},{"id":"answer-3","verbatim":"Answer 3","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+  } as SecCard,
 ];
