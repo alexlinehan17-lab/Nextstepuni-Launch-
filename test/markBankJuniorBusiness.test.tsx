@@ -40,6 +40,7 @@ const edges: Record<string, { edges: Record<string, number>; fills: boolean; row
 const SECTIONS = [...Array(15).fill(6), 60, 60, 60];
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2026: { cards: 35, questions: SECTIONS },
+  2025: { cards: 40, questions: SECTIONS },
 };
 
 describe('Junior Cycle Business Studies deck', () => {
@@ -100,6 +101,24 @@ describe('Junior Cycle Business Studies deck', () => {
     }
     expect(tables.map(card => card.id).filter(id => id.includes('-2026-')).sort()).toEqual(['jc-business-studies-2026-cl-q16-c-i',
       'jc-business-studies-2026-cl-q18-c-ii', 'jc-business-studies-2026-cl-q3', 'jc-business-studies-2026-cl-q7']);
+    expect(tables.map(card => card.id).filter(id => id.includes('-2025-')).sort()).toEqual(['jc-business-studies-2025-cl-q1',
+      'jc-business-studies-2025-cl-q18-b-i', 'jc-business-studies-2025-cl-q6', 'jc-business-studies-2025-cl-q9']);
+    // A heading printed one word over the other ("Visible" over "Export") is still one of the row's columns.
+    const trade = authored.find(c => c.id === 'jc-business-studies-2025-cl-q18-b-i')!;
+    expect(trade.rows.map(row => String(row.verbatim).split(' — ')[1])).toEqual(['Visible Export', 'Invisible Import', 'Visible Import']);
+  });
+
+  // The 2025 scheme prints its marks bare inside an answer line ("VAT (23%) 5,175 2m O.F.", "Answer: €1m 364 1m
+  // O.F."), and its cash book on a page turned sideways: the build reads both, so no 2025 card is lost to them.
+  it('keeps the 2025 cards whose scheme lines carry bare marks, and the sideways cash book', async () => {
+    const ids = new Set((await loadCards('jc-business-studies', 'common')).map(card => card.id));
+    for (const id of ['jc-business-studies-2025-cl-q5', 'jc-business-studies-2025-cl-q13', 'jc-business-studies-2025-cl-q17-a-i']) {
+      expect(ids.has(id), id).toBe(true);
+    }
+    const book = authored.find(c => c.id === 'jc-business-studies-2025-cl-q17-a-i')!;
+    // the sideways page is cropped as it is seen: 842 points wide, so the region's right edge is a fraction of that
+    expect(book.sourceMaterial?.regions?.[0]).toMatchObject({ p: 13 });
+    expect(book.sourceMaterial!.regions![0].r[2]).toBeLessThan(1);
   });
 
   it('keeps the paper\'s line breaks in an introduction, and names the columns of a three-figure balance sheet row', () => {

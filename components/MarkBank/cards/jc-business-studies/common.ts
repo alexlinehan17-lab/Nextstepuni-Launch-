@@ -1318,4 +1318,1126 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The diagram this question is about, as the examination printed it."
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q1", topicId: "jc-business-studies-1-13", conceptId: "jc-business-studies-indicate-whether-each-assets-company-listed",
+    section: "Q1", questionRef: "2025 CL Q1",
+    stem: "Indicate whether each of the assets of a company listed below are fixed or current by placing a tick (✓) in the correct box:",
+    questionText: "Premises\nFixed\nCurrent\nCash\nFixed\nCurrent\nDelivery Vehicle\nFixed\nCurrent",
+    partChoices: [{"part":"1","options":["Fixed","Current"]},{"part":"2","options":["Fixed","Current"]},{"part":"3","options":["Fixed","Current"]}],
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "premises", kind: "point", verbatim: "Premises — Fixed", marks: null },
+    { id: "cash", kind: "point", verbatim: "Cash — Current", marks: null },
+    { id: "delivery-vehicle", kind: "point", verbatim: "Delivery Vehicle — Fixed", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q10-i-ii", topicId: "jc-business-studies-0-7", conceptId: "jc-business-studies-i-term-impulse-buying",
+    section: "Q10", questionRef: "2025 CL Q10(i)–(ii)",
+    questionText: "(i) Explain the term impulse buying.\n(ii) Outline one risk of impulse buying for a consumer.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "buying-something-spur-moment", kind: "point", verbatim: "Buying something on the spur of the moment without thinking/ an unplanned purchase.", marks: null },
+    { id: "fall-into-debt-could", kind: "point", verbatim: "Fall into debt which could add to their financial strain.", marks: null },
+    { id: "less-money-spend-essential", kind: "point", verbatim: "Less money to spend on essential items / necessities.", marks: null },
+    { id: "may-result-consumer-overspending", kind: "point", verbatim: "May result in the consumer overspending which could result in low self- esteem/regret/dissatisfaction.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q11-i-ii", topicId: "jc-business-studies-0-4", conceptId: "jc-business-studies-above-chart-shows-average-motor-insurance",
+    section: "Q11", questionRef: "2025 CL Q11(i)–(ii)",
+    questionText: "The above chart shows the average motor insurance premiums in Ireland in 2023.\n(i) Explain the term insurance premium.\n(ii) What does the above chart show about motor insurance premiums?",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "it-payment-fee-insurance", kind: "point", verbatim: "It is the payment/fee for insurance/ How much it costs to insure your property for a period of time usually a year/ How much insurance costs you/ How much you pay for insurance. It is paid by the insured or the person taking out the insurance. Higher the risk higher the premium.", marks: null },
+    { id: "average-motor-insurance-premiums", kind: "point", verbatim: "Average motor insurance premiums decrease as a driver gets older.", marks: null },
+    { id: "premiums-depend-age-driver", kind: "point", verbatim: "Premiums depend on the age of the driver e.g., 20–29-year-old pay approx €1,100 average whereas 60-69 year old pay approx €500 average.", marks: null },
+    { id: "everybody-does-not-pay", kind: "point", verbatim: "Everybody does not pay the same premium e.g., 20–29-year-old pay approx €1,100 average whereas 60-69 year old pay approx €500 average.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Bar chart",
+          "title": "Question 11: motor insurance premiums per age",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.087,
+                            0.083,
+                            0.913,
+                            0.428
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q12", topicId: "jc-business-studies-2-2", conceptId: "jc-business-studies-taylor-swift-announces-dublin-concerts",
+    section: "Q12", questionRef: "2025 CL Q12",
+    questionText: "“Taylor Swift announces Dublin concerts”\nThe Irish Times June 20th 2023\nExplain two factors which affect the demand for Taylor Swift concert tickets.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "price-good-higher-price", kind: "point", verbatim: "Price of the good – The higher the price of a product, the lower the demand. People will not buy the tickets if they become too expensive so demand will fall.", marks: null },
+    { id: "consumer-income-if-income", kind: "point", verbatim: "Consumer income – If income in the household is high/increasing, demand for a product will increase. People will demand the tickets if they can afford to buy them.", marks: null },
+    { id: "advertising-will-let-consumers", kind: "point", verbatim: "Advertising – Will let consumers know the products are available. Concert tickets being advertised heavily will increase consumer demand as more people will know they are available.", marks: null },
+    { id: "price-complementary-goods-as", kind: "point", verbatim: "Price of complementary goods – As the price of complementary goods increases, demand for the product will fall. If transport/accommodation become too expensive demand for tickets will also fall as people will not be able to attend the concert.", marks: null },
+    { id: "price-substitute-goods-if", kind: "point", verbatim: "Price of substitute goods – If the price of a substitute good (other concert/entertainment) decreases people will switch to this alternative. If the price of tickets for a similar concert/entertainment fall, people will not demand the Taylor Swift concert tickets and will attend the cheaper other concert/entertainment instead.", marks: null },
+    { id: "consumer-tastes-preferences-if", kind: "point", verbatim: "Consumer tastes/preferences – If the product is popular among consumers, demand for the product will increase. Demand for Taylor Swift concert tickets will be high as she is popular among her fan base.", marks: null },
+    { id: "consumer-expectations-if-consumers", kind: "point", verbatim: "Consumer expectations –If consumers expect prices to rise in the future, demand for the product will be high. If people wish to buy concert tickets and they expect the price to rise in the future, they will buy the tickets at their current price.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photograph",
+          "title": "Question 12: the photograph printed with the headline",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.622,
+                            0.065,
+                            0.911,
+                            0.191
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q13", topicId: "jc-business-studies-0-6", conceptId: "jc-business-studies-sales-assistant-earns-14-per-hour",
+    section: "Q13", questionRef: "2025 CL Q13",
+    questionText: "A sales assistant earns €14 per hour and double time if they work Saturday or Sunday.\nCalculate their Gross Pay this week if they worked 12 hours during the week and 7 hours at the weekend.",
+    practiceNotes: ["Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "weekday-12-hours-x", kind: "point", verbatim: "Weekday 12 hours X €14 = 168", marks: 2 },
+    { id: "weekend-7-hours-x", kind: "point", verbatim: "Weekend 7 hours X €28 =196", marks: 2 },
+    { id: "answer-364-o-f", kind: "criterion", verbatim: "Answer: € 364 O.F.", marks: 2, permittedMarks: [0,1,2], parts: [{"id":"answer","verbatim":"Answer: €","marks":1,"permittedMarks":[0,1]},{"id":"364-o-f","verbatim":"364 O.F.","marks":1,"permittedMarks":[0,1]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q14", topicId: "jc-business-studies-1-13", conceptId: "jc-business-studies-complete-income-statement-doyle-ltd-year",
+    section: "Q14", questionRef: "2025 CL Q14",
+    questionText: "Complete the following Income Statement of Doyle Ltd for the year ended 31/12/2023:",
+    practiceNotes: ["Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "income-statement-doyle-ltd", kind: "criterion", verbatim: "Income Statement of Doyle Ltd for the year ended 31/12/2023", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"300-000","verbatim":"300,000","marks":2,"permittedMarks":[0,1,2]},{"id":"cost-sales-285-000","verbatim":"Cost of Sales 285,000 O.F.","marks":2,"permittedMarks":[0,1,2]},{"id":"gross-profit-215-000","verbatim":"Gross Profit 215,000 O.F.","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Income Statement",
+          "title": "Question 14: the Income Statement to complete",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.087,
+                            0.113,
+                            0.924,
+                            0.452
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Question 14: the marking scheme's completed Income Statement",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.087,
+                                  0.113,
+                                  0.924,
+                                  0.452
+                            ]
+                      }
+                ],
+                "sourceFileid": "JC042CLP000EV",
+                "attribution": "SEC Junior Cycle Business Studies 2025 Common Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q15-i-ii", topicId: "jc-business-studies-1-0", conceptId: "jc-business-studies-it-estimated-there-4-300-social",
+    section: "Q15", questionRef: "2025 CL Q15(i)–(ii)",
+    questionText: "It is estimated there are 4,300 social enterprises operating in Ireland.\n(i) Explain the term social enterprise.\n(ii) Describe one challenge facing social enterprises.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "business-set-up-provide", kind: "point", verbatim: "A business set up to provide essential services to its local community or to address social, economic or environmental issues affecting the local community.", marks: null },
+    { id: "social-enterprises-do-not", kind: "point", verbatim: "Social enterprises do not operate like a charity relying on donations to survive, but instead generate income from their social activity.", marks: null },
+    { id: "people-community-ahead-private", kind: "point", verbatim: "Put people and community ahead of private and personal gain plus example.", marks: null },
+    { id: "attracting-funding-can-be", kind: "point", verbatim: "Attracting funding can be challenging since investors often prioritise financial returns.", marks: null },
+    { id: "while-they-aim-address", kind: "point", verbatim: "While they aim to address social, environmental, or community needs, social enterprises still need to generate sufficient revenue to cover costs and fund their initiatives", marks: null },
+    { id: "lack-employees-certain-skills", kind: "point", verbatim: "Lack of employees with certain skills which could force social enterprise to close.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q16-a-i", topicId: "jc-business-studies-0-8", additionalTopicIds: ["jc-business-studies-0-3"], conceptId: "jc-business-studies-david-linda-evans-live-tralee-co",
+    section: "Q16", questionRef: "2025 CL Q16(a)(i)",
+    questionText: "David and Linda Evans live in Tralee, Co. Kerry with their three children. David Evans is a teacher, while Linda is a paramedic. They want to save for their children's future education.\n(i) Recommend two different types of Financial Institution where David and Linda could save their money.\nGive a different reason for each recommendation.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 8,
+    rows: [
+    { id: "post-office", kind: "point", verbatim: "Post Office", marks: null },
+    { id: "credit-union", kind: "point", verbatim: "Credit Union", marks: null },
+    { id: "building-society", kind: "point", verbatim: "Building Society", marks: null },
+    { id: "commercial-bank", kind: "point", verbatim: "Commercial Bank", marks: null },
+    { id: "revolut", kind: "point", verbatim: "Revolut", marks: null },
+    { id: "safe-because-it-guaranteed", kind: "point", verbatim: "Safe because it is State guaranteed.", marks: null },
+    { id: "earns-interest-as-amount", kind: "point", verbatim: "Earns interest as amount increases every year.", marks: null },
+    { id: "easy-withdraw-convenient-as", kind: "point", verbatim: "Easy to withdraw/convenient as customers have online access/ in local community.", marks: null },
+    { id: "build-up-reputation-institution", kind: "point", verbatim: "Build up a reputation with the institution to get loans in the future.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q16-a-ii", topicId: "jc-business-studies-0-2", conceptId: "jc-business-studies-ii-there-number-stages-personal-financial",
+    section: "Q16", questionRef: "2025 CL Q16(a)(ii)",
+    questionText: "(ii) There are a number of stages in a personal financial life cycle.\nEach stage has different wants which are funded by different sources of income.\nGive an example for each of the following statements.\nA want for a dependent/reliant person:\nSource of income for a retired person:",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "want-dependent-reliant-person", kind: "point", verbatim: "A want for a dependent/reliant person:", marks: null, contextNote: "Sweets, toys, holidays" },
+    { id: "source-income-retired-person", kind: "point", verbatim: "Source of income for a retired person:", marks: null, contextNote: "Pension, interest on saving, rental income" },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q16-b-i", topicId: "jc-business-studies-0-1", conceptId: "jc-business-studies-budget-essential-part-running-any-family",
+    section: "Q16", questionRef: "2025 CL Q16(b)(i)",
+    questionText: "A budget is an essential part of running any family household.\n(i) Outline two reasons why family households should prepare a budget.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "plan-their-future-expenditure", kind: "point", verbatim: "To plan their future expenditure to ensure they live within their means.", marks: null },
+    { id: "support-application-loan-bank", kind: "point", verbatim: "To support an application for a loan or a bank overdraft so the family can get the finance when needed most.", marks: null },
+    { id: "estimate-their-closing-cash", kind: "point", verbatim: "To estimate their closing cash balance at the end of each month so that adjustments can be made where necessary, ensure your spending your money wisely.", marks: null },
+    { id: "forecast-their-future-income", kind: "point", verbatim: "To forecast their future income so they are in control of their money/stay prepared for emergencies.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q16-b-ii", topicId: "jc-business-studies-0-1", conceptId: "jc-business-studies-ii-evans-family-have-prepared-their",
+    section: "Q16", questionRef: "2025 CL Q16(b)(ii)",
+    questionText: "(ii) The Evans Family have prepared their household budget for January to April.\nComplete the Evans Family Budget.",
+    practiceNotes: ["(b)(ii): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "evans-family-budget", kind: "criterion", verbatim: "Evans Family Budget", marks: 16, contextNote: "January February March April Total", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"income-5-200-5","verbatim":"Income (A) 5,200 5,200 5,650 5,200 21,250","marks":1,"permittedMarks":[0,1]},{"id":"expenditure-b-3-800","verbatim":"Expenditure (B) 3,800 3,450 4,100 5,420 16,770","marks":1,"permittedMarks":[0,1]},{"id":"net-cash-b-1","verbatim":"Net Cash (A-B) 1,400 1,750 1,550 (220) 4,480 O.F","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"opening-cash-600-2","verbatim":"Opening Cash 600 2,000 3,750 5,300 O.F 600","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"closing-cash-2-000","verbatim":"Closing Cash 2,000 O.F 3,750 5,300 5,080 O.F 5,080 O.F","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Budget",
+          "title": "Question 16(b)(ii): the Evans Family Budget to complete",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.087,
+                            0.39,
+                            0.913,
+                            0.613
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Question 16(b)(ii): the marking scheme's completed budget",
+                "pages": [
+                      11
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.087,
+                                  0.333,
+                                  0.936,
+                                  0.591
+                            ]
+                      }
+                ],
+                "sourceFileid": "JC042CLP000EV",
+                "attribution": "SEC Junior Cycle Business Studies 2025 Common Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q16-b-iii", topicId: "jc-business-studies-0-1", additionalTopicIds: ["jc-business-studies-0-3"], conceptId: "jc-business-studies-iii-based-their-budget-can-evans",
+    section: "Q16", questionRef: "2025 CL Q16(b)(iii)",
+    questionText: "(iii) Based on their budget, can the Evans family afford to save €500 per month?\nIndicate by placing a tick (✓) in the correct box.\nGive a reason for your answer.\nYes\nNo",
+    questionChoices: ["Yes","No"],
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 3,
+    rows: [
+    { id: "yes", kind: "point", verbatim: "Yes ✓", marks: null },
+    { id: "reason-500-over-4", kind: "point", verbatim: "Reason: €500 over 4 months is €2,000, they can comfortably afford to save €500 per month.", marks: null },
+    { id: "they-have-closing-balance", kind: "point", verbatim: "They have closing balance in net cash of €4,480.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q16-c-i", topicId: "jc-business-studies-0-5", additionalTopicIds: ["jc-business-studies-2-4"], conceptId: "jc-business-studies-i-list-taxes-evans-family-may",
+    section: "Q16", questionRef: "2025 CL Q16(c)(i)",
+    questionText: "(i) List three taxes that the Evans family may have to pay.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 9,
+    rows: [
+    { id: "income-tax-paye", kind: "point", verbatim: "Income tax/PAYE.", marks: null },
+    { id: "usc", kind: "point", verbatim: "USC", marks: null },
+    { id: "motor-tax", kind: "point", verbatim: "Motor Tax", marks: null },
+    { id: "dirt", kind: "point", verbatim: "DIRT", marks: null },
+    { id: "vat", kind: "point", verbatim: "VAT", marks: null },
+    { id: "excise-duties", kind: "point", verbatim: "Excise Duties", marks: null },
+    { id: "customs-duties", kind: "point", verbatim: "Customs Duties", marks: null },
+    { id: "lpt", kind: "point", verbatim: "LPT", marks: null },
+    { id: "carbon-tax", kind: "point", verbatim: "Carbon tax", marks: null },
+    { id: "sugar-tax", kind: "point", verbatim: "Sugar tax", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q16-c-ii", topicId: "jc-business-studies-2-3", conceptId: "jc-business-studies-ii-taxation-main-source-income-irelands",
+    section: "Q16", questionRef: "2025 CL Q16(c)(ii)",
+    questionText: "(ii) Taxation is the main source of income in Ireland’s National Budget.\nApart from taxation explain two sources of income for the Irish Government.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "eu-grants-money-received", kind: "point", verbatim: "EU Grants, money received from the EU for a specific purpose or conditions attached that does not have to be paid back e.g., Covid, motorways etc.", marks: null },
+    { id: "eu-loans-money-received", kind: "point", verbatim: "EU Loans, money received that has to be paid back with interest and the loan may be for a specific purpose e.g., bailout or children’s hospital", marks: null },
+    { id: "fees-fines-charged-bodies", kind: "point", verbatim: "Fees/Fines charged by State Bodies which helps aid certain Government projects.", marks: null },
+    { id: "sale-bodies-privatisation-important", kind: "point", verbatim: "The sale of state bodies (Privatisation) is important for the Government as it gives much needed income for certain capital projects.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q16-c-iii", topicId: "jc-business-studies-2-8", additionalTopicIds: ["jc-business-studies-0-3"], conceptId: "jc-business-studies-iii-european-central-bank-ecb-interest",
+    section: "Q16", questionRef: "2025 CL Q16(c)(iii)",
+    questionText: "(iii) The European Central Bank (ECB) interest rates rose to a 22 year high in 2022.\nDescribe one impact that a rise in interest rates could have on each of the following:\nSavings:\nBorrowing:",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "savings-increase-savings-due", kind: "point", verbatim: "Savings: Increase in savings due to higher return on investment/ Movement of cash from risky investments to saving accounts due to higher return on investment.", marks: null },
+    { id: "borrowing-decrease-borrowing-as", kind: "point", verbatim: "Borrowing: Decrease in borrowing as borrowing will cost more to repay.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q17-a-i", topicId: "jc-business-studies-1-12", conceptId: "jc-business-studies-i-complete-analysed-cash-book-eat",
+    section: "Q17", questionRef: "2025 CL Q17(a)(i)",
+    questionText: "(i) Complete the Analysed Cash Book of Eat Right Ltd for the month of May 2024 from the information provided below and balance the account.",
+    practiceNotes: ["(a)(i): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 19,
+    rows: [
+    { id: "dates", kind: "point", verbatim: "Dates", marks: 1 },
+    { id: "details", kind: "criterion", verbatim: "Details", marks: 2, permittedMarks: [0,1,2] },
+    { id: "dr", kind: "criterion", verbatim: "Dr", marks: 6, contextNote: "Date Details Bank Sales Vat Capital", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"1-5-capital-17","verbatim":"1/5 Capital 17,500 17,500","marks":2,"permittedMarks":[0,1,2]},{"id":"5-5-sales-13","verbatim":"5/5 Sales 13,530 O.F. 11,000 2,530","marks":3,"permittedMarks":[0,1,2,3]},{"id":"1-6-balance-b","verbatim":"1/6 Balance b/d 11,960 O.F.","marks":1,"permittedMarks":[0,1]}] },
+    { id: "cr", kind: "criterion", verbatim: "Cr", marks: 10, contextNote: "Date Details Bank Purchases VAT Electricity Wages", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"3-5-purchases-11","verbatim":"3/5 Purchases 11,070 O.F. 9,000 2,070","marks":3,"permittedMarks":[0,1,2,3]},{"id":"12-5-wages-3","verbatim":"12/5 Wages 3,000 3,000","marks":2,"permittedMarks":[0,1,2]},{"id":"19-5-electricity-2","verbatim":"19/5 Electricity 2,000 2,000","marks":2,"permittedMarks":[0,1,2]},{"id":"26-5-wages-3","verbatim":"26/5 Wages 3,000 3,000","marks":2,"permittedMarks":[0,1,2]},{"id":"31-5-balance-c","verbatim":"31/5 Balance c/d 11,960 O.F.","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Analysed Cash Book",
+          "title": "Question 17(a)(i): the transactions and the analysed cash book to complete",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.113,
+                            0.149,
+                            0.935,
+                            0.864
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Question 17(a)(i): the marking scheme's completed analysed cash book",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.113,
+                                  0.149,
+                                  0.935,
+                                  0.87
+                            ]
+                      }
+                ],
+                "sourceFileid": "JC042CLP000EV",
+                "attribution": "SEC Junior Cycle Business Studies 2025 Common Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q17-a-ii", topicId: "jc-business-studies-1-12", conceptId: "jc-business-studies-ii-post-all-relevant-totals-analysed",
+    section: "Q17", questionRef: "2025 CL Q17(a)(ii)",
+    questionText: "(ii) Post all relevant totals from the Analysed Cash Book of Eat Right Ltd to the ledger accounts below.",
+    practiceNotes: ["(a)(ii): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "date", kind: "criterion", verbatim: "Date", marks: 2, permittedMarks: [0,1,2] },
+    { id: "capital-c", kind: "criterion", verbatim: "Capital a/c", marks: 2, permittedMarks: [0,1,2], parts: [{"id":"capital-c","verbatim":"Capital a/c","marks":1,"permittedMarks":[0,1]},{"id":"bank-cash-17-500","verbatim":"Bank / Cash 17,500","marks":1,"permittedMarks":[0,1]}] },
+    { id: "sales-c", kind: "criterion", verbatim: "Sales a/c", marks: 2, permittedMarks: [0,1,2], parts: [{"id":"sales-c","verbatim":"Sales a/c","marks":1,"permittedMarks":[0,1]},{"id":"bank-cash-11-000","verbatim":"Bank / Cash 11,000","marks":1,"permittedMarks":[0,1]}] },
+    { id: "purchases-c", kind: "criterion", verbatim: "Purchases a/c", marks: 2, permittedMarks: [0,1,2], parts: [{"id":"purchases-c","verbatim":"Purchases a/c","marks":1,"permittedMarks":[0,1]},{"id":"bank-cash-9-000","verbatim":"Bank / Cash 9,000","marks":1,"permittedMarks":[0,1]}] },
+    { id: "electricity-c", kind: "criterion", verbatim: "Electricity a/c", marks: 2, permittedMarks: [0,1,2], parts: [{"id":"electricity-c","verbatim":"Electricity a/c","marks":1,"permittedMarks":[0,1]},{"id":"bank-cash-2-000","verbatim":"Bank / Cash 2,000","marks":1,"permittedMarks":[0,1]}] },
+    { id: "wages-c", kind: "criterion", verbatim: "Wages a/c", marks: 3, permittedMarks: [0,1,2,3], parts: [{"id":"wages-c","verbatim":"Wages a/c","marks":1,"permittedMarks":[0,1]},{"id":"bank-cash-6-000","verbatim":"Bank / Cash 6,000","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "vat-c", kind: "criterion", verbatim: "VAT a/c", marks: 5, permittedMarks: [0,1,2,3,4,5], parts: [{"id":"vat-c","verbatim":"VAT a/c","marks":1,"permittedMarks":[0,1]},{"id":"purchases-2-070-o","verbatim":"Purchases 2,070 O.F.","marks":1,"permittedMarks":[0,1]},{"id":"sales-2-530-o","verbatim":"Sales 2,530 O.F.","marks":1,"permittedMarks":[0,1]},{"id":"balance-c-d-460","verbatim":"Balance c/d 460 O.F.","marks":1,"permittedMarks":[0,1]},{"id":"balance-b-d-460","verbatim":"Balance b/d 460 O.F.","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Ledger",
+          "title": "Question 17(a)(ii): the ledger accounts to complete (first page)",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.109,
+                            0.913,
+                            0.822
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Ledger",
+                "title": "Question 17(a)(ii): the ledger accounts to complete (second page)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.087,
+                                  0.065,
+                                  0.913,
+                                  0.784
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+          },
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Question 17(a)(ii): the marking scheme's ledger accounts (first page)",
+                "pages": [
+                      14
+                ],
+                "regions": [
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.087,
+                                  0.109,
+                                  0.913,
+                                  0.822
+                            ]
+                      }
+                ],
+                "sourceFileid": "JC042CLP000EV",
+                "attribution": "SEC Junior Cycle Business Studies 2025 Common Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+          },
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Question 17(a)(ii): the marking scheme's ledger accounts (second page)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.087,
+                                  0.065,
+                                  0.913,
+                                  0.785
+                            ]
+                      }
+                ],
+                "sourceFileid": "JC042CLP000EV",
+                "attribution": "SEC Junior Cycle Business Studies 2025 Common Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q17-a-iii", topicId: "jc-business-studies-1-12", conceptId: "jc-business-studies-iii-using-ledger-balances-complete-trial",
+    section: "Q17", questionRef: "2025 CL Q17(a)(iii)",
+    questionText: "(iii) Using the ledger balances complete the trial balance for Eat Right Ltd.",
+    practiceNotes: ["(a)(iii): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "trial-balance-eat-right", kind: "criterion", verbatim: "Trial Balance of Eat Right Ltd as at 31st May 2024", marks: 8, contextNote: "Dr Cr", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"capital-17-500-o","verbatim":"Capital 17,500 O.F.","marks":1,"permittedMarks":[0,1]},{"id":"sales-11-000-o","verbatim":"Sales 11,000 O.F.","marks":1,"permittedMarks":[0,1]},{"id":"purchases-9-000-o","verbatim":"Purchases 9,000 O.F.","marks":1,"permittedMarks":[0,1]},{"id":"electricity-2-000-o","verbatim":"Electricity 2,000 O.F.","marks":1,"permittedMarks":[0,1]},{"id":"wages-6-000-o","verbatim":"Wages 6,000 O.F.","marks":1,"permittedMarks":[0,1]},{"id":"vat-460-o-f","verbatim":"VAT 460 O.F.","marks":1,"permittedMarks":[0,1]},{"id":"bank-11-960-o","verbatim":"Bank 11,960 O.F.","marks":1,"permittedMarks":[0,1]},{"id":"28-960-o-f","verbatim":"28,960 O.F. 28,960 O.F.","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Trial Balance",
+          "title": "Question 17(a)(iii): the trial balance to complete",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.09,
+                            0.913,
+                            0.458
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Question 17(a)(iii): the marking scheme's trial balance",
+                "pages": [
+                      16
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.087,
+                                  0.09,
+                                  0.913,
+                                  0.513
+                            ]
+                      }
+                ],
+                "sourceFileid": "JC042CLP000EV",
+                "attribution": "SEC Junior Cycle Business Studies 2025 Common Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q17-b-i", topicId: "jc-business-studies-1-1", conceptId: "jc-business-studies-ted-works-as-chef-recently-he",
+    section: "Q17", questionRef: "2025 CL Q17(b)(i)",
+    questionText: "Ted works as a chef. Recently, he has noticed that more people are looking for healthy food options. He opened his own healthy takeaway business in Mullingar, Co. Westmeath called Healthy Ted Ltd.\n(i) Explain one risk for Ted in setting up his own business.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "may-lose-his-investment", kind: "anyN", verbatim: "May lose his investment if the business fails. / Not being able to get suitable staff which could affect sales/profits. / Reputation may be damaged which could hinder future projects. / Will have to work long hours which impacts work/home balance.", marks: 3, group: {"claimMax":1,"perOption":3,"options":["May lose his investment if the business fails.","Not being able to get suitable staff which could affect sales/profits.","Reputation may be damaged which could hinder future projects.","Will have to work long hours which impacts work/home balance."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q17-b-ii", topicId: "jc-business-studies-1-5", conceptId: "jc-business-studies-ii-healthy-ted-ltd-has-impact",
+    section: "Q17", questionRef: "2025 CL Q17(b)(ii)",
+    questionText: "(ii) Healthy Ted Ltd has an impact on the local area in which it operates.\nDescribe two impacts Healthy Ted Ltd could have on the local area.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "create-local-employment-will", kind: "point", verbatim: "Create local employment which will increase disposable income for local families.", marks: null },
+    { id: "sponsor-local-events-create", kind: "point", verbatim: "Sponsor local events which create a community spirit in the local area.", marks: null },
+    { id: "multiplier-effect-additional-economic", kind: "point", verbatim: "Multiplier effect: The additional economic benefit accrued to an area from money being spent in the local economy (Spin-off effects) which could boost local employment.", marks: null },
+    { id: "selling-healthy-takeaway-local", kind: "point", verbatim: "By selling a healthy takeaway, local people will be encouraged to purchase the healthy option which will reduce the strain on the local health services.", marks: null },
+    { id: "having-healthy-takeaway-healthy", kind: "point", verbatim: "By having a healthy takeaway, Healthy Ted Ltd will bring people into the local area which will increase expenditure/spending in the local area.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q17-b-iii", topicId: "jc-business-studies-1-9", conceptId: "jc-business-studies-iii-when-setting-up-his-business",
+    section: "Q17", questionRef: "2025 CL Q17(b)(iii)",
+    questionText: "(iii) When setting up his business, Ted was advised to prepare a Business Plan by his Local Enterprise Office in Westmeath.\nExplain two reasons why a business should prepare a Business Plan.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "support-loan-application-attract", kind: "point", verbatim: "To support a loan application to attract investment for the future.", marks: null },
+    { id: "set-clear-goals-used", kind: "point", verbatim: "To set clear goals which is used to motivate staff.", marks: null },
+    { id: "benchmark-measure-success-areas", kind: "point", verbatim: "A benchmark to measure success to identify the areas which need improvement.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q18-a-i", topicId: "jc-business-studies-1-8", conceptId: "jc-business-studies-bredas-boutique-uses-sales-promotion-as",
+    section: "Q18", questionRef: "2025 CL Q18(a)(i)",
+    questionText: "Breda’s Boutique uses sales promotion as a way to market its products.\nExplain the term Sales Promotion.\nGive two examples of sales promotion methods that Breda’s Boutique might use.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 7,
+    rows: [
+    { id: "sales-promotion-methods-increasing", kind: "point", verbatim: "Sales Promotion: Methods of increasing sales other than advertising e.g., an incentive/ gimmick for people to buy something.", marks: null },
+    { id: "examples-price-reductions-competitions", kind: "point", verbatim: "Examples: Price reductions/competitions/loyalty card schemes/Special offers/ free samples/sponsorship/discounts.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q18-a-ii", topicId: "jc-business-studies-0-7", conceptId: "jc-business-studies-ii-characteristics-good-consumer",
+    section: "Q18", questionRef: "2025 CL Q18(a)(ii)",
+    questionText: "(ii) Identify three characteristics of a good consumer.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 9,
+    rows: [
+    { id: "shop-around-only-buys", kind: "point", verbatim: "Shop around/only buys from reliable sources.", marks: null },
+    { id: "keep-receipts", kind: "point", verbatim: "Keep receipts.", marks: null },
+    { id: "not-buy-impulse-know", kind: "point", verbatim: "Not buy on impulse, know their rights/no false economies, know how to make a complaint.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q18-a-iii", topicId: "jc-business-studies-0-7", conceptId: "jc-business-studies-iii-mary-bought-dress-bredas-boutique",
+    section: "Q18", questionRef: "2025 CL Q18(a)(iii)",
+    questionText: "(iii) Mary bought a dress in Breda’s Boutique for €150.\nWhen she brought it home, she realised it did not match her jacket.\nThe next day Mary went back to Breda’s Boutique looking for a refund.\nIs Mary legally entitled to a refund?\nIndicate by placing a tick (✓) in the correct box.\nGive a reason for your answer.\nYes\nNo",
+    questionChoices: ["Yes","No"],
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 3,
+    rows: [
+    { id: "no", kind: "point", verbatim: "No ✓", marks: null },
+    { id: "she-changed-her-mind", kind: "point", verbatim: "She changed her mind or now realises the dress does not match her outfit.", marks: null },
+    { id: "there-nothing-wrong-dress", kind: "point", verbatim: "There was nothing wrong with the dress so the shop is not responsible.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q18-b-i", topicId: "jc-business-studies-2-6", conceptId: "jc-business-studies-ireland-trades-many-countries-all-over",
+    section: "Q18", questionRef: "2025 CL Q18(b)(i)",
+    stem: "Ireland trades with many countries all over the world. Read the statements below and complete the table by placing a tick (✓) in the correct box:",
+    questionText: "Irish beef sold in Britain\nVisible Import\nInvisible Import\nVisible Export\nIrish people holidaying in Spain\nVisible Import\nInvisible Import\nVisible Export\nGerman cars sold in Ireland\nVisible Import\nInvisible Import\nVisible Export",
+    partChoices: [{"part":"1","options":["Visible Import","Invisible Import","Visible Export"]},{"part":"2","options":["Visible Import","Invisible Import","Visible Export"]},{"part":"3","options":["Visible Import","Invisible Import","Visible Export"]}],
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 9,
+    rows: [
+    { id: "irish-beef-sold-britain", kind: "point", verbatim: "Irish beef sold in Britain — Visible Export", marks: null },
+    { id: "irish-people-holidaying-spain", kind: "point", verbatim: "Irish people holidaying in Spain — Invisible Import", marks: null },
+    { id: "german-cars-sold-ireland", kind: "point", verbatim: "German cars sold in Ireland — Visible Import", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q18-b-ii", topicId: "jc-business-studies-2-6", additionalTopicIds: ["jc-business-studies-2-7"], conceptId: "jc-business-studies-ii-many-multi-national-companies-mncs",
+    section: "Q18", questionRef: "2025 CL Q18(b)(ii)",
+    questionText: "(ii) Many Multi-National Companies (MNCs) have moved to Ireland in the last number of years.\nOutline two reasons why these companies find Ireland an attractive location to set up a business.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "part-european-union-gateway", kind: "point", verbatim: "Part of the European Union with a gateway to European Union for International companies.", marks: null },
+    { id: "low-corporation-tax-12", kind: "point", verbatim: "Low Corporation tax of 12.5% / which increases profits.", marks: null },
+    { id: "english-speaking-country-good", kind: "point", verbatim: "English speaking country which is good for international companies.", marks: null },
+    { id: "readily-available-educated-skilled", kind: "point", verbatim: "Readily available educated skilled workforce compared to other countries which reduces training costs.", marks: null },
+    { id: "irish-government-may-offer", kind: "point", verbatim: "Irish Government may offer grants to locate here which helps lower set-up costs.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q18-b-iii", topicId: "jc-business-studies-2-6", conceptId: "jc-business-studies-iii-some-these-mncs-now-considering",
+    section: "Q18", questionRef: "2025 CL Q18(b)(iii)",
+    questionText: "(iii) Some of these MNCs are now considering relocating away from Ireland.\nExplain one reason why they might relocate to other countries.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "labour-costs-have-become", kind: "anyN", verbatim: "Labour costs have become very high in Ireland compared to other countries especially in developing world. By moving it helps reduce companies’ costs. / Shortage of housing and increased accommodation costs makes it less attractive for workers to remain here as they can’t house their families. / Skills shortage in certain areas which can be met in other countries. / Location on the edge of Europe means increased transport costs.", marks: 3, group: {"claimMax":1,"perOption":3,"options":["Labour costs have become very high in Ireland compared to other countries especially in developing world. By moving it helps reduce companies’ costs.","Shortage of housing and increased accommodation costs makes it less attractive for workers to remain here as they can’t house their families.","Skills shortage in certain areas which can be met in other countries.","Location on the edge of Europe means increased transport costs."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q18-c-i", topicId: "jc-business-studies-2-8", conceptId: "jc-business-studies-i-using-information-bar-chart-above",
+    section: "Q18", questionRef: "2025 CL Q18(c)(i)",
+    questionText: "(i) Using the information in the bar chart above, what year had the highest inflation rate?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "year-2022", kind: "point", verbatim: "Year: 2022", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Bar chart",
+          "title": "Question 18(c): inflation rate in Ireland 2018-2023",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.143,
+                            0.081,
+                            0.913,
+                            0.316
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q18-c-ii", topicId: "jc-business-studies-2-8", conceptId: "jc-business-studies-ii-cause-inflation",
+    section: "Q18", questionRef: "2025 CL Q18(c)(ii)",
+    questionText: "(ii) Explain one cause of inflation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "demand-exceeds-supply-scarcity", kind: "anyN", verbatim: "Demand exceeds supply / scarcity which increases price of goods and services. (Demand pull inflation). / When there is an increase in cost of production costs, ie wages, energy, the cost increase is likely to be passed onto the consumer. This will lead to an increase in price of goods and services. (Cost push inflation) / An increase in indirect taxes, may increase the price of a product.", marks: 3, group: {"claimMax":1,"perOption":3,"options":["Demand exceeds supply / scarcity which increases price of goods and services. (Demand pull inflation).","When there is an increase in cost of production costs, ie wages, energy, the cost increase is likely to be passed onto the consumer. This will lead to an increase in price of goods and services. (Cost push inflation)","An increase in indirect taxes, may increase the price of a product."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q18-c-iii", topicId: "jc-business-studies-0-9", additionalTopicIds: ["jc-business-studies-2-5"], conceptId: "jc-business-studies-cost-living-forcing-consumers-be-more",
+    section: "Q18", questionRef: "2025 CL Q18(c)(iii)",
+    questionText: "The cost of living is forcing consumers to be more sustainable.\n(iii) Outline two ways in which consumers can be more sustainable when purchasing goods and services.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "avoid-buying-fast-fashion", kind: "point", verbatim: "Avoid buying fast fashion products which reduces sweat shops/ decreases wastage at landfills.", marks: null },
+    { id: "buy-items-can-be", kind: "point", verbatim: "Buy items that can be recycled/ Use reusable containers for food storage/ Use a reusable water bottle instead of plastic bottles/ avoid disposable cups which will make the planet cleaner place and more sustainable for future generations.", marks: null },
+    { id: "buying-products-whose-ingredients", kind: "point", verbatim: "Buying products whose ingredients are produced in a such a way as to minimise environmental damage e.g., Fairtrade.", marks: null },
+    { id: "buy-electric-hybrid-cars", kind: "point", verbatim: "Buy electric or hybrid cars which reduces carbon emissions into the atmosphere.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q18-c-iv", topicId: "jc-business-studies-1-5", additionalTopicIds: ["jc-business-studies-2-5"], conceptId: "jc-business-studies-irelands-deposit-return-scheme-went-live",
+    section: "Q18", questionRef: "2025 CL Q18(c)(iv)",
+    questionText: "Ireland’s Deposit and Return Scheme went live in February 2024.\nWhen you return a plastic bottle or aluminium/steel can that features the Re-Turn logo, you get your deposit back in full.\n(iv) Explain two disadvantages for a business of the Deposit and Return Scheme.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "may-have-train-employ", kind: "point", verbatim: "May have to train or employ more staff to provide this service which decreases time spent in other areas of the business / increases business costs.", marks: null },
+    { id: "may-rise-litter-around", kind: "point", verbatim: "May give rise to litter around the machines which increases the business’ wastage disposal costs.", marks: null },
+    { id: "installation-costs-these-machines", kind: "point", verbatim: "Installation costs of these machines leads to increased business cost.", marks: null },
+    { id: "demand-business-have-large", kind: "point", verbatim: "Demand is put on the business to have a large area to put this machine.", marks: null },
+    { id: "consumers-may-buy-less", kind: "point", verbatim: "Consumers may buy less of the items as they are more expensive as the price includes this levy so it reduces sales.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Logo",
+          "title": "Question 18(c)(iv): the Re-Turn logo",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.693,
+                            0.065,
+                            0.882,
+                            0.17
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q18-c-v", topicId: "jc-business-studies-2-5", conceptId: "jc-business-studies-v-outline-benefit-society-deposit-return",
+    section: "Q18", questionRef: "2025 CL Q18(c)(v)",
+    questionText: "(v) Outline one benefit to society of the Deposit and Return Scheme.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "less-cans-thrown-around", kind: "anyN", verbatim: "Less cans thrown around the place which improves the image of the area. / Less damage to the environment as these cans are being disposed of properly. / Fosters a culture of recycling among the general public which contributes to a healthier planet for future generations.", marks: 3, group: {"claimMax":1,"perOption":3,"options":["Less cans thrown around the place which improves the image of the area.","Less damage to the environment as these cans are being disposed of properly.","Fosters a culture of recycling among the general public which contributes to a healthier planet for future generations."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q2", topicId: "jc-business-studies-2-4", additionalTopicIds: ["jc-business-studies-0-5"], conceptId: "jc-business-studies-2022-there-increase-32m-raised-through",
+    section: "Q2", questionRef: "2025 CL Q2",
+    questionText: "In 2022, there was an increase of €32m raised through sugar tax in Ireland.\nIndicate whether the sugar tax is a direct tax or an indirect tax, by placing a tick (✓) in the correct box below.\nGive a reason for your answer.\nDirect Tax\nIndirect Tax",
+    questionChoices: ["Direct Tax","Indirect Tax"],
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "indirect-tax", kind: "point", verbatim: "Indirect Tax ✓", marks: null },
+    { id: "reason-indirect-tax-tax", kind: "point", verbatim: "Reason: Indirect tax is a tax on spending/indirect tax is levied on goods and is included in the price paid by consumers. The seller then collects and sends to the Irish Government.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q3-i-ii", topicId: "jc-business-studies-2-8", additionalTopicIds: ["jc-business-studies-2-3"], conceptId: "jc-business-studies-labour-force-survey-graphic-below-central",
+    section: "Q3", questionRef: "2025 CL Q3(i)–(ii)",
+    questionText: "The Labour Force Survey graphic below, from the Central Statistics Office, shows the employment and unemployment figures for Quarter 1 2022 and Quarter 1 2023.\n(i) What does the info graphic show about the change in employment in Ireland from Quarter 1 2022 to Quarter 1 2023?\n(ii) Outline one benefit to the economy of the change in employment.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "has-risen-4-1", kind: "point", verbatim: "Has risen by 4.1%/ Increased from 2,505,800 to 2,608,500/ Increased by 102,700", marks: null },
+    { id: "more-income-tax-collected", kind: "point", verbatim: "More income tax collected/ PAYE revenue for the Government which the Government then uses this tax on improving/providing public facilities/services.", marks: null },
+    { id: "less-money-being-paid", kind: "point", verbatim: "Less money being paid out on Jobseekers benefit/allowance so Government then uses this tax on improving/providing public facilities/services.", marks: null },
+    { id: "better-quality-public-services", kind: "point", verbatim: "Better quality public services as government have more revenue to spend on them which will benefit local communities and the wellbeing of its citizens.", marks: null },
+    { id: "could-lead-budget-surplus", kind: "point", verbatim: "This could lead to a Budget surplus which the Government could use the surplus on improving/providing public facilities/services.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Infographic",
+          "title": "Question 3: the CSO Labour Force Survey graphic",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.087,
+                            0.135,
+                            0.913,
+                            0.285
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q4", topicId: "jc-business-studies-1-6", additionalTopicIds: ["jc-business-studies-2-5"], conceptId: "jc-business-studies-businesses-increasingly-using-technology-help-them",
+    section: "Q4", questionRef: "2025 CL Q4",
+    questionText: "Businesses are increasingly using technology to help them to drive success.\nDescribe one social cost and one environmental cost of the advances in technology in recent years.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "social-cost", kind: "point", verbatim: "Social Cost:", marks: null, contextNote: "Less of a sense of community as people may work from home/ less social interaction with fellow employees.\nCan affect work life balance as it may be difficult for employees to switch off.\nFewer job opportunities may be available which will increase/ extend the unemployment figures as existing jobs are being replaced with AI or alternative IT platforms.\nRegular training for updates in technology may lead to increased stress levels for employees." },
+    { id: "environmental-cost", kind: "point", verbatim: "Environmental Cost:", marks: null, contextNote: "Increased carbon footprint/air pollution due to increased emissions to power this technology which has a long- lasting detrimental effect on climate.\nIncreased e-waste produced when these items become obsolete quickly, this waste is hard to dispose of and will have an adverse effect on ozone depletion/deforestation/soil and water." },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q5", topicId: "jc-business-studies-1-10", conceptId: "jc-business-studies-using-information-given-invoice-extract-below",
+    section: "Q5", questionRef: "2025 CL Q5",
+    questionText: "Using the information given on the invoice extract below, complete the three blank spaces.",
+    practiceNotes: ["Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "subtotal-22-500", kind: "point", verbatim: "Subtotal 22,500", marks: 2 },
+    { id: "vat-23-5-175", kind: "point", verbatim: "VAT (23%) 5,175 O.F.", marks: 2 },
+    { id: "total-including-vat-27", kind: "point", verbatim: "Total (including VAT) 27,675 O.F.", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Invoice",
+          "title": "Question 5: the invoice extract to complete",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.254,
+                            0.113,
+                            0.714,
+                            0.306
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "marking-scheme",
+                "documentKind": "scheme",
+                "displayInline": true,
+                "label": "ORIGINAL MARKING GUIDANCE",
+                "title": "Question 5: the marking scheme's completed invoice extract",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.254,
+                                  0.113,
+                                  0.714,
+                                  0.306
+                            ]
+                      }
+                ],
+                "sourceFileid": "JC042CLP000EV",
+                "attribution": "SEC Junior Cycle Business Studies 2025 Common Level marking scheme — © State Examinations Commission.",
+                "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q6", topicId: "jc-business-studies-0-0", conceptId: "jc-business-studies-indicate-tick-table-below-sources-income",
+    section: "Q6", questionRef: "2025 CL Q6",
+    stem: "Indicate with a tick (✓) in the table below which sources of income are regular and which are irregular.",
+    questionText: "Basic Wage\nRegular\nIrregular\nChild Benefit\nRegular\nIrregular\nBonus\nRegular\nIrregular",
+    partChoices: [{"part":"1","options":["Regular","Irregular"]},{"part":"2","options":["Regular","Irregular"]},{"part":"3","options":["Regular","Irregular"]}],
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "basic-wage", kind: "point", verbatim: "Basic Wage — Regular", marks: null },
+    { id: "child-benefit", kind: "point", verbatim: "Child Benefit — Regular", marks: null },
+    { id: "bonus", kind: "point", verbatim: "Bonus — Irregular", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 6: the table of sources of income",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.087,
+                            0.412,
+                            0.913,
+                            0.544
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q7", topicId: "jc-business-studies-1-4", conceptId: "jc-business-studies-abbey-moran-has-recently-started-job",
+    section: "Q7", questionRef: "2025 CL Q7",
+    questionText: "Abbey Moran has recently started a job as an Accountant with K&K Windows Ltd in Co. Wexford.\nOutline one right that Abbey has as an employee and one responsibility she has to her employer.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "right", kind: "point", verbatim: "Right:", marks: null, contextNote: "A fair day’s pay for a fair day’s work.\nNot be discriminated against i.e., religious belief, sexual orientation\nTo have safe working conditions i.e., ergonomic furniture.\nTo get a contract of employment i.e., written or oral.\nTo join a trade union to protect their rights.\nTo be paid at least the minimum wage." },
+    { id: "responsibility", kind: "point", verbatim: "Responsibility:", marks: null, contextNote: "To do an honest day’s work for their pay.\nTo be loyal to the employer/ employer’s property.\nTo complete what is in their contract of employment.\nTo follow health and safety procedures in the workplace.\nTo attend work on time/ Be punctual to work at all times." },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q8-i-ii", topicId: "jc-business-studies-1-7", conceptId: "jc-business-studies-cadbury-launched-their-vegan-plant-based",
+    section: "Q8", questionRef: "2025 CL Q8(i)–(ii)",
+    questionText: "Cadbury launched their Vegan Plant Based Bars in 2022.\n(i) Identify a target market for these products.\n(ii) Outline one reason why Cadbury decided to produce vegan plant bars.",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "vegans-people-do-not", kind: "point", verbatim: "Vegans or people that do not eat foods that come from animals including dairy products and eggs.", marks: null },
+    { id: "they-saw-demand-it", kind: "point", verbatim: "They saw a demand for it/ a gap in the market so as to satisfy customer demand and this increased their profits/sales/fulfilled its sustainability commitment.", marks: null },
+    { id: "stay-ahead-competition-so", kind: "point", verbatim: "To stay ahead of competition so they can improve their reputation/so that they keep up with market trends/increase sales.", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Product",
+          "title": "Question 8: the Cadbury Plant Bar",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.733,
+                            0.062,
+                            0.864,
+                            0.207
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Business Studies 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC042CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2025 Common Level — © State Examinations Commission.",
+    id: "jc-business-studies-2025-cl-q9", topicId: "jc-business-studies-1-3", additionalTopicIds: ["jc-business-studies-2-1"], conceptId: "jc-business-studies-indicate-whether-each-following-people-work",
+    section: "Q9", questionRef: "2025 CL Q9",
+    stem: "Indicate whether each of the following people work in the public or private sector by placing a tick (✓) in the correct box.",
+    questionText: "Gardaí\nPublic Sector\nPrivate Sector\nShop Assistant in Tesco\nPublic Sector\nPrivate Sector\nPilot with Ryanair\nPublic Sector\nPrivate Sector",
+    partChoices: [{"part":"1","options":["Public Sector","Private Sector"]},{"part":"2","options":["Public Sector","Private Sector"]},{"part":"3","options":["Public Sector","Private Sector"]}],
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
+    rows: [
+    { id: "garda", kind: "point", verbatim: "Gardaí — Public Sector", marks: null },
+    { id: "shop-assistant-tesco", kind: "point", verbatim: "Shop Assistant in Tesco — Private Sector", marks: null },
+    { id: "pilot-ryanair", kind: "point", verbatim: "Pilot with Ryanair — Private Sector", marks: null },
+    ],
+  } as SecCard,
 ];

@@ -68,8 +68,12 @@ def fills_by_key(flag='fills'):
             for src in (q.get('sources') or {}).values():
                 if src.get(flag):
                     x0, y0, x1, y1 = src['box']
-                    r = [round(x0 / 595.22, 3), round(y0 / 842.0, 3), round(x1 / 595.22, 3), round(y1 / 842.0, 3)]
-                    out.add(key(int(name[:4]), {'p': src['p'], 'r': r}))
+                    # fractions of the page as it is seen: a landscape page (2025 p13) is 842 wide
+                    with fitz.open(os.path.join(SCHEMES, f"{name[:4]}-cl.pdf") if src.get('scheme')
+                                   else os.path.join(PAPERS, f"{name[:4]}-cl-paper.pdf")) as doc:
+                        w, h = doc[src['p'] - 1].rect.width, doc[src['p'] - 1].rect.height
+                    r = [round(x0 / w, 3), round(y0 / h, 3), round(x1 / w, 3), round(y1 / h, 3)]
+                    out.add(key(int(name[:4]), {'p': src['p'], 'r': r}, bool(src.get('scheme'))))
     return out
 
 

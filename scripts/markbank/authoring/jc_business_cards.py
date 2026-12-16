@@ -46,7 +46,6 @@ BUILT = os.path.join(ROOT, 'components/MarkBank/cards/jc-business-studies/common
 FIGURES = os.path.join(ROOT, 'components/MarkBank/figures-jc-business-studies.json')
 FIGURE_DIR = os.path.join(ROOT, 'public/exam-figures/jc-business-studies/markbank')
 SITTINGS = os.path.join(HERE, 'jc-business-studies-sittings')
-PAGE_W, PAGE_H = 595.22, 842.0
 SEP = ' — '
 ATTRIBUTION = 'As printed in the SEC Junior Cycle Business Studies {year} Common Level paper — © State Examinations Commission.'
 SCHEME_ATTRIBUTION = 'SEC Junior Cycle Business Studies {year} Common Level marking scheme — © State Examinations Commission.'
@@ -99,7 +98,39 @@ def paper_forms(year):
             full.append(norm(page.get_text()))
             blocks = sorted((b for b in page.get_text('blocks') if b[6] == 0), key=lambda b: (round(b[1]), b[0]))
             rows.append(''.join(norm(b[4]) for b in blocks))
-    return [''.join(full), ''.join(rows)]
+    return [''.join(full), ''.join(rows)] + [norm(t) for t in upright_texts(paper_path(year))]
+
+
+def upright_texts(pdf):
+    """A page printed sideways (2025 Q17(a)(i), the analysed cash book, is a landscape page) is read the way it is
+    seen, turned upright: its words line by line, and its text blocks top to bottom. Unturned, PyMuPDF reads such a
+    page's columns as lines, so neither the paper's words nor the scheme's marked lines are found in order."""
+    lines, blocks = [], []
+    with fitz.open(pdf) as doc:
+        for page in doc:
+            if not page.rotation:
+                continue
+            m = page.rotation_matrix
+            words = sorted(((fitz.Rect(w[:4]) * m, w[4]) for w in page.get_text('words')),
+                           key=lambda w: ((w[0].y0 + w[0].y1) / 2, w[0].x0))
+            rows = []
+            for r, t in words:
+                if rows and abs(rows[-1][0] - (r.y0 + r.y1) / 2) < 2.5:
+                    rows[-1][1].append((r.x0, t))
+                else:
+                    rows.append([(r.y0 + r.y1) / 2, [(r.x0, t)]])
+            lines += [' '.join(t for _, t in sorted(ws)) for _, ws in rows]
+            turned = sorted(((fitz.Rect(b[:4]) * m, b[4]) for b in page.get_text('blocks') if b[6] == 0),
+                            key=lambda b: (round(b[0].y0), b[0].x0))
+            blocks += [t for _, t in turned]
+    return ['\n'.join(lines), '\n'.join(blocks)]
+
+
+def page_size(pdf, p):
+    """The page as it is seen (a landscape page is 842 wide): a region's fractions are of this, as the app's crop
+    viewer measures them on the page turned by its own rotation."""
+    with fitz.open(pdf) as doc:
+        return doc[p - 1].rect.width, doc[p - 1].rect.height
 
 
 def scheme_forms(year):
@@ -108,6 +139,8 @@ def scheme_forms(year):
     stripped = MARKS_COLUMN.sub('', md)
     no_lone = '\n'.join(l for l in stripped.split('\n') if not re.fullmatch(r'\s*\d{1,3}\s*', l))
     forms = [md, stripped, no_lone, TARIFF.sub('', no_lone)]
+    for text in upright_texts(scheme_pdf(year)):
+        forms += [text, MARKS_COLUMN.sub('', text)]
     return [norm(f) for f in forms + [BARE_MARK.sub(' ', INLINE_ASIDE.sub(' ', f)) for f in forms]]
 
 
@@ -121,7 +154,12 @@ def found_interleaved(statement, answer, forms):
     money the seller charges a PRICE consumer for a product or service."): the answer sits at one word boundary of
     the statement, the statement's words otherwise unbroken and in order."""
     words = statement.split()
-    return any(found(' '.join(words[:i] + [answer] + words[i:]), forms) for i in range(len(words) + 1))
+    if any(found(' '.join(words[:i] + [answer] + words[i:]), forms) for i in range(len(words) + 1)):
+        return True
+    # or the other way about: an answer wrapped over two lines printed around a one-line statement (2025 Q16(a)(ii)
+    # "Pension, interest on saving, rental / Source of income for a retired person: / income")
+    said = answer.split()
+    return any(found(' '.join(said[:i] + [statement] + said[i:]), forms) for i in range(1, len(said)))
 
 
 def cover_total(year):
@@ -202,7 +240,8 @@ def tick_answer(year, spec, statement):
                             and abs((a[0] + a[2]) / 2 - (b[0] + b[2]) / 2) < 20:
                         cands[col].append((((a[0] + a[2]) / 2 + (b[0] + b[2]) / 2) / 2, a[1]))
     target = norm(statement)
-    hit = [key for key, text in texts.items() if len(text) >= 5 and text in target]
+    # a line of five letters or more inside the statement, or the whole of a short one ("Cash", 2025 Q1)
+    hit = [key for key, text in texts.items() if (len(text) >= 5 and text in target) or text == target]
     # a statement's lines share one block: a short wrapped line ("Mercury.") must not pull in another row
     block = max(hit, key=lambda key: len(texts[key]))[0] if hit else None
     ys = []
@@ -219,6 +258,16 @@ def tick_answer(year, spec, statement):
     if len(heads) != len(spec['columns']):
         return None
     hits = [min(heads, key=lambda c: abs(heads[c] - x)) for x, y in marks if min(ys) - 4 <= y <= max(ys) + 4]
+    if not hits:
+        # a tick set high in its row, above the statement's line (2025 Q1): the row is then the band between the
+        # table's printed rules nearest above and below the statement
+        with fitz.open(scheme_pdf(year)) as doc:
+            rules = sorted({r.y0 for r in (fitz.Rect(d['rect']) for d in doc[spec['page'] - 1].get_drawings())
+                            if r.height < 2 and r.width > 50})
+        top = [y for y in rules if y <= min(ys)]
+        bottom = [y for y in rules if y >= max(ys)]
+        if top and bottom:
+            hits = [min(heads, key=lambda c: abs(heads[c] - x)) for x, y in marks if top[-1] < y < bottom[0]]
     return hits[0] if len(hits) == 1 else None
 
 
@@ -275,7 +324,8 @@ def question_figure(year, key, src, labels):
 
 def source_material(year, src):
     x0, y0, x1, y1 = src['box']
-    region = {'p': src['p'], 'r': [round(x0 / PAGE_W, 3), round(y0 / PAGE_H, 3), round(x1 / PAGE_W, 3), round(y1 / PAGE_H, 3)]}
+    w, h = page_size(scheme_pdf(year) if src.get('scheme') else paper_path(year), src['p'])
+    region = {'p': src['p'], 'r': [round(x0 / w, 3), round(y0 / h, 3), round(x1 / w, 3), round(y1 / h, 3)]}
     if src.get('scheme'):
         # The scheme's own drawing for an answer it prints as a picture: shown after the answer is revealed.
         return {'kind': 'marking-scheme', 'documentKind': 'scheme', 'displayInline': True, 'label': 'ORIGINAL MARKING GUIDANCE',
@@ -412,8 +462,11 @@ def build(year):
                 claims.append(r['verbatim'])
             # A set limited inside the menu ("(e) Any three") carries the scheme's own words for its limit.
             subset_words = [re.sub(r'^\((?:[a-z]|[ivx]+)\)\s*', '', st['label']) for st in r.get('group', {}).get('subsets', [])]
-            for c in claims + r.get('contextNote', []) + subset_words + [p['verbatim'] for p in r.get('parts', [])]:
-                if not found(c, sforms):
+            notes = r.get('contextNote', []) if isinstance(r.get('contextNote'), list) else []
+            for c in claims + notes + subset_words + [p['verbatim'] for p in r.get('parts', [])]:
+                # a note's answer may be printed around the row's own statement (2025 Q16(a)(ii), a two-column
+                # table whose answer wraps above and below the statement)
+                if not found(c, sforms) and not (c in notes and found_interleaved(r['verbatim'], c, sforms)):
                     refusals.append(f'{cid}: not in the scheme: {c[:90]}')
             rows.append(row)
         total = spec['total'] if not priced else sum(r['marks'] for r in rows)

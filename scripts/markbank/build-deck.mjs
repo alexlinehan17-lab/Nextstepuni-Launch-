@@ -1088,6 +1088,8 @@ const historyDeferred = (subjectId, card) =>
 /* `cells` / `ranges`: the scheme with its marks cells kept, or with its
  * band-range lines lifted out (schemeText.mjs ADDED FORMS), for the
  * marking-grid gate alone. */
+/** A mark printed bare after an answer, or welded to a euro sign ("5,175 2m O.F.", "€1m 364"): Business only. */
+const BARE_MARKS = /(?<=[\s€])\d{1,2}m(?=[ \t]|$)/gm;
 function schemeFor(subjectId, card, { cells = false, ranges = false } = {}) {
   // A deferred Link Modules card reads the transcript of its own reviewed
   // archive scheme, never June's.
@@ -1106,8 +1108,12 @@ function schemeFor(subjectId, card, { cells = false, ranges = false } = {}) {
   const key = cells ? `${file}|cells` : ranges ? `${file}|ranges` : file;
   if (!schemeCache.has(key)) {
     const raw = existsSync(file) ? readFileSync(file, 'utf8') : '';
-    schemeCache.set(key, cells ? comparableSchemeWithCells(raw)
-      : ranges ? comparableSchemeWithoutRangeLines(raw) : comparableScheme(raw));
+    schemeCache.set(key, (cells ? comparableSchemeWithCells(raw)
+      : ranges ? comparableSchemeWithoutRangeLines(raw) : comparableScheme(raw))
+      // Junior Cycle Business Studies 2025 prints its marks bare inside an answer line, not in brackets as
+      // 2026 does: "VAT (23%) 5,175 2m O.F.", "Answer: €1m 364 1m O.F.". This subject's scheme also reads with
+      // those mark tokens lifted out; the forms above stay, so a form only adds and no claim is lost.
+      + (subjectId === 'jc-business-studies' ? `|${comparableScheme(raw.replace(BARE_MARKS, ''))}` : ''));
   }
   return schemeCache.get(key);
 }
@@ -2508,7 +2514,13 @@ for (const c of cards) {
       // layer. It traces when each half does; a whole option still traces as
       // it always did.
       const halves = r.kind === 'anyN' ? String(claim).split(/\s—\s/) : [];
-      if (!claimMatches(scheme, claim)
+      // Junior Cycle Business Studies: a tick table's column heading of two words can be printed one word over
+      // the other ("Visible" over "Export", 2025 Q18(b)(i)), so the scheme's text never holds it whole. The
+      // column a row is given is read from where the scheme's tick sits (jc_business_cards.py tick_answer);
+      // here a heading that is one of the row's own options traces when each of its words does.
+      const stacked = SUBJECT_ID === 'jc-business-studies' && c.partChoices?.some(p => p.options.includes(claim))
+        && /\s/.test(String(claim).trim()) && String(claim).trim().split(/\s+/).every(word => claimMatches(scheme, word));
+      if (!claimMatches(scheme, claim) && !stacked
         && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))) {
         untraceable.push(claim);
       }
