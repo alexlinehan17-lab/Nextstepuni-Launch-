@@ -55,6 +55,7 @@ import { AnimatePresence, MotionDiv, useReducedMotion } from '../Motion';
 import {
   optionGroupMarks,
   ladderGroupMarks,
+  withinSubsets,
   MARK_BANK_LEVEL_LABELS,
   MARK_BANK_LEVEL_SHORT_LABELS,
   groupMarks,
@@ -460,10 +461,12 @@ export const showsRowMarks = (card: SecCard) =>
 const otherAnswerSlots = (row?: MarkRow): number => row?.kind === 'anyN' && row.openList
   && !row.exactTermRequired && row.group && !row.group.optionMarks && !row.group.optionOf
   ? row.group.claimMax : 0;
+// Past a set's own limit inside the menu ("(e) Any three", group.subsets) a
+// further option of that set counts for nothing (withinSubsets).
 const validOptionIndices = (group: NonNullable<MarkRow['group']>, picks: number[] = [], row?: MarkRow) =>
-  [...new Set(picks)].filter(option => Number.isInteger(option)
+  withinSubsets(group, [...new Set(picks)].filter(option => Number.isInteger(option)
     && ((option >= 0 && option < group.options.length)
-      || (option < 0 && option >= -otherAnswerSlots(row))));
+      || (option < 0 && option >= -otherAnswerSlots(row)))));
 const selectedOptionIndices = (group: NonNullable<MarkRow['group']>, picks: number[] = [], row?: MarkRow) =>
   validOptionIndices(group, picks, row).slice(0, group.claimMax);
 
@@ -1091,11 +1094,18 @@ const MarkRowView: React.FC<{
             // two of those menus, which banked one answer twice and told the
             // student they had scored marks the examiner never gave.
             const usedAlready = oi >= 0 && !on && takenElsewhere?.has(option);
+            // A set limited inside the menu ("(e) Any three") locks the rest of
+            // itself once that many are claimed: a further one scores nothing.
+            const set = g.subsets?.find(subset => subset.options.includes(oi));
+            const setFull = Boolean(set && picks.filter(pick => set.options.includes(pick)).length >= set.claimMax);
             // A menu on a route the student did not take is locked like a
             // row is: its picks would score nothing (routes.ts).
-            const disabled = blocked || (!on && (atCap || Boolean(usedAlready)));
+            const disabled = blocked || (!on && (atCap || setFull || Boolean(usedAlready)));
             return (
               <React.Fragment key={oi}>
+              {set && set.options[0] === oi && <p dir="auto" className="t-meta mb-anyn-subset" style={{ margin: '8px 0 4px' }}>
+                {set.label}
+              </p>}
               {oi === -1 && <p className="t-meta" style={{ margin: '8px 0 4px' }}>
                 {g.responseSlotsOnly
                   ? 'Compare each point in your answer with the guidance above. Count each different point once.'
@@ -3915,6 +3925,15 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                           Answer any {assessmentCard.tariffModel.answer} of these {assessmentCard.tariffModel.ofParts} —
                           {' '}{assessmentCard.tariffModel.perPart} {marksWord(assessmentCard.tariffModel.perPart)} each.
                         </p>
+                      )}
+                      {/* NextStepUni's own notes on using the card, never the scheme's, under
+                          the same app label a grid card's carry (FrenchRubricPanel). */}
+                      {assessmentCard.practiceNotes && assessmentCard.practiceNotes.length > 0 && (
+                        <section className="mb-french-practice" aria-label="NextStepUni practice notes">
+                          <p className="mb-french-eyebrow">NextStepUni practice notes</p>
+                          <p className="mb-french-practice-source">Our guidance for using this card. Not part of the SEC marking scheme.</p>
+                          <ul>{assessmentCard.practiceNotes.map((text, index) => <li key={index}>{text}</li>)}</ul>
+                        </section>
                       )}
                     </>
                   ) : (

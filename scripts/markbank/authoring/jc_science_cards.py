@@ -130,9 +130,17 @@ def frag(part):
 
 def question_ref(year, q, parts):
     first, last = parts[0], parts[-1]
+    a, b = first.split('-'), last.split('-')
+    if len(a) == 2 and len(b) == 2 and a[0] != b[0]:
+        # sub-parts under more than one letter: one range per letter ("Q5(a)(i)–(iii), (b)(i)–(ii)"), since a range
+        # from (a)(i) to (b)(ii) names only its two ends
+        groups = {}
+        for part in parts:
+            groups.setdefault(part.split('-')[0], []).append(part)
+        return f'{year} CL Q{q}' + ', '.join(
+            frag(g[0]) + (f"–({g[-1].split('-')[1]})" if len(g) > 1 else '') for g in groups.values())
     ref = f'{year} CL Q{q}{frag(first)}'
     if len(parts) > 1:
-        a, b = first.split('-'), last.split('-')
         ref += '–' + (f'({b[1]})' if len(a) == 2 and len(b) == 2 and a[0] == b[0] else frag(last))
     return ref
 
@@ -142,26 +150,57 @@ def tick_answer(year, spec, statement):
     statement's own printed lines give the row's height, the header word nearest the tick names its column."""
     with fitz.open(scheme_pdf(year)) as doc:
         words = doc[spec['page'] - 1].get_text('words')
-    heads = {}
-    for w in words:
-        for col in spec['columns']:
-            if norm(w[4]) == norm(col) and col not in heads:
-                heads[col] = (w[0] + w[2]) / 2
     marks = [((w[0] + w[2]) / 2, (w[1] + w[3]) / 2) for w in words if any(t in w[4] for t in TICK)]
     lines = {}
     for w in words:
         if not any(t in w[4] for t in TICK):
             lines.setdefault((w[5], w[6]), []).append(w)
+    texts = {key: norm(' '.join(w[4] for w in sorted(ws, key=lambda w: w[0]))) for key, ws in lines.items()}
+    heads = {}
+    for w in words:
+        for col in spec['columns']:
+            if norm(w[4]) == norm(col) and col not in heads:
+                heads[col] = (w[0] + w[2]) / 2
+    for col in spec['columns']:
+        # a heading of several words ("Mainly due to human activity") is matched as a whole printed line
+        for key, text in texts.items():
+            if col not in heads and ' ' in col and text == norm(col):
+                heads[col] = (min(w[0] for w in lines[key]) + max(w[2] for w in lines[key])) / 2
     target = norm(statement)
+    hit = [key for key, text in texts.items() if len(text) >= 5 and text in target]
+    # a statement's lines share one block: a short wrapped line ("Mercury.") must not pull in another row
+    block = max(hit, key=lambda key: len(texts[key]))[0] if hit else None
     ys = []
-    for ws in lines.values():
-        text = norm(' '.join(w[4] for w in sorted(ws, key=lambda w: w[0])))
-        if len(text) >= 5 and text in target:
-            ys += [min(w[1] for w in ws), max(w[3] for w in ws)]
+    for key in hit:
+        if key[0] == block:
+            ys += [min(w[1] for w in lines[key]), max(w[3] for w in lines[key])]
     if not ys or len(heads) != len(spec['columns']):
         return None
     hits = [min(heads, key=lambda c: abs(heads[c] - x)) for x, y in marks if min(ys) - 4 <= y <= max(ys) + 4]
     return hits[0] if len(hits) == 1 else None
+
+
+def blank_answer(year, spec, statement):
+    """The word the scheme writes on a statement's blank, read from where it sits on the scheme page: the
+    statement's own printed line holds the blank (a run of underscores), and the answer is the print lying over
+    that run. Used where the scheme fills a passage's blanks in place, so its text gives no order to pair them."""
+    with fitz.open(scheme_pdf(year)) as doc:
+        words = doc[spec['page'] - 1].get_text('words')
+    lines = {}
+    for w in words:
+        lines.setdefault((w[5], w[6]), []).append(w)
+    target = norm(statement)
+    found_words = []
+    for key, ws in lines.items():
+        text = norm(' '.join(w[4] for w in sorted(ws, key=lambda w: w[0])))
+        if len(text) < 5 or not (text in target or target in text):
+            continue
+        for b in (w for w in ws if set(w[4].rstrip('.,')) == {'_'}):
+            over = [w for w in words if (w[5], w[6]) != key and set(w[4]) != {'_'}
+                    and b[0] <= (w[0] + w[2]) / 2 <= b[2] and b[1] - 8 <= (w[1] + w[3]) / 2 <= b[3]]
+            if over:
+                found_words.append(' '.join(w[4] for w in sorted(over, key=lambda w: w[0])))
+    return found_words[0] if len(found_words) == 1 else None
 
 
 def solution_figure(year, key, sol):
@@ -238,6 +277,9 @@ def make_row(spec, ids):
             g = {'claimMax': g['claimMax'], 'perOption': max(steps), **{k: v for k, v in g.items() if k != 'claimMax'}}
         row['marks'] = sum(steps) if steps else g['claimMax'] * g['perOption']
         row['group'] = g
+        if spec.get('openList'):
+            # A guidance list the student counts points against ("Valid point 1"): group.responseSlotsOnly.
+            row['openList'] = True
     else:
         row['marks'] = spec['marks']
     if spec.get('contextNote'):
@@ -295,7 +337,11 @@ def build(year):
                 statement, answer = c.rsplit(SEP, 1)
                 if not found(re.sub(r'^\((?:[a-z]|[ivx]+)\)\s*', '', statement), pforms):
                     refusals.append(f'{cid}: statement not in the paper: {statement[:80]}')
-                if spec.get('ticks'):
+                if spec.get('blanks'):
+                    word = blank_answer(year, spec['blanks'], statement)
+                    if word is None or norm(word) != norm(answer):
+                        refusals.append(f'{cid}: the scheme writes {word!r} on this blank, the card says {answer!r}: {statement[:60]}')
+                elif spec.get('ticks'):
                     col = tick_answer(year, spec['ticks'], re.sub(r'^\((?:[a-z]|[ivx]+)\)\s*', '', statement))
                     if col != answer:
                         refusals.append(f'{cid}: the scheme ticks {col!r}, the card says {answer!r}: {statement[:60]}')
@@ -303,7 +349,9 @@ def build(year):
                     refusals.append(f'{cid}: answer not the scheme\'s: {c[:90]}')
             if r['kind'] == 'anyN' and 'verbatim' in r:
                 claims.append(r['verbatim'])
-            for c in claims + r.get('contextNote', []):
+            # A set limited inside the menu ("(e) Any three") carries the scheme's own words for its limit.
+            subset_words = [re.sub(r'^\((?:[a-z]|[ivx]+)\)\s*', '', st['label']) for st in r.get('group', {}).get('subsets', [])]
+            for c in claims + r.get('contextNote', []) + subset_words:
                 if not found(c, sforms):
                     refusals.append(f'{cid}: not in the scheme: {c[:90]}')
             rows.append(row)
@@ -323,6 +371,13 @@ def build(year):
             card['questionChoices'] = choices
         if spec.get('partChoices'):
             card['partChoices'] = spec['partChoices']
+        if spec.get('practiceNotes'):
+            # Our own words, never the scheme's: each names one of the card's parts.
+            for note in spec['practiceNotes']:
+                named = re.match(r'\(([a-z])\)(?:\(([ivx]+)\))?', note)
+                if not named or not ({named.group(1), '-'.join(x for x in named.groups() if x)} & set(parts)):
+                    refusals.append(f'{cid}: a practice note must name one of the card\'s parts: {note[:60]}')
+            card['practiceNotes'] = spec['practiceNotes']
         labels = spec.get('labels')
         if labels:
             # The lettered diagram travels as the question figure with its key; it is not shown again as a source.

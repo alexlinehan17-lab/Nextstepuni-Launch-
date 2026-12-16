@@ -197,6 +197,9 @@
      "To separate a mixture of coloured inks — 4"]}}]},
 
   {"q": 10, "parts": ["a", "b", "c", "d", "e"], "sources": ["d", "ph"], "schemePages": [9], "topic": "jc-science-4-2",
+   "partChoices": [{"part": "a", "options": ["Position 1", "Position 2", "Position 3", "Position 4"]}, {"part": "b", "options": ["Position 1", "Position 2", "Position 3", "Position 4"]}, {"part": "c", "options": []},
+    {"part": "d", "options": ["Position 1", "Position 2", "Position 3", "Position 4"]}, {"part": "e", "options": ["An apparent change in the rotation of the Moon.", "An apparent change in the diameter of the of the Moon."]}],
+   "practiceNotes": ["(c): the scheme's answer is the drawing shown under the question."],
    "text": [
     "(a) Identify the position of the Moon when the photograph was taken.", "Position 1", "Position 2", "Position 3", "Position 4",
     "(b) Identify the position of the Moon when a solar eclipse could occur.", "Position 1", "Position 2", "Position 3", "Position 4",
@@ -243,6 +246,8 @@
    "rows": [{"kind": "point", "verbatim": "On the diagram, show the overall energy change for this reaction.", "marks": 3, "ask": true}]},
 
   {"q": 12, "parts": ["a", "b", "c", "d", "e"], "sources": ["mic", "fert", "repro"], "schemePages": [11], "topic": "jc-science-3-7", "also": ["jc-science-3-0", "jc-science-3-1"],
+   "partChoices": [{"part": "a", "options": []}, {"part": "b", "options": []}, {"part": "c", "options": []}, {"part": "d", "options": []},
+    {"part": "e", "options": ["Days 1 — 5", "Days 6 — 10", "Days 11 — 17", "Days 18 — 28"]}],
    "text": [
     "(a) Draw a circle around a part of the microscope which magnifies cells.",
     "The diagram below shows a human egg cell fusing with a human sperm cell (the diagram is not drawn to scale).", "This event is called ‘fertilisation’.",
@@ -270,10 +275,13 @@
    "rows": [{"kind": "point", "verbatim": "Valid and relevant discussion made", "marks": 6, "steps": [0, 3, 6], "contextNote": ["Award 3m for a named or described ethical issue or a limited discussion"]}]},
 
   {"q": 13, "parts": ["a", "b", "c", "d"], "sources": ["d", "dpics"], "schemePages": [12], "topic": "jc-science-4-2",
+   "partChoices": [{"part": "a", "options": []}, {"part": "b", "options": []}, {"part": "c", "options": ["Location 1", "Location 2", "Location 3"]}, {"part": "d", "options": []}],
+   "practiceNotes": ["(a): the scheme's answer is the drawing shown under the question."],
+   "stem": ["The diagram shows the locations of three people on Earth at a particular time on a particular day of the year. Their locations are numbered 1, 2 and 3. The diagram is not drawn to scale.",
+    "Answer questions (c) and (d) by putting a tick (✓) in the correct box."],
    "text": [
     "(a) On the diagram above, shade the part of the Earth which is in darkness at this time.",
     "(b) Which location, 1 or 2 or 3, is experiencing winter? Justify your answer.",
-    "Answer questions (c) and (d) by putting a tick (✓) in the correct box.",
     "(c) Which location, 1 or 2 or 3, will experience the most daylight hours on this day?", "Location 1", "Location 2", "Location 3",
     "(d) Which diagram below shows the angle at which sunlight hits the ground at noon at location 1?"],
    "solution": {"p": 12, "part": "a", "box": [90.4, 125.7, 293, 293], "alt": "The marking scheme's own print of its answer to 2026 CL Q13(a), as the State Examinations Commission set it: the diagram of the Earth with its axis, its equator and locations 1, 2 and 3, the left half of the Earth shaded."},
@@ -286,9 +294,10 @@
     "As the distance between a planet and its star decreases, the gravitational force exerted on the planet by the star increases.",
     "(f) Which of the graphs below illustrates how the gravitational force of a star on its planet changes as it moves from position A to B to C to D?", "Put a tick (✓) in the correct box.",
     "(g) If the planet in the diagram above was Earth, approximately how many months would it take to move from position A to position B?"],
-   "rows": [{"kind": "anyN", "verbatim": "4 + 3 + 3 + 3 + 2", "group": {"claimMax": 5, "perOptionSteps": [4, 3, 3, 3, 2], "options": [
+   "rows": [{"kind": "anyN", "verbatim": "4 + 3 + 3 + 3 + 2", "group": {"claimMax": 5, "perOptionSteps": [4, 3, 3, 3, 2],
+    "subsets": [{"options": [0, 1, 2, 3, 4, 5], "claimMax": 3, "label": "(e) Any three"}], "options": [
      "Star is luminous / stars emit light (energy)", "Stars emit heat (energy)", "Stars have a higher (surface) temperature", "Stars have larger mass / larger gravitational pull / larger gravity", "Nuclear fusion / nuclear reactions in stars", "Stars consist of plasma / stars consist of gases only",
-     "(f) Third graph", "(g) 3 (months)"]}, "contextNote": ["Any three", "Accept converse for planet"]}]},
+     "(f) Third graph", "(g) 3 (months)"]}, "contextNote": ["Accept converse for planet"]}]},
 
   {"q": 14, "parts": ["a"], "sources": ["tree", "t"], "schemePages": [13], "topic": "jc-science-3-2",
    "text": ["The table lists statements about the organisms in the diagram.", "Indicate if each statement is true or false by putting a tick (✓) in the correct column."],

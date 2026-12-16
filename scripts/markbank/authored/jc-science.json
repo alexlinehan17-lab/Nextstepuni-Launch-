@@ -117,6 +117,49 @@
   "conceptId": "jc-science-position-moon-when-photograph-taken",
   "questionText": "(a) Identify the position of the Moon when the photograph was taken.\nPosition 1\nPosition 2\nPosition 3\nPosition 4\n(b) Identify the position of the Moon when a solar eclipse could occur.\nPosition 1\nPosition 2\nPosition 3\nPosition 4\n(c) Which diagram below shows how the Moon would appear from Earth at position 3?\n(d) Starting at Position 1, identify the position of the Moon after approximately 15 days.\nPosition 1\nPosition 2\nPosition 3\nPosition 4\n(e) The distance of the Moon from Earth varies during the lunar cycle.\nWhat effect does this have on our observation of the Moon from Earth?\nAn apparent change in the rotation of the Moon.\nAn apparent change in the diameter of the of the Moon.",
   "stem": "The diagram shows the position of the Moon on four days during one lunar cycle.\nThe positions are numbered 1, 2, 3 and 4. The diagram is not drawn to scale.\nThe photograph shows the view of the Moon from Dublin in September 2024.\nAnswer questions (a) — (e) by putting a tick (✓) in the correct box.",
+  "partChoices": [
+   {
+    "part": "a",
+    "options": [
+     "Position 1",
+     "Position 2",
+     "Position 3",
+     "Position 4"
+    ]
+   },
+   {
+    "part": "b",
+    "options": [
+     "Position 1",
+     "Position 2",
+     "Position 3",
+     "Position 4"
+    ]
+   },
+   {
+    "part": "c",
+    "options": []
+   },
+   {
+    "part": "d",
+    "options": [
+     "Position 1",
+     "Position 2",
+     "Position 3",
+     "Position 4"
+    ]
+   },
+   {
+    "part": "e",
+    "options": [
+     "An apparent change in the rotation of the Moon.",
+     "An apparent change in the diameter of the of the Moon."
+    ]
+   }
+  ],
+  "practiceNotes": [
+   "(c): the scheme's answer is the drawing shown under the question."
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "displayInline": true,
@@ -624,6 +667,33 @@
   "conceptId": "jc-science-draw-circle-around-part-microscope-magnifies",
   "questionText": "(a) Draw a circle around a part of the microscope which magnifies cells.\nThe diagram below shows a human egg cell fusing with a human sperm cell (the diagram is not drawn to scale).\nThis event is called ‘fertilisation’.\n(b) How does the structure of a sperm cell differ from the structure of an egg cell?\n(c) What important genetic structures are found in the nuclei of these cells?\nThe human female reproductive system is shown below.\n(d) Write the letter X on the part of the reproductive system where fertilisation usually takes place.\nThe menstrual cycle is approximately 28 days long.\n(e) At which time in the menstrual cycle does fertilisation usually occur?\nPut a tick (✓) in the correct box.\nDays 1 — 5\nDays 6 — 10\nDays 11 — 17\nDays 18 — 28",
   "stem": "Scientists use microscopes to magnify cells (make them look bigger).\nThe diagram on the right shows a light microscope.",
+  "partChoices": [
+   {
+    "part": "a",
+    "options": []
+   },
+   {
+    "part": "b",
+    "options": []
+   },
+   {
+    "part": "c",
+    "options": []
+   },
+   {
+    "part": "d",
+    "options": []
+   },
+   {
+    "part": "e",
+    "options": [
+     "Days 1 — 5",
+     "Days 6 — 10",
+     "Days 11 — 17",
+     "Days 18 — 28"
+    ]
+   }
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "displayInline": true,
@@ -913,8 +983,33 @@
   "questionRef": "2026 CL Q13(a)–(d)",
   "topicId": "jc-science-4-2",
   "conceptId": "jc-science-diagram-above-shade-part-earth-darkness",
-  "questionText": "(a) On the diagram above, shade the part of the Earth which is in darkness at this time.\n(b) Which location, 1 or 2 or 3, is experiencing winter? Justify your answer.\nAnswer questions (c) and (d) by putting a tick (✓) in the correct box.\n(c) Which location, 1 or 2 or 3, will experience the most daylight hours on this day?\nLocation 1\nLocation 2\nLocation 3\n(d) Which diagram below shows the angle at which sunlight hits the ground at noon at location 1?",
-  "stem": "The diagram shows the locations of three people on Earth at a particular time on a particular day of the year. Their locations are numbered 1, 2 and 3. The diagram is not drawn to scale.",
+  "questionText": "(a) On the diagram above, shade the part of the Earth which is in darkness at this time.\n(b) Which location, 1 or 2 or 3, is experiencing winter? Justify your answer.\n(c) Which location, 1 or 2 or 3, will experience the most daylight hours on this day?\nLocation 1\nLocation 2\nLocation 3\n(d) Which diagram below shows the angle at which sunlight hits the ground at noon at location 1?",
+  "stem": "The diagram shows the locations of three people on Earth at a particular time on a particular day of the year. Their locations are numbered 1, 2 and 3. The diagram is not drawn to scale.\nAnswer questions (c) and (d) by putting a tick (✓) in the correct box.",
+  "partChoices": [
+   {
+    "part": "a",
+    "options": []
+   },
+   {
+    "part": "b",
+    "options": []
+   },
+   {
+    "part": "c",
+    "options": [
+     "Location 1",
+     "Location 2",
+     "Location 3"
+    ]
+   },
+   {
+    "part": "d",
+    "options": []
+   }
+  ],
+  "practiceNotes": [
+   "(a): the scheme's answer is the drawing shown under the question."
+  ],
   "sourceMaterial": {
    "kind": "source-illustration",
    "displayInline": true,
@@ -1086,6 +1181,20 @@
       3,
       2
      ],
+     "subsets": [
+      {
+       "options": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "claimMax": 3,
+       "label": "(e) Any three"
+      }
+     ],
      "options": [
       "Star is luminous / stars emit light (energy)",
       "Stars emit heat (energy)",
@@ -1097,7 +1206,7 @@
       "(g) 3 (months)"
      ]
     },
-    "contextNote": "Any three\nAccept converse for planet"
+    "contextNote": "Accept converse for planet"
    }
   ],
   "schemePages": [

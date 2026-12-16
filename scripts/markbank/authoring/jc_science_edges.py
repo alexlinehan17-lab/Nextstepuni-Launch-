@@ -24,14 +24,16 @@ DECK = os.path.join(ROOT, 'scripts/markbank/authored/jc-science.json')
 FIGURES = os.path.join(ROOT, 'components/MarkBank/figures-jc-science.json')
 SITTINGS = os.path.join(HERE, 'jc-science-sittings')
 PAPERS = os.path.join(ROOT, 'examiner-reports/jc-science/papers')
+SCHEMES = os.path.join(ROOT, 'examiner-reports/jc-science/schemes')
 WIDTH = 1300   # the picture sheets' width in pixels
 RECEIPT = os.path.join(SITTINGS, 'edges.json')
 STRIP = 3      # outermost pixels looked at on each side
 DARK = 235     # a pixel darker than this (0-255 grey) is print or shading, not white paper
 
 
-def key(year, region):
-    return f"{year} p{region['p']} " + ','.join(f'{v:.3f}' for v in region['r'])
+def key(year, region, scheme=False):
+    # a region of the marking scheme is cut from the scheme's own page, so it is measured there and keyed apart
+    return f"{year} p{region['p']} " + ','.join(f'{v:.3f}' for v in region['r']) + (' scheme' if scheme else '')
 
 
 def count_edges(pix):
@@ -76,13 +78,15 @@ def main():
     receipt, papers = {}, {}
     for card in deck:
         materials = [card.get('sourceMaterial')] + list(card.get('additionalSourceMaterials') or [])
-        for region in [r for m in materials if m for r in m.get('regions', [])]:
-            k = key(card['year'], region)
+        for scheme, region in [(m.get('documentKind') == 'scheme', r) for m in materials if m for r in m.get('regions', [])]:
+            k = key(card['year'], region, scheme)
             if k in receipt:
                 continue
-            if card['year'] not in papers:
-                papers[card['year']] = fitz.open(os.path.join(PAPERS, f"{card['year']}-cl-paper.pdf"))
-            ink = edge_ink(papers[card['year']][region['p'] - 1], region['r'])
+            doc = (card['year'], scheme)
+            if doc not in papers:
+                papers[doc] = fitz.open(os.path.join(SCHEMES, f"{card['year']}-cl.pdf") if scheme
+                                        else os.path.join(PAPERS, f"{card['year']}-cl-paper.pdf"))
+            ink = edge_ink(papers[doc][region['p'] - 1], region['r'])
             receipt[k] = {'edges': {side: n for side, n in ink.items() if n}, 'fills': k in fills}
         for fig in (card.get('figureKey'), card.get('questionFigureKey')):
             if not fig or fig in receipt:

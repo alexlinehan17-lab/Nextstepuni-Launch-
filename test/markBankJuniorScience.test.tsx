@@ -10,20 +10,21 @@
  * any card whose words are not the paper's or whose rows are not the scheme's;
  * this pins what it wrote, so a sitting that loses a part or a mark fails here.
  */
-import { cleanup, render, screen, within } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import SessionScreen, { textBeforeChoices } from '../components/MarkBank/SessionScreen';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
+import { questionParts, type QuestionPart } from '../components/MarkBank/questionParts';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
 afterEach(cleanup);
 
 const ROOT = resolve(__dirname, '..');
 type Region = { p: number; r: number[] };
-type Source = { regions?: Region[] };
+type Source = { regions?: Region[]; documentKind?: 'paper' | 'scheme' };
 type Authored = {
   id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[];
   stem?: string; questionText: string; questionChoices?: string[]; sourceMaterial?: Source;
@@ -39,6 +40,9 @@ const SECTIONS = [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 30, 30, 30, 30, 45, 45
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2026: { cards: 55, questions: SECTIONS },
 };
+
+// Cards whose answer, or one part's answer, is only the scheme's drawing.
+const DRAWN_ANSWERS = ['jc-science-2026-cl-q10-a-b-c-d-e', 'jc-science-2026-cl-q13-a-b-c-d'];
 
 describe('Junior Cycle Science deck', () => {
   it('is a Junior Cycle subject with one Common Level deck, read whole by the paper census', () => {
@@ -75,10 +79,15 @@ describe('Junior Cycle Science deck', () => {
   // No picture may be cut through its own print (desk, 15 Dec 2026): jc_science_edges.py measures every region and
   // figure the deck draws and writes the receipt this reads. A photograph that fills its crop is marked as looked at.
   it('every picture the deck draws was measured, and none has print on its edge', () => {
-    const key = (year: number, { p, r }: Region) => `${year} p${p} ${r.map(v => v.toFixed(3)).join(',')}`;
+    // A region of the marking scheme is measured on the scheme's own page, keyed with " scheme".
+    const key = (year: number, { p, r }: Region, scheme: boolean) =>
+      `${year} p${p} ${r.map(v => v.toFixed(3)).join(',')}${scheme ? ' scheme' : ''}`;
     for (const card of authored) {
-      const regions = [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])].flatMap(source => source?.regions ?? []);
-      for (const region of regions) expect(edges[key(card.year, region)], `${card.id} ${key(card.year, region)}`).toBeDefined();
+      const sources = [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])];
+      for (const source of sources) for (const region of source?.regions ?? []) {
+        const k = key(card.year, region, source?.documentKind === 'scheme');
+        expect(edges[k], `${card.id} ${k}`).toBeDefined();
+      }
       for (const figure of [card.figureKey, card.questionFigureKey]) if (figure) expect(edges[figure], figure).toBeDefined();
     }
     const cut = Object.entries(edges).filter(([, v]) => Object.keys(v.edges).length && !v.fills).map(([k]) => k);
@@ -107,5 +116,42 @@ describe('Junior Cycle Science deck', () => {
     expect(within(choices).getAllByRole('radio')).toHaveLength(3);
     // Each option is printed once, as a choice, never run on from the question.
     for (const option of options) expect(screen.getAllByText(option)).toHaveLength(1);
+  });
+
+  it('hangs in the gutter only the labels that open a line, never a part named in a sentence', async () => {
+    // 2026 Q13 printed "Answer questions (c) and (d) by putting a tick" between (b) and (c): read as labels, the
+    // screen showed a part "(c) and". Such an instruction sits in the stem, as Q10's "Answer questions (a) — (e)".
+    const flat = (parts: QuestionPart[]): string[] => parts.flatMap(part => [part.label, ...flat(part.children)]);
+    for (const card of await loadCards('jc-science', 'common')) {
+      const text = (card as { questionText?: string }).questionText ?? '';
+      const opening = text.split('\n').flatMap(line => line.match(/^(?:\((?:[ivx]+|[a-h])\) +)+/)?.[0].trim().split(/ +/) ?? []);
+      expect(flat(questionParts(text) ?? []), card.id).toEqual(opening);
+    }
+  });
+
+  it('an answer row that reads only its part has a note, marked as ours, saying the drawing is the answer', async () => {
+    const built = await loadCards('jc-science', 'common');
+    const bare = /^\((?:[a-z]|[ivx]+)\)$/;
+    const drawnCards: string[] = [];
+    for (const card of built) {
+      if (!('rows' in card)) continue;
+      const labels = card.rows.flatMap(row => row.kind === 'anyN' && row.group ? row.group.options : [row.verbatim])
+        .filter(text => bare.test(text.trim()));
+      const drawn = ((card as { practiceNotes?: string[] }).practiceNotes ?? [])
+        .filter(note => note.endsWith(": the scheme's answer is the drawing shown under the question."));
+      for (const label of labels) expect(drawn.map(note => note.slice(0, note.indexOf(':'))), card.id).toContain(label.trim());
+      // A note that points at the drawing has the scheme's drawing to show.
+      if (drawn.length) expect((card as { figure?: { solution?: boolean } }).figure?.solution, card.id).toBe(true);
+      if (drawn.length) drawnCards.push(card.id);
+    }
+    expect(drawnCards.sort()).toEqual(DRAWN_ANSWERS);
+    const q10 = built.find(c => c.id === 'jc-science-2026-cl-q10-a-b-c-d-e')!;
+    render(<SessionScreen cards={[q10]} subjectLabel="Science" onGrade={vi.fn()} onExit={vi.fn()} onFinish={vi.fn()} />);
+    // (c)'s choices are drawings: four parts to tick, not five.
+    expect(screen.getAllByRole('group', { name: /^Part \([a-e]\): select one answer$/ })).toHaveLength(4);
+    fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
+    const notes = screen.getByRole('region', { name: 'NextStepUni practice notes' });
+    expect(notes).toHaveTextContent('Not part of the SEC marking scheme.');
+    expect(notes).toHaveTextContent("(c): the scheme's answer is the drawing shown under the question.");
   });
 });
