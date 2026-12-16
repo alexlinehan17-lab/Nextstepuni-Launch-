@@ -388,8 +388,11 @@ describe('every card traces to the marking scheme on disk', () => {
           // As the build: a menu option pairing a label with its value, read
           // from a scheme table ("thoracic — 12"), traces when each half does.
           const halves = row.kind === 'anyN' ? claim.split(/\s—\s/) : [];
+          // As the build: Junior Cycle Irish 2022 Higher Q4(a)'s scheme prints the answer's mark note ("= 6 mharc
+          // √") inside it, so a jc-irish point also traces with the printed "N mharc" notes lifted out.
           if (!claimMatches(scheme, claim) && !boundAnswers.has(claim)
-            && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))) {
+            && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))
+            && !(card.subjectId === 'jc-irish' && claimMatches(scheme.replace(/\d+mh?arc/g, ''), claim))) {
             bad.push(`${card.questionRef}: "${claim}"`);
           }
         }
