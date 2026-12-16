@@ -2994,7 +2994,7 @@ export const CARDS: SecCard[] = [
                       {
                             "p": 14,
                             "r": [
-                                  0.134,
+                                  0.128,
                                   0.707,
                                   0.916,
                                   0.846
@@ -3058,7 +3058,7 @@ export const CARDS: SecCard[] = [
                                   0.134,
                                   0.088,
                                   0.916,
-                                  0.197
+                                  0.202
                             ]
                       }
                 ],
@@ -4927,6 +4927,1313 @@ export const CARDS: SecCard[] = [
     { id: "explanation-event-deserves-be", kind: "criterion", verbatim: "Explanation of why the event deserves to be remembered", marks: 3, contextNote: "Mark the explanation out of a sliding scale of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant\nAccept answers which deal with personal, local national or international significance.", permittedMarks: [0,1,2,3] },
     { id: "sources-named-3-marks", kind: "anyN", verbatim: "Two sources named: 3 marks + 3 marks", marks: 6, openList: true, group: {"claimMax":2,"perOption":3,"options":[],"unlistedAnswersOnly":true} },
     { id: "explanations", kind: "criterion", verbatim: "Explanations", marks: 6, contextNote: "Mark each explanation out of a sliding scale of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"source-1","verbatim":"Source 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"source-2","verbatim":"Source 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q1-a", topicId: "jc-history-0-8", conceptId: "jc-history-where-ireland-doon-point-located",
+    section: "Q1", questionRef: "2022 CL Q1(a)",
+    stem: "An archaeological dig took place at Doon Point in Co. Kerry in May-June, 2021. Use the photograph and report below to answer the questions which follow.",
+    questionText: "Where in Ireland is Doon Point located?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "dingle-peninsula-co-kerry", kind: "point", verbatim: "Dingle peninsula/ Co Kerry", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Photograph",
+          "title": "Photograph: the dig at Doon Point, Co. Kerry, 2021.",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.091,
+                            0.126,
+                            0.909,
+                            0.502
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Report",
+                "title": "Report: the report printed with Question 1.",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.089,
+                                  0.507,
+                                  0.911,
+                                  0.691
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q1-b", topicId: "jc-history-0-8", conceptId: "jc-history-when-did-dig-take-place",
+    section: "Q1", questionRef: "2022 CL Q1(b)",
+    stem: "An archaeological dig took place at Doon Point in Co. Kerry in May-June, 2021. Use the photograph and report below to answer the questions which follow.",
+    questionText: "When did the dig take place?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "may-june-2021", kind: "criterion", verbatim: "May-June 2021", marks: 3, contextNote: "2021: 1 mark", permittedMarks: [0,1,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Photograph",
+          "title": "Photograph: the dig at Doon Point, Co. Kerry, 2021.",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.091,
+                            0.126,
+                            0.909,
+                            0.502
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Report",
+                "title": "Report: the report printed with Question 1.",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.089,
+                                  0.507,
+                                  0.911,
+                                  0.691
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q1-c", topicId: "jc-history-0-8", conceptId: "jc-history-role-sandra-henry-at-dig",
+    section: "Q1", questionRef: "2022 CL Q1(c)",
+    stem: "An archaeological dig took place at Doon Point in Co. Kerry in May-June, 2021. Use the photograph and report below to answer the questions which follow.",
+    questionText: "What was the role of Sandra Henry at the dig?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "lead-archaeologist", kind: "criterion", verbatim: "Lead archaeologist", marks: 3, contextNote: "Archaeologist: 1 mark", permittedMarks: [0,1,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Photograph",
+          "title": "Photograph: the dig at Doon Point, Co. Kerry, 2021.",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.091,
+                            0.126,
+                            0.909,
+                            0.502
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Report",
+                "title": "Report: the report printed with Question 1.",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.089,
+                                  0.507,
+                                  0.911,
+                                  0.691
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q1-d", topicId: "jc-history-0-8", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-evidence-photograph-report-shows-impact-climate",
+    section: "Q1", questionRef: "2022 CL Q1(d)",
+    stem: "An archaeological dig took place at Doon Point in Co. Kerry in May-June, 2021. Use the photograph and report below to answer the questions which follow.",
+    questionText: "What evidence from the photograph and the report shows the impact of climate change at Doon Point?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "report-says-all-promontory", kind: "point", verbatim: "Report says all promontory reports on Dingle peninsula are at risk of coastal erosion/ Sandra Henry says there is increasing risk of erosion, cliff collapse, rising sea levels/ Dennis Curran says land has fallen into the sea, sea levels are rising and there are more rock falls taking place.", marks: 3, contextNote: "One piece of evidence from each source can earn full marks.\nReference to both sources: 3 marks + 3 marks\nIf only one source: 3 marks max." },
+    { id: "photograph-shows-cliff-collapse", kind: "point", verbatim: "Photograph shows cliff collapse at bottom left-hand side/ the narrow piece of land stretching out to sea is vulnerable to stormy weather, etc.", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Photograph",
+          "title": "Photograph: the dig at Doon Point, Co. Kerry, 2021.",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.091,
+                            0.126,
+                            0.909,
+                            0.502
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Report",
+                "title": "Report: the report printed with Question 1.",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.089,
+                                  0.507,
+                                  0.911,
+                                  0.691
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q1-e-f", topicId: "jc-history-0-8", conceptId: "jc-history-photograph-taken-using-drone-drone-technology",
+    section: "Q1", questionRef: "2022 CL Q1(e)–(f)",
+    stem: "An archaeological dig took place at Doon Point in Co. Kerry in May-June, 2021. Use the photograph and report below to answer the questions which follow.",
+    questionText: "(e) The photograph was taken using a drone. Explain why drone technology is a useful tool for archaeologists.\n(f) Name two other tools used by archaeologists and briefly explain how they are used.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 13,
+    rows: [
+    { id: "accept-any-reasonable-point", kind: "anyN", verbatim: "Accept any reasonable point such as:", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"options":["drones allow archaeologists to take photographs of the entire site","give a bird’s eye view of the site","allow safe access from inaccessible angles such as over the sea, or over the cliff-edge","are cheaper to operate than using a helicopter"]} },
+    { id: "tool-2-m", kind: "anyN", verbatim: "Name of tool (2 m)", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["trowel","brush","dustpan","sieve/shaker screen","measuring tape/painted metre stick","shovel","bucket"]} },
+    { id: "it-used-3-m", kind: "criterion", verbatim: "Explain how it is used (3 m)", marks: 6, contextNote: "Mark the quality of the explanation on a sliding scale out of 3 marks:\n3m = very good\n2m = fair/good\n1m = weak\n0m = no attempt/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"tool-1","verbatim":"Tool 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"tool-2","verbatim":"Tool 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Photograph",
+          "title": "Photograph: the dig at Doon Point, Co. Kerry, 2021.",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.091,
+                            0.126,
+                            0.909,
+                            0.502
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q1-g", topicId: "jc-history-0-8", additionalTopicIds: ["jc-history-2-0","jc-history-1-0"], conceptId: "jc-history-pick-topic-junior-cycle-history-course",
+    section: "Q1", questionRef: "2022 CL Q1(g)",
+    stem: "An archaeological dig took place at Doon Point in Co. Kerry in May-June, 2021.",
+    questionText: "Pick a topic from your Junior Cycle History course that you can link to archaeology, e.g.,\n• a named ancient or medieval civilisation\n• early Christian Ireland\n• a pattern of settlement in Ireland\n• another named topic of your choice.\nHow did archaeological evidence help you to learn about three different aspects of that topic?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "topic", kind: "criterion", verbatim: "Name of topic", marks: 2 },
+    { id: "examples-archaeological-evidence-3", kind: "anyN", verbatim: "Three examples of archaeological evidence: 3 x 3 marks", marks: 9, openList: true, group: {"claimMax":3,"perOption":3,"options":[],"unlistedAnswersOnly":true} },
+    { id: "each-example-archaeological-evidence", kind: "criterion", verbatim: "How each example of archaeological evidence helped you to learn about an aspect of the named topic", marks: 9, contextNote: "Mark the quality of the explanation on a sliding scale out of 3 marks:\n3m = very good\n2m = fair/good\n1m = weak\n0m = no attempt/incorrect/irrelevant\n• Answer can be linked to archaeological discoveries at a specific site, e.g. tomb of Tutankhamun, Pompeii, Wood Quay, walled city of Derry, an archaeological excavation of local interest to a candidate, etc.\n• Answer can be linked to different examples of archaeological evidence in relation to a particular topic, e.g. how excavation of roads/houses/places of entertainment/artefacts, etc., helped you to learn about different aspects of that civilisation/settlement.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"example-1","verbatim":"Example 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"example-2","verbatim":"Example 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"example-3","verbatim":"Example 3","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q2-a", topicId: "jc-history-2-2", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-similar-different-mary-portrayed-paintings-mary",
+    section: "Q2", questionRef: "2022 CL Q2(a)",
+    stem: "The Renaissance was a time of change in many areas of learning. In the paintings below, the Angel Gabriel informs Mary that she has been chosen by God to be the mother of Jesus.\nLook at the two paintings and answer the questions which follow.",
+    questionText: "What is similar and what is different in how Mary is portrayed in the two paintings? (Mary is on the right-hand side in both paintings.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "similar-3m", kind: "criterion", verbatim: "What is similar (3m)", marks: 3, contextNote: "Evaluate quality of answer based on:\n• the candidate’s interpretation of how Mary is portrayed (e.g. her clothing, demeanour, posture, etc.)\n• reference(s) made to specific aspects of the paintings.\nMark the quality of the explanations on a sliding scale out of 3 marks:\n3m = very good\n2m = fair/good\n1m = weak\n0m = no attempt/incorrect/irrelevant", permittedMarks: [0,1,2,3] },
+    { id: "different-3m", kind: "criterion", verbatim: "What is different (3m)", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: The Annunciation by Simone Martini, c. 1333. Uffizi Gallery, Florence.",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.091,
+                            0.156,
+                            0.909,
+                            0.52
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Source 2",
+                "title": "Source 2: The Annunciation by Piermatteo d’Amelia, c. 1487. Isabella Stewart Gardner Museum, Boston.",
+                "pages": [
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.091,
+                                  0.523,
+                                  0.909,
+                                  0.886
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q2-b", topicId: "jc-history-2-2", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-study-artistic-developments-during-renaissance-features",
+    section: "Q2", questionRef: "2022 CL Q2(b)",
+    stem: "The Renaissance was a time of change in many areas of learning. In the paintings below, the Angel Gabriel informs Mary that she has been chosen by God to be the mother of Jesus.\nLook at the two paintings and answer the questions which follow.",
+    questionText: "From your study of artistic developments during the Renaissance, explain three features of Renaissance art using examples from the second painting.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "identification-feature-3-x", kind: "anyN", verbatim: "Name/identification of feature: 3 x 2 marks", marks: 6, contextNote: "Evaluate quality of answer based on:\n• the candidate’s explanation of features of Renaissance art (e.g. use of perspective, sfumato, improved/realistic use of colour, improved anatomical accuracy, use of light and shade, etc.)\n• supported by specific reference(s) to the second painting.", openList: true, group: {"claimMax":3,"perOption":2,"options":["use of perspective","sfumato","improved/realistic use of colour","improved anatomical accuracy","use of light and shade"]} },
+    { id: "explanation-reference-second-painting", kind: "criterion", verbatim: "Explanation and reference to the second painting", marks: 9, contextNote: "Mark the quality of the explanations and references to the painting on a sliding scale out of 3 marks:\n3m = very good\n2m = fair/good\n1m = weak\n0m = no attempt/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"feature-1","verbatim":"Feature 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"feature-2","verbatim":"Feature 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"feature-3","verbatim":"Feature 3","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: The Annunciation by Simone Martini, c. 1333. Uffizi Gallery, Florence.",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.091,
+                            0.156,
+                            0.909,
+                            0.52
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Source 2",
+                "title": "Source 2: The Annunciation by Piermatteo d’Amelia, c. 1487. Isabella Stewart Gardner Museum, Boston.",
+                "pages": [
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.091,
+                                  0.523,
+                                  0.909,
+                                  0.886
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q2-c", topicId: "jc-history-2-2", conceptId: "jc-history-main-achievements-renaissance-artist-studied-during",
+    section: "Q2", questionRef: "2022 CL Q2(c)",
+    stem: "The Renaissance was a time of change in many areas of learning.",
+    questionText: "Describe the main achievements of one Renaissance artist you studied during your Junior Cycle History course.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "artists", kind: "criterion", verbatim: "Artist’s name", marks: 2 },
+    { id: "award-3-marks-each", kind: "anyN", verbatim: "Award 3 marks to each of the following to a maximum of 12 marks: • a key point such as the name of a painting/statue/achievement • each development of a key point offering new information", marks: 12, contextNote: "Achievements could include references to/descriptions of the artist’s work(s); innovations/inventions by the artist; his/her influence on later artists, etc.\nDo not award marks for biographical information unrelated to an achievement by the artist.", openList: true, group: {"claimMax":4,"perOption":3,"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q2-d", topicId: "jc-history-2-2", additionalTopicIds: ["jc-history-0-5"], conceptId: "jc-history-apart-art-select-areas-learning-change",
+    section: "Q2", questionRef: "2022 CL Q2(d)",
+    stem: "The Renaissance was a time of change in many areas of learning.",
+    questionText: "Apart from art, select two areas of learning in which change took place during the Renaissance era, e.g., literature, architecture, medicine, science, etc. Outline one key change that occurred in each area.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "area-learning-2m", kind: "anyN", verbatim: "Area of learning (2m)", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["literature","architecture","medicine","science"]} },
+    { id: "key-change-3m", kind: "criterion", verbatim: "Key change (3m)", marks: 6, contextNote: "Mark the description of change on a sliding scale out of 3 marks:\n3m = very good\n2m = fair/good\n1m = weak\n0m = no attempt/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"area-1","verbatim":"Area 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"area-2","verbatim":"Area 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q3-a", topicId: "jc-history-0-3", additionalTopicIds: ["jc-history-2-4"], conceptId: "jc-history-many-decades-represented-timeline",
+    section: "Q3", questionRef: "2022 CL Q3(a)",
+    stem: "The timeline below relates to exploration and conquest in the New World. Examine the timeline and answer the questions which follow.",
+    questionText: "How many decades are represented on the timeline?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "five-decades-5", kind: "point", verbatim: "Five decades/ 5", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Timeline",
+          "title": "Timeline: exploration and conquest in the New World, 1490-1540.",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.091,
+                            0.147,
+                            0.909,
+                            0.683
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q3-b", topicId: "jc-history-0-3", additionalTopicIds: ["jc-history-2-4"], conceptId: "jc-history-draw-arrows-link-each-event-correct",
+    section: "Q3", questionRef: "2022 CL Q3(b)",
+    stem: "The timeline below relates to exploration and conquest in the New World. Examine the timeline and answer the questions which follow.",
+    questionText: "Draw arrows to link each event to the correct date on the timeline. The first arrow has been done for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "five-arrows-reasonably-target", kind: "criterion", verbatim: "Five arrows, reasonably on target: 5 x 3 marks", marks: 15, permittedMarks: [0,3,6,9,12,15] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Timeline",
+          "title": "Timeline: exploration and conquest in the New World, 1490-1540.",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.091,
+                            0.147,
+                            0.909,
+                            0.683
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q3-c", topicId: "jc-history-0-3", additionalTopicIds: ["jc-history-2-4"], conceptId: "jc-history-mention-other-event-irish-european-history",
+    section: "Q3", questionRef: "2022 CL Q3(c)",
+    stem: "The timeline below relates to exploration and conquest in the New World. Examine the timeline and answer the questions which follow.",
+    questionText: "Mention one other event in Irish or European history at around the same time as the events in the timeline (1490-1540).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "any-event-within-time", kind: "criterion", verbatim: "Any event within the time frame, exact date not required.", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Timeline",
+          "title": "Timeline: exploration and conquest in the New World, 1490-1540.",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.091,
+                            0.147,
+                            0.909,
+                            0.683
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q3-d", topicId: "jc-history-2-4", additionalTopicIds: ["jc-history-0-4"], conceptId: "jc-history-write-account-events-developments-mentioned-timeline",
+    section: "Q3", questionRef: "2022 CL Q3(d)",
+    stem: "The timeline below relates to exploration and conquest in the New World. Examine the timeline and answer the questions which follow.",
+    questionText: "Write an account of one of the events/developments mentioned in the timeline. Explain how people in the New World and/or Europe were affected by it.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "award-3-marks-valid", kind: "anyN", verbatim: "Award 3 marks to: • a valid, relevant point • a development of a valid point that offers new information", marks: 18, contextNote: "Note, there are two aspects to the given question:\n• an account of an event/development\n• how people in the New World/Europe were affected.\nIf the answer deals with both aspects of the question: 18m (max.)\nIf the answer deals with only one aspect of the question: 12m (max.)", openList: true, group: {"claimMax":6,"perOption":3,"options":[],"responseSlotsOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Timeline",
+          "title": "Timeline: exploration and conquest in the New World, 1490-1540.",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.091,
+                            0.147,
+                            0.909,
+                            0.683
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q4-a-b", topicId: "jc-history-2-5", additionalTopicIds: ["jc-history-0-4"], conceptId: "jc-history-revolution-studied-pre-twentieth-century-europe",
+    section: "Q4", questionRef: "2022 CL Q4(a)–(b)",
+    stem: "This question is on pre-twentieth century revolutions/rebellions.",
+    questionText: "(a) Name a revolution you studied from pre-twentieth century Europe or the wider world.\n(b) Write an account of the causes and/or consequences of the revolution you studied.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 21,
+    rows: [
+    { id: "revolution", kind: "criterion", verbatim: "Name of revolution", marks: 3 },
+    { id: "award-3-marks-each", kind: "anyN", verbatim: "Award 3 marks to each valid, relevant point explaining a cause/consequence.", marks: 18, contextNote: "Answers may deal with causes or consequences or a mixture of both.\nTwo undeveloped points can earn 3 marks.\nA list of undeveloped points can earn 6 marks (max.)\nOne incomplete concluding point can earn 2 marks (max.)\n18 marks (max.)", openList: true, group: {"claimMax":6,"perOption":3,"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q4-c", topicId: "jc-history-1-4", additionalTopicIds: ["jc-history-0-2","jc-history-0-1"], conceptId: "jc-history-artist-1-happening-ireland-support-points",
+    section: "Q4", questionRef: "2022 CL Q4(c)",
+    stem: "This question is on pre-twentieth century revolutions/rebellions.\nThe following sources relate to the United Irishmen who rebelled against English rule in Ireland in 1798. Examine the sources and answer the questions which follow.",
+    questionText: "According to the artist in Source 1, what is happening in Ireland? Support your points with evidence from the drawing.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "award-3-marks-each", kind: "anyN", verbatim: "Award 3 marks to each valid point 12 marks (max.)", marks: 12, openList: true, group: {"claimMax":4,"perOption":3,"options":["attack on householder","theft of pig and other goods","dog killed","work tools destroyed","arson at this house and in the background"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: United Irishmen upon Duty by James Gillray, 12 June 1798.",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.091,
+                            0.119,
+                            0.909,
+                            0.58
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q4-d", topicId: "jc-history-0-0", additionalTopicIds: ["jc-history-1-4"], conceptId: "jc-history-2-primary-secondary-reason-answer",
+    section: "Q4", questionRef: "2022 CL Q4(d)",
+    stem: "This question is on pre-twentieth century revolutions/rebellions.\nThe following sources relate to the United Irishmen who rebelled against English rule in Ireland in 1798. Examine the sources and answer the questions which follow.",
+    questionText: "Is Source 2 a primary source or a secondary source? Give a reason for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "primary", kind: "point", verbatim: "Primary source", marks: 3 },
+    { id: "reason", kind: "criterion", verbatim: "Reason", marks: 3, contextNote: "Mark the quality of the reason/explanation on a sliding scale out of 3 marks:\n3m = very good\n2m = fair/good\n1m = weak\n0m = no attempt/incorrect/irrelevant\nReason could be that it is a diary written at the time of the events it describes/ Elizabeth Richards was an eye-witness to the events she describes, etc.", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 2",
+          "title": "Source 2: extract from the diary of Elizabeth Richards, Co. Wexford, 30 May 1798.",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.089,
+                            0.599,
+                            0.911,
+                            0.84
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q4-e", topicId: "jc-history-0-1", additionalTopicIds: ["jc-history-1-4"], conceptId: "jc-history-2-do-think-elizabeth-richards-positive",
+    section: "Q4", questionRef: "2022 CL Q4(e)",
+    stem: "This question is on pre-twentieth century revolutions/rebellions.\nThe following sources relate to the United Irishmen who rebelled against English rule in Ireland in 1798. Examine the sources and answer the questions which follow.",
+    questionText: "In Source 2, do you think Elizabeth Richards is positive, negative or neutral in her account of the rebels? Give a reason for your answer based on evidence from Source 2.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "accept-positive-negative-neutral", kind: "criterion", verbatim: "Accept positive, negative or neutral (3m) as long as the reason (3m) attempts to justify the choice", marks: 3 },
+    { id: "reason-3m", kind: "criterion", verbatim: "Reason (3m)", marks: 3, contextNote: "Mark the quality of the reason/explanation on a sliding scale out of 3 marks:\n3m = very good\n2m = fair/good\n1m = weak\n0m = no attempt/incorrect/irrelevant", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 2",
+          "title": "Source 2: extract from the diary of Elizabeth Richards, Co. Wexford, 30 May 1798.",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.089,
+                            0.599,
+                            0.911,
+                            0.84
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q5-a", topicId: "jc-history-1-2", additionalTopicIds: ["jc-history-0-0"], conceptId: "jc-history-where-did-marathon-set-sail-long",
+    section: "Q5", questionRef: "2022 CL Q5(a)",
+    stem: "Over one million people emigrated from Ireland in the 1840s/1850s. The following sources relate to a ship containing Irish emigrants which arrived in New York on 30 November 1853. Examine the sources and answer the questions which follow.",
+    questionText: "From where did the Marathon set sail and how long did the journey take?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "liverpool", kind: "point", verbatim: "Liverpool", marks: 3 },
+    { id: "59-days", kind: "point", verbatim: "59 days", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 1",
+          "title": "Source 1: extract from a newspaper report describing the ship and its passengers.",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.089,
+                            0.167,
+                            0.911,
+                            0.392
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q5-b", topicId: "jc-history-1-2", additionalTopicIds: ["jc-history-0-0"], conceptId: "jc-history-many-passengers-survived-many-died-voyage",
+    section: "Q5", questionRef: "2022 CL Q5(b)",
+    stem: "Over one million people emigrated from Ireland in the 1840s/1850s. The following sources relate to a ship containing Irish emigrants which arrived in New York on 30 November 1853. Examine the sources and answer the questions which follow.",
+    questionText: "How many of the passengers survived, and how many died, on the voyage to New York?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "survived-458", kind: "point", verbatim: "Survived = 458", marks: 3 },
+    { id: "died-64", kind: "point", verbatim: "Died = 64", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 1",
+          "title": "Source 1: extract from a newspaper report describing the ship and its passengers.",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.089,
+                            0.167,
+                            0.911,
+                            0.392
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q5-c", topicId: "jc-history-1-2", additionalTopicIds: ["jc-history-0-0"], conceptId: "jc-history-1-difficulties-faced-passengers-marathon-support",
+    section: "Q5", questionRef: "2022 CL Q5(c)",
+    stem: "Over one million people emigrated from Ireland in the 1840s/1850s. The following sources relate to a ship containing Irish emigrants which arrived in New York on 30 November 1853. Examine the sources and answer the questions which follow.",
+    questionText: "In Source 1, what were three difficulties faced by passengers on the Marathon? Support each point with reference to the source.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "points-evidence", kind: "criterion", verbatim: "Three points with evidence from source", marks: 9, contextNote: "Mark each point on a sliding scale out of 3 marks:\n3m = very good\n2m = fair/good\n1m = weak\n0m = no attempt/incorrect/irrelevant\nAnswers could refer to the length of the voyage/ cholera or sickness on board/ lack of hygiene/ shortage of food or starvation, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"difficulty-1","verbatim":"Difficulty 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"difficulty-2","verbatim":"Difficulty 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"difficulty-3","verbatim":"Difficulty 3","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 1",
+          "title": "Source 1: extract from a newspaper report describing the ship and its passengers.",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.089,
+                            0.167,
+                            0.911,
+                            0.392
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q5-d", topicId: "jc-history-0-2", additionalTopicIds: ["jc-history-1-2"], conceptId: "jc-history-suggest-suitable-heading-each-column-2",
+    section: "Q5", questionRef: "2022 CL Q5(d)",
+    stem: "Over one million people emigrated from Ireland in the 1840s/1850s. The following sources relate to a ship containing Irish emigrants which arrived in New York on 30 November 1853. Examine the sources and answer the questions which follow.",
+    questionText: "Suggest a suitable heading for each column in Source 2. Column 6 has been done for you.\n6. Destination",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "1", kind: "point", verbatim: "1 = Name", marks: 2, contextNote: "Answers should contain the following, or words to similar effect:" },
+    { id: "2-age-years-old", kind: "point", verbatim: "2 = Age/Years old", marks: 2 },
+    { id: "3-gender-sex-male", kind: "point", verbatim: "3 = Gender/Sex/Male or Female", marks: 2 },
+    { id: "4-occupation-status", kind: "point", verbatim: "4 = Occupation/status", marks: 2 },
+    { id: "5-coming-country-origin", kind: "point", verbatim: "5 = From/Coming from/Country of origin", marks: 2 },
+    { id: "7-died-board-died", kind: "point", verbatim: "7 = Died on board/died", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Source 2",
+          "title": "Source 2: extract from seven columns in the ship’s passenger list.",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.089,
+                            0.413,
+                            0.911,
+                            0.656
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q5-e", topicId: "jc-history-0-0", additionalTopicIds: ["jc-history-1-2","jc-history-1-12"], conceptId: "jc-history-margaret-reilly-passengers-named-2-facts",
+    section: "Q5", questionRef: "2022 CL Q5(e)",
+    stem: "Over one million people emigrated from Ireland in the 1840s/1850s. The following sources relate to a ship containing Irish emigrants which arrived in New York on 30 November 1853. Examine the sources and answer the questions which follow.",
+    questionText: "Margaret Reilly is one of the passengers named in Source 2. What facts could a historian write about her, using information from both sources?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "each-piece-factual-information", kind: "anyN", verbatim: "Each piece of factual information can earn 3 marks, to a max of 12 marks:", marks: 12, contextNote: "If reference to one source only: 6 marks max.", openList: true, group: {"claimMax":4,"perOption":3,"options":[],"unlistedAnswersOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 1",
+          "title": "Source 1: extract from a newspaper report describing the ship and its passengers.",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.089,
+                            0.167,
+                            0.911,
+                            0.392
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Source 2",
+                "title": "Source 2: extract from seven columns in the ship’s passenger list.",
+                "pages": [
+                      14
+                ],
+                "regions": [
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.089,
+                                  0.413,
+                                  0.911,
+                                  0.656
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q6-a", topicId: "jc-history-1-5", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-look-at-photographs-match-each-correct",
+    section: "Q6", questionRef: "2022 CL Q6(a)",
+    stem: "The battle of the Four Courts marked the beginning of the Irish Civil War. In the grounds of the Four Courts, the Public Record Office (PRO) contained state records going back to the 1100s.",
+    questionText: "Look at the photographs and match each one to the correct caption.\nStaff at work in the Public Record Office (PRO) in 1914.\nA huge explosion and fire destroy the PRO, 30 June 1922.\nFragments of documents outside the GPO, a kilometre away.\nThe ruins of the PRO after the fighting ended.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "staff-at-work-public", kind: "point", verbatim: "Staff at work in the Public Record Office (PRO) in 1914. — 1", marks: 3 },
+    { id: "huge-explosion-fire-destroy", kind: "point", verbatim: "A huge explosion and fire destroy the PRO, 30 June 1922. — 4", marks: 3 },
+    { id: "fragments-documents-outside-gpo", kind: "point", verbatim: "Fragments of documents outside the GPO, a kilometre away. — 3", marks: 3 },
+    { id: "ruins-pro-after-fighting", kind: "point", verbatim: "The ruins of the PRO after the fighting ended. — 2", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Photographs",
+          "title": "Photographs 1 to 4: the Public Record Office, 1914-1922.",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.091,
+                            0.137,
+                            0.909,
+                            0.648
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q6-b", topicId: "jc-history-1-5", additionalTopicIds: ["jc-history-0-9"], conceptId: "jc-history-date-public-record-office-pro-destroyed",
+    section: "Q6", questionRef: "2022 CL Q6(b)",
+    stem: "The battle of the Four Courts marked the beginning of the Irish Civil War. In the grounds of the Four Courts, the Public Record Office (PRO) contained state records going back to the 1100s.\nArchivist Catriona Crowe gave a talk on the destruction of the Public Record Office. Read this extract and answer the questions which follow.",
+    questionText: "On what date was the Public Record Office (PRO) destroyed?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "30-june-1922", kind: "criterion", verbatim: "30 June (1922)", marks: 3, contextNote: "1922: 1 mark", permittedMarks: [0,1,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Extract",
+          "title": "Extract: from a talk by archivist Catriona Crowe on the destruction of the Public Record Office.",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.089,
+                            0.113,
+                            0.911,
+                            0.341
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q6-c", topicId: "jc-history-0-9", additionalTopicIds: ["jc-history-1-5"], conceptId: "jc-history-different-types-records-destroyed-fire-at",
+    section: "Q6", questionRef: "2022 CL Q6(c)",
+    stem: "The battle of the Four Courts marked the beginning of the Irish Civil War. In the grounds of the Four Courts, the Public Record Office (PRO) contained state records going back to the 1100s.\nArchivist Catriona Crowe gave a talk on the destruction of the Public Record Office. Read this extract and answer the questions which follow.",
+    questionText: "What were three different types of records destroyed in the fire at the PRO?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "different-types-records-3", kind: "anyN", verbatim: "Three different types of records: 3 x 2 marks", marks: 6, openList: true, group: {"claimMax":3,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Extract",
+          "title": "Extract: from a talk by archivist Catriona Crowe on the destruction of the Public Record Office.",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.089,
+                            0.113,
+                            0.911,
+                            0.341
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q6-d", topicId: "jc-history-0-1", additionalTopicIds: ["jc-history-1-5"], conceptId: "jc-history-select-opinion-extract-above-whether-agree",
+    section: "Q6", questionRef: "2022 CL Q6(d)",
+    stem: "The battle of the Four Courts marked the beginning of the Irish Civil War. In the grounds of the Four Courts, the Public Record Office (PRO) contained state records going back to the 1100s.\nArchivist Catriona Crowe gave a talk on the destruction of the Public Record Office. Read this extract and answer the questions which follow.",
+    questionText: "Select one opinion from the extract above and explain whether you agree or disagree with that opinion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "opinion", kind: "criterion", verbatim: "One opinion", marks: 3 },
+    { id: "whether-agree-disagree-3m", kind: "criterion", verbatim: "Explain whether you agree/disagree (3m)", marks: 3, contextNote: "Mark the quality of the explanation on a sliding scale out of 3 marks:\n3m = very good\n2m = fair/good\n1m = weak\n0m = no attempt/incorrect/irrelevant", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Extract",
+          "title": "Extract: from a talk by archivist Catriona Crowe on the destruction of the Public Record Office.",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.089,
+                            0.113,
+                            0.911,
+                            0.341
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q6-e", topicId: "jc-history-0-9", conceptId: "jc-history-differences-between-archive-library",
+    section: "Q6", questionRef: "2022 CL Q6(e)",
+    stem: "The battle of the Four Courts marked the beginning of the Irish Civil War. In the grounds of the Four Courts, the Public Record Office (PRO) contained state records going back to the 1100s.",
+    questionText: "What are two differences between an archive and a library?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "differences", kind: "criterion", verbatim: "Two differences", marks: 6, contextNote: "Mark the quality of each difference on a sliding scale out of 3 marks:\n3m = very good\n2m = fair/good\n1m = weak\n0m = no attempt/incorrect/irrelevant\nPossible points include but are not limited to:\n• archives contain original documents, libraries contain published books.\n• archival material is unique whereas libraries may have multiple copies of the same books/DVDs, etc.\n• archives must preserve their documents whereas libraries can replace lost or damaged books/DVDs, etc.\n• archival documents must be read/studied in the archive whereas library materials can be borrowed and taken home for several weeks.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"difference-1","verbatim":"Difference 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"difference-2","verbatim":"Difference 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q6-f", topicId: "jc-history-1-5", conceptId: "jc-history-write-short-account-irish-civil-war",
+    section: "Q6", questionRef: "2022 CL Q6(f)",
+    stem: "The battle of the Four Courts marked the beginning of the Irish Civil War. In the grounds of the Four Courts, the Public Record Office (PRO) contained state records going back to the 1100s.",
+    questionText: "Write a short account of the Irish Civil War, 1922-1923.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "award-3-marks-valid", kind: "anyN", verbatim: "Award 3 marks to: • a valid, relevant point • a development of a valid point that offers new information", marks: 18, contextNote: "Accept points on any aspect of the Civil War, including:\n• background/causes (max. 6 marks for background material up to June 18 1922).\n• events during the Civil War, including events at local level.\n• role of particular individuals, including local individuals, in the Civil War.\n• how/why the Civil War ended.\n• impact/consequences of the Civil War.\n18 marks (max.)", openList: true, group: {"claimMax":6,"perOption":3,"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q7-a", topicId: "jc-history-2-9", conceptId: "jc-history-term-box-has-been-matched-statement",
+    section: "Q7", questionRef: "2022 CL Q7(a)",
+    stem: "Here are ten statements about the Holocaust.",
+    questionText: "One term from the box has been matched with a statement from the table below. Match six other terms from the box with statements from the table below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "6-x-3-marks", kind: "anyN", verbatim: "6 x 3 marks", marks: 18, group: {"claimMax":6,"perOption":3,"options":["1. anti-Semitism","2. Mein Kampf","3. propaganda","4. Nuremberg","5. pogrom","6. Kristallnacht","7. ghetto","8. genocide","10. Final Solution"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Terms and statements",
+          "title": "Terms and statements: the box and table printed with part (a)",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.134,
+                            0.185,
+                            0.916,
+                            0.823
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q7-b", topicId: "jc-history-2-9", additionalTopicIds: ["jc-history-0-5"], conceptId: "jc-history-study-holocaust-kristallnacht-turning-point-nazi",
+    section: "Q7", questionRef: "2022 CL Q7(b)",
+    questionText: "From your study of the Holocaust, explain why Kristallnacht was a turning point in Nazi persecution of Jewish people.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "mark-quality-answer-sliding", kind: "criterion", verbatim: "Mark the quality of the answer on a sliding scale out of 6 marks", marks: 6, contextNote: "Possible points include, but are not limited to:\n• this was the point where harassment, discrimination, boycotts, etc. gave way to large-scale violence and mass murder.\n• it was now clear that Jewish people were not protected by any laws and that the Nazi regime could get away with murder.\n• Jewish people realised they would get very little support either at home or abroad even though their lives were in danger.\n• many Jews now tried to leave Germany/Austria, but found it hard to gain entry to other countries, etc.\n5-6m = very good\n3-4m = good\n1-2m = poor/fair\n0m = no attempt/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q7-c", topicId: "jc-history-2-9", additionalTopicIds: ["jc-history-0-0"], conceptId: "jc-history-evidence-about-holocaust-provided-different-types",
+    section: "Q7", questionRef: "2022 CL Q7(c)",
+    questionText: "What evidence about the Holocaust is provided by three different types of sources?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "identification-3-x-2", kind: "anyN", verbatim: "Name/identification of source: 3 x 2 marks", marks: 6, contextNote: "Evaluate quality of answer based on:\n• the identification of sources on the Holocaust (e.g. oral or written testimony from survivors/perpetrators/onlookers, news reports from the time, concentration camp sites such as Auschwitz, Dachau, etc., court reports from trials of former Nazis, etc.)\n• explanation of the evidence provided in the sources named by the candidate", openList: true, group: {"claimMax":3,"perOption":2,"options":["oral or written testimony from survivors/perpetrators/onlookers","news reports from the time","concentration camp sites such as Auschwitz, Dachau","court reports from trials of former Nazis"]} },
+    { id: "evidence-be-found", kind: "criterion", verbatim: "Evidence to be found in the source", marks: 9, contextNote: "Mark the description of evidence from each source on a sliding scale out of 3 marks:\n3m = very good\n2m = fair/good\n1m = weak\n0m = no attempt/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"source-1","verbatim":"Source 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"source-2","verbatim":"Source 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"source-3","verbatim":"Source 3","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q7-d", topicId: "jc-history-2-9", additionalTopicIds: ["jc-history-0-4"], conceptId: "jc-history-consequences-holocaust",
+    section: "Q7", questionRef: "2022 CL Q7(d)",
+    questionText: "What were two consequences of the Holocaust?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "consequences", kind: "criterion", verbatim: "Two consequences", marks: 6, contextNote: "Mark each consequence on a sliding scale out of 3 marks:\n3m = very good\n2m = fair/good\n1m = weak\n0m = no attempt/incorrect/irrelevant\nPoints could include:\n• The loss of six million Jewish lives in Europe.\n• The Nuremberg Trials to hold Nazi leaders/officials responsible for their crimes.\n• The term genocide was invented in response to the Holocaust and was recognised as an international crime by the UN in 1946.\n• The establishment of the state of Israel, 1948.\n• The preservation of Holocaust sites and the establishment of museums/memorials to remember the murdered Jews of Europe, etc.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"consequence-1","verbatim":"Consequence 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"consequence-2","verbatim":"Consequence 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q8-a", topicId: "jc-history-0-9", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-where-ireland-museum-located",
+    section: "Q8", questionRef: "2022 CL Q8(a)",
+    stem: "Look at this advertisement and answer the questions which follow.",
+    questionText: "Where in Ireland is this museum located?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "ballyjamesduff-co-cavan", kind: "point", verbatim: "Ballyjamesduff/Co Cavan", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Advertisement",
+          "title": "Advertisement: the museum advertisement printed with Question 8.",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.113,
+                            0.122,
+                            0.887,
+                            0.46
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q8-b", topicId: "jc-history-0-9", conceptId: "jc-history-museums-website-address",
+    section: "Q8", questionRef: "2022 CL Q8(b)",
+    stem: "Look at this advertisement and answer the questions which follow.",
+    questionText: "What is the museum’s website address?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "www-cavanmuseum-ie", kind: "point", verbatim: "www.cavanmuseum.ie", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Advertisement",
+          "title": "Advertisement: the museum advertisement printed with Question 8.",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.113,
+                            0.122,
+                            0.887,
+                            0.46
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q8-c", topicId: "jc-history-0-9", conceptId: "jc-history-types-information-would-expect-find-museum",
+    section: "Q8", questionRef: "2022 CL Q8(c)",
+    stem: "Look at this advertisement and answer the questions which follow.",
+    questionText: "What are two types of information you would expect to find on a museum website to help you plan a visit to the museum?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "types-information-3-marks", kind: "anyN", verbatim: "Two types of information: 3 marks + 3 marks", marks: 6, openList: true, group: {"claimMax":2,"perOption":3,"options":["Opening hours","ticket prices","map or directions to the museum","facilities for people in wheelchairs or with other disabilities","whether there is a shop or a restaurant"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Advertisement",
+          "title": "Advertisement: the museum advertisement printed with Question 8.",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.113,
+                            0.122,
+                            0.887,
+                            0.46
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q8-d", topicId: "jc-history-0-9", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-topics-could-learn-about-at-museum",
+    section: "Q8", questionRef: "2022 CL Q8(d)",
+    stem: "Look at this advertisement and answer the questions which follow.",
+    questionText: "What are two topics that you could learn about at this museum?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "topics-3-marks-3", kind: "anyN", verbatim: "Two topics: 3 marks + 3 marks", marks: 6, group: {"claimMax":2,"perOption":3,"options":["Trenches in WWI","1916 Rising","Battle of the Somme","Co Cavan"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Advertisement",
+          "title": "Advertisement: the museum advertisement printed with Question 8.",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.113,
+                            0.122,
+                            0.887,
+                            0.46
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2022 Common Level — © State Examinations Commission.",
+    id: "jc-history-2022-cl-q8-e-f-g", topicId: "jc-history-2-12", additionalTopicIds: ["jc-history-1-10","jc-history-0-6","jc-history-0-9"], conceptId: "jc-history-studied-1960s-as-important-decade-irish",
+    section: "Q8", questionRef: "2022 CL Q8(e)–(g)",
+    questionText: "(e) You studied the 1960s as an important decade in Irish, European and/or world history. Give the name of one personality, issue or event you studied from the 1960s.\n(f) Briefly, why is this personality, issue or event considered historically significant?\nHistorian Gillian O’Brien gives the following advice about setting up museum exhibitions:\nObjects and documents are vital, but photographs, film, and oral testimony can be fascinating too.\n(g) Suggest three examples of objects, documents and/or other presentation methods you would use to set up a museum exhibition about this personality, issue or event from the 1960s. Justify each choice.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 24,
+    rows: [
+    { id: "personality-issue-event", kind: "criterion", verbatim: "Name of personality, issue or event", marks: 3, contextNote: "The personality, issue or event must relate to the 1960s." },
+    { id: "answer-should-show-awareness", kind: "criterion", verbatim: "Answer should show awareness of the concept of historical significance.", marks: 6, contextNote: "Mark the quality of the answer on a sliding scale out of 6 marks:\n5-6m = very good\n3-4m = good\n1-2m = poor/fair\n0m = no attempt/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "object-document-presentation-method", kind: "anyN", verbatim: "Object/document/presentation method: 3 x 2 marks", marks: 6, openList: true, group: {"claimMax":3,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    { id: "justification-each-choice", kind: "criterion", verbatim: "Justification for each choice", marks: 9, contextNote: "Mark the justification for each choice out of a sliding scale of 3 marks:\n3m = very good\n2m = fair/good\n1m = weak\n0m = no attempt/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"choice-1","verbatim":"Choice 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"choice-2","verbatim":"Choice 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"choice-3","verbatim":"Choice 3","marks":3,"permittedMarks":[0,1,2,3]}] },
     ],
   } as SecCard,
 ];

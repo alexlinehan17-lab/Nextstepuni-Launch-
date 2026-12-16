@@ -56,13 +56,22 @@ def topics():
 
 
 def paper_forms(year):
-    """The paper's text in reading order, twice: as printed, and without the
+    """The paper's text in reading order, three times: as printed, without the
     right-hand answer column (an example's number sits between the two lines
-    of its statement)."""
+    of its statement), and with lines that share a baseline to within 3pt read
+    as one row, left to right (2022 page 15: the printed "6." sits 2pt below
+    the "Destination" set beside it)."""
     lines = P.lines(year)
     full = ''.join(norm(t) for (_, _, _, _, t) in lines)
     left = ''.join(norm(t) for (_, x, _, _, t) in lines if x < 450)
-    return [full, left]
+    rows = []
+    for line in lines:
+        if rows and rows[-1][0][0] == line[0] and line[2] - rows[-1][0][2] <= 3:
+            rows[-1].append(line)
+        else:
+            rows.append([line])
+    rowed = ''.join(norm(t) for row in rows for (_, _, _, _, t) in sorted(row, key=lambda t: t[1]))
+    return [full, left, rowed]
 
 
 def scheme_forms(year):

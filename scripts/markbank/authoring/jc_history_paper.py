@@ -109,6 +109,10 @@ def summary(year, level=LEVEL):
                 current = None
                 continue
             part = PART.match(text)
+            if part and q and current and current['q'] == q and current['label'] == part.group(1):
+                # The same letter again over a "(Continued):" page (2022 page 23, Q8(g)): no new ask.
+                current = None
+                continue
             if part and q:
                 current = {'q': q, 'label': part.group(1), 'page': pno, 'y': y, 'text': []}
                 leaves.append(current)
