@@ -32,12 +32,17 @@ const edges: Record<string, { edges: Record<string, number>; fills: boolean }> =
 
 // The scheme's total for each question, as it prints them.
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2024: { cards: 26, questions: [26, 34, 81, 82, 57] },
   2025: { cards: 26, questions: [29, 32, 84, 43, 92] },
   2026: { cards: 28, questions: [36, 26, 65, 97, 56] },
 };
 
 // Parts that cannot be answered without an earlier part share one card (the join rule of 15 Dec 2026).
 const JOINS: Record<string, string> = {
+  'jc-graphics-2024-cl-q1-c-i-ii': '2024 CL Q1(c)(i)–(ii)',
+  'jc-graphics-2024-cl-q3-d-ii-iii': '2024 CL Q3(d)(ii)–(iii)',
+  'jc-graphics-2024-cl-q3-e-i-ii-iii-iv': '2024 CL Q3(e)(i)–(iv)',
+  'jc-graphics-2024-cl-q4-e-i-ii': '2024 CL Q4(e)(i)–(ii)',
   'jc-graphics-2025-cl-q1-c-i-ii': '2025 CL Q1(c)(i)–(ii)',
   'jc-graphics-2025-cl-q3-f-i-ii-iii-iv': '2025 CL Q3(f)(i)–(iv)',
   'jc-graphics-2025-cl-q4-d-i-ii': '2025 CL Q4(d)(i)–(ii)',
@@ -95,7 +100,9 @@ describe('Junior Cycle Graphics deck', () => {
     for (const part of ['i', 'ii', 'iii', 'iv']) {
       expect(choices[`jc-graphics-2026-cl-q4-a-${part}`]).toEqual(['Centres', 'Diameter', 'Circumference', 'Chord']);
     }
-    expect(Object.keys(choices)).toHaveLength(7);
+    for (const part of ['i', 'ii', 'iii']) expect(choices[`jc-graphics-2024-cl-q1-b-${part}`]).toEqual(['True', 'False']);
+    expect(choices['jc-graphics-2024-cl-q4-d-i']).toEqual(['Half the major axis', 'Half the minor axis', 'The major axis']);
+    expect(Object.keys(choices)).toHaveLength(11);
   });
 
   // 2025 Q1(b): the scheme prints its ticks only in a picture, so the statement is the card's ask and the answer is
@@ -112,7 +119,7 @@ describe('Junior Cycle Graphics deck', () => {
   // The scheme's finished drawing is the answer: it is drawn only after the reveal.
   it("the scheme's drawing is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
-    expect(keyed).toHaveLength(40);
+    expect(keyed).toHaveLength(59);
     for (const card of keyed) {
       const figure = figures[card.figureKey!];
       expect(figure, card.id).toBeDefined();

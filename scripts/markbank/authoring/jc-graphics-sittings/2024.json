@@ -1,0 +1,1859 @@
+{
+ "year": 2024,
+ "_note": "Boxes are in the page's points as displayed: the paper is A3 landscape (1191 x 842, stored rotated 90), the scheme A4 portrait (595 x 842). A hole (h) blanks print inside a box that belongs to another part or to a picture shown on its own. Every line of a card's words is looked for in the paper's own text, every step in the scheme's. Q1(a) and Q4(a): the scheme prints each answer table as a picture (the ticks and the red letters are pictures, not text), so the part's own instruction is an ask row priced as the scheme prices it, (4 x 2 marks) and (3 x 2 marks), and the answer is the scheme's table shown after the reveal. Q1(b): the statements and the True and False headers are text but the boxes and ticks are pictures, so the ticks are read in the cells the tickGrids entry gives (the True and False columns and the three rows, in the scheme page's points).",
+ "stems": {
+  "given": [
+   "All measurements are in millimetres",
+   "The graphics presented are not necessarily drawn to scale"
+  ],
+  "q1b": [
+   "Using a ✔ indicate whether each of these statements is true or false."
+  ],
+  "q1c": [
+   "Shown on the right is a cone which has been created by revolving a triangle about an axis.",
+   "Also shown is a tea light holder based on a hemisphere and a truncated cone."
+  ],
+  "q2c": [
+   "Shown across is an elevation of a sports trophy.",
+   "The trophy includes a regular polygon."
+  ],
+  "q3": [
+   "A company sells a range of office supplies and equipment."
+  ],
+  "q3d": [
+   "The image across shows a pen holder.",
+   "Shown below is the plan and incomplete elevation of a similar pen holder."
+  ],
+  "q3e": [
+   "The image below shows the design of an office printer.",
+   "Draw:"
+  ],
+  "q4": [
+   "The image across shows a toy helicopter packaged for display.",
+   "The body of the helicopter is based on an ellipse."
+  ],
+  "q4e": [
+   "Shown on the right is a dimensioned drawing of the toy helicopter.",
+   "The curve ABCD is an ellipse.",
+   "BD is the minor axis and F₁ and F₂ are the focal points of the ellipse.",
+   "OT is a tangent to the circle."
+  ]
+ },
+ "tickGrids": {
+  "4": {
+   "cols": {
+    "True": [
+     466,
+     498
+    ],
+    "False": [
+     500,
+     532
+    ]
+   },
+   "rows": [
+    [
+     432,
+     462
+    ],
+    [
+     468,
+     498
+    ],
+    [
+     503,
+     534
+    ]
+   ]
+  }
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 26,
+   "sources": {
+    "1a": {
+     "p": 3,
+     "box": [
+      158,
+      120,
+      470,
+      555.5
+     ],
+     "title": "The four images and the terms to choose from"
+    },
+    "1c-photo": {
+     "p": 3,
+     "box": [
+      936,
+      34,
+      1160,
+      262
+     ],
+     "h": [
+      [
+       930,
+       34,
+       1030,
+       158
+      ]
+     ],
+     "title": "The cone and the tea light holder",
+     "hNote": "The question's own words run beside the cone and the tea light holder; they are blanked."
+    },
+    "1c-table": {
+     "p": 3,
+     "box": [
+      648,
+      260,
+      1135,
+      771.5
+     ],
+     "title": "The hemisphere and the truncated cone, and each shape with its axis"
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 34,
+   "sources": {
+    "2a": {
+     "p": 4,
+     "box": [
+      60,
+      178,
+      256,
+      360
+     ],
+     "title": "The elevation and plan of the whistle"
+    },
+    "2b-photo": {
+     "p": 4,
+     "box": [
+      402,
+      420,
+      582,
+      596
+     ],
+     "title": "The set of goals"
+    },
+    "2b-draw": {
+     "p": 4,
+     "box": [
+      85,
+      625,
+      315,
+      778
+     ],
+     "title": "The outline end view of the goals, with AB and B1"
+    },
+    "2c-trophy": {
+     "p": 4,
+     "box": [
+      938,
+      53,
+      1158,
+      330
+     ],
+     "title": "The dimensioned elevation of the sports trophy"
+    },
+    "2c-draw": {
+     "p": 4,
+     "box": [
+      655,
+      295,
+      1001,
+      730
+     ],
+     "title": "The centreline and baseline for the trophy",
+     "h": [
+      [
+       958,
+       290,
+       1002,
+       332
+      ]
+     ],
+     "hNote": "The trophy's base, printed above the answer space, reaches into its top corner; it is blanked."
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 81,
+   "sources": {
+    "3a": {
+     "p": 5,
+     "box": [
+      50,
+      195,
+      300,
+      345
+     ],
+     "title": "The stapler, with arrow A"
+    },
+    "3b-photo": {
+     "p": 5,
+     "box": [
+      503,
+      435,
+      565,
+      558
+     ],
+     "title": "The push pin"
+    },
+    "3b-draw": {
+     "p": 5,
+     "box": [
+      110,
+      545,
+      475,
+      778
+     ],
+     "title": "The outline of the push pin, with point A, point O and the line LL1"
+    },
+    "3c-photos": {
+     "p": 5,
+     "box": [
+      680,
+      120,
+      838,
+      376
+     ],
+     "title": "The binder clip and its design, with the parabola doc"
+    },
+    "3c-rect": {
+     "p": 5,
+     "box": [
+      928,
+      82,
+      1142,
+      380
+     ],
+     "title": "The rectangle abcd"
+    },
+    "3d-photo": {
+     "p": 5,
+     "box": [
+      1026,
+      391,
+      1137,
+      532
+     ],
+     "title": "The pen holder"
+    },
+    "3d-draw": {
+     "p": 5,
+     "box": [
+      815,
+      530,
+      1040,
+      769.5
+     ],
+     "title": "The plan and incomplete elevation of the pen holder, with surface S"
+    },
+    "3e": {
+     "p": 6,
+     "box": [
+      50,
+      202.5,
+      360,
+      550
+     ],
+     "title": "The office printer, with arrows A and B and the points c and d"
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 82,
+   "sources": {
+    "4-photo": {
+     "p": 7,
+     "box": [
+      410,
+      38,
+      580,
+      153
+     ],
+     "title": "The toy helicopter packaged for display"
+    },
+    "4a-pic": {
+     "p": 7,
+     "box": [
+      55,
+      205,
+      345,
+      435
+     ],
+     "title": "The pictorial view of the helicopter, with arrows A, B, C and D"
+    },
+    "4a-table": {
+     "p": 7,
+     "box": [
+      359,
+      172,
+      588,
+      458
+     ],
+     "title": "The four orthographic views, one lettered B"
+    },
+    "4b-pad": {
+     "p": 7,
+     "box": [
+      105,
+      605,
+      240,
+      732
+     ],
+     "title": "The design for the landing pad"
+    },
+    "4b-draw": {
+     "p": 7,
+     "box": [
+      350,
+      519,
+      615,
+      772
+     ],
+     "title": "The outline of the landing pad, with the line AB"
+    },
+    "4c-views": {
+     "p": 7,
+     "box": [
+      695,
+      135,
+      1040,
+      356
+     ],
+     "title": "The elevation, end view and incomplete surface development of the packaging",
+     "h": [
+      [
+       1012,
+       245,
+       1041,
+       357
+      ]
+     ],
+     "hNote": "The packaging photograph overlaps the drawing's lower corner; it is blanked here and shown as its own picture."
+    },
+    "4c-photo": {
+     "p": 7,
+     "box": [
+      1018,
+      262,
+      1145,
+      380
+     ],
+     "title": "The 3D image of the packaging"
+    },
+    "4d-ellipse": {
+     "p": 7,
+     "box": [
+      738,
+      623,
+      1130,
+      778
+     ],
+     "title": "The ellipse, with the focal points F1 and F2 and the point P"
+    },
+    "4e-heli": {
+     "p": 8,
+     "box": [
+      745,
+      38,
+      1160,
+      297.5
+     ],
+     "title": "The dimensioned drawing of the toy helicopter"
+    },
+    "4e-given": {
+     "p": 8,
+     "box": [
+      195,
+      405,
+      670,
+      685
+     ],
+     "title": "The given minor axis BD and the focal points F1 and F2"
+    }
+   }
+  },
+  "5": {
+   "schemeTotal": 57,
+   "sources": {
+    "5a-photo": {
+     "p": 9,
+     "box": [
+      405,
+      55,
+      609,
+      193
+     ],
+     "title": "The supermarket checkout"
+    },
+    "5a-draw": {
+     "p": 9,
+     "box": [
+      65,
+      182,
+      410,
+      540
+     ],
+     "h": [
+      [
+       65,
+       182,
+       190,
+       192
+      ]
+     ],
+     "title": "The elevation and plan of the checkout, with boxes A and B and the line L-L1"
+    },
+    "5b": {
+     "p": 9,
+     "box": [
+      170,
+      585,
+      350,
+      783
+     ],
+     "h": [
+      [
+       330,
+       627,
+       352,
+       655
+      ]
+     ],
+     "title": "The cereal boxes on display",
+     "hNote": "The answer line \"Number of boxes\" beside the stack is blanked."
+    },
+    "5c": {
+     "p": 9,
+     "box": [
+      630,
+      190,
+      1150,
+      500
+     ],
+     "title": "The elevation, plan and incomplete end view of the entrance barrier"
+    },
+    "5d": {
+     "p": 9,
+     "box": [
+      755,
+      600,
+      895,
+      780
+     ],
+     "title": "The incomplete logo, with the line L-L1"
+    },
+    "5e": {
+     "p": 10,
+     "box": [
+      100,
+      195,
+      1115,
+      760
+     ],
+     "title": "The incomplete perspective drawing of the checkout, with VP1 and VP2, and the 3D graphic"
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "circle-terms",
+   "about": "Telling concentric from eccentric circles, radius from diameter, a quadrant from a segment and a tangent from a normal.",
+   "text": [
+    "The images below show four terms associated with circles.",
+    "Using a ✔ indicate the correct term for each image in the table below."
+   ],
+   "sources": [
+    "1a"
+   ],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Using a ✔ indicate the correct term for each image in the table below.",
+     "marks": 8,
+     "each": 2,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 4,
+    "box": [
+     255,
+     118,
+     448,
+     388
+    ],
+    "alt": "The scheme's table, with the correct term ticked for each image: Concentric, Radius, Quadrant and Tangent."
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-i"
+   ],
+   "stem": [
+    "q1b"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "diameter-halves-a-circle",
+   "about": "Whether a diameter divides a circle into two equal parts.",
+   "text": [
+    "(i) The diameter divides a circle into two equal parts.",
+    "True",
+    "False"
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "True",
+     "marks": 2
+    }
+   ],
+   "tick": {
+    "p": 4,
+    "row": 0
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-ii"
+   ],
+   "stem": [
+    "q1b"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "degrees-in-a-circle",
+   "about": "The number of degrees in a full circle.",
+   "text": [
+    "(ii) There are 360° in a full circle.",
+    "True",
+    "False"
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "True",
+     "marks": 2
+    }
+   ],
+   "tick": {
+    "p": 4,
+    "row": 1
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-iii"
+   ],
+   "stem": [
+    "q1b"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "radius-and-diameter",
+   "about": "How the radius and the diameter of a circle compare.",
+   "text": [
+    "(iii) Half of the radius is equal to the diameter.",
+    "True",
+    "False"
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "False",
+     "marks": 2
+    }
+   ],
+   "tick": {
+    "p": 4,
+    "row": 2
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-i",
+    "c-ii"
+   ],
+   "stem": [
+    "q1c"
+   ],
+   "topic": "jc-graphics-3-0",
+   "concept": "freehand-sketch-of-a-solid-of-revolution",
+   "about": "Sketching the solid made by revolving a flat shape about an axis (a hemisphere and a truncated cone), then rendering it to look 3D.",
+   "text": [
+    "(i) Complete a freehand sketch of the 3-dimensional object created when each shape below is revolved about its given axis.",
+    "(ii) Apply appropriate rendering to each sketch to achieve a 3D effect."
+   ],
+   "sources": [
+    "1c-photo",
+    "1c-table"
+   ],
+   "schemePages": [
+    4
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "(2 x 6 marks) 4 marks for sketch, 2 marks for appropriate rendering",
+     "marks": 12,
+     "list": [
+      4,
+      2,
+      4,
+      2
+     ]
+    }
+   ],
+   "why": "(ii) renders the sketches (i) draws, and the scheme gives each shape's 6 marks for its sketch and its rendering together.",
+   "answerPicture": {
+    "p": 4,
+    "box": [
+     180,
+     596,
+     530,
+     750
+    ],
+    "alt": "The scheme's two rendered sketches: the hemisphere and the truncated cone."
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-graphics-3-0",
+   "concept": "freehand-pictorial-sketch-and-render",
+   "about": "A freehand pictorial sketch of an object drawn from its elevation and plan, coloured or shaded.",
+   "text": [
+    "The elevation and plan of a whistle are shown below.",
+    "In the space provided, draw a freehand pictorial sketch of the whistle.",
+    "Colour or shade the sketch."
+   ],
+   "sources": [
+    "2a"
+   ],
+   "schemePages": [
+    5
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sketch (4 marks)",
+     "marks": 4
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Appropriate render (2 marks)",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     362,
+     78,
+     530,
+     214
+    ],
+    "alt": "The scheme's shaded pictorial sketch of the whistle."
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "similar-figures-enlargement",
+   "about": "Enlarging a figure to a new length by radiating lines from a corner.",
+   "text": [
+    "The image shows a set of goals.",
+    "Shown below is an outline end view of the goals.",
+    "Draw a new set of goals similar to the given set with length AB increased to AB₁."
+   ],
+   "sources": [
+    "2b-photo",
+    "2b-draw"
+   ],
+   "schemePages": [
+    5
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correct vertical at B₁ (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Radiating lines (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion (2 marks)",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     352,
+     232,
+     548,
+     430
+    ],
+    "alt": "The scheme's enlarged end view of the goals, drawn with radiating lines from A to the new length AB1."
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c-i"
+   ],
+   "stem": [
+    "q2c"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "naming-regular-polygons",
+   "about": "Naming the regular polygon in a design.",
+   "text": [
+    "(i) Name the polygon."
+   ],
+   "sources": [
+    "2c-trophy"
+   ],
+   "schemePages": [
+    5
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Hexagon",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c-ii"
+   ],
+   "stem": [
+    "q2c",
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "tangents-and-points-of-contact",
+   "about": "Redrawing a design of arcs and a hexagon from its dimensions, finding the arc centres and the points of contact.",
+   "text": [
+    "(ii) Using the dimensions given, redraw the trophy on the centreline and baseline below.",
+    "Show all constructions and points of contact."
+   ],
+   "sources": [
+    "2c-trophy",
+    "2c-draw"
+   ],
+   "schemePages": [
+    5
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "R25 arc (2 marks), R45 arc (2 marks)",
+     "marks": 4,
+     "list": [
+      2,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Locate centre of R55 arc (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Draw R55 arc (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "R30 circle (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Partial hexagon (4 marks)",
+     "marks": 4
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion (4 marks)",
+     "marks": 4
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Points of contact (2 marks)",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     375,
+     452,
+     556,
+     745
+    ],
+    "alt": "The scheme's trophy redrawn on the centreline and baseline, with the arc centres and points of contact."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "stem": [
+    "q3"
+   ],
+   "topic": "jc-graphics-3-0",
+   "concept": "freehand-sketch-elevation",
+   "about": "A well proportioned freehand sketch of the elevation of an object, looking in the direction of an arrow.",
+   "text": [
+    "Shown below is a stapler.",
+    "In the space provided, draw a well proportioned freehand sketch of the elevation of the stapler looking in the direction of arrow A."
+   ],
+   "sources": [
+    "3a"
+   ],
+   "schemePages": [
+    6
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sketch (6 marks)",
+     "marks": 6
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     365,
+     75,
+     522,
+     212
+    ],
+    "alt": "The scheme's freehand sketch of the elevation of the stapler."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "stem": [
+    "q3",
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "rotation-about-a-point",
+   "about": "Rotating a shape about a point until a given point reaches a line.",
+   "text": [
+    "The image shows a push pin supplied by the company.",
+    "Shown below is an outline drawing of a similar push pin.",
+    "Redraw the push pin below, rotated anti-clockwise about point O until point A reaches the line LL₁."
+   ],
+   "sources": [
+    "3b-photo",
+    "3b-draw"
+   ],
+   "schemePages": [
+    6
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Rotating points about O (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Locations (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "8 lines (8 marks)",
+     "marks": 8
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     328.5,
+     230,
+     556,
+     366
+    ],
+    "alt": "The scheme's push pin rotated anti-clockwise about O until A reaches the line LL1.",
+    "h": [
+     [
+      327,
+      235,
+      348,
+      249
+     ]
+    ],
+    "hNote": "The end of the scheme's step text \"(2 marks)\" beside the drawing is blanked."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "stem": [
+    "q3",
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "parabola-in-a-rectangle",
+   "about": "Constructing a parabola in a rectangle from its vertex.",
+   "text": [
+    "The images below show a design for a binder clip.",
+    "The clip includes a parabola doc with vertex at o.",
+    "Draw the parabola doc in the rectangle abcd across."
+   ],
+   "sources": [
+    "3c-photos",
+    "3c-rect"
+   ],
+   "schemePages": [
+    6
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Parabola construction (1,1,2,2)",
+     "marks": 6,
+     "list": [
+      1,
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Draw curve (3 marks)",
+     "marks": 3
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     360,
+     381,
+     532,
+     606
+    ],
+    "alt": "The scheme's parabola doc constructed in the rectangle abcd."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d-i"
+   ],
+   "stem": [
+    "q3",
+    "q3d"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "naming-truncated-solids",
+   "about": "Naming the solid an object is based on.",
+   "text": [
+    "(i) Fill in the missing word in the sentence below.",
+    "The pen holder is a truncated square-based ______________."
+   ],
+   "sources": [
+    "3d-photo"
+   ],
+   "schemePages": [
+    6
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Prism",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d-ii",
+    "d-iii"
+   ],
+   "stem": [
+    "q3",
+    "q3d",
+    "given"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "completing-an-elevation-and-true-shape",
+   "about": "Completing an elevation from a plan, then finding the true shape of an inclined surface.",
+   "text": [
+    "(ii) Complete the elevation of the pen holder from the given plan.",
+    "(iii) Find the true shape of the surface S."
+   ],
+   "sources": [
+    "3d-photo",
+    "3d-draw"
+   ],
+   "schemePages": [
+    6
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Complete elevation (6 marks)",
+     "marks": 6
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "True shape (6 marks)",
+     "marks": 6
+    }
+   ],
+   "why": "(iii)'s true shape of S is projected from the elevation that (ii) completes.",
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     352,
+     612,
+     552,
+     763.5
+    ],
+    "alt": "The scheme's completed elevation of the pen holder and the true shape of surface S."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "e-i",
+    "e-ii",
+    "e-iii",
+    "e-iv"
+   ],
+   "stem": [
+    "q3",
+    "q3e",
+    "given"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "orthographic-views-and-indexing",
+   "about": "An elevation, a plan projected from it and an end view of an object, with points indexed in all three views.",
+   "text": [
+    "(i) An elevation in the direction of arrow A.",
+    "(ii) A plan projected from the elevation.",
+    "(iii) An end view in the direction of arrow B.",
+    "(iv) Index the points c and d in plan, elevation, and end view."
+   ],
+   "sources": [
+    "3e"
+   ],
+   "schemePages": [
+    7
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: 4 vertical lines (4 x 1 mark)",
+     "marks": 4,
+     "each": 1,
+     "claim": "4 vertical lines (4 x 1 mark)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: 5 horizontal lines (5 x 1 mark)",
+     "marks": 5,
+     "each": 1,
+     "claim": "5 horizontal lines (5 x 1 mark)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: 3 sloping line (3 x 1 mark)",
+     "marks": 3,
+     "each": 1,
+     "claim": "3 sloping line (3 x 1 mark)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: Arc (2 marks)",
+     "marks": 2,
+     "claim": "Arc (2 marks)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Plan: Outline – 4 lines (4 x 1 mark)",
+     "marks": 4,
+     "each": 1,
+     "claim": "Outline – 4 lines (4 x 1 mark)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Plan: Internal lines – 3 lines (3 x 1 mark)",
+     "marks": 3,
+     "each": 1,
+     "claim": "Internal lines – 3 lines (3 x 1 mark)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Plan: Hidden detail (1 mark)",
+     "marks": 1,
+     "claim": "Hidden detail (1 mark)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: 3 vertical lines (3 x 1 mark)",
+     "marks": 3,
+     "each": 1,
+     "claim": "3 vertical lines (3 x 1 mark)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: 6 horizontal lines (6 x 1 mark)",
+     "marks": 6,
+     "each": 1,
+     "claim": "6 horizontal lines (6 x 1 mark)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Indexing: Correct indexing (6 x 1 mark)",
+     "marks": 6,
+     "each": 1,
+     "claim": "Correct indexing (6 x 1 mark)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation (3 marks)",
+     "marks": 3
+    }
+   ],
+   "why": "One drawing: the plan is projected from the elevation, the end view from both, and (iv) indexes c and d in all three; Presentation is one mark for the whole question.",
+   "answerPicture": {
+    "p": 7,
+    "box": [
+     346,
+     556,
+     542,
+     750
+    ],
+    "alt": "The scheme's elevation, plan and end view of the office printer, drawn together, with the points c and d indexed in all three views.",
+    "dpi": 300,
+    "h": [
+     [
+      346,
+      556,
+      542,
+      566.6
+     ]
+    ],
+    "hNote": "The scheme's grey heading band and its rule above the drawing are blanked; the label d,c below them is whole."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "stem": [
+    "q4"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "matching-orthographic-views-to-a-pictorial",
+   "about": "Matching each orthographic view of an object to the arrow it is seen from.",
+   "text": [
+    "The image below shows a pictorial view of the helicopter.",
+    "Match the correct letter with the appropriate orthographic view shown in the table.",
+    "One view has been completed for you."
+   ],
+   "sources": [
+    "4a-pic",
+    "4a-table",
+    "4-photo"
+   ],
+   "schemePages": [
+    8
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Match the correct letter with the appropriate orthographic view shown in the table.",
+     "marks": 6,
+     "each": 2,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     266,
+     78,
+     440,
+     294
+    ],
+    "alt": "The scheme's table, with the letter for each view, top to bottom: A, D, C, and the given B."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "stem": [
+    "q4",
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "dividing-a-line-into-equal-parts",
+   "about": "Dividing a line into equal parts and completing a design of concentric circles from it.",
+   "text": [
+    "Shown below is a design for a helicopter landing pad.",
+    "The outline of a similar pad is also shown.",
+    "Divide the line AB into 5 equal parts and complete the drawing of the landing pad.",
+    "Show all constructions clearly."
+   ],
+   "sources": [
+    "4b-pad",
+    "4b-draw"
+   ],
+   "schemePages": [
+    8
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Division of the line AB (3 marks)",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Circles (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     392,
+     300,
+     514,
+     427
+    ],
+    "alt": "The scheme's landing pad, with AB divided into five equal parts and the circles drawn."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "stem": [
+    "q4",
+    "given"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "surface-development-of-a-rectangular-prism",
+   "about": "Completing the surface development of a box from its elevation and end view.",
+   "text": [
+    "The 3D image on the right below shows the packaging for the toy helicopter.",
+    "Shown below is the elevation, end view, and incomplete surface development of the packaging.",
+    "Complete the surface development of the packaging."
+   ],
+   "sources": [
+    "4c-views",
+    "4c-photo"
+   ],
+   "schemePages": [
+    8
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Stepping correct width/depth distances (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "3 surfaces (3 x 2 marks)",
+     "marks": 6,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Fold lines (3 x 1 mark)",
+     "marks": 3,
+     "each": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     380,
+     468.5,
+     546,
+     597.5
+    ],
+    "alt": "The scheme's completed surface development of the packaging, with its fold lines."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d-i"
+   ],
+   "stem": [
+    "q4"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "focal-radii-of-an-ellipse",
+   "about": "What the sum of the focal radii of an ellipse is equal to.",
+   "text": [
+    "(i) Using a ✔ indicate the correct answer to complete the following statement.",
+    "The sum of the Focal Radii |PF₁| + |PF₂| is equal to:",
+    "Half the major axis",
+    "Half the minor axis",
+    "The major axis"
+   ],
+   "choices": [
+    "Half the major axis",
+    "Half the minor axis",
+    "The major axis"
+   ],
+   "sources": [
+    "4d-ellipse"
+   ],
+   "schemePages": [
+    8
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "The major axis",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d-ii"
+   ],
+   "stem": [
+    "q4",
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "tangent-to-an-ellipse",
+   "about": "Constructing a tangent to an ellipse at a point on the curve, using its focal points.",
+   "text": [
+    "(ii) Construct a tangent to the ellipse at point P."
+   ],
+   "sources": [
+    "4d-ellipse"
+   ],
+   "schemePages": [
+    8
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Tangent construction (5 marks)",
+     "marks": 5
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     315,
+     657,
+     556,
+     761
+    ],
+    "alt": "The scheme's tangent to the ellipse at P, constructed from the focal points.",
+    "h": [
+     [
+      314,
+      668,
+      335,
+      681.5
+     ]
+    ],
+    "hNote": "The end of the scheme's step text \"(5 marks)\" reaches into the drawing's corner; it is blanked."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e-i",
+    "e-ii"
+   ],
+   "stem": [
+    "q4",
+    "q4e",
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "ellipse-from-minor-axis-and-foci",
+   "about": "An ellipse from its minor axis and focal points, then a drawing completed around it from its dimensions, with a tangent to a circle.",
+   "text": [
+    "(i) The length of the minor axis BD, the focal points F₁ and F₂ and the position of the major axis are given below.",
+    "Find the length of the major axis and draw the ellipse.",
+    "(ii) Using the dimensions given, complete the drawing of the helicopter."
+   ],
+   "sources": [
+    "4e-heli",
+    "4e-given"
+   ],
+   "schemePages": [
+    9
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Draw minor circle (2 marks), establish length of major axis (2 marks), draw major circle (2 marks)",
+     "marks": 6,
+     "list": [
+      2,
+      2,
+      2
+     ],
+     "claim": "Draw minor circle (2 marks), establish length of major axis (2 marks), draw major circle (2 marks)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Locating additional points on the curve (2, 2, 2)",
+     "marks": 6,
+     "list": [
+      2,
+      2,
+      2
+     ],
+     "claim": "Locating additional points on the curve (2, 2, 2)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Draw Curve",
+     "marks": 4,
+     "claim": "Draw Curve"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion: Skid: vertical lines (2 marks), horizontal line (2 marks), quadrants (2 x 1 mark)",
+     "marks": 6,
+     "list": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "claim": "Skid: vertical lines (2 marks), horizontal line (2 marks), quadrants (2 x 1 mark)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion: Rotor: vertical (1 mark), sloped line (2 marks), horizontal (1 mark)",
+     "marks": 4,
+     "list": [
+      1,
+      2,
+      1
+     ],
+     "claim": "Rotor: vertical (1 mark), sloped line (2 marks), horizontal (1 mark)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion: Window: R30 arc (3 marks), horizontal line (1 mark)",
+     "marks": 4,
+     "list": [
+      3,
+      1
+     ],
+     "claim": "Window: R30 arc (3 marks), horizontal line (1 mark)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion: Tail: R30 (2 marks), R15 (2 marks), 3 lines (4 marks), horizontal line (1 mark)",
+     "marks": 9,
+     "list": [
+      2,
+      2,
+      4,
+      1
+     ],
+     "claim": "Tail: R30 (2 marks), R15 (2 marks), 3 lines (4 marks), horizontal line (1 mark)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion: Tangent construction (5 marks), line (2 marks)",
+     "marks": 7,
+     "list": [
+      5,
+      2
+     ],
+     "claim": "Tangent construction (5 marks), line (2 marks)"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation (3 marks)",
+     "marks": 3
+    }
+   ],
+   "why": "(ii) completes the helicopter around the ellipse that (i) draws; Presentation is one mark for the whole drawing.",
+   "answerPicture": {
+    "p": 9,
+    "box": [
+     86,
+     116,
+     548,
+     412
+    ],
+    "alt": "The scheme's ellipse with its construction, and the helicopter completed around it, with the tangent OT."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "plan-and-elevation-of-moved-objects",
+   "about": "Showing objects in plan and elevation after they move to a new position.",
+   "text": [
+    "The image across shows a supermarket checkout.",
+    "Shown below is the elevation and plan of the checkout.",
+    "Two boxes A and B are on the belt of the checkout.",
+    "Boxes A and B move with the belt until box A reaches the line L-L₁ in plan.",
+    "Complete the given plan and elevation to show both boxes in their new positions."
+   ],
+   "sources": [
+    "5a-photo",
+    "5a-draw"
+   ],
+   "schemePages": [
+    10
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Box A elevation (3 x 1 mark)",
+     "marks": 3,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Box A plan (3 x 1 mark)",
+     "marks": 3,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Correct location of box B (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Box B elevation (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Box B plan (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     349,
+     84,
+     558,
+     327
+    ],
+    "alt": "The scheme's plan and elevation of the checkout, with boxes A and B in their new positions.",
+    "h": [
+     [
+      349,
+      140,
+      357,
+      162
+     ]
+    ],
+    "hNote": "The end of the scheme's step text \"(3 x 1 mark)\" beside the drawing is blanked."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "counting-blocks-in-a-stack",
+   "about": "Counting the boxes in a pictured stack.",
+   "text": [
+    "Shown below are cereal boxes on display in a supermarket.",
+    "In the space provided, write down the number of boxes in the display."
+   ],
+   "sources": [
+    "5b"
+   ],
+   "schemePages": [
+    10
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Correct number of boxes = 9 boxes",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "end-view-of-rotated-parts",
+   "about": "Completing an end view to show parts rotated about points in plan.",
+   "text": [
+    "The elevation, plan, and incomplete end view of a supermarket entrance barrier are given below.",
+    "The gates of the barrier open separately.",
+    "One rotates through 30° about point O and the other through 45° about point N as shown by the broken lines in plan.",
+    "Complete the end view of the entrance barrier to show both gates in their rotated positions."
+   ],
+   "sources": [
+    "5c"
+   ],
+   "schemePages": [
+    10
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Projection to given end view (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     298,
+     409,
+     558,
+     576
+    ],
+    "alt": "The scheme's end view of the barrier with both gates in their rotated positions, projected from the plan.",
+    "h": [
+     [
+      297,
+      418,
+      304,
+      442
+     ]
+    ],
+    "hNote": "The end of the scheme's step text \"(4 x 1 mark)\" beside the drawing is blanked."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "axial-symmetry",
+   "about": "Completing a design by axial symmetry in a line.",
+   "text": [
+    "Shown below is an incomplete logo for a self-service checkout.",
+    "Complete the logo by constructing an axial symmetry in the line L-L₁."
+   ],
+   "sources": [
+    "5d"
+   ],
+   "schemePages": [
+    10
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Outline: top and bottom (2 x 2 marks), sloped line (1 mark)",
+     "marks": 5,
+     "list": [
+      2,
+      2,
+      1
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Internal: horizontal (2 x 1 mark), vertical (2 marks), sloped line (3 marks)",
+     "marks": 7,
+     "list": [
+      1,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     268,
+     638,
+     438,
+     742
+    ],
+    "alt": "The scheme's completed logo, symmetrical in L-L1."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "e"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "perspective-drawing",
+   "about": "Completing a two-point perspective drawing from its vanishing points and a 3D graphic.",
+   "text": [
+    "Shown below is an incomplete perspective drawing of the supermarket checkout.",
+    "A 3D graphic is also shown.",
+    "Complete the perspective drawing of the checkout."
+   ],
+   "sources": [
+    "5e"
+   ],
+   "schemePages": [
+    11
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Complete base section – 3 lines (3 x 2 marks)",
+     "marks": 6,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Complete belt section (4 x 2 marks)",
+     "marks": 8,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Complete top section (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation",
+     "marks": 3
+    }
+   ],
+   "answerPicture": {
+    "p": 11,
+    "box": [
+     60,
+     92,
+     556,
+     314.5
+    ],
+    "alt": "The scheme's completed perspective drawing of the checkout, with VP1 and VP2."
+   }
+  }
+ ]
+}

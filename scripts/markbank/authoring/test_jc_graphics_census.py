@@ -46,6 +46,28 @@ class JcGraphicsCensusTest(unittest.TestCase):
         deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-graphics.json')))
         self.assertEqual([c for c in deck if c['year'] == 2025], sorted(cards, key=lambda c: c['id']))
 
+    def test_2024_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_graphics('jc-graphics', 2024, 'common')
+        self.assertEqual(total, 280)
+        self.assertEqual(len(keys), 32)
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (1, 'b')), ['i', 'ii', 'iii'])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (3, 'e')), ['i', 'ii', 'iii', 'iv'])
+        # "(d) (i)" printed on one line: the letter and its first roman are both read.
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (4, 'd')), ['i', 'ii'])
+        # A small raised "o" after a figure is the degree sign.
+        self.assertEqual(texts[(1, 'b', 'ii')], 'There are 360° in a full circle.')
+        self.assertIn('30°', texts[(5, 'c', None)])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2024-cl-paper.pdf'))
+
+    def test_2024_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2024)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 26)
+        self.assertEqual(sum(c['totalMarks'] for c in cards), 280)
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-graphics.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2024], sorted(cards, key=lambda c: c['id']))
+
     def test_a_tick_the_picture_does_not_name_is_refused(self):
         sit = json.load(open(os.path.join(C.SITTINGS, '2025.json')))
         for tamper in ('says', 'alt'):

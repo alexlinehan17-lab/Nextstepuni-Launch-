@@ -55,6 +55,17 @@ def fold(text):
     return re.sub(r'\s+', ' ', text).strip()
 
 
+def degree(spans, i):
+    """A span's text, with a degree sign set as a small raised letter o after a number (2024's "360o", no
+    superscript flag, only a smaller size) read as the degree sign it is."""
+    s = spans[i]
+    prev = spans[i - 1] if i else None
+    if (s['text'].strip() == 'o' and prev and prev['text'].rstrip()[-1:].isdigit()
+            and s['size'] < 0.8 * prev['size']):
+        return s['text'].replace('o', '°')
+    return s['text']
+
+
 def lines(year, level=LEVEL):
     """Every text line of the paper as shown: (page, x, y, bold, text), in reading order
     (page, column, top, left), x measured from the page's left edge."""
@@ -66,16 +77,20 @@ def lines(year, level=LEVEL):
             turn = page.rotation_matrix
             for block in page.get_text('dict')['blocks']:
                 for line in block.get('lines', []):
-                    text = fold(''.join(s['text'] for s in line['spans']))
+                    text = fold(''.join(degree(line['spans'], i) for i in range(len(line['spans']))))
                     if not text:
                         continue
                     r = fitz.Rect(line['bbox']) * turn
                     if pno > 1 and r.y0 > FOOT:
                         continue
                     bold = any(s['flags'] & 16 for s in line['spans'] if s['text'].strip())
-                    out.append((pno, round(r.x0, 1), round(r.y0, 1), bold, text))
-    out.sort(key=lambda t: (t[0], t[1] >= COLUMN, t[2], t[1]))
-    return out
+                    # Ordered by the first letter's baseline, not the box's top: a raised "o" (2024's "360o") lifts the
+                    # top of "There are 360o in a full circle." above its own "(ii)", which sits on the same baseline.
+                    first = next(s for s in line['spans'] if s['text'].strip())
+                    base = (fitz.Point(first['origin']) * turn).y
+                    out.append(((pno, r.x0 >= COLUMN, round(base, 1), r.x0), (pno, round(r.x0, 1), round(r.y0, 1), bold, text)))
+    out.sort(key=lambda t: t[0])
+    return [t for _, t in out]
 
 
 def cover_total(year, level=LEVEL):
@@ -115,8 +130,12 @@ def summary(year, level=LEVEL):
             continue
         m = LETTER.match(text)
         if m and col_x(x) < 70:
-            nodes.append({'q': q, 'label': m.group(1), 'roman': None, 'page': p, 'lines': [m.group(2)] if m.group(2) else [],
-                          'intro': list(intro), 'x': col_x(x)})
+            rest = ROMAN.match(m.group(2))                # "(d) (i)" on one line (2024 Q4): the letter, then its first roman
+            nodes.append({'q': q, 'label': m.group(1), 'roman': None, 'page': p,
+                          'lines': [m.group(2)] if m.group(2) and not rest else [], 'intro': list(intro), 'x': col_x(x)})
+            if rest:
+                nodes.append({'q': q, 'label': m.group(1), 'roman': rest.group(1), 'page': p,
+                              'lines': [rest.group(2)] if rest.group(2) else [], 'intro': [], 'x': col_x(x)})
             continue
         m = ROMAN.match(text)
         # A roman sits 20-35 pt in from its letter: (a) at 59-62 and (i) at 87 in most columns, but (d) at 31 and (i)

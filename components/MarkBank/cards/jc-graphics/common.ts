@@ -2986,4 +2986,1380 @@ export const CARDS: SecCard[] = [
           "lettersVisible": []
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q1-a", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-circle-terms",
+    section: "Q1", questionRef: "2024 CL Q1(a)",
+    questionText: "The images below show four terms associated with circles.\nUsing a ✔ indicate the correct term for each image in the table below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "using-a-indicate-the", kind: "criterion", verbatim: "Using a ✔ indicate the correct term for each image in the table below.", marks: 8, permittedMarks: [0,2,4,6,8], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The four images and the terms to choose from",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.1327,
+                            0.1425,
+                            0.3946,
+                            0.6597
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q1-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q1-a.png",
+          "srcHash": "8e4fd09ca83bbf13312fe21351350761",
+          "alt": "The scheme's table, with the correct term ticked for each image: Concentric, Radius, Quadrant and Tangent.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q1-b-i", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-diameter-halves-a-circle",
+    section: "Q1", questionRef: "2024 CL Q1(b)(i)",
+    stem: "Using a ✔ indicate whether each of these statements is true or false.",
+    questionText: "(i) The diameter divides a circle into two equal parts.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "true", kind: "point", verbatim: "True", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q1-b-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-degrees-in-a-circle",
+    section: "Q1", questionRef: "2024 CL Q1(b)(ii)",
+    stem: "Using a ✔ indicate whether each of these statements is true or false.",
+    questionText: "(ii) There are 360° in a full circle.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "true", kind: "point", verbatim: "True", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q1-b-iii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-radius-and-diameter",
+    section: "Q1", questionRef: "2024 CL Q1(b)(iii)",
+    stem: "Using a ✔ indicate whether each of these statements is true or false.",
+    questionText: "(iii) Half of the radius is equal to the diameter.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "false", kind: "point", verbatim: "False", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q1-c-i-ii", topicId: "jc-graphics-3-0", conceptId: "jc-graphics-freehand-sketch-of-a-solid-of-revolution",
+    section: "Q1", questionRef: "2024 CL Q1(c)(i)–(ii)",
+    stem: "Shown on the right is a cone which has been created by revolving a triangle about an axis.\nAlso shown is a tea light holder based on a hemisphere and a truncated cone.",
+    questionText: "(i) Complete a freehand sketch of the 3-dimensional object created when each shape below is revolved about its given axis.\n(ii) Apply appropriate rendering to each sketch to achieve a 3D effect.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "2-x-6-marks", kind: "criterion", verbatim: "(2 x 6 marks) 4 marks for sketch, 2 marks for appropriate rendering", marks: 12, permittedMarks: [0,2,4,6,8,10,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The cone and the tea light holder",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.7859,
+                            0.0404,
+                            0.974,
+                            0.3112
+                      ],
+                      "h": [
+                            [
+                                  0.7809,
+                                  0.0404,
+                                  0.8648,
+                                  0.1876
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The hemisphere and the truncated cone, and each shape with its axis",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.5441,
+                                  0.3088,
+                                  0.953,
+                                  0.9163
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q1-c-i-c-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q1-c-i-c-ii.png",
+          "srcHash": "9c2960e49ebb2a4de8cde3aaa3584906",
+          "alt": "The scheme's two rendered sketches: the hemisphere and the truncated cone.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q2-a", topicId: "jc-graphics-3-0", conceptId: "jc-graphics-freehand-pictorial-sketch-and-render",
+    section: "Q2", questionRef: "2024 CL Q2(a)",
+    questionText: "The elevation and plan of a whistle are shown below.\nIn the space provided, draw a freehand pictorial sketch of the whistle.\nColour or shade the sketch.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "sketch-4-marks", kind: "criterion", verbatim: "Sketch (4 marks)", marks: 4 },
+    { id: "appropriate-render-2-marks", kind: "criterion", verbatim: "Appropriate render (2 marks)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The elevation and plan of the whistle",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.0504,
+                            0.2114,
+                            0.2149,
+                            0.4276
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q2-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q2-a.png",
+          "srcHash": "c9e6c72b19357d308aab3479c76664b1",
+          "alt": "The scheme's shaded pictorial sketch of the whistle.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q2-b", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-similar-figures-enlargement",
+    section: "Q2", questionRef: "2024 CL Q2(b)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "The image shows a set of goals.\nShown below is an outline end view of the goals.\nDraw a new set of goals similar to the given set with length AB increased to AB₁.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "correct-vertical-at-b", kind: "criterion", verbatim: "Correct vertical at B₁ (2 marks)", marks: 2 },
+    { id: "radiating-lines-2-marks", kind: "criterion", verbatim: "Radiating lines (2 marks)", marks: 2 },
+    { id: "completion-2-marks", kind: "criterion", verbatim: "Completion (2 marks)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The set of goals",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.3375,
+                            0.4988,
+                            0.4887,
+                            0.7078
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The outline end view of the goals, with AB and B1",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.0714,
+                                  0.7423,
+                                  0.2645,
+                                  0.924
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q2-b",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q2-b.png",
+          "srcHash": "2f4c1ad884330ab67d40601b1a0fc506",
+          "alt": "The scheme's enlarged end view of the goals, drawn with radiating lines from A to the new length AB1.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q2-c-i", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-naming-regular-polygons",
+    section: "Q2", questionRef: "2024 CL Q2(c)(i)",
+    stem: "Shown across is an elevation of a sports trophy.\nThe trophy includes a regular polygon.",
+    questionText: "(i) Name the polygon.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "hexagon", kind: "point", verbatim: "Hexagon", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The dimensioned elevation of the sports trophy",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.7876,
+                            0.0629,
+                            0.9723,
+                            0.3919
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q2-c-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-tangents-and-points-of-contact",
+    section: "Q2", questionRef: "2024 CL Q2(c)(ii)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nShown across is an elevation of a sports trophy.\nThe trophy includes a regular polygon.",
+    questionText: "(ii) Using the dimensions given, redraw the trophy on the centreline and baseline below.\nShow all constructions and points of contact.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "r25-arc-2-marks", kind: "criterion", verbatim: "R25 arc (2 marks), R45 arc (2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "locate-centre-of-r55", kind: "criterion", verbatim: "Locate centre of R55 arc (2 marks)", marks: 2 },
+    { id: "draw-r55-arc-2", kind: "criterion", verbatim: "Draw R55 arc (2 marks)", marks: 2 },
+    { id: "r30-circle-2-marks", kind: "criterion", verbatim: "R30 circle (2 marks)", marks: 2 },
+    { id: "partial-hexagon-4-marks", kind: "criterion", verbatim: "Partial hexagon (4 marks)", marks: 4 },
+    { id: "completion-4-marks", kind: "criterion", verbatim: "Completion (4 marks)", marks: 4 },
+    { id: "points-of-contact-2", kind: "criterion", verbatim: "Points of contact (2 marks)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The dimensioned elevation of the sports trophy",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.7876,
+                            0.0629,
+                            0.9723,
+                            0.3919
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The centreline and baseline for the trophy",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.55,
+                                  0.3504,
+                                  0.8405,
+                                  0.867
+                            ],
+                            "h": [
+                                  [
+                                        0.8044,
+                                        0.3444,
+                                        0.8413,
+                                        0.3943
+                                  ]
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q2-c-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q2-c-ii.png",
+          "srcHash": "1355397b712fd87e39d56cfca1db682d",
+          "alt": "The scheme's trophy redrawn on the centreline and baseline, with the arc centres and points of contact.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q3-a", topicId: "jc-graphics-3-0", conceptId: "jc-graphics-freehand-sketch-elevation",
+    section: "Q3", questionRef: "2024 CL Q3(a)",
+    stem: "A company sells a range of office supplies and equipment.",
+    questionText: "Shown below is a stapler.\nIn the space provided, draw a well proportioned freehand sketch of the elevation of the stapler looking in the direction of arrow A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "sketch-6-marks", kind: "criterion", verbatim: "Sketch (6 marks)", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The stapler, with arrow A",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.042,
+                            0.2316,
+                            0.2519,
+                            0.4097
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q3-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q3-a.png",
+          "srcHash": "90d0dfdf548f00981764420f658f7bb8",
+          "alt": "The scheme's freehand sketch of the elevation of the stapler.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q3-b", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-rotation-about-a-point",
+    section: "Q3", questionRef: "2024 CL Q3(b)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nA company sells a range of office supplies and equipment.",
+    questionText: "The image shows a push pin supplied by the company.\nShown below is an outline drawing of a similar push pin.\nRedraw the push pin below, rotated anti-clockwise about point O until point A reaches the line LL₁.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "rotating-points-about-o", kind: "criterion", verbatim: "Rotating points about O (2 marks)", marks: 2 },
+    { id: "locations-2-marks", kind: "criterion", verbatim: "Locations (2 marks)", marks: 2 },
+    { id: "8-lines-8-marks", kind: "criterion", verbatim: "8 lines (8 marks)", marks: 8 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The push pin",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.4223,
+                            0.5166,
+                            0.4744,
+                            0.6627
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The outline of the push pin, with point A, point O and the line LL1",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.0924,
+                                  0.6473,
+                                  0.3988,
+                                  0.924
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q3-b",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q3-b.png",
+          "srcHash": "040a9840d09ed8c7bf9de030168bdf18",
+          "alt": "The scheme's push pin rotated anti-clockwise about O until A reaches the line LL1.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q3-c", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-parabola-in-a-rectangle",
+    section: "Q3", questionRef: "2024 CL Q3(c)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nA company sells a range of office supplies and equipment.",
+    questionText: "The images below show a design for a binder clip.\nThe clip includes a parabola doc with vertex at o.\nDraw the parabola doc in the rectangle abcd across.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "parabola-construction-1-1", kind: "criterion", verbatim: "Parabola construction (1,1,2,2)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "draw-curve-3-marks", kind: "criterion", verbatim: "Draw curve (3 marks)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The binder clip and its design, with the parabola doc",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.5709,
+                            0.1425,
+                            0.7036,
+                            0.4466
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The rectangle abcd",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.7792,
+                                  0.0974,
+                                  0.9589,
+                                  0.4513
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q3-c",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q3-c.png",
+          "srcHash": "c857a9715a9ebf2429374d0a45ce4e4a",
+          "alt": "The scheme's parabola doc constructed in the rectangle abcd.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q3-d-i", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-naming-truncated-solids",
+    section: "Q3", questionRef: "2024 CL Q3(d)(i)",
+    stem: "A company sells a range of office supplies and equipment.\n\nThe image across shows a pen holder.\nShown below is the plan and incomplete elevation of a similar pen holder.",
+    questionText: "(i) Fill in the missing word in the sentence below.\nThe pen holder is a truncated square-based ______________.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "prism", kind: "point", verbatim: "Prism", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The pen holder",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.8615,
+                            0.4644,
+                            0.9547,
+                            0.6318
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q3-d-ii-iii", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-completing-an-elevation-and-true-shape",
+    section: "Q3", questionRef: "2024 CL Q3(d)(ii)–(iii)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nA company sells a range of office supplies and equipment.\n\nThe image across shows a pen holder.\nShown below is the plan and incomplete elevation of a similar pen holder.",
+    questionText: "(ii) Complete the elevation of the pen holder from the given plan.\n(iii) Find the true shape of the surface S.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "complete-elevation-6-marks", kind: "criterion", verbatim: "Complete elevation (6 marks)", marks: 6 },
+    { id: "true-shape-6-marks", kind: "criterion", verbatim: "True shape (6 marks)", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The pen holder",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.8615,
+                            0.4644,
+                            0.9547,
+                            0.6318
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The plan and incomplete elevation of the pen holder, with surface S",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.6843,
+                                  0.6295,
+                                  0.8732,
+                                  0.9139
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q3-d-ii-d-iii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q3-d-ii-d-iii.png",
+          "srcHash": "97cc8aed13cb18837dec1315bffb1baf",
+          "alt": "The scheme's completed elevation of the pen holder and the true shape of surface S.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q3-e-i-ii-iii-iv", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-orthographic-views-and-indexing",
+    section: "Q3", questionRef: "2024 CL Q3(e)(i)–(iv)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nA company sells a range of office supplies and equipment.\n\nThe image below shows the design of an office printer.\nDraw:",
+    questionText: "(i) An elevation in the direction of arrow A.\n(ii) A plan projected from the elevation.\n(iii) An end view in the direction of arrow B.\n(iv) Index the points c and d in plan, elevation, and end view.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "4-vertical-lines-4", kind: "criterion", verbatim: "Elevation — 4 vertical lines (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "5-horizontal-lines-5", kind: "criterion", verbatim: "Elevation — 5 horizontal lines (5 x 1 mark)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "3-sloping-line-3", kind: "criterion", verbatim: "Elevation — 3 sloping line (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "arc-2-marks", kind: "criterion", verbatim: "Elevation — Arc (2 marks)", marks: 2 },
+    { id: "outline-4-lines-4", kind: "criterion", verbatim: "Plan — Outline – 4 lines (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "internal-lines-3-lines", kind: "criterion", verbatim: "Plan — Internal lines – 3 lines (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "hidden-detail-1-mark", kind: "criterion", verbatim: "Plan — Hidden detail (1 mark)", marks: 1 },
+    { id: "3-vertical-lines-3", kind: "criterion", verbatim: "End View — 3 vertical lines (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "6-horizontal-lines-6", kind: "criterion", verbatim: "End View — 6 horizontal lines (6 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "correct-indexing-6-x", kind: "criterion", verbatim: "Indexing — Correct indexing (6 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The office printer, with arrows A and B and the points c and d",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.042,
+                            0.2405,
+                            0.3023,
+                            0.6532
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q3-e-i-e-ii-e-iii-e-iv",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q3-e-i-e-ii-e-iii-e-iv.png",
+          "srcHash": "f955825a5fe904eae678793dc4378155",
+          "alt": "The scheme's elevation, plan and end view of the office printer, drawn together, with the points c and d indexed in all three views.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q4-a", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-matching-orthographic-views-to-a-pictorial",
+    section: "Q4", questionRef: "2024 CL Q4(a)",
+    stem: "The image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.",
+    questionText: "The image below shows a pictorial view of the helicopter.\nMatch the correct letter with the appropriate orthographic view shown in the table.\nOne view has been completed for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "match-the-correct-letter", kind: "criterion", verbatim: "Match the correct letter with the appropriate orthographic view shown in the table.", marks: 6, permittedMarks: [0,2,4,6], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The pictorial view of the helicopter, with arrows A, B, C and D",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0462,
+                            0.2435,
+                            0.2897,
+                            0.5166
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The four orthographic views, one lettered B",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.3014,
+                                  0.2043,
+                                  0.4937,
+                                  0.5439
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          },
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The toy helicopter packaged for display",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.3442,
+                                  0.0451,
+                                  0.487,
+                                  0.1817
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q4-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q4-a.png",
+          "srcHash": "379c7bcb8b0787e326a7f0d3dbe7ffc5",
+          "alt": "The scheme's table, with the letter for each view, top to bottom: A, D, C, and the given B.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q4-b", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-dividing-a-line-into-equal-parts",
+    section: "Q4", questionRef: "2024 CL Q4(b)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.",
+    questionText: "Shown below is a design for a helicopter landing pad.\nThe outline of a similar pad is also shown.\nDivide the line AB into 5 equal parts and complete the drawing of the landing pad.\nShow all constructions clearly.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "division-of-the-line", kind: "criterion", verbatim: "Division of the line AB (3 marks)", marks: 3 },
+    { id: "circles-4-x-1", kind: "criterion", verbatim: "Circles (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The design for the landing pad",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0882,
+                            0.7185,
+                            0.2015,
+                            0.8694
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The outline of the landing pad, with the line AB",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.2939,
+                                  0.6164,
+                                  0.5164,
+                                  0.9169
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q4-b",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q4-b.png",
+          "srcHash": "53605329cccc2212b04836d6c7d5340b",
+          "alt": "The scheme's landing pad, with AB divided into five equal parts and the circles drawn.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q4-c", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-surface-development-of-a-rectangular-prism",
+    section: "Q4", questionRef: "2024 CL Q4(c)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.",
+    questionText: "The 3D image on the right below shows the packaging for the toy helicopter.\nShown below is the elevation, end view, and incomplete surface development of the packaging.\nComplete the surface development of the packaging.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 13,
+    rows: [
+    { id: "stepping-correct-width-depth", kind: "criterion", verbatim: "Stepping correct width/depth distances (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "3-surfaces-3-x", kind: "criterion", verbatim: "3 surfaces (3 x 2 marks)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "fold-lines-3-x", kind: "criterion", verbatim: "Fold lines (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The elevation, end view and incomplete surface development of the packaging",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.5835,
+                            0.1603,
+                            0.8732,
+                            0.4228
+                      ],
+                      "h": [
+                            [
+                                  0.8497,
+                                  0.291,
+                                  0.8741,
+                                  0.424
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The 3D image of the packaging",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.8547,
+                                  0.3112,
+                                  0.9614,
+                                  0.4513
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q4-c",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q4-c.png",
+          "srcHash": "c2710ca86fae74ec59be979b44828147",
+          "alt": "The scheme's completed surface development of the packaging, with its fold lines.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q4-d-i", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-focal-radii-of-an-ellipse",
+    section: "Q4", questionRef: "2024 CL Q4(d)(i)",
+    stem: "The image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.",
+    questionText: "(i) Using a ✔ indicate the correct answer to complete the following statement.\nThe sum of the Focal Radii |PF₁| + |PF₂| is equal to:\nHalf the major axis\nHalf the minor axis\nThe major axis",
+    questionChoices: ["Half the major axis","Half the minor axis","The major axis"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "the-major-axis", kind: "point", verbatim: "The major axis", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The ellipse, with the focal points F1 and F2 and the point P",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.6196,
+                            0.7399,
+                            0.9488,
+                            0.924
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q4-d-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-tangent-to-an-ellipse",
+    section: "Q4", questionRef: "2024 CL Q4(d)(ii)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.",
+    questionText: "(ii) Construct a tangent to the ellipse at point P.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "tangent-construction-5-marks", kind: "criterion", verbatim: "Tangent construction (5 marks)", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The ellipse, with the focal points F1 and F2 and the point P",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.6196,
+                            0.7399,
+                            0.9488,
+                            0.924
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q4-d-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q4-d-ii.png",
+          "srcHash": "44dc8c397a643978817a00127f6a29e6",
+          "alt": "The scheme's tangent to the ellipse at P, constructed from the focal points.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q4-e-i-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-ellipse-from-minor-axis-and-foci",
+    section: "Q4", questionRef: "2024 CL Q4(e)(i)–(ii)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.\n\nShown on the right is a dimensioned drawing of the toy helicopter.\nThe curve ABCD is an ellipse.\nBD is the minor axis and F₁ and F₂ are the focal points of the ellipse.\nOT is a tangent to the circle.",
+    questionText: "(i) The length of the minor axis BD, the focal points F₁ and F₂ and the position of the major axis are given below.\nFind the length of the major axis and draw the ellipse.\n(ii) Using the dimensions given, complete the drawing of the helicopter.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 49,
+    rows: [
+    { id: "draw-minor-circle-2", kind: "criterion", verbatim: "Ellipse — Draw minor circle (2 marks), establish length of major axis (2 marks), draw major circle (2 marks)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "locating-additional-points-on", kind: "criterion", verbatim: "Ellipse — Locating additional points on the curve (2, 2, 2)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "draw-curve", kind: "criterion", verbatim: "Ellipse — Draw Curve", marks: 4 },
+    { id: "skid-vertical-lines-2", kind: "criterion", verbatim: "Completion — Skid: vertical lines (2 marks), horizontal line (2 marks), quadrants (2 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "rotor-vertical-1-mark", kind: "criterion", verbatim: "Completion — Rotor: vertical (1 mark), sloped line (2 marks), horizontal (1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "window-r30-arc-3", kind: "criterion", verbatim: "Completion — Window: R30 arc (3 marks), horizontal line (1 mark)", marks: 4, permittedMarks: [0,1,3,4] },
+    { id: "tail-r30-2-marks", kind: "criterion", verbatim: "Completion — Tail: R30 (2 marks), R15 (2 marks), 3 lines (4 marks), horizontal line (1 mark)", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "tangent-construction-5-marks", kind: "criterion", verbatim: "Completion — Tangent construction (5 marks), line (2 marks)", marks: 7, permittedMarks: [0,2,5,7] },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The dimensioned drawing of the toy helicopter",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.6255,
+                            0.0451,
+                            0.974,
+                            0.3533
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The given minor axis BD and the focal points F1 and F2",
+                "pages": [
+                      8
+                ],
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.1637,
+                                  0.481,
+                                  0.5626,
+                                  0.8135
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q4-e-i-e-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q4-e-i-e-ii.png",
+          "srcHash": "8b2e63ae6fbba17dbdd73904ed36ef1e",
+          "alt": "The scheme's ellipse with its construction, and the helicopter completed around it, with the tangent OT.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q5-a", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-plan-and-elevation-of-moved-objects",
+    section: "Q5", questionRef: "2024 CL Q5(a)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "The image across shows a supermarket checkout.\nShown below is the elevation and plan of the checkout.\nTwo boxes A and B are on the belt of the checkout.\nBoxes A and B move with the belt until box A reaches the line L-L₁ in plan.\nComplete the given plan and elevation to show both boxes in their new positions.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "box-a-elevation-3", kind: "criterion", verbatim: "Box A elevation (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "box-a-plan-3", kind: "criterion", verbatim: "Box A plan (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "correct-location-of-box", kind: "criterion", verbatim: "Correct location of box B (2 marks)", marks: 2 },
+    { id: "box-b-elevation-4", kind: "criterion", verbatim: "Box B elevation (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "box-b-plan-4", kind: "criterion", verbatim: "Box B plan (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The supermarket checkout",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.3401,
+                            0.0653,
+                            0.5113,
+                            0.2292
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The elevation and plan of the checkout, with boxes A and B and the line L-L1",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.0546,
+                                  0.2162,
+                                  0.3442,
+                                  0.6413
+                            ],
+                            "h": [
+                                  [
+                                        0.0546,
+                                        0.2162,
+                                        0.1595,
+                                        0.228
+                                  ]
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q5-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q5-a.png",
+          "srcHash": "ed2f2d5d8b105fa01d0f71bb3e2e79ba",
+          "alt": "The scheme's plan and elevation of the checkout, with boxes A and B in their new positions.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q5-b", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-counting-blocks-in-a-stack",
+    section: "Q5", questionRef: "2024 CL Q5(b)",
+    questionText: "Shown below are cereal boxes on display in a supermarket.\nIn the space provided, write down the number of boxes in the display.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "correct-number-of-boxes", kind: "point", verbatim: "Correct number of boxes = 9 boxes", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The cereal boxes on display",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.1427,
+                            0.6948,
+                            0.2939,
+                            0.9299
+                      ],
+                      "h": [
+                            [
+                                  0.2771,
+                                  0.7447,
+                                  0.2955,
+                                  0.7779
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q5-c", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-end-view-of-rotated-parts",
+    section: "Q5", questionRef: "2024 CL Q5(c)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "The elevation, plan, and incomplete end view of a supermarket entrance barrier are given below.\nThe gates of the barrier open separately.\nOne rotates through 30° about point O and the other through 45° about point N as shown by the broken lines in plan.\nComplete the end view of the entrance barrier to show both gates in their rotated positions.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "projection-to-given-end", kind: "criterion", verbatim: "Projection to given end view (2 marks)", marks: 2 },
+    { id: "completion-4-x-1", kind: "criterion", verbatim: "Completion (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The elevation, plan and incomplete end view of the entrance barrier",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.529,
+                            0.2257,
+                            0.9656,
+                            0.5938
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q5-c",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q5-c.png",
+          "srcHash": "dd7007645d1ec76eaa9e346e5b281027",
+          "alt": "The scheme's end view of the barrier with both gates in their rotated positions, projected from the plan.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q5-d", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-axial-symmetry",
+    section: "Q5", questionRef: "2024 CL Q5(d)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "Shown below is an incomplete logo for a self-service checkout.\nComplete the logo by constructing an axial symmetry in the line L-L₁.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "outline-top-and-bottom", kind: "criterion", verbatim: "Outline: top and bottom (2 x 2 marks), sloped line (1 mark)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "internal-horizontal-2-x", kind: "criterion", verbatim: "Internal: horizontal (2 x 1 mark), vertical (2 marks), sloped line (3 marks)", marks: 7, permittedMarks: [0,1,2,3,4,5,6,7] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The incomplete logo, with the line L-L1",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.6339,
+                            0.7126,
+                            0.7515,
+                            0.9264
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q5-d",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q5-d.png",
+          "srcHash": "0b47b35ae234a01484abec5d078eaccf",
+          "alt": "The scheme's completed logo, symmetrical in L-L1.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2024-cl-q5-e", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-perspective-drawing",
+    section: "Q5", questionRef: "2024 CL Q5(e)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "Shown below is an incomplete perspective drawing of the supermarket checkout.\nA 3D graphic is also shown.\nComplete the perspective drawing of the checkout.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 21,
+    rows: [
+    { id: "complete-base-section-3", kind: "criterion", verbatim: "Complete base section – 3 lines (3 x 2 marks)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "complete-belt-section-4", kind: "criterion", verbatim: "Complete belt section (4 x 2 marks)", marks: 8, permittedMarks: [0,2,4,6,8] },
+    { id: "complete-top-section-2", kind: "criterion", verbatim: "Complete top section (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "presentation", kind: "criterion", verbatim: "Presentation", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The incomplete perspective drawing of the checkout, with VP1 and VP2, and the 3D graphic",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084,
+                            0.2316,
+                            0.9362,
+                            0.9026
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2024-CL-scheme-q5-e",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2024-CL-scheme-q5-e.png",
+          "srcHash": "dbe122e24acc234b4d729d6d5d6e1832",
+          "alt": "The scheme's completed perspective drawing of the checkout, with VP1 and VP2.",
+          "attribution": "SEC Junior Cycle Graphics 2024 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
 ];

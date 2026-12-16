@@ -1,4 +1,132 @@
 {
+ "2024 p10 0.084,0.232,0.936,0.903": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p3 0.133,0.142,0.395,0.660": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p3 0.544,0.309,0.953,0.916": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p3 0.786,0.040,0.974,0.311": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p4 0.050,0.211,0.215,0.428": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p4 0.071,0.742,0.265,0.924": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p4 0.338,0.499,0.489,0.708": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p4 0.550,0.350,0.841,0.867": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p4 0.788,0.063,0.972,0.392": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p5 0.042,0.232,0.252,0.410": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p5 0.092,0.647,0.399,0.924": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p5 0.422,0.517,0.474,0.663": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p5 0.571,0.142,0.704,0.447": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p5 0.684,0.629,0.873,0.914": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p5 0.779,0.097,0.959,0.451": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p5 0.862,0.464,0.955,0.632": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p6 0.042,0.240,0.302,0.653": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p7 0.046,0.243,0.290,0.517": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p7 0.088,0.719,0.202,0.869": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p7 0.294,0.616,0.516,0.917": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p7 0.301,0.204,0.494,0.544": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p7 0.344,0.045,0.487,0.182": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p7 0.584,0.160,0.873,0.423": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p7 0.620,0.740,0.949,0.924": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p7 0.855,0.311,0.961,0.451": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p8 0.164,0.481,0.563,0.814": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p8 0.625,0.045,0.974,0.353": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p9 0.055,0.216,0.344,0.641": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p9 0.143,0.695,0.294,0.930": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p9 0.340,0.065,0.511,0.229": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p9 0.529,0.226,0.966,0.594": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p9 0.634,0.713,0.751,0.926": {
+  "edges": {},
+  "fills": false
+ },
  "2025 p10 0.117,0.356,0.495,0.532": {
   "edges": {},
   "fills": false
@@ -260,6 +388,82 @@
   "fills": false
  },
  "2026 p9 0.771,0.055,0.961,0.430": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q1-a": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q1-c-i-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q2-a": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q2-b": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q2-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q3-a": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q3-b": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q3-c": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q3-d-ii-d-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q3-e-i-e-ii-e-iii-e-iv": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q4-a": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q4-b": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q4-c": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q4-d-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q4-e-i-e-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q5-a": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q5-c": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q5-d": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-graphics-2024-CL-scheme-q5-e": {
   "edges": {},
   "fills": false
  },
