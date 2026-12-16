@@ -1,4 +1,96 @@
 {
+ "2023 p10 0.581,0.144,0.914,0.438": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p11 0.126,0.232,0.916,0.392": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p12 0.736,0.087,0.912,0.274": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p14 0.183,0.185,0.813,0.519": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p16 0.087,0.159,0.916,0.406": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p16 0.092,0.463,0.924,0.892": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p18 0.086,0.113,0.914,0.452": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p20 0.092,0.372,0.924,0.892": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p20 0.457,0.086,0.912,0.346": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p21 0.126,0.344,0.924,0.507": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p23 0.160,0.143,0.848,0.467": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p24 0.242,0.442,0.758,0.865": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p25 0.235,0.120,0.776,0.368": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.087,0.700,0.916,0.834": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.092,0.198,0.912,0.505": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p4 0.077,0.146,0.931,0.387": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p5 0.134,0.205,0.916,0.514": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p6 0.084,0.222,0.912,0.495": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.193,0.380,0.764,0.543": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.511,0.106,0.917,0.281": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p8 0.079,0.148,0.924,0.386": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p8 0.491,0.536,0.912,0.738": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p9 0.092,0.131,0.916,0.416": {
+  "edges": {},
+  "fills": false
+ },
  "2024 p10 0.148,0.622,0.852,0.885": {
   "edges": {},
   "fills": false
@@ -452,6 +544,30 @@
   "fills": false
  },
  "2026 p9 0.134,0.241,0.907,0.469": {
+  "edges": {},
+  "fills": false
+ },
+ "jc-science-2023-CL-paper-q15-a-i": {
+  "edges": {},
+  "fills": false
+ },
+ "jc-science-2023-CL-paper-q15-a-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "jc-science-2023-CL-scheme-q12-a": {
+  "edges": {},
+  "fills": false
+ },
+ "jc-science-2023-CL-scheme-q13-d-i": {
+  "edges": {},
+  "fills": false
+ },
+ "jc-science-2023-CL-scheme-q13-d-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "jc-science-2023-CL-scheme-q3-a": {
   "edges": {},
   "fills": false
  },

@@ -1,4 +1,78 @@
 {
+ "jc-science-2023-CL-paper-q15-a-i": {
+  "src": "/exam-figures/jc-science/markbank/jc-science-2023-CL-paper-q15-a-i.png",
+  "md5": "10213ea902d2fbc043925e7ec73cb7cd",
+  "alt": "A laboratory model of the breathing system: a glass bell jar, labelled Bell jar (rib cage), closed at the top by a stopper; a tube through the stopper, labelled X, branches into two red balloons inside the jar, labelled Y; a rubber sheet across the bottom of the jar is labelled Rubber sheet (diaphragm).",
+  "lettersVisible": [
+   "X"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q15(a)(i)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Science 2023 Common Level examination paper — © State Examinations Commission"
+ },
+ "jc-science-2023-CL-paper-q15-a-ii": {
+  "src": "/exam-figures/jc-science/markbank/jc-science-2023-CL-paper-q15-a-ii.png",
+  "md5": "10213ea902d2fbc043925e7ec73cb7cd",
+  "alt": "A laboratory model of the breathing system: a glass bell jar, labelled Bell jar (rib cage), closed at the top by a stopper; a tube through the stopper, labelled X, branches into two red balloons inside the jar, labelled Y; a rubber sheet across the bottom of the jar is labelled Rubber sheet (diaphragm).",
+  "lettersVisible": [
+   "Y"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q15(a)(ii)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Science 2023 Common Level examination paper — © State Examinations Commission"
+ },
+ "jc-science-2023-CL-scheme-q12-a": {
+  "src": "/exam-figures/jc-science/markbank/jc-science-2023-CL-scheme-q12-a.png",
+  "md5": "14ba2520bf93b0aeacd6bc0551910f74",
+  "alt": "The marking scheme's own print of its answer to 2023 CL Q12(a), as the State Examinations Commission set it: a line graph of Bounce-height (m), from 0.2 to 2.0, against Drop-height (m), from 1.0 to 5.0, with the seven points (0.5, 0.2), (1.0, 0.4), (1.5, 0.6), (2.0, 0.8), (3.0, 1.2), (4.0, 1.6) and (5.0, 2.0) joined by one straight line.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q12(a)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Science 2023 Common Level — © State Examinations Commission"
+ },
+ "jc-science-2023-CL-scheme-q13-d-i": {
+  "src": "/exam-figures/jc-science/markbank/jc-science-2023-CL-scheme-q13-d-i.png",
+  "md5": "5dfd952f66594850bf50e023726d40ae",
+  "alt": "The marking scheme's own print of its answer to 2023 CL Q13(d)(i), as the State Examinations Commission set it: a model of a solar eclipse: the Star (the Sun) on the left, then the Moon, then the Planet on the right, in a line, so the Moon is between the Sun and the planet.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q13(d)(i)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Science 2023 Common Level — © State Examinations Commission"
+ },
+ "jc-science-2023-CL-scheme-q13-d-ii": {
+  "src": "/exam-figures/jc-science/markbank/jc-science-2023-CL-scheme-q13-d-ii.png",
+  "md5": "0e1a6e5604927ec4bc9174c3e315f0bc",
+  "alt": "The marking scheme's own print of its answer to 2023 CL Q13(d)(ii), as the State Examinations Commission set it: a model of a lunar eclipse: the Star (the Sun) on the left, then the Planet, then the Moon on the right, in a line, so the planet is between the Sun and the Moon.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q13(d)(ii)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Science 2023 Common Level — © State Examinations Commission"
+ },
+ "jc-science-2023-CL-scheme-q3-a": {
+  "src": "/exam-figures/jc-science/markbank/jc-science-2023-CL-scheme-q3-a.png",
+  "md5": "2c4852d28264177398d7834f4900b2c0",
+  "alt": "The marking scheme's own print of its answer to 2023 CL Q3(a), as the State Examinations Commission set it: the energy profile diagram with Energy on the upward axis, Reactants on the higher level at the left, Activation (energy) on the hump the curve rises over, and Products on the lower level at the right.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2023 CL Q3(a)",
+  "year": 2023,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Science 2023 Common Level — © State Examinations Commission"
+ },
  "jc-science-2024-CL-paper-q1-c": {
   "src": "/exam-figures/jc-science/markbank/jc-science-2024-CL-paper-q1-c.png",
   "md5": "380da76fabe2063fc5a2d9548837f661",

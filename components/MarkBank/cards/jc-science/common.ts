@@ -6406,4 +6406,1920 @@ export const CARDS: SecCard[] = [
           "lettersVisible": []
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q1-a", topicId: "jc-science-3-0", conceptId: "jc-science-each-picture-draw-arrow-letter-n",
+    section: "Q1", questionRef: "2023 CL Q1(a)",
+    stem: "The pictures below show cells from an onion (plant cells) and from the human cheek (animal cells).",
+    questionText: "For each picture, draw an arrow from the letter N written below the picture to the nucleus of a cell.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "n-pointing-at-nucleus", kind: "point", verbatim: "N pointing at the nucleus of an onion cell", marks: 3 },
+    { id: "n-pointing-at-nucleus-2", kind: "point", verbatim: "N pointing at the nucleus of the human cheek cell", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Pictures",
+          "title": "Question 1: onion cells and human cheek cells",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.092,
+                            0.198,
+                            0.912,
+                            0.505
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q1-b", topicId: "jc-science-3-0", conceptId: "jc-science-names-some-other-parts-cells-listed",
+    section: "Q1", questionRef: "2023 CL Q1(b)",
+    questionText: "The names of some of the other parts of cells are listed below.\nCytoplasm\nCell membrane\nCell wall\nUse the words in the list to complete the table to name each cell part described.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "5-2-2", kind: "anyN", verbatim: "5 + 2(2)", marks: 9, group: {"claimMax":3,"perOption":5,"perOptionSteps":[5,2,2],"options":["Controls the movement of substances in and out of cells — (Cell) membrane","Found in plant cells only — (Cell) wall","All of the material inside a cell, except for the nucleus — Cytoplasm"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 1: the table to complete",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.087,
+                            0.7,
+                            0.916,
+                            0.834
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q10-a-i", topicId: "jc-science-2-1", conceptId: "jc-science-other-type-particle-found-nucleus-atom",
+    section: "Q10", questionRef: "2023 CL Q10(a)(i)",
+    stem: "In 1932, the Irish physicist Ernest Walton and the English physicist John Cockroft produced the first artificial splitting of a nucleus by bombarding atoms of lithium with high speed protons.\nWalton and Cockroft showed that mass is converted into energy when a nucleus is split. This was the first experimental proof of Albert Einstein's famous equation, E = mc².\nThe photograph shows Walton carrying out this experiment.\nFor their work, Walton and Cockroft won the Nobel Prize in physics in 1951.\nProtons are one type of particle found in the nucleus of an atom.",
+    questionText: "Name the other type of particle found in the nucleus of an atom.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "neutron", kind: "point", verbatim: "Neutron", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photograph",
+          "title": "Question 10: Walton carrying out the experiment",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.736,
+                            0.087,
+                            0.912,
+                            0.274
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q10-a-ii", topicId: "jc-science-2-1", conceptId: "jc-science-compare-charge-proton-charge-other-particle",
+    section: "Q10", questionRef: "2023 CL Q10(a)(ii)",
+    stem: "In 1932, the Irish physicist Ernest Walton and the English physicist John Cockroft produced the first artificial splitting of a nucleus by bombarding atoms of lithium with high speed protons.\nWalton and Cockroft showed that mass is converted into energy when a nucleus is split. This was the first experimental proof of Albert Einstein's famous equation, E = mc².\nThe photograph shows Walton carrying out this experiment.\nFor their work, Walton and Cockroft won the Nobel Prize in physics in 1951.\nProtons are one type of particle found in the nucleus of an atom.",
+    questionText: "Compare the charge of the proton with the charge of the other particle you have named.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "proton-positive-1-neutron", kind: "point", verbatim: "Proton: positive or +1 or + and Neutron: neutral or 0 or no charge", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photograph",
+          "title": "Question 10: Walton carrying out the experiment",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.736,
+                            0.087,
+                            0.912,
+                            0.274
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q10-b", topicId: "jc-science-2-1", conceptId: "jc-science-space-below-draw-labelled-diagram-atom",
+    section: "Q10", questionRef: "2023 CL Q10(b)",
+    stem: "In 1932, the Irish physicist Ernest Walton and the English physicist John Cockroft produced the first artificial splitting of a nucleus by bombarding atoms of lithium with high speed protons.\nWalton and Cockroft showed that mass is converted into energy when a nucleus is split. This was the first experimental proof of Albert Einstein's famous equation, E = mc².\nThe photograph shows Walton carrying out this experiment.\nFor their work, Walton and Cockroft won the Nobel Prize in physics in 1951.",
+    questionText: "In the space below, draw a labelled diagram of an atom of lithium showing the positions of the nucleus and the electrons.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "diagram", kind: "point", verbatim: "Diagram", marks: 3 },
+    { id: "label", kind: "point", verbatim: "Label", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photograph",
+          "title": "Question 10: Walton carrying out the experiment",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.736,
+                            0.087,
+                            0.912,
+                            0.274
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q10-c", topicId: "jc-science-4-4", additionalTopicIds: ["jc-science-1-7"], conceptId: "jc-science-advantage-using-nuclear-power-generate-electricity",
+    section: "Q10", questionRef: "2023 CL Q10(c)",
+    stem: "In 1932, the Irish physicist Ernest Walton and the English physicist John Cockroft produced the first artificial splitting of a nucleus by bombarding atoms of lithium with high speed protons.\nWalton and Cockroft showed that mass is converted into energy when a nucleus is split. This was the first experimental proof of Albert Einstein's famous equation, E = mc².\nThe photograph shows Walton carrying out this experiment.\nFor their work, Walton and Cockroft won the Nobel Prize in physics in 1951.\nThe work of Walton and Cockroft saw the dawn of the nuclear age.",
+    questionText: "State one advantage of using nuclear power to generate electricity.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "low-carbon-footprint-reduces", kind: "point", verbatim: "Low carbon footprint (reduces carbon emissions) / reliable / efficient / clean / doesn’t produce greenhouse gases / cost effective", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photograph",
+          "title": "Question 10: Walton carrying out the experiment",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.736,
+                            0.087,
+                            0.912,
+                            0.274
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q11-a", topicId: "jc-science-3-6", additionalTopicIds: ["jc-science-4-3"], conceptId: "jc-science-during-process-plants-animals-release-carbon",
+    section: "Q11", questionRef: "2023 CL Q11(a)",
+    stem: "The diagram below shows how carbon moves into and out of the air and soil.\nThis is part of the carbon cycle.",
+    questionText: "During process A, plants and animals release carbon dioxide (CO₂) into the air.\nName process A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "respiration", kind: "point", verbatim: "Respiration", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 11: part of the carbon cycle",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.183,
+                            0.185,
+                            0.813,
+                            0.519
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q11-b-i-b-ii-b-iii", topicId: "jc-science-3-6", conceptId: "jc-science-i-process-b",
+    section: "Q11", questionRef: "2023 CL Q11(b)(i)–(iii)",
+    stem: "The diagram below shows how carbon moves into and out of the air and soil.\nThis is part of the carbon cycle.\nDuring process B, plants take in carbon dioxide from the air to make food.",
+    questionText: "(i) Name process B.\n(ii) Complete the chemical equation below for process B.\nYou may use either the name or the chemical formula for each substance to complete the equation.\nCarbon dioxide (CO₂) + ____ → Glucose (C₆H₁₂O₆) + ____\n(iii) Name the green chemical found in plants which allows process B to happen.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "7-2-2-1", kind: "anyN", verbatim: "7 + 2(2) + 1", marks: 12, group: {"claimMax":4,"perOption":7,"perOptionSteps":[7,2,2,1],"options":["(i) Photosynthesis","(ii) Water / H₂O","Oxygen / O₂","(iii) Chlorophyll"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 11: part of the carbon cycle",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.183,
+                            0.185,
+                            0.813,
+                            0.519
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q11-c", topicId: "jc-science-4-3", conceptId: "jc-science-plants-animals-add-carbon-into-soil",
+    section: "Q11", questionRef: "2023 CL Q11(c)",
+    stem: "The diagram below shows how carbon moves into and out of the air and soil.\nThis is part of the carbon cycle.",
+    questionText: "Describe how plants and animals add carbon into the soil in process C.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "decay-decomposition", kind: "point", verbatim: "Decay / decomposition", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 11: part of the carbon cycle",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.183,
+                            0.185,
+                            0.813,
+                            0.519
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q11-d", topicId: "jc-science-4-4", additionalTopicIds: ["jc-science-4-3"], conceptId: "jc-science-process-d-shows-burning-fossil-fuels",
+    section: "Q11", questionRef: "2023 CL Q11(d)",
+    stem: "The diagram below shows how carbon moves into and out of the air and soil.\nThis is part of the carbon cycle.",
+    questionText: "Process D shows the burning of fossil fuels, which releases carbon dioxide into the air.\nName one such fuel.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "coal-oil-petrol-diesel", kind: "point", verbatim: "Coal / oil / petrol / diesel / kerosene / turf / natural gas / methane / propane / butane / other correct", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 11: part of the carbon cycle",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.183,
+                            0.185,
+                            0.813,
+                            0.519
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q11-e", topicId: "jc-science-4-5", conceptId: "jc-science-carbon-dioxide-often-referred-as-greenhouse",
+    section: "Q11", questionRef: "2023 CL Q11(e)",
+    questionText: "Carbon dioxide is often referred to as a greenhouse gas.\nDescribe two environmental concerns associated with an increase in the level of carbon dioxide in our atmosphere.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "extreme-weather-events-described", kind: "anyN", verbatim: "Extreme weather events or described / flooding / global warming / species extinction / climate change / melting of icecaps / rise in sea levels / other correct", marks: 6, group: {"claimMax":2,"perOption":3,"options":["Extreme weather events or described","flooding","global warming","species extinction","climate change","melting of icecaps","rise in sea levels","other correct"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q11-f", topicId: "jc-science-4-3", additionalTopicIds: ["jc-science-3-6"], conceptId: "jc-science-scientist-claims-there-would-be-no",
+    section: "Q11", questionRef: "2023 CL Q11(f)",
+    questionText: "A scientist claims that there would be no life on Earth if there was no carbon dioxide in our atmosphere.\nDo you think this statement is true or false?\nJustify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "true-false-valid-justification", kind: "point", verbatim: "True / false and valid justification", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q12-a", topicId: "jc-science-0-4", conceptId: "jc-science-space-below-present-information-using-suitable",
+    section: "Q12", questionRef: "2023 CL Q12(a)",
+    stem: "A group of students investigated how high a ball bounces after it is dropped.\nThey allowed a ball to fall from a number of different drop-heights and measured how high the ball bounced each time (the bounce-height).\nTheir results are shown in the table below.",
+    questionText: "In the space below, present this information using a suitable graph or chart.\n(Your graph or chart should allow the viewer to read the results of the investigation and to see any pattern.)",
+    practiceNotes: ["(a): the scheme's line graph is shown under the question."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "line-graph", kind: "criterion", verbatim: "Line graph — First and third points plotted correctly", marks: 6, permittedMarks: [0,3,6], route: "line" },
+    { id: "line-graph-2", kind: "criterion", verbatim: "Line graph — Other five points plotted correctly", marks: 10, permittedMarks: [0,2,4,6,8,10], route: "line" },
+    { id: "line-graph-3", kind: "point", verbatim: "Line graph — Line drawn through all 7 plotted points", marks: 2, route: "line" },
+    { id: "bar-chart", kind: "criterion", verbatim: "Bar chart — First and third bars plotted correctly", marks: 6, permittedMarks: [0,3,6], route: "bar" },
+    { id: "bar-chart-2", kind: "criterion", verbatim: "Bar chart — Other five bars plotted correctly", marks: 10, permittedMarks: [0,2,4,6,8,10], route: "bar" },
+    { id: "bar-chart-3", kind: "point", verbatim: "Bar chart — All 7 bars correct", marks: 2, route: "bar" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 12: the drop-heights and bounce-heights",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.159,
+                            0.916,
+                            0.406
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Graph grid",
+                "title": "Question 12: the grid for the graph or chart",
+                "pages": [
+                      16
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.092,
+                                  0.463,
+                                  0.924,
+                                  0.892
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+    figure: {
+          "candId": "jc-science-2023-CL-scheme-q12-a",
+          "src": "/exam-figures/jc-science/markbank/jc-science-2023-CL-scheme-q12-a.png",
+          "srcHash": "14ba2520bf93b0aeacd6bc0551910f74",
+          "alt": "The marking scheme's own print of its answer to 2023 CL Q12(a), as the State Examinations Commission set it: a line graph of Bounce-height (m), from 0.2 to 2.0, against Drop-height (m), from 1.0 to 5.0, with the seven points (0.5, 0.2), (1.0, 0.4), (1.5, 0.6), (2.0, 0.8), (3.0, 1.2), (4.0, 1.6) and (5.0, 2.0) joined by one straight line.",
+          "attribution": "SEC Junior Cycle Science 2023 Common Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q12-b", topicId: "jc-science-0-5", conceptId: "jc-science-if-ball-dropped-height-10-m",
+    section: "Q12", questionRef: "2023 CL Q12(b)",
+    stem: "A group of students investigated how high a ball bounces after it is dropped.\nThey allowed a ball to fall from a number of different drop-heights and measured how high the ball bounced each time (the bounce-height).\nTheir results are shown in the table below.",
+    questionText: "If the ball was dropped from a height of 10 m, how high would you expect it to bounce?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "4", kind: "point", verbatim: "4", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 12: the drop-heights and bounce-heights",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.159,
+                            0.916,
+                            0.406
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q12-c", topicId: "jc-science-0-3", conceptId: "jc-science-easier-measure-accurately-drop-height-ball",
+    section: "Q12", questionRef: "2023 CL Q12(c)",
+    stem: "A group of students investigated how high a ball bounces after it is dropped.\nThey allowed a ball to fall from a number of different drop-heights and measured how high the ball bounced each time (the bounce-height).\nTheir results are shown in the table below.",
+    questionText: "Which is easier to measure accurately, the drop-height of the ball or its bounce-height?\nExplain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "drop-height", kind: "point", verbatim: "Drop-height", marks: 3 },
+    { id: "valid-explanation", kind: "point", verbatim: "Valid explanation", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 12: the drop-heights and bounce-heights",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.159,
+                            0.916,
+                            0.406
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q12-d", topicId: "jc-science-0-3", conceptId: "jc-science-easier-measure-accurately-0-2-m",
+    section: "Q12", questionRef: "2023 CL Q12(d)",
+    stem: "A group of students investigated how high a ball bounces after it is dropped.\nThey allowed a ball to fall from a number of different drop-heights and measured how high the ball bounced each time (the bounce-height).\nTheir results are shown in the table below.",
+    questionText: "Which is easier to measure accurately, 0.2 m or 1.6 m? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "1-6-m-valid", kind: "point", verbatim: "1.6 m and valid explanation", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 12: the drop-heights and bounce-heights",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.159,
+                            0.916,
+                            0.406
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q12-e", topicId: "jc-science-0-2", conceptId: "jc-science-outline-safety-precaution-students-should-take",
+    section: "Q12", questionRef: "2023 CL Q12(e)",
+    stem: "A group of students investigated how high a ball bounces after it is dropped.\nThey allowed a ball to fall from a number of different drop-heights and measured how high the ball bounced each time (the bounce-height).\nTheir results are shown in the table below.",
+    questionText: "Outline one safety precaution which the students should take when carrying out this investigation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "valid-safety-precaution", kind: "point", verbatim: "Valid safety precaution", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 12: the drop-heights and bounce-heights",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.159,
+                            0.916,
+                            0.406
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q12-f", topicId: "jc-science-1-5", conceptId: "jc-science-main-energy-conversion-takes-place-as",
+    section: "Q12", questionRef: "2023 CL Q12(f)",
+    stem: "A group of students investigated how high a ball bounces after it is dropped.\nThey allowed a ball to fall from a number of different drop-heights and measured how high the ball bounced each time (the bounce-height).\nTheir results are shown in the table below.",
+    questionText: "State the main energy conversion that takes place as the ball falls through the air.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "potential-kinetic", kind: "point", verbatim: "Potential to kinetic", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 12: the drop-heights and bounce-heights",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.159,
+                            0.916,
+                            0.406
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q12-g", topicId: "jc-science-0-1", conceptId: "jc-science-student-made-statement-green-tennis-balls",
+    section: "Q12", questionRef: "2023 CL Q12(g)",
+    stem: "A group of students investigated how high a ball bounces after it is dropped.\nThey allowed a ball to fall from a number of different drop-heights and measured how high the ball bounced each time (the bounce-height).\nTheir results are shown in the table below.",
+    questionText: "A student made the following statement: “Green tennis balls bounce higher than orange tennis balls.” Is this a testable hypothesis?\nJustify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "yes", kind: "point", verbatim: "Yes", marks: 3 },
+    { id: "valid-justification", kind: "point", verbatim: "Valid justification", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 12: the drop-heights and bounce-heights",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.159,
+                            0.916,
+                            0.406
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q13-a-i-a-ii", topicId: "jc-science-4-0", conceptId: "jc-science-i-solar-system",
+    section: "Q13", questionRef: "2023 CL Q13(a)(i)–(ii)",
+    questionText: "(i) What is a solar system?\n(ii) Our solar system is part of the Milky Way galaxy. What is a galaxy?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "5-2-2", kind: "anyN", verbatim: "5 + 2(2)", marks: 9, group: {"claimMax":3,"perOption":5,"perOptionSteps":[5,2,2],"options":["(i) Sun","and the objects that orbit it","(ii) Collection of stars"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q13-b-i", topicId: "jc-science-4-0", conceptId: "jc-science-planet-our-solar-system-has-no",
+    section: "Q13", questionRef: "2023 CL Q13(b)(i)",
+    stem: "The article below is from a science website. Read it and answer the questions that follow.",
+    questionText: "Name a planet in our solar system which has no moon.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "mercury-venus", kind: "point", verbatim: "Mercury / Venus", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Article",
+          "title": "Question 13: Do Other Planets Have Solar Eclipses?",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.086,
+                            0.113,
+                            0.914,
+                            0.452
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q13-b-ii", topicId: "jc-science-4-0", conceptId: "jc-science-mars-largest-moon",
+    section: "Q13", questionRef: "2023 CL Q13(b)(ii)",
+    stem: "The article below is from a science website. Read it and answer the questions that follow.",
+    questionText: "Name Mars’ largest moon.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "phobos", kind: "point", verbatim: "Phobos", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Article",
+          "title": "Question 13: Do Other Planets Have Solar Eclipses?",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.086,
+                            0.113,
+                            0.914,
+                            0.452
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q13-c", topicId: "jc-science-4-2", conceptId: "jc-science-should-never-look-at-eclipse-without",
+    section: "Q13", questionRef: "2023 CL Q13(c)",
+    stem: "The article below is from a science website. Read it and answer the questions that follow.",
+    questionText: "Why should you never look at an eclipse without proper eye protection?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "any-reference-eye-damage", kind: "point", verbatim: "Any reference to eye damage", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Article",
+          "title": "Question 13: Do Other Planets Have Solar Eclipses?",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.086,
+                            0.113,
+                            0.914,
+                            0.452
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q13-d-i", topicId: "jc-science-4-2", conceptId: "jc-science-draw-labelled-diagram-show-model-solar",
+    section: "Q13", questionRef: "2023 CL Q13(d)(i)",
+    questionText: "Draw a labelled diagram to show a model of a solar eclipse.",
+    practiceNotes: ["(d)(i): the scheme's answer is the drawing shown under the question."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "draw-labelled-diagram-show", kind: "point", verbatim: "Draw a labelled diagram to show a model of a solar eclipse.", marks: 6, ask: true },
+    ],
+    figure: {
+          "candId": "jc-science-2023-CL-scheme-q13-d-i",
+          "src": "/exam-figures/jc-science/markbank/jc-science-2023-CL-scheme-q13-d-i.png",
+          "srcHash": "5dfd952f66594850bf50e023726d40ae",
+          "alt": "The marking scheme's own print of its answer to 2023 CL Q13(d)(i), as the State Examinations Commission set it: a model of a solar eclipse: the Star (the Sun) on the left, then the Moon, then the Planet on the right, in a line, so the Moon is between the Sun and the planet.",
+          "attribution": "SEC Junior Cycle Science 2023 Common Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q13-d-ii", topicId: "jc-science-4-2", conceptId: "jc-science-draw-labelled-diagram-show-model-lunar",
+    section: "Q13", questionRef: "2023 CL Q13(d)(ii)",
+    questionText: "Draw a labelled diagram to show a model of a lunar eclipse.",
+    practiceNotes: ["(d)(ii): the scheme's answer is the drawing shown under the question."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "draw-labelled-diagram-show", kind: "point", verbatim: "Draw a labelled diagram to show a model of a lunar eclipse.", marks: 6, ask: true },
+    ],
+    figure: {
+          "candId": "jc-science-2023-CL-scheme-q13-d-ii",
+          "src": "/exam-figures/jc-science/markbank/jc-science-2023-CL-scheme-q13-d-ii.png",
+          "srcHash": "0e1a6e5604927ec4bc9174c3e315f0bc",
+          "alt": "The marking scheme's own print of its answer to 2023 CL Q13(d)(ii), as the State Examinations Commission set it: a model of a lunar eclipse: the Star (the Sun) on the left, then the Planet, then the Moon on the right, in a line, so the planet is between the Sun and the Moon.",
+          "attribution": "SEC Junior Cycle Science 2023 Common Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q13-e", topicId: "jc-science-4-0", conceptId: "jc-science-does-sun-appear-small-when-observed",
+    section: "Q13", questionRef: "2023 CL Q13(e)",
+    stem: "The article below is from a science website. Read it and answer the questions that follow.",
+    questionText: "Why does the Sun appear small when observed from the gas giant planets?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "large-distance", kind: "point", verbatim: "Large distance", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Article",
+          "title": "Question 13: Do Other Planets Have Solar Eclipses?",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.086,
+                            0.113,
+                            0.914,
+                            0.452
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q13-f", topicId: "jc-science-4-6", conceptId: "jc-science-currently-we-robots-such-as-curiosity",
+    section: "Q13", questionRef: "2023 CL Q13(f)",
+    questionText: "Currently we use robots such as the Curiosity rover to explore Mars.\nOutline two reasons why it is difficult for humans to explore Mars themselves.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "long-distance-lack-resources", kind: "anyN", verbatim: "Long distance / lack of resources or oxygen or water or food / low gravity / isolation / high cost / high amounts of carbon dioxide in atmosphere / cold temperatures / exposure to radiation / thin atmosphere (difficult to descend) / severe weather (sandstorms) / toxic soil / other correct", marks: 6, group: {"claimMax":2,"perOption":3,"options":["Long distance","lack of resources or oxygen or water or food","low gravity","isolation","high cost","high amounts of carbon dioxide in atmosphere","cold temperatures","exposure to radiation","thin atmosphere (difficult to descend)","severe weather (sandstorms)","toxic soil","other correct"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q13-g", topicId: "jc-science-0-0", conceptId: "jc-science-hundreds-years-astronomers-believed-sun-orbited",
+    section: "Q13", questionRef: "2023 CL Q13(g)",
+    questionText: "For hundreds of years, astronomers believed that the Sun orbited the Earth. We now know that to be incorrect.\nOutline another example of how our scientific understanding of something has changed over time.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "any-valid-description-before", kind: "criterion", verbatim: "Any valid description (before and after) of a change in our scientific understanding", marks: 6, permittedMarks: [0,3,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q14-a", topicId: "jc-science-1-2", conceptId: "jc-science-unit-force",
+    section: "Q14", questionRef: "2023 CL Q14(a)",
+    questionText: "What is the unit of force?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "newton", kind: "point", verbatim: "Newton", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q14-b", topicId: "jc-science-0-3", additionalTopicIds: ["jc-science-1-0"], conceptId: "jc-science-instrument-suitable-measuring-distance-1-mm",
+    section: "Q14", questionRef: "2023 CL Q14(b)",
+    questionText: "Name an instrument suitable for measuring a distance of 1 mm.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "callipers-ruler-metre-stick", kind: "point", verbatim: "Callipers / ruler / metre stick", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q14-c", topicId: "jc-science-0-2", conceptId: "jc-science-variables-must-be-kept-constant-during",
+    section: "Q14", questionRef: "2023 CL Q14(c)",
+    stem: "Bakers and food scientists are interested in the physical properties of bread.\nOne property they investigate is how hard or easy it is to compress (squash) the bread.\nThey do this by measuring the force needed to compress the bread by 1 mm, as in the photograph.\nThe graph below shows the force needed to compress samples of white bread and brown bread by 1 mm, and how this force changes with the age of the bread (the time since the bread was baked).",
+    questionText: "State two variables which must be kept constant during this experiment to ensure that it is a fair test.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "5-1", kind: "anyN", verbatim: "5 + 1", marks: 6, group: {"claimMax":2,"perOption":5,"perOptionSteps":[5,1],"options":["Thickness of bread","temperature","humidity","air pressure","where (area) force applied","depth of compression","other valid variable"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photograph",
+          "title": "Question 14: compressing the bread",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.457,
+                            0.086,
+                            0.912,
+                            0.346
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Graph",
+                "title": "Question 14: the force to compress white and brown bread",
+                "pages": [
+                      20
+                ],
+                "regions": [
+                      {
+                            "p": 20,
+                            "r": [
+                                  0.092,
+                                  0.372,
+                                  0.924,
+                                  0.892
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q14-d", topicId: "jc-science-0-5", conceptId: "jc-science-table-below-place-next-any-conclusion",
+    section: "Q14", questionRef: "2023 CL Q14(d)",
+    stem: "Bakers and food scientists are interested in the physical properties of bread.\nOne property they investigate is how hard or easy it is to compress (squash) the bread.\nThey do this by measuring the force needed to compress the bread by 1 mm, as in the photograph.\nThe graph below shows the force needed to compress samples of white bread and brown bread by 1 mm, and how this force changes with the age of the bread (the time since the bread was baked).",
+    questionText: "In the table below place a tick (✓) next to any conclusion that is supported by the graph and a cross (×) next to any conclusion that is not supported by the graph.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "7-2-2-1", kind: "anyN", verbatim: "7 + 2(2) + 1", marks: 12, group: {"claimMax":4,"perOption":7,"perOptionSteps":[7,2,2,1],"options":["White bread is easier to compress as it gets older. — ×","Old white bread is harder to compress than fresh brown bread. — ✓","Brown bread is healthier for you than white bread. — ×","White bread becomes harder to compress faster than brown bread. — ×"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photograph",
+          "title": "Question 14: compressing the bread",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.457,
+                            0.086,
+                            0.912,
+                            0.346
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Graph",
+                "title": "Question 14: the force to compress white and brown bread",
+                "pages": [
+                      20
+                ],
+                "regions": [
+                      {
+                            "p": 20,
+                            "r": [
+                                  0.092,
+                                  0.372,
+                                  0.924,
+                                  0.892
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          },
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Question 14: the conclusions to tick or cross",
+                "pages": [
+                      21
+                ],
+                "regions": [
+                      {
+                            "p": 21,
+                            "r": [
+                                  0.126,
+                                  0.344,
+                                  0.924,
+                                  0.507
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q14-e-i-e-ii-e-iii", topicId: "jc-science-3-5", conceptId: "jc-science-i-another-essential-nutrient-our-diet",
+    section: "Q14", questionRef: "2023 CL Q14(e)(i)–(iii)",
+    stem: "Bread is a good source of carbohydrate.\nCarbohydrate is a nutrient that is an essential part of our diet.",
+    questionText: "(i) Name another essential nutrient in our diet.\n(ii) Name a good source of this nutrient.\n(iii) Why is this nutrient an essential part of our diet?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "5-2-2", kind: "anyN", verbatim: "5 + 2(2)", marks: 9, group: {"claimMax":3,"perOption":5,"perOptionSteps":[5,2,2],"options":["(i) Correctly named other nutrient – protein / fat / vitamins or named vitamin / minerals or named mineral","(ii) Correctly named source of other nutrient","(iii) Correct description of why other nutrient is essential"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q14-f", topicId: "jc-science-3-3", additionalTopicIds: ["jc-science-3-6"], conceptId: "jc-science-boy-bit-off-piece-brown-bread",
+    section: "Q14", questionRef: "2023 CL Q14(f)",
+    questionText: "A boy bit off a piece of a brown bread sandwich.\nA short time later, the cells in the boy’s body were able to use the energy contained in the bread’s carbohydrate.\nDescribe the processes that happened to the bread (and the carbohydrate in it) from when the boy put the bread into his mouth to when his cells used the energy in the carbohydrate.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "7-2-2-1", kind: "anyN", verbatim: "7 + 2(2) + 1", marks: 12, group: {"claimMax":4,"perOption":7,"perOptionSteps":[7,2,2,1],"options":["Any reference to physical (mechanical) digestion","Any correct reference to chemical digestion","Any reference to absorption / blood transport","Any reference to respiration / release of energy"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q15-a-i", topicId: "jc-science-3-3", conceptId: "jc-science-part-breathing-system-represented-tube-labelled",
+    section: "Q15", questionRef: "2023 CL Q15(a)(i)",
+    stem: "The picture below shows a laboratory model of the human breathing system.\nThe bell jar represents the rib cage and the rubber sheet represents the diaphragm.",
+    questionText: "Name the part of the breathing system represented by the tube labelled X.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "trachea-windpipe", kind: "point", verbatim: "Trachea / windpipe", marks: 3 },
+    ],
+    questionFigure: {
+          "candId": "jc-science-2023-CL-paper-q15-a-i",
+          "src": "/exam-figures/jc-science/markbank/jc-science-2023-CL-paper-q15-a-i.png",
+          "srcHash": "10213ea902d2fbc043925e7ec73cb7cd",
+          "alt": "A laboratory model of the breathing system: a glass bell jar, labelled Bell jar (rib cage), closed at the top by a stopper; a tube through the stopper, labelled X, branches into two red balloons inside the jar, labelled Y; a rubber sheet across the bottom of the jar is labelled Rubber sheet (diaphragm).",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Science 2023 Common Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q15-a-ii", topicId: "jc-science-3-3", conceptId: "jc-science-part-breathing-system-represented-balloons-labelled",
+    section: "Q15", questionRef: "2023 CL Q15(a)(ii)",
+    stem: "The picture below shows a laboratory model of the human breathing system.\nThe bell jar represents the rib cage and the rubber sheet represents the diaphragm.",
+    questionText: "Name the part of the breathing system represented by the balloons labelled Y.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "lung-s", kind: "point", verbatim: "Lung(s)", marks: 3 },
+    ],
+    questionFigure: {
+          "candId": "jc-science-2023-CL-paper-q15-a-ii",
+          "src": "/exam-figures/jc-science/markbank/jc-science-2023-CL-paper-q15-a-ii.png",
+          "srcHash": "10213ea902d2fbc043925e7ec73cb7cd",
+          "alt": "A laboratory model of the breathing system: a glass bell jar, labelled Bell jar (rib cage), closed at the top by a stopper; a tube through the stopper, labelled X, branches into two red balloons inside the jar, labelled Y; a rubber sheet across the bottom of the jar is labelled Rubber sheet (diaphragm).",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Science 2023 Common Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q15-b", topicId: "jc-science-3-3", conceptId: "jc-science-happens-balloons-y-when-rubber-sheet",
+    section: "Q15", questionRef: "2023 CL Q15(b)",
+    stem: "The picture below shows a laboratory model of the human breathing system.\nThe bell jar represents the rib cage and the rubber sheet represents the diaphragm.",
+    questionText: "Describe what happens to the balloons (Y) when the rubber sheet (diaphragm) is pulled down.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "inflate", kind: "point", verbatim: "Inflate", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Picture",
+          "title": "Question 15: the model of the breathing system",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.16,
+                            0.143,
+                            0.848,
+                            0.467
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q15-c", topicId: "jc-science-3-3", conceptId: "jc-science-flaw-limitation-model",
+    section: "Q15", questionRef: "2023 CL Q15(c)",
+    stem: "The picture below shows a laboratory model of the human breathing system.\nThe bell jar represents the rib cage and the rubber sheet represents the diaphragm.",
+    questionText: "Describe one flaw or limitation in this model.\nExplain why this is a flaw or limitation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "limitation-bell-jar-rigid", kind: "point", verbatim: "Limitation: bell jar is rigid (does not move) / balloons are not attached to the wall of the bell jar / rubber sheet does not recoil / air in bell jar", marks: 3 },
+    { id: "rib-cage-flexible-can", kind: "point", verbatim: "Explain: rib cage is flexible (can move) / lungs lie against wall of rib cage / diaphragm recoils / no air in chest cavity", marks: 3, contextNote: "*Explanation must match stated limitation" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Picture",
+          "title": "Question 15: the model of the breathing system",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.16,
+                            0.143,
+                            0.848,
+                            0.467
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q15-d-i", topicId: "jc-science-3-3", additionalTopicIds: ["jc-science-3-6"], conceptId: "jc-science-air-we-breathe-contains-more-oxygen",
+    section: "Q15", questionRef: "2023 CL Q15(d)(i)",
+    stem: "As the blood travels past the breathing system, some gases move between the air and the blood.",
+    questionText: "Explain why the air we breathe in contains more oxygen than the air we breathe out.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "moves-lungs-into-blood", kind: "point", verbatim: "Moves from lungs into blood / used up during respiration", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q15-d-ii", topicId: "jc-science-3-3", conceptId: "jc-science-air-we-breathe-contains-same-amount",
+    section: "Q15", questionRef: "2023 CL Q15(d)(ii)",
+    stem: "As the blood travels past the breathing system, some gases move between the air and the blood.",
+    questionText: "Explain why the air we breathe in contains the same amount of nitrogen as the air we breathe out.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "not-used-does-not", kind: "point", verbatim: "Not used / does not move into the blood / has poor (low) solubility in blood", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q15-e-f", topicId: "jc-science-3-3", conceptId: "jc-science-e-organ-shown",
+    section: "Q15", questionRef: "2023 CL Q15(e)–(f)",
+    stem: "After it leaves the breathing system, blood travels to the organ which pumps it all around the body. This organ is shown in the diagram below.",
+    questionText: "(e) Name the organ shown.\n(f) Draw arrows on the diagram to show the direction of blood flow.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "10-2-1", kind: "anyN", verbatim: "10 + 2(1)", marks: 12, group: {"claimMax":3,"perOption":10,"perOptionSteps":[10,1,1],"options":["(e) Heart","(f) Correct arrows on right side of heart","Correct arrows on left side of heart"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 15: the heart",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.242,
+                            0.442,
+                            0.758,
+                            0.865
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q15-g", topicId: "jc-science-3-6", additionalTopicIds: ["jc-science-2-5"], conceptId: "jc-science-suggest-reasons-increase-reaction-temperature-might",
+    section: "Q15", questionRef: "2023 CL Q15(g)",
+    stem: "Micro-organisms such as yeast also release gases.\nThe photograph below shows an investigation into the factors that affect the volume of gas released by yeast.\nIn each case, the gas released is collected in the balloon attached to the top of the reaction flask.\nTest A was carried out at 5 °C.\nTest B was carried out at 20 °C.\nTest C was carried out at 35 °C.\nAs the reaction temperature increased (from A to C), a greater volume of gas was collected in the balloon.",
+    questionText: "Suggest two reasons why an increase in reaction temperature might lead to an increase in the volume of gas collected.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "rate-increases-increase-energy", kind: "anyN", verbatim: "Rate increases / increase in energy / more collisions / more effective collisions (more product formed) / more collisions reach activation energy / gases expand when heated", marks: 6, group: {"claimMax":2,"perOption":3,"options":["Rate increases","increase in energy","more collisions","more effective collisions (more product formed)","more collisions reach activation energy","gases expand when heated"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photograph",
+          "title": "Question 15: yeast tests A, B and C",
+          "pages": [
+                25
+          ],
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0.235,
+                            0.12,
+                            0.776,
+                            0.368
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q15-h", topicId: "jc-science-3-5", conceptId: "jc-science-positive-role-negative-role-micro-organisms",
+    section: "Q15", questionRef: "2023 CL Q15(h)",
+    questionText: "Describe one positive role and one negative role which micro-organisms play in human health.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "positive-aid-digestion-produce", kind: "point", verbatim: "Positive: aid digestion / produce vitamins / make antibiotics / used to make vaccines / produce short chain fatty acids / prevent the growth of pathogenic bacteria / other valid positive role", marks: 3 },
+    { id: "negative-cause-infection-other", kind: "point", verbatim: "Negative: cause infection / other valid negative role", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q2-a-b-c-d", topicId: "jc-science-3-7", conceptId: "jc-science-letter-label-part-reproductive-systems-where",
+    section: "Q2", questionRef: "2023 CL Q2(a)–(d)",
+    stem: "The diagrams below show the reproductive systems for the human female and the human male.",
+    questionText: "(a) Use the letter A to label the part of the reproductive systems where the female sex cell (egg) is produced.\n(b) Use the letter B to label the part of the reproductive systems where the male sex cell (sperm) is produced.\n(c) Use the letter C to label the part of the reproductive systems where fertilisation usually occurs.\n(d) Use the letter D to label the part of the reproductive systems where the foetus develops during pregnancy.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "7-2-2-1", kind: "anyN", verbatim: "7 + 2(2) + 1", marks: 12, group: {"claimMax":4,"perOption":7,"perOptionSteps":[7,2,2,1],"options":["(a) A labelling the ovary","(b) B labelling the testis","(c) C labelling the Fallopian tube","(d) D labelling the uterus"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagrams",
+          "title": "Question 2: the female and male reproductive systems",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.077,
+                            0.146,
+                            0.931,
+                            0.387
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q2-e", topicId: "jc-science-3-7", conceptId: "jc-science-contraception-reduces-chance-pregnancy",
+    section: "Q2", questionRef: "2023 CL Q2(e)",
+    questionText: "Contraception reduces the chance of pregnancy.\nDescribe one method of contraception.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "valid-description-method-contraception", kind: "point", verbatim: "Valid description of method of contraception", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q3-a", topicId: "jc-science-2-7", conceptId: "jc-science-diagram-below-energy-profile-diagram-exothermic",
+    section: "Q3", questionRef: "2023 CL Q3(a)",
+    questionText: "The diagram below is an energy profile diagram for an exothermic reaction.\nUse the words in the list below to label this diagram by filling in the boxes.\nProducts\nReactants\nEnergy\nActivation energy",
+    practiceNotes: ["(a): the scheme's labelled diagram is shown under the question."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "7-2-2-1", kind: "anyN", verbatim: "7 + 2(2) + 1", marks: 12, group: {"claimMax":4,"perOption":7,"perOptionSteps":[7,2,2,1],"options":["Activation (energy)","Energy","Reactants","Products"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 3: the energy profile diagram to label",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.134,
+                            0.205,
+                            0.916,
+                            0.514
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    figure: {
+          "candId": "jc-science-2023-CL-scheme-q3-a",
+          "src": "/exam-figures/jc-science/markbank/jc-science-2023-CL-scheme-q3-a.png",
+          "srcHash": "2c4852d28264177398d7834f4900b2c0",
+          "alt": "The marking scheme's own print of its answer to 2023 CL Q3(a), as the State Examinations Commission set it: the energy profile diagram with Energy on the upward axis, Reactants on the higher level at the left, Activation (energy) on the hump the curve rises over, and Products on the lower level at the right.",
+          "attribution": "SEC Junior Cycle Science 2023 Common Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q3-b", topicId: "jc-science-2-7", conceptId: "jc-science-exothermic-reaction-gives-out-heat",
+    section: "Q3", questionRef: "2023 CL Q3(b)",
+    questionText: "An exothermic reaction is one that gives out heat.\nWhat is the name for the type of reaction that takes in heat?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "endothermic", kind: "point", verbatim: "Endothermic", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q4", topicId: "jc-science-2-0", conceptId: "jc-science-five-words-missing-passage",
+    section: "Q4", questionRef: "2023 CL Q4",
+    stem: "The passage below is about the three states of matter.",
+    questionText: "The following five words are missing from the passage:\nchemical\nconservation\nevaporation\nmelting\nphysical\nWrite the missing words in the spaces provided.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "11-4-1", kind: "anyN", verbatim: "11 + 4(1)", marks: 15, group: {"claimMax":5,"perOption":11,"perOptionSteps":[11,1,1,1,1],"options":["Melting","Evaporation","Physical","Chemical","Conservation"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Passage",
+          "title": "Question 4: the passage with its spaces",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084,
+                            0.222,
+                            0.912,
+                            0.495
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q5-a", topicId: "jc-science-1-3", conceptId: "jc-science-ammeter",
+    section: "Q5", questionRef: "2023 CL Q5(a)",
+    stem: "A student used the circuit diagram on the right to investigate how the current flowing through resistor R varies with the voltage (potential difference) across it.",
+    questionText: "A is an ammeter.\nDoes an ammeter measure current or voltage?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "current", kind: "point", verbatim: "Current", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 5: the circuit",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.511,
+                            0.106,
+                            0.917,
+                            0.281
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q5-b", topicId: "jc-science-1-3", additionalTopicIds: ["jc-science-0-5"], conceptId: "jc-science-student-found-current-flowing-through-resistor",
+    section: "Q5", questionRef: "2023 CL Q5(b)",
+    stem: "A student used the circuit diagram on the right to investigate how the current flowing through resistor R varies with the voltage (potential difference) across it.",
+    questionText: "The student found that the current flowing through the resistor was proportional to the voltage across it.\nWhich graph, X or Y, shows that current is proportional to voltage?\nJustify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "y", kind: "point", verbatim: "Y", marks: 3 },
+    { id: "justify-straight-line", kind: "point", verbatim: "Justify: straight line", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 5: the circuit",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.511,
+                            0.106,
+                            0.917,
+                            0.281
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Graphs",
+                "title": "Question 5: graphs X and Y",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.193,
+                                  0.38,
+                                  0.764,
+                                  0.543
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q5-c", topicId: "jc-science-1-3", conceptId: "jc-science-current-6-flows-through-resistor-when",
+    section: "Q5", questionRef: "2023 CL Q5(c)",
+    stem: "A student used the circuit diagram on the right to investigate how the current flowing through resistor R varies with the voltage (potential difference) across it.",
+    questionText: "A current of 6 A flows through the resistor when a voltage of 12 V is applied across it.\nCalculate the resistance of the resistor.\nInclude the unit in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "2", kind: "point", verbatim: "2", marks: 3 },
+    { id: "ohms", kind: "point", verbatim: "Ω / ohms", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 5: the circuit",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.511,
+                            0.106,
+                            0.917,
+                            0.281
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q6-a", topicId: "jc-science-3-4", additionalTopicIds: ["jc-science-0-3"], conceptId: "jc-science-circle-these-pieces-equipment-would-it",
+    section: "Q6", questionRef: "2023 CL Q6(a)",
+    stem: "In ecology, each of the pieces of equipment shown below can be used in a habitat study.",
+    questionText: "Circle the name of one of these pieces of equipment and describe how you would use it.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "pooter", kind: "point", verbatim: "Pooter — Place tube over insect or animal or named insect", marks: 3, route: "pooter" },
+    { id: "pooter-2", kind: "point", verbatim: "Pooter — Suck through tube with gauze or green tube or short tube or other tube", marks: 3, route: "pooter" },
+    { id: "net", kind: "point", verbatim: "Net — Sweep or swing or draw through grass or air or water", marks: 3, route: "net" },
+    { id: "net-2", kind: "point", verbatim: "Net — Animal or named animal gets caught or trapped", marks: 3, route: "net" },
+    { id: "pitfall-trap", kind: "point", verbatim: "Pitfall trap — Place container (named container) in ground", marks: 3, route: "pitfall" },
+    { id: "pitfall-trap-2", kind: "point", verbatim: "Pitfall trap — Animal or named animal gets caught or trapped", marks: 3, route: "pitfall" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Pictures",
+          "title": "Question 6: the pooter, the net and the pitfall trap",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.079,
+                            0.148,
+                            0.924,
+                            0.386
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q6-b", topicId: "jc-science-3-4", conceptId: "jc-science-resources-trees-such-as-those-shown",
+    section: "Q6", questionRef: "2023 CL Q6(b)",
+    questionText: "Name two resources that trees, such as those shown on the right, compete for.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "sunlight-light-water-nutrients", kind: "anyN", verbatim: "Sunlight or light / water / nutrients or minerals / space / other correct", marks: 6, group: {"claimMax":2,"perOption":3,"options":["Sunlight or light","water","nutrients or minerals","space","other correct"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photograph",
+          "title": "Question 6: the trees",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.491,
+                            0.536,
+                            0.912,
+                            0.738
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q6-c", topicId: "jc-science-3-8", conceptId: "jc-science-way-we-can-help-conserve-ecological",
+    section: "Q6", questionRef: "2023 CL Q6(c)",
+    questionText: "Describe one way we can help to conserve ecological biodiversity.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "valid-description-e-g", kind: "point", verbatim: "Valid description – e.g. preserve habitats / reduce pesticide use / stop invasive species / create nature preserves / captive breeding / seed banks / reduce pollution / plant trees / any other correct", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q7-a-b-c-d", topicId: "jc-science-1-1", additionalTopicIds: ["jc-science-0-5"], conceptId: "jc-science-maximum-speed-car-during-journey",
+    section: "Q7", questionRef: "2023 CL Q7(a)–(d)",
+    stem: "The graph below shows how the speed of a car changed with time during a journey.",
+    questionText: "(a) What is the maximum speed of the car during this journey?\n(b) Calculate the acceleration of the car between positions B and C.\n(c) Describe the motion of the car between positions C and D.\n(d) Describe the motion of the car between positions D and E.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "2-6-2-1", kind: "anyN", verbatim: "2(6) + 2 + 1", marks: 15, group: {"claimMax":4,"perOption":6,"perOptionSteps":[6,6,2,1],"options":["(a) 30","(b) 0.25","(c) Deceleration / slowing down","(d) Stationary / not moving"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Graph",
+          "title": "Question 7: the speed of the car against time",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.092,
+                            0.131,
+                            0.916,
+                            0.416
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q8-a", topicId: "jc-science-2-6", conceptId: "jc-science-base-could-be-used-investigation",
+    section: "Q8", questionRef: "2023 CL Q8(a)",
+    stem: "The diagram shows an experiment a student carried out to investigate the reaction between an acid and a base.",
+    questionText: "Name a base that could be used in this investigation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "correct-base-named", kind: "point", verbatim: "Correct base named", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 8: the acid, the base and the pH meter",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.581,
+                            0.144,
+                            0.914,
+                            0.438
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q8-b", topicId: "jc-science-2-6", conceptId: "jc-science-acid-could-be-used-investigation",
+    section: "Q8", questionRef: "2023 CL Q8(b)",
+    stem: "The diagram shows an experiment a student carried out to investigate the reaction between an acid and a base.",
+    questionText: "Name an acid that could be used in this investigation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "correct-acid-named", kind: "point", verbatim: "Correct acid named", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 8: the acid, the base and the pH meter",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.581,
+                            0.144,
+                            0.914,
+                            0.438
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q8-c", topicId: "jc-science-2-6", conceptId: "jc-science-diagram-shows-ph-probe-ph-meter",
+    section: "Q8", questionRef: "2023 CL Q8(c)",
+    stem: "The diagram shows an experiment a student carried out to investigate the reaction between an acid and a base.",
+    questionText: "The diagram shows a pH probe and a pH meter, which the student used in this experiment.\nAt the start of the experiment, the reading on the pH meter should be:\nLess than 7\n7\nGreater than 7",
+    questionChoices: ["Less than 7","7","Greater than 7"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "greater-than-7", kind: "point", verbatim: "Greater than 7", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 8: the acid, the base and the pH meter",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.581,
+                            0.144,
+                            0.914,
+                            0.438
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q8-d-i-d-ii", topicId: "jc-science-2-6", conceptId: "jc-science-i-indicator-could-be-used-experiment",
+    section: "Q8", questionRef: "2023 CL Q8(d)(i)–(ii)",
+    stem: "Another student decided to use an indicator, instead of using a pH meter, to investigate the reaction between an acid and a base.",
+    questionText: "(i) Name an indicator that could be used in this experiment.\n(ii) What colour is this indicator when added to a base?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "i-indicator", kind: "anyN", verbatim: "(i) Indicator", marks: 3, contextNote: "Accept other valid named indicator and correct colour in base", group: {"claimMax":1,"perOption":3,"options":["Methyl orange","Universal","Litmus","Phenolphthalein","Red cabbage"]} },
+    { id: "ii-colour-base", kind: "anyN", verbatim: "(ii) Colour in base", marks: 3, contextNote: "Accept other valid named indicator and correct colour in base", group: {"claimMax":1,"perOption":3,"options":["Methyl orange Yellow / orange","Universal Blue / purple","Litmus Blue","Phenolphthalein Pink","Red cabbage Blue / green"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q9-a", topicId: "jc-science-2-3", conceptId: "jc-science-complete-table-below-using-periodic-table",
+    section: "Q9", questionRef: "2023 CL Q9(a)",
+    questionText: "Complete the table below, using the Periodic Table of the elements to predict the ratio of atoms and the chemical formula for each of the compounds listed.\nYou should refer to page 79 of the Formulae and Tables booklet when answering this question.\nThe first row is completed for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "potassium-chloride-potassium-k", kind: "point", verbatim: "Potassium chloride Potassium (K) Chlorine (Cl) 1 : 1", marks: 1 },
+    { id: "kcl", kind: "point", verbatim: "KCl", marks: 2 },
+    { id: "hydrogen-sulfide-hydrogen-h", kind: "point", verbatim: "Hydrogen sulfide Hydrogen (H) Sulfur (S) 2 : 1", marks: 1 },
+    { id: "h-s", kind: "point", verbatim: "H₂S", marks: 2 },
+    { id: "aluminium-oxide-aluminium-al", kind: "point", verbatim: "Aluminium oxide Aluminium (Al) Oxygen (O) 2 : 3", marks: 1 },
+    { id: "al-o", kind: "point", verbatim: "Al₂O₃", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 9: the table to complete",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.126,
+                            0.232,
+                            0.916,
+                            0.392
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
+    id: "jc-science-2023-cl-q9-b", topicId: "jc-science-2-2", additionalTopicIds: ["jc-science-2-4"], conceptId: "jc-science-aluminium-metal-but-sulfur-non-metal",
+    section: "Q9", questionRef: "2023 CL Q9(b)",
+    questionText: "Aluminium is a metal but sulfur is a non-metal.\nOutline two differences between metals and non-metals.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "metals-conduct-electricity-non", kind: "anyN", verbatim: "Metals conduct electricity or non-metals do not conduct electricity (electrical insulators) / metals conduct heat or non-metals do not conduct heat (thermal insulators) / metals are lustrous (shiny) or non-metals are dull / metals are solid at room temperature or non-metals can be solid, liquid or gas at room temperature / metals are sonorous or non-metals are not sonorous / metals are malleable or non-metals are not malleable / metals form positive ions or non-metals form negative ions / metals are ductile or non-metals are not ductile / metals have a high melting (boiling) point or non-metals have a low melting (boiling) point", marks: 6, group: {"claimMax":2,"perOption":3,"options":["Metals conduct electricity or non-metals do not conduct electricity (electrical insulators)","metals conduct heat or non-metals do not conduct heat (thermal insulators)","metals are lustrous (shiny) or non-metals are dull","metals are solid at room temperature or non-metals can be solid, liquid or gas at room temperature","metals are sonorous or non-metals are not sonorous","metals are malleable or non-metals are not malleable","metals form positive ions or non-metals form negative ions","metals are ductile or non-metals are not ductile","metals have a high melting (boiling) point or non-metals have a low melting (boiling) point"]} },
+    ],
+  } as SecCard,
 ];
