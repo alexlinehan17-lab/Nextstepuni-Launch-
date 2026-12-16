@@ -513,19 +513,19 @@
     "refsHash": "ae3370b050edad68"
   },
   "jc-graphics": {
-    "cards": 28,
-    "contentHash": "2eaf3aa787d6cf7f",
-    "coveragePct": 23.7,
-    "covered": 33,
+    "cards": 54,
+    "contentHash": "65f4e05fc26670ad",
+    "coveragePct": 42.1,
+    "covered": 67,
     "excluded": 0,
-    "leaves": 139,
-    "open": 106,
+    "leaves": 159,
+    "open": 92,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "fb7cf19efbb292c2"
     },
-    "refsHash": "446818d5ce818f54"
+    "refsHash": "65512f5e8ebaf8b5"
   },
   "jc-history": {
     "cards": 194,
