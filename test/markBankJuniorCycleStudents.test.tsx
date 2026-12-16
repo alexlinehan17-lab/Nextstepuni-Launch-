@@ -104,6 +104,12 @@ describe('the deck Mark Bank opens', () => {
     expect(loads.every(deck => deck.startsWith('jc-'))).toBe(true);
   });
 
+  it('names the Junior Cycle specification, never a Leaving Certificate cohort, under the practice button', async () => {
+    release.ids = BOTH;
+    render(<MarkBank cycle="junior" studentSubjects={PROFILE} />);
+    expect(await screen.findByText(/^Your syllabus: Junior Cycle \w+ specification\./)).toBeInTheDocument();
+    expect(screen.queryByText(/cohort map|Archived topics/)).toBeNull();
+  });
   it('a senior student opens the Leaving Certificate deck even with Junior Cycle subjects released', async () => {
     release.ids = BOTH;
     render(<MarkBank studentSubjects={PROFILE} />);
