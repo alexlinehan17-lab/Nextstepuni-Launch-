@@ -26,7 +26,8 @@ const q13 = {
   claimMax: 5, perOption: 4, perOptionSteps: [4, 3, 3, 3, 2], options: [...differences, '(f) Third graph', '(g) 3 (months)'],
   subsets: [{ options: [0, 1, 2, 3, 4, 5], claimMax: 3, label: '(e) Any three' }],
 };
-const { subsets: _subsets, ...plain } = q13;
+const { subsets: _subsets, ...withoutSubsets } = q13;
+const plain: typeof withoutSubsets & { subsets?: undefined } = withoutSubsets;
 
 describe('the limit', () => {
   test('a fourth (e) answer adds nothing, whatever the click order', () => {
