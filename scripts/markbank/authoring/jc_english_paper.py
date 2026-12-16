@@ -45,21 +45,55 @@ CORPUS = os.path.expanduser('~/Documents/Nextstepuni-Launch-/paper-trail-corpus'
 LEVEL_CODE = {'higher': 'A', 'ordinary': 'G'}
 LEVEL_TOKEN = {'higher': 'hl', 'ordinary': 'ol'}
 
-WINGDINGS = {0xF0FC: '✓', 0xF020: ' '}
+WINGDINGS = {0xF0FC: '✓', 0xF020: ' ', 0x20: ' '}  # 2017 HL scheme sets the space after a tick as a plain U+0020
 
-QUESTION = re.compile(r'^Question\s+(\d+)(?:\s+\((\d+)\s*[Mm]arks?\))?$')  # 2025 HL Q5: "Question 5 (25 marks)" in one run
+QUESTION = re.compile(r'^Question\s+(\d+)(?:\s+\((\d+)\s*[Mm]arks?\)|\s+(\d+)\s*[Mm]arks?)?$')  # 2025 HL Q5: "Question 5 (25 marks)" in one run; 2017 OL Q16 "Question 16 ... 10 marks"
 MARKS = re.compile(r'^\((\d+)\s*[Mm]arks?\)$')  # 2025 HL Q8 prints "(15 Marks)"
+BARE_MARKS = re.compile(r'^(\d+)\s*[Mm]arks?$')  # 2018 prints "15 marks" (HL Q4 "20 Marks") at the right of the header
+RULED = re.compile(r'\s*_{3,}\s*')  # 2018 types its answer lines as underscores, under the ask and after "Title of novel:"
+PART_MARKS = re.compile(r'\s*\((\d+)\)$')  # 2018 HL Q8 ends each part's ask with its marks: "... your chosen moments. (30)"
+CIRCLE = re.compile(r'\bcircle the one\b', re.I)
+CHOICE_PAIR = re.compile(r"([\w’']+) / ([\w’']+)")
+EXAMPLE = 'The first example has been completed for you.'  # 2018 HL Q7: part (a) is answered on the paper
 LABEL = re.compile(r'^\(([a-h])\)\s*(.*)$')
+# 2017 HL Q5 "write the letter corresponding to the correct answer in the appropriate box", OL Q1 "Place the correct
+# letter in the box provided.": each part prints its options lettered "A." to "D.", one box beside them for the letter
+LETTER_BOX = re.compile(r'write the letter corresponding to the correct answer|Place the correct letter in the box')
+LETTERED = re.compile(r'^[A-D]\.\s+\S')
+# 2017 HL Q4 "Indicate whether the use of apostrophes in each of the following sentences is:" over its key, "Correct"
+# beside a box holding a tick, "Or", "Incorrect" beside a box holding an x: the two words are each part's options
+KEY_WORDS = ('Correct', 'Incorrect')
+KEY_MARKS = ('\u2713', 'x', 'Or')
 SECTION = re.compile(r'^Section\s+([A-H])\b\s*(.*?)\s*(\d+)\s*marks\s*$')
 FURNITURE = re.compile(
-    r'^(Junior Cycle Final Examination \d{4}|English\s+[–-]\s+(Higher|Ordinary) [Ll]evel|\d{1,2}|'
-    r'Additional writing space\..*|Optional Rough Work|Suggested time for Section [A-H]: \d+ minutes|'
+    r'^(Junior Cycle Final Examination \d{4}(?: \d{1,2})?|English\s+[–‐-]\s+(Higher|Ordinary) [Ll]evel|\d{1,2}|'  # 2018: "English ‐ Higher Level" (U+2010)
+    r'Additional [Ww]riting [Ss]pace\..*|Optional [Rr]ough [Ww]ork|Suggested time for Section [A-H]: \d+ minutes|'
     r'Answering space for this question continues on page \d+\.|Do not write on this page|'
-    r'This question continues on the next page\.?|Answer space for part \([a-h]\)\.?)$'  # 2023 HL Q5's box label; 2019 HL Q8 ends it "."
+    r'This question continues on the next page\.?|Answer space for part \([a-h]\)\.?|'  # 2023 HL Q5's box label; 2019 HL Q8 ends it "."
+    r'\(Rough work and answer space for part \([a-h]\) start on page \d+\.\)|Answer part \([a-h]\))$'  # 2017 HL Q3
     r'|^\*\d{4}J\d{3}[AG]\d[A-Z]{2}\d*\*$')  # 2019 prints the booklet's barcode text at each page foot: "*2019J002G1EL2228*"
 # 2023 HL Q8: "Starting with Step 1 below" and its first answer box opens "Step 1: It was an ordinary day for Alex
 # until…": the opening line the answer starts from. The empty "Step 2:" and "Step 3:" are box labels.
 STEP_PROMPT = re.compile(r'^Step \d+: \S.*$')
+
+
+
+def framed_slice(img, pg):
+    """2017 HL Q2's poster is printed as ten stacked slices inside its own frame: a slice is the picture, not the
+    background of an answer box, when the slices stacked with it fill that frame."""
+    stack = fitz.Rect(img)
+    grew = True
+    while grew:
+        grew = False
+        for o in pg['images']:
+            if abs(o.x0 - stack.x0) < 2 and abs(o.x1 - stack.x1) < 2 and (abs(o.y1 - stack.y0) < 2 or abs(o.y0 - stack.y1) < 2):
+                stack, grew = stack | o, True
+    if stack == fitz.Rect(img):
+        return False
+    # the frame holds the stacked picture and no printed words (a rough-work panel prints its label)
+    return any((b + (-6, -6, 6, 6)).contains(stack) and stack.height > 0.9 * b.height
+               and not any(b.contains(fitz.Rect(l.x0, l.y0, l.x1, l.y1)) for l in pg['lines'])
+               for b in pg['boxes'])
 
 
 def paper_path(year, level, kind='exampapers'):
@@ -70,8 +104,9 @@ def fileid(year, level):
     return f'JC002{LEVEL_CODE[level]}LP000EV'
 
 
+POINTER = re.compile(r'^Part \([a-h]\) of this question is on page \d+\.?$')
 ANSWER_SPACE = re.compile(r'\s*Answering space for this question continues on page \d+\.')
-CAPTION = re.compile(r'^(Poster|Image|Picture|Photograph|Photo|Cartoon)(?: [A-Z0-9]|: [A-Z].*)$')  # 2024 OL Q5 "Poster: What to wear in Antarctica: Then and Now"
+CAPTION = re.compile(r'^(Poster|Image|Picture|Photograph|Photo|Cartoon)(?: [A-Z0-9](?: \1 [A-Z0-9])*|: [A-Z].*)$')  # 2024 OL Q5 "Poster: What to wear in Antarctica: Then and Now"
 
 
 def clean(text):
@@ -95,10 +130,12 @@ def span_text(span):
 
 
 class Line:
-    __slots__ = ('page', 'x0', 'y0', 'x1', 'y1', 'text', 'bold', 'lead_bold')
+    __slots__ = ('page', 'x0', 'y0', 'x1', 'y1', 'text', 'bold', 'lead_bold', 'cols', 'ruled')
 
-    def __init__(self, page, bbox, text, bold, lead_bold=None):
+    def __init__(self, page, bbox, text, bold, lead_bold=None, cols=None, ruled=False):
         self.page = page
+        self.ruled = ruled  # the line printed an answer line typed as underscores (2018), taken out of its text
+        self.cols = cols  # the line's words with their extents, [(x0, x1, text)], when it has two or more
         self.x0, self.y0, self.x1, self.y1 = bbox
         self.text = text
         self.bold = bold
@@ -121,25 +158,64 @@ def rawdict(page):
     return _RAW[key]
 
 
+def painted_over(page):
+    """Text a later white fill covers: in the text layer, not on the page. 2018 OL Q13 left an earlier "(c) Describe
+    what happens ..." under its answer box; its scheme left a "(d) What answer do you ..." under Table 6."""
+    whites = [(d['seqno'], d['rect']) for d in page.get_drawings()
+              if d.get('fill') == (1.0, 1.0, 1.0) and d['rect'].width > 20 and d['rect'].height > 10]
+    if not whites:
+        return []
+    out = set()
+    for span in page.get_texttrace():
+        later = [w for seq, w in whites if seq > span['seqno']]
+        if not later:
+            continue
+        for ch in span['chars']:  # glyph by glyph: one trace span can run down a whole page
+            b = ch[3]
+            mid = fitz.Point((b[0] + b[2]) / 2, (b[1] + b[3]) / 2)
+            if any(w.contains(mid) for w in later):
+                out.add((round(mid.x), round(mid.y)))
+    return out
+
+
 def page_lines(page, pno):
     """Text lines of one page, top to bottom. A visual line split into two
     blocks (label "(a)" and its words) stays as two Lines: the label test needs it."""
     out = []
+    hidden = painted_over(page)
     for block in rawdict(page)['blocks']:
         if block['type'] != 0:
             continue
         for line in block['lines']:
             text = ''.join(span_text(s) for s in line['spans'])
-            text = clean(text)
+            # 2018 types its answer lines as underscores, under an ask and after "Title of novel:", in paper and scheme
+            ruled = bool(RULED.search(text))
+            text = clean(RULED.sub(' ', text))
             if not text or re.fullmatch(r'[:;.,]', text):
                 continue
             runs = [s for s in line['spans'] if span_text(s).strip()]
+            if hidden and all(any((round((c['bbox'][0] + c['bbox'][2]) / 2) + dx, round((c['bbox'][1] + c['bbox'][3]) / 2) + dy)
+                                  in hidden for dx in (-1, 0, 1) for dy in (-1, 0, 1))
+                              for s in runs for c in s['chars'] if c['c'].strip()):
+                continue
             bold = all('Bold' in s['font'] for s in runs)
             # The line starts where its first printed character does: 2025 OL Q2 sets each option after a run of
             # blank characters from the margin ("                     Maybe" begins at x 57, prints at x 113).
             first = next(ch for s in runs for ch in s['chars'] if ch['c'].strip())
             bbox = (max(line['bbox'][0], first['bbox'][0]),) + tuple(line['bbox'][1:])
-            out.append(Line(pno, bbox, text, bold, 'Bold' in runs[0]['font']))
+            # 2018 HL Q2 sets its three options on one line, a run of blanks between them, each over its box
+            cols, prev = [], None
+            for s in runs:
+                for ch in s['chars']:
+                    if not ch['c'].strip() or ch['c'] == '\xa0':
+                        continue
+                    if prev is None or ch['bbox'][0] - prev > 1.2:
+                        cols.append([ch['bbox'][0], ch['bbox'][2], ch['c']])
+                    else:
+                        cols[-1][1] = ch['bbox'][2]
+                        cols[-1][2] += ch['c']
+                    prev = ch['bbox'][2]
+            out.append(Line(pno, bbox, text, bold, 'Bold' in runs[0]['font'], cols if len(cols) > 1 else None, ruled))
     out.sort(key=lambda l: (round(l.y0), l.x0))
     # 2025 HL Q9 prints a bullet "•" as its own run, its words 28 pt to the right on the same line.
     merged = []
@@ -192,6 +268,30 @@ def inside(line, rects, pad=1.5):
     return False
 
 
+def squares_under(line, squares):
+    """2018 HL Q2: options set side by side on one line, each with its box just below it. One box per option."""
+    if not line.cols:
+        return None
+    under = []
+    for s in squares:  # 2018 draws each box twice, a pixel apart
+        if -3 <= s.y0 - line.y1 < 10 and not any(abs(s.x0 - u.x0) < 3 and abs(s.y0 - u.y0) < 3 for u in under):
+            under.append(s)
+    if len(under) < 2:
+        return None
+    under.sort(key=lambda s: s.x0)
+    # the options are the runs of words set apart by a wide blank (2018 HL Q2(d): 14 pt, a word space is 3),
+    # one run over each box; a sentence over True/False boxes (2026 OL Q10) has no wide blank and is no option
+    groups = [[line.cols[0]]]
+    for w in line.cols[1:]:
+        if w[0] - groups[-1][-1][1] >= 10:
+            groups.append([])
+        groups[-1].append(w)
+    if len(groups) != len(under) or any(not (g[0][0] - 30 <= (b.x0 + b.x1) / 2 <= g[-1][1] + 30)
+                                        for g, b in zip(groups, under)):
+        return None
+    return [(b, ' '.join(w[2] for w in g)) for b, g in zip(under, groups)]
+
+
 def has_square_right(line, squares):
     cy = (line.y0 + line.y1) / 2
     return [s for s in squares if s.x0 > line.x0 and abs((s.y0 + s.y1) / 2 - cy) < 7]
@@ -213,8 +313,18 @@ def read(year, level):
         page = doc[pno - 1]
         shapes = page_shapes(page)
         lines = []
-        for line in page_lines(page, pno):
-            if FURNITURE.match(line.text) and (line.y0 > 740 or line.text.startswith(('Additional', 'Optional', 'Suggested', 'Answering', 'Do not', 'This question', 'Answer space'))):
+        plines = page_lines(page, pno)
+        for li, line in enumerate(plines):
+            # 2017 OL Q11 prints "Headline:" over two drawn answer lines (2018 typed them as underscores)
+            drawn = len(line.text.split()) <= 3 and any(r.width > 400 and 0 < r.y0 - line.y1 < 30 for r in shapes['rules'])
+            if (line.ruled or drawn) and line.text.endswith(':') and not any(
+                    LABEL.fullmatch(k.text) and is_label(k) and abs(k.y0 - line.y0) < 3 for k in lines[-1:]):
+                after = plines[li + 1] if li + 1 < len(plines) else None
+                if not (after and not after.ruled and after.text.endswith('?') and after.y0 - line.y1 < 30):
+                    continue  # "Title of novel: ____", "Conversation for picture: ___": the answer's own label (2018)
+                # 2018 OL Q8(c) asks its second question under "Name of character: ____": that label is part of the ask
+            if FURNITURE.match(line.text) and (line.y0 > 740 or line.text.startswith(('Additional', 'Optional', 'Suggested', 'Answering', 'Do not', 'This question', 'Answer space',
+                                                                                    '(Rough work', 'Answer part'))):
                 continue
             if inside(line, shapes['boxes']) or inside(line, shapes['strips']):
                 if STEP_PROMPT.match(line.text):
@@ -261,8 +371,11 @@ def census(year, level):
                 continue
             q = QUESTION.match(line.text)
             if q and line.bold and line.x0 < 75:
-                marks = int(q.group(2)) if q.group(2) else next((int(MARKS.match(l.text).group(1)) for l in pg['lines']
+                marks = int(q.group(2) or q.group(3)) if (q.group(2) or q.group(3)) else next((int(MARKS.match(l.text).group(1)) for l in pg['lines']
                                                              if MARKS.match(l.text) and abs(l.y0 - line.y0) < 6), None)
+                if marks is None:
+                    marks = next((int(BARE_MARKS.match(l.text).group(1)) for l in pg['lines']
+                                  if BARE_MARKS.match(l.text) and abs(l.y0 - line.y0) < 6 and l.x0 > 300), None)
                 if marks is None:
                     # "(20 marks)" may sit on the next line when the header wraps (2026 OL Q7 scheme).
                     nxt = [l for l in pg['lines'] if l.y0 > line.y0 and MARKS.match(l.text)]
@@ -273,14 +386,31 @@ def census(year, level):
                 continue
             if MARKS.match(line.text):
                 continue
+            if (BARE_MARKS.match(line.text) and line.x0 > 300 and questions and questions[-1]['page'] == pg['no']
+                    and abs(questions[-1]['y'] - line.y0) < 6):
+                continue  # the header's own marks (2018)
             lab = LABEL.match(line.text)
+            if lab and is_label(line) and questions and POINTER.match(lab.group(2) or next(
+                    (l.text for l in pg['lines'] if l is not line and abs(l.y0 - line.y0) < 6 and l.x0 > line.x0), '')):
+                continue  # 2017 OL Q16 "(c) Part (c) of this question is on page 26.": the part is printed there
             if lab and is_label(line) and questions:
                 part = {'label': lab.group(1), 'page': pg['no'], 'y0': line.y0, 'y1': line.y1, 'text': [], 'options': [],
                         'figures': []}
                 if lab.group(2):
                     part['text'].append(lab.group(2))
                 questions[-1]['parts'].append(part)
+                prev = events[-1] if events and events[-1][0] == 'line' else None
+                if (not lab.group(2) and prev is not None and prev[1] is pg and abs(prev[2].y0 - line.y0) < 4
+                        and prev[2].x0 > line.x1):
+                    # 2017 HL Q4(a) sets its sentence 2 pt above its bare label "(a)", so it sorts first: it is the
+                    # part's own words, after the label
+                    events.pop()
+                    events.append(('part', pg, line, part))
+                    events.append(prev)
+                    continue
                 events.append(('part', pg, line, part))
+                continue
+            if POINTER.match(line.text):
                 continue
             events.append(('line', pg, line, None))
 
@@ -338,7 +468,10 @@ def census(year, level):
             # Stem of the question (lines before its first letter), or the
             # whole ask when it has no letters. Its words are on its header's
             # page; a line on a later page before the next header is not it.
-            if pg['no'] != owner['page'] and not STEP_PROMPT.match(line.text):
+            if pg['no'] != owner['page'] and not STEP_PROMPT.match(line.text) and not (
+                    pg['no'] == owner['page'] + 1 and 'true or false' in ' '.join(l.text for l in owner['stem'])):
+                # (2017 OL Q10 prints its second statement, "Report B is from a broadsheet newspaper.", and its
+                # "Explain your choice." over the page: the ask's own lines)
                 owner.setdefault('overflow', []).append(line)
                 continue  # (2023 HL Q8's "Step 1: ..." opens its answer box on the next page: the ask's own line)
             if line.text.startswith('•'):
@@ -354,6 +487,13 @@ def census(year, level):
             owner['stem'].append(line)
             continue
         part = owner
+        below = squares_under(line, pg['squares'])
+        if below and part.get('label'):
+            for b, text in below:
+                part['options'].append({'text': clean(text), 'page': pg['no'], 'y0': line.y0, 'y1': line.y1,
+                                        'boxes': [[round(b.x0, 1), round(b.y0, 1), round(b.x1, 1), round(b.y1, 1)]]})
+            part['y1'] = max(part['y1'], *[b.y1 for b, _ in below])
+            continue
         squares = has_square_right(line, pg['squares'])
         if squares and line.x0 > 95:
             first = part.get('_plain')
@@ -385,6 +525,41 @@ def census(year, level):
     for q in questions:
         q['stemLines'] = [l for l in q['stem']]
         q['stem'] = [l.text for l in q['stem']]
+        if EXAMPLE in ' '.join(q['stem']) and q['parts']:
+            q['example'] = q['parts'].pop(0)  # 2018 HL Q7(a): answered on the paper, shown with the ask, not an ask
+        for part in q['parts']:
+            m = PART_MARKS.search(part['text'][-1]) if part['text'] else None
+            if m:
+                part['text'][-1] = part['text'][-1][:m.start()]
+                part['marks'] = int(m.group(1))
+        if LETTER_BOX.search(' '.join(q['stem'])):
+            for part in q['parts']:
+                opts = [t for t in part['text'] if LETTERED.match(t)]
+                if len(opts) >= 3:
+                    part['options'] = [{'text': t, 'page': part['page'], 'y0': part['y0'], 'y1': part['y1'], 'boxes': []}
+                                       for t in opts]
+                    part['text'] = [t for t in part['text'] if not LETTERED.match(t)]
+                    part['lettered'] = True
+                if part['text'] and part['text'][0].endswith('explanation of the lines,'):
+                    part['verse'] = True  # HL Q5(c), (d) quote the play's lines as printed, one to a line
+        if all(w in q['stem'] for w in KEY_WORDS) and q['parts']:
+            key = [t for t in q['stem'] if t in KEY_WORDS + KEY_MARKS]
+            q['stemLines'] = [l for l in q['stemLines'] if l.text not in KEY_WORDS + KEY_MARKS]
+            q['stem'] = [t for t in q['stem'] if t not in KEY_WORDS + KEY_MARKS]
+            q['key'] = key
+            for part in q['parts']:
+                part['options'] = [{'text': w, 'page': part['page'], 'y0': part['y0'], 'y1': part['y1'], 'boxes': []}
+                                   for w in KEY_WORDS]
+                part['keyed'] = True
+        if CIRCLE.search(' '.join(q['stem'])):
+            # 2018 HL Q7: "circle the one homophone that is correct": each sentence prints its two words as
+            # "there / their", with no box; the two words are the part's options
+            for part in q['parts']:
+                pair = CHOICE_PAIR.findall(' '.join(part['text']))
+                if len(pair) == 1:
+                    part['options'] = [{'text': w, 'page': part['page'], 'y0': part['y0'], 'y1': part['y1'], 'boxes': []}
+                                       for w in pair[0]]
+                    part['circled'] = True
         q['y1'] = max([l.y1 for l in q['stemLines']] + [o['y1'] for o in q.get('options', [])] or [q['y']])  # 2019 OL Q6's three statements
 
     # Pictures printed inside an ask: Higher 2026 Q9's two posters, the
@@ -401,7 +576,7 @@ def census(year, level):
         for img in pg['images']:
             framed = [b for b in pg['boxes'] if (b + (-2, -2, 2, 2)).contains(img) and not (abs(b.x0 - img.x0) < 4 and abs(b.y0 - img.y0) < 4
                                                                          and abs(b.x1 - img.x1) < 4 and abs(b.y1 - img.y1) < 4)]
-            if framed:
+            if framed and not framed_slice(img, pg):
                 continue
             if pics and abs(pics[-1].x0 - img.x0) < 2 and abs(pics[-1].x1 - img.x1) < 2 and abs(pics[-1].y1 - img.y0) < 2:
                 pics[-1] = pics[-1] | img
@@ -462,6 +637,8 @@ def summary(year, level):
             for p in q['parts']:
                 leaves.append({'q': q['n'], 'label': p['label'], 'section': q['section'], 'page': p['page'],
                                'text': ' '.join(p['text']), 'options': [o['text'] for o in p['options']],
+                               **({'circled': True} if p.get('circled') else {}),
+                               **{k: True for k in ('lettered', 'keyed', 'verse') if p.get(k)},
                                'figures': p.get('figures', [])})
         else:
             leaves.append({'q': q['n'], 'label': None, 'section': q['section'], 'page': q['page'],

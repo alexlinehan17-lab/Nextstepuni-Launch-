@@ -38,6 +38,7 @@ import { examTopicTaxonomyFor } from '../../data/examTopics/registry';
 import { isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
 import { defaultOrder, LEVEL_WORD, ORDER_WORD, topicMap, type TopicOrder } from './topicMap';
 import { PhoneAtlas } from './PhoneAtlas';
+import { isTopicToCome } from '../MarkBank/juniorRelease';
 import { usePhone } from '../../hooks/useNativePhone';
 
 const PoliticsTopicFeed = React.lazy(() => import('./PoliticsTopicFeed'));
@@ -86,6 +87,8 @@ const YearAxis: React.FC<{ years: number[] }> = ({ years }) => (
   </span>
 );
 
+/** A released Junior Cycle subject's listening topic, while its questions wait for their recordings. */
+const LISTENING_TO_COME = 'The listening questions are still to come. They will be added with their recordings.';
 const INK = '#1a1a1a';
 const LVL: Record<string, string> = { higher: 'HL', ordinary: 'OL', foundation: 'FL', common: 'CL' };
 const CATEGORY_TINT: Record<string, { bg: string; ink: string }> = {
@@ -347,7 +350,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
             <p className="t-label">{subjectLabel(subjectId)} · {eyebrowLevel ?? CATEGORY_LABEL[categoryOf(subjectId) as string] ?? 'Topic Atlas'}</p>
             <h2 ref={headingRef} tabIndex={-1} className="t-title outline-none">{topicLabel(subtopicId)}</h2>
             {neverAsked ? (
-              <p className="t-sub">No past paper questions are filed under this topic.</p>
+              <p className="t-sub">{isTopicToCome(subtopicId) ? LISTENING_TO_COME : 'No past paper questions are filed under this topic.'}</p>
             ) : shown.length === questions.length ? (
               <p className="t-sub ta-record" aria-label={`${questions.length} questions across ${years.size} years, marking scheme beneath each`}>
                 <b>{questions.length} {questions.length === 1 ? 'question' : 'questions'}</b>, asked in <b>{years.size} of the last {totalYears} years</b>
@@ -359,7 +362,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
               </p>
             )}
           </div>
-          {stats.years.length > 0 && <div className="ta-head-years">
+          {stats.years.length > 0 && !isTopicToCome(subtopicId) && <div className="ta-head-years">
             <YearMarks large years={stats.years} asked={years} label={`Asked in ${years.size} of the ${stats.years.length} years from ${stats.yearMin} to ${stats.yearMax}`} />
             <YearAxis years={stats.years} />
           </div>}
@@ -506,7 +509,8 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
               {ordered.map(t => {
                 const m = masteryMap.get(t.subtopicId);
                 const asked = yearSets.get(t.subtopicId) ?? new Set<number>();
-                const marks = <YearMarks years={stats.years} asked={asked} label={`Asked in ${t.years} of ${totalYears} years`} />;
+                const toCome = isTopicToCome(t.subtopicId);
+                const marks = toCome ? null : <YearMarks years={stats.years} asked={asked} label={`Asked in ${t.years} of ${totalYears} years`} />;
                 return (
                   <li key={t.subtopicId}>
                     <button type="button" className="ui-part ta-topic" data-on={selected?.subtopicId === t.subtopicId || undefined}
@@ -514,11 +518,11 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
                       <span className="ui-readout ta-num" aria-hidden="true">{String(contentsNo.get(t.subtopicId) ?? 0).padStart(2, '0')}</span>
                       <span className="ta-topic-body">
                         <span className="ta-topic-title">{t.label}</span>
-                        <span className="t-meta"><span className="ta-phone-only">{t.count} questions · </span>{t.years} of {totalYears} years{m ? ` · ${m.mastery}%` : ''}</span>
+                        <span className="t-meta">{toCome ? 'Still to come' : <><span className="ta-phone-only">{t.count} questions · </span>{t.years} of {totalYears} years{m ? ` · ${m.mastery}%` : ''}</>}</span>
                         <span className="ta-phone-only ta-topic-marks">{marks}</span>
                       </span>
                       <span className="ta-wide-only ta-topic-marks">{marks}</span>
-                      <span className="ta-wide-only ui-readout ta-count">{t.count}</span>
+                      <span className="ta-wide-only ui-readout ta-count">{toCome ? '' : t.count}</span>
                       <ChevronRight className="ui-icon ta-phone-only ta-chev" width={20} height={20} strokeWidth={1.75} aria-hidden="true" focusable="false" />
                     </button>
                   </li>
@@ -532,13 +536,14 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
         <aside className="ta-panel" aria-label="Selected topic">{selected ? <>
           <p className="t-label">Selected topic</p>
           <h2 className="t-title">{selected.label}</h2>
-          <p className="t-sub ta-record"><b>{selected.count} questions</b>, asked in <b>{selected.years} of the last {totalYears} years</b></p>
-          {stats.years.length > 0 && <div className="ta-head-years">
+          {isTopicToCome(selected.subtopicId) ? <p className="t-sub ta-record">{LISTENING_TO_COME}</p>
+            : <p className="t-sub ta-record"><b>{selected.count} questions</b>, asked in <b>{selected.years} of the last {totalYears} years</b></p>}
+          {stats.years.length > 0 && !isTopicToCome(selected.subtopicId) && <div className="ta-head-years">
             <YearMarks large years={stats.years} asked={selectedYears} label={`Asked in ${selected.years} of the ${stats.years.length} years from ${stats.yearMin} to ${stats.yearMax}`} />
             <YearAxis years={stats.years} />
           </div>}
-          <NewestPicture key={`${selected.subtopicId}|${langPref}`} candidates={oneEditionNewestFirst(siblingsFor(subjectId, selected.subtopicId), langPref)}
-            fallback={<p className="t-meta">Browse the original questions and open each with its linked marking scheme.</p>} />
+          {!isTopicToCome(selected.subtopicId) && <NewestPicture key={`${selected.subtopicId}|${langPref}`} candidates={oneEditionNewestFirst(siblingsFor(subjectId, selected.subtopicId), langPref)}
+            fallback={<p className="t-meta">Browse the original questions and open each with its linked marking scheme.</p>} />}
           <Button kind="main" size="lg" block arrow="forward" onClick={() => setSubtopicId(selected.subtopicId)}>Explore this topic</Button>
         </> : <p className="t-meta">Choose a topic from the map.</p>}</aside>
         </div>
