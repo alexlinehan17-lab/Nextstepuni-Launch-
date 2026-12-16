@@ -955,7 +955,7 @@ const App: React.FC = () => {
     handleOnboardingComplete: stableOnboardingComplete, handleOnboardingSkip: stableOnboardingSkip,
     transitionToSeniorMode, transitionTargetYear: (transitionToSeniorMode ? (user?.yearGroup === 'TY' ? 'TY' : '5th') : undefined) as 'TY' | '5th' | undefined,
     handleProgressUpdate: stableProgressUpdate,
-    setSettingsOpen, setPassportOpen, setChangeSubjectsOpen, setNorthStarEditOpen,
+    setSettingsOpen, setYearTransitionOpen, setPassportOpen, setChangeSubjectsOpen, setNorthStarEditOpen,
     handleExamDateSave: stableExamDateSave,
     setUnlockedAvatarSeeds,
     unlockedThemes, setUnlockedThemes,

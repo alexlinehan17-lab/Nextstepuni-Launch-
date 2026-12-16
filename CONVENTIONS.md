@@ -83,6 +83,12 @@ sign-in (Alex, 7 Dec 2026): on the phone `AccountCard` drops the card for the sh
 main button in that footer, tied to its form by `form="auth-…-form"`, instead of beside Back. The words, checks and
 handlers are the same on both; `test/signInPhone.test.tsx` holds the phone frame and that the iPad and web keep the card.
 
+**`usePhone`** (the same file) is a phone in the app or in its browser: the phone design, less iPads and other tablets.
+The Launchpad's list asks it (Alex, 15 Dec 2026, "B is the best"): `components/launchpad/PhoneLaunchpad.tsx` sorts the
+tools under three headings (`PHONE_TOOL_SECTIONS`) with Mark Bank leading, and the search sits in the bar and opens full
+screen. **A new tool needs** a heading and short words there, and its drawing's edges in `DRAWING_EDGES`
+(`ToolMasthead.tsx`) so `ToolArtwork fit` sizes it like its neighbours. An iPad and a laptop keep `LaunchpadToolCard`.
+
 ---
 
 ## 2. The frame of a screen — bars, pages, tools, things that come up over
@@ -249,6 +255,14 @@ Message / StandingMessage, TopBar / TabBar / PinnedFooter, PageHeader, Row and L
 EmptyState / LoadingShape / ErrorState. A hand-made one in screen code is a defect
 (`test/sharedParts.guard.test.ts`); positioning against the raw screen edge instead of the frame is caught
 by `test/frameEdges.guard.test.ts`. Both baselines only go down (`*_UPDATE=1`). Targets are at least 44 x 44.
+
+**A long screen on a phone** (Your setup, My Direction, Topic Atlas, Planner, Milestones; Alex, 15 Dec 2026) is a short
+page whose parts open on their own page or in a sheet. The screen keeps its data and its saving; when `usePhone()` is
+true it returns a presentational `Phone*.tsx` with its own CSS, so an iPad and a laptop keep theirs untouched. Shared
+pieces: `components/ui/PhonePage.tsx` (`PhonePage` with its own Back, `PhoneHead`, `PartBox` for a part that opens,
+`RowWords`, `useInnerPage`) and `components/ui/Drawing.tsx` (`Drawing` and `SubjectDrawing`, sized by the ink itself
+from `data/drawingEdges.ts`, so drawings line up whatever space their file has round them; `StepMarks`). A new drawing:
+run `scripts/measure-drawing-edges.py`. Tests: `test/phoneScreens.test.tsx`. Names wrap; they are never cut short.
 
 **Tailwind is a PostCSS build** (`postcss.config.js` + `tailwind.config.ts`; **no CDN** in `index.html`). JIT
 class-literal constraint: never build `bg-${color}-500` in component code. `moduleThemes.ts` *can* construct theme class

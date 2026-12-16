@@ -668,6 +668,9 @@ html[data-message-room] .ui-sheet-foot { padding-top: calc(var(--message-room, 0
   text-align: center;
   white-space: nowrap;
 }
+/* A search field filling the bar beside the leave control, to the page margin. */
+.ui-bar--field .ui-bar-row { height: 64px; }
+.ui-bar-field { flex: 1; min-width: 0; margin: 0 var(--space-4) 0 var(--space-1); }
 /* Two classes deep, so a screen's own h1 rules (mobile-editorial's bold DM
    Sans headings) cannot restyle the bar's name. */
 /* A control in the middle of the bar (a selection bar), centred between the bar's ends. */

@@ -29,6 +29,9 @@ import { LoadingShape } from './ui/States';
 
 import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
 import PageHeader from './ui/PageHeader';
+import { useInnerPage } from './ui/PhonePage';
+import { usePhone } from '../hooks/useNativePhone';
+import type { MilestonePage } from './dashboard/progress/PhoneMilestones';
 import { type CategoryType } from './KnowledgeTree';
 import { type CourseData } from './Library';
 import { type StreakData } from '../hooks/useStreak';
@@ -207,6 +210,8 @@ const DashboardView: React.FC<DashboardViewProps> = ({
   onAddMockResult,
 }) => {
   const mobileAppDesign = useMobileAppDesign();
+  const phone = usePhone();
+  const record = useInnerPage<MilestonePage>();
   const pointsGoal = useMemo(() => caoGoalStanding(studentProfile, mockResults, curriculumLevel), [studentProfile, mockResults, curriculumLevel]);
   const [localTab, setLocalTab] = useState<DashboardTab>('overview');
   // "Log a session" beside the study graph's headline (Already studied? Log it; 4 Dec 2026).
@@ -625,7 +630,7 @@ const DashboardView: React.FC<DashboardViewProps> = ({
   } else {
     part = gamificationState ? (
       <ProgressMilestones state={gamificationState} streak={streak} sessions={studySessions} strategyMastery={strategyMastery}
-        weeklyChallenge={weeklyChallenge} pointsAvailable={pointsAvailable} pointsReload={pointsReload} curriculumLevel={curriculumLevel} />
+        weeklyChallenge={weeklyChallenge} pointsAvailable={pointsAvailable} pointsReload={pointsReload} curriculumLevel={curriculumLevel} inner={record} />
     ) : (
       <Section ruled={false} label="Milestones" title="Progress is loading">
         <p className="t-sub">Your goals and achievements will appear here.</p>
@@ -634,8 +639,11 @@ const DashboardView: React.FC<DashboardViewProps> = ({
     );
   }
 
+  // A part of the record open on a phone: its page takes the place of the whole screen, with its own bar.
+  if (phone && tab === 'milestones' && record.page && gamificationState) return <KobraScope className="nsu-progress">{part}</KobraScope>;
+
   return (
-    <KobraScope className="nsu-progress"><div className={`mp-page ${mobileAppDesign ? 'mp-page--phone' : 'mp-page--desk'}`}>
+    <KobraScope className="nsu-progress"><div data-page-root tabIndex={-1} className={`mp-page ${mobileAppDesign ? 'mp-page--phone' : 'mp-page--desk'}`}>
       {mobileAppDesign ? <TopBar placeLabel="Your record" ruled={scrolled} /> : null}
       <div className="mp-col">
         {mobileAppDesign ? <h1 className="t-name mp-name">My Progress</h1> : <PageHeader onBack={onBack} eyebrow="Your record" title="My Progress" className="mp-head" />}

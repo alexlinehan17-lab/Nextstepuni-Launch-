@@ -20,7 +20,7 @@ import { SubjectAccessContext } from '../../launchpad/SubjectAccess';
 import { shakeLockedControl } from '../../ui/LockedButton';
 
 export interface AutoStep {
-  /** Button label to look for (substring match on textContent). */
+  /** Part of the button's words, or of its spoken name (aria-label) where its words do not match. */
   text: string;
   /** Wait after pressing, ms. */
   hold: number;
@@ -57,7 +57,10 @@ const norm = (s: string) => s.replace(/\s+/g, ' ').trim();
 const defaultName = (el: HTMLElement) => norm((el.getAttribute('aria-label') ?? el.textContent ?? '').split(',')[0]);
 const findButton = (root: HTMLElement, text: string): HTMLElement | null => {
   const all = Array.from(root.querySelectorAll<HTMLElement>('button, a[role="button"]'));
-  return all.find(el => (el.textContent ?? '').trim().toLowerCase().includes(text.toLowerCase())) ?? null;
+  const wanted = text.toLowerCase();
+  // By the words on the button first, then by its spoken name ("Marking scheme" is read out as "Show the marking scheme").
+  return all.find(el => (el.textContent ?? '').toLowerCase().includes(wanted))
+    ?? all.find(el => (el.getAttribute('aria-label') ?? '').toLowerCase().includes(wanted)) ?? null;
 };
 
 export const GlassStage: React.FC<{

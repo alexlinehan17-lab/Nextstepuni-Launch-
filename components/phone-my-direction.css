@@ -1,0 +1,26 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * My Direction on a phone (PhoneMyDirection.tsx), as agreed on 15 Dec 2026 at 390 x 844. Phones only (usePhone), so
+ * no width rule here.
+ */
+.mdp .ph-head { padding-bottom: 6px; }
+.mdp-vision { margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--hairline); }
+.mdp-vision > .t-title { font-size: 24px; line-height: 29px; }
+.mdp-ideas { display: flex; flex-direction: column; gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; }
+.mdp-idea.ui-press { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 96px; padding: 8px var(--space-3) 8px 10px; }
+.mdp-art { display: grid; flex: none; place-items: center; width: 84px; }
+.mdp-idea-words { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: 6px; }
+.mdp-place { display: flex; align-items: center; gap: 10px; }
+.mdp-place > .t-meta { color: var(--ink-secondary); }
+.mdp-next { margin-top: 28px; }
+.mdp-next > .t-heading { margin-bottom: var(--space-3); }
+.mdp-next .ui-row-art { display: grid; place-items: center; }
+
+/* One idea, its drawing level with Close: the head (handle and Close) lies over the drawing's clear edges. */
+.mdp-sheet .ui-sheet-drag { position: relative; z-index: 1; margin-bottom: -40px; }
+.mdp-sheet-art { display: grid; place-items: center; }
+.mdp-sheet-name.t-title { margin: 0; font-size: 24px; line-height: 29px; text-align: center; }
+.mdp-sheet .ui-choices-head { justify-content: center; }
+.mdp-sheet .ui-choices-legend { color: var(--ink-secondary); font-size: 15px; line-height: 21px; text-align: center; }

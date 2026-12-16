@@ -228,6 +228,7 @@ export interface AppRouterProps {
 
   // Modal setters
   setSettingsOpen: (open: boolean) => void;
+  setYearTransitionOpen: (open: boolean) => void;
   setPassportOpen: (open: boolean) => void;
   setChangeSubjectsOpen: (open: boolean) => void;
   setNorthStarEditOpen: (open: boolean) => void;
@@ -314,7 +315,7 @@ const AppRouterContent: React.FC<AppRouterProps> = (props) => {
     handleOnboardingComplete, handleOnboardingSkip,
     transitionToSeniorMode, transitionTargetYear,
     handleProgressUpdate,
-    setSettingsOpen, setPassportOpen, setChangeSubjectsOpen, setNorthStarEditOpen,
+    setSettingsOpen, setYearTransitionOpen, setPassportOpen, setChangeSubjectsOpen, setNorthStarEditOpen,
     handleExamDateSave,
     setUnlockedAvatarSeeds,
     unlockedThemes, setUnlockedThemes,
@@ -641,6 +642,7 @@ const AppRouterContent: React.FC<AppRouterProps> = (props) => {
           onSaveExamDate={handleExamDateSave}
           onEditNorthStar={() => setNorthStarEditOpen(true)}
           onOpenSettings={() => setSettingsOpen(true)}
+          onAdvanceYear={() => setYearTransitionOpen(true)}
           onOpenPlanner={() => nav.navigateToInnovationZone('planner')}
           onSetDarkMode={dark => updateSetting('darkMode', dark)}
         />

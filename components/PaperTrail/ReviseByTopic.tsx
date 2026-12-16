@@ -16,7 +16,7 @@ import { useSubjectAccess } from '../launchpad/SubjectAccess';
 import { usePulse } from '../../hooks/usePulse';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, ChevronRight, Ellipsis } from 'lucide-react';
-import { categoryOf, logicalQuestionIdentity, siblingsFor, strandsFor, subjectAtlasStats, taggedYearsForSubject, topicLabel, topicsForSubject, topicYearSets, type SubjectTopic, type TopicSibling } from './topics';
+import { categoryOf, logicalQuestionIdentity, siblingsFor, subjectAtlasStats, taggedYearsForSubject, topicLabel, topicsForSubject, topicYearSets, type SubjectTopic, type TopicSibling } from './topics';
 import { addCard, hasCard, removeCard } from './reviewStore';
 import { masteryForSubject, type TopicMastery } from './topicMastery';
 import { downloadPack } from './revisionPack';
@@ -36,12 +36,11 @@ import { releaseVaultPdfs } from './vaultDocs';
 import { buildVaultLink, consumeInitialVaultLocation, initialVaultFocus, prioritiseVaultFocus } from './vaultDeepLink';
 import { examTopicTaxonomyFor } from '../../data/examTopics/registry';
 import { isModelLoaded, isModelSubject, loadAtlasModel } from './atlasModel';
+import { defaultOrder, LEVEL_WORD, ORDER_WORD, topicMap, type TopicOrder } from './topicMap';
+import { PhoneAtlas } from './PhoneAtlas';
+import { usePhone } from '../../hooks/useNativePhone';
 
 const PoliticsTopicFeed = React.lazy(() => import('./PoliticsTopicFeed'));
-
-/** The levels a subject's topic headings can be filed under, in reading order. */
-const LEVEL_KEYS = ['higher', 'ordinary', 'foundation', 'common'] as const;
-const LEVEL_WORD: Record<string, string> = { higher: 'Higher', ordinary: 'Ordinary', foundation: 'Foundation', common: 'Common' };
 
 /** A small mark per year, inked when the topic came up (the laptop's marks, now on the phone too, in ink). */
 const YearMarks: React.FC<{ years: number[]; asked: Set<number>; label: string; large?: boolean }> = ({ years, asked, label, large = false }) => (
@@ -149,7 +148,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   useEffect(() => { if (subjectId) {try {localStorage.setItem(`atlas.subject:${uid ?? 'guest'}`,subjectId);} catch { /* private mode */ }} setPreviewId(null); },[subjectId,uid]);
   const [subtopicId, setSubtopicId] = useState<string | null>(restore?.subjectId === subjectId ? restore.subtopicId : boot?.subjectId === subjectId ? boot.subtopicId ?? null : null);
   const [copied, pulseCopied, clearCopied] = usePulse(2000);
-  const [sort, setSort] = useState<'reference' | 'busiest' | 'frequent'>('busiest');
+  const [sort, setSort] = useState<TopicOrder>('busiest');
   // A card's "Topic Atlas" link (atlasModel.atlasLinkForCard) also names its question: open the topic on that
   // question's year and level.
   const [focus] = useState(() => (boot ? initialVaultFocus() : null));
@@ -219,9 +218,19 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   useEffect(() => { setTopicQuery(''); }, [subjectId]);
   // Audited exam taxonomies have a deliberate reference order. Canonical
   // syllabus taxonomies retain the Atlas's existing busiest-first default.
+  const chosenOrder = useRef<TopicOrder | null>(null);
   useEffect(() => {
-    setSort(subjectId && examTopicTaxonomyFor(subjectId) ? 'reference' : 'busiest');
+    setSort(chosenOrder.current ?? defaultOrder(subjectId));
+    chosenOrder.current = null;
   }, [subjectId]);
+  // The phone chooses subject, level and order together in one sheet.
+  const phone = usePhone();
+  const chooseMap = (next: { subjectId: string; level: string | null; order: TopicOrder }) => {
+    if (next.subjectId !== subjectId) chosenOrder.current = next.order;
+    setSort(next.order);
+    setMapLevel(next.level);
+    setSubjectId(next.subjectId);
+  };
   // The "Copied" confirmation is per-topic.
   useEffect(() => { clearCopied(); }, [subtopicId, clearCopied]);
 
@@ -318,9 +327,8 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   //    is a plain row into the full paper. ──
   if (subjectId && subtopicId) {
     const years = new Set(questions.map(q => q.year));
-    const referenceEntries = examTopicTaxonomyFor(subjectId)?.topics
-      .find(topic => topic.id === subtopicId)?.officialQuestionKeys.length ?? 0;
-    const referenceOnly = questions.length === 0 && referenceEntries > 0;
+    // A topic on the course that no printed paper has asked (an oral, a project): it is listed, and it says so plainly.
+    const neverAsked = questions.length === 0;
     const levels = [...new Set(questions.map(q => q.level))];
     const yearList = [...years].sort((a, b) => b - a);
     const inYear = yearFilter === 'all' ? questions : questions.filter(q => q.year === yearFilter);
@@ -338,10 +346,8 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
           <div className="ta-topic-copy">
             <p className="t-label">{subjectLabel(subjectId)} · {eyebrowLevel ?? CATEGORY_LABEL[categoryOf(subjectId) as string] ?? 'Topic Atlas'}</p>
             <h2 ref={headingRef} tabIndex={-1} className="t-title outline-none">{topicLabel(subtopicId)}</h2>
-            {referenceOnly ? (
-              <p aria-live="polite" className="t-sub">
-                {referenceEntries} reference entr{referenceEntries === 1 ? 'y' : 'ies'} · official source files pending
-              </p>
+            {neverAsked ? (
+              <p className="t-sub">No past paper questions are filed under this topic.</p>
             ) : shown.length === questions.length ? (
               <p className="t-sub ta-record" aria-label={`${questions.length} questions across ${years.size} years, marking scheme beneath each`}>
                 <b>{questions.length} {questions.length === 1 ? 'question' : 'questions'}</b>, asked in <b>{years.size} of the last {totalYears} years</b>
@@ -390,11 +396,7 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
         {subjectId === 'politics-and-society' && <Button className="ta-politics" onClick={() => setPoliticsView('tasks')}>Browse individual practice tasks</Button>}
 
         <div className="ta-years-list">
-          {referenceOnly ? (
-            <p className="t-meta ta-note">
-              This reference topic is retained, but its official question material is not available in the local SEC corpus yet.
-            </p>
-          ) : shown.length === 0 ? (
+          {neverAsked ? null : shown.length === 0 ? (
             <p className="t-meta ta-note">
               No questions match that filter. <TextButton onClick={() => { setLevelFilter('all'); setYearFilter('all'); }}>Show all</TextButton>
             </p>
@@ -445,35 +447,20 @@ const ReviseByTopic: React.FC<Props> = ({ subjects, mineIds, uid, subjectLabel, 
   //    number, its count said once and a small mark per year, inked when it
   //    came up. On a laptop the chosen topic's panel stays on the right. ──
   if (subjectId) {
-    const examTaxonomy = examTopicTaxonomyFor(subjectId);
     const stats = subjectAtlasStats(subjectId);
     const yearSets = topicYearSets(subjectId);
-    const allStrands = strandsFor(subjectId, topics.map(t => t.subtopicId));
-    // A level is chosen where the subject's topics are filed under level headings.
-    const strandLevel = (name: string) => LEVEL_KEYS.find(level => name.startsWith(LEVEL_WORD[level] + ' Level')) ?? null;
-    const levelOptions = LEVEL_KEYS.filter(level => allStrands.some(s => strandLevel(s.name) === level));
-    const activeLevel: string | null = levelOptions.length > 1 ? (levelOptions.find(level => level === mapLevel) ?? levelOptions[0]) : null;
-    const strands = activeLevel ? allStrands.filter(s => { const l = strandLevel(s.name); return !l || l === activeLevel; }) : allStrands;
-    const topicById = new Map(topics.map(t => [t.subtopicId, t]));
-    const sortOptions = ([...(examTaxonomy ? ['reference'] as const : []), 'busiest', 'frequent'] as const).map(s => ({
-      value: s,
-      label: s === 'reference' ? 'A to Z' : s === 'busiest' ? 'Most asked' : 'Most recurrent',
-    }));
-    const referenceOrder = new Map(examTaxonomy?.groups.flatMap(group => group.topicIds).map((id, index) => [id, index]) ?? []);
-    const orderedByStrand = strands
-      .map(strand => {
-        const strandTopics = strand.subtopicIds
-          .map(id => topicById.get(id))
-          .filter((t): t is SubjectTopic => !!t);
-        const ordered = [...strandTopics].sort((a, b) =>
-          sort === 'reference'
-            ? (referenceOrder.get(a.subtopicId) ?? Number.MAX_SAFE_INTEGER) - (referenceOrder.get(b.subtopicId) ?? Number.MAX_SAFE_INTEGER)
-            : sort === 'busiest'
-            ? b.count - a.count || b.years - a.years || a.label.localeCompare(b.label)
-            : b.years - a.years || b.count - a.count || a.label.localeCompare(b.label));
-        return { strand, ordered };
-      })
-      .filter(entry => entry.ordered.length > 0);
+    const { levelOptions, activeLevel, orders, orderedByStrand } = topicMap(subjectId, topics, mapLevel, sort);
+    if (phone) {
+      // The phone searches what its one button says it shows, so the level stays chosen whatever is typed.
+      const map = topicMap(subjectId, sortedTopics, mapLevel, sort);
+      const found = new Set(topics.map(t => t.subtopicId));
+      const strands = map.orderedByStrand.map(entry => ({ ...entry, ordered: entry.ordered.filter(t => found.has(t.subtopicId)) })).filter(entry => entry.ordered.length > 0);
+      return <PhoneAtlas subjectId={subjectId} subjects={subjects} mineIds={mineIds} subjectLabel={subjectLabel} headingRef={headingRef}
+        strands={strands} level={map.activeLevel} order={sort} onChoose={chooseMap}
+        stats={stats} yearSets={yearSets} totalYears={totalYears} masteryMap={masteryMap}
+        query={topicQuery} onQuery={setTopicQuery} searchable={sortedTopics.length > 8} onOpenTopic={setSubtopicId} />;
+    }
+    const sortOptions = orders.map(value => ({ value, label: ORDER_WORD[value] }));
     // Contents numbering runs continuously through the whole volume.
     const contentsNo = new Map<string, number>();
     let running = 0;
