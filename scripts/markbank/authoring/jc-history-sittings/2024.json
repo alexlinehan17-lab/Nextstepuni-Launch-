@@ -28,7 +28,7 @@
       80,
       274,
       545,
-      452
+      520
      ]
     }
    }
@@ -81,7 +81,7 @@
       54,
       128,
       545,
-      500
+      516
      ],
      "inline": true
     },
@@ -168,7 +168,7 @@
       54,
       107,
       545,
-      262
+      268
      ]
     },
     "tf": {
@@ -252,7 +252,7 @@
       54,
       457,
       545,
-      592
+      606
      ]
     }
    }
@@ -581,11 +581,6 @@
       3,
       3
      ],
-     "steps": [
-      0,
-      2,
-      3
-     ],
      "partLabel": "Point",
      "contextNote": [
       "Answers could refer to the building materials used for the walls/the roof/temperature/smoke, pollution/bedding/animals and insects, etc.",
@@ -618,11 +613,6 @@
      "slide": [
       3,
       3,
-      3
-     ],
-     "steps": [
-      0,
-      2,
       3
      ],
      "partLabel": "Difference",
@@ -1028,11 +1018,6 @@
       3,
       3
      ],
-     "steps": [
-      0,
-      2,
-      3
-     ],
      "partLabel": "Leader",
      "contextNote": [
       "If the answer contains no direct or implied reference to the source, award 2 marks max. per point."
@@ -1426,11 +1411,6 @@
       3,
       3
      ],
-     "steps": [
-      0,
-      2,
-      3
-     ],
      "partLabel": "Point",
      "contextNote": [
       "Answer could refer to people working together in a co-operative manner, plentiful harvest, horse-power and machinery, children having a picnic, etc.",
@@ -1459,11 +1439,6 @@
      "kind": "criterion",
      "verbatim": "Award 3 marks to one valid point",
      "marks": 3,
-     "steps": [
-      0,
-      2,
-      3
-     ],
      "contextNote": [
       "Answer could refer to famine, starvation, etc.",
       "If the answer contains no direct or implied reference to the source, award 2 marks max. per point."

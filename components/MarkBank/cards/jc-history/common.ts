@@ -2610,7 +2610,7 @@ export const CARDS: SecCard[] = [
                             0.134,
                             0.325,
                             0.916,
-                            0.537
+                            0.618
                       ]
                 }
           ],
@@ -2646,7 +2646,7 @@ export const CARDS: SecCard[] = [
                             0.134,
                             0.325,
                             0.916,
-                            0.537
+                            0.618
                       ]
                 }
           ],
@@ -2693,7 +2693,7 @@ export const CARDS: SecCard[] = [
     questionText: "If you were an archaeology student, what would you learn from the experience of building and using the round house? Use evidence from the sources to support your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "look-different-points-3", kind: "criterion", verbatim: "Look for three different points 3 x 3 marks", marks: 9, contextNote: "Answers could refer to the building materials used for the walls/the roof/temperature/smoke, pollution/bedding/animals and insects, etc.\nIf the answer contains no direct or implied reference to the source(s), award 2 marks max. per point.", permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,2,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,2,3]},{"id":"point-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,2,3]}] },
+    { id: "look-different-points-3", kind: "criterion", verbatim: "Look for three different points 3 x 3 marks", marks: 9, contextNote: "Answers could refer to the building materials used for the walls/the roof/temperature/smoke, pollution/bedding/animals and insects, etc.\nIf the answer contains no direct or implied reference to the source(s), award 2 marks max. per point.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"point-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,1,2,3]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2751,7 +2751,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are three differences between a medieval round house and a typical house or apartment in Ireland today? Refer to the sources in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "differences-3-x-3", kind: "criterion", verbatim: "Three differences 3 x 3 marks", marks: 9, contextNote: "If the answer contains no direct or implied reference to the source(s), award 2 marks max. per point.", permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"difference-1","verbatim":"Difference 1","marks":3,"permittedMarks":[0,2,3]},{"id":"difference-2","verbatim":"Difference 2","marks":3,"permittedMarks":[0,2,3]},{"id":"difference-3","verbatim":"Difference 3","marks":3,"permittedMarks":[0,2,3]}] },
+    { id: "differences-3-x-3", kind: "criterion", verbatim: "Three differences 3 x 3 marks", marks: 9, contextNote: "If the answer contains no direct or implied reference to the source(s), award 2 marks max. per point.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"difference-1","verbatim":"Difference 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"difference-2","verbatim":"Difference 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"difference-3","verbatim":"Difference 3","marks":3,"permittedMarks":[0,1,2,3]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2840,7 +2840,7 @@ export const CARDS: SecCard[] = [
                             0.091,
                             0.152,
                             0.916,
-                            0.594
+                            0.613
                       ]
                 }
           ],
@@ -3078,7 +3078,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using Source 1, explain how you know that each leader was either for or against Home Rule.\nH. H. Asquith:\nEdward Carson:\nJohn Redmond:",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "valid-point-each-leader", kind: "criterion", verbatim: "One valid point for each leader 3 x 3 marks", marks: 9, contextNote: "If the answer contains no direct or implied reference to the source, award 2 marks max. per point.", permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"leader-1","verbatim":"Leader 1","marks":3,"permittedMarks":[0,2,3]},{"id":"leader-2","verbatim":"Leader 2","marks":3,"permittedMarks":[0,2,3]},{"id":"leader-3","verbatim":"Leader 3","marks":3,"permittedMarks":[0,2,3]}] },
+    { id: "valid-point-each-leader", kind: "criterion", verbatim: "One valid point for each leader 3 x 3 marks", marks: 9, contextNote: "If the answer contains no direct or implied reference to the source, award 2 marks max. per point.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"leader-1","verbatim":"Leader 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"leader-2","verbatim":"Leader 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"leader-3","verbatim":"Leader 3","marks":3,"permittedMarks":[0,1,2,3]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3145,7 +3145,7 @@ export const CARDS: SecCard[] = [
                             0.091,
                             0.127,
                             0.916,
-                            0.311
+                            0.318
                       ]
                 }
           ],
@@ -3181,7 +3181,7 @@ export const CARDS: SecCard[] = [
                             0.091,
                             0.127,
                             0.916,
-                            0.311
+                            0.318
                       ]
                 }
           ],
@@ -3436,7 +3436,7 @@ export const CARDS: SecCard[] = [
     questionText: "What was life like on a collective farm, according to Source 1? Support your points with evidence from the source.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "award-3-marks-each", kind: "criterion", verbatim: "Award 3 marks each to two valid points", marks: 6, contextNote: "Answer could refer to people working together in a co-operative manner, plentiful harvest, horse-power and machinery, children having a picnic, etc.\nIf the answer contains no direct or implied reference to the source, award 2 marks max. per point.", permittedMarks: [0,2,3,4,5,6], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,2,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,2,3]}] },
+    { id: "award-3-marks-each", kind: "criterion", verbatim: "Award 3 marks each to two valid points", marks: 6, contextNote: "Answer could refer to people working together in a co-operative manner, plentiful harvest, horse-power and machinery, children having a picnic, etc.\nIf the answer contains no direct or implied reference to the source, award 2 marks max. per point.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,1,2,3]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3471,7 +3471,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the eye-witness in Source 2 describe the villagers who came into Kharkiv?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "award-3-marks-valid", kind: "criterion", verbatim: "Award 3 marks to one valid point", marks: 3, contextNote: "Answer could refer to famine, starvation, etc.\nIf the answer contains no direct or implied reference to the source, award 2 marks max. per point.", permittedMarks: [0,2,3] },
+    { id: "award-3-marks-valid", kind: "criterion", verbatim: "Award 3 marks to one valid point", marks: 3, contextNote: "Answer could refer to famine, starvation, etc.\nIf the answer contains no direct or implied reference to the source, award 2 marks max. per point." },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3487,7 +3487,7 @@ export const CARDS: SecCard[] = [
                             0.091,
                             0.543,
                             0.916,
-                            0.703
+                            0.72
                       ]
                 }
           ],
@@ -3738,6 +3738,1195 @@ export const CARDS: SecCard[] = [
     { id: "clear-identification-personality-issue", kind: "criterion", verbatim: "Clear identification of personality, issue or event", marks: 3 },
     { id: "tick-yes-no", kind: "criterion", verbatim: "Tick for yes or no", marks: 3 },
     { id: "explanation-opinion", kind: "anyN", verbatim: "Explanation of opinion", marks: 9, contextNote: "Award 3 marks for each valid point to a maximum of nine marks.\nPoints should relate the personality, issue or event to the concept of change.\nNarrative accounts which make no reference to the concept of change should be capped at 3 marks.", openList: true, group: {"claimMax":3,"perOption":3,"options":[],"unlistedAnswersOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q1-a", topicId: "jc-history-0-8", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-match-each-item-correct-photograph-number",
+    section: "Q1", questionRef: "2023 CL Q1(a)",
+    stem: "During the period 85-370 AD, Vindolanda was the site of a Roman fort near Hadrian’s Wall in the north of England. It is now an important archaeological site.\nLook at the photographs of six items found at Vindolanda and answer the questions which follow.",
+    questionText: "Match each item with the correct photograph number.\nA lady’s shoe\nAn iron key\nA wooden writing tablet\nA human jawbone, including teeth\nA bone sword handle\nA leather tent panel",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "ladys-shoe", kind: "point", verbatim: "A lady’s shoe — 3", marks: 3 },
+    { id: "iron-key", kind: "point", verbatim: "An iron key — 4", marks: 3 },
+    { id: "wooden-writing-tablet", kind: "point", verbatim: "A wooden writing tablet — 2", marks: 3 },
+    { id: "human-jawbone-including-teeth", kind: "point", verbatim: "A human jawbone, including teeth — 6", marks: 3 },
+    { id: "bone-sword-handle", kind: "point", verbatim: "A bone sword handle — 1", marks: 3 },
+    { id: "leather-tent-panel", kind: "point", verbatim: "A leather tent panel — 5", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Photographs",
+          "title": "Photographs of six items found at Vindolanda",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.091,
+                            0.154,
+                            0.916,
+                            0.565
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q1-b", topicId: "jc-history-0-8", conceptId: "jc-history-meant-term-artefact",
+    section: "Q1", questionRef: "2023 CL Q1(b)",
+    stem: "During the period 85-370 AD, Vindolanda was the site of a Roman fort near Hadrian’s Wall in the north of England. It is now an important archaeological site.",
+    questionText: "What is meant by the term ‘artefact’?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer-must-refer-man", kind: "criterion", verbatim: "Answer must refer to man-made and/or used by people in the past", marks: 3, route: "a" },
+    { id: "answer-such-as-item", kind: "criterion", verbatim: "Answer such as “item found by an archaeologist”", marks: 1, route: "b", alone: true },
+    { id: "named-artefact-e-g", kind: "criterion", verbatim: "A named artefact (e.g. tool/weapon), without explanation", marks: 1, route: "c", alone: true },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q1-c", topicId: "jc-history-0-8", conceptId: "jc-history-information-might-archaeologist-learn-dna-analysis",
+    section: "Q1", questionRef: "2023 CL Q1(c)",
+    stem: "During the period 85-370 AD, Vindolanda was the site of a Roman fort near Hadrian’s Wall in the north of England. It is now an important archaeological site.\nLook at the photographs of six items found at Vindolanda and answer the questions which follow.",
+    questionText: "What information might an archaeologist learn from DNA analysis of the human jawbone?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "look-different-points-3", kind: "anyN", verbatim: "Look for two different points: 3 marks + 3 marks", marks: 6, openList: true, group: {"claimMax":2,"perOption":3,"options":["Where the person came from","movements of human populations","relationship to other people","the person’s sex","the person’s appearance such as hair colour/ eye colour/ skin colour","medical conditions","age of the individual","diet"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Photographs",
+          "title": "Photographs of six items found at Vindolanda",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.091,
+                            0.154,
+                            0.916,
+                            0.565
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q1-d", topicId: "jc-history-0-8", conceptId: "jc-history-different-methods-used-date-items-found",
+    section: "Q1", questionRef: "2023 CL Q1(d)",
+    stem: "During the period 85-370 AD, Vindolanda was the site of a Roman fort near Hadrian’s Wall in the north of England. It is now an important archaeological site.",
+    questionText: "Name and explain two different methods used to date items found during archaeological excavations.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "identification-dating-method-2", kind: "anyN", verbatim: "Name/identification of dating method: 2 x 3 marks", marks: 6, contextNote: "Dating methods may include carbon-14/radiocarbon dating; stratigraphy; tree-ring dating/dendrochronology; seriation, etc.", openList: true, group: {"claimMax":2,"perOption":3,"options":["carbon-14/radiocarbon dating","stratigraphy","tree-ring dating/dendrochronology","seriation"]} },
+    { id: "explanation-dating-method", kind: "criterion", verbatim: "Explanation of dating method", marks: 6, contextNote: "Mark the quality of the explanation on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"method-1","verbatim":"Method 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"method-2","verbatim":"Method 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q1-e-f", topicId: "jc-history-2-0", additionalTopicIds: ["jc-history-0-6"], conceptId: "jc-history-ancient-medieval-civilisation-studied-junior-cycle",
+    section: "Q1", questionRef: "2023 CL Q1(e)–(f)",
+    stem: "During the period 85-370 AD, Vindolanda was the site of a Roman fort near Hadrian’s Wall in the north of England. It is now an important archaeological site.",
+    questionText: "(e) Name the ancient or medieval civilisation you studied for your Junior Cycle History course. Describe three important achievements of the civilisation you studied.\n(f) In your opinion, which of these achievements had the greatest impact on later history? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "civilisation", kind: "criterion", verbatim: "Name of civilisation", marks: 3 },
+    { id: "important-achievements", kind: "criterion", verbatim: "Three important achievements", marks: 9, contextNote: "Mark the quality of each point on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant\nAn achievement named without description: 1 mark max.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"achievement-1","verbatim":"Achievement 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"achievement-2","verbatim":"Achievement 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"achievement-3","verbatim":"Achievement 3","marks":3,"permittedMarks":[0,1,2,3]}] },
+    { id: "answer-should-show-ability", kind: "criterion", verbatim: "Answer should show ability to select an achievement and justify the choice in the light of later developments/events.", marks: 6, contextNote: "Mark the quality of the answer as a whole on a sliding scale out of 6 marks:\n6 marks = excellent\n4 marks = good/very good\n2 marks = poor/fair\n0 marks = no merit/incorrect/invalid\nAn achievement named without explanation: 1 mark max.", permittedMarks: [0,1,2,3,4,5,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q2-a", topicId: "jc-history-2-3", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-evidence-image-shows-john-tetzel-monk",
+    section: "Q2", questionRef: "2023 CL Q2(a)",
+    stem: "Answer the following questions which deal with the Reformation.\nThis woodcut shows the indulgence seller, John Tetzel, on horseback. He travelled around Germany in 1517 raising money for the rebuilding of St. Peter’s Basilica in Rome.",
+    questionText: "What evidence in the image shows that John Tetzel was a monk?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer-could-refer", kind: "anyN", verbatim: "Answer could refer to one of the following:", marks: 3, contextNote: "Do not accept that he has a bell or is on horseback.", group: {"claimMax":1,"perOption":3,"options":["Tetzel’s tonsure/monk’s hair cut","Tetzel’s habit/monk’s clothing","There is a dove above his head","He carries a letter of indulgence","Reference to “Dominicanus” from the Latin inscription"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Woodcut",
+          "title": "Woodcut: the indulgence seller, John Tetzel, on horseback",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.218,
+                            0.176,
+                            0.781,
+                            0.591
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q2-b", topicId: "jc-history-2-3", conceptId: "jc-history-last-lines-german-rhyme-left-hand",
+    section: "Q2", questionRef: "2023 CL Q2(b)",
+    stem: "Answer the following questions which deal with the Reformation.\nThis woodcut shows the indulgence seller, John Tetzel, on horseback. He travelled around Germany in 1517 raising money for the rebuilding of St. Peter’s Basilica in Rome.",
+    questionText: "The last two lines of the German rhyme on the left-hand side of the woodcut are:\nAs soon as the gold in the basin rings,\nAt once the soul to Heaven springs.\nAccording to the rhyme, how could souls get to Heaven?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "they-can-pay-gold", kind: "point", verbatim: "They can pay (with gold) to get into Heaven.", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Woodcut",
+          "title": "Woodcut: the indulgence seller, John Tetzel, on horseback",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.218,
+                            0.176,
+                            0.781,
+                            0.591
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q2-c", topicId: "jc-history-2-3", conceptId: "jc-history-write-account-religious-reformer-studied-junior",
+    section: "Q2", questionRef: "2023 CL Q2(c)",
+    stem: "Answer the following questions which deal with the Reformation.",
+    questionText: "Write an account of the religious reformer you studied for your Junior Cycle History course.\nYour answer could include details such as:\n• the main actions of the reformer\n• the religious beliefs of the reformer\n• changes introduced by the reformer",
+    tariffModel: {"kind":"fixed"}, totalMarks: 21,
+    rows: [
+    { id: "reformer", kind: "criterion", verbatim: "Name of reformer", marks: 3 },
+    { id: "award-3-marks-each", kind: "anyN", verbatim: "Award 3 marks to each of the following to a maximum of 18 marks. • a key point related to the reformer’s actions/beliefs/reforms, etc. • a development of a key point offering new information", marks: 18, contextNote: "Do not award marks for biographical information unrelated to religious reform.\nBackground information about abuses in the Catholic Church: 3 marks max.", openList: true, group: {"claimMax":6,"perOption":3,"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q3-a", topicId: "jc-history-1-2", conceptId: "jc-history-terms-list-below-has-been-matched",
+    section: "Q3", questionRef: "2023 CL Q3(a)",
+    stem: "Answer the following questions which deal with the Great Famine in Ireland.",
+    questionText: "One of the terms from the list below has been matched with an explanation in the table. Match six other terms with explanations in the table below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "6-x-3-marks", kind: "anyN", verbatim: "6 x 3 marks", marks: 18, contextNote: "(Do not award marks for 5 = Arrears.)", group: {"claimMax":6,"perOption":3,"options":["1 = Subdivision","2 = Monoculture","3 = Blight","4 = Famine","6 = Eviction","7 = Absentee landlord","8 = Laissez-faire","9 = Workhouse","10 = Emigration"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Terms and explanations",
+          "title": "Terms and explanations: the list and table printed with part (a)",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.134,
+                            0.182,
+                            0.916,
+                            0.819
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q3-b", topicId: "jc-history-1-2", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-countries-apart-ireland-affected-potato-blight",
+    section: "Q3", questionRef: "2023 CL Q3(b)",
+    stem: "Answer the following questions which deal with the Great Famine in Ireland.\nStudy the map below which shows the spread of potato blight in Europe, June - September, 1845.",
+    questionText: "Name two countries, apart from Ireland, which were affected by the potato blight.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "england-belgium-named-map", kind: "anyN", verbatim: "England and Belgium are named on the map.", marks: 6, contextNote: "Accept other countries such as France, Netherlands, Germany, Denmark, Sweden, Norway, Poland, Scotland, Wales, etc.", openList: true, group: {"claimMax":2,"perOption":3,"options":["England","Belgium","France","Netherlands","Germany","Denmark","Sweden","Norway","Poland","Scotland","Wales"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Map",
+          "title": "Map: the spread of potato blight in Europe, June - September, 1845",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.151,
+                            0.095,
+                            0.85,
+                            0.574
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q3-c", topicId: "jc-history-1-2", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-around-cities-blight-recorded-june-1845",
+    section: "Q3", questionRef: "2023 CL Q3(c)",
+    stem: "Answer the following questions which deal with the Great Famine in Ireland.\nStudy the map below which shows the spread of potato blight in Europe, June - September, 1845.",
+    questionText: "Around what two cities was the blight recorded in June 1845?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "brussels", kind: "point", verbatim: "Brussels", marks: 3 },
+    { id: "frankfurt", kind: "point", verbatim: "Frankfurt", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Map",
+          "title": "Map: the spread of potato blight in Europe, June - September, 1845",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.151,
+                            0.095,
+                            0.85,
+                            0.574
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q3-d", topicId: "jc-history-1-2", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-where-date-blight-first-recorded-ireland",
+    section: "Q3", questionRef: "2023 CL Q3(d)",
+    stem: "Answer the following questions which deal with the Great Famine in Ireland.\nStudy the map below which shows the spread of potato blight in Europe, June - September, 1845.",
+    questionText: "Where, and on what date, was the blight first recorded in Ireland?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "botanic-gardens-glasnevin-dublin", kind: "criterion", verbatim: "“Botanic Gardens” and/or “Glasnevin, Dublin”", marks: 3, contextNote: "Answer stating “Dublin” only: 1 mark", permittedMarks: [0,1,3] },
+    { id: "20th-august-1845", kind: "criterion", verbatim: "20th August 1845", marks: 3, contextNote: "20th August: 1 mark", permittedMarks: [0,1,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Map",
+          "title": "Map: the spread of potato blight in Europe, June - September, 1845",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.151,
+                            0.095,
+                            0.85,
+                            0.574
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q3-e", topicId: "jc-history-0-2", additionalTopicIds: ["jc-history-1-2"], conceptId: "jc-history-advantage-showing-information-about-potato-blight",
+    section: "Q3", questionRef: "2023 CL Q3(e)",
+    stem: "Answer the following questions which deal with the Great Famine in Ireland.\nStudy the map below which shows the spread of potato blight in Europe, June - September, 1845.",
+    questionText: "Explain one advantage of showing information about the potato blight on a map rather than describing the same information in a written paragraph.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answers-may-refer-visual", kind: "criterion", verbatim: "Answers may refer to the visual impact of seeing information at a glance, the value of colour coding/labels, the realisation that potato blight affected most of Europe but did not cause widespread famine apart from in Ireland, etc.", marks: 6, contextNote: "Answers may also say that a paragraph explaining the same information would need a lot of technicalities such as names of places, dates, distances, etc.\nMark the quality of the answer as a whole on a sliding scale out of 6 marks:\n6 marks = excellent\n4 marks = good/very good\n2 marks = poor/fair\n0 marks = no merit/incorrect/invalid\nIf the answer does not state or imply a comparison between a map and a written paragraph, award 4 marks max.", permittedMarks: [0,1,2,3,4,5,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Map",
+          "title": "Map: the spread of potato blight in Europe, June - September, 1845",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.151,
+                            0.095,
+                            0.85,
+                            0.574
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q3-f", topicId: "jc-history-1-2", additionalTopicIds: ["jc-history-0-4"], conceptId: "jc-history-consequences-famine",
+    section: "Q3", questionRef: "2023 CL Q3(f)",
+    stem: "Answer the following questions which deal with the Great Famine in Ireland.",
+    questionText: "What were four consequences of the Famine?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "consequences-famine-4-x", kind: "anyN", verbatim: "Four consequences of the Famine 4 x 3 marks", marks: 12, contextNote: "Answers may refer to consequences at local, national and/or international level. Accept points which explain a consequence of the Famine at parish/town or county level, or among Irish Famine emigrants and their descendants overseas, etc.\nLook for accurate, factual information to award full 3 marks, e.g.,\n“One million people died” = 3 marks\n“Many people died” = 1 mark", openList: true, group: {"claimMax":4,"perOption":3,"options":[],"unlistedAnswersOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q4-a", topicId: "jc-history-1-5", conceptId: "jc-history-1-impact-enemy-shelling-gpo-thursday",
+    section: "Q4", questionRef: "2023 CL Q4(a)",
+    stem: "The following two sources relate to the Easter Rising which started on Monday 24th April, 1916.\nStudy the sources and answer the questions which follow.",
+    questionText: "According to Source 1, what was the impact of enemy shelling on the GPO on Thursday?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answers-may-refer-no", kind: "anyN", verbatim: "Answers may refer to no direct hit/ heat from burning buildings/ window fortifications had to be kept wet / men stained with soot/ scalded by steam/ scorched by fire.", marks: 4, contextNote: "Any two points: 2 marks + 2 marks", group: {"claimMax":2,"perOption":2,"options":["no direct hit","heat from burning buildings","window fortifications had to be kept wet","men stained with soot","scalded by steam","scorched by fire"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 1",
+          "title": "Source 1: an account by a member of the Irish Volunteers who was in the GPO (General Post Office) during the Easter Rising.",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084,
+                            0.162,
+                            0.916,
+                            0.41
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q4-b", topicId: "jc-history-1-5", conceptId: "jc-history-1-did-volunteers-evacuate-gpo-friday",
+    section: "Q4", questionRef: "2023 CL Q4(b)",
+    stem: "The following two sources relate to the Easter Rising which started on Monday 24th April, 1916.\nStudy the sources and answer the questions which follow.",
+    questionText: "According to Source 1, why did the Volunteers evacuate the GPO on Friday evening?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answers-may-refer-shells", kind: "anyN", verbatim: "Answers may refer to shells hitting the GPO/ fires breaking out/ front became a roaring furnace/ position became impossible.", marks: 4, contextNote: "Any two points: 2 marks + 2 marks", group: {"claimMax":2,"perOption":2,"options":["shells hitting the GPO","fires breaking out","front became a roaring furnace","position became impossible"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 1",
+          "title": "Source 1: an account by a member of the Irish Volunteers who was in the GPO (General Post Office) during the Easter Rising.",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084,
+                            0.162,
+                            0.916,
+                            0.41
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q4-c", topicId: "jc-history-0-0", additionalTopicIds: ["jc-history-1-5"], conceptId: "jc-history-1-primary-secondary-reason-answer",
+    section: "Q4", questionRef: "2023 CL Q4(c)",
+    stem: "The following two sources relate to the Easter Rising which started on Monday 24th April, 1916.\nStudy the sources and answer the questions which follow.",
+    questionText: "Is Source 1 a primary source or a secondary source? Give a reason for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "primary", kind: "point", verbatim: "Primary source", marks: 3 },
+    { id: "reason", kind: "criterion", verbatim: "Reason", marks: 3, contextNote: "Mark the quality of the reason on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant\nReason could be that it was written by a member of the Irish Volunteers who was in the GPO at the time of the Rising/ that the writer took a direct part in the events of 1916/ that he refers to “our” position in the GPO, etc.", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 1",
+          "title": "Source 1: an account by a member of the Irish Volunteers who was in the GPO (General Post Office) during the Easter Rising.",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084,
+                            0.162,
+                            0.916,
+                            0.41
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q4-d", topicId: "jc-history-0-0", additionalTopicIds: ["jc-history-1-5","jc-history-0-2"], conceptId: "jc-history-relation-events-at-gpo-during-1916",
+    section: "Q4", questionRef: "2023 CL Q4(d)",
+    stem: "The following two sources relate to the Easter Rising which started on Monday 24th April, 1916.\nStudy the sources and answer the questions which follow.",
+    questionText: "In relation to events at the GPO during the 1916 Rising, what are two ways in which the visual evidence from Source 2 supports the written evidence in Source 1?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "award-marks-answers-make", kind: "criterion", verbatim: "Award marks to answers which make or imply a direct link between the two sources:", marks: 6, contextNote: "Mark each point out of a sliding scale of 3 marks: 3 marks + 3 marks\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant\n• The blackened walls of the GPO shown in the photograph/Source 2 are evidence of the fire described in Source 1 where it says “the building was alight in every quarter”.\n• Source 1 describes shells pouring into the building. Source 2 shows daylight through the top windows because the roof had been destroyed.\n• The piles of rubble in the street are evidence of the damage caused by the shells.\nIf no link is stated/implied, max. 1 mark for each point.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 1",
+          "title": "Source 1: an account by a member of the Irish Volunteers who was in the GPO (General Post Office) during the Easter Rising.",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084,
+                            0.162,
+                            0.916,
+                            0.41
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Source 2",
+                "title": "Source 2: a photograph of the GPO after the Rising had ended.",
+                "pages": [
+                      12
+                ],
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.091,
+                                  0.431,
+                                  0.916,
+                                  0.84
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q4-e", topicId: "jc-history-0-2", additionalTopicIds: ["jc-history-1-5"], conceptId: "jc-history-apart-rising-else-can-2-tell",
+    section: "Q4", questionRef: "2023 CL Q4(e)",
+    stem: "The following two sources relate to the Easter Rising which started on Monday 24th April, 1916.\nStudy the sources and answer the questions which follow.",
+    questionText: "Apart from the Rising, what else can Source 2 tell us about life in Dublin in 1916?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "look-2-points", kind: "criterion", verbatim: "Look for 2 points.", marks: 6, contextNote: "Answers may refer to clothing, trams/transport, architecture/monument (Nelson’s Pillar), etc.\nMark each point out of a sliding scale of 3 marks: 3 marks + 3 marks\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 2",
+          "title": "Source 2: a photograph of the GPO after the Rising had ended.",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.091,
+                            0.431,
+                            0.916,
+                            0.84
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q4-f", topicId: "jc-history-1-5", conceptId: "jc-history-leaders-who-signed-1916-proclamation-independence",
+    section: "Q4", questionRef: "2023 CL Q4(f)",
+    questionText: "Name two leaders who signed the 1916 Proclamation of Independence.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "names-signatories-3-marks", kind: "anyN", verbatim: "Names of two signatories: 3 marks + 3 marks", marks: 6, group: {"claimMax":2,"perOption":3,"options":["Thomas J. (Tom) Clarke","Seán Mac Diarmada","Thomas Mac Donagh","P.H. Pearse","Éamonn Ceannt","James Connolly","Joseph Plunkett"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q4-g", topicId: "jc-history-1-5", additionalTopicIds: ["jc-history-0-4"], conceptId: "jc-history-consequences-1916-rising",
+    section: "Q4", questionRef: "2023 CL Q4(g)",
+    questionText: "Explain two consequences of the 1916 Rising.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "consequences-named-identified-3", kind: "anyN", verbatim: "Two consequences named/identified 3 marks + 3 marks", marks: 6, openList: true, group: {"claimMax":2,"perOption":3,"options":[],"unlistedAnswersOnly":true} },
+    { id: "explanations", kind: "criterion", verbatim: "Explanations", marks: 6, contextNote: "Mark the quality of each explanation out of a sliding scale of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant\nReward answers which link the 1916 Rising or people involved in it to later developments in Irish history. Answers may refer to immediate or more long term consequences.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"consequence-1","verbatim":"Consequence 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"consequence-2","verbatim":"Consequence 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q5-a", topicId: "jc-history-2-7", additionalTopicIds: ["jc-history-0-4"], conceptId: "jc-history-main-causes-world-war-studied",
+    section: "Q5", questionRef: "2023 CL Q5(a)",
+    stem: "Answer the questions that follow in relation to World War I or World War II.\nDid you study World War I or World War II? Tick (✓) one of the following:\nWorld War I\nWorld War II",
+    questionText: "What were the main causes of the World War you studied?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "award-3-marks-each", kind: "anyN", verbatim: "Award 3 marks to each of the following to a maximum of 12 marks. • a key point related to a cause of the war studied by the candidate • a development of a key point offering new information", marks: 12, openList: true, group: {"claimMax":4,"perOption":3,"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q5-b", topicId: "jc-history-2-7", additionalTopicIds: ["jc-history-0-3"], conceptId: "jc-history-make-list-important-events-during-world",
+    section: "Q5", questionRef: "2023 CL Q5(b)",
+    stem: "Answer the questions that follow in relation to World War I or World War II.\nDid you study World War I or World War II? Tick (✓) one of the following:\nWorld War I\nWorld War II",
+    questionText: "Make a list of four important events during the World War you studied and write them down in chronological order. (Dates not required.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "names-important-events-4", kind: "anyN", verbatim: "Names of four important events: 4 x 2 marks", marks: 8, openList: true, group: {"claimMax":4,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    { id: "correct-chronological-order-4", kind: "criterion", verbatim: "Correct chronological order: 4 x 2 marks", marks: 8, contextNote: "At least two events must be listed to award marks for chronological order.", permittedMarks: [0,2,4,6,8] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q5-c", topicId: "jc-history-2-7", additionalTopicIds: ["jc-history-2-6"], conceptId: "jc-history-briefly-developments-warfare-during-world-war",
+    section: "Q5", questionRef: "2023 CL Q5(c)",
+    stem: "Answer the questions that follow in relation to World War I or World War II.\nDid you study World War I or World War II? Tick (✓) one of the following:\nWorld War I\nWorld War II",
+    questionText: "Briefly, explain two developments in warfare during the World War you studied. Your answer could refer to weapons, transport, and/or communications, etc.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "mark-each-point-out", kind: "criterion", verbatim: "Mark each point out of a sliding scale of 3 marks: 3 marks + 3 marks", marks: 6, contextNote: "3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"development-1","verbatim":"Development 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"development-2","verbatim":"Development 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q5-d", topicId: "jc-history-2-7", conceptId: "jc-history-select-country-involved-world-war-studied",
+    section: "Q5", questionRef: "2023 CL Q5(d)",
+    stem: "Answer the questions that follow in relation to World War I or World War II.\nDid you study World War I or World War II? Tick (✓) one of the following:\nWorld War I\nWorld War II",
+    questionText: "Select one country which was involved in the World War you studied. In what ways did the war affect the lives of people in that country?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "country", kind: "criterion", verbatim: "Name of country", marks: 3 },
+    { id: "award-3-marks-each", kind: "anyN", verbatim: "Award 3 marks to each of the following to a maximum of 15 marks. • a key point related to how the war affected people in the country • a development of a key point offering new information", marks: 15, openList: true, group: {"claimMax":5,"perOption":3,"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q6-a", topicId: "jc-history-2-9", conceptId: "jc-history-age-tomi-reichental-when-he-transported",
+    section: "Q6", questionRef: "2023 CL Q6(a)",
+    stem: "Tomi Reichental was born in Slovakia in 1935. He came to live in Ireland in 1959. In his autobiography, I Was a Boy in Belsen, he describes how his family was transported to the Bergen-Belsen concentration camp in 1944.",
+    questionText: "What age was Tomi Reichental when he was transported to Bergen-Belsen in 1944?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "aged-8-9", kind: "point", verbatim: "Aged 8 or 9", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q6-b", topicId: "jc-history-2-9", conceptId: "jc-history-hardships-did-reichental-family-endure-their",
+    section: "Q6", questionRef: "2023 CL Q6(b)",
+    stem: "Tomi Reichental was born in Slovakia in 1935. He came to live in Ireland in 1959. In his autobiography, I Was a Boy in Belsen, he describes how his family was transported to the Bergen-Belsen concentration camp in 1944.\nRead the extract below and answer the questions which follow.",
+    questionText: "What hardships did the Reichental family endure on their way to Bergen-Belsen?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "look-points-3-marks", kind: "anyN", verbatim: "Look for two points: 3 marks + 3 marks", marks: 6, group: {"claimMax":2,"perOption":3,"options":["being in a cattle carriage/box on wheels","overcrowding","bucket as toilet","no longer treated as citizens or human beings","7-day journey"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Extract",
+          "title": "Extract from I Was a Boy in Belsen, by Tomi Reichental",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.091,
+                            0.182,
+                            0.916,
+                            0.564
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q6-c", topicId: "jc-history-2-9", conceptId: "jc-history-frightened-tomi-reichental-when-train-stopped",
+    section: "Q6", questionRef: "2023 CL Q6(c)",
+    stem: "Tomi Reichental was born in Slovakia in 1935. He came to live in Ireland in 1959. In his autobiography, I Was a Boy in Belsen, he describes how his family was transported to the Bergen-Belsen concentration camp in 1944.\nRead the extract below and answer the questions which follow.",
+    questionText: "What frightened Tomi Reichental when the train stopped?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "look-points-3-marks", kind: "anyN", verbatim: "Look for two points: 3 marks + 3 marks", marks: 6, group: {"claimMax":2,"perOption":3,"options":["screaming and shouting by the German voices","the relentless barking [of dogs]","the bright light"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Extract",
+          "title": "Extract from I Was a Boy in Belsen, by Tomi Reichental",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.091,
+                            0.182,
+                            0.916,
+                            0.564
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q6-d", topicId: "jc-history-0-0", additionalTopicIds: ["jc-history-2-9"], conceptId: "jc-history-i-boy-belsen-tomi-reichental-autobiography",
+    section: "Q6", questionRef: "2023 CL Q6(d)",
+    stem: "Tomi Reichental was born in Slovakia in 1935. He came to live in Ireland in 1959. In his autobiography, I Was a Boy in Belsen, he describes how his family was transported to the Bergen-Belsen concentration camp in 1944.",
+    questionText: "I was a Boy in Belsen by Tomi Reichental is an autobiography. What is the difference between a biography and an autobiography?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "look-explanation-biography-autobiography", kind: "criterion", verbatim: "Look for explanation of biography and autobiography: 3 marks + 3 marks", marks: 6, contextNote: "Answers referring only to biography or only to autobiography: max. 3 marks", permittedMarks: [0,3,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q6-e", topicId: "jc-history-2-9", additionalTopicIds: ["jc-history-0-6"], conceptId: "jc-history-towards-end-book-tomi-reichental-writes",
+    section: "Q6", questionRef: "2023 CL Q6(e)",
+    stem: "Tomi Reichental was born in Slovakia in 1935. He came to live in Ireland in 1959. In his autobiography, I Was a Boy in Belsen, he describes how his family was transported to the Bergen-Belsen concentration camp in 1944.",
+    questionText: "Towards the end of his book Tomi Reichental writes that as one of the last Holocaust survivors he has a ‘moral duty’ to tell his story. Suggest two reasons why it is important that his story should be told.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "reasons", kind: "criterion", verbatim: "Two reasons", marks: 6, contextNote: "Mark each reason out of a sliding scale of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant\nAccept points such as the importance of the Holocaust in history; he is a survivor/primary source who bears witness; to remember those who died; to counteract Holocaust denial, etc.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q6-f", topicId: "jc-history-2-9", conceptId: "jc-history-meant-term-holocaust",
+    section: "Q6", questionRef: "2023 CL Q6(f)",
+    stem: "Tomi Reichental was born in Slovakia in 1935. He came to live in Ireland in 1959. In his autobiography, I Was a Boy in Belsen, he describes how his family was transported to the Bergen-Belsen concentration camp in 1944.",
+    questionText: "What is meant by the term, ‘the Holocaust’?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "organised-murder-6-million", kind: "criterion", verbatim: "The organised murder of 6 million Jewish people by the Nazis during World War II.", marks: 3, contextNote: "Mark the answer out of a sliding scale of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant", permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q6-g", topicId: "jc-history-2-9", additionalTopicIds: ["jc-history-2-8"], conceptId: "jc-history-apart-jewish-people-europe-other-groups",
+    section: "Q6", questionRef: "2023 CL Q6(g)",
+    stem: "Tomi Reichental was born in Slovakia in 1935. He came to live in Ireland in 1959. In his autobiography, I Was a Boy in Belsen, he describes how his family was transported to the Bergen-Belsen concentration camp in 1944.",
+    questionText: "Apart from Jewish people in Europe, name two other groups of people who were targeted for persecution by the Nazis and explain why the Nazis persecuted them.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "other-groups-named-3", kind: "anyN", verbatim: "Two other groups named: 3 marks + 3 marks", marks: 6, openList: true, group: {"claimMax":2,"perOption":3,"options":["the Roma people","disabled people","gay people","Jehovah’s Witnesses","political enemies","pacifists","Slavic people"]} },
+    { id: "explanations", kind: "criterion", verbatim: "Explanations", marks: 6, contextNote: "Mark each explanation out of a sliding scale of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"group-1","verbatim":"Group 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"group-2","verbatim":"Group 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q7-a", topicId: "jc-history-1-9", conceptId: "jc-history-task-did-malcolm-sutton-begin-working",
+    section: "Q7", questionRef: "2023 CL Q7(a)",
+    stem: "The Northern Ireland Troubles led to the death of more than 3,500 people.\nRead this report and answer the questions which follow.",
+    questionText: "What task did Malcolm Sutton begin working on in 1984?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "documenting-deaths-during-troubles", kind: "point", verbatim: "Documenting deaths during the Troubles", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Report",
+          "title": "Report: Malcolm Sutton’s record of deaths in the Troubles",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.084,
+                            0.144,
+                            0.916,
+                            0.331
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q7-b", topicId: "jc-history-0-9", additionalTopicIds: ["jc-history-1-9"], conceptId: "jc-history-sutton-used-many-difference-sources-research",
+    section: "Q7", questionRef: "2023 CL Q7(b)",
+    stem: "The Northern Ireland Troubles led to the death of more than 3,500 people.\nRead this report and answer the questions which follow.",
+    questionText: "Sutton used many difference sources in his research. What is one piece of evidence he could have found in each of two of the following to help him with his work?\n• Library\n• Cemetery\n• Court records\n• Aerial survey maps",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "example-evidence-each-sources", kind: "anyN", verbatim: "Example of evidence from each of two sources: 3 marks + 3 marks", marks: 6, openList: true, group: {"claimMax":2,"perOption":3,"options":["Library: newspaper accounts of deaths/books providing factual details about deaths during the Troubles.","Cemetery: names, dates of birth/death, names of family members, etc. on headstones.","Court records: details about who carried out the killings, how/why the killings took place.","Aerial survey maps: could help to explain how an ambush was carried out/ could show the distance between places/events."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Report",
+          "title": "Report: Malcolm Sutton’s record of deaths in the Troubles",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.084,
+                            0.144,
+                            0.916,
+                            0.331
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q7-c", topicId: "jc-history-1-9", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-many-civilians-killed-during-troubles-table",
+    section: "Q7", questionRef: "2023 CL Q7(c)",
+    stem: "The Northern Ireland Troubles led to the death of more than 3,500 people.\nThe tables below relate to deaths in the Northern Ireland Troubles from 1969 to 2001.\nUse the information to answer the questions which follow.",
+    questionText: "How many civilians were killed during the Troubles, according to Table 1?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "1840-civilians", kind: "point", verbatim: "1840 civilians", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Tables",
+          "title": "Table 1: Persons killed, and Table 2: Deaths caused by, 1969 to 2001",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.091,
+                            0.115,
+                            0.916,
+                            0.283
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q7-d", topicId: "jc-history-1-9", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-total-number-deaths-caused-loyalist-republican",
+    section: "Q7", questionRef: "2023 CL Q7(d)",
+    stem: "The Northern Ireland Troubles led to the death of more than 3,500 people.\nThe tables below relate to deaths in the Northern Ireland Troubles from 1969 to 2001.\nUse the information to answer the questions which follow.",
+    questionText: "What was the total number of deaths caused by Loyalist and Republican paramilitaries, according to Table 2?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "3084-deaths", kind: "point", verbatim: "3084 deaths", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Tables",
+          "title": "Table 1: Persons killed, and Table 2: Deaths caused by, 1969 to 2001",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.091,
+                            0.115,
+                            0.916,
+                            0.283
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q7-e", topicId: "jc-history-1-9", additionalTopicIds: ["jc-history-0-4"], conceptId: "jc-history-circumstances-contributed-outbreak-conflict-northern-ireland",
+    section: "Q7", questionRef: "2023 CL Q7(e)",
+    stem: "The Northern Ireland Troubles led to the death of more than 3,500 people.",
+    questionText: "What circumstances contributed to the outbreak of conflict in Northern Ireland in the late 1960s?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "mark-each-valid-point", kind: "criterion", verbatim: "Mark each valid point on a sliding scale out of 3 marks:", marks: 12, contextNote: "3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant\nAward 3 marks to each of the following to a maximum of 12 marks.\n• a key point\n• a development of a key point offering new information", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"point-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,1,2,3]},{"id":"point-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q8-a", topicId: "jc-history-0-3", additionalTopicIds: ["jc-history-1-8"], conceptId: "jc-history-many-years-separate-camogie-matches-shown",
+    section: "Q8", questionRef: "2023 CL Q8(a)",
+    stem: "The GAA is an example of a sporting, cultural or social movement that impacted on Irish life.\nExamine the two photographs below and answer the questions which follow.",
+    questionText: "How many years separate the camogie matches shown in the two photographs?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "104-years", kind: "point", verbatim: "104 years", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Photograph 1",
+          "title": "Photograph 1: Camogie match played at Victoria Cross, Cork, in 1915.",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.134,
+                            0.144,
+                            0.865,
+                            0.469
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph 2",
+                "title": "Photograph 2: Camogie match played at Croke Park, Dublin, in 2019.",
+                "pages": [
+                      22
+                ],
+                "regions": [
+                      {
+                            "p": 22,
+                            "r": [
+                                  0.134,
+                                  0.47,
+                                  0.865,
+                                  0.881
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q8-b", topicId: "jc-history-0-5", additionalTopicIds: ["jc-history-1-8","jc-history-0-2"], conceptId: "jc-history-differences-between-camogie-matches-evidence-photographs",
+    section: "Q8", questionRef: "2023 CL Q8(b)",
+    stem: "The GAA is an example of a sporting, cultural or social movement that impacted on Irish life.\nExamine the two photographs below and answer the questions which follow.",
+    questionText: "What are three differences between the two camogie matches? Use evidence from the photographs to support your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "differences-3-x-3", kind: "anyN", verbatim: "Three differences: 3 x 3 marks", marks: 9, contextNote: "Points should include clear reference to one or both photographs.", openList: true, group: {"claimMax":3,"perOption":3,"options":["the players’ clothing","head gear","sponsorship","nature of play","surroundings"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Photograph 1",
+          "title": "Photograph 1: Camogie match played at Victoria Cross, Cork, in 1915.",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.134,
+                            0.144,
+                            0.865,
+                            0.469
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph 2",
+                "title": "Photograph 2: Camogie match played at Croke Park, Dublin, in 2019.",
+                "pages": [
+                      22
+                ],
+                "regions": [
+                      {
+                            "p": 22,
+                            "r": [
+                                  0.134,
+                                  0.47,
+                                  0.865,
+                                  0.881
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q8-c", topicId: "jc-history-0-5", additionalTopicIds: ["jc-history-1-8","jc-history-0-2"], conceptId: "jc-history-continuity-means-things-continue-as-they",
+    section: "Q8", questionRef: "2023 CL Q8(c)",
+    stem: "The GAA is an example of a sporting, cultural or social movement that impacted on Irish life.\nExamine the two photographs below and answer the questions which follow.",
+    questionText: "Continuity means that things continue as they are and don’t change very much. What evidence of continuity exists between the two photographs?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "points-continuity-3-marks", kind: "anyN", verbatim: "Two points of continuity: 3 marks + 3 marks", marks: 6, openList: true, group: {"claimMax":2,"perOption":3,"options":["women’s interest in camogie","spectator interest evident in both photographs","teams differentiated by different tops in both photographs","similar hurleys and sliotars"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Photograph 1",
+          "title": "Photograph 1: Camogie match played at Victoria Cross, Cork, in 1915.",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.134,
+                            0.144,
+                            0.865,
+                            0.469
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Photograph 2",
+                "title": "Photograph 2: Camogie match played at Croke Park, Dublin, in 2019.",
+                "pages": [
+                      22
+                ],
+                "regions": [
+                      {
+                            "p": 22,
+                            "r": [
+                                  0.134,
+                                  0.47,
+                                  0.865,
+                                  0.881
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q8-d", topicId: "jc-history-0-3", additionalTopicIds: ["jc-history-1-8"], conceptId: "jc-history-number-developments-gaa-history-1-7",
+    section: "Q8", questionRef: "2023 CL Q8(d)",
+    stem: "The GAA is an example of a sporting, cultural or social movement that impacted on Irish life.",
+    questionText: "Number the following developments in GAA history from 1 to 7, beginning with the earliest and ending with the most recent.\nIn 1903, a ladies hurling team, known as Keatings, was set up in Dublin. They drew up rules based on hurling and called the game ‘camogie’.\nThe GAA was founded in 1884. — 1\nIn 1974, the Ladies Gaelic Football Association was founded.\nBy 2008, there were 515 camogie clubs and 1,100 ladies football clubs in Ireland and abroad.\nIn 1932, the first all-Ireland camogie final was held.\nToday, women play a significant role in the GAA, but they are still under-represented in sponsorship deals, media attention and at high official level.\nThe Camogie Association was founded in 1905.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "1903-ladies-hurling-team", kind: "point", verbatim: "In 1903, a ladies hurling team, known as Keatings, was set up in Dublin. They drew up rules based on hurling and called the game ‘camogie’. — 2", marks: 3, contextNote: "Do not award marks for number 1." },
+    { id: "1974-ladies-gaelic-football", kind: "point", verbatim: "In 1974, the Ladies Gaelic Football Association was founded. — 5", marks: 3 },
+    { id: "2008-there-515-camogie", kind: "point", verbatim: "By 2008, there were 515 camogie clubs and 1,100 ladies football clubs in Ireland and abroad. — 6", marks: 3 },
+    { id: "1932-first-all-ireland", kind: "point", verbatim: "In 1932, the first all-Ireland camogie final was held. — 4", marks: 3 },
+    { id: "today-women-play-significant", kind: "point", verbatim: "Today, women play a significant role in the GAA, but they are still under-represented in sponsorship deals, media attention and at high official level. — 7", marks: 3 },
+    { id: "camogie-association-founded-1905", kind: "point", verbatim: "The Camogie Association was founded in 1905. — 3", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2023 Common Level — © State Examinations Commission.",
+    id: "jc-history-2023-cl-q8-e-f-g", topicId: "jc-history-1-8", additionalTopicIds: ["jc-history-0-6","jc-history-0-0"], conceptId: "jc-history-sporting-cultural-social-movement-studied-has",
+    section: "Q8", questionRef: "2023 CL Q8(e)–(g)",
+    stem: "The GAA is an example of a sporting, cultural or social movement that impacted on Irish life.",
+    questionText: "(e) Name a sporting, cultural or social movement you studied which has had an impact on Irish life (at local or national level).\n(f) If you were asked to contribute to a history of the movement you studied, name one event you would focus on and explain why this event deserves to be remembered.\n(g) Identify two different sources you would use to find out about this event. Explain how each source could help your research.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 21,
+    rows: [
+    { id: "movement", kind: "criterion", verbatim: "Name of movement", marks: 3 },
+    { id: "event-named", kind: "criterion", verbatim: "Event named", marks: 3 },
+    { id: "explanation-event-deserves-be", kind: "criterion", verbatim: "Explanation of why the event deserves to be remembered", marks: 3, contextNote: "Mark the explanation out of a sliding scale of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant\nAccept answers which deal with personal, local national or international significance.", permittedMarks: [0,1,2,3] },
+    { id: "sources-named-3-marks", kind: "anyN", verbatim: "Two sources named: 3 marks + 3 marks", marks: 6, openList: true, group: {"claimMax":2,"perOption":3,"options":[],"unlistedAnswersOnly":true} },
+    { id: "explanations", kind: "criterion", verbatim: "Explanations", marks: 6, contextNote: "Mark each explanation out of a sliding scale of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"source-1","verbatim":"Source 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"source-2","verbatim":"Source 2","marks":3,"permittedMarks":[0,1,2,3]}] },
     ],
   } as SecCard,
 ];

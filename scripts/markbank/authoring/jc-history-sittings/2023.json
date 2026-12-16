@@ -1,0 +1,1833 @@
+{
+ "questions": {
+  "1": {
+   "stem": [
+    "During the period 85-370 AD, Vindolanda was the site of a Roman fort near Hadrian’s Wall in the north of England. It is now an important archaeological site.",
+    "Look at the photographs of six items found at Vindolanda and answer the questions which follow."
+   ],
+   "schemeTotal": 57,
+   "sources": {
+    "ph": {
+     "kind": "source-illustration",
+     "label": "Photographs",
+     "title": "Photographs of six items found at Vindolanda",
+     "p": 4,
+     "box": [
+      54,
+      130,
+      545,
+      476
+     ]
+    }
+   }
+  },
+  "2": {
+   "stem": [
+    "Answer the following questions which deal with the Reformation.",
+    "This woodcut shows the indulgence seller, John Tetzel, on horseback. He travelled around Germany in 1517 raising money for the rebuilding of St. Peter’s Basilica in Rome."
+   ],
+   "schemeTotal": 27,
+   "sources": {
+    "w": {
+     "kind": "source-illustration",
+     "label": "Woodcut",
+     "title": "Woodcut: the indulgence seller, John Tetzel, on horseback",
+     "p": 7,
+     "box": [
+      130,
+      148,
+      465,
+      498
+     ]
+    }
+   }
+  },
+  "3": {
+   "stem": [
+    "Answer the following questions which deal with the Great Famine in Ireland."
+   ],
+   "schemeTotal": 54,
+   "sources": {
+    "terms": {
+     "kind": "source-illustration",
+     "label": "Terms and explanations",
+     "title": "Terms and explanations: the list and table printed with part (a)",
+     "p": 9,
+     "box": [
+      80,
+      153,
+      545,
+      690
+     ],
+     "inline": true
+    },
+    "map": {
+     "kind": "source-illustration",
+     "label": "Map",
+     "title": "Map: the spread of potato blight in Europe, June - September, 1845",
+     "p": 10,
+     "box": [
+      90,
+      80,
+      506,
+      483
+     ]
+    }
+   }
+  },
+  "4": {
+   "stem": [
+    "The following two sources relate to the Easter Rising which started on Monday 24th April, 1916.",
+    "Study the sources and answer the questions which follow."
+   ],
+   "schemeTotal": 44,
+   "sources": {
+    "s1": {
+     "kind": "source-text",
+     "label": "Source 1",
+     "title": "Source 1: an account by a member of the Irish Volunteers who was in the GPO (General Post Office) during the Easter Rising.",
+     "p": 12,
+     "box": [
+      50,
+      136,
+      545,
+      345
+     ]
+    },
+    "s2": {
+     "kind": "source-illustration",
+     "label": "Source 2",
+     "title": "Source 2: a photograph of the GPO after the Rising had ended.",
+     "p": 12,
+     "box": [
+      54,
+      363,
+      545,
+      707
+     ]
+    }
+   }
+  },
+  "5": {
+   "stem": [
+    "Answer the questions that follow in relation to World War I or World War II.",
+    "Did you study World War I or World War II? Tick (✓) one of the following:",
+    "World War I",
+    "World War II"
+   ],
+   "schemeTotal": 52,
+   "sources": {}
+  },
+  "6": {
+   "stem": [
+    "Tomi Reichental was born in Slovakia in 1935. He came to live in Ireland in 1959. In his autobiography, I Was a Boy in Belsen, he describes how his family was transported to the Bergen-Belsen concentration camp in 1944.",
+    "Read the extract below and answer the questions which follow."
+   ],
+   "schemeTotal": 42,
+   "sources": {
+    "ex": {
+     "kind": "source-text",
+     "label": "Extract",
+     "title": "Extract from I Was a Boy in Belsen, by Tomi Reichental",
+     "p": 17,
+     "box": [
+      54,
+      153,
+      545,
+      475
+     ]
+    }
+   }
+  },
+  "7": {
+   "stem": [
+    "The Northern Ireland Troubles led to the death of more than 3,500 people.",
+    "Read this report and answer the questions which follow."
+   ],
+   "schemeTotal": 27,
+   "sources": {
+    "rep": {
+     "kind": "source-text",
+     "label": "Report",
+     "title": "Report: Malcolm Sutton’s record of deaths in the Troubles",
+     "p": 20,
+     "box": [
+      50,
+      121,
+      545,
+      279
+     ]
+    },
+    "tab": {
+     "kind": "source-illustration",
+     "label": "Tables",
+     "title": "Table 1: Persons killed, and Table 2: Deaths caused by, 1969 to 2001",
+     "p": 21,
+     "box": [
+      54,
+      97,
+      545,
+      238
+     ]
+    }
+   }
+  },
+  "8": {
+   "stem": [
+    "The GAA is an example of a sporting, cultural or social movement that impacted on Irish life.",
+    "Examine the two photographs below and answer the questions which follow."
+   ],
+   "schemeTotal": 57,
+   "sources": {
+    "p1": {
+     "kind": "source-illustration",
+     "label": "Photograph 1",
+     "title": "Photograph 1: Camogie match played at Victoria Cross, Cork, in 1915.",
+     "p": 22,
+     "box": [
+      80,
+      121,
+      515,
+      395
+     ]
+    },
+    "p2": {
+     "kind": "source-illustration",
+     "label": "Photograph 2",
+     "title": "Photograph 2: Camogie match played at Croke Park, Dublin, in 2019.",
+     "p": 22,
+     "box": [
+      80,
+      396,
+      515,
+      742
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "ph"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-8",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "matching": "Photograph numbers in order: 3 4 2 6 1 5",
+   "text": [
+    "Match each item with the correct photograph number.",
+    "A lady’s shoe",
+    "An iron key",
+    "A wooden writing tablet",
+    "A human jawbone, including teeth",
+    "A bone sword handle",
+    "A leather tent panel"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A lady’s shoe — 3",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "An iron key — 4",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "A wooden writing tablet — 2",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "A human jawbone, including teeth — 6",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "A bone sword handle — 1",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "A leather tent panel — 5",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-8",
+   "stem": [
+    "During the period 85-370 AD, Vindolanda was the site of a Roman fort near Hadrian’s Wall in the north of England. It is now an important archaeological site."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Answer must refer to man-made and/or used by people in the past",
+     "marks": 3,
+     "route": "a"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Answer such as “item found by an archaeologist”",
+     "marks": 1,
+     "route": "b",
+     "alone": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "A named artefact (e.g. tool/weapon), without explanation",
+     "marks": 1,
+     "route": "c",
+     "alone": true
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "ph"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-8",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Look for two different points: 3 marks + 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "Where the person came from",
+       "movements of human populations",
+       "relationship to other people",
+       "the person’s sex",
+       "the person’s appearance such as hair colour/ eye colour/ skin colour",
+       "medical conditions",
+       "age of the individual",
+       "diet"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-8",
+   "stem": [
+    "During the period 85-370 AD, Vindolanda was the site of a Roman fort near Hadrian’s Wall in the north of England. It is now an important archaeological site."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name/identification of dating method: 2 x 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "carbon-14/radiocarbon dating",
+       "stratigraphy",
+       "tree-ring dating/dendrochronology",
+       "seriation"
+      ]
+     },
+     "contextNote": [
+      "Dating methods may include carbon-14/radiocarbon dating; stratigraphy; tree-ring dating/dendrochronology; seriation, etc."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Explanation of dating method",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Method",
+     "contextNote": [
+      "Mark the quality of the explanation on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "e",
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-history-2-0",
+   "also": [
+    "jc-history-0-6"
+   ],
+   "stem": [
+    "During the period 85-370 AD, Vindolanda was the site of a Roman fort near Hadrian’s Wall in the north of England. It is now an important archaeological site."
+   ],
+   "join": "(f) asks which of \"these three achievements\" had the greatest impact: the ones described in (e).",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of civilisation",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Three important achievements",
+     "marks": 9,
+     "slide": [
+      3,
+      3,
+      3
+     ],
+     "partLabel": "Achievement",
+     "contextNote": [
+      "Mark the quality of each point on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant",
+      "An achievement named without description: 1 mark max."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Answer should show ability to select an achievement and justify the choice in the light of later developments/events.",
+     "marks": 6,
+     "slide": [
+      6
+     ],
+     "contextNote": [
+      "Mark the quality of the answer as a whole on a sliding scale out of 6 marks:",
+      "6 marks = excellent",
+      "4 marks = good/very good",
+      "2 marks = poor/fair",
+      "0 marks = no merit/incorrect/invalid",
+      "An achievement named without explanation: 1 mark max."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "w"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-2-3",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Answer could refer to one of the following:",
+     "marks": null,
+     "group": {
+      "claimMax": 1,
+      "perOption": 3,
+      "options": [
+       "Tetzel’s tonsure/monk’s hair cut",
+       "Tetzel’s habit/monk’s clothing",
+       "There is a dove above his head",
+       "He carries a letter of indulgence",
+       "Reference to “Dominicanus” from the Latin inscription"
+      ]
+     },
+     "contextNote": [
+      "Do not accept that he has a bell or is on horseback."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "w"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-2-3",
+   "text": [
+    "The last two lines of the German rhyme on the left-hand side of the woodcut are:",
+    "As soon as the gold in the basin rings,",
+    "At once the soul to Heaven springs.",
+    "According to the rhyme, how could souls get to Heaven?"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "They can pay (with gold) to get into Heaven.",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-2-3",
+   "stem": [
+    "Answer the following questions which deal with the Reformation."
+   ],
+   "text": [
+    "Write an account of the religious reformer you studied for your Junior Cycle History course.",
+    "Your answer could include details such as:",
+    "• the main actions of the reformer",
+    "• the religious beliefs of the reformer",
+    "• changes introduced by the reformer"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of reformer",
+     "marks": 3
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each of the following to a maximum of 18 marks. • a key point related to the reformer’s actions/beliefs/reforms, etc. • a development of a key point offering new information",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 6,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     },
+     "contextNote": [
+      "Do not award marks for biographical information unrelated to religious reform.",
+      "Background information about abuses in the Catholic Church: 3 marks max."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "terms"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-history-1-2",
+   "text": [
+    "One of the terms from the list below has been matched with an explanation in the table. Match six other terms with explanations in the table below."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "6 x 3 marks",
+     "marks": null,
+     "group": {
+      "claimMax": 6,
+      "perOption": 3,
+      "options": [
+       "1 = Subdivision",
+       "2 = Monoculture",
+       "3 = Blight",
+       "4 = Famine",
+       "6 = Eviction",
+       "7 = Absentee landlord",
+       "8 = Laissez-faire",
+       "9 = Workhouse",
+       "10 = Emigration"
+      ]
+     },
+     "contextNote": [
+      "(Do not award marks for 5 = Arrears.)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "map"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-history-1-2",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "stem": [
+    "Answer the following questions which deal with the Great Famine in Ireland.",
+    "Study the map below which shows the spread of potato blight in Europe, June - September, 1845."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "England and Belgium are named on the map.",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "England",
+       "Belgium",
+       "France",
+       "Netherlands",
+       "Germany",
+       "Denmark",
+       "Sweden",
+       "Norway",
+       "Poland",
+       "Scotland",
+       "Wales"
+      ]
+     },
+     "contextNote": [
+      "Accept other countries such as France, Netherlands, Germany, Denmark, Sweden, Norway, Poland, Scotland, Wales, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "map"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-history-1-2",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "stem": [
+    "Answer the following questions which deal with the Great Famine in Ireland.",
+    "Study the map below which shows the spread of potato blight in Europe, June - September, 1845."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Brussels",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Frankfurt",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "map"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-history-1-2",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "stem": [
+    "Answer the following questions which deal with the Great Famine in Ireland.",
+    "Study the map below which shows the spread of potato blight in Europe, June - September, 1845."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "“Botanic Gardens” and/or “Glasnevin, Dublin”",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "contextNote": [
+      "Answer stating “Dublin” only: 1 mark"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "20th August 1845",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "contextNote": [
+      "20th August: 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "map"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-history-0-2",
+   "also": [
+    "jc-history-1-2"
+   ],
+   "stem": [
+    "Answer the following questions which deal with the Great Famine in Ireland.",
+    "Study the map below which shows the spread of potato blight in Europe, June - September, 1845."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Answers may refer to the visual impact of seeing information at a glance, the value of colour coding/labels, the realisation that potato blight affected most of Europe but did not cause widespread famine apart from in Ireland, etc.",
+     "marks": 6,
+     "slide": [
+      6
+     ],
+     "contextNote": [
+      "Answers may also say that a paragraph explaining the same information would need a lot of technicalities such as names of places, dates, distances, etc.",
+      "Mark the quality of the answer as a whole on a sliding scale out of 6 marks:",
+      "6 marks = excellent",
+      "4 marks = good/very good",
+      "2 marks = poor/fair",
+      "0 marks = no merit/incorrect/invalid",
+      "If the answer does not state or imply a comparison between a map and a written paragraph, award 4 marks max."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-history-1-2",
+   "also": [
+    "jc-history-0-4"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Four consequences of the Famine 4 x 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 4,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     },
+     "contextNote": [
+      "Answers may refer to consequences at local, national and/or international level. Accept points which explain a consequence of the Famine at parish/town or county level, or among Irish Famine emigrants and their descendants overseas, etc.",
+      "Look for accurate, factual information to award full 3 marks, e.g.,",
+      "“One million people died” = 3 marks",
+      "“Many people died” = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-history-1-5",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Answers may refer to no direct hit/ heat from burning buildings/ window fortifications had to be kept wet / men stained with soot/ scalded by steam/ scorched by fire.",
+     "marks": null,
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "no direct hit",
+       "heat from burning buildings",
+       "window fortifications had to be kept wet",
+       "men stained with soot",
+       "scalded by steam",
+       "scorched by fire"
+      ]
+     },
+     "contextNote": [
+      "Any two points: 2 marks + 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-history-1-5",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Answers may refer to shells hitting the GPO/ fires breaking out/ front became a roaring furnace/ position became impossible.",
+     "marks": null,
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "shells hitting the GPO",
+       "fires breaking out",
+       "front became a roaring furnace",
+       "position became impossible"
+      ]
+     },
+     "contextNote": [
+      "Any two points: 2 marks + 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-history-0-0",
+   "also": [
+    "jc-history-1-5"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Primary source",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Reason",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the quality of the reason on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant",
+      "Reason could be that it was written by a member of the Irish Volunteers who was in the GPO at the time of the Rising/ that the writer took a direct part in the events of 1916/ that he refers to “our” position in the GPO, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "s1",
+    "s2"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-history-0-0",
+   "also": [
+    "jc-history-1-5",
+    "jc-history-0-2"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Award marks to answers which make or imply a direct link between the two sources:",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Way",
+     "contextNote": [
+      "Mark each point out of a sliding scale of 3 marks: 3 marks + 3 marks",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant",
+      "• The blackened walls of the GPO shown in the photograph/Source 2 are evidence of the fire described in Source 1 where it says “the building was alight in every quarter”.",
+      "• Source 1 describes shells pouring into the building. Source 2 shows daylight through the top windows because the roof had been destroyed.",
+      "• The piles of rubble in the street are evidence of the damage caused by the shells.",
+      "If no link is stated/implied, max. 1 mark for each point."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "s2"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-history-0-2",
+   "also": [
+    "jc-history-1-5"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Look for 2 points.",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "Answers may refer to clothing, trams/transport, architecture/monument (Nelson’s Pillar), etc.",
+      "Mark each point out of a sliding scale of 3 marks: 3 marks + 3 marks",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-history-1-5",
+   "stem": [],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Names of two signatories: 3 marks + 3 marks",
+     "marks": null,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "Thomas J. (Tom) Clarke",
+       "Seán Mac Diarmada",
+       "Thomas Mac Donagh",
+       "P.H. Pearse",
+       "Éamonn Ceannt",
+       "James Connolly",
+       "Joseph Plunkett"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "g"
+   ],
+   "sources": [],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-1-5",
+   "also": [
+    "jc-history-0-4"
+   ],
+   "stem": [],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Two consequences named/identified 3 marks + 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     }
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Explanations",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Consequence",
+     "contextNote": [
+      "Mark the quality of each explanation out of a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant",
+      "Reward answers which link the 1916 Rising or people involved in it to later developments in Irish history. Answers may refer to immediate or more long term consequences."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-history-2-7",
+   "also": [
+    "jc-history-0-4"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each of the following to a maximum of 12 marks. • a key point related to a cause of the war studied by the candidate • a development of a key point offering new information",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 4,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     }
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-history-2-7",
+   "also": [
+    "jc-history-0-3"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Names of four important events: 4 x 2 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 4,
+      "perOption": 2,
+      "options": [],
+      "unlistedAnswersOnly": true
+     }
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Correct chronological order: 4 x 2 marks",
+     "marks": 8,
+     "steps": [
+      0,
+      2,
+      4,
+      6,
+      8
+     ],
+     "contextNote": [
+      "At least two events must be listed to award marks for chronological order."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-history-2-7",
+   "also": [
+    "jc-history-2-6"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Mark each point out of a sliding scale of 3 marks: 3 marks + 3 marks",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Development",
+     "contextNote": [
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-history-2-7",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of country",
+     "marks": 3
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each of the following to a maximum of 15 marks. • a key point related to how the war affected people in the country • a development of a key point offering new information",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 5,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     }
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-2-9",
+   "stem": [
+    "Tomi Reichental was born in Slovakia in 1935. He came to live in Ireland in 1959. In his autobiography, I Was a Boy in Belsen, he describes how his family was transported to the Bergen-Belsen concentration camp in 1944."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Aged 8 or 9",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "ex"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-2-9",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Look for two points: 3 marks + 3 marks",
+     "marks": null,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "being in a cattle carriage/box on wheels",
+       "overcrowding",
+       "bucket as toilet",
+       "no longer treated as citizens or human beings",
+       "7-day journey"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "ex"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-2-9",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Look for two points: 3 marks + 3 marks",
+     "marks": null,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "screaming and shouting by the German voices",
+       "the relentless barking [of dogs]",
+       "the bright light"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-0-0",
+   "also": [
+    "jc-history-2-9"
+   ],
+   "stem": [
+    "Tomi Reichental was born in Slovakia in 1935. He came to live in Ireland in 1959. In his autobiography, I Was a Boy in Belsen, he describes how his family was transported to the Bergen-Belsen concentration camp in 1944."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Look for explanation of biography and autobiography: 3 marks + 3 marks",
+     "marks": 6,
+     "steps": [
+      0,
+      3,
+      6
+     ],
+     "contextNote": [
+      "Answers referring only to biography or only to autobiography: max. 3 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-2-9",
+   "also": [
+    "jc-history-0-6"
+   ],
+   "stem": [
+    "Tomi Reichental was born in Slovakia in 1935. He came to live in Ireland in 1959. In his autobiography, I Was a Boy in Belsen, he describes how his family was transported to the Bergen-Belsen concentration camp in 1944."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Two reasons",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Reason",
+     "contextNote": [
+      "Mark each reason out of a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant",
+      "Accept points such as the importance of the Holocaust in history; he is a survivor/primary source who bears witness; to remember those who died; to counteract Holocaust denial, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-history-2-9",
+   "stem": [
+    "Tomi Reichental was born in Slovakia in 1935. He came to live in Ireland in 1959. In his autobiography, I Was a Boy in Belsen, he describes how his family was transported to the Bergen-Belsen concentration camp in 1944."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The organised murder of 6 million Jewish people by the Nazis during World War II.",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the answer out of a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "g"
+   ],
+   "sources": [],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-history-2-9",
+   "also": [
+    "jc-history-2-8"
+   ],
+   "stem": [
+    "Tomi Reichental was born in Slovakia in 1935. He came to live in Ireland in 1959. In his autobiography, I Was a Boy in Belsen, he describes how his family was transported to the Bergen-Belsen concentration camp in 1944."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Two other groups named: 3 marks + 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "the Roma people",
+       "disabled people",
+       "gay people",
+       "Jehovah’s Witnesses",
+       "political enemies",
+       "pacifists",
+       "Slavic people"
+      ]
+     }
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Explanations",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Group",
+     "contextNote": [
+      "Mark each explanation out of a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "rep"
+   ],
+   "schemePages": [
+    16
+   ],
+   "topic": "jc-history-1-9",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Documenting deaths during the Troubles",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "rep"
+   ],
+   "schemePages": [
+    16
+   ],
+   "topic": "jc-history-0-9",
+   "also": [
+    "jc-history-1-9"
+   ],
+   "text": [
+    "Sutton used many difference sources in his research. What is one piece of evidence he could have found in each of two of the following to help him with his work?",
+    "• Library",
+    "• Cemetery",
+    "• Court records",
+    "• Aerial survey maps"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Example of evidence from each of two sources: 3 marks + 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "Library: newspaper accounts of deaths/books providing factual details about deaths during the Troubles.",
+       "Cemetery: names, dates of birth/death, names of family members, etc. on headstones.",
+       "Court records: details about who carried out the killings, how/why the killings took place.",
+       "Aerial survey maps: could help to explain how an ambush was carried out/ could show the distance between places/events."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "tab"
+   ],
+   "schemePages": [
+    16
+   ],
+   "topic": "jc-history-1-9",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "stem": [
+    "The Northern Ireland Troubles led to the death of more than 3,500 people.",
+    "The tables below relate to deaths in the Northern Ireland Troubles from 1969 to 2001.",
+    "Use the information to answer the questions which follow."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "1840 civilians",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "tab"
+   ],
+   "schemePages": [
+    16
+   ],
+   "topic": "jc-history-1-9",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "stem": [
+    "The Northern Ireland Troubles led to the death of more than 3,500 people.",
+    "The tables below relate to deaths in the Northern Ireland Troubles from 1969 to 2001.",
+    "Use the information to answer the questions which follow."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "3084 deaths",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    16
+   ],
+   "topic": "jc-history-1-9",
+   "also": [
+    "jc-history-0-4"
+   ],
+   "stem": [
+    "The Northern Ireland Troubles led to the death of more than 3,500 people."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Mark each valid point on a sliding scale out of 3 marks:",
+     "marks": 12,
+     "slide": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant",
+      "Award 3 marks to each of the following to a maximum of 12 marks.",
+      "• a key point",
+      "• a development of a key point offering new information"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "p1",
+    "p2"
+   ],
+   "schemePages": [
+    17
+   ],
+   "topic": "jc-history-0-3",
+   "also": [
+    "jc-history-1-8"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "104 years",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "p1",
+    "p2"
+   ],
+   "schemePages": [
+    17
+   ],
+   "topic": "jc-history-0-5",
+   "also": [
+    "jc-history-1-8",
+    "jc-history-0-2"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Three differences: 3 x 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "options": [
+       "the players’ clothing",
+       "head gear",
+       "sponsorship",
+       "nature of play",
+       "surroundings"
+      ]
+     },
+     "contextNote": [
+      "Points should include clear reference to one or both photographs."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "p1",
+    "p2"
+   ],
+   "schemePages": [
+    17
+   ],
+   "topic": "jc-history-0-5",
+   "also": [
+    "jc-history-1-8",
+    "jc-history-0-2"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Two points of continuity: 3 marks + 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "women’s interest in camogie",
+       "spectator interest evident in both photographs",
+       "teams differentiated by different tops in both photographs",
+       "similar hurleys and sliotars"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    17
+   ],
+   "topic": "jc-history-0-3",
+   "also": [
+    "jc-history-1-8"
+   ],
+   "stem": [
+    "The GAA is an example of a sporting, cultural or social movement that impacted on Irish life."
+   ],
+   "matching": "Chronological order is: 2 [1] 5 6 4 7 3",
+   "text": [
+    "Number the following developments in GAA history from 1 to 7, beginning with the earliest and ending with the most recent.",
+    "In 1903, a ladies hurling team, known as Keatings, was set up in Dublin. They drew up rules based on hurling and called the game ‘camogie’.",
+    "The GAA was founded in 1884. — 1",
+    "In 1974, the Ladies Gaelic Football Association was founded.",
+    "By 2008, there were 515 camogie clubs and 1,100 ladies football clubs in Ireland and abroad.",
+    "In 1932, the first all-Ireland camogie final was held.",
+    "Today, women play a significant role in the GAA, but they are still under-represented in sponsorship deals, media attention and at high official level.",
+    "The Camogie Association was founded in 1905."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "In 1903, a ladies hurling team, known as Keatings, was set up in Dublin. They drew up rules based on hurling and called the game ‘camogie’. — 2",
+     "marks": 3,
+     "contextNote": [
+      "Do not award marks for number 1."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "In 1974, the Ladies Gaelic Football Association was founded. — 5",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "By 2008, there were 515 camogie clubs and 1,100 ladies football clubs in Ireland and abroad. — 6",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "In 1932, the first all-Ireland camogie final was held. — 4",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Today, women play a significant role in the GAA, but they are still under-represented in sponsorship deals, media attention and at high official level. — 7",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "The Camogie Association was founded in 1905. — 3",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "e",
+    "f",
+    "g"
+   ],
+   "sources": [],
+   "schemePages": [
+    17,
+    18
+   ],
+   "topic": "jc-history-1-8",
+   "also": [
+    "jc-history-0-6",
+    "jc-history-0-0"
+   ],
+   "stem": [
+    "The GAA is an example of a sporting, cultural or social movement that impacted on Irish life."
+   ],
+   "join": "(f) asks about \"the movement you studied\": the one named in (e); (g) asks about \"this event\": the one named in (f).",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of movement",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Event named",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Explanation of why the event deserves to be remembered",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the explanation out of a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant",
+      "Accept answers which deal with personal, local national or international significance."
+     ]
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Two sources named: 3 marks + 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     }
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Explanations",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Source",
+     "contextNote": [
+      "Mark each explanation out of a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  }
+ ]
+}

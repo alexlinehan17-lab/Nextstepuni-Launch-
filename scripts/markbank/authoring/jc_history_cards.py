@@ -117,8 +117,9 @@ def make_row(spec, ids):
         row['marks'] = spec['marks']
     if spec.get('contextNote'):
         row['contextNote'] = '\n'.join(spec['contextNote'])
-    # `steps`: the marks a point can earn where the scheme prints a cap but no scale ("3 x 3 marks ... If the answer
-    # contains no direct or implied reference to the source(s), award 2 marks max. per point" = 0, 2 or 3 a point).
+    # `steps`: the marks a point can earn where the scheme names exact values ("1963 1 mark" = 0, 1 or 3 a point).
+    # A cap is not exact values: "award 2 marks max. per point" when the source is not used allows 0, 1, 2 or 3, so
+    # such a row takes no `steps` (desk, 16 Dec 2026).
     steps = spec.get('steps')
     if spec.get('slide'):
         each = [steps if steps else list(range(m + 1)) for m in spec['slide']]
