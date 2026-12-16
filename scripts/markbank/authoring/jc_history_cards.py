@@ -117,12 +117,21 @@ def make_row(spec, ids):
         row['marks'] = spec['marks']
     if spec.get('contextNote'):
         row['contextNote'] = '\n'.join(spec['contextNote'])
+    # `steps`: the marks a point can earn where the scheme prints a cap but no scale ("3 x 3 marks ... If the answer
+    # contains no direct or implied reference to the source(s), award 2 marks max. per point" = 0, 2 or 3 a point).
+    steps = spec.get('steps')
     if spec.get('slide'):
-        row['permittedMarks'] = list(range(spec['marks'] + 1))
+        each = [steps if steps else list(range(m + 1)) for m in spec['slide']]
+        sums = {0}
+        for marks in each:
+            sums = {s + m for s in sums for m in marks}
+        row['permittedMarks'] = sorted(sums)
         if len(spec['slide']) > 1:
             label = spec['partLabel']
             row['parts'] = [{'id': f'{label.lower()}-{i}', 'verbatim': f'{label} {i}', 'marks': m,
-                             'permittedMarks': list(range(m + 1))} for i, m in enumerate(spec['slide'], start=1)]
+                             'permittedMarks': list(marks)} for i, (m, marks) in enumerate(zip(spec['slide'], each), start=1)]
+    elif steps:
+        row['permittedMarks'] = list(steps)
     if spec.get('route'):
         row['route'] = spec['route']
     if spec.get('alone'):

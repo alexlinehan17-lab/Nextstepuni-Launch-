@@ -25,6 +25,7 @@ const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filin
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2025: { cards: 37, questions: [33, 48, 51, 45, 36, 57, 54, 36] },
   2026: { cards: 37, questions: [51, 45, 39, 36, 42, 63, 42, 42] },
+  2024: { cards: 40, questions: [57, 36, 48, 33, 45, 63, 42, 36] },
 };
 
 describe('Junior Cycle History deck', () => {
