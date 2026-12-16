@@ -1004,6 +1004,10 @@ SHORT_ASKS = {
     ('jc-french', 2025, 'cl', 'Q2(d)'): ('Rémy', 'p4: a row of the pastime tick table'),
     ('jc-french', 2025, 'cl', 'Q7(d)'): ('(i)', 'p9: "(d) (i) To what country are the students travelling on their '
                                                 'school tour?" and "(ii) On what day will the group depart?"'),
+    # Junior Cycle French 2024 Q16(a): the form prints the field "Nom :" beside an answer box, under Q16's lead-in
+    # "Answer the following questions on the form in French." (p20); the field is the whole of the ask.
+    ('jc-french', 2024, 'cl', 'Q16(a)'): ('Nom :', 'p20: the form field "Nom :" under Q16\'s lead-in "Answer the '
+                                                  'following questions on the form in French."'),
 }
 
 

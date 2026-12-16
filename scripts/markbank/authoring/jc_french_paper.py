@@ -53,7 +53,8 @@ LABEL = re.compile(r'^\(([a-h])\)\s*(.*)$')   # 2025 Q15 prints (a) to (g)
 COVER_TOTAL = re.compile(r'\b(\d{3}) marks\b')
 MARGIN = 80      # a part letter sits at x 57, 62 or 75; answer-space numbers "1." at x 61-66 are not letters
 RIGHT = 470      # "Section 1" pointers beside a Question 14 part, and the banner's marks, sit at x >= 470
-LABEL_MARGIN = 90   # 2025 Q17 sets its letters (a)-(f) at x 85, indented under "In your email, write about each of the following:"
+LABEL_MARGIN = 110  # 2025 Q17 sets its letters (a)-(f) at x 85, indented under "In your email, write about each of the following:";
+                    # 2024 Q17 sets them at x 106, under "In your blog, write about each of the following:"
 FOOTER_Y = 775
 
 

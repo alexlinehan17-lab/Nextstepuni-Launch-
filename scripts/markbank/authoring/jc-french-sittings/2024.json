@@ -1,0 +1,1326 @@
+{
+ "year": 2024,
+ "sources": {
+  "q8": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 8: the emojis and the words",
+   "ownTitle": true,
+   "p": 10,
+   "box": [
+    136,
+    163,
+    460,
+    648
+   ]
+  },
+  "q9": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "LA GROTTE DE LASCAUX",
+   "p": 11,
+   "box": [
+    50,
+    124,
+    545,
+    391
+   ]
+  },
+  "q9c": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "LA GROTTE DE LASCAUX",
+   "p": 11,
+   "box": [
+    50,
+    124,
+    545,
+    391
+   ],
+   "more": [
+    {
+     "p": 11,
+     "box": [
+      72,
+      603,
+      523,
+      731
+     ]
+    }
+   ]
+  },
+  "q10": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 10: the text conversation",
+   "ownTitle": true,
+   "p": 12,
+   "box": [
+    62,
+    109.5,
+    521,
+    390
+   ]
+  },
+  "q10a": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 10: the text conversation, and the pictures for (a)",
+   "ownTitle": true,
+   "p": 12,
+   "box": [
+    62,
+    109.5,
+    521,
+    390
+   ],
+   "more": [
+    {
+     "p": 12,
+     "box": [
+      52,
+      410,
+      544,
+      538
+     ]
+    }
+   ]
+  },
+  "q10b": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 10: the text conversation, and the pictures for (b)",
+   "ownTitle": true,
+   "p": 12,
+   "box": [
+    62,
+    109.5,
+    521,
+    390
+   ],
+   "more": [
+    {
+     "p": 12,
+     "box": [
+      52,
+      562.5,
+      544,
+      692
+     ]
+    }
+   ]
+  },
+  "q11": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 11: the pictures and the story",
+   "ownTitle": true,
+   "p": 13,
+   "box": [
+    50,
+    122,
+    546,
+    675
+   ],
+   "ack": [
+    "Adapté de https://actu.fr/ile-de-france"
+   ]
+  },
+  "q12": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "La vraie histoire de la tarte Tatin",
+   "p": 14,
+   "box": [
+    76,
+    128,
+    520,
+    645
+   ]
+  },
+  "q12a": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "La vraie histoire de la tarte Tatin",
+   "p": 14,
+   "box": [
+    76,
+    128,
+    520,
+    645
+   ],
+   "more": [
+    {
+     "p": 15,
+     "box": [
+      125,
+      82,
+      329,
+      261
+     ]
+    }
+   ]
+  },
+  "q13": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Ma famille, c’est l’Europe !",
+   "p": 16,
+   "box": [
+    50,
+    115,
+    546,
+    624
+   ],
+   "ack": [
+    "Adapted from OKAPI"
+   ]
+  },
+  "q14": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Des profs étranges",
+   "p": 18,
+   "box": [
+    50,
+    100,
+    545,
+    397
+   ],
+   "ack": [
+    "Si c’était vrai… Sylvie Bataille 2006 Hachette"
+   ]
+  },
+  "q15": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Lyna Khoudri",
+   "p": 19,
+   "box": [
+    50,
+    157.5,
+    546,
+    528
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 8,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Match these emojis with the corresponding words. In all cases, indicate your answer by inserting the letters which correspond to the numbers in the boxes below."
+   ],
+   "source": "q8",
+   "topic": "0-6",
+   "marks": 20,
+   "schemePage": 9,
+   "matching": "C D A E B",
+   "rows": [
+    {
+     "t": "match",
+     "s": "1",
+     "v": "C",
+     "m": 4,
+     "note": "fatigué"
+    },
+    {
+     "t": "match",
+     "s": "2",
+     "v": "D",
+     "m": 4,
+     "note": "malade"
+    },
+    {
+     "t": "match",
+     "s": "3",
+     "v": "A",
+     "m": 4,
+     "note": "content"
+    },
+    {
+     "t": "match",
+     "s": "4",
+     "v": "E",
+     "m": 4,
+     "note": "fâché"
+    },
+    {
+     "t": "match",
+     "s": "5",
+     "v": "B",
+     "m": 4,
+     "note": "triste"
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the visitor information for La Grotte de Lascaux, a cave famous for its prehistoric paintings. Then answer the questions below in French.",
+   "question": [
+    "Où se trouve la grotte ?"
+   ],
+   "source": "q9",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(Près du petit village de) Montignac/(au) sud-ouest de la France/(en) Dordogne",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the visitor information for La Grotte de Lascaux, a cave famous for its prehistoric paintings. Then answer the questions below in French.",
+   "question": [
+    "Qui est Robot ?"
+   ],
+   "source": "q9",
+   "topic": "0-5",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "(Le) chien de Marcel (Ravidat)",
+      "chien"
+     ],
+     "claim": 1,
+     "per": 4,
+     "optionMarks": [
+      4,
+      1
+     ],
+     "optionOf": [
+      null,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the visitor information for La Grotte de Lascaux, a cave famous for its prehistoric paintings. Then answer the questions below in French.",
+   "question": [
+    "Est-ce que les phrases suivantes sont vraies ou fausses ? Cochez (✓) la bonne case.",
+    "1. Vous pouvez visiter la grotte au printemps",
+    "2. La grotte est ouverte le lundi",
+    "3. L’entrée est gratuite"
+   ],
+   "source": "q9c",
+   "topic": "0-5",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 12,
+   "schemePage": 9,
+   "ticks": true,
+   "rows": [
+    {
+     "t": "match",
+     "s": "1. Vous pouvez visiter la grotte au printemps",
+     "v": "Vrai",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "2. La grotte est ouverte le lundi",
+     "v": "Faux",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "3. L’entrée est gratuite",
+     "v": "Vrai",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following text conversation and answer the questions in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Eloïse doit"
+   ],
+   "source": "q10a",
+   "topic": "0-5",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 4,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Second picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following text conversation and answer the questions in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Adeline est malade. Elle a"
+   ],
+   "source": "q10b",
+   "topic": "0-5",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 4,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Second picture",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following text conversation and answer the questions in French. For multiple choice questions put a tick (✓) in the correct box.",
+   "question": [
+    "Eloïse veut aller où ce week-end ?"
+   ],
+   "source": "q10",
+   "topic": "0-5",
+   "marks": 4,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(Au) cinéma",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "The pictures below tell the story of a special visit to the Thoiry Zoo. Match each picture to the correct part of the story. The first one has been done for you."
+   ],
+   "source": "q11",
+   "topic": "0-6",
+   "marks": 18,
+   "schemePage": 10,
+   "pairs": true,
+   "rows": [
+    {
+     "t": "match",
+     "s": "L’étape suivante, c’est la sortie des lions. Ces gros chatons sont restés sauvages.",
+     "v": "3",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Avant-dernière étape de la visite : le repas des lémuriens, des animaux curieux et mignons.",
+     "v": "5",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "C’est la fin de ma visite. Au revoir, Marc ! C’était une visite incroyable !",
+     "v": "7",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Nous commençons notre visite dans la cour où on prépare à manger pour tous les animaux du zoo.",
+     "v": "2",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Avant de finir la visite, nous visitons le laboratoire où se trouvent les reptiles et les insectes.",
+     "v": "6",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Ensuite, nous allons au bâtiment des éléphants pour regarder le travail des vétérinaires.",
+     "v": "4",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following and answer the questions in English.",
+   "question": [
+    "Tick (✓) the ingredients mentioned in this dish:",
+    "Butter",
+    "Milk",
+    "Apples",
+    "Cherries",
+    "Chocolate",
+    "Egg"
+   ],
+   "source": "q12a",
+   "topic": "0-4",
+   "marks": 12,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Butter",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "v": "Apples",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "v": "Egg",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following and answer the questions in English.",
+   "question": [
+    "According to legend, who invented the tarte Tatin?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "extra": [],
+   "marks": 4,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Two sisters/Caroline and Stéphanie Tatin",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following and answer the questions in English.",
+   "question": [
+    "Where was the hotel Tatin situated?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "extra": [],
+   "marks": 4,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Near Paris",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the following and answer the questions in English.",
+   "question": [
+    "Where did Stéphanie put the pastry?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "extra": [],
+   "marks": 4,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "v": "On the apples",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the following and answer the questions in English.",
+   "question": [
+    "Why does the author suggest that the legend of the Tatin sisters is not true?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "v": "It was already a speciality in the region",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following profile about Matilde. Answer the questions in English.",
+   "question": [
+    "What does Matilde say about her family?",
+    "Section 1"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Three details required for full marks",
+     "claim": 3,
+     "per": 2,
+     "options": [
+      "Her mother is Italian",
+      "Her father is French",
+      "She has two brothers",
+      "Her brothers are called Matteo and Thomas",
+      "She is the youngest",
+      "They speak French and Italian",
+      "Her father makes mistakes in Italian",
+      "Her father understands Italian well"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following profile about Matilde. Answer the questions in English.",
+   "question": [
+    "How did Matilde’s parents meet?",
+    "Section 2"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Three details required for full marks",
+     "claim": 3,
+     "per": 2,
+     "options": [
+      "At university in Paris",
+      "Her mother went to Paris to study (languages)",
+      "Her father lived in the same area as her mother (in Paris)",
+      "Her father invited her mother to a restaurant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following profile about Matilde. Answer the questions in English.",
+   "question": [
+    "Describe Matilde’s visits to her grandparents in Italy.",
+    "Section 3"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Three details required for full marks",
+     "claim": 3,
+     "per": 2,
+     "options": [
+      "They live in the countryside",
+      "They live 100km from Rome",
+      "She visits four times a year",
+      "They have a small farm",
+      "They have pigs and chickens/hens",
+      "She likes to play with the dog (Coco)",
+      "Her grandmother taught her how to make (vegetable) lasagne",
+      "They bring (3kg of) parmesan/cheese back to France with them"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the following profile about Matilde. Answer the questions in English.",
+   "question": [
+    "How does Matilde say her origins influence her character?",
+    "Section 4"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "She has an Italian side because she is very expressive / is close to (her) family",
+      "She has a French side because she is logical",
+      "She feels half French, half Italian and 100% European"
+     ],
+     "optionMarks": [
+      4,
+      4,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the following profile about Matilde. Answer the questions in English.",
+   "question": [
+    "What are Matilde’s future plans?",
+    "Section 5"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "Work as a scientist in Europe",
+      "Find solutions to environmental problems"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following extract from a French novel and answer the questions below in English.",
+   "question": [
+    "In what way does Lola’s new school resemble her old school? (One detail)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Grey walls/small yard/three trees",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following extract from a French novel and answer the questions below in English.",
+   "question": [
+    "Why is Lola happy when she looks at the list of students on the wall?"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "point",
+     "v": "She is in the same class as her friends/Nadia and Julie",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following extract from a French novel and answer the questions below in English.",
+   "question": [
+    "Who is Annabelle?"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "point",
+     "v": "The (only) girl in her class that she does not like",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the following extract from a French novel and answer the questions below in English.",
+   "question": [
+    "In the case of the male teachers, which body parts look the same?"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Face",
+      "eyes",
+      "ears",
+      "hair"
+     ],
+     "claim": 4,
+     "per": 1,
+     "schemeNote": [
+      "Three details 3 marks",
+      "Two details 2 marks",
+      "One detail 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+   ],
+   "kind": "question",
+   "question": [
+    "You have been asked to give a brief presentation in French class on the famous actor Lyna Khoudri. Complete the sentences (a) to (g) below in French using the words provided in the box below.",
+    "(a) Lyna Khoudri est _____________ le 3 octobre à Alger.",
+    "(b) Sa mère est professeure de violon et _____________ père est journaliste.",
+    "(c) Elle a étudié le _____________ et le théâtre à l’université de Strasbourg.",
+    "(d) Maintenant, elle _____________ actrice.",
+    "(e) Son premier rôle était _____________ le film Les Bienheureux.",
+    "(f) Elle _____________ gagné le prix de meilleur espoir féminin aux Césars de 2020.",
+    "(g) Lyna _____________ en anglais dans le film The French Dispatch."
+   ],
+   "source": "q15",
+   "topic": "1-0",
+   "extra": [
+    "0-9"
+   ],
+   "marks": 14,
+   "schemePage": 14,
+   "joinReason": "One task on one fact file: the sentences (a) to (g) are completed from the same fact file and word box, as 2025’s and 2026’s Q15 are one card.",
+   "rows": [
+    {
+     "t": "parts",
+     "v": "Q15",
+     "parts": [
+      {
+       "v": "(a) née",
+       "m": 2
+      },
+      {
+       "v": "(b) son",
+       "m": 2
+      },
+      {
+       "v": "(c) spectacle",
+       "m": 2
+      },
+      {
+       "v": "(d) est",
+       "m": 2
+      },
+      {
+       "v": "(e) dans",
+       "m": 2
+      },
+      {
+       "v": "(f) a",
+       "m": 2
+      },
+      {
+       "v": "(g) parle",
+       "m": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "kind": "rubric",
+   "question": [
+    "Your name is Amanda/Adam Barrett. You are signing up to a summer camp in Nice. Answer the following questions on the form in French. Answer parts (c), (d) and (e) using full sentences.",
+    "(a) Nom :",
+    "(b) Prénom :",
+    "(c) Décris ta région ou ton quartier.",
+    "(d) Quels sont tes passe-temps préférés ?",
+    "(e) Qu’est-ce que tu as fait l’été dernier ?"
+   ],
+   "topic": "0-11",
+   "marks": 30,
+   "schemePage": 15,
+   "joinReason": "One form, marked as one: the scheme gives a content mark for each line and one expression mark for the whole form.",
+   "notes": [
+    "Content mark = 16",
+    "Expression mark = 14"
+   ],
+   "practice": [
+    "One card for the whole form: mark each line on its own (your surname and first name 2 marks each, each full-sentence answer up to 4), then place the whole form in one expression category."
+   ],
+   "criteria": [
+    {
+     "id": "nom",
+     "label": "Nom",
+     "max": 2,
+     "guidance": [
+      "[Minus 1 mark if first name is included]"
+     ]
+    },
+    {
+     "id": "prenom",
+     "label": "Prénom",
+     "max": 2,
+     "guidance": [
+      "[Minus 1 mark if surname is included]"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "Décris ta région ou ton quartier.",
+     "labelFrom": "paper",
+     "max": 4,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "3 - 4"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1 - 2"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "label": "Quels sont tes passe-temps préférés ?",
+     "labelFrom": "paper",
+     "max": 4,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "3 - 4"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1 - 2"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "label": "Qu’est-ce que tu as fait l’été dernier ?",
+     "labelFrom": "paper",
+     "max": 4,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "3 - 4"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1 - 2"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 14,
+     "bands": [
+      {
+       "label": "Top category",
+       "range": "11 to 14 marks",
+       "guidance": [
+        "Use of good to rich vocabulary possibly including idiomatic French",
+        "Few mistakes in verbs – tenses, agreements, etc.",
+        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+        "Few mistakes in spelling"
+       ]
+      },
+      {
+       "label": "Middle category",
+       "range": "5 to 10 marks",
+       "guidance": [
+        "Barely adequate to adequate vocabulary",
+        "Verbs generally or sometimes incorrect",
+        "Barely adequate to adequate use of the other grammatical elements as listed above",
+        "Spellings generally or sometimes incorrect"
+       ]
+      },
+      {
+       "label": "Bottom category",
+       "range": "0 to 4 marks",
+       "guidance": [
+        "Very poor to poor use of vocabulary",
+        "All or most verbs incorrect",
+        "No or little correct use of other grammatical elements as listed above",
+        "All or most spellings incorrect"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "kind": "rubric",
+   "question": [
+    "Students from a school in Belgium will spend a week in your school next month. Write a short blog in French for their school website presenting your school and your plans for their visit.",
+    "In your blog, write about each of the following:",
+    "(a) la journée scolaire",
+    "(b) les matières étudiées à l’école",
+    "(c) les installations scolaires",
+    "(d) les sports pratiqués à l’école",
+    "(e) les activités que les élèves belges feront pendant leur visite",
+    "(f) le temps en Irlande en ce moment",
+    "(Write approximately 200 words)"
+   ],
+   "topic": "0-10",
+   "marks": 36,
+   "schemePage": 16,
+   "joinReason": "One blog, marked as one: a content mark for each of the six points and one expression mark for the whole.",
+   "notes": [
+    "Content mark = 18 (6 x 3)",
+    "Award content marks for each individual point first.",
+    "Expression mark = 18"
+   ],
+   "practice": [
+    "One card for the whole blog: give each of the six points its content mark (0 to 2) first, then one extra mark for each point you develop with more relevant content, elaboration, reaction or comment (up to 6), then place the whole piece in one expression category. If your content marks add to 10 or less, the scheme places expression on its smaller scale, out of 10."
+   ],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "P1 la journée scolaire",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "2"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "P2 les matières étudiées à l’école",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "2"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "label": "P3 les installations scolaires",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "2"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "label": "P4 les sports pratiqués à l’école",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "2"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "label": "P5 les activités que les élèves belges feront pendant leur visite",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "2"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "label": "P6 le temps en Irlande en ce moment",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "2"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "extra",
+     "label": "Award an extra one mark for additional relevant content, elaboration, reaction or comment for each point.",
+     "max": 6
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 18,
+     "bands": [
+      {
+       "label": "Top category",
+       "range": "13 to 18 marks",
+       "guidance": [
+        "Use of good to rich vocabulary possibly including idiomatic French",
+        "Few mistakes in verbs – tenses, agreements, etc.",
+        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+        "Spellings generally correct"
+       ]
+      },
+      {
+       "label": "Middle category",
+       "range": "7 to 12 marks",
+       "guidance": [
+        "Barely adequate to adequate vocabulary",
+        "Verbs generally or sometimes incorrect",
+        "Barely adequate to adequate use of the other grammatical elements as listed above",
+        "Spellings generally or sometimes incorrect"
+       ]
+      },
+      {
+       "label": "Bottom category",
+       "range": "0 to 6 marks",
+       "guidance": [
+        "Very poor to poor use of vocabulary",
+        "All or most verbs incorrect",
+        "No or little correct use of other grammatical elements as listed above",
+        "All or most spellings incorrect"
+       ]
+      }
+     ],
+     "lower": {
+      "label": "Content mark ≤ 10",
+      "rule": "Content mark ≤ 10",
+      "max": 10,
+      "bands": [
+       {
+        "label": "Top category",
+        "range": "8 to 10 marks",
+        "guidance": [
+         "Use of good to rich vocabulary possibly including idiomatic French",
+         "Few mistakes in verbs – tenses, agreements, etc.",
+         "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+         "Spellings generally correct"
+        ]
+       },
+       {
+        "label": "Middle category",
+        "range": "4 to 7 marks",
+        "guidance": [
+         "Barely adequate to adequate vocabulary",
+         "Verbs generally or sometimes incorrect",
+         "Barely adequate to adequate use of the other grammatical elements as listed above",
+         "Spellings generally or sometimes incorrect"
+        ]
+       },
+       {
+        "label": "Bottom category",
+        "range": "0 to 3 marks",
+        "guidance": [
+         "Very poor to poor use of vocabulary",
+         "All or most verbs incorrect",
+         "No or little correct use of other grammatical elements as listed above",
+         "All or most spellings incorrect"
+        ]
+       }
+      ],
+      "contentCriteria": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "extra"
+      ],
+      "contentAtMost": 10
+     }
+    }
+   ]
+  }
+ ]
+}

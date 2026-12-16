@@ -2643,4 +2643,1286 @@ export const CARDS: SecCard[] = [
           ]
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q8", topicId: "jc-french-0-6", conceptId: "jc-french-match-these-emojis-corresponding-words-all",
+    section: "B", questionRef: "2024 CL Q8",
+    questionText: "Match these emojis with the corresponding words. In all cases, indicate your answer by inserting the letters which correspond to the numbers in the boxes below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "q8-1", kind: "point", verbatim: "1 — C", marks: 4, contextNote: "fatigué" },
+    { id: "q8-2", kind: "point", verbatim: "2 — D", marks: 4, contextNote: "malade" },
+    { id: "q8-3", kind: "point", verbatim: "3 — A", marks: 4, contextNote: "content" },
+    { id: "q8-4", kind: "point", verbatim: "4 — E", marks: 4, contextNote: "fâché" },
+    { id: "q8-5", kind: "point", verbatim: "5 — B", marks: 4, contextNote: "triste" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 8: the emojis and the words",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.228,
+                            0.194,
+                            0.773,
+                            0.77
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q9-a", topicId: "jc-french-0-5", additionalTopicIds: ["jc-french-2-0"], conceptId: "jc-french-trouve-grotte",
+    section: "B", questionRef: "2024 CL Q9(a)",
+    stem: "Read the visitor information for La Grotte de Lascaux, a cave famous for its prehistoric paintings. Then answer the questions below in French.",
+    questionText: "Où se trouve la grotte ?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q9-a-1", kind: "point", verbatim: "(Près du petit village de) Montignac/(au) sud-ouest de la France/(en) Dordogne", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "LA GROTTE DE LASCAUX",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.084,
+                            0.147,
+                            0.916,
+                            0.464
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q9-b", topicId: "jc-french-0-5", conceptId: "jc-french-qui-robot",
+    section: "B", questionRef: "2024 CL Q9(b)",
+    stem: "Read the visitor information for La Grotte de Lascaux, a cave famous for its prehistoric paintings. Then answer the questions below in French.",
+    questionText: "Qui est Robot ?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q9-b-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":4,"options":["(Le) chien de Marcel (Ravidat)","chien"],"optionMarks":[4,1],"optionOf":[null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "LA GROTTE DE LASCAUX",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.084,
+                            0.147,
+                            0.916,
+                            0.464
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q9-c", topicId: "jc-french-0-5", additionalTopicIds: ["jc-french-0-7"], conceptId: "jc-french-phrases-suivantes-sont-vraies-fausses-cochez",
+    section: "B", questionRef: "2024 CL Q9(c)",
+    stem: "Read the visitor information for La Grotte de Lascaux, a cave famous for its prehistoric paintings. Then answer the questions below in French.",
+    questionText: "Est-ce que les phrases suivantes sont vraies ou fausses ? Cochez (✓) la bonne case.\n1. Vous pouvez visiter la grotte au printemps\n2. La grotte est ouverte le lundi\n3. L’entrée est gratuite",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q9-c-1", kind: "point", verbatim: "1. Vous pouvez visiter la grotte au printemps — Vrai", marks: 4 },
+    { id: "q9-c-2", kind: "point", verbatim: "2. La grotte est ouverte le lundi — Faux", marks: 4 },
+    { id: "q9-c-3", kind: "point", verbatim: "3. L’entrée est gratuite — Vrai", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "LA GROTTE DE LASCAUX",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.084,
+                            0.147,
+                            0.916,
+                            0.464
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.121,
+                            0.716,
+                            0.879,
+                            0.868
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q10-a", topicId: "jc-french-0-5", additionalTopicIds: ["jc-french-0-7"], conceptId: "jc-french-eloise-doit",
+    section: "B", questionRef: "2024 CL Q10(a)",
+    stem: "Read the following text conversation and answer the questions in French. For multiple choice questions put a tick (✓) in the correct box.",
+    questionText: "Eloïse doit",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-a-1", kind: "point", verbatim: "Second picture", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 10: the text conversation, and the pictures for (a)",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.104,
+                            0.13,
+                            0.875,
+                            0.463
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.487,
+                            0.914,
+                            0.639
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q10-b", topicId: "jc-french-0-5", additionalTopicIds: ["jc-french-0-7"], conceptId: "jc-french-adeline-malade-elle",
+    section: "B", questionRef: "2024 CL Q10(b)",
+    stem: "Read the following text conversation and answer the questions in French. For multiple choice questions put a tick (✓) in the correct box.",
+    questionText: "Adeline est malade. Elle a",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-b-1", kind: "point", verbatim: "Second picture", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 10: the text conversation, and the pictures for (b)",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.104,
+                            0.13,
+                            0.875,
+                            0.463
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.668,
+                            0.914,
+                            0.822
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q10-c", topicId: "jc-french-0-5", conceptId: "jc-french-eloise-veut-aller-week-end",
+    section: "B", questionRef: "2024 CL Q10(c)",
+    stem: "Read the following text conversation and answer the questions in French. For multiple choice questions put a tick (✓) in the correct box.",
+    questionText: "Eloïse veut aller où ce week-end ?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-c-1", kind: "point", verbatim: "(Au) cinéma", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 10: the text conversation",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.104,
+                            0.13,
+                            0.875,
+                            0.463
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q11", topicId: "jc-french-0-6", conceptId: "jc-french-pictures-below-tell-story-special-visit",
+    section: "B", questionRef: "2024 CL Q11",
+    questionText: "The pictures below tell the story of a special visit to the Thoiry Zoo. Match each picture to the correct part of the story. The first one has been done for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "q11-1", kind: "point", verbatim: "L’étape suivante, c’est la sortie des lions. Ces gros chatons sont restés sauvages. — 3", marks: 3 },
+    { id: "q11-2", kind: "point", verbatim: "Avant-dernière étape de la visite : le repas des lémuriens, des animaux curieux et mignons. — 5", marks: 3 },
+    { id: "q11-3", kind: "point", verbatim: "C’est la fin de ma visite. Au revoir, Marc ! C’était une visite incroyable ! — 7", marks: 3 },
+    { id: "q11-4", kind: "point", verbatim: "Nous commençons notre visite dans la cour où on prépare à manger pour tous les animaux du zoo. — 2", marks: 3 },
+    { id: "q11-5", kind: "point", verbatim: "Avant de finir la visite, nous visitons le laboratoire où se trouvent les reptiles et les insectes. — 6", marks: 3 },
+    { id: "q11-6", kind: "point", verbatim: "Ensuite, nous allons au bâtiment des éléphants pour regarder le travail des vétérinaires. — 4", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 11: the pictures and the story",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.084,
+                            0.145,
+                            0.917,
+                            0.802
+                      ]
+                }
+          ],
+          "attribution": "Adapté de https://actu.fr/ile-de-france. As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q12-a", topicId: "jc-french-0-4", conceptId: "jc-french-tick-ingredients-mentioned-dish-butter-milk",
+    section: "B", questionRef: "2024 CL Q12(a)",
+    stem: "Read the following and answer the questions in English.",
+    questionText: "Tick (✓) the ingredients mentioned in this dish:\nButter\nMilk\nApples\nCherries\nChocolate\nEgg",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q12-a-1", kind: "point", verbatim: "Butter", marks: 4 },
+    { id: "q12-a-2", kind: "point", verbatim: "Apples", marks: 4 },
+    { id: "q12-a-3", kind: "point", verbatim: "Egg", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "La vraie histoire de la tarte Tatin",
+          "pages": [
+                14,
+                15
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.128,
+                            0.152,
+                            0.874,
+                            0.766
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0.21,
+                            0.097,
+                            0.553,
+                            0.31
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q12-b", topicId: "jc-french-0-4", conceptId: "jc-french-legend-who-invented-tarte-tatin",
+    section: "B", questionRef: "2024 CL Q12(b)",
+    stem: "Read the following and answer the questions in English.",
+    questionText: "According to legend, who invented the tarte Tatin?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q12-b-1", kind: "point", verbatim: "Two sisters/Caroline and Stéphanie Tatin", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "La vraie histoire de la tarte Tatin",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.128,
+                            0.152,
+                            0.874,
+                            0.766
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q12-c", topicId: "jc-french-0-4", conceptId: "jc-french-where-hotel-tatin-situated",
+    section: "B", questionRef: "2024 CL Q12(c)",
+    stem: "Read the following and answer the questions in English.",
+    questionText: "Where was the hotel Tatin situated?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q12-c-1", kind: "point", verbatim: "Near Paris", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "La vraie histoire de la tarte Tatin",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.128,
+                            0.152,
+                            0.874,
+                            0.766
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q12-d", topicId: "jc-french-0-4", conceptId: "jc-french-where-stephanie-put-pastry",
+    section: "B", questionRef: "2024 CL Q12(d)",
+    stem: "Read the following and answer the questions in English.",
+    questionText: "Where did Stéphanie put the pastry?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q12-d-1", kind: "point", verbatim: "On the apples", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "La vraie histoire de la tarte Tatin",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.128,
+                            0.152,
+                            0.874,
+                            0.766
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q12-e", topicId: "jc-french-0-4", additionalTopicIds: ["jc-french-2-0"], conceptId: "jc-french-author-suggest-legend-tatin-sisters-not",
+    section: "B", questionRef: "2024 CL Q12(e)",
+    stem: "Read the following and answer the questions in English.",
+    questionText: "Why does the author suggest that the legend of the Tatin sisters is not true?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q12-e-1", kind: "point", verbatim: "It was already a speciality in the region", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "La vraie histoire de la tarte Tatin",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.128,
+                            0.152,
+                            0.874,
+                            0.766
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q13-a", topicId: "jc-french-0-4", conceptId: "jc-french-matilde-say-about-her-family-section",
+    section: "B", questionRef: "2024 CL Q13(a)",
+    stem: "Read the following profile about Matilde. Answer the questions in English.",
+    questionText: "What does Matilde say about her family?\nSection 1",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q13-a-1", kind: "anyN", verbatim: "Three details required for full marks", marks: null, group: {"claimMax":3,"perOption":2,"options":["Her mother is Italian","Her father is French","She has two brothers","Her brothers are called Matteo and Thomas","She is the youngest","They speak French and Italian","Her father makes mistakes in Italian","Her father understands Italian well"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Ma famille, c’est l’Europe !",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.084,
+                            0.137,
+                            0.917,
+                            0.741
+                      ]
+                }
+          ],
+          "attribution": "Adapted from OKAPI. As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q13-b", topicId: "jc-french-0-4", conceptId: "jc-french-matildes-parents-meet-section",
+    section: "B", questionRef: "2024 CL Q13(b)",
+    stem: "Read the following profile about Matilde. Answer the questions in English.",
+    questionText: "How did Matilde’s parents meet?\nSection 2",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q13-b-1", kind: "anyN", verbatim: "Three details required for full marks", marks: null, group: {"claimMax":3,"perOption":2,"options":["At university in Paris","Her mother went to Paris to study (languages)","Her father lived in the same area as her mother (in Paris)","Her father invited her mother to a restaurant"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Ma famille, c’est l’Europe !",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.084,
+                            0.137,
+                            0.917,
+                            0.741
+                      ]
+                }
+          ],
+          "attribution": "Adapted from OKAPI. As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q13-c", topicId: "jc-french-0-4", conceptId: "jc-french-describe-matildes-visits-her-grandparents-italy",
+    section: "B", questionRef: "2024 CL Q13(c)",
+    stem: "Read the following profile about Matilde. Answer the questions in English.",
+    questionText: "Describe Matilde’s visits to her grandparents in Italy.\nSection 3",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q13-c-1", kind: "anyN", verbatim: "Three details required for full marks", marks: null, group: {"claimMax":3,"perOption":2,"options":["They live in the countryside","They live 100km from Rome","She visits four times a year","They have a small farm","They have pigs and chickens/hens","She likes to play with the dog (Coco)","Her grandmother taught her how to make (vegetable) lasagne","They bring (3kg of) parmesan/cheese back to France with them"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Ma famille, c’est l’Europe !",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.084,
+                            0.137,
+                            0.917,
+                            0.741
+                      ]
+                }
+          ],
+          "attribution": "Adapted from OKAPI. As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q13-d", topicId: "jc-french-0-4", conceptId: "jc-french-matilde-say-her-origins-influence-her",
+    section: "B", questionRef: "2024 CL Q13(d)",
+    stem: "Read the following profile about Matilde. Answer the questions in English.",
+    questionText: "How does Matilde say her origins influence her character?\nSection 4",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q13-d-1", kind: "anyN", verbatim: "One of", marks: null, group: {"claimMax":1,"perOption":4,"options":["She has an Italian side because she is very expressive / is close to (her) family","She has a French side because she is logical","She feels half French, half Italian and 100% European"],"optionMarks":[4,4,2],"optionOf":[null,null,null]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Ma famille, c’est l’Europe !",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.084,
+                            0.137,
+                            0.917,
+                            0.741
+                      ]
+                }
+          ],
+          "attribution": "Adapted from OKAPI. As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q13-e", topicId: "jc-french-0-4", conceptId: "jc-french-matildes-future-plans-section",
+    section: "B", questionRef: "2024 CL Q13(e)",
+    stem: "Read the following profile about Matilde. Answer the questions in English.",
+    questionText: "What are Matilde’s future plans?\nSection 5",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q13-e-1", kind: "anyN", verbatim: "One of", marks: null, group: {"claimMax":1,"perOption":4,"options":["Work as a scientist in Europe","Find solutions to environmental problems"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Ma famille, c’est l’Europe !",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.084,
+                            0.137,
+                            0.917,
+                            0.741
+                      ]
+                }
+          ],
+          "attribution": "Adapted from OKAPI. As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q14-a", topicId: "jc-french-0-4", conceptId: "jc-french-way-lolas-new-school-resemble-her",
+    section: "B", questionRef: "2024 CL Q14(a)",
+    stem: "Read the following extract from a French novel and answer the questions below in English.",
+    questionText: "In what way does Lola’s new school resemble her old school? (One detail)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-a-1", kind: "point", verbatim: "Grey walls/small yard/three trees", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Des profs étranges",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.084,
+                            0.119,
+                            0.916,
+                            0.472
+                      ]
+                }
+          ],
+          "attribution": "Si c’était vrai… Sylvie Bataille 2006 Hachette. As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q14-b", topicId: "jc-french-0-4", conceptId: "jc-french-lola-happy-when-she-looks-list",
+    section: "B", questionRef: "2024 CL Q14(b)",
+    stem: "Read the following extract from a French novel and answer the questions below in English.",
+    questionText: "Why is Lola happy when she looks at the list of students on the wall?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-b-1", kind: "point", verbatim: "She is in the same class as her friends/Nadia and Julie", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Des profs étranges",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.084,
+                            0.119,
+                            0.916,
+                            0.472
+                      ]
+                }
+          ],
+          "attribution": "Si c’était vrai… Sylvie Bataille 2006 Hachette. As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q14-c", topicId: "jc-french-0-4", conceptId: "jc-french-who-annabelle",
+    section: "B", questionRef: "2024 CL Q14(c)",
+    stem: "Read the following extract from a French novel and answer the questions below in English.",
+    questionText: "Who is Annabelle?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-c-1", kind: "point", verbatim: "The (only) girl in her class that she does not like", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Des profs étranges",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.084,
+                            0.119,
+                            0.916,
+                            0.472
+                      ]
+                }
+          ],
+          "attribution": "Si c’était vrai… Sylvie Bataille 2006 Hachette. As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q14-d", topicId: "jc-french-0-4", conceptId: "jc-french-case-male-teachers-body-parts-look",
+    section: "B", questionRef: "2024 CL Q14(d)",
+    stem: "Read the following extract from a French novel and answer the questions below in English.",
+    questionText: "In the case of the male teachers, which body parts look the same?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-d-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Three details 3 marks; Two details 2 marks; One detail 1 mark", group: {"claimMax":4,"perOption":1,"options":["Face","eyes","ears","hair"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Des profs étranges",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.084,
+                            0.119,
+                            0.916,
+                            0.472
+                      ]
+                }
+          ],
+          "attribution": "Si c’était vrai… Sylvie Bataille 2006 Hachette. As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q15-abcdefg", topicId: "jc-french-1-0", additionalTopicIds: ["jc-french-0-9"], conceptId: "jc-french-have-been-asked-give-brief-presentation",
+    section: "C", questionRef: "2024 CL Q15(a)–(g)",
+    questionText: "You have been asked to give a brief presentation in French class on the famous actor Lyna Khoudri. Complete the sentences (a) to (g) below in French using the words provided in the box below.\n(a) Lyna Khoudri est _____________ le 3 octobre à Alger.\n(b) Sa mère est professeure de violon et _____________ père est journaliste.\n(c) Elle a étudié le _____________ et le théâtre à l’université de Strasbourg.\n(d) Maintenant, elle _____________ actrice.\n(e) Son premier rôle était _____________ le film Les Bienheureux.\n(f) Elle _____________ gagné le prix de meilleur espoir féminin aux Césars de 2020.\n(g) Lyna _____________ en anglais dans le film The French Dispatch.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "q15-abcdefg-1", kind: "criterion", verbatim: "Q15", marks: 14, permittedMarks: [0,2,4,6,8,10,12,14], parts: [{"id":"p1","verbatim":"(a) née","marks":2,"permittedMarks":[0,2]},{"id":"p2","verbatim":"(b) son","marks":2,"permittedMarks":[0,2]},{"id":"p3","verbatim":"(c) spectacle","marks":2,"permittedMarks":[0,2]},{"id":"p4","verbatim":"(d) est","marks":2,"permittedMarks":[0,2]},{"id":"p5","verbatim":"(e) dans","marks":2,"permittedMarks":[0,2]},{"id":"p6","verbatim":"(f) a","marks":2,"permittedMarks":[0,2]},{"id":"p7","verbatim":"(g) parle","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Lyna Khoudri",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.084,
+                            0.187,
+                            0.917,
+                            0.627
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level, p.15 — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q16-abcde", topicId: "jc-french-0-11", conceptId: "jc-french-name-amanda-adam-barrett-signing-summer",
+    section: "C", questionRef: "2024 CL Q16(a)–(e)",
+    questionText: "Your name is Amanda/Adam Barrett. You are signing up to a summer camp in Nice. Answer the following questions on the form in French. Answer parts (c), (d) and (e) using full sentences.\n(a) Nom :\n(b) Prénom :\n(c) Décris ta région ou ton quartier.\n(d) Quels sont tes passe-temps préférés ?\n(e) Qu’est-ce que tu as fait l’été dernier ?",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "nom",
+                      "label": "Nom",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "[Minus 1 mark if first name is included]"
+                      ]
+                },
+                {
+                      "id": "prenom",
+                      "label": "Prénom",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "[Minus 1 mark if surname is included]"
+                      ]
+                },
+                {
+                      "id": "c",
+                      "label": "Décris ta région ou ton quartier.",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [3,4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1,2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "d",
+                      "label": "Quels sont tes passe-temps préférés ?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [3,4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1,2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "e",
+                      "label": "Qu’est-ce que tu as fait l’été dernier ?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [3,4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1,2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 14,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Top category",
+                                  "marks": [11,12,13,14],
+                                  "guidance": [
+                                        "Use of good to rich vocabulary possibly including idiomatic French",
+                                        "Few mistakes in verbs – tenses, agreements, etc.",
+                                        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+                                        "Few mistakes in spelling"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle category",
+                                  "marks": [5,6,7,8,9,10],
+                                  "guidance": [
+                                        "Barely adequate to adequate vocabulary",
+                                        "Verbs generally or sometimes incorrect",
+                                        "Barely adequate to adequate use of the other grammatical elements as listed above",
+                                        "Spellings generally or sometimes incorrect"
+                                  ]
+                            },
+                            {
+                                  "label": "Bottom category",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "Very poor to poor use of vocabulary",
+                                        "All or most verbs incorrect",
+                                        "No or little correct use of other grammatical elements as listed above",
+                                        "All or most spellings incorrect"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Content mark = 16\nExpression mark = 14",
+          "practiceNotes": [
+                "One card for the whole form: mark each line on its own (your surname and first name 2 marks each, each full-sentence answer up to 4), then place the whole form in one expression category."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level, p.16 — © State Examinations Commission.",
+    id: "jc-french-2024-cl-q17-abcdef", topicId: "jc-french-0-10", conceptId: "jc-french-students-school-belgium-will-spend-week",
+    section: "C", questionRef: "2024 CL Q17(a)–(f)",
+    questionText: "Students from a school in Belgium will spend a week in your school next month. Write a short blog in French for their school website presenting your school and your plans for their visit.\nIn your blog, write about each of the following:\n(a) la journée scolaire\n(b) les matières étudiées à l’école\n(c) les installations scolaires\n(d) les sports pratiqués à l’école\n(e) les activités que les élèves belges feront pendant leur visite\n(f) le temps en Irlande en ce moment\n(Write approximately 200 words)",
+    totalMarks: 36,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "p1",
+                      "label": "P1 la journée scolaire",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p2",
+                      "label": "P2 les matières étudiées à l’école",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p3",
+                      "label": "P3 les installations scolaires",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p4",
+                      "label": "P4 les sports pratiqués à l’école",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p5",
+                      "label": "P5 les activités que les élèves belges feront pendant leur visite",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p6",
+                      "label": "P6 le temps en Irlande en ce moment",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "extra",
+                      "label": "Award an extra one mark for additional relevant content, elaboration, reaction or comment for each point.",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 18,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Top category",
+                                  "marks": [13,14,15,16,17,18],
+                                  "guidance": [
+                                        "Use of good to rich vocabulary possibly including idiomatic French",
+                                        "Few mistakes in verbs – tenses, agreements, etc.",
+                                        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+                                        "Spellings generally correct"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle category",
+                                  "marks": [7,8,9,10,11,12],
+                                  "guidance": [
+                                        "Barely adequate to adequate vocabulary",
+                                        "Verbs generally or sometimes incorrect",
+                                        "Barely adequate to adequate use of the other grammatical elements as listed above",
+                                        "Spellings generally or sometimes incorrect"
+                                  ]
+                            },
+                            {
+                                  "label": "Bottom category",
+                                  "marks": [0,1,2,3,4,5,6],
+                                  "guidance": [
+                                        "Very poor to poor use of vocabulary",
+                                        "All or most verbs incorrect",
+                                        "No or little correct use of other grammatical elements as listed above",
+                                        "All or most spellings incorrect"
+                                  ]
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Content mark ≤ 10",
+                            "maxMarks": 10,
+                            "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                            "bands": [
+                                  {
+                                        "label": "Top category",
+                                        "marks": [8,9,10],
+                                        "guidance": [
+                                              "Use of good to rich vocabulary possibly including idiomatic French",
+                                              "Few mistakes in verbs – tenses, agreements, etc.",
+                                              "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+                                              "Spellings generally correct"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Middle category",
+                                        "marks": [4,5,6,7],
+                                        "guidance": [
+                                              "Barely adequate to adequate vocabulary",
+                                              "Verbs generally or sometimes incorrect",
+                                              "Barely adequate to adequate use of the other grammatical elements as listed above",
+                                              "Spellings generally or sometimes incorrect"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Bottom category",
+                                        "marks": [0,1,2,3],
+                                        "guidance": [
+                                              "Very poor to poor use of vocabulary",
+                                              "All or most verbs incorrect",
+                                              "No or little correct use of other grammatical elements as listed above",
+                                              "All or most spellings incorrect"
+                                        ]
+                                  }
+                            ],
+                            "contentCriteria": [
+                                  "p1",
+                                  "p2",
+                                  "p3",
+                                  "p4",
+                                  "p5",
+                                  "p6",
+                                  "extra"
+                            ],
+                            "contentAtMost": 10,
+                            "rule": "Content mark ≤ 10"
+                      }
+                }
+          ],
+          "markingGuideNote": "Content mark = 18 (6 x 3)\nAward content marks for each individual point first.\nExpression mark = 18",
+          "practiceNotes": [
+                "One card for the whole blog: give each of the six points its content mark (0 to 2) first, then one extra mark for each point you develop with more relevant content, elaboration, reaction or comment (up to 6), then place the whole piece in one expression category. If your content marks add to 10 or less, the scheme places expression on its smaller scale, out of 10."
+          ]
+    },
+  } as SecCard,
 ];

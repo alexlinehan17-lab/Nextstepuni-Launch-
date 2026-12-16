@@ -37,6 +37,10 @@ const SITTINGS: Record<number, { cards: number; B: number; C: number; questions:
     cards: 26, B: 140, C: 80,
     questions: { Q8: 20, Q9: 24, Q10: 16, Q11: 16, Q12: 20, Q13: 24, Q14: 20, Q15: 14, Q16: 30, Q17: 36 },
   },
+  2024: {
+    cards: 25, B: 140, C: 80,
+    questions: { Q8: 20, Q9: 20, Q10: 12, Q11: 18, Q12: 28, Q13: 26, Q14: 16, Q15: 14, Q16: 30, Q17: 36 },
+  },
 };
 
 describe('Junior Cycle French deck', () => {
@@ -141,6 +145,67 @@ describe('Junior Cycle French deck', () => {
     expect(q17.rubric!.criteria.map(c => [c.id, c.maxMarks])).toEqual(
       [['p1', 2], ['p2', 2], ['p3', 2], ['p4', 2], ['p5', 2], ['p6', 2], ['extra', 6], ['expression', 18]]);
     expect(q17.questionText).toContain('(Write approximately 200 words)');
+  });
+
+  it('2024: every reading part keeps the printed language; the true-or-false table keeps its picture and a row per line', () => {
+    // Q11, the matching, prints no answer language.
+    const governed = authored.filter(card => card.year === 2024 && /^2024 CL Q(9|1[02-4])/.test(card.questionRef));
+    expect(governed).toHaveLength(20);
+    for (const card of governed) {
+      const language = /^2024 CL Q(9|10)/.test(card.questionRef) ? 'French' : 'English';
+      expect(card.stem ?? '', card.id).toMatch(new RegExp(`answer the questions (?:below )?in ${language}`, 'i'));
+    }
+    // The writing tasks print it in their own instruction: "below in French", "on the form in French".
+    expect(authored.find(card => card.id === 'jc-french-2024-cl-q15-abcdefg')!.questionText).toContain('(a) to (g) below in French');
+    expect(authored.find(card => card.id === 'jc-french-2024-cl-q16-abcde')!.questionText).toContain('on the form in French');
+    // Q9(c) prints three numbered statements under Vrai / Faux: a row for each line as printed, the table drawn.
+    const q9c = authored.find(card => card.id === 'jc-french-2024-cl-q9-c')!;
+    expect(q9c.rows!.map(row => [row.verbatim, row.marks])).toEqual([
+      ['1. Vous pouvez visiter la grotte au printemps — Vrai', 4], ['2. La grotte est ouverte le lundi — Faux', 4],
+      ['3. L’entrée est gratuite — Vrai', 4]]);
+    expect(q9c.questionChoices).toBeUndefined();
+    expect(q9c.sourceMaterial!.regions!.map(region => region.p)).toEqual([11, 11]);
+  });
+
+  it('2024: a picture question shows the conversation and its own row of pictures; Q12(a) draws both pages', () => {
+    for (const part of ['a', 'b']) {
+      const card = authored.find(c => c.id === `jc-french-2024-cl-q10-${part}`)!;
+      expect(card.sourceMaterial!.regions!.map(region => region.p)).toEqual([12, 12]);
+      expect(card.rows!.map(row => row.verbatim)).toEqual(['Second picture']);
+    }
+    const [conversation] = authored.find(card => card.id === 'jc-french-2024-cl-q10-a')!.sourceMaterial!.regions!;
+    const [sameConversation, ownPictures] = authored.find(card => card.id === 'jc-french-2024-cl-q10-b')!.sourceMaterial!.regions!;
+    expect(sameConversation).toEqual(conversation);
+    expect(ownPictures.r).not.toEqual(conversation.r);
+    const q12a = authored.find(card => card.id === 'jc-french-2024-cl-q12-a')!;
+    expect(q12a.sourceMaterial!.regions!.map(region => region.p)).toEqual([14, 15]);
+    expect(q12a.rows!.map(row => row.verbatim)).toEqual(['Butter', 'Apples', 'Egg']);
+  });
+
+  it('2024: an answer the scheme scores lower is an option priced at its own marks, never above the part', () => {
+    type Group = { claimMax: number; perOption: number; optionMarks?: number[]; optionOf?: (number | null)[] };
+    const group = (id: string) => authored.find(card => card.id === `jc-french-2024-cl-${id}`)!.rows![0].group as Group;
+    // Q9(b): "(Le) chien de Marcel (Ravidat)" 4 marks; "chien" alone 1 mark, a lesser form of the same answer.
+    expect([group('q9-b').optionMarks, group('q9-b').optionOf]).toEqual([[4, 1], [null, 0]]);
+    // Q13(d): three answers, the third worth 2.
+    expect([group('q13-d').claimMax, group('q13-d').perOption, group('q13-d').optionMarks]).toEqual([1, 4, [4, 4, 2]]);
+    // Q13(a)-(c): "Three details required for full marks", 2 each.
+    for (const part of ['a', 'b', 'c']) expect([group(`q13-${part}`).claimMax, group(`q13-${part}`).perOption]).toEqual([3, 2]);
+  });
+
+  it('2024: the story pairs come out whole where the scheme wraps a number into the phrase; the form keeps the paper\'s labels', () => {
+    const q11 = authored.find(card => card.id === 'jc-french-2024-cl-q11')!;
+    expect(q11.rows!.map(row => row.verbatim.split(' — ')[1])).toEqual(['3', '5', '7', '2', '6', '4']);
+    expect(q11.rows!.every(row => row.marks === 3)).toBe(true);
+    const [row] = authored.find(card => card.id === 'jc-french-2024-cl-q15-abcdefg')!.rows!;
+    expect(row.parts!.map(part => part.verbatim)).toEqual(
+      ['(a) née', '(b) son', '(c) spectacle', '(d) est', '(e) dans', '(f) a', '(g) parle']);
+    const q16 = authored.find(card => card.id === 'jc-french-2024-cl-q16-abcde')!;
+    expect(q16.rubric!.criteria.map(c => [c.id, c.maxMarks])).toEqual(
+      [['nom', 2], ['prenom', 2], ['c', 4], ['d', 4], ['e', 4], ['expression', 14]]);
+    const q17 = authored.find(card => card.id === 'jc-french-2024-cl-q17-abcdef')!;
+    expect(q17.rubric!.criteria.map(c => [c.id, c.maxMarks])).toEqual(
+      [['p1', 2], ['p2', 2], ['p3', 2], ['p4', 2], ['p5', 2], ['p6', 2], ['extra', 6], ['expression', 18]]);
   });
 
   // A card's introduction never sends the student to a source the card does not show (desk, 15 Dec 2026).

@@ -116,8 +116,12 @@ def build(year):
             lifted(s['title'], 'paper', f'{label} source title')
         for a in s.get('ack', []):
             lifted(a, 'paper', f'{label} acknowledgement')
-        out = {'kind': s['kind'], 'label': s['label'], 'title': s['title'], 'pages': [s['p']],
-               'regions': [{'p': s['p'], 'r': region(s['box'], pw, ph)}],
+        # A source may add cuts after its own (2024 Q10(a): the text conversation, then the four pictures the part
+        # offers; 2024 Q12(a): the recipe on page 14, then the tick table on page 15), drawn in the order given.
+        cuts = [{'p': s['p'], 'box': s['box']}] + s.get('more', [])
+        out = {'kind': s['kind'], 'label': s['label'], 'title': s['title'],
+               'pages': list(dict.fromkeys(cut['p'] for cut in cuts)),
+               'regions': [{'p': cut['p'], 'r': region(cut['box'], pw, ph)} for cut in cuts],
                'attribution': ''.join(f'{a}. ' for a in s.get('ack', [])) + ATTRIBUTION.format(year=year),
                'presentationNote': PRESENT[s['kind']]}
         # Drawn on the card under the question: the reading text and pictures a part sends the student to, never
@@ -168,10 +172,20 @@ def build(year):
                         # A matching row: the statement (or the picture's number) is the paper's, the answer the
                         # scheme's; build-deck traces the part after the dash.
                         verbatim = lifted(r['s'], 'paper', f'{cid} statement') + SEP + v
-                        if c.get('pairs'):
+                        if c.get('ticks'):
+                            # A true/false table (2024 Q9(c)): the scheme prints each statement again with its tick
+                            # under "Vrai" or "Faux", which only the page shows. The statement is lifted from the
+                            # scheme too; the column, read from the scheme page, is the scheme's own heading.
+                            lifted(r['s'], 'scheme', f'{cid} ticked statement')
+                        elif c.get('pairs'):
                             # A scheme that prints each pair on its own line (2025 Q9 "Laver la voiture 5"), not
-                            # one key line: the phrase and its answer are lifted together, as printed.
-                            lifted(f"{r['s']} {r['v']}", 'scheme', f'{cid} pair')
+                            # one key line: the phrase and its answer are lifted together, as printed. A phrase
+                            # that wraps carries its number at the end of its first line (2024 Q11 "... sont
+                            # restés 3" over "sauvages."), so the number may sit anywhere in the phrase.
+                            phrase, number = squash(r['s']), squash(r['v'])
+                            if not any(phrase[:i] + number + phrase[i:] in texts['scheme']
+                                       for i in range(len(phrase), -1, -1)):
+                                lifted(f"{r['s']} {r['v']}", 'scheme', f'{cid} pair')
                         else:
                             answers.append(v)
                     row = {'id': rid, 'kind': 'point', 'verbatim': verbatim, 'marks': r['m']}
@@ -184,6 +198,11 @@ def build(year):
                     group = {'claimMax': r['claim'], 'perOption': r['per'], 'options': opts}
                     if r.get('steps'):
                         group['perOptionSteps'] = r['steps']
+                    if r.get('optionMarks'):
+                        # The scheme's partial credit, option by option (2024 Q9(b) "(Le) chien de Marcel
+                        # (Ravidat)" 4 and "- chien 1 mark"): optionOf names the answer a partial credits.
+                        group['optionMarks'] = r['optionMarks']
+                        group['optionOf'] = r.get('optionOf') or [None] * len(opts)
                     if r.get('label'):
                         lifted(r['label'], 'scheme', f'{cid} group label')
                     row = {'id': rid, 'kind': 'anyN', 'verbatim': r.get('label') or 'The answers the scheme accepts in full',
@@ -220,7 +239,7 @@ def build(year):
             total = sum((sum(r['group'].get('perOptionSteps') or [r['group']['perOption']] * r['group']['claimMax'])
                          if r['kind'] == 'anyN' else r['marks']) for r in rows)
             gates = ['paper-text-lift', 'scheme-text-lift', 'printed-tariff']
-            if choices:
+            if choices or c.get('ticks'):
                 gates.append('tick-read-from-page')
             card['kind'] = 'question'
             if choices:
@@ -232,7 +251,10 @@ def build(year):
             criteria = []
             for k in c['criteria']:
                 guidance = [lifted(g, 'scheme', f'{cid} guidance') for g in k.get('guidance', [])]
-                lifted(k['label'], 'scheme', f'{cid} criterion label')
+                # A criterion's label is the scheme's, or the paper's own question where the scheme's narrow
+                # column wraps it around its "Content" heading (2024 Q16 "Décris ta région ou Content" over
+                # "ton quartier.").
+                lifted(k['label'], k.get('labelFrom', 'scheme'), f'{cid} criterion label')
                 crit = {'id': k['id'], 'label': k['label'], 'maxMarks': k['max'],
                         'permittedMarks': list(range(0, k['max'] + 1)), 'guidance': guidance}
                 if k.get('bands'):
@@ -300,15 +322,16 @@ def write_crops(year, cards, out_dir):
     done = set()
     for card in cards:
         src = card.get('sourceMaterial')
-        if not src or src['title'] in done:
+        cut = src and (src['title'], json.dumps(src['regions']))
+        if not src or cut in done:
             continue
-        done.add(src['title'])
-        for r in src['regions']:
+        done.add(cut)
+        for i, r in enumerate(src['regions'], 1):
             page = doc[r['p'] - 1]
             w, h = page.rect.width, page.rect.height
             x0, y0, x1, y1 = r['r']
             pix = page.get_pixmap(dpi=110, clip=fitz.Rect(x0 * w, y0 * h, x1 * w, y1 * h))
-            pix.save(os.path.join(out_dir, f"source-{year}-{card['id'].split('-')[4]}-p{r['p']}.png"))
+            pix.save(os.path.join(out_dir, f"source-{year}-{'-'.join(card['id'].split('-')[4:])}-{i}-p{r['p']}.png"))
 
 
 def update_tags(year, question_tags):
