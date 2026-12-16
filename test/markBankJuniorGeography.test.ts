@@ -127,6 +127,24 @@ describe('Junior Cycle Geography deck', () => {
     expect(text).toMatch(/km²/);
   });
 
+  // Desk, 16 Dec 2026: a student cannot read "N3 + VP3". The scheme's key prints N2 / N3 as "Naming worth 2 / 3
+  // marks" and a numbered tick as a "valid point", so each naming is its own row and the valid points are slots;
+  // the shorthand stays in the note.
+  it('a shorthand allocation is claimed in the key\'s own words', async () => {
+    const built = await loadCards('jc-geography', 'common');
+    const rows = built.flatMap(card => card.rows.map(row => ({ card: card.id, row })));
+    const shorthand = /\b(?:N|VP|Ev|Dg|DG|EX)\d\b/;
+    for (const { card, row } of rows) {
+      expect(row.verbatim, card).not.toMatch(shorthand);
+      if (row.group?.responseSlotsOnly) expect(row.verbatim, card).toBe('Valid point');
+    }
+    const q1 = built.find(card => card.id === 'jc-geography-2025-cl-q1-b-iv');
+    expect(q1?.rows.map(row => [row.verbatim, row.marks])).toEqual([['Naming', 3], ['Valid point', 2], ['Naming', 3], ['Valid point', 2]]);
+    const q2 = built.find(card => card.id === 'jc-geography-2026-cl-q1-b-i');
+    expect(q2?.rows.map(row => [row.verbatim, row.marks])).toEqual([['Naming', 2], ['Valid point', 4]]);
+    expect(q2?.rows[0].contextNote).toMatch(/^One factor named with two valid points of explanation\nN2 \+ VP2 \+ VP2/);
+  });
+
   it('every built card is the authored card, filed under Geography topics in the Topic Atlas', async () => {
     const built = await loadCards('jc-geography', 'common');
     expect(built.map(card => card.id).sort()).toEqual(authored.map(card => card.id).sort());

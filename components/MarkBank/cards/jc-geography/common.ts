@@ -170,7 +170,8 @@ export const CARDS: SecCard[] = [
     questionText: "Briefly explain one factor that influenced the location of the mine, circled at A on the map extract.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "factor-named-valid-points", kind: "anyN", verbatim: "One factor named with two valid points of explanation", marks: 6, contextNote: "N2 + VP2 + VP2\nNaming must be qualified", openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "One factor named with two valid points of explanation\nN2 + VP2 + VP2\nNaming must be qualified" },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -204,7 +205,8 @@ export const CARDS: SecCard[] = [
     questionText: "Explain one environmental or one social impact of exploiting rocks.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "impact-named-valid-points", kind: "anyN", verbatim: "One impact named with two valid points of explanation", marks: 6, contextNote: "One environmental or one social impact of exploiting rocks\nN2 + VP2 + VP2\nNaming must be qualified", openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "One impact named with two valid points of explanation\nN2 + VP2 + VP2\nOne environmental or one social impact of exploiting rocks\nNaming must be qualified" },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
   {
@@ -1001,7 +1003,8 @@ export const CARDS: SecCard[] = [
     questionText: "Briefly explain one factor that influenced the location of the solar farm on the aerial photograph.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "factor-named-valid-points", kind: "anyN", verbatim: "Factor named with two valid points of explanation", marks: 7, contextNote: "N2 + VP3 + VP2\nFactor must be linked to solar farm shown in the photograph", openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,3,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "Factor named with two valid points of explanation\nN2 + VP3 + VP2\nFactor must be linked to solar farm shown in the photograph" },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 5, openList: true, group: {"claimMax":2,"perOption":3,"perOptionSteps":[3,2],"options":[],"responseSlotsOnly":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1061,8 +1064,10 @@ export const CARDS: SecCard[] = [
     questionText: "Large scale energy projects can be met with opposition as well as support.\nExplain in detail one argument for and one argument against the development of a solar farm that local people may have.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "valid-argument-stated-valid", kind: "anyN", verbatim: "One valid argument for stated and two valid points of explanation", marks: 6, contextNote: "N2 + VP2 + VP2", openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
-    { id: "valid-argument-against-stated", kind: "anyN", verbatim: "One valid argument against stated and two valid points of explanation", marks: 6, contextNote: "N2 + VP2 + VP2", openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "One valid argument for stated and two valid points of explanation\nN2 + VP2 + VP2" },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming-2", kind: "point", verbatim: "Naming", marks: 2, contextNote: "One valid argument against stated and two valid points of explanation\nN2 + VP2 + VP2" },
+    { id: "valid-point-2", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
   {
@@ -1967,7 +1972,10 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
     { id: "valid-figure-grid-reference", kind: "anyN", verbatim: "Valid six figure grid reference", marks: 3, contextNote: "Accept reasonable accuracy\nDo not award marks for four figure grid references\nDo not award marks for grid references where subzone letter is missing\nCheck all grid references to ensure location identified is suitable", openList: true, group: {"claimMax":1,"perOption":3,"options":[],"unlistedAnswersOnly":true} },
-    { id: "reasons-explained", kind: "anyN", verbatim: "Two reasons explained", marks: 12, contextNote: "(N2 + VP2 + VP2) + (N2 + VP2 + VP2)\nNaming marks must be qualified\nDo not accept vague supporting map evidence\nIf grid reference is incorrect in (i), award naming marks only in (ii)", openList: true, group: {"claimMax":6,"perOption":2,"perOptionSteps":[2,2,2,2,2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "Two reasons explained\n(N2 + VP2 + VP2) + (N2 + VP2 + VP2)\nNaming marks must be qualified\nDo not accept vague supporting map evidence\nIf grid reference is incorrect in (i), award naming marks only in (ii)" },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming-2", kind: "point", verbatim: "Naming", marks: 2 },
+    { id: "valid-point-2", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2152,7 +2160,8 @@ export const CARDS: SecCard[] = [
     questionText: "A receiver region is the place that a person moves to when they migrate.\nDiscuss one impact of migration on receiver regions.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "impact-named-valid-points", kind: "anyN", verbatim: "One impact named and three valid points of discussion", marks: 8, contextNote: "N2 + VP2 + VP2 + VP2\nFocus of question is the impact of migration on receiver regions\nImpact can be positive or negative", openList: true, group: {"claimMax":4,"perOption":2,"perOptionSteps":[2,2,2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "One impact named and three valid points of discussion\nN2 + VP2 + VP2 + VP2\nFocus of question is the impact of migration on receiver regions\nImpact can be positive or negative" },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 6, openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
   {
@@ -2419,7 +2428,8 @@ export const CARDS: SecCard[] = [
     questionText: "Briefly explain one reason why deforestation is still happening in many places, including in the Amazon Rainforest.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "n3-vp3", kind: "anyN", verbatim: "N3 + VP3", marks: 6, contextNote: "Clearing land for agriculture, cash crops, palm oil", openList: true, group: {"claimMax":2,"perOption":3,"perOptionSteps":[3,3],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 3, contextNote: "N3 + VP3\nClearing land for agriculture, cash crops, palm oil" },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"perOptionSteps":[3],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
   {
@@ -2517,7 +2527,10 @@ export const CARDS: SecCard[] = [
     questionText: "Explain two ways governments could reduce overfishing.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "n3-vp2-n3-vp2", kind: "anyN", verbatim: "(N3 + VP2) + (N3 + VP2)", marks: 10, contextNote: "Quotas, limit the amount of fish caught\nExclusion Zones, allow fish to reproduce", openList: true, group: {"claimMax":4,"perOption":3,"perOptionSteps":[3,2,3,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 3, contextNote: "(N3 + VP2) + (N3 + VP2)\nQuotas, limit the amount of fish caught\nExclusion Zones, allow fish to reproduce" },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"perOptionSteps":[2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming-2", kind: "point", verbatim: "Naming", marks: 3 },
+    { id: "valid-point-2", kind: "anyN", verbatim: "Valid point", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"perOptionSteps":[2],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
   {
@@ -2717,7 +2730,10 @@ export const CARDS: SecCard[] = [
     questionText: "The building of a dam on a river can have positive and negative impacts on the area around it.\nDiscuss two impacts of building of a new dam and HEP station.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "n2-vp2-vp2-n2", kind: "anyN", verbatim: "(N2 + VP2 + VP2) + (N2 + VP2 + VP2)", marks: 12, contextNote: "Can be positive or negative impact.\nRecreational area, boating activities, tourism, floods land, people lose their homes, forced to migrate.", openList: true, group: {"claimMax":6,"perOption":2,"perOptionSteps":[2,2,2,2,2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "(N2 + VP2 + VP2) + (N2 + VP2 + VP2)\nCan be positive or negative impact.\nRecreational area, boating activities, tourism, floods land, people lose their homes, forced to migrate." },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming-2", kind: "point", verbatim: "Naming", marks: 2 },
+    { id: "valid-point-2", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
   {
@@ -2962,7 +2978,10 @@ export const CARDS: SecCard[] = [
     questionText: "Name and explain one economic and one social impact of volcanoes and/or earthquakes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "n2-vp2-vp2-n2", kind: "anyN", verbatim: "(N2 + VP2 + VP2) + (N2 + VP2 + VP2)", marks: 12, contextNote: "Economic – Damage to businesses, loss of employment, loss of income\nSocial – homes destroyed, forced migration, people live in refugee camps", openList: true, group: {"claimMax":6,"perOption":2,"perOptionSteps":[2,2,2,2,2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "(N2 + VP2 + VP2) + (N2 + VP2 + VP2)\nEconomic – Damage to businesses, loss of employment, loss of income\nSocial – homes destroyed, forced migration, people live in refugee camps" },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming-2", kind: "point", verbatim: "Naming", marks: 2 },
+    { id: "valid-point-2", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
   {
@@ -2975,7 +2994,7 @@ export const CARDS: SecCard[] = [
     questionText: "Briefly explain how earthquakes or volcanic activity can cause mass movement.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "vp2-vp2", kind: "anyN", verbatim: "VP2 + VP2", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 4, contextNote: "VP2 + VP2", openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
   {
@@ -3089,7 +3108,7 @@ export const CARDS: SecCard[] = [
     questionText: "Donncha O’Callaghan states in the article that “These children badly need our help.”\nExplain how improving access to healthcare can benefit young people in the developing world.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "vp3-vp3-vp2", kind: "anyN", verbatim: "VP3 + VP3 + VP2", marks: 8, contextNote: "Increase life expectancy, vaccinations, TB", openList: true, group: {"claimMax":3,"perOption":3,"perOptionSteps":[3,3,2],"options":[],"responseSlotsOnly":true} },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 8, contextNote: "VP3 + VP3 + VP2\nIncrease life expectancy, vaccinations, TB", openList: true, group: {"claimMax":3,"perOption":3,"perOptionSteps":[3,3,2],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
   {
@@ -3174,7 +3193,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "country", kind: "point", verbatim: "Country A", marks: 2 },
-    { id: "vp2-vp2-vp2", kind: "anyN", verbatim: "VP2 + VP2 + VP2", marks: 6, contextNote: "More employed in tertiary, higher-level education", openList: true, group: {"claimMax":3,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 6, contextNote: "VP2 + VP2 + VP2\nMore employed in tertiary, higher-level education", openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3244,7 +3263,9 @@ export const CARDS: SecCard[] = [
     questionText: "Name one feature of glacial erosion and explain, with the aid of a labelled diagram, how it was formed.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "n3-vp3-vp2-vp2", kind: "anyN", verbatim: "N3 + VP3 + VP2 + VP2 + Dg2", marks: 12, contextNote: "Accept valid features of erosion only.\nOne VP reserved for a named process of glacial erosion. [Plucking, Abrasion, Freeze-thaw action]", openList: true, group: {"claimMax":5,"perOption":3,"perOptionSteps":[3,3,2,2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 3, contextNote: "N3 + VP3 + VP2 + VP2 + Dg2\nAccept valid features of erosion only.\nOne VP reserved for a named process of glacial erosion. [Plucking, Abrasion, Freeze-thaw action]" },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 7, openList: true, group: {"claimMax":3,"perOption":3,"perOptionSteps":[3,2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "diagram", kind: "point", verbatim: "Diagram", marks: 2 },
     ],
   } as SecCard,
   {
@@ -3258,7 +3279,8 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one reason why glaciers are melting at a worrying speed.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "n2-vp2-vp2-vp2", kind: "anyN", verbatim: "N2 + VP2 + VP2 + VP2", marks: 8, contextNote: "Increase in temperature, human activity, etc.", openList: true, group: {"claimMax":4,"perOption":2,"perOptionSteps":[2,2,2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "N2 + VP2 + VP2 + VP2\nIncrease in temperature, human activity, etc." },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 6, openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3342,7 +3364,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how one of the following factors influences soil formation.\nClimate\nVegetation\nParent material",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "vp2-vp2-vp2", kind: "anyN", verbatim: "VP2 + VP2 + VP2", marks: 6, contextNote: "Climate: rate of weathering depends on temperature and precipitation\nVegetation: creates plant litter which breaks down to form humus\nParent Material: weathered rock provides minerals and nutrients", openList: true, group: {"claimMax":3,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 6, contextNote: "VP2 + VP2 + VP2\nClimate: rate of weathering depends on temperature and precipitation\nVegetation: creates plant litter which breaks down to form humus\nParent Material: weathered rock provides minerals and nutrients", openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
   {
@@ -3426,7 +3448,8 @@ export const CARDS: SecCard[] = [
     questionText: "Describe one impact of soil erosion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "n3-vp3-vp2", kind: "anyN", verbatim: "N3 + VP3 + VP2", marks: 8, contextNote: "Soil is no longer fertile, crop failure, famine", openList: true, group: {"claimMax":3,"perOption":3,"perOptionSteps":[3,3,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 3, contextNote: "N3 + VP3 + VP2\nSoil is no longer fertile, crop failure, famine" },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 5, openList: true, group: {"claimMax":2,"perOption":3,"perOptionSteps":[3,2],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
   {
@@ -3491,7 +3514,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which factor listed in the table in part (i) has the biggest impact on Ireland’s climate? Justify your answer.\nAspect\nLatitude\nPrevailing Winds\nAltitude",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "vp2-vp2-vp2", kind: "anyN", verbatim: "VP2 + VP2 + VP2", marks: 6, contextNote: "Aspect: south facing slopes are warmer for crops to grow\nLatitude: summer tilted towards the sun and warmer temperatures\nPrevailing wind: south westerly warm moist air from the Atlantic Ocean\nAltitude: western mountains cause relief rainfall", openList: true, group: {"claimMax":3,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 6, contextNote: "VP2 + VP2 + VP2\nAspect: south facing slopes are warmer for crops to grow\nLatitude: summer tilted towards the sun and warmer temperatures\nPrevailing wind: south westerly warm moist air from the Atlantic Ocean\nAltitude: western mountains cause relief rainfall", openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3699,7 +3722,8 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "accurate-named-significant-weather", kind: "criterion", verbatim: "Accurate named significant weather event", marks: 2 },
     { id: "accurate-named-location", kind: "criterion", verbatim: "Accurate named location", marks: 2 },
-    { id: "vp3-vp3-vp2-dg2", kind: "anyN", verbatim: "VP3 + VP3 + VP2 + Dg2", marks: 10, openList: true, group: {"claimMax":4,"perOption":3,"perOptionSteps":[3,3,2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 8, contextNote: "VP3 + VP3 + VP2 + Dg2", openList: true, group: {"claimMax":3,"perOption":3,"perOptionSteps":[3,3,2],"options":[],"responseSlotsOnly":true} },
+    { id: "diagram", kind: "point", verbatim: "Diagram", marks: 2 },
     ],
   } as SecCard,
   {
@@ -3796,7 +3820,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain briefly why linear settlement patterns develop.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "vp2-vp2-vp2", kind: "anyN", verbatim: "VP2 + VP2 + VP2", marks: 6, contextNote: "Linear: in a line along a road, access to services such as electricity", openList: true, group: {"claimMax":3,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 6, contextNote: "VP2 + VP2 + VP2\nLinear: in a line along a road, access to services such as electricity", openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
   {
@@ -3953,7 +3977,10 @@ export const CARDS: SecCard[] = [
     questionText: "Explain two reasons why more people are living in urban areas than rural areas.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "n3-vp3-n3-vp3", kind: "anyN", verbatim: "(N3 + VP3) + (N3 + VP3)", marks: 12, openList: true, group: {"claimMax":4,"perOption":3,"perOptionSteps":[3,3,3,3],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 3, contextNote: "(N3 + VP3) + (N3 + VP3)" },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"perOptionSteps":[3],"options":[],"responseSlotsOnly":true} },
+    { id: "naming-2", kind: "point", verbatim: "Naming", marks: 3 },
+    { id: "valid-point-2", kind: "anyN", verbatim: "Valid point", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"perOptionSteps":[3],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
   {
@@ -4223,7 +4250,9 @@ export const CARDS: SecCard[] = [
     questionText: "Explain one way that the physical geography of the Ballyshannon area influenced the route of the N15 national primary road. Use map evidence to support your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "n3-ev2-vp3", kind: "anyN", verbatim: "N3 + Ev2 + VP3", marks: 8, contextNote: "Low lying area", openList: true, group: {"claimMax":3,"perOption":3,"perOptionSteps":[3,2,3],"options":[],"responseSlotsOnly":true} },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 3, contextNote: "N3 + Ev2 + VP3\nLow lying area" },
+    { id: "evidence", kind: "point", verbatim: "Evidence", marks: 2 },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"perOptionSteps":[3],"options":[],"responseSlotsOnly":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4271,7 +4300,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss how the physical geography of an area helps to attract tourists.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "vp2-vp2-vp2-vp2", kind: "anyN", verbatim: "VP2 + VP2 + VP2 + VP2", marks: 8, contextNote: "Reference to climate, geomorphology, terrain etc.", openList: true, group: {"claimMax":4,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 8, contextNote: "VP2 + VP2 + VP2 + VP2\nReference to climate, geomorphology, terrain etc.", openList: true, group: {"claimMax":4,"perOption":2,"perOptionSteps":[2,2,2,2],"options":[],"responseSlotsOnly":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
