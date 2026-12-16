@@ -54,7 +54,7 @@ NOTE = {
 MARKS_COLUMN = re.compile(r'(?<=\S)[ \t]+\d{1,3}[ \t]*$', re.M)
 TARIFF = re.compile(r'\b\d{1,2}\(\d{1,2}\)')
 SUP = str.maketrans('⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉', '01234567890123456789')
-TICK = ('', '✓')
+TICK = ('', '✓', '')  # \uf050: the Wingdings 2 tick (2022 scheme page 9)
 
 
 RAW = '\x00raw:'  # marks the scheme form kept as printed, for symbol-only lines; norm() can never produce it

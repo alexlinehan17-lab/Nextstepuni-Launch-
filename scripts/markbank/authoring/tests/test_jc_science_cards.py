@@ -65,6 +65,13 @@ class AcrossTableTest(unittest.TestCase):
         got = [j.tick_answer(2024, cols, s) for s in ('Water', 'Coal', 'Oil', 'Wind', 'Sun')]
         self.assertEqual(got, ['Renewable', 'Non-renewable', 'Non-renewable', 'Renewable', 'Renewable'])
 
+    def test_the_wingdings_2_tick_is_read(self):
+        # 2022 Q10(a): this page prints its ticks in Wingdings 2, not the Wingdings tick of 2022 page 7
+        cols = {'page': 9, 'columns': ['True', 'False']}
+        rows = ('The blood in vessel C is deoxygenated.', 'The organs found at location A are part of the respiratory system.',
+                'Carbon dioxide leaves the blood at location B.', 'Vessel D is a vein.')
+        self.assertEqual([j.tick_answer(2022, cols, s) for s in rows], ['False', 'True', 'False', 'True'])
+
 
 if __name__ == '__main__':
     unittest.main()

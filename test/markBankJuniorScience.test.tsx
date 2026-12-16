@@ -42,10 +42,12 @@ const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2025: { cards: 44, questions: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 30, 60, 60, 60] },
   2024: { cards: 63, questions: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 30, 30, 30, 30, 30, 30, 30] },
   2023: { cards: 61, questions: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 30, 45, 45, 45, 45] },
+  2022: { cards: 75, questions: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15, 30, 30, 45, 45, 60] },
 };
 
 // Cards whose answer, or one part's answer, is only the scheme's drawing.
 const DRAWN_ANSWERS = [
+  'jc-science-2022-cl-q2-c',
   'jc-science-2023-cl-q13-d-i',
   'jc-science-2023-cl-q13-d-ii',
   'jc-science-2024-cl-q14-a-b-c-d',

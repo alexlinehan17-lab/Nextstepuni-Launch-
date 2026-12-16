@@ -8322,4 +8322,2959 @@ export const CARDS: SecCard[] = [
     { id: "metals-conduct-electricity-non", kind: "anyN", verbatim: "Metals conduct electricity or non-metals do not conduct electricity (electrical insulators) / metals conduct heat or non-metals do not conduct heat (thermal insulators) / metals are lustrous (shiny) or non-metals are dull / metals are solid at room temperature or non-metals can be solid, liquid or gas at room temperature / metals are sonorous or non-metals are not sonorous / metals are malleable or non-metals are not malleable / metals form positive ions or non-metals form negative ions / metals are ductile or non-metals are not ductile / metals have a high melting (boiling) point or non-metals have a low melting (boiling) point", marks: 6, group: {"claimMax":2,"perOption":3,"options":["Metals conduct electricity or non-metals do not conduct electricity (electrical insulators)","metals conduct heat or non-metals do not conduct heat (thermal insulators)","metals are lustrous (shiny) or non-metals are dull","metals are solid at room temperature or non-metals can be solid, liquid or gas at room temperature","metals are sonorous or non-metals are not sonorous","metals are malleable or non-metals are not malleable","metals form positive ions or non-metals form negative ions","metals are ductile or non-metals are not ductile","metals have a high melting (boiling) point or non-metals have a low melting (boiling) point"]} },
     ],
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q1", topicId: "jc-science-0-3", additionalTopicIds: ["jc-science-1-0","jc-science-1-3"], conceptId: "jc-science-each-physical-quantities-named-table-below",
+    section: "Q1", questionRef: "2022 CL Q1",
+    stem: "Scientists use instruments, such as the ones shown below, to take measurements.",
+    questionText: "For each of the physical quantities named in the table below, choose an instrument shown above that is used to measure that physical quantity.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "physical-quantity-instrument", kind: "anyN", verbatim: "Physical Quantity Instrument", marks: 15, group: {"claimMax":5,"perOption":9,"perOptionSteps":[9,1,1,1,3],"options":["Volume — Graduated cylinder","Time — Stopwatch","Temperature — Thermometer","Resistance — Ohmmeter","Potential difference — Voltmeter"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Pictures",
+          "title": "Question 1: the thermometer, voltmeter, stopwatch, ohmmeter and graduated cylinder",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.087,
+                            0.184,
+                            0.924,
+                            0.578
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Question 1: the table to complete",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.087,
+                                  0.643,
+                                  0.916,
+                                  0.842
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q10-a", topicId: "jc-science-3-3", conceptId: "jc-science-table-below-lists-statements-about-diagram",
+    section: "Q10", questionRef: "2022 CL Q10(a)",
+    stem: "The diagram shows the human heart and some of the blood vessels of the circulatory system.\nThe arrows indicate the direction in which the blood flows as it travels around the body.",
+    questionText: "The table below lists statements about the diagram.\nIndicate if each statement is true or false by putting a tick (✓) in the correct column.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "statement-true-false", kind: "anyN", verbatim: "Statement True False", marks: 12, group: {"claimMax":4,"perOption":9,"perOptionSteps":[9,1,1,1],"options":["The blood in vessel C is deoxygenated. — False","The organs found at location A are part of the respiratory system. — True","Carbon dioxide leaves the blood at location B. — False","Vessel D is a vein. — True"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 10: the heart and its blood vessels",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.207,
+                            0.146,
+                            0.798,
+                            0.49
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Question 10: the statements to mark true or false",
+                "pages": [
+                      12
+                ],
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.134,
+                                  0.552,
+                                  0.916,
+                                  0.716
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q10-b", topicId: "jc-science-3-3", conceptId: "jc-science-vessel-c-has-thicker-walls-than",
+    section: "Q10", questionRef: "2022 CL Q10(b)",
+    stem: "The diagram shows the human heart and some of the blood vessels of the circulatory system.\nThe arrows indicate the direction in which the blood flows as it travels around the body.",
+    questionText: "Vessel C has thicker walls than vessel D.\nExplain why.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "blood-under-greater-higher", kind: "point", verbatim: "Blood under greater or higher pressure", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 10: the heart and its blood vessels",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.207,
+                            0.146,
+                            0.798,
+                            0.49
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q11-a", topicId: "jc-science-4-2", conceptId: "jc-science-starting-at-position-will-be-position",
+    section: "Q11", questionRef: "2022 CL Q11(a)",
+    stem: "The diagram shows the movement of the Earth around the Sun. The letters A, B, C and D represent four positions of the Earth as it moves around the Sun.",
+    questionText: "Starting at position A, what will be the position of the Earth when 18 months have passed?\nPut a tick (✓) in the correct box.\nPosition A\nPosition B\nPosition C\nPosition D",
+    questionChoices: ["Position A","Position B","Position C","Position D"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "position-c", kind: "point", verbatim: "Position C", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 11: positions A, B, C and D of the Earth around the Sun",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.202,
+                            0.194,
+                            0.818,
+                            0.419
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q11-b", topicId: "jc-science-4-2", conceptId: "jc-science-letter-b-c-d-represents-position",
+    section: "Q11", questionRef: "2022 CL Q11(b)",
+    stem: "The diagram shows the movement of the Earth around the Sun. The letters A, B, C and D represent four positions of the Earth as it moves around the Sun.",
+    questionText: "Which letter, A, B, C or D, represents the position of the Earth during summer in the northern hemisphere? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "point", kind: "point", verbatim: "A", marks: 3 },
+    { id: "justify-tilted-towards-sun", kind: "point", verbatim: "Justify: tilted towards the Sun", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 11: positions A, B, C and D of the Earth around the Sun",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.202,
+                            0.194,
+                            0.818,
+                            0.419
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q11-c", topicId: "jc-science-4-2", conceptId: "jc-science-select-letter-b-c-d-represents",
+    section: "Q11", questionRef: "2022 CL Q11(c)",
+    stem: "The diagram shows the movement of the Earth around the Sun. The letters A, B, C and D represent four positions of the Earth as it moves around the Sun.",
+    questionText: "Select a letter, A, B, C or D, which represents a position of the Earth when day and night last approximately the same length of time.\nPosition A\nPosition B\nPosition C\nPosition D",
+    questionChoices: ["Position A","Position B","Position C","Position D"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "position-b-position-d", kind: "point", verbatim: "Position B and/or Position D", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 11: positions A, B, C and D of the Earth around the Sun",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.202,
+                            0.194,
+                            0.818,
+                            0.419
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q11-d", topicId: "jc-science-4-2", conceptId: "jc-science-statements-explains-seasons-occur-earth",
+    section: "Q11", questionRef: "2022 CL Q11(d)",
+    questionText: "Which one of the following statements explains why seasons occur on Earth?\nPut a tick (✓) in the correct box.\nThe Moon moves around its axis.\nThe tilted Earth moves around the Sun.\nThe tilted Earth moves around its axis.\nThere are sunspots on the surface of the Sun.",
+    questionChoices: ["The Moon moves around its axis.","The tilted Earth moves around the Sun.","The tilted Earth moves around its axis.","There are sunspots on the surface of the Sun."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "tilted-earth-moves-around", kind: "point", verbatim: "The tilted Earth moves around the Sun", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q11-e", topicId: "jc-science-0-3", conceptId: "jc-science-instrument-students-could-have-used-measure",
+    section: "Q11", questionRef: "2022 CL Q11(e)",
+    stem: "The length of the shadow cast by an object depends on the position of the Sun in the sky.\nTwo groups of students in Ireland, group A and group B, investigated how the length of a shadow varied over a year. The graph below shows the results obtained by group A, who used a pole to cast the shadow.",
+    questionText: "Name an instrument the students could have used to measure the length of the shadow.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "metre-stick-ruler-measuring", kind: "point", verbatim: "Metre stick / ruler / measuring tape / trundle wheel", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Graph",
+          "title": "Question 11: group A's shadow lengths, June to May",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.089,
+                            0.143,
+                            0.655,
+                            0.362
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Diagram",
+                "title": "Question 11: the Sun, the pole and its shadow",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.66,
+                                  0.139,
+                                  0.916,
+                                  0.359
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q11-f", topicId: "jc-science-0-2", additionalTopicIds: ["jc-science-4-2"], conceptId: "jc-science-variable-students-group-should-have-kept",
+    section: "Q11", questionRef: "2022 CL Q11(f)",
+    stem: "The length of the shadow cast by an object depends on the position of the Sun in the sky.\nTwo groups of students in Ireland, group A and group B, investigated how the length of a shadow varied over a year. The graph below shows the results obtained by group A, who used a pole to cast the shadow.",
+    questionText: "State one variable the students in group A should have kept constant.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "length-height-pole-depth", kind: "point", verbatim: "Length or height of pole / depth of insertion of pole into the ground / angle of insertion / time of day / aspect / slope of surface", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Graph",
+          "title": "Question 11: group A's shadow lengths, June to May",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.089,
+                            0.143,
+                            0.655,
+                            0.362
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Diagram",
+                "title": "Question 11: the Sun, the pole and its shadow",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.66,
+                                  0.139,
+                                  0.916,
+                                  0.359
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q11-g", topicId: "jc-science-0-2", conceptId: "jc-science-group-b-carried-out-same-investigation",
+    section: "Q11", questionRef: "2022 CL Q11(g)",
+    stem: "The length of the shadow cast by an object depends on the position of the Sun in the sky.\nTwo groups of students in Ireland, group A and group B, investigated how the length of a shadow varied over a year. The graph below shows the results obtained by group A, who used a pole to cast the shadow.",
+    questionText: "Group B carried out the same investigation, but instead of using a pole to create a shadow, they used a student from the group.\nWhich group, A or B, carried out a better investigation? Justify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "point", kind: "point", verbatim: "A", marks: 3 },
+    { id: "valid-explanation", kind: "point", verbatim: "Valid explanation", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Graph",
+          "title": "Question 11: group A's shadow lengths, June to May",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.089,
+                            0.143,
+                            0.655,
+                            0.362
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Diagram",
+                "title": "Question 11: the Sun, the pole and its shadow",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.66,
+                                  0.139,
+                                  0.916,
+                                  0.359
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q11-h", topicId: "jc-science-4-2", additionalTopicIds: ["jc-science-0-4"], conceptId: "jc-science-group-also-investigated-length-shadow-cast",
+    section: "Q11", questionRef: "2022 CL Q11(h)",
+    stem: "The length of the shadow cast by an object depends on the position of the Sun in the sky.\nTwo groups of students in Ireland, group A and group B, investigated how the length of a shadow varied over a year. The graph below shows the results obtained by group A, who used a pole to cast the shadow.",
+    questionText: "Group A also investigated how the length of the shadow cast by the pole changed during a sunny day in June.\nUsing the axes on the right, sketch the curve the students should have obtained.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "correct-curve", kind: "point", verbatim: "Correct curve", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Graph",
+          "title": "Question 11: group A's shadow lengths, June to May",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.089,
+                            0.143,
+                            0.655,
+                            0.362
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Diagram",
+                "title": "Question 11: the Sun, the pole and its shadow",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.66,
+                                  0.139,
+                                  0.916,
+                                  0.359
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          },
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Axes",
+                "title": "Question 11: the axes for the daytime shadow length",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.496,
+                                  0.648,
+                                  0.907,
+                                  0.869
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q12-a", topicId: "jc-science-3-1", additionalTopicIds: ["jc-science-3-0"], conceptId: "jc-science-each-words-listed-below-complete-labels",
+    section: "Q12", questionRef: "2022 CL Q12(a)",
+    stem: "The diagram illustrates the organisation of genetic information within human cells.",
+    questionText: "Use each of the words listed below to complete the labels on the diagram above.\nChromosome\nNucleus\nGene",
+    practiceNotes: ["(a): the scheme's labelled diagram is shown under the question."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "nucleus", kind: "point", verbatim: "Nucleus", marks: 3 },
+    { id: "chromosome", kind: "point", verbatim: "Chromosome", marks: 3 },
+    { id: "gene", kind: "point", verbatim: "Gene", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 12: from the human body to the gene",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.074,
+                            0.119,
+                            0.907,
+                            0.36
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    figure: {
+          "candId": "jc-science-2022-CL-scheme-q12-a",
+          "src": "/exam-figures/jc-science/markbank/jc-science-2022-CL-scheme-q12-a.png",
+          "srcHash": "d09cddcb5260242044fb85485cd99b48",
+          "alt": "The marking scheme's own print of its answer to 2022 CL Q12(a), as the State Examinations Commission set it: the diagram with its three missing labels filled in: Nucleus at the dark centre of the cell, Chromosome at the X-shaped body taken from the nucleus, and Gene at the bracketed length of the DNA strand.",
+          "attribution": "SEC Junior Cycle Science 2022 Common Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q12-b", topicId: "jc-science-0-3", additionalTopicIds: ["jc-science-3-0"], conceptId: "jc-science-instrument-could-be-used-laboratory-view",
+    section: "Q12", questionRef: "2022 CL Q12(b)",
+    questionText: "Name an instrument which could be used in the laboratory to view human cells.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "microscope", kind: "point", verbatim: "Microscope", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q12-c", topicId: "jc-science-3-1", conceptId: "jc-science-many-chromosomes-present-human-sperm-cell",
+    section: "Q12", questionRef: "2022 CL Q12(c)",
+    stem: "A normal human brain cell contains 46 chromosomes.\nAnswer questions (c) and (d) by putting a tick (✓) in the correct box.",
+    questionText: "How many chromosomes are present in a human sperm cell?\n23\n46\n69\n92",
+    questionChoices: ["23","46","69","92"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "23", kind: "point", verbatim: "23", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q12-d", topicId: "jc-science-3-1", conceptId: "jc-science-sperm-cell-fertilises-egg-cell-many",
+    section: "Q12", questionRef: "2022 CL Q12(d)",
+    stem: "A normal human brain cell contains 46 chromosomes.\nAnswer questions (c) and (d) by putting a tick (✓) in the correct box.",
+    questionText: "The sperm cell fertilises an egg cell. How many chromosomes should be present in the resulting zygote?\n23\n46\n69\n92",
+    questionChoices: ["23","46","69","92"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "46", kind: "point", verbatim: "46", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q12-e-i", topicId: "jc-science-3-1", conceptId: "jc-science-complete-table-writing-possible-genotypes-offspring",
+    section: "Q12", questionRef: "2022 CL Q12(e)(i)",
+    stem: "Coat colour in a breed of dog is controlled by a single gene. There are two possible versions (alleles) of this gene – black coat (B) and white coat (b). The gene for black coat is dominant to the gene for white coat.\nIn their cells, dogs contain two versions of the gene for coat colour. Possible pairs are BB (black), Bb (black) and bb (white).\nThe table below illustrates a genetic cross between a male dog with genotype Bb and a female dog with genotype bb. The table is incomplete.",
+    questionText: "Complete the table by writing the two possible genotypes of the offspring that could result from this cross.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "bb", kind: "point", verbatim: "Bb", marks: 3 },
+    { id: "bb-2", kind: "point", verbatim: "bb", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photograph",
+          "title": "Question 12: a white dog and a black dog",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.709,
+                            0.062,
+                            0.904,
+                            0.227
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Question 12: the genetic cross",
+                "pages": [
+                      17
+                ],
+                "regions": [
+                      {
+                            "p": 17,
+                            "r": [
+                                  0.136,
+                                  0.24,
+                                  0.869,
+                                  0.495
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q12-e-ii", topicId: "jc-science-3-1", conceptId: "jc-science-probability-offspring-having-black-coat",
+    section: "Q12", questionRef: "2022 CL Q12(e)(ii)",
+    stem: "Coat colour in a breed of dog is controlled by a single gene. There are two possible versions (alleles) of this gene – black coat (B) and white coat (b). The gene for black coat is dominant to the gene for white coat.\nIn their cells, dogs contain two versions of the gene for coat colour. Possible pairs are BB (black), Bb (black) and bb (white).\nThe table below illustrates a genetic cross between a male dog with genotype Bb and a female dog with genotype bb. The table is incomplete.",
+    questionText: "What is the probability of the offspring having a black coat?\nPut a tick (✓) in the correct box.\n0%\n25%\n50%\n75%\n100%",
+    questionChoices: ["0%","25%","50%","75%","100%"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "50", kind: "point", verbatim: "50%", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photograph",
+          "title": "Question 12: a white dog and a black dog",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.709,
+                            0.062,
+                            0.904,
+                            0.227
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Question 12: the genetic cross",
+                "pages": [
+                      17
+                ],
+                "regions": [
+                      {
+                            "p": 17,
+                            "r": [
+                                  0.136,
+                                  0.24,
+                                  0.869,
+                                  0.495
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q12-e-iii", topicId: "jc-science-3-1", conceptId: "jc-science-if-different-male-dog-genotype-bb",
+    section: "Q12", questionRef: "2022 CL Q12(e)(iii)",
+    stem: "Coat colour in a breed of dog is controlled by a single gene. There are two possible versions (alleles) of this gene – black coat (B) and white coat (b). The gene for black coat is dominant to the gene for white coat.\nIn their cells, dogs contain two versions of the gene for coat colour. Possible pairs are BB (black), Bb (black) and bb (white).\nThe table below illustrates a genetic cross between a male dog with genotype Bb and a female dog with genotype bb. The table is incomplete.",
+    questionText: "If a different male dog, with genotype BB, was bred with the same female dog, what would be the probability of their offspring having a black coat?\nPut a tick (✓) in the correct box.\n0%\n25%\n50%\n75%\n100%",
+    questionChoices: ["0%","25%","50%","75%","100%"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "100", kind: "point", verbatim: "100%", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photograph",
+          "title": "Question 12: a white dog and a black dog",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.709,
+                            0.062,
+                            0.904,
+                            0.227
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Question 12: the genetic cross",
+                "pages": [
+                      17
+                ],
+                "regions": [
+                      {
+                            "p": 17,
+                            "r": [
+                                  0.136,
+                                  0.24,
+                                  0.869,
+                                  0.495
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q13-a", topicId: "jc-science-2-4", additionalTopicIds: ["jc-science-2-0"], conceptId: "jc-science-meant-melting-point-substance",
+    section: "Q13", questionRef: "2022 CL Q13(a)",
+    questionText: "What is meant by the melting point of a substance?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "temperature", kind: "point", verbatim: "Temperature", marks: 3 },
+    { id: "at-solid-changes-liquid", kind: "point", verbatim: "at which a solid changes to a liquid", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q13-b", topicId: "jc-science-2-0", conceptId: "jc-science-melting-example-physical-change-chemical-change",
+    section: "Q13", questionRef: "2022 CL Q13(b)",
+    questionText: "Is melting an example of a physical change or a chemical change? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "physical", kind: "point", verbatim: "Physical", marks: 3 },
+    { id: "no-new-substance-produced", kind: "point", verbatim: "No new substance produced or formed/can be reversed", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q13-c", topicId: "jc-science-1-0", additionalTopicIds: ["jc-science-2-4"], conceptId: "jc-science-aluminium-cube-had-smaller-mass-than",
+    section: "Q13", questionRef: "2022 CL Q13(c)",
+    stem: "A student carried out a series of experiments to investigate the properties of sucrose (table sugar).\nIn the first experiment, the student investigated the melting point of sucrose.\nTwo metal cubes of equal volume were placed on a hotplate as shown in the diagram. One was made of zinc (Zn) and the other was made of aluminium (Al). One gram of sucrose was placed on top of each cube and the hotplate was turned on.",
+    questionText: "The aluminium cube had a smaller mass than the zinc cube. Explain why.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "aluminium-less-dense-zinc", kind: "point", verbatim: "Aluminium is less dense or zinc is more dense", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 13: the zinc and aluminium cubes on the hotplate",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.635,
+                            0.099,
+                            0.917,
+                            0.26
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q13-d", topicId: "jc-science-2-4", conceptId: "jc-science-sucrose-aluminium-melted-before-sucrose-zinc",
+    section: "Q13", questionRef: "2022 CL Q13(d)",
+    stem: "A student carried out a series of experiments to investigate the properties of sucrose (table sugar).\nIn the first experiment, the student investigated the melting point of sucrose.\nTwo metal cubes of equal volume were placed on a hotplate as shown in the diagram. One was made of zinc (Zn) and the other was made of aluminium (Al). One gram of sucrose was placed on top of each cube and the hotplate was turned on.",
+    questionText: "The sucrose on the aluminium melted before the sucrose on the zinc. What does this result tell us about the two metals? Put a tick (✓) in the correct box.\nAluminium is a better conductor of heat than zinc.\nAluminium has a higher melting point than zinc.\nAluminium is less reactive than zinc.\nAluminium atoms have less neutrons than zinc atoms.",
+    questionChoices: ["Aluminium is a better conductor of heat than zinc.","Aluminium has a higher melting point than zinc.","Aluminium is less reactive than zinc.","Aluminium atoms have less neutrons than zinc atoms."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "aluminium-better-conductor-heat", kind: "point", verbatim: "Aluminium is a better conductor of heat than zinc", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 13: the zinc and aluminium cubes on the hotplate",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.635,
+                            0.099,
+                            0.917,
+                            0.26
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q13-e", topicId: "jc-science-2-4", conceptId: "jc-science-sugar-melted-but-metals-did-not",
+    section: "Q13", questionRef: "2022 CL Q13(e)",
+    stem: "A student carried out a series of experiments to investigate the properties of sucrose (table sugar).\nIn the first experiment, the student investigated the melting point of sucrose.\nTwo metal cubes of equal volume were placed on a hotplate as shown in the diagram. One was made of zinc (Zn) and the other was made of aluminium (Al). One gram of sucrose was placed on top of each cube and the hotplate was turned on.",
+    questionText: "Explain why the sugar melted but the metals did not.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "sugar-has-lower-melting", kind: "point", verbatim: "Sugar has a lower melting point or metals have a higher melting point", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 13: the zinc and aluminium cubes on the hotplate",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.635,
+                            0.099,
+                            0.917,
+                            0.26
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q13-f", topicId: "jc-science-2-2", conceptId: "jc-science-dials-hotplate-made-plastic-non-metal",
+    section: "Q13", questionRef: "2022 CL Q13(f)",
+    questionText: "The dials on the hotplate were made of plastic, a non-metal. State two properties of non-metals.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "any-3-3", kind: "anyN", verbatim: "Any two 3+3", marks: 6, group: {"claimMax":2,"perOption":3,"options":["Poor electrical conductor or good electrical insulator","poor conductor of heat or good heat insulator","low melting points","low boiling points","non-lustrous or dull or does not reflect light","soft","brittle","liquid or gas at room temperature"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 13: the zinc and aluminium cubes on the hotplate",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.635,
+                            0.099,
+                            0.917,
+                            0.26
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q13-g", topicId: "jc-science-1-4", additionalTopicIds: ["jc-science-2-4"], conceptId: "jc-science-using-electrical-circuit-symbols-draw-labelled",
+    section: "Q13", questionRef: "2022 CL Q13(g)",
+    stem: "In the second experiment the student dissolved sucrose in water. They used some of the following components to investigate if the resulting solution could conduct electricity.",
+    questionText: "Using electrical circuit symbols, draw a labelled diagram of a circuit the student could have used to carry out this investigation. You may use the symbols on pages 72 – 78 of the Formulae and Tables booklet to help you answer this question.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "any-correct-symbols-buzzer", kind: "criterion", verbatim: "Any three correct symbols from buzzer or bulb or wire(s) or battery", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "bulb-buzzer-series-battery", kind: "point", verbatim: "Bulb or buzzer in series with battery", marks: 3 },
+    { id: "circuit-completed-correctly-battery", kind: "point", verbatim: "Circuit completed correctly with battery and bulb/buzzer in series with the sucrose solution", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Components",
+          "title": "Question 13: the buzzer, wires, bulb and battery",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.257,
+                            0.11,
+                            0.753,
+                            0.148
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q13-h", topicId: "jc-science-2-4", conceptId: "jc-science-student-then-given-task-separating-sucrose",
+    section: "Q13", questionRef: "2022 CL Q13(h)",
+    questionText: "The student was then given the task of separating the sucrose from the water.\nDescribe how the student could have separated these two substances.\nYou should include a labelled diagram in your answer and indicate the location of the sucrose at the end of the separation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "description-reference-evaporation-distillation", kind: "point", verbatim: "Description - reference to evaporation or distillation", marks: 3 },
+    { id: "labelled-diagram-appropriate-method", kind: "point", verbatim: "Labelled diagram of appropriate method", marks: 3 },
+    { id: "indication-location-sucrose-at", kind: "point", verbatim: "Indication of location of sucrose at end of valid experiment", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q14-a", topicId: "jc-science-4-5", conceptId: "jc-science-aim-european-green-deal",
+    section: "Q14", questionRef: "2022 CL Q14(a)",
+    stem: "Read the following article, adapted from a European Union (EU) website, and answer the questions that follow.",
+    questionText: "State one aim of the European Green Deal.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "make-europe-climate-neutral", kind: "point", verbatim: "To make Europe climate neutral or valid aim from text", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Article",
+          "title": "Question 14: Farm to Fork Strategy, European Union, May 2020",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.084,
+                            0.138,
+                            0.916,
+                            0.487
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q14-b", topicId: "jc-science-4-5", additionalTopicIds: ["jc-science-3-8"], conceptId: "jc-science-natural-phenomenon-threatens-our-food-supply",
+    section: "Q14", questionRef: "2022 CL Q14(b)",
+    stem: "Read the following article, adapted from a European Union (EU) website, and answer the questions that follow.",
+    questionText: "Name a natural phenomenon which threatens our food supply system.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "drought-floods-forest-fires", kind: "point", verbatim: "Drought / floods / forest fires / new pests or any other valid natural phenomenon", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Article",
+          "title": "Question 14: Farm to Fork Strategy, European Union, May 2020",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.084,
+                            0.138,
+                            0.916,
+                            0.487
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q14-c-i-c-ii", topicId: "jc-science-4-5", conceptId: "jc-science-i-eu-agriculture-has-reduced-greenhouse",
+    section: "Q14", questionRef: "2022 CL Q14(c)(i)–(ii)",
+    stem: "Read the following article, adapted from a European Union (EU) website, and answer the questions that follow.",
+    questionText: "(i) EU agriculture has reduced its greenhouse gas emissions by 20% since 1990. Name a greenhouse gas which drives climate change and is produced by agricultural practices.\n(ii) Describe an initiative that could be undertaken to reduce the production of this gas.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "methane-ch-carbon-dioxide", kind: "point", verbatim: "Methane (CH₄) / carbon dioxide (CO₂) / Nitrous oxide (N₂O)", marks: 3 },
+    { id: "initiative-linked-named-gas", kind: "point", verbatim: "Initiative linked to named gas", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Article",
+          "title": "Question 14: Farm to Fork Strategy, European Union, May 2020",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.084,
+                            0.138,
+                            0.916,
+                            0.487
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q14-d", topicId: "jc-science-3-8", additionalTopicIds: ["jc-science-4-5"], conceptId: "jc-science-20-food-we-produce-not-eaten",
+    section: "Q14", questionRef: "2022 CL Q14(d)",
+    questionText: "20% of the food we produce is not eaten.\nSuggest one way in which a household could reduce its food waste.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "any-valid-suggestion", kind: "point", verbatim: "Any valid suggestion", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q14-e", topicId: "jc-science-0-2", additionalTopicIds: ["jc-science-3-5"], conceptId: "jc-science-piece-evidence-table-shows-foods-compared",
+    section: "Q14", questionRef: "2022 CL Q14(e)",
+    stem: "Human health is affected by environmental factors such as nutrition.\nThe table below compares the nutritional value of two similar foods, Food A and Food B.",
+    questionText: "Identify one piece of evidence from the table which shows that the two foods were compared fairly.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "same-mass-grams-80", kind: "point", verbatim: "Same mass or grams / 80 g of each", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 14: the nutrients in Food A and Food B",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.134,
+                            0.217,
+                            0.916,
+                            0.447
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q14-f", topicId: "jc-science-3-5", additionalTopicIds: ["jc-science-0-5"], conceptId: "jc-science-food-b-would-be-better-choice",
+    section: "Q14", questionRef: "2022 CL Q14(f)",
+    stem: "Human health is affected by environmental factors such as nutrition.\nThe table below compares the nutritional value of two similar foods, Food A and Food B.",
+    questionText: "Which food, A or B, would be a better choice as part of a healthy diet? Use two pieces of evidence from the table to support your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "b", kind: "point", verbatim: "B", marks: 3 },
+    { id: "any-3-3", kind: "anyN", verbatim: "Any two 3+3", marks: 6, group: {"claimMax":2,"perOption":3,"options":["Less sugar","less fat","less cholesterol","less sodium","more protein"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 14: the nutrients in Food A and Food B",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.134,
+                            0.217,
+                            0.916,
+                            0.447
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q14-g", topicId: "jc-science-3-5", additionalTopicIds: ["jc-science-0-5"], conceptId: "jc-science-calculate-percentage-protein-food",
+    section: "Q14", questionRef: "2022 CL Q14(g)",
+    stem: "Human health is affected by environmental factors such as nutrition.\nThe table below compares the nutritional value of two similar foods, Food A and Food B.",
+    questionText: "Calculate the percentage protein in food A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "15", kind: "point", verbatim: "15", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 14: the nutrients in Food A and Food B",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.134,
+                            0.217,
+                            0.916,
+                            0.447
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q14-h-i", topicId: "jc-science-3-3", conceptId: "jc-science-diagram-draw-circle-around-part-digestive",
+    section: "Q14", questionRef: "2022 CL Q14(h)(i)",
+    stem: "Food is broken down in the digestive system. The diagram below shows the anatomy of the human digestive system and some of its associated organs.",
+    questionText: "On the diagram, draw a circle around a part of the digestive system which is also a part of the respiratory system.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "circle-drawn-around-mouth", kind: "point", verbatim: "Circle drawn around mouth on diagram", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 14: the human digestive system",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.223,
+                            0.107,
+                            0.791,
+                            0.454
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q14-h-ii", topicId: "jc-science-3-3", conceptId: "jc-science-structure-x",
+    section: "Q14", questionRef: "2022 CL Q14(h)(ii)",
+    stem: "Food is broken down in the digestive system. The diagram below shows the anatomy of the human digestive system and some of its associated organs.",
+    questionText: "Identify structure X.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "oesophagus", kind: "point", verbatim: "Oesophagus", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 14: the human digestive system",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.223,
+                            0.107,
+                            0.791,
+                            0.454
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q14-h-iii", topicId: "jc-science-3-3", conceptId: "jc-science-complete-table-below-matching-part-digestive",
+    section: "Q14", questionRef: "2022 CL Q14(h)(iii)",
+    stem: "Food is broken down in the digestive system. The diagram below shows the anatomy of the human digestive system and some of its associated organs.",
+    questionText: "Complete the table below by matching the part of the digestive system from the diagram with its function.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "absorbs-water-fully-digested", kind: "point", verbatim: "Absorbs water from fully-digested matter — Large intestine", marks: 3 },
+    { id: "secretes-hydrochloric-acid-kill", kind: "point", verbatim: "Secretes hydrochloric acid to kill bacteria in food — Stomach", marks: 3 },
+    { id: "absorbs-fully-digested-food", kind: "point", verbatim: "Absorbs fully-digested food into the bloodstream — Small intestine", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 14: the human digestive system",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.223,
+                            0.107,
+                            0.791,
+                            0.454
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Question 14: the functions to match",
+                "pages": [
+                      22
+                ],
+                "regions": [
+                      {
+                            "p": 22,
+                            "r": [
+                                  0.134,
+                                  0.626,
+                                  0.916,
+                                  0.761
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q15-a-i", topicId: "jc-science-1-5", conceptId: "jc-science-position-where-person-has-least-kinetic",
+    section: "Q15", questionRef: "2022 CL Q15(a)(i)",
+    stem: "Energy exists in many forms. The energy stored by an object due to its position or shape is called potential energy. The energy of an object due to its motion is called kinetic energy.\nPotential energy is converted to kinetic energy when a person jumps on a trampoline.\nThe diagrams show the position of a person at certain times while jumping.\nAnswer the following questions by putting a tick (✓) in the correct box.",
+    questionText: "Identify a position where the person has least kinetic energy.\nPosition 1\nPosition 2\nPosition 3\nPosition 4",
+    questionChoices: ["Position 1","Position 2","Position 3","Position 4"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "position-1-position-3", kind: "point", verbatim: "Position 1 and/or Position 3", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagrams",
+          "title": "Question 15: the person on the trampoline at positions 1 to 4",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.096,
+                            0.196,
+                            0.894,
+                            0.4
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q15-a-ii", topicId: "jc-science-1-5", conceptId: "jc-science-position-where-trampoline-has-greatest-potential",
+    section: "Q15", questionRef: "2022 CL Q15(a)(ii)",
+    stem: "Energy exists in many forms. The energy stored by an object due to its position or shape is called potential energy. The energy of an object due to its motion is called kinetic energy.\nPotential energy is converted to kinetic energy when a person jumps on a trampoline.\nThe diagrams show the position of a person at certain times while jumping.\nAnswer the following questions by putting a tick (✓) in the correct box.",
+    questionText: "Identify a position where the trampoline has its greatest potential energy.\nPosition 1\nPosition 2\nPosition 3\nPosition 4",
+    questionChoices: ["Position 1","Position 2","Position 3","Position 4"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "position-1", kind: "point", verbatim: "Position 1", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagrams",
+          "title": "Question 15: the person on the trampoline at positions 1 to 4",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.096,
+                            0.196,
+                            0.894,
+                            0.4
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q15-b", topicId: "jc-science-1-2", conceptId: "jc-science-force-responsible-motion-person-position-4",
+    section: "Q15", questionRef: "2022 CL Q15(b)",
+    stem: "Energy exists in many forms. The energy stored by an object due to its position or shape is called potential energy. The energy of an object due to its motion is called kinetic energy.\nPotential energy is converted to kinetic energy when a person jumps on a trampoline.\nThe diagrams show the position of a person at certain times while jumping.",
+    questionText: "Name a force responsible for the motion of the person in position 4.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "gravity", kind: "point", verbatim: "Gravity", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagrams",
+          "title": "Question 15: the person on the trampoline at positions 1 to 4",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.096,
+                            0.196,
+                            0.894,
+                            0.4
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q15-c", topicId: "jc-science-1-5", conceptId: "jc-science-heat-energy-also-produced-when-person",
+    section: "Q15", questionRef: "2022 CL Q15(c)",
+    stem: "Energy exists in many forms. The energy stored by an object due to its position or shape is called potential energy. The energy of an object due to its motion is called kinetic energy.\nPotential energy is converted to kinetic energy when a person jumps on a trampoline.\nThe diagrams show the position of a person at certain times while jumping.",
+    questionText: "Heat energy is also produced when a person uses a trampoline.\nDescribe one possible source of this heat energy.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "friction-respiration", kind: "point", verbatim: "Friction / respiration", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagrams",
+          "title": "Question 15: the person on the trampoline at positions 1 to 4",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.096,
+                            0.196,
+                            0.894,
+                            0.4
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q15-d", topicId: "jc-science-0-4", additionalTopicIds: ["jc-science-1-2"], conceptId: "jc-science-space-below-draw-line-graph-force",
+    section: "Q15", questionRef: "2022 CL Q15(d)",
+    stem: "An experiment was carried out to investigate the relationship between the length of a trampoline spring and the force applied to it.\nThe experiment was carried out using spring P as shown. It was then repeated using spring Q, taken from a different trampoline.\nForces were applied to the springs by attaching known weights.\nThe extension of the springs was calculated for each force applied.\nThe results are shown in the table.",
+    questionText: "In the space below, draw a line graph of force against extension for each spring.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 21,
+    rows: [
+    { id: "spring-p-8-points", kind: "criterion", verbatim: "Spring P – 8 points plotted correctly (8 x 1)", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "spring-p-correct-line", kind: "point", verbatim: "Spring P – correct line drawn through all 8 plotted points", marks: 2 },
+    { id: "spring-q-8-points", kind: "criterion", verbatim: "Spring Q - 8 points plotted correctly (8 x 1)", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "spring-q-correct-line", kind: "point", verbatim: "Spring Q – correct line drawn through all 8 plotted points", marks: 2 },
+    { id: "legend-either-line-correctly", kind: "point", verbatim: "Legend (either line correctly labelled)", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 15: spring P with the metal weights",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.709,
+                            0.062,
+                            0.916,
+                            0.295
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Question 15: the force and extension results",
+                "pages": [
+                      24
+                ],
+                "regions": [
+                      {
+                            "p": 24,
+                            "r": [
+                                  0.087,
+                                  0.317,
+                                  0.916,
+                                  0.429
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it."
+          },
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Graph grid",
+                "title": "Question 15: the grid for the graphs",
+                "pages": [
+                      24
+                ],
+                "regions": [
+                      {
+                            "p": 24,
+                            "r": [
+                                  0.134,
+                                  0.471,
+                                  0.916,
+                                  0.825
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q15-e", topicId: "jc-science-0-5", additionalTopicIds: ["jc-science-1-2"], conceptId: "jc-science-conclusions-supported-graphs-have-drawn",
+    section: "Q15", questionRef: "2022 CL Q15(e)",
+    stem: "An experiment was carried out to investigate the relationship between the length of a trampoline spring and the force applied to it.\nThe experiment was carried out using spring P as shown. It was then repeated using spring Q, taken from a different trampoline.\nForces were applied to the springs by attaching known weights.\nThe extension of the springs was calculated for each force applied.\nThe results are shown in the table.",
+    questionText: "State two conclusions supported by the graphs you have drawn.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "valid-conclusions", kind: "criterion", verbatim: "Two valid conclusions", marks: 6, permittedMarks: [0,3,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 15: spring P with the metal weights",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.709,
+                            0.062,
+                            0.916,
+                            0.295
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Question 15: the force and extension results",
+                "pages": [
+                      24
+                ],
+                "regions": [
+                      {
+                            "p": 24,
+                            "r": [
+                                  0.087,
+                                  0.317,
+                                  0.916,
+                                  0.429
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q15-f", topicId: "jc-science-1-2", additionalTopicIds: ["jc-science-0-5"], conceptId: "jc-science-spring-q-had-length-11-cm",
+    section: "Q15", questionRef: "2022 CL Q15(f)",
+    stem: "An experiment was carried out to investigate the relationship between the length of a trampoline spring and the force applied to it.\nThe experiment was carried out using spring P as shown. It was then repeated using spring Q, taken from a different trampoline.\nForces were applied to the springs by attaching known weights.\nThe extension of the springs was calculated for each force applied.\nThe results are shown in the table.",
+    questionText: "Spring Q had a length of 11 cm before any force was applied to it.\nCalculate its total length when a force of 1.25 N was applied.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "13-5", kind: "point", verbatim: "13.5", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 15: spring P with the metal weights",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.709,
+                            0.062,
+                            0.916,
+                            0.295
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Question 15: the force and extension results",
+                "pages": [
+                      24
+                ],
+                "regions": [
+                      {
+                            "p": 24,
+                            "r": [
+                                  0.087,
+                                  0.317,
+                                  0.916,
+                                  0.429
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q15-g", topicId: "jc-science-1-2", additionalTopicIds: ["jc-science-1-0"], conceptId: "jc-science-earth-mass-128-g-has-weight",
+    section: "Q15", questionRef: "2022 CL Q15(g)",
+    questionText: "On Earth, a mass of 128 g has a weight of approximately 1.25 N.\nExplain the underlined terms.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "mass-amount-matter-quantity", kind: "point", verbatim: "Mass – amount of matter / quantity of matter", marks: 3 },
+    { id: "weight-force-acting-object", kind: "point", verbatim: "Weight – force acting on an object due to gravity / force of gravity on an object", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q15-h", topicId: "jc-science-1-5", additionalTopicIds: ["jc-science-0-5"], conceptId: "jc-science-trampoline-manufacturer-trying-decide-spring-p",
+    section: "Q15", questionRef: "2022 CL Q15(h)",
+    stem: "An experiment was carried out to investigate the relationship between the length of a trampoline spring and the force applied to it.\nThe experiment was carried out using spring P as shown. It was then repeated using spring Q, taken from a different trampoline.\nForces were applied to the springs by attaching known weights.\nThe extension of the springs was calculated for each force applied.\nThe results are shown in the table.",
+    questionText: "A trampoline manufacturer is trying to decide which spring, P or Q, to use when making a new trampoline.\nWhich spring, P or Q, stores more energy when it is stretched by 3 cm?\nJustify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "p", kind: "point", verbatim: "P", marks: 3 },
+    { id: "justify", kind: "point", verbatim: "Justify", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 15: spring P with the metal weights",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.709,
+                            0.062,
+                            0.916,
+                            0.295
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Question 15: the force and extension results",
+                "pages": [
+                      24
+                ],
+                "regions": [
+                      {
+                            "p": 24,
+                            "r": [
+                                  0.087,
+                                  0.317,
+                                  0.916,
+                                  0.429
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q2-a", topicId: "jc-science-4-0", conceptId: "jc-science-match-each-celestial-object-correct-description",
+    section: "Q2", questionRef: "2022 CL Q2(a)",
+    stem: "The images below show three celestial objects found in our solar system.\nThe objects are not shown on the same scale.",
+    questionText: "Match the name of each celestial object with the correct description in the table below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "consists-burning-gas", kind: "point", verbatim: "Consists of burning gas — Star", marks: 3 },
+    { id: "orbits-planet", kind: "point", verbatim: "Orbits a planet — Moon", marks: 3 },
+    { id: "orbits-star", kind: "point", verbatim: "Orbits a star — Planet", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Images",
+          "title": "Question 2: the Moon, the Star and the Planet",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.096,
+                            0.139,
+                            0.916,
+                            0.343
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Question 2: the descriptions to match",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.134,
+                                  0.369,
+                                  0.916,
+                                  0.506
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q2-b", topicId: "jc-science-4-0", conceptId: "jc-science-celestial-objects-above-has-largest-diameter",
+    section: "Q2", questionRef: "2022 CL Q2(b)",
+    stem: "The images below show three celestial objects found in our solar system.\nThe objects are not shown on the same scale.",
+    questionText: "Which of the celestial objects above has the largest diameter?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "star", kind: "point", verbatim: "Star", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Images",
+          "title": "Question 2: the Moon, the Star and the Planet",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.096,
+                            0.139,
+                            0.916,
+                            0.343
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q2-c", topicId: "jc-science-4-2", conceptId: "jc-science-draw-labelled-diagram-show-positions-moon",
+    section: "Q2", questionRef: "2022 CL Q2(c)",
+    questionText: "Draw a labelled diagram to show the positions of a moon, a star and a planet during a lunar eclipse, i.e., an eclipse of the moon.",
+    practiceNotes: ["(c): the scheme's answer is the drawing shown under the question."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "draw-labelled-diagram-show", kind: "point", verbatim: "Draw a labelled diagram to show the positions of a moon, a star and a planet during a lunar eclipse, i.e., an eclipse of the moon.", marks: 3, ask: true },
+    ],
+    figure: {
+          "candId": "jc-science-2022-CL-scheme-q2-c",
+          "src": "/exam-figures/jc-science/markbank/jc-science-2022-CL-scheme-q2-c.png",
+          "srcHash": "1caf5a3f7d7418228541d8acb5e6de23",
+          "alt": "The marking scheme's own print of its answer to 2022 CL Q2(c), as the State Examinations Commission set it: a labelled diagram of a lunar eclipse: the Star on the left, then the Planet, then the Moon on the right, in a line, so the planet is between the star and the moon.",
+          "attribution": "SEC Junior Cycle Science 2022 Common Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q3-a", topicId: "jc-science-2-1", conceptId: "jc-science-subatomic-particle-found-nucleus-atom",
+    section: "Q3", questionRef: "2022 CL Q3(a)",
+    stem: "An atom of element X is shown in the diagram.",
+    questionText: "Name one subatomic particle found in the nucleus of an atom.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "proton-neutron-nucleon", kind: "point", verbatim: "Proton / neutron / nucleon", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 3: the atom of element X",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.67,
+                            0.099,
+                            0.917,
+                            0.241
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q3-b", topicId: "jc-science-2-1", conceptId: "jc-science-answer-question-putting-correct-box",
+    section: "Q3", questionRef: "2022 CL Q3(b)",
+    stem: "An atom of element X is shown in the diagram.",
+    questionText: "Answer the following question by putting a tick (✓) in the correct box.\nThe charge on the electron is:\nPositive\nNegative\nNeutral",
+    questionChoices: ["Positive","Negative","Neutral"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "negative", kind: "point", verbatim: "Negative", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 3: the atom of element X",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.67,
+                            0.099,
+                            0.917,
+                            0.241
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q3-c", topicId: "jc-science-2-3", additionalTopicIds: ["jc-science-2-1"], conceptId: "jc-science-place-x-periodic-table-shown-below",
+    section: "Q3", questionRef: "2022 CL Q3(c)",
+    stem: "An atom of element X is shown in the diagram.",
+    questionText: "Place an X on the Periodic Table shown below to indicate the position of element X.\nYou may use the Periodic Table on page 79 of the Formulae and Tables booklet to help you answer this question.",
+    practiceNotes: ["(c): the scheme's Periodic Table with its X is shown under the question."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "x-position-carbon", kind: "point", verbatim: "X in position of carbon", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 3: the atom of element X",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.67,
+                            0.099,
+                            0.917,
+                            0.241
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Periodic Table",
+                "title": "Question 3: the outline of the Periodic Table",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.121,
+                                  0.344,
+                                  0.916,
+                                  0.575
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+    figure: {
+          "candId": "jc-science-2022-CL-scheme-q3-c",
+          "src": "/exam-figures/jc-science/markbank/jc-science-2022-CL-scheme-q3-c.png",
+          "srcHash": "324d76cb61198f7222a27e95727e4d21",
+          "alt": "The marking scheme's own print of its answer to 2022 CL Q3(c), as the State Examinations Commission set it: the outline of the Periodic Table with X written in the second row, in the second of the six columns on the right.",
+          "attribution": "SEC Junior Cycle Science 2022 Common Level — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q3-d", topicId: "jc-science-2-3", additionalTopicIds: ["jc-science-2-1"], conceptId: "jc-science-element-x-forms-compound-hydrogen-element",
+    section: "Q3", questionRef: "2022 CL Q3(d)",
+    stem: "An atom of element X is shown in the diagram.",
+    questionText: "Element X forms a compound with hydrogen. Element X is shown in grey. Hydrogen is shown in green. Circle the diagram below which represents the compound formed.\nJustify your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "5-1", kind: "anyN", verbatim: "5 + 1", marks: 6, group: {"claimMax":2,"perOption":5,"perOptionSteps":[5,1],"options":["Centre diagram identified","Justify: carbon or element X has a valency of 4/ carbon or element X has combining power of 4 / carbon or element X has 4 valence electrons/ carbon or element X has 4 electrons in its outer shell/ correct electron configuration for carbon [2,4]/ carbon or element X needs 4 electrons"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 3: the atom of element X",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.67,
+                            0.099,
+                            0.917,
+                            0.241
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Diagrams",
+                "title": "Question 3: the three diagrams of the compound",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.134,
+                                  0.739,
+                                  0.899,
+                                  0.885
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q4-a", topicId: "jc-science-3-2", conceptId: "jc-science-student-made-statements-about-theory-evolution",
+    section: "Q4", questionRef: "2022 CL Q4(a)",
+    stem: "The theory of evolution by natural selection describes how organisms evolve and change over generations.",
+    questionText: "A student made the following statements about the theory of evolution by natural selection.\nIndicate if each of the statements is true or false by putting a tick (✓) in the correct column.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "statement-true-false", kind: "anyN", verbatim: "Statement True False", marks: 9, group: {"claimMax":3,"perOption":7,"perOptionSteps":[7,1,1],"options":["Evolution involves genetic mutations. — True","Natural selection is based on competition. — True","Natural selection involves survival of the weakest. — False"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Question 4: the statements to mark true or false",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.134,
+                            0.177,
+                            0.916,
+                            0.317
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q4-b", topicId: "jc-science-3-4", additionalTopicIds: ["jc-science-3-2"], conceptId: "jc-science-way-fox-adapted-help-it-survive",
+    section: "Q4", questionRef: "2022 CL Q4(b)",
+    stem: "Organisms can evolve and adapt, making them better suited to their environment. The organisms pictured below have adaptations that help them survive in their habitats. A fox is an omnivore (an animal that eats plant and animal matter). A rose bush is an autotroph (an organism that makes its own food).",
+    questionText: "Describe one way a fox is adapted to help it survive in its habitat.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "named-adaptation-feature-it", kind: "point", verbatim: "Named adaptation or feature and how it helps the organism survive", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photographs",
+          "title": "Question 4: the fox and the rose bush",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.19,
+                            0.403,
+                            0.843,
+                            0.616
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q4-c", topicId: "jc-science-3-4", additionalTopicIds: ["jc-science-3-2"], conceptId: "jc-science-way-rose-bush-adapted-help-it",
+    section: "Q4", questionRef: "2022 CL Q4(c)",
+    stem: "Organisms can evolve and adapt, making them better suited to their environment. The organisms pictured below have adaptations that help them survive in their habitats. A fox is an omnivore (an animal that eats plant and animal matter). A rose bush is an autotroph (an organism that makes its own food).",
+    questionText: "Describe one way a rose bush is adapted to help it survive in its habitat.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "named-adaptation-feature-it", kind: "point", verbatim: "Named adaptation or feature and how it helps the organism survive", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photographs",
+          "title": "Question 4: the fox and the rose bush",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.19,
+                            0.403,
+                            0.843,
+                            0.616
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q5-a", topicId: "jc-science-2-3", additionalTopicIds: ["jc-science-2-2"], conceptId: "jc-science-picture-right-shows-model-water-molecule",
+    section: "Q5", questionRef: "2022 CL Q5(a)",
+    stem: "Water is a colourless, tasteless substance. Water contains hydrogen and oxygen chemically combined.",
+    questionText: "The picture on the right shows a model of a water molecule.\nThe chemical formula for water is H₂O. Does the red sphere in the model represent hydrogen or oxygen?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "oxygen-o-o", kind: "point", verbatim: "Oxygen / O₂ / O", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Picture",
+          "title": "Question 5: the model of a water molecule",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.657,
+                            0.099,
+                            0.917,
+                            0.238
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q5-b", topicId: "jc-science-1-0", conceptId: "jc-science-diagram-below-both-beakers-contain-pure",
+    section: "Q5", questionRef: "2022 CL Q5(b)",
+    stem: "Water is a colourless, tasteless substance. Water contains hydrogen and oxygen chemically combined.",
+    questionText: "In the diagram below both beakers contain pure water at 20 °C.\nWhich one of the properties listed below is the same for the water in each beaker?\nPut a tick (✓) in the correct box.\nMass\nWeight\nDensity\nVolume",
+    questionChoices: ["Mass","Weight","Density","Volume"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "density", kind: "point", verbatim: "Density", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 5: the two beakers of pure water",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.452,
+                            0.293,
+                            0.785,
+                            0.418
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q5-c", topicId: "jc-science-2-4", conceptId: "jc-science-calculate-solubility-compound-g-cm",
+    section: "Q5", questionRef: "2022 CL Q5(c)",
+    stem: "A student investigated the solubility of a compound in water. She added some of the compound to 50 cm³ of water at 20 °C and stirred the mixture until the compound was completely dissolved. She repeated this until no more of the compound dissolved. She found that the greatest mass of the compound that she was able to dissolve was 15 g.",
+    questionText: "Calculate the solubility of the compound in g/cm³.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "0-3-3-10", kind: "point", verbatim: "0.3 or 3/10", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q5-d", topicId: "jc-science-2-4", conceptId: "jc-science-things-student-could-have-done-allow",
+    section: "Q5", questionRef: "2022 CL Q5(d)",
+    stem: "A student investigated the solubility of a compound in water. She added some of the compound to 50 cm³ of water at 20 °C and stirred the mixture until the compound was completely dissolved. She repeated this until no more of the compound dissolved. She found that the greatest mass of the compound that she was able to dissolve was 15 g.",
+    questionText: "Describe two things that the student could have done to allow a greater mass of the compound to be dissolved.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "5-1", kind: "anyN", verbatim: "5 + 1", marks: 6, group: {"claimMax":2,"perOption":5,"perOptionSteps":[5,1],"options":["Add more water (solvent)","increase the temperature"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q6-a", topicId: "jc-science-4-2", conceptId: "jc-science-image-1-2-3-4-shows",
+    section: "Q6", questionRef: "2022 CL Q6(a)",
+    stem: "The photographs below show the Moon as seen from the Earth at certain times during the lunar cycle. The images are not in the correct order.\nAnswer questions (a), (b) and (c) by putting a tick (✓) in the correct box.",
+    questionText: "Which image, 1, 2, 3 or 4, shows a New Moon?\nImage 1\nImage 2\nImage 3\nImage 4",
+    questionChoices: ["Image 1","Image 2","Image 3","Image 4"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "image-4", kind: "point", verbatim: "Image 4", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photographs",
+          "title": "Question 6: Images 1 to 4 of the Moon",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.087,
+                            0.138,
+                            0.909,
+                            0.303
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q6-b", topicId: "jc-science-4-2", conceptId: "jc-science-image-1-2-3-4-shows",
+    section: "Q6", questionRef: "2022 CL Q6(b)",
+    stem: "The photographs below show the Moon as seen from the Earth at certain times during the lunar cycle. The images are not in the correct order.\nAnswer questions (a), (b) and (c) by putting a tick (✓) in the correct box.",
+    questionText: "Which image, 1, 2, 3 or 4, shows the Moon during a waxing crescent phase?\nImage 1\nImage 2\nImage 3\nImage 4",
+    questionChoices: ["Image 1","Image 2","Image 3","Image 4"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "image-1", kind: "point", verbatim: "Image 1", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photographs",
+          "title": "Question 6: Images 1 to 4 of the Moon",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.087,
+                            0.138,
+                            0.909,
+                            0.303
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q6-c", topicId: "jc-science-4-2", conceptId: "jc-science-approximately-long-lunar-cycle",
+    section: "Q6", questionRef: "2022 CL Q6(c)",
+    stem: "The photographs below show the Moon as seen from the Earth at certain times during the lunar cycle. The images are not in the correct order.\nAnswer questions (a), (b) and (c) by putting a tick (✓) in the correct box.",
+    questionText: "Approximately how long is the lunar cycle?\n1 day\n1 week\n1 month\n1 year",
+    questionChoices: ["1 day","1 week","1 month","1 year"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "1-month", kind: "point", verbatim: "1 month", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photographs",
+          "title": "Question 6: Images 1 to 4 of the Moon",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.087,
+                            0.138,
+                            0.909,
+                            0.303
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q6-d", topicId: "jc-science-4-2", conceptId: "jc-science-moon-visible-earth",
+    section: "Q6", questionRef: "2022 CL Q6(d)",
+    questionText: "Explain why the Moon is visible from Earth.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "reflects-light", kind: "point", verbatim: "Reflects light", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q6-e", topicId: "jc-science-1-2", additionalTopicIds: ["jc-science-4-1"], conceptId: "jc-science-object-weighs-less-moon-than-earth",
+    section: "Q6", questionRef: "2022 CL Q6(e)",
+    questionText: "An object weighs less on the Moon than on Earth.\nPut a tick (✓) in the box next to the sentence that explains why:\nIt is colder on the Moon than on Earth.\nThe Moon has a smaller radius than Earth.\nThe Moon has a smaller mass than Earth.\nThe Moon has no atmosphere.",
+    questionChoices: ["It is colder on the Moon than on Earth.","The Moon has a smaller radius than Earth.","The Moon has a smaller mass than Earth.","The Moon has no atmosphere."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "moon-has-smaller-mass", kind: "point", verbatim: "The Moon has a smaller mass than Earth", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q7-a", topicId: "jc-science-1-1", additionalTopicIds: ["jc-science-0-5"], conceptId: "jc-science-calculate-average-speed-trolley-include-unit",
+    section: "Q7", questionRef: "2022 CL Q7(a)",
+    stem: "A trolley moves along a horizontal track. The distance of the trolley from its starting point was measured every second for 8 seconds. The results are shown in the graph below.",
+    questionText: "Calculate the average speed of the trolley. Include the unit for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "5-1", kind: "anyN", verbatim: "5 + 1", marks: 6, group: {"claimMax":2,"perOption":5,"perOptionSteps":[5,1],"options":["0.15","Unit: m/s or ms⁻¹"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Graph",
+          "title": "Question 7: the distance of the trolley against time",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.207,
+                            0.138,
+                            0.801,
+                            0.419
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q7-b", topicId: "jc-science-0-1", additionalTopicIds: ["jc-science-1-1"], conceptId: "jc-science-write-suitable-hypothesis-second-investigation",
+    section: "Q7", questionRef: "2022 CL Q7(b)",
+    stem: "A trolley moves along a horizontal track. The distance of the trolley from its starting point was measured every second for 8 seconds. The results are shown in the graph below.\nThe student carried out a second distance-time investigation when the track was sloped.",
+    questionText: "Write a suitable hypothesis for this second investigation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "any-valid-hypothesis", kind: "point", verbatim: "Any valid hypothesis", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Graph",
+          "title": "Question 7: the distance of the trolley against time",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.207,
+                            0.138,
+                            0.801,
+                            0.419
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Diagram",
+                "title": "Question 7: the trolley on the sloped track",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.341,
+                                  0.581,
+                                  0.654,
+                                  0.644
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q7-c", topicId: "jc-science-0-2", additionalTopicIds: ["jc-science-1-1"], conceptId: "jc-science-student-wanted-be-able-make-fair",
+    section: "Q7", questionRef: "2022 CL Q7(c)",
+    stem: "A trolley moves along a horizontal track. The distance of the trolley from its starting point was measured every second for 8 seconds. The results are shown in the graph below.\nThe student carried out a second distance-time investigation when the track was sloped.",
+    questionText: "The student wanted to be able to make a fair comparison between the two investigations.\nDescribe one thing the student should have done to allow a fair comparison.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "same-trolley-same-mass", kind: "point", verbatim: "Same trolley or same mass of trolley / same track or same length of track or same surface of track / start trolley in same position / same starting force exerted on trolley / same friction or same air resistance", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Graph",
+          "title": "Question 7: the distance of the trolley against time",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.207,
+                            0.138,
+                            0.801,
+                            0.419
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Diagram",
+                "title": "Question 7: the trolley on the sloped track",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.341,
+                                  0.581,
+                                  0.654,
+                                  0.644
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q7-d", topicId: "jc-science-1-1", additionalTopicIds: ["jc-science-0-4"], conceptId: "jc-science-graph-above-sketch-expected-result-hypothesis",
+    section: "Q7", questionRef: "2022 CL Q7(d)",
+    stem: "A trolley moves along a horizontal track. The distance of the trolley from its starting point was measured every second for 8 seconds. The results are shown in the graph below.\nThe student carried out a second distance-time investigation when the track was sloped.",
+    questionText: "On the graph above, sketch the expected result for your hypothesis.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "graph-matching-hypothesis", kind: "point", verbatim: "Graph matching hypothesis", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Graph",
+          "title": "Question 7: the distance of the trolley against time",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.207,
+                            0.138,
+                            0.801,
+                            0.419
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Diagram",
+                "title": "Question 7: the trolley on the sloped track",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.341,
+                                  0.581,
+                                  0.654,
+                                  0.644
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q8-a", topicId: "jc-science-4-1", conceptId: "jc-science-model-studied",
+    section: "Q8", questionRef: "2022 CL Q8(a)",
+    stem: "During your studies you learned about a scientific model that helps us understand the origin of the universe.",
+    questionText: "Name the model you studied.\nOutline two pieces of evidence that support this model.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "big-bang-theory", kind: "point", verbatim: "Big Bang (theory)", marks: 1 },
+    { id: "any-1-1", kind: "anyN", verbatim: "Any two 1+1", marks: 2, group: {"claimMax":2,"perOption":1,"options":["Expansion of universe or galaxies (red shift)","cosmic or background radiation","ratio or presence of hydrogen and helium in gas clouds in distant galaxies"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q8-b", topicId: "jc-science-4-6", conceptId: "jc-science-outline-benefit-hazard-space-exploration",
+    section: "Q8", questionRef: "2022 CL Q8(b)",
+    stem: "In September 2021, the SpaceX Inspiration4 mission successfully orbited the Earth. This was the world’s first all-civilian space mission and represents a new era for human space exploration.",
+    questionText: "Outline one benefit and one hazard of space exploration.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "correct-benefit", kind: "point", verbatim: "Correct benefit", marks: 6 },
+    { id: "correct-hazard", kind: "point", verbatim: "Correct hazard", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Photograph",
+          "title": "Question 8: the Inspiration4 spacecraft in orbit",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.208,
+                            0.405,
+                            0.796,
+                            0.644
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q9-a", topicId: "jc-science-2-6", conceptId: "jc-science-acid-s-t-more-acidic-at",
+    section: "Q9", questionRef: "2022 CL Q9(a)",
+    stem: "A student was given two acids, S and T. He set up the apparatus shown below to investigate how the pH of S and T changed when they reacted with a base. The diagrams below show the pH of S and T at the start of the investigation.",
+    questionText: "Which acid, S or T, was more acidic at the start of the investigation?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "t", kind: "point", verbatim: "T", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 9: the burettes, acids S and T and the pH meters",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.213,
+                            0.153,
+                            0.835,
+                            0.42
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q9-b", topicId: "jc-science-0-2", additionalTopicIds: ["jc-science-2-6"], conceptId: "jc-science-safety-precaution-student-should-have-followed",
+    section: "Q9", questionRef: "2022 CL Q9(b)",
+    stem: "A student was given two acids, S and T. He set up the apparatus shown below to investigate how the pH of S and T changed when they reacted with a base. The diagrams below show the pH of S and T at the start of the investigation.",
+    questionText: "State one safety precaution the student should have followed when handling the acids.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "any-valid-safety-precaution", kind: "point", verbatim: "Any valid safety precaution", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 9: the burettes, acids S and T and the pH meters",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.213,
+                            0.153,
+                            0.835,
+                            0.42
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q9-c", topicId: "jc-science-2-6", additionalTopicIds: ["jc-science-0-5"], conceptId: "jc-science-ph-solutions-when-50-cm-base",
+    section: "Q9", questionRef: "2022 CL Q9(c)",
+    stem: "A student was given two acids, S and T. He set up the apparatus shown below to investigate how the pH of S and T changed when they reacted with a base. The diagrams below show the pH of S and T at the start of the investigation.\nThe student opened the tap on each burette and allowed the base to flow into the beakers of acid. The changes in pH were recorded as the base was added. The graph shows both sets of results.",
+    questionText: "What was the pH of the solutions when 50 cm³ of base had been added?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "13", kind: "point", verbatim: "13", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 9: the burettes, acids S and T and the pH meters",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.213,
+                            0.153,
+                            0.835,
+                            0.42
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Graph",
+                "title": "Question 9: pH against volume of base added",
+                "pages": [
+                      11
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.455,
+                                  0.588,
+                                  0.911,
+                                  0.887
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The diagram this question is about, as the examination printed it."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q9-d", topicId: "jc-science-2-6", conceptId: "jc-science-ph-neutral-solution",
+    section: "Q9", questionRef: "2022 CL Q9(d)",
+    questionText: "What is the pH of a neutral solution?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "7", kind: "point", verbatim: "7", marks: 1 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC057CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
+    id: "jc-science-2022-cl-q9-e", topicId: "jc-science-2-6", conceptId: "jc-science-laboratory-base-student-could-have-used",
+    section: "Q9", questionRef: "2022 CL Q9(e)",
+    stem: "A student was given two acids, S and T. He set up the apparatus shown below to investigate how the pH of S and T changed when they reacted with a base. The diagrams below show the pH of S and T at the start of the investigation.",
+    questionText: "Identify a laboratory base the student could have used in this investigation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "naoh-sodium-hydroxide-koh", kind: "point", verbatim: "NaOH (sodium hydroxide) / KOH (potassium hydroxide) / Ca(OH)₂ (calcium hydroxide), etc.", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Diagram",
+          "title": "Question 9: the burettes, acids S and T and the pH meters",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.213,
+                            0.153,
+                            0.835,
+                            0.42
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The diagram this question is about, as the examination printed it."
+    },
+  } as SecCard,
 ];
