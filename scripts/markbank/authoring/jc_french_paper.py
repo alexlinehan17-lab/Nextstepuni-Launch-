@@ -11,9 +11,10 @@ no marks against a question, only against its section; a question's total is
 the scheme's.
 
 The denominator is the paper. Every printed ask is a leaf:
-  - a lettered part, (a) to (f), under a numbered "Question N": the letter
+  - a lettered part, (a) to (h), under a numbered "Question N": the letter
     bold at the left (x 57; x 62 in a matching table's rows, 2026 Q9; x 75
-    for the points of a writing task, 2026 Q17), its words after it on the
+    for the points of a writing task, 2026 Q17; x 85 for 2025 Q17's, indented
+    under their lead-in), its words after it on the
     same line or beside it on the same row; or
   - the numbered question itself when it prints no lettered part (2026 Q2,
     a form of six fields to fill; Q8, a matching grid; Q15, a gap-fill).
@@ -28,7 +29,9 @@ The text layer carries it as U+F0FC; it is read as U+2713, which is what the
 page shows. Any OTHER Wingdings glyph stops the reader.
 
 Checked by eye against the rendered 2026 paper: 17 questions, 68 asks
-(Listening 27, Reading 29, Writing 12), 360 marks (140 + 140 + 80).
+(Listening 27, Reading 29, Writing 12), 360 marks (140 + 140 + 80). And
+the 2025 paper: 17 questions, 73 asks (Listening 32, Reading 23, Writing 18),
+360 marks; its Q15 prints (a) to (g).
 """
 import json
 import os
@@ -46,10 +49,11 @@ WINGDINGS = {0xF0FC: '✓'}
 SECTION = re.compile(r'^Section ([ABC])$')
 SECTION_MARKS = re.compile(r'^(\d+) marks$')
 QUESTION = re.compile(r'^Question (\d{1,2})$')
-LABEL = re.compile(r'^\(([a-f])\)\s*(.*)$')
+LABEL = re.compile(r'^\(([a-h])\)\s*(.*)$')   # 2025 Q15 prints (a) to (g)
 COVER_TOTAL = re.compile(r'\b(\d{3}) marks\b')
 MARGIN = 80      # a part letter sits at x 57, 62 or 75; answer-space numbers "1." at x 61-66 are not letters
 RIGHT = 470      # "Section 1" pointers beside a Question 14 part, and the banner's marks, sit at x >= 470
+LABEL_MARGIN = 90   # 2025 Q17 sets its letters (a)-(f) at x 85, indented under "In your email, write about each of the following:"
 FOOTER_Y = 775
 
 
@@ -150,7 +154,7 @@ def census(year, level=LEVEL):
                 questions.append(q)
                 continue
             m = LABEL.match(line.text)
-            if m and q and line.x0 < MARGIN:
+            if m and q and line.x0 < LABEL_MARGIN:
                 beside = sorted((l for l in same_row if line.x0 < l.x0 < RIGHT), key=lambda l: l.x0)
                 words = m.group(2) or ' '.join(l.text for l in beside)
                 if any(p['label'] == m.group(1) for p in q['parts']):

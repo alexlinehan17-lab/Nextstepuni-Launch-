@@ -168,7 +168,12 @@ def build(year):
                         # A matching row: the statement (or the picture's number) is the paper's, the answer the
                         # scheme's; build-deck traces the part after the dash.
                         verbatim = lifted(r['s'], 'paper', f'{cid} statement') + SEP + v
-                        answers.append(v)
+                        if c.get('pairs'):
+                            # A scheme that prints each pair on its own line (2025 Q9 "Laver la voiture 5"), not
+                            # one key line: the phrase and its answer are lifted together, as printed.
+                            lifted(f"{r['s']} {r['v']}", 'scheme', f'{cid} pair')
+                        else:
+                            answers.append(v)
                     row = {'id': rid, 'kind': 'point', 'verbatim': verbatim, 'marks': r['m']}
                     if r.get('note'):
                         lifted(r['note'], 'paper', f'{cid} row note')
@@ -186,6 +191,10 @@ def build(year):
                     if r.get('note'):
                         lifted(r['note'], 'paper', f'{cid} row note')
                         row['contextNote'] = r['note']
+                    if r.get('schemeNote'):
+                        # The scheme's own steps under a list (2025 Q12(c) "Three items 3 marks", "Two items 2
+                        # marks", "One item 1 mark"), each lifted, shown under the row.
+                        row['contextNote'] = '; '.join(lifted(x, 'scheme', f'{cid} scheme note') for x in r['schemeNote'])
                     rows.append(row)
                 elif r['t'] == 'parts':
                     # More marked lines than a card's six fixed rows (2026 Q15's seven blanks, 2 marks each): one

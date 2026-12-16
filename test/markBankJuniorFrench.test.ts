@@ -20,7 +20,7 @@ type Region = { p: number; r: number[] };
 type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
   additionalTopicIds?: string[]; stem?: string; questionText: string; questionChoices?: string[];
-  rows?: { kind: string; verbatim: string; marks: number | null; permittedMarks?: number[];
+  rows?: { kind: string; verbatim: string; marks: number | null; permittedMarks?: number[]; contextNote?: string; group?: { claimMax: number; perOption: number };
     parts?: { verbatim: string; marks: number; permittedMarks: number[] }[] }[]; rubric?: { criteria: { id: string; maxMarks: number }[] };
   sourceMaterial?: { regions?: Region[]; displayInline?: boolean }; additionalSourceMaterials?: { regions?: Region[] }[];
 };
@@ -31,6 +31,10 @@ const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filin
 const SITTINGS: Record<number, { cards: number; B: number; C: number; questions: Record<string, number> }> = {
   2026: {
     cards: 27, B: 140, C: 80,
+    questions: { Q8: 20, Q9: 24, Q10: 16, Q11: 16, Q12: 20, Q13: 24, Q14: 20, Q15: 14, Q16: 30, Q17: 36 },
+  },
+  2025: {
+    cards: 26, B: 140, C: 80,
     questions: { Q8: 20, Q9: 24, Q10: 16, Q11: 16, Q12: 20, Q13: 24, Q14: 20, Q15: 14, Q16: 30, Q17: 36 },
   },
 };
@@ -104,6 +108,38 @@ describe('Junior Cycle French deck', () => {
     const q17 = authored.find(card => card.id === 'jc-french-2026-cl-q17-abcdef')!;
     expect(q17.rubric!.criteria.map(c => [c.id, c.maxMarks])).toEqual(
       [['p1', 3], ['p2', 3], ['p3', 3], ['p4', 3], ['p5', 3], ['p6', 3], ['expression', 18]]);
+    expect(q17.questionText).toContain('(Write approximately 200 words)');
+  });
+
+  it('2025: every reading part keeps the printed language; matching pairs and item steps as the scheme prints them', () => {
+    const governed = authored.filter(card => card.year === 2025 && /^2025 CL Q1[0-4]/.test(card.questionRef));
+    expect(governed).toHaveLength(21);
+    for (const card of governed) {
+      const language = card.questionRef.startsWith('2025 CL Q10') ? 'in French' : 'in English';
+      expect(card.stem ?? '', card.id).toContain(`answer the questions ${language}`);
+    }
+    // Q9's scheme prints each phrase with its number, not one key line.
+    const q9 = authored.find(card => card.id === 'jc-french-2025-cl-q9')!;
+    expect(q9.rows!.map(row => row.verbatim)).toEqual(['Laver la voiture — 5', 'Faire les devoirs — 1',
+      'Jouer de la guitare — 6', 'Écouter de la musique — 3', 'Aller au cinéma — 4', 'Faire la cuisine — 2']);
+    // Q12(c): four items, a mark each, with the scheme's own steps under them.
+    const [items] = authored.find(card => card.id === 'jc-french-2025-cl-q12-c')!.rows!;
+    expect([items.kind, items.group?.claimMax, items.group?.perOption]).toEqual(['anyN', 4, 1]);
+    expect(items.contextNote).toBe('Three items 3 marks; Two items 2 marks; One item 1 mark');
+  });
+
+  it('2025: the seven blanks are one row of parts; the email marks each point, then its extra mark, then expression', () => {
+    const [row] = authored.find(card => card.id === 'jc-french-2025-cl-q15-abcdefg')!.rows!;
+    expect([row.kind, row.verbatim, row.marks]).toEqual(['criterion', 'Q15', 14]);
+    expect(row.parts!.map(part => part.verbatim)).toEqual(
+      ['(a) février', '(b) cheveux', '(c) verts', '(d) mère', '(e) s’appelle', '(f) sports', '(g) plat']);
+    const q16 = authored.find(card => card.id === 'jc-french-2025-cl-q16-abcde')!;
+    expect(q16.rubric!.criteria.map(c => [c.id, c.maxMarks])).toEqual(
+      [['age', 2], ['naissance', 2], ['c', 4], ['d', 4], ['e', 4], ['expression', 14]]);
+    const q17 = authored.find(card => card.id === 'jc-french-2025-cl-q17-abcdef')!;
+    // "Content mark = 18 (6 x 3)": each point 2 / 1 / 0, then "an extra one mark ... for each point" (up to 6).
+    expect(q17.rubric!.criteria.map(c => [c.id, c.maxMarks])).toEqual(
+      [['p1', 2], ['p2', 2], ['p3', 2], ['p4', 2], ['p5', 2], ['p6', 2], ['extra', 6], ['expression', 18]]);
     expect(q17.questionText).toContain('(Write approximately 200 words)');
   });
 

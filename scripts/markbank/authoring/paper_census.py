@@ -992,6 +992,18 @@ SHORT_ASKS = {
     # lead-in "Answer the following questions on the survey in French." (p19); the field is the whole of the ask.
     ('jc-french', 2026, 'cl', 'Q16(a)'): ('Nom :', 'p19: the survey field "Nom :" under Q16\'s lead-in "Answer the '
                                                   'following questions on the survey in French."'),
+    # Junior Cycle French 2025: Q16(a) is the form's field "Âge :" beside an answer box, under "Fill in the
+    # following form in French." (p19). Listening Q2(a)-(d) are the names in the first column of a tick table
+    # ("Tick the correct box to identify their favourite pastime", p4); Q7(d) prints its (i) and (ii) inside the
+    # one lettered part (p9). Each is the whole of its ask.
+    ('jc-french', 2025, 'cl', 'Q16(a)'): ('Âge :', 'p19: the form field "Âge :" under Q16\'s lead-in "Fill in the '
+                                                  'following form in French."'),
+    ('jc-french', 2025, 'cl', 'Q2(a)'): ('Lucie', 'p4: a row of the pastime tick table'),
+    ('jc-french', 2025, 'cl', 'Q2(b)'): ('Abdel', 'p4: a row of the pastime tick table'),
+    ('jc-french', 2025, 'cl', 'Q2(c)'): ('Chloé', 'p4: a row of the pastime tick table'),
+    ('jc-french', 2025, 'cl', 'Q2(d)'): ('Rémy', 'p4: a row of the pastime tick table'),
+    ('jc-french', 2025, 'cl', 'Q7(d)'): ('(i)', 'p9: "(d) (i) To what country are the students travelling on their '
+                                                'school tour?" and "(ii) On what day will the group depart?"'),
 }
 
 

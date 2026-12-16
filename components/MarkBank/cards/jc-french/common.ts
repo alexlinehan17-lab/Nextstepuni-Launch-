@@ -1365,4 +1365,1282 @@ export const CARDS: SecCard[] = [
           ]
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q8", topicId: "jc-french-0-6", conceptId: "jc-french-match-images-places-all-cases-indicate",
+    section: "B", questionRef: "2025 CL Q8",
+    questionText: "Match the following images and places. In all cases indicate your answers by inserting the letters which correspond to the numbers in the boxes below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "q8-1", kind: "point", verbatim: "1 — C", marks: 4, contextNote: "Terrain de foot" },
+    { id: "q8-2", kind: "point", verbatim: "2 — D", marks: 4, contextNote: "Station-service" },
+    { id: "q8-3", kind: "point", verbatim: "3 — B", marks: 4, contextNote: "Bureau de poste" },
+    { id: "q8-4", kind: "point", verbatim: "4 — E", marks: 4, contextNote: "Gare" },
+    { id: "q8-5", kind: "point", verbatim: "5 — A", marks: 4, contextNote: "Église" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 8: the pictures and the places",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.161,
+                            0.197,
+                            0.84,
+                            0.71
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q9", topicId: "jc-french-0-6", conceptId: "jc-french-look-images-below-match-correct-number",
+    section: "B", questionRef: "2025 CL Q9",
+    questionText: "Look at the images below and match the correct number with the French phrase.\nLaver la voiture\nFaire les devoirs\nJouer de la guitare\nÉcouter de la musique\nAller au cinéma\nFaire la cuisine",
+    tariffModel: {"kind":"fixed"}, totalMarks: 24,
+    rows: [
+    { id: "q9-1", kind: "point", verbatim: "Laver la voiture — 5", marks: 4 },
+    { id: "q9-2", kind: "point", verbatim: "Faire les devoirs — 1", marks: 4 },
+    { id: "q9-3", kind: "point", verbatim: "Jouer de la guitare — 6", marks: 4 },
+    { id: "q9-4", kind: "point", verbatim: "Écouter de la musique — 3", marks: 4 },
+    { id: "q9-5", kind: "point", verbatim: "Aller au cinéma — 4", marks: 4 },
+    { id: "q9-6", kind: "point", verbatim: "Faire la cuisine — 2", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 9: the pictures, numbered 1 to 6",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.153,
+                            0.141,
+                            0.847,
+                            0.554
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q10-a", topicId: "jc-french-0-5", conceptId: "jc-french-quelles-sont-facilites-pour-touristes-lausanne",
+    section: "B", questionRef: "2025 CL Q10(a)",
+    stem: "Read the following article and answer the questions in French.",
+    questionText: "Quelles sont les facilités pour les touristes à Lausanne ? (Deux détails)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q10-a-1", kind: "anyN", verbatim: "Any two of", marks: null, group: {"claimMax":2,"perOption":4,"options":["une patinoire","une piscine","un grand parc"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Lausanne",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.111,
+                            0.14,
+                            0.887,
+                            0.483
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q10-b", topicId: "jc-french-0-5", additionalTopicIds: ["jc-french-0-7"], conceptId: "jc-french-lecole-tous-eleves-apprennent",
+    section: "B", questionRef: "2025 CL Q10(b)",
+    stem: "Read the following article and answer the questions in French.",
+    questionText: "À l’école tous les élèves apprennent",
+    questionChoices: ["l’espagnol","le polonais","l’anglais","le grec"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-b-1", kind: "point", verbatim: "l’anglais", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Lausanne",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.111,
+                            0.14,
+                            0.887,
+                            0.483
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q10-c", topicId: "jc-french-0-5", conceptId: "jc-french-plat-national-suisse",
+    section: "B", questionRef: "2025 CL Q10(c)",
+    stem: "Read the following article and answer the questions in French.",
+    questionText: "Quel est le plat national de la Suisse ?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-c-1", kind: "point", verbatim: "la fondue au fromage", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Lausanne",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.111,
+                            0.14,
+                            0.887,
+                            0.483
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q11-a", topicId: "jc-french-0-4", conceptId: "jc-french-often-eric-look-his-social-media",
+    section: "B", questionRef: "2025 CL Q11(a)",
+    stem: "Read the following blog and answer the questions in English.",
+    questionText: "How often does Eric look at his social media accounts?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q11-a-1", kind: "point", verbatim: "(At least) ten times a day", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Les réseaux sociaux",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.921,
+                            0.539
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q11-b", topicId: "jc-french-0-4", conceptId: "jc-french-eric-like-use-his-phone-check",
+    section: "B", questionRef: "2025 CL Q11(b)",
+    stem: "Read the following blog and answer the questions in English.",
+    questionText: "Why does Eric like to use his phone to check his social media accounts?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q11-b-1", kind: "anyN", verbatim: "One of", marks: null, group: {"claimMax":1,"perOption":4,"options":["(It is) easier / easy","(it is) quicker / quick"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Les réseaux sociaux",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.921,
+                            0.539
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q11-c", topicId: "jc-french-0-4", conceptId: "jc-french-eric-like-instagram",
+    section: "B", questionRef: "2025 CL Q11(c)",
+    stem: "Read the following blog and answer the questions in English.",
+    questionText: "Why does Eric like Instagram?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q11-c-1", kind: "point", verbatim: "He likes to post photos (of his life)", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Les réseaux sociaux",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.921,
+                            0.539
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q11-d", topicId: "jc-french-0-4", conceptId: "jc-french-happened-eric-last-weekend",
+    section: "B", questionRef: "2025 CL Q11(d)",
+    stem: "Read the following blog and answer the questions in English.",
+    questionText: "What happened to Eric last weekend?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q11-d-1", kind: "point", verbatim: "He got sunburnt", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Les réseaux sociaux",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.921,
+                            0.539
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q12-a", topicId: "jc-french-0-4", conceptId: "jc-french-name-things-chilla-raps-about",
+    section: "B", questionRef: "2025 CL Q12(a)",
+    stem: "Read the interview about the rapper Chilla and answer the questions in English.",
+    questionText: "Name two things that Chilla raps about.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q12-a-1", kind: "anyN", verbatim: "Any two of", marks: null, group: {"claimMax":2,"perOption":4,"options":["(Her) emotions","(Her) dreams","(Her daily) life"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Chilla",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.092,
+                            0.126,
+                            0.922,
+                            0.502
+                      ]
+                }
+          ],
+          "attribution": "Adapted from www.20minutes.fr. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q12-b", topicId: "jc-french-0-4", conceptId: "jc-french-chilla-say-about-people-who-like",
+    section: "B", questionRef: "2025 CL Q12(b)",
+    stem: "Read the interview about the rapper Chilla and answer the questions in English.",
+    questionText: "What does Chilla say about people who like her photos online?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q12-b-1", kind: "point", verbatim: "They (only) like her clothes", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Chilla",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.092,
+                            0.126,
+                            0.922,
+                            0.502
+                      ]
+                }
+          ],
+          "attribution": "Adapted from www.20minutes.fr. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q12-c", topicId: "jc-french-0-4", conceptId: "jc-french-describe-chilla-wears-stage",
+    section: "B", questionRef: "2025 CL Q12(c)",
+    stem: "Read the interview about the rapper Chilla and answer the questions in English.",
+    questionText: "Describe what Chilla wears on stage.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q12-c-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Three items 3 marks; Two items 2 marks; One item 1 mark", group: {"claimMax":4,"perOption":1,"options":["Trousers","t-shirt","leather jacket","runners"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Chilla",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.092,
+                            0.126,
+                            0.922,
+                            0.502
+                      ]
+                }
+          ],
+          "attribution": "Adapted from www.20minutes.fr. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q12-d", topicId: "jc-french-0-4", conceptId: "jc-french-chilla-like-when-her-mother-travels",
+    section: "B", questionRef: "2025 CL Q12(d)",
+    stem: "Read the interview about the rapper Chilla and answer the questions in English.",
+    questionText: "Why does Chilla like it when her mother travels with her?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q12-d-1", kind: "point", verbatim: "Her mother helps her to pack", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Chilla",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.092,
+                            0.126,
+                            0.922,
+                            0.502
+                      ]
+                }
+          ],
+          "attribution": "Adapted from www.20minutes.fr. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q13-a", topicId: "jc-french-0-4", conceptId: "jc-french-felicien-not-like-when-his-parents",
+    section: "B", questionRef: "2025 CL Q13(a)",
+    stem: "Read the following extract from a French novel where Félicien talks about a typical Sunday and answer the questions in English.",
+    questionText: "Why does Félicien not like it when his parents stay in bed late?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q13-a-1", kind: "point", verbatim: "He and his sister / they cannot make noise (in the house)", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Dimanche",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.089,
+                            0.135,
+                            0.921,
+                            0.487
+                      ]
+                }
+          ],
+          "attribution": "Le livre dont je ne suis pas le héros… Jean-Philippe Arrou-Vignod. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q13-b", topicId: "jc-french-0-4", conceptId: "jc-french-feliciens-father-like-after-breakfast",
+    section: "B", questionRef: "2025 CL Q13(b)",
+    stem: "Read the following extract from a French novel where Félicien talks about a typical Sunday and answer the questions in English.",
+    questionText: "What does Félicien’s father like to do after breakfast?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q13-b-1", kind: "point", verbatim: "Go for a walk (in the forest)", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Dimanche",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.089,
+                            0.135,
+                            0.921,
+                            0.487
+                      ]
+                }
+          ],
+          "attribution": "Le livre dont je ne suis pas le héros… Jean-Philippe Arrou-Vignod. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q13-c", topicId: "jc-french-0-4", conceptId: "jc-french-felicien-help-his-mother-details",
+    section: "B", questionRef: "2025 CL Q13(c)",
+    stem: "Read the following extract from a French novel where Félicien talks about a typical Sunday and answer the questions in English.",
+    questionText: "What does Félicien do to help his mother? (Two details)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q13-c-1", kind: "anyN", verbatim: "Any two of", marks: null, group: {"claimMax":2,"perOption":4,"options":["Helps in the kitchen","Does the dishes","Empties the bin"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Dimanche",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.089,
+                            0.135,
+                            0.921,
+                            0.487
+                      ]
+                }
+          ],
+          "attribution": "Le livre dont je ne suis pas le héros… Jean-Philippe Arrou-Vignod. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q13-d", topicId: "jc-french-0-4", conceptId: "jc-french-family-argue-after-dinner",
+    section: "B", questionRef: "2025 CL Q13(d)",
+    stem: "Read the following extract from a French novel where Félicien talks about a typical Sunday and answer the questions in English.",
+    questionText: "Why does the family argue after dinner?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q13-d-1", kind: "point", verbatim: "His mother (always) chooses boring films", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Dimanche",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.089,
+                            0.135,
+                            0.921,
+                            0.487
+                      ]
+                }
+          ],
+          "attribution": "Le livre dont je ne suis pas le héros… Jean-Philippe Arrou-Vignod. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q13-e", topicId: "jc-french-0-4", conceptId: "jc-french-felicien-like-mondays",
+    section: "B", questionRef: "2025 CL Q13(e)",
+    stem: "Read the following extract from a French novel where Félicien talks about a typical Sunday and answer the questions in English.",
+    questionText: "Why does Félicien like Mondays?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q13-e-1", kind: "point", verbatim: "He has P.E.", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Dimanche",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.089,
+                            0.135,
+                            0.921,
+                            0.487
+                      ]
+                }
+          ],
+          "attribution": "Le livre dont je ne suis pas le héros… Jean-Philippe Arrou-Vignod. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q14-a", topicId: "jc-french-0-4", conceptId: "jc-french-write-about-alban-his-life-under",
+    section: "B", questionRef: "2025 CL Q14(a)",
+    stem: "Read the following profile about Alban and answer the questions in English.",
+    questionText: "Write about Alban and his life in English under each of the following headings:\nFamily\nSection 1",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-a-1", kind: "anyN", verbatim: "Four details required for full marks", marks: null, group: {"claimMax":4,"perOption":1,"options":["He is the eldest","He has one sister","His sister’s name is Clémence","His sister is twelve","He has one brother","His brother’s name is Baptiste","His brother is eight","His mother is a nurse","His father is a teacher"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Alban, jeune voyageur !",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.089,
+                            0.14,
+                            0.885,
+                            0.822
+                      ]
+                }
+          ],
+          "attribution": "Adapted from GÉO ADO. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q14-b", topicId: "jc-french-0-4", conceptId: "jc-french-write-about-alban-his-life-under-2025-cl-q14-b",
+    section: "B", questionRef: "2025 CL Q14(b)",
+    stem: "Read the following profile about Alban and answer the questions in English.",
+    questionText: "Write about Alban and his life in English under each of the following headings:\nSchool life\nSection 2",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-b-1", kind: "anyN", verbatim: "Four details required for full marks", marks: null, group: {"claimMax":4,"perOption":1,"options":["His school is located in his village","Classes start at eight o’clock","He hates getting up early","His favourite subject is English","He is hopeless at biology","The biology teacher is very nice","He does not understand anything in biology class","He plays basketball","He is on the school basketball team","He trains twice a week","He loves being on the basketball team","He loves his training"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Alban, jeune voyageur !",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.089,
+                            0.14,
+                            0.885,
+                            0.822
+                      ]
+                }
+          ],
+          "attribution": "Adapted from GÉO ADO. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q14-c", topicId: "jc-french-0-4", conceptId: "jc-french-write-about-alban-his-life-under-2025-cl-q14-c",
+    section: "B", questionRef: "2025 CL Q14(c)",
+    stem: "Read the following profile about Alban and answer the questions in English.",
+    questionText: "Write about Alban and his life in English under each of the following headings:\nTrip he went on\nSection 3",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-c-1", kind: "anyN", verbatim: "Four details required for full marks", marks: null, group: {"claimMax":4,"perOption":1,"options":["He went travelling last year","He went travelling with his family","He spent six months travelling","They visited South America","They travelled by bus","They rented a campervan","It was a good way of discovering interesting places","They were never in a hurry"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Alban, jeune voyageur !",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.089,
+                            0.14,
+                            0.885,
+                            0.822
+                      ]
+                }
+          ],
+          "attribution": "Adapted from GÉO ADO. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q14-d", topicId: "jc-french-0-4", conceptId: "jc-french-write-about-alban-his-life-under-2025-cl-q14-d",
+    section: "B", questionRef: "2025 CL Q14(d)",
+    stem: "Read the following profile about Alban and answer the questions in English.",
+    questionText: "Write about Alban and his life in English under each of the following headings:\nDifficulties he encountered\nSection 4",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-d-1", kind: "anyN", verbatim: "Four details required for full marks", marks: null, group: {"claimMax":4,"perOption":1,"options":["His shyness","He had to make an effort to chat with young people who he did not know","He missed his friends","There were long periods where they did not have access to the internet"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Alban, jeune voyageur !",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.089,
+                            0.14,
+                            0.885,
+                            0.822
+                      ]
+                }
+          ],
+          "attribution": "Adapted from GÉO ADO. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q14-e", topicId: "jc-french-0-4", conceptId: "jc-french-write-about-alban-his-life-under-2025-cl-q14-e",
+    section: "B", questionRef: "2025 CL Q14(e)",
+    stem: "Read the following profile about Alban and answer the questions in English.",
+    questionText: "Write about Alban and his life in English under each of the following headings:\nFuture plans\nSection 5",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-e-1", kind: "anyN", verbatim: "Four details required for full marks", marks: null, group: {"claimMax":4,"perOption":1,"options":["Next year he is going to sit the bac","Study geography at university","Travel","See the world","He would especially like to visit Asia"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Alban, jeune voyageur !",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.089,
+                            0.14,
+                            0.885,
+                            0.822
+                      ]
+                }
+          ],
+          "attribution": "Adapted from GÉO ADO. As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q15-abcdefg", topicId: "jc-french-1-0", additionalTopicIds: ["jc-french-0-9"], conceptId: "jc-french-have-been-asked-give-brief-presentation",
+    section: "C", questionRef: "2025 CL Q15(a)–(g)",
+    questionText: "You have been asked to give a brief presentation in French class on the famous singer Vianney Bureau. Complete the sentences (a) to (g) below in French based on this fact file.\n(a) Vianney Bureau est né le 3 _____________ 1991.\n(b) Il a les _____________ bruns, courts.\n(c) Il a les yeux _____________ .\n(d) Sa _____________ est pilote d’avion.\n(e) Vianney a un animal domestique qui _____________ Prosper.\n(f) Il n’aime pas les _____________ nautiques.\n(g) Son _____________ préféré est le steak-frites.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "q15-abcdefg-1", kind: "criterion", verbatim: "Q15", marks: 14, permittedMarks: [0,2,4,6,8,10,12,14], parts: [{"id":"p1","verbatim":"(a) février","marks":2,"permittedMarks":[0,2]},{"id":"p2","verbatim":"(b) cheveux","marks":2,"permittedMarks":[0,2]},{"id":"p3","verbatim":"(c) verts","marks":2,"permittedMarks":[0,2]},{"id":"p4","verbatim":"(d) mère","marks":2,"permittedMarks":[0,2]},{"id":"p5","verbatim":"(e) s’appelle","marks":2,"permittedMarks":[0,2]},{"id":"p6","verbatim":"(f) sports","marks":2,"permittedMarks":[0,2]},{"id":"p7","verbatim":"(g) plat","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Vianney Bureau",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.091,
+                            0.2,
+                            0.909,
+                            0.563
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level, p.16 — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q16-abcde", topicId: "jc-french-0-11", conceptId: "jc-french-want-register-details-babysitting-website-fill",
+    section: "C", questionRef: "2025 CL Q16(a)–(e)",
+    questionText: "You want to register your details with a French babysitting website. Fill in the following form in French.\n(a) Âge :\n(b) Date de naissance :\n(c) Décris ta personnalité.\n(d) As-tu des frères et des sœurs ?\n(e) Quelles sont tes activités préférées ? Pourquoi ?",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "age",
+                      "label": "Âge",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "[Minus 1 mark if the word “ans” is omitted]"
+                      ]
+                },
+                {
+                      "id": "naissance",
+                      "label": "Date de naissance",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "[Minus 1 mark if not fully correct]"
+                      ]
+                },
+                {
+                      "id": "c",
+                      "label": "Décris ta personnalité.",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [3,4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1,2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "d",
+                      "label": "As-tu des frères et des sœurs ?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [3,4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1,2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "e",
+                      "label": "Quelles sont tes activités préférées ? Pourquoi ?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [3,4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1,2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 14,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Top category",
+                                  "marks": [11,12,13,14],
+                                  "guidance": [
+                                        "Use of good to rich vocabulary possibly including idiomatic French",
+                                        "Few mistakes in verbs – tenses, agreements, etc.",
+                                        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+                                        "Few mistakes in spelling"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle category",
+                                  "marks": [5,6,7,8,9,10],
+                                  "guidance": [
+                                        "Barely adequate to adequate vocabulary",
+                                        "Verbs generally or sometimes incorrect",
+                                        "Barely adequate to adequate use of the other grammatical elements as listed above",
+                                        "Spellings generally or sometimes incorrect"
+                                  ]
+                            },
+                            {
+                                  "label": "Bottom category",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "Very poor to poor use of vocabulary",
+                                        "All or most verbs incorrect",
+                                        "No or little correct use of other grammatical elements as listed above",
+                                        "All or most spellings incorrect"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Content mark = 16\nExpression mark = 14",
+          "practiceNotes": [
+                "One card for the whole form: mark each line on its own (your age and date of birth 2 marks each, each full-sentence answer up to 4), then place the whole form in one expression category."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle French 2025 Common Level, p.17 — © State Examinations Commission.",
+    id: "jc-french-2025-cl-q17-abcdef", topicId: "jc-french-0-10", conceptId: "jc-french-school-has-been-twinned-school-france",
+    section: "C", questionRef: "2025 CL Q17(a)–(f)",
+    questionText: "Your school has been twinned with a school in France. Write an email in French introducing yourself to a student in the French school.\nIn your email, write about each of the following:\n(a) Décris ta maison.\n(b) Décris ton meilleur ami/ta meilleure amie.\n(c) Qu’est-ce que tu aimes manger ?\n(d) Quelle est ta matière préférée ? Pourquoi ?\n(e) Qu’est-ce que tu as fait le week-end dernier ?\n(f) Quels sont tes projets pour l’été prochain ?\n(Write approximately 200 words)",
+    totalMarks: 36,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "p1",
+                      "label": "P1 Décris ta maison.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p2",
+                      "label": "P2 Décris ton meilleur ami/ta meilleure amie.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p3",
+                      "label": "P3 Qu’est-ce que tu aimes manger ?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p4",
+                      "label": "P4 Quelle est ta matière préférée ? Pourquoi ?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p5",
+                      "label": "P5 Qu’est-ce que tu as fait le week-end dernier ?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p6",
+                      "label": "P6 Quels sont tes projets pour l’été prochain ?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "extra",
+                      "label": "Award an extra one mark for additional relevant content, elaboration, reaction or comment for each point.",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 18,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Top category",
+                                  "marks": [13,14,15,16,17,18],
+                                  "guidance": [
+                                        "Use of good to rich vocabulary possibly including idiomatic French",
+                                        "Few mistakes in verbs – tenses, agreements, etc.",
+                                        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+                                        "Spellings generally correct"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle category",
+                                  "marks": [7,8,9,10,11,12],
+                                  "guidance": [
+                                        "Barely adequate to adequate vocabulary",
+                                        "Verbs generally or sometimes incorrect",
+                                        "Barely adequate to adequate use of the other grammatical elements as listed above",
+                                        "Spellings generally or sometimes incorrect"
+                                  ]
+                            },
+                            {
+                                  "label": "Bottom category",
+                                  "marks": [0,1,2,3,4,5,6],
+                                  "guidance": [
+                                        "Very poor to poor use of vocabulary",
+                                        "All or most verbs incorrect",
+                                        "No or little correct use of other grammatical elements as listed above",
+                                        "All or most spellings incorrect"
+                                  ]
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Content mark ≤ 10",
+                            "maxMarks": 10,
+                            "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                            "bands": [
+                                  {
+                                        "label": "Top category",
+                                        "marks": [8,9,10],
+                                        "guidance": [
+                                              "Use of good to rich vocabulary possibly including idiomatic French",
+                                              "Few mistakes in verbs – tenses, agreements, etc.",
+                                              "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+                                              "Spellings generally correct"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Middle category",
+                                        "marks": [4,5,6,7],
+                                        "guidance": [
+                                              "Barely adequate to adequate vocabulary",
+                                              "Verbs generally or sometimes incorrect",
+                                              "Barely adequate to adequate use of the other grammatical elements as listed above",
+                                              "Spellings generally or sometimes incorrect"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Bottom category",
+                                        "marks": [0,1,2,3],
+                                        "guidance": [
+                                              "Very poor to poor use of vocabulary",
+                                              "All or most verbs incorrect",
+                                              "No or little correct use of other grammatical elements as listed above",
+                                              "All or most spellings incorrect"
+                                        ]
+                                  }
+                            ],
+                            "contentCriteria": [
+                                  "p1",
+                                  "p2",
+                                  "p3",
+                                  "p4",
+                                  "p5",
+                                  "p6",
+                                  "extra"
+                            ],
+                            "contentAtMost": 10,
+                            "rule": "Content mark ≤ 10"
+                      }
+                }
+          ],
+          "markingGuideNote": "Content mark = 18 (6 x 3)\nAward content marks for each individual point first.\nExpression mark = 18",
+          "practiceNotes": [
+                "One card for the whole email: give each of the six points its content mark (0 to 2) first, then one extra mark for each point you develop with more relevant content, elaboration, reaction or comment (up to 6), then place the whole piece in one expression category. If your content marks add to 10 or less, the scheme places expression on its smaller scale, out of 10."
+          ]
+    },
+  } as SecCard,
 ];
