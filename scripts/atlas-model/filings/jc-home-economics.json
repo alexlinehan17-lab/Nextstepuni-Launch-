@@ -1,0 +1,214 @@
+{
+ "v": 1,
+ "subject": "jc-home-economics",
+ "headingSource": "curriculum.ts jc-home-economics outline (Junior Cycle Home Economics: strands of the specification)",
+ "groups": [
+  {
+   "id": "jc-home-economics-common",
+   "level": "common",
+   "label": "Common Level",
+   "topics": [
+    "jc-home-economics-2-0",
+    "jc-home-economics-3-0",
+    "jc-home-economics-4-0"
+   ]
+  }
+ ],
+ "asks": {
+  "jc-home-economics-2026-cl-q1": [
+   [
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q10": [
+   [
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q11-a": [
+   [
+    "jc-home-economics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q11-b-i": [
+   [
+    "jc-home-economics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q11-b-ii": [
+   [
+    "jc-home-economics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q11-c-i": [
+   [
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q11-c-ii": [
+   [
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q11-d-i-ii": [
+   [
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q11-e": [
+   [
+    "jc-home-economics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q12-a": [
+   [
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q12-b": [
+   [
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q12-c-i": [
+   [
+    "jc-home-economics-2-0",
+    "jc-home-economics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q12-c-ii": [
+   [
+    "jc-home-economics-3-0",
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q12-d-i": [
+   [
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q12-d-ii": [
+   [
+    "jc-home-economics-2-0",
+    "jc-home-economics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q12-e": [
+   [
+    "jc-home-economics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q13-a-i": [
+   [
+    "jc-home-economics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q13-a-ii": [
+   [
+    "jc-home-economics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q13-a-iii": [
+   [
+    "jc-home-economics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q13-b-i": [
+   [
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q13-b-ii": [
+   [
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q13-c-i": [
+   [
+    "jc-home-economics-4-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q13-c-ii": [
+   [
+    "jc-home-economics-4-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q13-d": [
+   [
+    "jc-home-economics-4-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q2": [
+   [
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q3": [
+   [
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q4": [
+   [
+    "jc-home-economics-4-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q5": [
+   [
+    "jc-home-economics-4-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q6": [
+   [
+    "jc-home-economics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q7": [
+   [
+    "jc-home-economics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q8": [
+   [
+    "jc-home-economics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2026-cl-q9": [
+   [
+    "jc-home-economics-3-0"
+   ],
+   "r1"
+  ]
+ }
+}

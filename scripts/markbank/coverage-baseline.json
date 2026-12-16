@@ -542,6 +542,21 @@
     },
     "refsHash": "b29fa6a60b76dde7"
   },
+  "jc-home-economics": {
+    "cards": 32,
+    "contentHash": "b52ac6c642ee3aec",
+    "coveragePct": 20.5,
+    "covered": 33,
+    "excluded": 0,
+    "leaves": 161,
+    "open": 128,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "d868eaf0b85520e3"
+    },
+    "refsHash": "c1f4abe80254edca"
+  },
   "jc-mathematics": {
     "cards": 308,
     "contentHash": "697e944c399558b4",

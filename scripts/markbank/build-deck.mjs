@@ -201,6 +201,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-history',
     blocked: new Set(),
   },
+  'jc-home-economics': {
+    title: 'Junior Cycle Home Economics',
+    specVersion: 'jc-home-economics-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Home Economics specification.\n * One Common Level paper a sitting; the scheme prices each part, the paper prints no part marks.',
+    figureDir: 'public/exam-figures/jc-home-economics',
+    blocked: new Set(),
+  },
   chemistry: {
     title: 'Chemistry',
     /* The syllabus examined before the 2027 redevelopment. Named by what it is

@@ -1,0 +1,2389 @@
+[
+ {
+  "id": "jc-home-economics-2026-cl-q1",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-state-function-each-nutrients",
+  "questionText": "State one function of each of the following nutrients.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Nutrients",
+   "title": "Nutrients: the table printed with Question 1",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.134,
+      0.283,
+      0.907,
+      0.444
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Home Economics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "calcium",
+    "kind": "criterion",
+    "verbatim": "Calcium — Strong bones and teeth, prevent tooth decay/rickets/osteoporosis; etc.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "iron",
+    "kind": "criterion",
+    "verbatim": "Iron — Prevent anaemia/tiredness, healthy blood; etc.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "vitamin",
+    "kind": "criterion",
+    "verbatim": "Vitamin A — Prevent night blindness, healthy linings of membranes/skin, protects against infection; etc.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "vitamin-b",
+    "kind": "criterion",
+    "verbatim": "Vitamin B — Healthy nervous system, release energy from food; healthy blood; etc.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q10",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2026 CL Q10",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-term-cross-contamination",
+  "questionText": "Following food safety guidelines can reduce the risk of food poisoning.\nExplain the term cross-contamination.\nState one way of preventing cross-contamination when preparing or storing food.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "transfer-bacteria-uncooked-raw",
+    "kind": "criterion",
+    "verbatim": "The transfer of bacteria from uncooked/raw to a cooked food e.g. raw chicken to cooked chicken or food chopped on the same chopping board as uncooked meat – veg chopped on board without washing; through surfaces or equipment; etc.",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "way-preventing-cross-contamination",
+    "kind": "anyN",
+    "verbatim": "one way of preventing cross-contamination",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Cover all food",
+      "Store meat at the bottom of the fridge",
+      "Wash hands after handling raw meat",
+      "Wash chopping boards and knives between cutting"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q11-a",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2026 CL Q11(a)",
+  "topicId": "jc-home-economics-3-0",
+  "conceptId": "jc-home-economics-forms-of-the-family",
+  "questionText": "There are many different forms of the family.\nExplain each of the following:\nNuclear family\nBlended family",
+  "stem": "Ann and Paul Green have two children, Siobhán (12) and John (14). Ann is a stay at home parent and she cares for her elderly mother who has osteoporosis.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "nuclear-family-family-consists",
+    "kind": "criterion",
+    "verbatim": "Nuclear family: Family that consists of parents and children; etc.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "blended-family-family-consists",
+    "kind": "criterion",
+    "verbatim": "Blended family: Family that consists of parents and children from previous relationship; etc.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q11-b-i",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2026 CL Q11(b)(i)",
+  "topicId": "jc-home-economics-3-0",
+  "conceptId": "jc-home-economics-discuss-it-important-have-positive-relationships",
+  "questionText": "Discuss why it is important to have positive relationships with family members.",
+  "stem": "Ann and Paul Green have two children, Siobhán (12) and John (14). Ann is a stay at home parent and she cares for her elderly mother who has osteoporosis.",
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "it-important-have-positive",
+    "kind": "criterion",
+    "verbatim": "why it is important to have positive relationships with family members",
+    "marks": 5,
+    "contextNote": "A sense of belonging/bonding; reduce conflict by talking things out; shared values and concerns; better mental health; builds resilience among family members; pass on social norms and values; happier home; etc",
+    "permittedMarks": [
+     0,
+     3,
+     5
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q11-b-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2026 CL Q11(b)(ii)",
+  "topicId": "jc-home-economics-3-0",
+  "conceptId": "jc-home-economics-ways-strengthening-relationships-family-members",
+  "questionText": "Describe two ways of strengthening relationships with family members.",
+  "stem": "Ann and Paul Green have two children, Siobhán (12) and John (14). Ann is a stay at home parent and she cares for her elderly mother who has osteoporosis.",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "ways-strengthening-relationships-family",
+    "kind": "criterion",
+    "verbatim": "two ways of strengthening relationships with family members",
+    "marks": 10,
+    "contextNote": "Doing activities together – walks, going for dinner/cinema; cook for family as a surprise; obeying rules; looking out for each other; keeping in contact; communicating; helping out; etc.",
+    "permittedMarks": [
+     0,
+     3,
+     5,
+     6,
+     8,
+     10
+    ],
+    "parts": [
+     {
+      "id": "way-1",
+      "verbatim": "Way 1",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       3,
+       5
+      ]
+     },
+     {
+      "id": "way-2",
+      "verbatim": "Way 2",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       3,
+       5
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q11-c-i",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2026 CL Q11(c)(i)",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-osteoporosis",
+  "questionText": "What is osteoporosis?",
+  "stem": "Ann and Paul Green have two children, Siobhán (12) and John (14). Ann is a stay at home parent and she cares for her elderly mother who has osteoporosis.\nAnn’s mother has osteoporosis (a diet-related disease).",
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "brittle-bone-disease-where",
+    "kind": "criterion",
+    "verbatim": "A brittle bone disease where bones lose calcium and become weak and break. Lack of Calcium/ Vit D/Phosphorus; etc.",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     3,
+     5
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q11-c-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2026 CL Q11(c)(ii)",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-outline-guidelines-should-be-followed-reduce",
+  "questionText": "Outline two guidelines that should be followed to reduce the risk of developing osteoporosis.",
+  "stem": "Ann and Paul Green have two children, Siobhán (12) and John (14). Ann is a stay at home parent and she cares for her elderly mother who has osteoporosis.\nAnn’s mother has osteoporosis (a diet-related disease).",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "guidelines-should-be-followed",
+    "kind": "criterion",
+    "verbatim": "two guidelines that should be followed to reduce the risk of developing osteoporosis",
+    "marks": 8,
+    "contextNote": "Increase intake of calcium; Vit D and phosphorous foods at an early stage – dairy products; Weight bearing exercise; avoid alcohol; etc.",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "guideline-1",
+      "verbatim": "Guideline 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "guideline-2",
+      "verbatim": "Guideline 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q11-d-i-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2026 CL Q11(d)(i)–(ii)",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-design-lunch-menu-drink-suitable-person",
+  "questionText": "(i) Design a lunch menu with a drink suitable for a person who has osteoporosis.\n(ii) Describe three meal planning guidelines you followed when planning the lunch menu.",
+  "stem": "Ann and Paul Green have two children, Siobhán (12) and John (14). Ann is a stay at home parent and she cares for her elderly mother who has osteoporosis.",
+  "kind": "question",
+  "totalMarks": 29,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-courses-balanced-based",
+    "kind": "criterion",
+    "verbatim": "2 courses balanced based on food pyramid",
+    "marks": 8,
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "course-1",
+      "verbatim": "Course 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "course-2",
+      "verbatim": "Course 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "id": "include-suitable-healthy-drink",
+    "kind": "criterion",
+    "verbatim": "Include a suitable healthy drink.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "format",
+    "kind": "criterion",
+    "verbatim": "Format",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     2
+    ]
+   },
+   {
+    "id": "meal-planning-guidelines-followed",
+    "kind": "criterion",
+    "verbatim": "three meal planning guidelines you followed when planning the lunch menu",
+    "marks": 15,
+    "contextNote": "One point must directly relate to a nutritional point for osteoporosis\nNutrition for person with osteoporosis: Vitamin D/calcium/phosphorus for healthy bones & teeth; avoid greasy snacks/foods to help prevent acne; iron for healthy blood; carbohydrates for energy; protein for growth; etc.\nInclude variety of flavour/colour; avoid overeating that causes weight gain if unable to be mobile; transport/packaging; easy to eat - lunch if person has issues opening packaging; suitable drinks should be offered - whole milk or water (for bones); consider time available; healthy snacks; avoid overly processed or convenience foods; cost; freezing for convenience; storage; sustainability- use foods in season; etc.",
+    "permittedMarks": [
+     0,
+     3,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     13,
+     15
+    ],
+    "parts": [
+     {
+      "id": "guideline-1",
+      "verbatim": "Guideline 1",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       3,
+       5
+      ]
+     },
+     {
+      "id": "guideline-2",
+      "verbatim": "Guideline 2",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       3,
+       5
+      ]
+     },
+     {
+      "id": "guideline-3",
+      "verbatim": "Guideline 3",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       3,
+       5
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q11-e",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2026 CL Q11(e)",
+  "topicId": "jc-home-economics-3-0",
+  "conceptId": "jc-home-economics-outline-ways-home-can-be-made",
+  "questionText": "Accidents can occur in the home.\nOutline three ways a home can be made safe for all family members.",
+  "stem": "Ann and Paul Green have two children, Siobhán (12) and John (14). Ann is a stay at home parent and she cares for her elderly mother who has osteoporosis.",
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "ways-home-can-be",
+    "kind": "criterion",
+    "verbatim": "three ways in which a home can be made safe for all family members",
+    "marks": 15,
+    "contextNote": "Accept only one fire related point\nInstall a smoke/fire alarm; plan and practice the escape route; etc.\nKeep sharp knives high and away from children; install a stair gate; lift all tip hazards; check the cords on blinds; fix any broken tiles; etc.\nKeep medicines/cleaning agents in locked cabinet away from children; etc.",
+    "permittedMarks": [
+     0,
+     3,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     13,
+     15
+    ],
+    "parts": [
+     {
+      "id": "way-1",
+      "verbatim": "Way 1",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       3,
+       5
+      ]
+     },
+     {
+      "id": "way-2",
+      "verbatim": "Way 2",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       3,
+       5
+      ]
+     },
+     {
+      "id": "way-3",
+      "verbatim": "Way 3",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       3,
+       5
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q12-a",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2026 CL Q12(a)",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-label-terms-pre-heat-oven-gluten",
+  "questionText": "Explain each of the following shown on the label above:\nPre-heat oven\nGluten",
+  "stem": "Part-baked white bread rolls can be very handy in a hurry.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Label",
+   "title": "Label: the bread roll label printed with Question 12",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.134,
+      0.109,
+      0.914,
+      0.558
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Home Economics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "pre-heat-oven-set",
+    "kind": "criterion",
+    "verbatim": "Pre-heat oven: Set oven to required temp in advance/before so the product will cook immediately; etc.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "gluten-protein-found-wheat",
+    "kind": "criterion",
+    "verbatim": "Gluten: protein found in wheat that makes the flour stretch; a coeliac is intolerant to it; etc.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q12-b",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2026 CL Q12(b)",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-using-information-label-shown-evaluate-nutritional",
+  "questionText": "Using the information on the label shown, evaluate the nutritional value of the bread rolls.",
+  "stem": "Part-baked white bread rolls can be very handy in a hurry.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Label",
+   "title": "Label: the bread roll label printed with Question 12",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.134,
+      0.109,
+      0.914,
+      0.558
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Home Economics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 20,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "evaluate-nutritional-value-bread",
+    "kind": "criterion",
+    "verbatim": "evaluate the nutritional value of the bread rolls",
+    "marks": 20,
+    "contextNote": "name of nutrient = 1, quantity = 1, comment/function = 3",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "parts": [
+     {
+      "id": "point-1",
+      "verbatim": "Point 1",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     },
+     {
+      "id": "point-2",
+      "verbatim": "Point 2",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     },
+     {
+      "id": "point-3",
+      "verbatim": "Point 3",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     },
+     {
+      "id": "point-4",
+      "verbatim": "Point 4",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q12-c-i",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2026 CL Q12(c)(i)",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-discuss-importance-food-labels-consumer",
+  "questionText": "Food labels are present on pre-packaged food items.\nDiscuss the importance of food labels to the consumer.",
+  "stem": "Part-baked white bread rolls can be very handy in a hurry.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "importance-food-labels-consumer",
+    "kind": "criterion",
+    "verbatim": "the importance of food labels to the consumer",
+    "marks": 8,
+    "contextNote": "To know how and where to store food; dates to prevent food poisoning; provide information on cooking/nutritional; etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "point-1",
+      "verbatim": "Point 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-2",
+      "verbatim": "Point 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-3-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q12-c-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2026 CL Q12(c)(ii)",
+  "topicId": "jc-home-economics-3-0",
+  "conceptId": "jc-home-economics-types-packaging-material-assess-different-environmental",
+  "questionText": "There are many different types of materials used to package food.\nName two types of packaging material and assess a different environmental impact of using each type you have named.",
+  "stem": "Part-baked white bread rolls can be very handy in a hurry.",
+  "kind": "question",
+  "totalMarks": 16,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "types-packaging-material",
+    "kind": "anyN",
+    "verbatim": "two types of packaging material",
+    "marks": 6,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Glass",
+      "Plastic",
+      "Metal/Tin/Aluminium",
+      "Paper/Cardboard"
+     ]
+    }
+   },
+   {
+    "id": "different-environmental-impacts-using",
+    "kind": "criterion",
+    "verbatim": "Different environmental impacts of using",
+    "marks": 10,
+    "contextNote": "Glass: can be recycled; if thrown out on ground can contribute to hill fires in dry weather; etc.\nPlastic: not biodegradable; bad for the environment; bad for wildlife; versatile; etc.\nMetal/Tin/Aluminium: Can be recycled; strong; products last a long time; etc.\nPaper/Cardboard: Environmentally friendly; doesn’t withstand wear and tear; etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     10
+    ],
+    "parts": [
+     {
+      "id": "impact-1",
+      "verbatim": "Impact 1",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     },
+     {
+      "id": "impact-2",
+      "verbatim": "Impact 2",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-2-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q12-d-i",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2026 CL Q12(d)(i)",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-state-guidelines-should-be-followed-when",
+  "questionText": "State two guidelines that should be followed when freezing leftover foods.",
+  "stem": "Part-baked white bread rolls can be very handy in a hurry.\nFreezing is an effective way of preserving leftover bread and reducing food waste.",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "guidelines-should-be-followed",
+    "kind": "criterion",
+    "verbatim": "two guidelines that should be followed when freezing left over foods",
+    "marks": 10,
+    "contextNote": "Package in usable quantities; label and date the package; chill before freezing; cover well to prevent freezer burn; do not refreeze thawed foods; etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     10
+    ],
+    "parts": [
+     {
+      "id": "guideline-1",
+      "verbatim": "Guideline 1",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     },
+     {
+      "id": "guideline-2",
+      "verbatim": "Guideline 2",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q12-d-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2026 CL Q12(d)(ii)",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-outline-steps-should-be-frequently-carried",
+  "questionText": "Outline the steps that should be frequently carried out to have an organised and clean freezer.",
+  "stem": "Part-baked white bread rolls can be very handy in a hurry.\nFreezing is an effective way of preserving leftover bread and reducing food waste.",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "steps-should-be-frequently",
+    "kind": "criterion",
+    "verbatim": "the steps that should be frequently carried out to have an organised and clean freezer",
+    "marks": 10,
+    "contextNote": "One organising and one cleaning point\nOrganising: stock rotation; arrange same foods on shelves; no hot food; wrap food/cover food, seal food well; label; etc.\nCleaning: clean up spills as they occur; wash regularly with water and bread soda; avoid strong smelling cleaning agents; defrosting; etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     10
+    ],
+    "parts": [
+     {
+      "id": "step-1",
+      "verbatim": "Step 1",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     },
+     {
+      "id": "step-2",
+      "verbatim": "Step 2",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-3-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q12-e",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2026 CL Q12(e)",
+  "topicId": "jc-home-economics-3-0",
+  "conceptId": "jc-home-economics-information-does-symbol-consumer",
+  "questionText": "What information does this symbol give to the consumer?",
+  "stem": "Part-baked white bread rolls can be very handy in a hurry.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Symbol",
+   "title": "Symbol: the symbol printed with part (e)",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.675,
+      0.558,
+      0.83,
+      0.659
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Home Economics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-2-points-information",
+    "kind": "criterion",
+    "verbatim": "Any 2 points of information",
+    "marks": 8,
+    "contextNote": "Name of symbol: Mobius loop, Recycling symbol\nThe product can be recycled; etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "point-1",
+      "verbatim": "Point 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-2",
+      "verbatim": "Point 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q13-a-i",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2026 CL Q13(a)(i)",
+  "topicId": "jc-home-economics-3-0",
+  "conceptId": "jc-home-economics-different-ways-technology-can-be-used",
+  "questionText": "Describe three different ways that technology can be used in the home.",
+  "stem": "Homes have become busy places and technology is increasingly used in the home to support individual and family lifestyles.",
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "different-ways-technology-can",
+    "kind": "criterion",
+    "verbatim": "three different ways that technology can be used in the home",
+    "marks": 15,
+    "contextNote": "Cooking – oven/hob/toaster/air fryer; etc.\nCleaning – dishwasher/washing machine/robotic floor cleaner; etc.\nOrganising – computers/ipads/apps etc.\nEntertainment – Smart TV; etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     12,
+     15
+    ],
+    "parts": [
+     {
+      "id": "way-1",
+      "verbatim": "Way 1",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     },
+     {
+      "id": "way-2",
+      "verbatim": "Way 2",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     },
+     {
+      "id": "way-3",
+      "verbatim": "Way 3",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q13-a-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2026 CL Q13(a)(ii)",
+  "topicId": "jc-home-economics-3-0",
+  "conceptId": "jc-home-economics-discuss-positive-negative-impact-technology-young",
+  "questionText": "Discuss one positive and one negative impact of technology on young people.\nPositive impact\nNegative impact",
+  "stem": "Homes have become busy places and technology is increasingly used in the home to support individual and family lifestyles.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "positive-impact-helps-research",
+    "kind": "criterion",
+    "verbatim": "Positive impact: helps with research for school; keep in touch with friends and family; etc.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "negative-impact-online-bullying",
+    "kind": "criterion",
+    "verbatim": "Negative impact: online bullying; peer pressure from influencers; dangers of meeting people who are not as they say they are; contributes to inactivity; etc.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q13-a-iii",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2026 CL Q13(a)(iii)",
+  "topicId": "jc-home-economics-3-0",
+  "conceptId": "jc-home-economics-discuss-responsible-online-behaviours-ensure-personal",
+  "questionText": "Discuss three responsible online behaviours to ensure personal safety when using the internet.",
+  "stem": "Homes have become busy places and technology is increasingly used in the home to support individual and family lifestyles.",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "responsible-online-behaviours-ensure",
+    "kind": "criterion",
+    "verbatim": "three responsible online behaviours to ensure your personal safety",
+    "marks": 12,
+    "contextNote": "Close all apps when not in use; password protect all apps; do not use the same password; be careful of scammers – if it looks too good to be true it is too good to be true; never give out your credit card details; etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12
+    ],
+    "parts": [
+     {
+      "id": "behaviour-1",
+      "verbatim": "Behaviour 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "behaviour-2",
+      "verbatim": "Behaviour 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "behaviour-3",
+      "verbatim": "Behaviour 3",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q13-b-i",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2026 CL Q13(b)(i)",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-term-convenience-food",
+  "questionText": "Explain the term convenience food.\nName two different types of convenience foods.",
+  "stem": "There are a wide variety of convenience foods available today and these can be useful for busy families.",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "pre-prepared-food-processed",
+    "kind": "criterion",
+    "verbatim": "A pre-prepared food/processed to make the food quicker to prepare/consume and easier to use; etc.",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "different-types-convenience-foods",
+    "kind": "criterion",
+    "verbatim": "Name two different types of convenience foods.",
+    "marks": 4,
+    "contextNote": "Frozen; canned/tinned; cook chill dried; ready-to-eat; etc.",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "parts": [
+     {
+      "id": "type-1",
+      "verbatim": "Type 1",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "type-2",
+      "verbatim": "Type 2",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q13-b-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2026 CL Q13(b)(ii)",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-discuss-advantage-disadvantage-using-convenience-foods",
+  "questionText": "Discuss one advantage and one disadvantage of using convenience foods.",
+  "stem": "There are a wide variety of convenience foods available today and these can be useful for busy families.",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantage-quick-emergencies-easy",
+    "kind": "criterion",
+    "verbatim": "Advantage: Quick in emergencies; easy to store; long shelf life; etc.",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "disadvantage-high-salt-sugar",
+    "kind": "criterion",
+    "verbatim": "Disadvantage: high in salt/sugar/additives; low nutritional value; cannot adapt to suit needs; more expensive; etc.",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     2,
+     5
+    ]
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q13-c-i",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2026 CL Q13(c)(i)",
+  "topicId": "jc-home-economics-4-0",
+  "conceptId": "jc-home-economics-textile-term-fabric-embellishment",
+  "questionText": "Explain the textile term fabric embellishment.",
+  "stem": "Fabric embellishments have become more detailed with the development of technology.",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "process-adding-decorative-details",
+    "kind": "criterion",
+    "verbatim": "Process of adding decorative details to fabric to enhance its appearance and create a more visually appealing or interesting piece. This can be by – embroidery, tie dye, beading, ribbon work, applique, painting etc.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q13-c-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2026 CL Q13(c)(ii)",
+  "topicId": "jc-home-economics-4-0",
+  "conceptId": "jc-home-economics-would-care-item-clothing-has-fabric",
+  "questionText": "Describe how you would care for an item of clothing that has a fabric embellishment.",
+  "stem": "Fabric embellishments have become more detailed with the development of technology.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "would-care-item-clothing",
+    "kind": "criterion",
+    "verbatim": "how you would care for an item of clothing that has a fabric embellishment",
+    "marks": 8,
+    "contextNote": "Washing – low temp/cool wash; hand wash; etc.\nDrying – line dry; avoid tumble dryer; etc.\nIroning – wrong side; cover with a towel ; etc.\nStoring – inside out; fold neatly; etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "point-1",
+      "verbatim": "Point 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-2",
+      "verbatim": "Point 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q13-d",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2026 CL Q13(d)",
+  "topicId": "jc-home-economics-4-0",
+  "conceptId": "jc-home-economics-sketch-different-fabric-embellishment-techniques-could",
+  "questionText": "Sketch two different fabric embellishment techniques that could be used to design this jacket.\nDescribe how you would apply each of the fabric embellishments sketched.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Jacket",
+   "title": "Jacket: the sketch printed with part (d)",
+   "pages": [
+    19
+   ],
+   "regions": [
+    {
+     "p": 19,
+     "r": [
+      0.15,
+      0.124,
+      0.91,
+      0.487
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Home Economics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 14,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "sketch-2-different-embellishments",
+    "kind": "criterion",
+    "verbatim": "Sketch 2 different embellishments on the jacket sketch",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "parts": [
+     {
+      "id": "sketch-1",
+      "verbatim": "Sketch 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       3
+      ]
+     },
+     {
+      "id": "sketch-2",
+      "verbatim": "Sketch 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "id": "apply-each-method",
+    "kind": "criterion",
+    "verbatim": "Describe how to apply each method",
+    "marks": 8,
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "description-1",
+      "verbatim": "Description 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "description-2",
+      "verbatim": "Description 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q2",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-key-features-teenage-health-wellbeing-should",
+  "questionText": "You are involved in a poster campaign to highlight the importance of health and wellbeing among teenagers.\nDescribe two key features of teenage health and wellbeing that should be included in the poster.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-features-described",
+    "kind": "criterion",
+    "verbatim": "2 features described",
+    "marks": 8,
+    "contextNote": "Exercise; Healthy diet – following the food pyramid; Sleep; Positive peer groups to socialise with; Avoid alcohol/cigarettes/vaping/drugs; Phone free time; etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "feature-1",
+      "verbatim": "Feature 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "feature-2",
+      "verbatim": "Feature 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q3",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-term-coronary-heart-disease",
+  "questionText": "Coronary heart disease is a leading cause of death worldwide.\nExplain the term coronary heart disease.\nState two ways that a person can reduce their risk of developing coronary heart disease.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "condition-where-arteries-leaving",
+    "kind": "criterion",
+    "verbatim": "This is a condition where the arteries leaving the heart are clogged/blocked with fat/cholesterol due to consuming saturated fat, heredity, lack of exercise; etc.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "ways-reduce-risk-chd",
+    "kind": "criterion",
+    "verbatim": "Ways to reduce risk of CHD",
+    "marks": 4,
+    "contextNote": "Reduce saturated fats, switch from saturated fat to unsaturated fats, eat low fat foods; etc.\nFollow the food pyramid; Exercise; Avoid smoking; Reduce stress; etc.",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "parts": [
+     {
+      "id": "way-1",
+      "verbatim": "Way 1",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "way-2",
+      "verbatim": "Way 2",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q4",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4",
+  "topicId": "jc-home-economics-4-0",
+  "conceptId": "jc-home-economics-discuss-factors-consider-when-choosing-outfit",
+  "questionText": "Many factors influence fashion trends.\nDiscuss two factors to consider when choosing an outfit for a family wedding.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-factors-discussed",
+    "kind": "criterion",
+    "verbatim": "2 factors discussed",
+    "marks": 8,
+    "contextNote": "Cost; Fashion trends; Personal preference; Shape; Age; Colour; Season appropriate; Modesty; etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "factor-1",
+      "verbatim": "Factor 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "factor-2",
+      "verbatim": "Factor 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q5",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5",
+  "topicId": "jc-home-economics-4-0",
+  "conceptId": "jc-home-economics-seam-finish",
+  "questionText": "To prevent fabric fraying, a seam finish should be applied to the raw edges.\nName one seam finish.\nDescribe how to apply the seam finish you have named.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "seam-finish",
+    "kind": "anyN",
+    "verbatim": "Name of seam finish",
+    "marks": 2,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Zig-zag stitch",
+      "overlocking",
+      "interlocking",
+      "pinking",
+      "flat seam",
+      "edge machining"
+     ]
+    }
+   },
+   {
+    "id": "description-apply",
+    "kind": "criterion",
+    "verbatim": "Description how to apply",
+    "marks": 6,
+    "contextNote": "Description appropriate to the seam finish; etc.",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q6",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6",
+  "topicId": "jc-home-economics-3-0",
+  "conceptId": "jc-home-economics-budgeting-terms",
+  "questionText": "A budget is a plan that helps people manage money.\nExplain each of the following budgeting terms.\nGross income\nDiscretionary expenditure",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "gross-income-money-earned",
+    "kind": "criterion",
+    "verbatim": "Gross income: Money earned before tax, etc.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "discretionary-expenditure-money-have",
+    "kind": "criterion",
+    "verbatim": "Discretionary expenditure: Money that you have after all your needs are met, this is spent on wants e.g. new phone; etc.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q7",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7",
+  "topicId": "jc-home-economics-2-0",
+  "conceptId": "jc-home-economics-suggest-different-garnish-each-dishes",
+  "questionText": "A garnish is used to decorate a dish.\nSuggest one different garnish for each of the following dishes.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Dishes",
+   "title": "Dishes: the table printed with Question 7",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.111,
+      0.116,
+      0.887,
+      0.416
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Home Economics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "vegetable-soup",
+    "kind": "criterion",
+    "verbatim": "Vegetable soup — sprig parsley/chopped parsley; croutons; swirl of cream; chopped herbs; vegetables julienne; grated cheese; etc.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "chicken-curry-rice",
+    "kind": "criterion",
+    "verbatim": "Chicken curry and rice — coriander leaves; sprig of parsley; slices of pepper; etc.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "chocolate-brownies",
+    "kind": "criterion",
+    "verbatim": "Chocolate brownies — dredge/sift icing sugar/cocoa powder; fruit garnish; use a piping nozzle to pipe cream; butter icing; glacé icing; use sugar-based decorations; sweets; almond/fondant icing; shapes and figures; etc.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "porridge",
+    "kind": "criterion",
+    "verbatim": "Porridge — sliced fruit; sprinkle of seeds; spoon of honey; etc.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q8",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8",
+  "topicId": "jc-home-economics-3-0",
+  "conceptId": "jc-home-economics-ways-households-can-be-more-energy",
+  "questionText": "Reducing energy use in the home can save money on electricity bills.\nDescribe two ways that households can be more energy efficient.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-ways-described",
+    "kind": "criterion",
+    "verbatim": "2 ways described",
+    "marks": 8,
+    "contextNote": "Washing in the home - use quick cycles; turn down the temp to 30°C; fill washing machine fully rather than half fill; use the half wash setting; etc.\nDrying - line dry instead of tumble dry; drip dry to reduce need for ironing; etc.\nAppliances - turn off lights when not in use; do not leave appliances on standby; etc.\nHeating - turn down the heating by a degree; put on a jumper; etc.\nElectricity - use night saver electricity; avoid leaving the immersion on; etc.\nShowers - take shorter showers to use less electricity; etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "way-1",
+      "verbatim": "Way 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "way-2",
+      "verbatim": "Way 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2026-cl-q9",
+  "subjectId": "jc-home-economics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2026 CL Q9",
+  "topicId": "jc-home-economics-3-0",
+  "conceptId": "jc-home-economics-indicate-tick-whether-each-statement-true",
+  "questionText": "Indicate with a tick (✓) whether each statement is true or false.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Statements",
+   "title": "Statements: the table printed with Question 9",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.138,
+      0.236,
+      0.894,
+      0.398
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Home Economics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "horizontal-lines-wall-can",
+    "kind": "point",
+    "verbatim": "Horizontal lines on a wall can make the room look wider — True",
+    "marks": 2
+   },
+   {
+    "id": "orange-primary-colour",
+    "kind": "point",
+    "verbatim": "Orange is a primary colour — False",
+    "marks": 2
+   },
+   {
+    "id": "carpet-good-choice-kitchen",
+    "kind": "point",
+    "verbatim": "Carpet is a good choice for kitchen flooring — False",
+    "marks": 2
+   },
+   {
+    "id": "smooth-textures-help-make",
+    "kind": "point",
+    "verbatim": "Smooth textures help to make a room feel cosy — False",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ }
+]
