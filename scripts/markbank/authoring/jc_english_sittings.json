@@ -445,8 +445,8 @@
         "q10": "The “Book to Movie” drawing under the question (page 17) decorates it; the question asks about a studied novel.",
         "q14": "The envelope drawn under the question (page 23) shows the words the question prints; the question asks for the student’s own letter."
       },
-      "joined": [8, 13],
-      "foci": {"q10": ["title", "images"], "q11": ["title", "explanation"], "q13-a": ["name", "theme"]},
+      "joined": [8, 10, 11, 13],
+      "foci": {"q10": ["title and author", "images"], "q11": ["title", "explanation"], "q13-a": ["name", "theme"]},
       "filing": {
         "q1-a": ["jc-english-1-0", null, "the most important advice in the printed Message 1"],
         "q1-b": ["jc-english-1-0", null, "what the printed Message 2 teaches about life"],
@@ -725,7 +725,7 @@
       },
       "pictures": {},
       "notCarried": {},
-      "joined": [3, 8, 15, 16], "foci": {"q11": ["headline", "opening paragraph"]},
+      "joined": [3, 8, 11, 15, 16], "foci": {"q11": ["headline", "opening paragraph"]},
       "filing": {
         "q1-a": ["jc-english-1-0", null, "why the teenager in Sing Street forms a band, from the interview"],
         "q1-b": ["jc-english-1-0", null, "what John Carney looked for in auditions, from the interview"],

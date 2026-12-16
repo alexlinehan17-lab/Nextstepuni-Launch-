@@ -7820,34 +7820,34 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
-    ...base, kind: "question",
-    year: 2022, level: "ordinary",
-    paperFileid: "JC002GLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2022 Ordinary Level — © State Examinations Commission.",
-    id: "jc-english-2022-ol-q10-1", topicId: "jc-english-1-1", additionalTopicIds: ["jc-english-2-0"], conceptId: "jc-english-film-being-made-novel-studied-been-title",
-    section: "C", questionRef: "2022 OL Q10 — title",
-    questionText: "A film is being made of a novel you have studied and you have been asked to design a poster to advertise it. Describe in words the three images you would use for your poster for the film. Based on your reading of the novel, explain why you would use these images.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 2,
-    rows: [
-    { id: "q10-1-1", kind: "criterion", verbatim: "Title of novel", marks: 1 },
-    { id: "q10-1-2", kind: "criterion", verbatim: "Author", marks: 1 },
-    ],
-  } as SecCard,
-  {
     ...base, kind: "rubric",
     year: 2022, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2022 Ordinary Level, pp.16-17 — © State Examinations Commission.",
-    id: "jc-english-2022-ol-q10-2", topicId: "jc-english-1-1", additionalTopicIds: ["jc-english-2-0"], conceptId: "jc-english-film-being-made-novel-studied-been-images",
-    section: "C", questionRef: "2022 OL Q10 — images",
+    id: "jc-english-2022-ol-q10", topicId: "jc-english-1-1", additionalTopicIds: ["jc-english-2-0"], conceptId: "jc-english-film-being-made-novel-studied-been-title-and-author",
+    section: "C", questionRef: "2022 OL Q10",
     questionText: "A film is being made of a novel you have studied and you have been asked to design a poster to advertise it. Describe in words the three images you would use for your poster for the film. Based on your reading of the novel, explain why you would use these images.",
-    totalMarks: 13,
+    totalMarks: 15,
     rubric: {
           "system": "french",
           "taskRequirements": [],
           "criteria": [
                 {
-                      "id": "impression",
+                      "id": "title-and-author-1",
+                      "label": "Title of novel",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "title-and-author-2",
+                      "label": "Author",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "images-impression",
                       "label": "Mark by impression Ex 13",
                       "maxMarks": 13,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13],
@@ -7906,38 +7906,33 @@ export const CARDS: SecCard[] = [
           ],
           "markingGuideNote": "",
           "practiceNotes": [
+                "One card for the whole question, as the paper prints it. Mark each line on its own: the title and author earn their own marks, and the images go together in one band of one grid.",
                 "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
           ]
     },
-  } as SecCard,
-  {
-    ...base, kind: "question",
-    year: 2022, level: "ordinary",
-    paperFileid: "JC002GLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2022 Ordinary Level — © State Examinations Commission.",
-    id: "jc-english-2022-ol-q11-1", topicId: "jc-english-1-1", additionalTopicIds: ["jc-english-1-2","jc-english-1-4"], conceptId: "jc-english-choose-novel-film-play-studied-explain-title",
-    section: "C", questionRef: "2022 OL Q11 — title",
-    questionText: "Choose a novel or film or play that you have studied and explain two things that you found interesting about the world your chosen text was set in. You may reuse a novel or film or play that you have already answered on in an earlier question.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 1,
-    rows: [
-    { id: "q11-1-1", kind: "criterion", verbatim: "Title of novel or film or play", marks: 1 },
-    ],
   } as SecCard,
   {
     ...base, kind: "rubric",
     year: 2022, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2022 Ordinary Level, pp.17-18 — © State Examinations Commission.",
-    id: "jc-english-2022-ol-q11-2", topicId: "jc-english-1-1", additionalTopicIds: ["jc-english-1-2","jc-english-1-4"], conceptId: "jc-english-choose-novel-film-play-studied-explain-explanation",
-    section: "C", questionRef: "2022 OL Q11 — explanation",
+    id: "jc-english-2022-ol-q11", topicId: "jc-english-1-1", additionalTopicIds: ["jc-english-1-2","jc-english-1-4"], conceptId: "jc-english-choose-novel-film-play-studied-explain-title",
+    section: "C", questionRef: "2022 OL Q11",
     questionText: "Choose a novel or film or play that you have studied and explain two things that you found interesting about the world your chosen text was set in. You may reuse a novel or film or play that you have already answered on in an earlier question.",
-    totalMarks: 9,
+    totalMarks: 10,
     rubric: {
           "system": "french",
           "taskRequirements": [],
           "criteria": [
                 {
-                      "id": "impression",
+                      "id": "title-1",
+                      "label": "Title of novel or film or play",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": []
+                },
+                {
+                      "id": "explanation-impression",
                       "label": "Mark by impression Ex 9",
                       "maxMarks": 9,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8,9],
@@ -7994,6 +7989,7 @@ export const CARDS: SecCard[] = [
           ],
           "markingGuideNote": "",
           "practiceNotes": [
+                "One card for the whole question, as the paper prints it. Mark each line on its own: the title earns its own marks, and the explanation goes in one band of its own grid.",
                 "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
           ]
     },
@@ -12697,33 +12693,27 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
-    ...base, kind: "question",
-    year: 2017, level: "ordinary",
-    paperFileid: "JC002GLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2017 Ordinary Level — © State Examinations Commission.",
-    id: "jc-english-2017-ol-q11-1", topicId: "jc-english-2-0", conceptId: "jc-english-write-opening-paragraph-newspaper-report-about-headline",
-    section: "C", questionRef: "2017 OL Q11 — headline",
-    questionText: "Write an opening paragraph for a newspaper report about one of the topics below. You should include an appropriate headline.\n• Musician wins major award\n• Fan meets his or her hero\n• Sportsperson achieves huge success",
-    tariffModel: {"kind":"fixed"}, totalMarks: 2,
-    rows: [
-    { id: "q11-1-1", kind: "criterion", verbatim: "Reports should include a headline", marks: 2 },
-    ],
-  } as SecCard,
-  {
     ...base, kind: "rubric",
     year: 2017, level: "ordinary",
     paperFileid: "JC002GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2017 Ordinary Level, p.17 — © State Examinations Commission.",
-    id: "jc-english-2017-ol-q11-2", topicId: "jc-english-2-0", conceptId: "jc-english-write-opening-paragraph-newspaper-report-about-opening paragraph",
-    section: "C", questionRef: "2017 OL Q11 — opening paragraph",
+    id: "jc-english-2017-ol-q11", topicId: "jc-english-2-0", conceptId: "jc-english-write-opening-paragraph-newspaper-report-about-headline",
+    section: "C", questionRef: "2017 OL Q11",
     questionText: "Write an opening paragraph for a newspaper report about one of the topics below. You should include an appropriate headline.\n• Musician wins major award\n• Fan meets his or her hero\n• Sportsperson achieves huge success",
-    totalMarks: 8,
+    totalMarks: 10,
     rubric: {
           "system": "french",
           "taskRequirements": [],
           "criteria": [
                 {
-                      "id": "impression",
+                      "id": "headline-1",
+                      "label": "Reports should include a headline",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "opening-paragraph-impression",
                       "label": "Mark by impression Ex 8.",
                       "maxMarks": 8,
                       "permittedMarks": [0,1,2,3,4,5,6,7,8],
@@ -12770,6 +12760,7 @@ export const CARDS: SecCard[] = [
           ],
           "markingGuideNote": "",
           "practiceNotes": [
+                "One card for the whole question, as the paper prints it. Mark each line on its own: the headline earns its own marks, and the opening paragraph goes in one band of its own grid.",
                 "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
           ]
     },
