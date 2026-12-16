@@ -25,6 +25,7 @@ import { resolve } from 'node:path';
 // One implementation of the provenance comparison, shared with build-deck.mjs —
 // two copies drifted once and reported four correct cards as untraceable.
 import { comparableScheme, claimMatches, normalise } from '../scripts/markbank/schemeText.mjs';
+import { askedText, businessStudiesRowTraces, businessStudiesSchemeForm } from '../scripts/markbank/businessStudiesScheme.mjs';
 import { japaneseBoundBankAnswers } from '../scripts/markbank/japanese-source-answers.mjs';
 import { questionStandsAlone } from '../scripts/markbank/questionText.mjs';
 import { reviewedPhysicsSourceMetadata } from '../scripts/markbank/physicsSources.mjs';
@@ -188,6 +189,7 @@ import {
   rowCapFor, isValidCardId, optionCapFor, MAX_LONG_OPTION_ROWS, UNPRINTED_ANSWER,
   NO_SCHEME_PUBLISHED, isRubricCard,
 } from '../types/markBank';
+import { isJuniorDeck } from '../utils/markBankSubjectFamily.mjs';
 
 /**
  * Cards known to exceed their row cap, carried as an explicit debt list rather
@@ -204,6 +206,17 @@ import {
 const KNOWN_OVER_ROW_CAP = new Set([
   'agsci-2024-ol-q16b',
 ]);
+
+/**
+ * A Junior Cycle card is one whole printed question (Alex, 16 December 2026), and a tick table, a ledger
+ * account, a wage slip or a drawing can have more than six lines with a mark printed against each. Those are
+ * not a menu: every line is required, so the lines' marks add up to exactly the question's total. Such a card
+ * may be as long as the longest printed question. One whose lines add up to anything else keeps the usual cap.
+ */
+const isWholePricedQuestion = (card: { subjectId: string; totalMarks: number; tariffModel: { kind: string }; rows: readonly { marks?: number | null }[] }) =>
+  isJuniorDeck(card.subjectId) && card.tariffModel.kind === 'fixed'
+  && card.rows.every(row => typeof row.marks === 'number' && row.marks > 0)
+  && card.rows.reduce((sum, row) => sum + (row.marks ?? 0), 0) === card.totalMarks;
 
 const ROOT = resolve(__dirname, '..');
 
@@ -261,7 +274,8 @@ const schemeCache = new Map<string, string>();
 const schemeText = (card: SchemeCard) => {
   const path = schemeFor(card);
   if (!schemeCache.has(path)) {
-    schemeCache.set(path, existsSync(path) ? comparable(readFileSync(path, 'utf8')) : '');
+    const raw = existsSync(path) ? readFileSync(path, 'utf8') : '';
+    schemeCache.set(path, raw && comparable(raw) + businessStudiesSchemeForm(card.subjectId, raw));
   }
   return schemeCache.get(path)!;
 };
@@ -374,7 +388,7 @@ describe('every card traces to the marking scheme on disk', () => {
         if (row.ask) {
           // An ask row claims nothing from the scheme: it is the card's own
           // question, answered by the scheme's print held back as a solution.
-          if (!normalise(card.questionText).includes(normalise(row.verbatim))
+          if (!normalise(askedText(card.subjectId, card)).includes(normalise(row.verbatim))
             || !('figure' in card && card.figure?.solution)) {
             bad.push(`${card.questionRef}: ask row "${row.verbatim}" without its question or solution figure`);
           }
@@ -391,6 +405,7 @@ describe('every card traces to the marking scheme on disk', () => {
           // As the build: Junior Cycle Irish 2022 Higher Q4(a)'s scheme prints the answer's mark note ("= 6 mharc
           // √") inside it, so a jc-irish point also traces with the printed "N mharc" notes lifted out.
           if (!claimMatches(scheme, claim) && !boundAnswers.has(claim)
+            && !businessStudiesRowTraces(card.subjectId, scheme, card, row, claim)
             && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))
             && !(card.subjectId === 'jc-irish' && claimMatches(scheme.replace(/\d+mh?arc/g, ''), claim))) {
             bad.push(`${card.questionRef}: "${claim}"`);
@@ -488,9 +503,19 @@ describe('no card can repeat the fabrication that shipped first time', () => {
     const bad = SAMPLE_CARDS.filter(isPointCard)
       .filter(c => !KNOWN_OVER_ROW_CAP.has(c.id))
       .filter(c => !isValidCardId(c.id) || c.rows.length === 0
-        || (c.taskGroups ? taskGroupsFault(c) !== null : c.rows.length > rowCapFor(c.tariffModel.kind)))
+        || (c.taskGroups ? taskGroupsFault(c) !== null : c.rows.length > (isWholePricedQuestion(c) ? MAX_LONG_OPTION_ROWS : rowCapFor(c.tariffModel.kind))))
       .map(c => `${c.questionRef} (${c.id}, ${c.rows.length} rows, ${c.tariffModel.kind})`);
     expect(bad, show(bad)).toEqual([]);
+  });
+
+  test('only a whole Junior Cycle question whose lines add up to its total may be longer', () => {
+    const line = (marks: number | null) => ({ marks });
+    const card = { subjectId: 'jc-science', totalMarks: 24, tariffModel: { kind: 'fixed' }, rows: Array.from({ length: 8 }, () => line(3)) };
+    expect(isWholePricedQuestion(card)).toBe(true);
+    expect(isWholePricedQuestion({ ...card, subjectId: 'chemistry' })).toBe(false);
+    expect(isWholePricedQuestion({ ...card, totalMarks: 12 })).toBe(false);
+    expect(isWholePricedQuestion({ ...card, tariffModel: { kind: 'bestNofParts' } })).toBe(false);
+    expect(isWholePricedQuestion({ ...card, rows: [...card.rows.slice(1), line(null)] })).toBe(false);
   });
 
   test('the row-cap debt list is accurate — no stale entries, none under the cap', () => {

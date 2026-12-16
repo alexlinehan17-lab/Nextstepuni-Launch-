@@ -1,10 +1,10 @@
 {
  "attached": {
   "missing": {},
-  "sources": 54431
+  "sources": 54841
  },
  "cuts": {
-  "checked": 5662,
+  "checked": 5663,
   "reference_not_read": 139
  },
  "files": {
@@ -31,6 +31,7 @@
   "japanese": "ec32f166027fd8ed",
   "jc-english": "ed3e44b8aa58dc1d",
   "jc-history": "f45d8ffd9cf21664",
+  "jc-home-economics": "415aea941dbf1acc",
   "jc-irish": "6b56e9803776b13e",
   "latin": "6e4193c71d104f9b",
   "lcvp": "2dbb22451f89d34f",
