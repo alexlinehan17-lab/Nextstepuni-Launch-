@@ -513,19 +513,19 @@
     "refsHash": "a8138aaee3f4a24e"
   },
   "jc-history": {
-    "cards": 156,
-    "contentHash": "f085d7c139a12ed2",
+    "cards": 194,
+    "contentHash": "713d1cc25a0fca90",
     "coveragePct": 100.0,
-    "covered": 180,
+    "covered": 222,
     "excluded": 0,
-    "leaves": 180,
+    "leaves": 222,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 4,
-      "hash": "54b77501d3051ea6"
+      "count": 5,
+      "hash": "1d83118abb4c221d"
     },
-    "refsHash": "b29fa6a60b76dde7"
+    "refsHash": "55f65afd07698a5b"
   },
   "jc-mathematics": {
     "cards": 133,

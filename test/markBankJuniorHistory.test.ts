@@ -17,7 +17,7 @@ import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
 
 const ROOT = resolve(__dirname, '..');
 type AuthoredRow = { marks: number; route?: string; alone?: boolean };
-type Authored = { id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[]; rows: AuthoredRow[]; stem?: string; sourceMaterial?: { regions?: { p: number; r: number[] }[] } };
+type Authored = { id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[]; rows: AuthoredRow[]; stem?: string; sourceMaterial?: { regions?: { p: number; r: number[] }[] }; additionalSourceMaterials?: { regions?: { p: number; r: number[] }[] }[] };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-history.json'), 'utf8'));
 const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-history.json'), 'utf8'));
 
@@ -27,6 +27,7 @@ const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2026: { cards: 37, questions: [51, 45, 39, 36, 42, 63, 42, 42] },
   2024: { cards: 40, questions: [57, 36, 48, 33, 45, 63, 42, 36] },
   2023: { cards: 42, questions: [57, 27, 54, 44, 52, 42, 27, 57] },
+  2022: { cards: 38, questions: [48, 45, 39, 45, 45, 51, 45, 42] },
 };
 
 describe('Junior Cycle History deck', () => {
@@ -69,7 +70,8 @@ describe('Junior Cycle History deck', () => {
   it('no source picture is cut through its own print', () => {
     const edges: Record<string, { edges: Record<string, number>; fills: boolean }> = JSON.parse(
       readFileSync(resolve(ROOT, 'scripts/markbank/authoring/jc-history-sittings/edges.json'), 'utf8'));
-    const shown = new Set(authored.flatMap(card => (card.sourceMaterial?.regions ?? [])
+    const shown = new Set(authored.flatMap(card => [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])]
+      .flatMap(source => source?.regions ?? [])
       .map(region => `${card.year} p${region.p} ${region.r.map(v => v.toFixed(3)).join(',')}`)));
     expect(shown.size).toBeGreaterThan(0);
     for (const key of shown) {

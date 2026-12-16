@@ -64,7 +64,9 @@ def main():
     fills = fills_by_key()
     receipt, papers = {}, {}
     for card in deck:
-        for region in (card.get('sourceMaterial') or {}).get('regions', []):
+        # Every attached source, the second and third ones too (a second source is cut the same way).
+        sources = [card.get('sourceMaterial') or {}] + list(card.get('additionalSourceMaterials') or [])
+        for region in [region for source in sources for region in source.get('regions', [])]:
             k = key(card['year'], region)
             if k in receipt:
                 continue
