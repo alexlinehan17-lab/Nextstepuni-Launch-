@@ -124,12 +124,13 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-geography-1-0"
+    "primary": "jc-geography-1-0",
+    "secondary": "jc-geography-2-0"
    },
    {
     "n": "2",
     "primary": "jc-geography-2-5",
-    "secondary": "jc-geography-0-4"
+    "secondary": "jc-geography-3-1"
    },
    {
     "n": "3",
@@ -138,7 +139,8 @@
    },
    {
     "n": "4",
-    "primary": "jc-geography-0-2"
+    "primary": "jc-geography-0-2",
+    "secondary": "jc-geography-0-0"
    },
    {
     "n": "5",
@@ -153,17 +155,17 @@
    {
     "n": "7",
     "primary": "jc-geography-3-2",
-    "secondary": "jc-geography-0-2"
+    "secondary": "jc-geography-0-4"
    },
    {
     "n": "8",
-    "primary": "jc-geography-0-3",
-    "secondary": "jc-geography-3-2"
+    "primary": "jc-geography-3-3",
+    "secondary": "jc-geography-0-3"
    },
    {
     "n": "9",
-    "primary": "jc-geography-3-5",
-    "secondary": "jc-geography-0-4"
+    "primary": "jc-geography-3-0",
+    "secondary": "jc-geography-3-5"
    }
   ]
  },

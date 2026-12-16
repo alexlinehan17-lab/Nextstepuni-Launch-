@@ -513,19 +513,19 @@
     "refsHash": "419bed356bc8f2ce"
   },
   "jc-geography": {
-    "cards": 145,
-    "contentHash": "d6405313b528e52d",
+    "cards": 215,
+    "contentHash": "3befbfac10b3fe18",
     "coveragePct": 100.0,
-    "covered": 148,
+    "covered": 219,
     "excluded": 0,
-    "leaves": 148,
+    "leaves": 219,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 2,
-      "hash": "964a6645c6ad15fb"
+      "count": 3,
+      "hash": "edd1b7c0eb57d559"
     },
-    "refsHash": "288219d75e8e0869"
+    "refsHash": "a5fc4788276165aa"
   },
   "jc-history": {
     "cards": 74,

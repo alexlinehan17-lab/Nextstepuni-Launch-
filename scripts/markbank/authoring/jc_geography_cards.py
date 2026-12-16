@@ -89,7 +89,10 @@ def paper_forms(year):
     # A part label set a point lower than its question's first line reads in the middle of the question ("... shown",
     # "(iii)", "on the map."): read past the labels too.
     unlabelled = ''.join(norm(t) for (_, _, _, _, t) in lines if not re.fullmatch(r'\(([ivx]+|[a-z])\)', t.strip()))
-    return [full, left, unlabelled]
+    # A box's heading beside a question ("Optional rough work", 2024 Q5(b)(ii)) reads in the middle of the question:
+    # read past it too.
+    no_rough = ''.join(norm(t) for (_, _, _, _, t) in lines if not re.fullmatch(r'(optional )?rough work', t.strip().lower()))
+    return [full, left, unlabelled, no_rough]
 
 
 def scheme_forms(year):
@@ -103,6 +106,9 @@ def scheme_forms(year):
     return [norm(md), norm(stripped), norm(no_lone), norm(no_roman)]
 
 
+BAND_NAME = re.compile(r'N/A|Poor|Weak|Fair|Good|Very [Gg]ood|Excellent')
+
+
 def scheme_column(year, page, x0, x1):
     """One column of a scheme table, read top to bottom: a banded descriptor's cell runs over several lines that
     the page's reading order interleaves with the band's name and price."""
@@ -112,7 +118,9 @@ def scheme_column(year, page, x0, x1):
         for block in doc[page - 1].get_text('dict')['blocks']:
             for line in block.get('lines', []):
                 text = ''.join(s['text'] for s in line['spans']).strip()
-                if text and x0 <= line['bbox'][0] <= x1:
+                # A band's name set on a line of its own, level with the middle of its descriptor (2024 p7 "Good"),
+                # reads in the middle of the descriptor: read past it.
+                if text and x0 <= line['bbox'][0] <= x1 and not BAND_NAME.fullmatch(text):
                     rows.append((line['bbox'][1], text))
     return norm(' '.join(t for _, t in sorted(rows)))
 
@@ -157,6 +165,9 @@ def source_material(year, src, sheets):
     region = {'p': src['p'], 'r': [round(x0 / PAGE_W, 3), round(y0 / PAGE_H, 3), round(x1 / PAGE_W, 3), round(y1 / PAGE_H, 3)]}
     out = {'kind': kind, 'label': src['label'], 'title': src['title'], 'pages': [src['p']], 'regions': [region],
            'attribution': ATTRIBUTION.format(year=year), 'presentationNote': NOTE[src['kind']]}
+    if src.get('measure'):
+        # A map extract printed in the paper at its own scale (2024 Q4(b)): measured on the printed page.
+        out['measurementRequired'] = True
     if src.get('inline'):
         out = {'kind': out['kind'], 'displayInline': True, **{k: v for k, v in out.items() if k != 'kind'}}
     return out

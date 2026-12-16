@@ -35,6 +35,7 @@ LEVEL = 'common'
 LEVEL_TOKEN = {'common': 'cl'}
 HEAD = re.compile(r'^Question (\d{1,2})$')
 LABEL = re.compile(r'^\((?:([a-h])|(i|ii|iii|iv|v|vi|vii|viii))\)(?:\s+(.*))?$')
+BOTH = re.compile(r'^\(([a-h])\)\s*\((i|ii|iii|iv|v|vi|vii|viii)\)$')
 COVER_TOTAL = re.compile(r'\b(\d{3}) marks\b')
 LEFT = 70          # question heads sit at x = 57
 LABEL_X = 120      # a part letter or roman starts left of this
@@ -76,6 +77,16 @@ def lines(year, level=LEVEL):
                     if y > FOOTER_Y:
                         continue
                     head = spans[0]
+                    both = BOTH.match(fold(head['text']))
+                    if both and is_bold(head):
+                        # A letter and its first roman printed as one bold piece ("(b) (i)", 2024 Q3(b)): two labels.
+                        out.append((pno, round(x), round(y), True, f'({both.group(1)})'))
+                        out.append((pno, round(x) + 1, round(y), True, f'({both.group(2)})'))
+                        spans = spans[1:]
+                        if spans:
+                            out.append((pno, round(spans[0]['bbox'][0]), round(y), all(is_bold(s) for s in spans),
+                                        fold(''.join(s['text'] for s in spans))))
+                        continue
                     label = LABEL.match(fold(head['text']))
                     if len(spans) > 1 and is_bold(head) and label and not label.group(3):
                         out.append((pno, round(x), round(y), True, fold(head['text'])))

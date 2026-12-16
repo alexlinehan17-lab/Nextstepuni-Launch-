@@ -32,6 +32,7 @@ const sourcesOf = (card: Authored) => [card.sourceMaterial, ...(card.additionalS
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2026: { cards: 79, questions: [35, 38, 39, 47, 42, 32, 42, 26, 28, 31] },
   2025: { cards: 66, questions: [33, 45, 45, 48, 26, 30, 49, 44, 40] },
+  2024: { cards: 70, questions: [40, 36, 53, 43, 58, 31, 29, 39, 31] },
 };
 
 describe('Junior Cycle Geography deck', () => {
@@ -73,6 +74,23 @@ describe('Junior Cycle Geography deck', () => {
       expect(sourcesOf(card).map(source => source.label)).toEqual(['OS MAP', 'SCALE', 'LEGEND']);
     });
   }
+
+  // 2024 Q4(b)(i) measures on the Ordnance Survey extract printed in the paper itself (page 12), not on a sheet beside
+  // it: the paper's own map carries the ruler too.
+  it('the measuring card on the map printed in the paper carries the ruler, the scale bar and the legend', () => {
+    const card = authored.find(c => c.id === 'jc-geography-2024-cl-q4-b-i')!;
+    expect(card.sourceMaterial).toMatchObject({ label: 'OS MAP', measurementRequired: true });
+    expect(card.sourceMaterial?.sourceLabel).toBeUndefined();
+    expect(sourcesOf(card).map(source => source.label)).toEqual(['OS MAP', 'SCALE', 'LEGEND']);
+  });
+
+  // jc_geography_paper.py: 2024 Q3(b) prints its letter and its first roman as one bold piece, "(b) (i)". The reader
+  // reads it as two labels, so part (b)(i) and part (b)(ii) are each a card of their own.
+  it('a letter and its first roman printed as one piece are read as two labels', () => {
+    const ids = authored.map(card => card.id);
+    expect(ids).toEqual(expect.arrayContaining(['jc-geography-2024-cl-q3-b-i', 'jc-geography-2024-cl-q3-b-ii']));
+    expect(ids).not.toContain('jc-geography-2024-cl-q3-b');
+  });
 
   // build-deck.mjs: a Geography part that letters a place on the map or photograph the card prints whole is built
   // (the letter is on the picture), where a lettered part with no picture is still dropped for every subject.
