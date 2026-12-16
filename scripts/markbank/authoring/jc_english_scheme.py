@@ -47,15 +47,18 @@ AWARD_EACH = re.compile(r'(?:Award (\d+) marks? for each correct answer|Each cor
 # "Author x 1 mark" and "Heading x 2 marks".
 # 2024 OL Q7(a) "Title of novel: Award 1 mark", Q11(a) "Title of poem: 1 mark"
 # 2023 OL Q4(a) "Title of poem – 1 mark"
-NAME_ROW = re.compile(r'^((?:Name|Title) .+?|Author|Heading)(?:\s+x\s*|:\s*(?:Award\s+)?|\s+[–-]\s+)(\d+)\s*marks?\b\s*(.*)$')
+NAME_ROW = re.compile(r'^((?:Name|Title) .+?|Author|Heading)(?:\s+x\s*|:\s*(?:Award\s+)?\(?|\s+[–-]\s+)(\d+)\s*marks?\b\)?\s*(.*)$')  # 2018 OL Q8(a) "Name of novel or short story: (1 mark)"
 TITLE_AWARD = re.compile(r'^Award (\d+) marks? for any reasonable (?:title|heading)\.?$')  # 2024 OL Q6, beside its grid
 # 2025 OL Q9: "Mark by impression Ex 15"; 2024 HL Q7 "Mark by impression ex 20.", OL Q11(c) "... Ex 10 x 3"
-IMPRESSION = re.compile(r'^Mark\b.*?\b[Ee]x\s*(\d+)(?:\s*marks?\b.*|\s*x\s*(\d+)|\.)?$')
+IMPRESSION = re.compile(r'^Mark\b.*?\b[Ee]x\s*(\d+)(?:\s*marks?\b.*|\s*x\s*(\d+)|\.|\s*\(\1\s*marks?\))?$')  # 2018 OL Q13(d) "Ex 5 (5 marks)"
 TABLE_CUE = re.compile(r'^(Award in accordance with following table:|Mark .*in line with (?:the )?table below\.?'
                        r'|Mark Ex \d+ using the table below:'  # 2022 OL Q1, Q6, Q12
                        r'|Award \d+ marks in line with (?:Table \d+|table below)'  # 2024 OL Q5, Q9
                        r'|Mark by impression Ex \d+ using only the marks as outlined in Table \d+\.?)$')  # 2019 HL Q5
-INDICATIVE = re.compile(r'^(Indicative (material|responses|[Pp]oints)|References may be made to):$')  # 2025 HL Q10: "References may be made to:"; 2019 "Indicative Points:"
+INDICATIVE = re.compile(r'^(Indicative (material|responses|content|[Pp]oints)|References may be made to'
+                        r'|Elements of effective [\w ]+ in the context of this task):$')
+# 2025 HL Q10: "References may be made to:"; 2019 "Indicative Points:"; 2018 HL Q1 "Indicative content:", HL Q6
+# "Elements of effective descriptive writing in the context of this task:"
 RANGE = re.compile(r'^(\d+)\s*[-–]\s*(\d+)$')
 CELL = re.compile(r'^(\d+)(?:\s*[-–]\s*(\d+))?$')  # a table cell: "6", or a range "4-5" (2023 HL Q6(d)), "8-7" (Q6(e))
 # 2023 HL Q6: "(a) – (c) Award 2 + 2 + 2 marks", one equal price per tick-box part
@@ -70,6 +73,7 @@ CAPPED = re.compile(r'^Award each correct answer (\d+) marks? up to a maximum of
 EX_ONLY = re.compile(r'^Ex (\d+) marks?\.$')  # 2023 OL Q4(b) "Ex 3 marks." after its guidance, no "Mark by"
 AWARD_SUM = re.compile(r'^\(([a-z])\)\s*[-–]\s*\(([a-z])\)\s*Award (\d+)((?:\s*\+\s*\d+)+) marks?\.?$')
 LEVEL = re.compile(r'^(High|Medium|Middle|Low)$')
+POINT = re.compile(r'^•\s*(.+?)\s*\((\d+) marks?\)\s*[-–]\s*(.+)$')  # 2018 OL Q12 "• David Walliams (1 mark) - Capital Letters"
 DIGITS = re.compile(r'^\d+$')
 
 
@@ -89,6 +93,21 @@ def ticks_on(page):
                 for ch in span['chars']:
                     if ord(ch['c']) == 0xF0FC:
                         out.append(fitz.Rect(ch['bbox']))
+    return out
+
+
+def circles_on(page):
+    """2018 HL Q7: the scheme rings the right word of each pair with a drawn rounded box (curves and lines, about
+    33 x 22 pt). Returns (box, the words inside it)."""
+    words = page.get_text('words')
+    out = []
+    for d in page.get_drawings():
+        r = d['rect']
+        if not (15 < r.height < 30 and 15 < r.width < 90) or not any(i[0] == 'c' for i in d['items']):
+            continue
+        inside = [w[4] for w in words if r.contains(fitz.Point((w[0] + w[2]) / 2, (w[1] + w[3]) / 2))]
+        if inside:
+            out.append((r, ' '.join(inside)))
     return out
 
 
@@ -132,8 +151,9 @@ def scheme_lines(year, level):
                 lines[-1] = P.Line(pno, (prev.x0, prev.y0, l.x1, prev.y1), prev.text + ' ' + l.text, prev.bold and l.bold,
                                    prev.lead_bold)
                 continue
-            if lines and re.match(r'^\d+\s*marks?$', l.text) and lines[-1].text.endswith(':') and abs(lines[-1].y0 - l.y0) < 3:
-                # 2022 OL sets "Title of novel:" and its "1 mark" as two runs on one line
+            if lines and re.match(r'^\d+\s*marks?$|^\(\d+\s*marks?\)$', l.text) and lines[-1].text.endswith(':') and abs(lines[-1].y0 - l.y0) < 3:
+                # 2022 OL sets "Title of novel:" and its "1 mark" as two runs on one line; 2018 OL Q8(b) "Author:" and
+                # "(1 mark)"
                 prev = lines[-1]
                 lines[-1] = P.Line(pno, (prev.x0, prev.y0, l.x1, prev.y1), prev.text + ' ' + l.text, prev.bold and l.bold,
                                    prev.lead_bold)
@@ -142,7 +162,8 @@ def scheme_lines(year, level):
         for l in lines:
             if l.text.startswith('Appendix') and appendix is None:
                 appendix = pno
-        pages.append({'no': pno, 'lines': lines, 'ticks': ticks_on(page), 'shapes': P.page_shapes(page)})
+        pages.append({'no': pno, 'lines': lines, 'ticks': ticks_on(page), 'shapes': P.page_shapes(page),
+                      'circles': circles_on(page)})
     return doc, pages, appendix
 
 
@@ -154,7 +175,8 @@ def blocks(year, level):
     for pg in pages:
         if appendix and pg['no'] >= appendix:
             break
-        task = next((l for l in pg['lines'] if l.text.startswith('The Assessment Task')), None)
+        # the banner is bold; 2018 also names the task in its regular-weight table of sections on page 6
+        task = next((l for l in pg['lines'] if l.text.startswith('The Assessment Task') and l.bold), None)
         if task is not None:
             # 2019 marks the Classroom-Based Assessment's written task after the paper's last question (HL page 21,
             # OL page 25), under a banner of its own and with its own "Question 1" to "Question 3": not the paper's
@@ -167,13 +189,15 @@ def blocks(year, level):
             m = QHEAD.match(l.text)
             if m and l.bold and l.x0 < 80:
                 q, key = int(m.group(1)), None
-                heads[q] = {'page': pg['no'], 'marks': int(m.group(2)) if m.group(2) else None,
+                heads[q] = {'page': pg['no'], 'y': l.y0, 'marks': int(m.group(2)) if m.group(2) else None,
                             'marksLine': l.text if m.group(2) else None}
                 qlevel[q] = []
                 continue
             if q is None:
                 continue
-            mk = P.MARKS.match(l.text)
+            bm = P.BARE_MARKS.match(l.text)  # 2018 prints "15 marks" on the head's line, at its right
+            mk = P.MARKS.match(l.text) or (bm if bm and l.x0 > 400 and not qlevel[q] and heads[q]['page'] == pg['no']
+                                           and abs(l.y0 - heads[q]['y']) < 4 else None)
             if mk and heads[q]['marks'] is None and key is None:
                 heads[q]['marks'], heads[q]['marksLine'] = int(mk.group(1)), l.text
                 continue
@@ -243,7 +267,15 @@ JOINED = {}  # a joined bullet -> the printed lines it was joined from (for the 
 def bullets(lines):
     """Bullet lines with their wrapped continuations joined; other lines kept as they are."""
     out = []
+    dash = None
     for l in lines:
+        if l.text in ('-', '\u2013'):
+            dash = l  # 2018 OL Q7 sets each sub-item's dash apart from its words, 2 pt higher
+            continue
+        if dash is not None:
+            text, dash = f'{dash.text} {l.text}', None
+            out.append([l, text, [text]])
+            continue
         if out and not out[-1][1].startswith('•') and wraps(out[-1][0], l):
             out[-1][0] = l
             out[-1][1] += ' ' + l.text
@@ -421,18 +453,34 @@ def bare_(t):
     return re.sub(r"[ '\"\u2018\u2019\u201c\u201d]", '', norm(t))
 
 
-def read_block(lines, paper_leaf, page_ticks):
+def year_letters(lines):
+    """The block letters its options A. B. C. on lines of their own (2018): then a lettered line is an option."""
+    return any(l.text in ('A.', 'B.', 'C.', 'D.') for l in lines) or sum(bool(re.match(r'^[A-D]\. ', l.text)) for l in lines) >= 3
+
+
+def read_block(lines, paper_leaf, page_ticks, circles=()):
     """Everything the scheme prints for one ask, by kind."""
     res = {'echo': [], 'tick': None, 'awardEach': None, 'nameRows': [], 'impression': None, 'bands': None,
            'gridHead': None, 'prose': [], 'indicative': [], 'notes': [], 'pages': sorted({l.page for l in lines})}
     used = set()
     # 1. ticks: the paper's options, found on their own lines in the scheme
     opts = paper_leaf.get('options') or []
-    if opts:
+    if opts and paper_leaf.get('circled'):
+        # 2018 HL Q7: the scheme reprints the sentence and rings the right word: the option inside a ring that
+        # stands on one of the block's lines
+        hits = [o for pno, r, inside in circles for l in lines
+                if l.page == pno and l.y0 - 4 <= (r.y0 + r.y1) / 2 <= l.y1 + 4 for o in opts if norm(o) in norm(inside).split()]  # the ring is wider than its word: "/ their"
+        if len(hits) != 1:
+            raise SystemExit(f'expected one ringed word for options {opts}, found {hits}')
+        res['tick'] = hits[0]
+        res['circled'] = True
+    elif opts:
         found = []
         for k, l in enumerate(lines):
+            # 2018 letters the reprinted options, the letter sometimes on the option's own line ("C. Ludicrous")
+            ltext = re.sub(r'^[A-D]\.\s+', '', l.text) if year_letters(lines) else l.text
             for o in opts:
-                if norm(l.text) == norm(o) or norm(l.text).startswith(norm(o) + ' ') or norm(o) in ('true', 'false') and norm(o) in norm(l.text).split():
+                if norm(ltext) == norm(o) or norm(ltext).startswith(norm(o) + ' ') or norm(o) in ('true', 'false') and norm(o) in norm(ltext).split():
                     found.append((o, l))
                 elif len(norm(l.text)) >= 20 and norm(o).startswith(norm(l.text) + ' '):
                     # 2024 HL Q1(d) reprints an option over two lines and ticks it beside the second: the option
@@ -519,7 +567,7 @@ def read_block(lines, paper_leaf, page_ticks):
             res['echo'].append(l.text[:tm.start()].strip())
             last_echo = l
             continue
-        if id(l) in lead:
+        if id(l) in lead and not NAME_ROW.match(l.text):  # 2018 OL Q4(a) "Title of poem: 1 mark" opens like the ask
             res['echo'].append(l.text)
             last_echo = l
             continue
@@ -554,6 +602,18 @@ def read_block(lines, paper_leaf, page_ticks):
             # OL Q7) is the end of the scheme's sentence, not a reprint; a whole reprinted line still is (OL Q12)
             res['echo'].append(l.text)  # the scheme's reprint of the ask, bold or not
             last_echo = l
+            continue
+        m = POINT.match(l.text)
+        if m and mode != 'indicative':
+            # 2018 OL Q12 lists each insertion with its mark and what it is: a row of the mark, its two printed cells
+            res['nameRows'].append({'verbatim': f'{m.group(1)} \u2014 {m.group(3)}', 'marks': int(m.group(2)), 'note': '',
+                                    'line': l.text, 'cells': [m.group(1), m.group(3)]})
+            continue
+        if (re.fullmatch(r'\d+ marks?', l.text.strip()) and l.x0 > 400 and res['impression']
+                and int(l.text.split()[0]) == res['impression']['ex']):
+            continue  # 2018 HL prints the price at the right of its "Mark by impression Ex 15" row: the same mark again
+        if P.MARKS.fullmatch(l.text.strip()) and l.x0 > 400 and mode == 'prose':
+            res['marksLine'] = l  # 2018 OL Q4(c) prints "(3 marks)" beside its guidance and no "Mark by": its mark
             continue
         m = NAME_ROW.match(l.text)
         if m:
@@ -629,7 +689,31 @@ def read_block(lines, paper_leaf, page_ticks):
             prose.append(l)
             res['prose_started'] = True
     res.pop('prose_started')
+    # 2018 HL Q2 sets the paper's option letters apart from their words ("A." beside "Deceived ✓"): no reprinted words
+    res['echo'] = [t for t in res['echo'] if not re.fullmatch(r'[A-D]\.', t)]
+    priced_echo = [i for i, t in enumerate(res['echo']) if re.search(r'\?\s+\d+ marks?$', t)]
+    if res['tick'] and res['awardEach'] is None and len(priced_echo) == 1:
+        # 2018 OL Q5 prints each part's price at the end of its reprinted ask: "(a) What age ... now? 5 marks"
+        i = priced_echo[0]
+        em = re.search(r'\s+(\d+) marks?$', res['echo'][i])
+        res['awardEach'], res['awardEachRow'] = int(em.group(1)), res['echo'][i]
+        res['echo'][i] = res['echo'][i][:em.start()]
+    ml = res.pop('marksLine', None)
+    top = (max(m for b in res['bands'] for m in b['marks']) if res['bands'] else
+           (res['impression'] or {}).get('ex'))
+    if ml is not None:
+        if top is not None and int(P.MARKS.match(ml.text.strip()).group(1)) == top:
+            pass  # 2018 OL Q4(d): "(5 marks)" under the guidance, the top of the table below: the card shows it
+        elif res['tick'] or res['bands'] or res['impression'] or res['nameRows'] or res['awardEach'] or res.get('capped'):
+            prose.append(ml)  # read as before: a part priced some other way keeps the line where it stood
+        else:
+            res['impression'] = {'text': ml.text, 'ex': int(P.MARKS.match(ml.text.strip()).group(1))}
     res['prose'] = paragraphs(prose)
+    tail = re.search(r'\s*\((\d+) marks?\)$', res['prose'][-1]) if res['prose'] and top is not None else None
+    if tail and int(tail.group(1)) == top:
+        res['prose'][-1] = res['prose'][-1][:tail.start()]  # 2018 OL Q8(c) ends its guidance "... chosen text. (4 marks)"
+        if not res['prose'][-1]:
+            res['prose'].pop()  # 2018 OL Q13(c) sets "(5 marks)" apart under its guidance: nothing of the paragraph is left
     res['indicative'] = bullets(ind)
     if not (res['tick'] or res['bands'] or res['impression'] or res['nameRows'] or res['awardEach'] or res.get('capped')
             or res.get('correction')):
@@ -704,6 +788,7 @@ def read(year, level, census=None):
     doc, pages, appendix, heads, qlevel, out = blocks(year, level)
     words = {pg['no']: doc[pg['no'] - 1].get_text('words') for pg in pages}
     ticks = [(pg['no'], t, words[pg['no']]) for pg in pages for t in pg['ticks']]
+    circles = [(pg['no'], r, inside) for pg in pages for r, inside in pg['circles']]
     paper = P.open_pdf(P.paper_path(year, level))
     paper_bare = re.sub(r"[ '\"]", '', norm(' '.join(pg.get_text() for pg in paper)))
     asks = []
@@ -719,7 +804,7 @@ def read(year, level, census=None):
             own = qlevel.get(leaf['q'])
         if own is None:
             raise SystemExit(f'scheme prints no block for Q{leaf["q"]}({leaf["label"]})')
-        res = read_block(own, leaf, ticks)
+        res = read_block(own, leaf, ticks, circles)
         if leaf['label'] and not unlabelled:
             # what the question level prints applies to every part that lacks its own
             ql = read_block(qlevel.get(leaf['q'], []), dict(leaf, options=[]), [])

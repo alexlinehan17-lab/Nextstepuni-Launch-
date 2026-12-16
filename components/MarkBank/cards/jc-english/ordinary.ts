@@ -9970,4 +9970,1468 @@ export const CARDS: SecCard[] = [
           ]
     },
   } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level, p.7 — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q1", topicId: "jc-english-1-3", conceptId: "jc-english-poem-difference-between-way-poet-dresses",
+    section: "A", questionRef: "2018 OL Q1",
+    questionText: "In the poem, what is the difference between the way that the poet dresses and the way that her daughter dresses?",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,4,5],
+                      "guidance": [
+                            "Expect candidates to offer a view on the difference between the way the child and the mother dress. Most will assert that the poet / mother dresses conservatively while the child dresses in an imaginative / extravagant way – or words to that effect. They may say the mother dresses boringly or that the child dresses colourfully / imaginatively. They may state that the child is messy / untidy while the mother is the opposite. Reward a focused, sustained and clearly expressed response."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Very Good Attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable Attempt",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor Attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of No Merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Getting Dressed",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1591,
+                            0.9257,
+                            0.5414
+                      ]
+                }
+          ],
+          "attribution": "McNish, Hollie. “Getting Dressed” www.holliepoetry.com (29/2/16). As printed in the SEC Junior Cycle English 2018 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level, p.7 — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q2", topicId: "jc-english-1-3", conceptId: "jc-english-think-poet-feels-caged-explain-answer",
+    section: "A", questionRef: "2018 OL Q2",
+    questionText: "Why do you think the poet feels ‘caged’? Explain your answer.",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,4,5],
+                      "guidance": [
+                            "The poet recognises that her daughter is expressing her imagination through her clothing choices, whereas she feels constrained in her own choices. She just blends in while her daughter stands out. The poet’s daughter’s dress choices seem to represent a sort of freedom / lack of inhibition, while her own clothing choices show a conservatism.",
+                            "Reward a focused, sustained and clearly expressed response. Candidates should develop their answer briefly."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Very Good Attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable Attempt",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor Attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of No Merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Getting Dressed",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1591,
+                            0.9257,
+                            0.5414
+                      ]
+                }
+          ],
+          "attribution": "McNish, Hollie. “Getting Dressed” www.holliepoetry.com (29/2/16). As printed in the SEC Junior Cycle English 2018 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level, pp.8-9 — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q3", topicId: "jc-english-2-1", conceptId: "jc-english-think-young-people-today-free-dress",
+    section: "A", questionRef: "2018 OL Q3",
+    questionText: "Do you think that young people today are free to dress as they wish? Explain your point of view.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Candidates may agree or disagree with the notion that young people are free to dress as they wish. They may also agree in part. Allow for a broad definition of ‘young people’. They may also refer to their own experiences. Reward focus and clarity. Reward well developed and coherent responses. Reward the use of supporting evidence.",
+                            "Indicative material:",
+                            "No because:",
+                            "• They have to wear school uniforms",
+                            "• They impose their own restrictions",
+                            "• They all dress the same in their down time – copy each other",
+                            "• Different groupings adopt a particular dress style",
+                            "• Peer pressure / bullying",
+                            "• Parents control what they wear",
+                            "Yes because:",
+                            "• Young people are more confident today",
+                            "• Young people are encouraged to hold their own views and express themselves",
+                            "• More choice – with online shopping",
+                            "• Young people are exposed to more influences",
+                            "• It’s a more tolerant world - accepting difference",
+                            "• Parents are more liberal",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate discusses whether or not young people are free to dress as they wish",
+                                        "• Original content / clever ideas",
+                                        "• Ideas well developed",
+                                        "• Uses supporting evidence effectively",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Getting Dressed",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1591,
+                            0.9257,
+                            0.5414
+                      ]
+                }
+          ],
+          "attribution": "McNish, Hollie. “Getting Dressed” www.holliepoetry.com (29/2/16). As printed in the SEC Junior Cycle English 2018 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level, pp.9-10 — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q4", topicId: "jc-english-1-3", conceptId: "jc-english-title-poem",
+    section: "A", questionRef: "2018 OL Q4(a)–(f)",
+    stem: "Choose a poem you have studied where the poet expresses a strong feeling about something he or she has experienced. You may not use the poem printed on this paper.",
+    questionText: "(a) Title of poem:\n(b) Name of poet:\n(c) What was the poet feeling?\n(d) Why do you think the poet was feeling that way?\n(e) Did you think the poet had chosen a good title for his or her poem? Give a reason for your answer.\n(f) Did you like or dislike the poem you have chosen? Explain your answer.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-1",
+                      "label": "Title of poem",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(a) Title of poem:"
+                      ]
+                },
+                {
+                      "id": "b-1",
+                      "label": "Name of poet",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(b) Name of poet:"
+                      ]
+                },
+                {
+                      "id": "c-impression",
+                      "label": "Mark",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [
+                            "(c) What was the poet feeling?",
+                            "Expect a clear expression of what the poet is feeling / an emotion displayed by the poet in the chosen poem."
+                      ]
+                },
+                {
+                      "id": "d-impression",
+                      "label": "Mark",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,4,5],
+                      "guidance": [
+                            "(d) Why do you think the poet was feeling that way?",
+                            "Expect candidate to give a clear explanation why the poet is feeling the way they asserted in part (c). Expect more than just a summary of the poem. Better responses will make the link between the experience and the emotion. Candidates may use the poem to support their answer."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Very Good Attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable Attempt",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor Attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of No Merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "e-impression",
+                      "label": "Mark",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,4,5],
+                      "guidance": [
+                            "(e) Did you think the poet had chosen a good title for his or her poem? Give a reason for your answer.",
+                            "Candidates are free to offer the view that the title of their chosen poem is good or not. Expect a clear explanation of the reason for their point of view. Reward evidence that the candidate understands the link between a poem’s title and meaning in the poem."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Very Good Attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable Attempt",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor Attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of No Merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "f-impression",
+                      "label": "Mark",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,2,4,5],
+                      "guidance": [
+                            "(f) Did you like or dislike the poem you have chosen? Explain your answer.",
+                            "Candidates are free to like or dislike the poem they have chosen. They may also offer a view on both sides, linked to aspects of the poem. Reward focus and clarity. Reward well developed and coherent responses. Reward the use of supporting evidence."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Very Good Attempt",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable Attempt",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor Attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of No Merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b), (c), (d), (e) and (f) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, (c) gets one mark out of 3, and (d), (e) and (f) each go in one band of their own grid.",
+                "(c): The scheme marks this answer by impression, out of the marks it prints, and prints no grid of bands: give your whole answer one mark. Its indicative material is examples of what can earn credit, not a checklist.",
+                "(d), (e) and (f): The scheme marks this answer on the table it prints: pick the one row that fits your whole answer."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q5-a", topicId: "jc-english-1-0", conceptId: "jc-english-age-narrator-tomas-tell-reader-now",
+    section: "B", questionRef: "2018 OL Q5(a)",
+    stem: "Base your answers on the text printed above. Place a tick ✓ in the box beside the correct answer. Tick one box only in each case.",
+    questionText: "What age does the narrator Tomas tell the reader that he is now?\nnineteen\ntwenty\ntwenty‐one\nthirty",
+    questionChoices: ["nineteen","twenty","twenty‐one","thirty"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q5-a-1", kind: "point", verbatim: "nineteen", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "I Believe in Unicorns",
+          "pages": [
+                8,
+                9
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0739,
+                            0.1425,
+                            0.9257,
+                            0.872
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3349
+                      ]
+                }
+          ],
+          "attribution": "Morpurgo, Michael. I Believe in Unicorns. London: Walker Books, 2006. As printed in the SEC Junior Cycle English 2018 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q5-b", topicId: "jc-english-1-0", conceptId: "jc-english-did-tomas-not-like-school",
+    section: "B", questionRef: "2018 OL Q5(b)",
+    stem: "Base your answers on the text printed above. Place a tick ✓ in the box beside the correct answer. Tick one box only in each case.",
+    questionText: "Why did Tomas not like school?\nHe didn’t like reading.\nHe always wanted to be outside.\nHe had no friends there.\nThe teachers were not nice.",
+    questionChoices: ["He didn’t like reading.","He always wanted to be outside.","He had no friends there.","The teachers were not nice."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q5-b-1", kind: "point", verbatim: "He always wanted to be outside.", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "I Believe in Unicorns",
+          "pages": [
+                8,
+                9
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0739,
+                            0.1425,
+                            0.9257,
+                            0.872
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3349
+                      ]
+                }
+          ],
+          "attribution": "Morpurgo, Michael. I Believe in Unicorns. London: Walker Books, 2006. As printed in the SEC Junior Cycle English 2018 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q5-c", topicId: "jc-english-1-0", conceptId: "jc-english-statements-false",
+    section: "B", questionRef: "2018 OL Q5(c)",
+    stem: "Base your answers on the text printed above. Place a tick ✓ in the box beside the correct answer. Tick one box only in each case.",
+    questionText: "Which of the following statements is false?\nTomas’s mother left him at the library because she thought it was good for him.\nTomas’s mother left him at the library because she wanted to go shopping.\nTomas’s mother left him at the library to do his homework.\nTomas’s mother left him at the library to hear the unicorn lady’s stories.",
+    questionChoices: ["Tomas’s mother left him at the library because she thought it was good for him.","Tomas’s mother left him at the library because she wanted to go shopping.","Tomas’s mother left him at the library to do his homework.","Tomas’s mother left him at the library to hear the unicorn lady’s stories."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q5-c-1", kind: "point", verbatim: "Tomas’s mother left him at the library to do his homework.", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "I Believe in Unicorns",
+          "pages": [
+                8,
+                9
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0739,
+                            0.1425,
+                            0.9257,
+                            0.872
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3349
+                      ]
+                }
+          ],
+          "attribution": "Morpurgo, Michael. I Believe in Unicorns. London: Walker Books, 2006. As printed in the SEC Junior Cycle English 2018 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q5-d", topicId: "jc-english-1-0", conceptId: "jc-english-was-tomas-frightened-read-story-while",
+    section: "B", questionRef: "2018 OL Q5(d)",
+    stem: "Base your answers on the text printed above. Place a tick ✓ in the box beside the correct answer. Tick one box only in each case.",
+    questionText: "Why was Tomas frightened to read a story while sitting on the magic unicorn?\nHe was scared of the unicorn lady.\nHe was afraid of making a fool of himself.\nHe thought that storytelling was just for younger children.\nHe was too busy tobogganing.",
+    questionChoices: ["He was scared of the unicorn lady.","He was afraid of making a fool of himself.","He thought that storytelling was just for younger children.","He was too busy tobogganing."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q5-d-1", kind: "point", verbatim: "He was afraid of making a fool of himself.", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "I Believe in Unicorns",
+          "pages": [
+                8,
+                9
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0739,
+                            0.1425,
+                            0.9257,
+                            0.872
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3349
+                      ]
+                }
+          ],
+          "attribution": "Morpurgo, Michael. I Believe in Unicorns. London: Walker Books, 2006. As printed in the SEC Junior Cycle English 2018 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level, pp.11-12 — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q6", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-5"], conceptId: "jc-english-think-little-match-girl-was-unicorn",
+    section: "B", questionRef: "2018 OL Q6",
+    questionText: "Why do you think The Little Match Girl was the unicorn lady’s most precious book? Explain your answer.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Candidates should offer a view as to why the book was the unicorn lady’s most precious book. Better responses will show an appreciation of the events described in the text. Candidates are not expected to understand the broader context of the memory that she relates. Reward focus and clarity. Reward well-developed and coherent responses. Reward the use of supporting evidence.",
+                            "Indicative material:",
+                            "• It reminds her of her father",
+                            "• It represents an act of courage by her father",
+                            "• The physical punishment he experienced in retrieving the book",
+                            "• It represents good vs bad",
+                            "• Candidates may be able to contextualise the memory or may not",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate provides a clear explanation as to why the book is precious to the unicorn lady",
+                                        "• Ideas well developed",
+                                        "• Uses supporting evidence effectively",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "I Believe in Unicorns",
+          "pages": [
+                8,
+                9
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0739,
+                            0.1425,
+                            0.9257,
+                            0.872
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3349
+                      ]
+                }
+          ],
+          "attribution": "Morpurgo, Michael. I Believe in Unicorns. London: Walker Books, 2006. As printed in the SEC Junior Cycle English 2018 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level, pp.12-13 — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q7", topicId: "jc-english-2-1", conceptId: "jc-english-tomas-tells-loved-free-time-explain",
+    section: "B", questionRef: "2018 OL Q7",
+    questionText: "Tomas tells us that he loved his free time. Explain how you like to spend your free time.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect a broad range of responses to this task. Candidates are free to suggest any activity – or lack of activity – that they wish but they are expected to explain the reasons for their choice. The suggestion may be a social interaction. Reward evidence of real engagement with what is described. Reward clarity and fluency of expression. Reward well developed and coherent responses.",
+                            "Indicative material:",
+                            "• Candidates might discuss",
+                            "- Sports they participate in",
+                            "- Hobbies",
+                            "- Clubs / organisations they belong to",
+                            "- Spending time with friends / family",
+                            "- Solitary activities",
+                            "• Reward enthusiasm",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate gives a clear account of how he /she likes to spend his / her spare time",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Appropriate personal register – sense of enthusiasm",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Some flaws in expression – unconvincing",
+                                        "• Some sense of appropriate register",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• Many flaws in expression",
+                                        "• Little sense of appropriate register",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section B",
+          "title": "I Believe in Unicorns",
+          "pages": [
+                8,
+                9
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0739,
+                            0.1425,
+                            0.9257,
+                            0.872
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.0739,
+                            0.0678,
+                            0.9257,
+                            0.3349
+                      ]
+                }
+          ],
+          "attribution": "Morpurgo, Michael. I Believe in Unicorns. London: Walker Books, 2006. As printed in the SEC Junior Cycle English 2018 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level, pp.13-15 — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q8", topicId: "jc-english-1-1", conceptId: "jc-english-name-novel-short-story",
+    section: "B", questionRef: "2018 OL Q8(a)–(f)",
+    stem: "Read parts (c), (d), (e) and (f) below and then choose a novel or a short story you have studied.",
+    questionText: "(a) Name of novel or short story:\n(b) Author:\n(c) If you could ask a character from your chosen text an interesting question about something he or she did, what would the question be? Name of character:\nWhat is the interesting question you would ask?\n(d) What answer do you think the character would give? You may answer as the character.\n(e) Would you like to have this character as a friend? Give a reason for your answer.\n(f) If you could add a completely new character to the novel or short story you have chosen, what would that character be like and what would he or she do? Explain your answer.",
+    totalMarks: 25,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-1",
+                      "label": "Name of novel or short story",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(a) Name of novel or short story:"
+                      ]
+                },
+                {
+                      "id": "b-1",
+                      "label": "Author",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(b) Author:"
+                      ]
+                },
+                {
+                      "id": "c-impression",
+                      "label": "Mark",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,2,3,4],
+                      "guidance": [
+                            "Candidates should suggest a question that they could ask their named character. The question should be linked to the text and not a generic question. Reward engagement with the word ‘interesting’ in the context of the chosen text."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Very Good Attempt",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable Attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor Attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of No Merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "d-impression",
+                      "label": "Mark",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,2,3,4],
+                      "guidance": [
+                            "(d) What answer do you think the character would give? You may answer as the character.",
+                            "Candidates should suggest an answer that their named character would give. The answer should be linked to the text. Reward evidence of knowledge of the chosen text. Reward engagement with the word ‘interesting’ in the context of the chosen text."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Very Good Attempt",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Reasonable Attempt",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor Attempt",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Attempt of No Merit",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "e-impression",
+                      "label": "Mark by impression Ex 7",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": [
+                            "(e) Would you like to have this character as a friend? Give a reason for your answer.",
+                            "Candidates are free to answer on either side of the question. They should give a reason for their preference. Better responses will link to how a character behaves or what a character does / believes / expresses in the text. Allow for differing interpretations of characters’ qualities. Reward clarity, focus, the development of ideas and the use of supporting evidence."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [6,7],
+                                  "guidance": [
+                                        "• Candidate gives clear reasons as to whether or not they would like to have the character as a friend",
+                                        "• Response is well developed and grounded in the text",
+                                        "• Clear and lively expression",
+                                        "• Writing well organised"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [3,4,5],
+                                  "guidance": [
+                                        "• Response loses focus on task",
+                                        "• Grounded in the text to some extent",
+                                        "• Some flaws in expression",
+                                        "• Writing organised in some respects"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the question",
+                                        "• Little or no grounding in the text",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "f-impression",
+                      "label": "Mark by impression Ex 8",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": [
+                            "(f) If you could add a completely new character to the novel or short story you have chosen, what would that character be like and what would he or she do? Explain your answer.",
+                            "Candidate are free to suggest any character or character type as an addition to their chosen text.",
+                            "They may suggest an existing character from another text or create a new character. They may suggest a celebrity figure. Better responses will justify their suggestion with reference to events in the text. Reward originality and evidence of critical thinking. Reward clarity, focus and the development of ideas."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "• Candidate suggests a character to add to the story giving clear reasons for their suggestion",
+                                        "• Response is detailed",
+                                        "• Response is grounded in the text",
+                                        "• Clear and lively expression",
+                                        "• Writing well organised"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "• Response loses focus on task",
+                                        "• loses connection with the text",
+                                        "• Some flaws in expression",
+                                        "• Writing organised in some respects"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• No meaningful connection with the text",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b), (c), (d), (e) and (f) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, and (c), (d), (e) and (f) each go in one band of their own grid.",
+                "(c) and (d): The scheme marks this answer on the table it prints: pick the one row that fits your whole answer.",
+                "(e) and (f): The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level, p.16 — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q9", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-6"], conceptId: "jc-english-study-advertisement-camping-equipment-shown-above",
+    section: "C", questionRef: "2018 OL Q9",
+    questionText: "Study the advertisement for camping equipment shown above. Why do you think the phrase ENJOY FREEDOM is used in this advertisement? Explain your answer.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidates to analyse the link between the phrase, the notion of freedom and aspects of the image. They may talk about the phrase as an effective advertising slogan. Candidates should explore more than one reason in response. Reward focus, development of ideas and coherence.",
+                            "Indicative material:",
+                            "• The image shows a person who is enjoying freedom",
+                            "• She looks completely happy",
+                            "• Unrestricted – no ties",
+                            "• Free to go where she wants",
+                            "• Camping in the outdoors is very free",
+                            "• It’s very positive",
+                            "• It links with the imagery – open landscape",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate gives clear reasons why the phrase ENJOY FREEDOM is used",
+                                        "• Uses aspects of the image to support thinking",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Some support / reference to the image",
+                                        "• Some flaws in expression – unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• Limited engagement with the image",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Section C",
+          "title": "advertisement for camping equipment",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.0773,
+                            0.1425,
+                            0.6552,
+                            0.4347
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2018 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level, p.17 — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q10", topicId: "jc-english-2-1", conceptId: "jc-english-picture-picture-show-people-enjoying-two",
+    section: "C", questionRef: "2018 OL Q10",
+    questionText: "Picture A and Picture B show people enjoying two different types of freedom. Write a descriptive paragraph based on one of the two pictures below.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 10",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Expect candidate to write a descriptive paragraph based on one of the two pictures provided. Reward responses that show skill in descriptive writing and a knowledge of language techniques that enhance a piece of descriptive writing. Candidates are not required to tell a story though they are free to offer elements of plot. Reward fluency of writing / quality of expression and coherence.",
+                            "Indicative material:",
+                            "• Many techniques could be employed",
+                            "- Imagery",
+                            "- Metaphor / simile",
+                            "- Assonance /alliteration",
+                            "- Sibilance",
+                            "- Onomatopoeia",
+                            "- Personification",
+                            "• Use of descriptive adjectives / adverbs",
+                            "• Creation of mood / atmosphere",
+                            "• Addition of character",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "• Candidate writes an imaginative descriptive paragraph",
+                                        "• Candidate shows an awareness of good descriptive writing skills",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [6,7,8],
+                                  "guidance": [
+                                        "• Some loss of focus on the task - unconvincing",
+                                        "• Some flaws in expression – unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5],
+                                  "guidance": [
+                                        "• Shows limited understanding of the task",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Picture A and Picture B",
+          "title": "Picture A and Picture B",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.0739,
+                            0.1456,
+                            0.9257,
+                            0.8496
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2018 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level, pp.18-19 — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q11", topicId: "jc-english-2-0", conceptId: "jc-english-classmates-going-travel-along-part-wild",
+    section: "C", questionRef: "2018 OL Q11",
+    questionText: "You and your classmates are going to travel along part of The Wild Atlantic Way* next weekend. You all meet at break time to try to decide whether to camp or to stay in hotels. You know what you would prefer to do. Write out the talk you would give to persuade your classmates to agree with you.\n\n*The Wild Atlantic Way is a route along the west coast of Ireland that is popular with tourists.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to outline their preference in the case above. Candidates are free to choose either of the two options or a combination of the two. Candidates are free to cover any / all parts of the route. Expect candidates to write a talk. Expect some development of thought. Reward clear and coherent explanations. Reward sustained focus on the task. Better responses will show some knowledge of persuasive techniques of language.",
+                            "Indicative material:",
+                            "• Prefer the comfort of a hotel",
+                            "• Will be exhausted after the day’s activities",
+                            "• Hotels have food / bars / leisure centres",
+                            "• Hotels are too expensive",
+                            "• Camping is too arduous",
+                            "• Would have to carry all the camping gear",
+                            "• Prefer the wildness / freedom of camping – more in the spirit of the route",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate outlines clear arguments in favour of one of the options",
+                                        "• Original content / clever ideas",
+                                        "• Ideas well developed",
+                                        "• Good appreciation of persuasive register",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Limited development",
+                                        "• Some appreciation of persuasive register",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• Ideas undeveloped",
+                                        "• Some appreciation of persuasive register",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q12", topicId: "jc-english-2-3", conceptId: "jc-english-rewrite-passage-adding-capital-letters-full",
+    section: "C", questionRef: "2018 OL Q12",
+    questionText: "Rewrite the following passage adding capital letters, full stops and inverted commas where necessary.\n\ndavid walliams published his first book, The Boy in the Dress in 2008 Since then he has written many more books, some of which were illustrated by quentin blake",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q12-1", kind: "criterion", verbatim: "David Walliams — Capital Letters", marks: 1 },
+    { id: "q12-2", kind: "criterion", verbatim: "“The Boy in the Dress” — Inverted Commas", marks: 1 },
+    { id: "q12-3", kind: "criterion", verbatim: "…in 2008. — Full Stop", marks: 1 },
+    { id: "q12-4", kind: "criterion", verbatim: "Quentin Blake — Capital Letters", marks: 1 },
+    { id: "q12-5", kind: "criterion", verbatim: "Quentin Blake. — Full Stop", marks: 1 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level, pp.20-21 — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q13", topicId: "jc-english-1-2", conceptId: "jc-english-title-play",
+    section: "D", questionRef: "2018 OL Q13(a)–(e)",
+    stem: "Choose a moment in a play you have studied when something important happens.",
+    questionText: "(a) Title of play:\n(b) Name of playwright:\n(c) What happens at your chosen moment? Give your answer in one sentence.\n(d) Why is it important? Explain your answer.\n(e) Imagine you are directing a performance of the play and you have the freedom to stage your chosen moment in any way you like. Explain what you would do to make the moment interesting for the audience.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-1",
+                      "label": "Title of play",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(a) Title of play:"
+                      ]
+                },
+                {
+                      "id": "b-1",
+                      "label": "Name of playwright",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "(b) Name of playwright:"
+                      ]
+                },
+                {
+                      "id": "c-impression",
+                      "label": "Mark by impression Ex 5",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": [
+                            "(c) What happens at your chosen moment? Give your answer in one sentence.",
+                            "Expect a clear and simple description of the chosen moment. Expect a proper sentence."
+                      ]
+                },
+                {
+                      "id": "d-impression",
+                      "label": "Mark by impression Ex 5",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": [
+                            "(d) Why is it important? Explain your answer.",
+                            "Expect a clear explanation of the importance of the chosen moment."
+                      ]
+                },
+                {
+                      "id": "e-impression",
+                      "label": "Mark by impression Ex 8",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": [
+                            "(e) Imagine you are directing a performance of the play and you have the freedom to stage your chosen moment in any way you like. Explain what you would do to make the moment interesting for the audience.",
+                            "Candidates should suggest what they would do in directing their chosen moment in order to make it interesting for the audience. Reward knowledge of stagecraft. Candidates may make a number of suggestions or develop fewer suggestions in greater detail. Reward candidates who explain the impact of the choice they make in relation to the performance. Reward sustained focus, clarity, development and coherence.",
+                            "Indicative material:",
+                            "• Candidates could make suggestions in the areas of",
+                            "- Set design",
+                            "- Costumes",
+                            "- Sound effects",
+                            "- Other effects",
+                            "- Lighting",
+                            "- Acting performance",
+                            "• Expect better responses to explore the impact of their suggestions on staging",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "• Candidate outlines what they would do in staging their chosen moment to make it interesting for the audience",
+                                        "• Candidates shows a good awareness of stagecraft",
+                                        "• Clear and lively expression",
+                                        "• Writing well organised"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "• Response loses focus on task",
+                                        "• Candidates shows some awareness of stagecraft",
+                                        "• Grounded in the text to some extent",
+                                        "• Some flaws in expression",
+                                        "• Writing organised in some respects"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the question",
+                                        "• Candidates shows little awareness of stagecraft",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b), (c), (d) and (e) ask about what you name in (a). Mark each part on its own: the names in (a) earn their own marks, (c) gets one mark out of 5, (d) gets one mark out of 5, and (e) goes in one band of its own grid.",
+                "(c) and (d): The scheme marks this answer by impression, out of the marks it prints, and prints no grid of bands: give your whole answer one mark. Its indicative material is examples of what can earn credit, not a checklist.",
+                "(e): The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "JC002GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Ordinary Level, p.22 — © State Examinations Commission.",
+    id: "jc-english-2018-ol-q14", topicId: "jc-english-2-1", conceptId: "jc-english-writing-play-called-freedom-write-conversation",
+    section: "D", questionRef: "2018 OL Q14",
+    questionText: "You are writing a play called ‘Freedom’. Write a conversation that takes place in the opening scene of the play, featuring the characters from one of the pictures below. In the conversation your characters should discuss how they would like to enjoy the freedom of summer.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to write a dialogue featuring one of the couples in the given pictures. The dialogue should focus on enjoying the freedom of summer. Reward originality, effective writing and an awareness of register. Reward coherence and structure. Candidates may take a variety of approaches to writing the conversation. They are not required to write a complete piece but they may introduce aspects of plot. Candidates are free to introduce additional aspects of staging in their responses."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate writes an engaging conversation where the topic is enjoying the freedom of summer",
+                                        "• Original content / clever ideas",
+                                        "• Good appreciation of appropriate register",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Some appreciation of appropriate register",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• Ideas undeveloped",
+                                        "• Some appreciation of persuasive register",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Picture A, Picture B and Picture C",
+          "title": "Picture A, Picture B and Picture C",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.0739,
+                            0.1675,
+                            0.9257,
+                            0.403
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2018 Ordinary Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
 ];

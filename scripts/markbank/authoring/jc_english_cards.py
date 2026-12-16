@@ -245,8 +245,9 @@ def build(year, crops_dir=None):
             if 'cuts' in spec:
                 # 2022 HL Q7's poster fills page 16 under the question's own words, and its six film images and
                 # table fill page 17: each cut is [page, top, foot], so no other question's words come with it
-                src = {'regions': [{'p': p, 'y0': y0, 'y1': y1, 'w': pages[p - 1]['w'], 'h': pages[p - 1]['h']}
-                                   for p, y0, y1 in spec['cuts']]}
+                # 2018 OL Q9's advertisement sits beside a rough-work box: a cut may also name its left and right
+                src = {'regions': [{'p': p, 'y0': y0, 'y1': y1, 'w': pages[p - 1]['w'], 'h': pages[p - 1]['h'],
+                                    'x': tuple(x) or (50, 545)} for p, y0, y1, *x in spec['cuts']]}
             if 'inQuestion' in spec and 'cuts' not in spec:
                 # 2022 OL Q12 prints its poem ("Books") inside the question, under one line of instruction and
                 # beside a picture: the poem and the picture are the source, cut from the question's own lines
@@ -260,7 +261,8 @@ def build(year, crops_dir=None):
             ack = spec['ack'] and ack_for(ack_lines, spec['ack'], spec.get('ackKind', 'text'))  # 2023 OL credits its poster under Images only
             if ack is None and spec['ack'] is not None:
                 refusals.append(f'{address}: no acknowledgement printed for {spec["ack"]}')
-            regions = [{'p': r['p'], 'r': region((50, r['y0'] + 4, 545, r['y1']), r['w'], r['h'])} for r in src['regions']]  # 2 above: never the furniture line
+            regions = [{'p': r['p'], 'r': region((r.get('x', (50, 545))[0], r['y0'] + 4, r.get('x', (50, 545))[1], r['y1']),
+                                                 r['w'], r['h'])} for r in src['regions']]  # 2 above: never the furniture line
             return {
                 'kind': spec['kind'], 'label': spec['label'], 'title': spec['title'],
                 # 2019 OL Q14 cuts its bold sentence and its table from one page: the page is listed once
@@ -305,7 +307,11 @@ def build(year, crops_dir=None):
                     if rng and not rng.group(1) <= address.rsplit('-', 1)[-1] <= rng.group(2):
                         stem = None  # 2023 HL Q6: the tick instruction is for (a) to (c); (d) and (e) are not its
                     pieces = [question_text] + ([stem] if stem else [])
-                    if stem and any(len(' '.join(p_['text']).strip()) < 8 for p_ in q['parts']):
+                    # not for a joined question: its card prints the instruction once above the parts, and an
+                    # instruction that names parts ("Read parts (c), (d), (e) and (f) below", 2018 OL Q8, beside
+                    # (b) "Author:") repeated in every part reads as six more part letters
+                    if stem and q['n'] not in cfg.get('joined', []) and any(
+                            len(' '.join(p_['text']).strip()) < 8 for p_ in q['parts']):
                         # The part prints one word under the question's instruction (2026 OL Q3(a) "Almost"): a
                         # word alone does not stand as a question, so the card carries the instruction above it,
                         # as the paper does, for every part of that question alike.
@@ -392,6 +398,10 @@ def build(year, crops_dir=None):
                         refusals.append(f'{cid} ticked option: not found on the scheme: {a["tick"][:90]!r}')
                     # The session screen shows printed options only on French cards, so the options also stand
                     # in the question's words, one to a line, as the paper prints them under the ask.
+                    # 2018 HL Q7 prints both words in its sentence ("there / their") for the student to ring one: the
+                    # card draws the two words as its options, like a tick box, and its note says the scheme circles
+                    if (part or {}).get('circled'):
+                        CIRCLED.add(cid)
                     base['questionText'] = base['questionText'] + '\n' + '\n'.join(opts)
                     card = dict(base, kind='question', questionChoices=opts, totalMarks=each,
                                 tariffModel={'kind': 'fixed'},
@@ -466,6 +476,9 @@ def build(year, crops_dir=None):
                             lifted(line, 'scheme', f'{cid} indicative')
                         lines += [a['indicativeHead']] + a['indicative']
                     label_line = imp or 'Mark'
+                    if re.fullmatch(r'\(\d+ marks?\)', label_line):
+                        label_line = 'Mark'  # 2018 OL Q4(c) prints only "(3 marks)": no line to name the mark
+                    label_line = re.sub(rf'\s*\({ex} marks?\)$', '', label_line)  # 2018 OL "Mark by impression Ex 10 (10 marks)": the price again
                     table = all(len(b['marks']) == 1 for b in bands)
                     own = ('The scheme marks this answer on the table it prints: pick the one row that fits your whole answer.'
                            if table else
@@ -686,6 +699,7 @@ def appendix_lines(doc, n):
 
 LEADS = {}  # card id -> (the lead-in printed above the part's label, the part's own words)
 TICK_LEADS = {}  # unpriced tick part's card id -> the part as the scheme reprints it above its ticked option
+CIRCLED = set()  # card ids of parts the student answers by ringing one of two printed words (2018 HL Q7)
 
 
 def header_pictures(q, pages):
@@ -708,7 +722,7 @@ def header_pictures(q, pages):
 
 
 TICK_NOTE = ('One card for the whole question: the scheme prints {marks} marks for Question {n} and no mark for each '
-             'part. Check your answers against the ticked answers, then give the question one mark out of {marks}.')
+             'part. Check your answers against the {how} answers, then give the question one mark out of {marks}.')
 
 
 def join_ticks(cards, leaves_out, n, year, tok, marks):
@@ -719,6 +733,7 @@ def join_ticks(cards, leaves_out, n, year, tok, marks):
     parts = [c for c in cards if c['id'].startswith(prefix)]
     labels = [c['id'][len(prefix):] for c in parts]
     first = parts[0]
+    circled = any(c['id'] in CIRCLED for c in parts)
     topics = list(dict.fromkeys([c['topicId'] for c in parts] + [t for c in parts for t in c.get('additionalTopicIds', [])]))
     joined = {k: v for k, v in first.items() if k not in ('rows', 'tariffModel', 'questionChoices', 'additionalTopicIds')}
     joined.update({
@@ -734,7 +749,8 @@ def join_ticks(cards, leaves_out, n, year, tok, marks):
                                  'guidance': [x for l, c in zip(labels, parts) for x in
                                               ([f"({l}) {TICK_LEADS[c['id']]}"] if TICK_LEADS.get(c['id']) else [])
                                               + [c['rows'][0]['verbatim']]]}],
-                   'practiceNotes': [TICK_NOTE.format(marks=marks, n=n)]},
+                   # 2018 HL Q7's scheme rings its answers ("circle the one homophone that is correct")
+                   'practiceNotes': [TICK_NOTE.format(marks=marks, n=n, how='circled' if circled else 'ticked')]},
         'schemePages': sorted({p for c in parts for p in c.get('schemePages', [])}), 'topicId': topics[0],
         'qa': dict(first['qa'], gates=first['qa']['gates'] + ['parts-joined']),
     })

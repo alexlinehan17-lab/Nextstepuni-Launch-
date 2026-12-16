@@ -572,5 +572,100 @@
         "q15": ["jc-english-2-1", null, "the opening paragraph of a story called ‘Show Me Some Respect’"]
       }
     }
+  },
+  "2018": {
+    "higher": {
+      "sources": {
+        "A": {"label": "Section A", "title": "Factitious", "ack": "by:Ahmed", "kind": "source-text", "cuts": [[3, 118, 760]]},
+        "E": {"label": "Section A", "title": "At first glance… Why did the elephant cross the road?", "ack": "by:Wallace", "kind": "source-text", "cuts": [[6, 92, 728]]},
+        "X": {"label": "Question 7", "title": "The first example has been completed for you.", "ack": null, "kind": "source-illustration", "cuts": [[16, 556, 584, 78, 390]]},
+        "P": {"label": "Section C", "title": "Seeing and Believing", "ack": "by:Romond", "kind": "source-text", "cuts": [[22, 76, 528]]}
+      },
+      "uses": {
+        "A": ["q1", "q2-a", "q2-b", "q2-c", "q2-d", "q2-e"],
+        "E": ["q3", "q4"],
+        "X": ["q7-b", "q7-c", "q7-d", "q7-e", "q7-f"],
+        "P": ["q9"]
+      },
+      "pictures": {
+        "q6": {"label": "Picture A and Picture B", "title": "Picture A and Picture B", "ack": "p.15"}
+      },
+      "notCarried": {},
+      "joined": [8], "foci": {},
+      "filing": {
+        "q1": ["jc-english-1-0", null, "why the game Factitious was developed and whether it is useful to young people, from the printed article"],
+        "q2-a": ["jc-english-1-0", null, "word meaning in the printed article"],
+        "q2-b": ["jc-english-1-0", null, "word meaning in the printed article"],
+        "q2-c": ["jc-english-1-0", null, "word meaning in the printed article"],
+        "q2-d": ["jc-english-1-0", null, "word meaning in the printed article"],
+        "q2-e": ["jc-english-1-0", null, "word meaning in the printed article"],
+        "q3": ["jc-english-1-0", "jc-english-1-5", "whether the writer of the printed article uses language effectively to convey her views"],
+        "q4": ["jc-english-2-0", null, "a debate speech on the motion about wild animals in circuses"],
+        "q5": ["jc-english-1-1", null, "how a studied novel shaped the student’s understanding of people and human behaviour"],
+        "q6": ["jc-english-2-1", null, "a descriptive passage introducing a story’s character from one of two printed pictures"],
+        "q7-b": ["jc-english-2-3", null, "homophones: ring the correct word in a printed sentence"],
+        "q7-c": ["jc-english-2-3", null, "homophones: ring the correct word in a printed sentence"],
+        "q7-d": ["jc-english-2-3", null, "homophones: ring the correct word in a printed sentence"],
+        "q7-e": ["jc-english-2-3", null, "homophones: ring the correct word in a printed sentence"],
+        "q7-f": ["jc-english-2-3", null, "homophones: ring the correct word in a printed sentence"],
+        "q8-a": ["jc-english-1-2", null, "two moments of conflict in a studied Shakespearean play"],
+        "q8-b": ["jc-english-1-2", null, "the student’s view of one moment of conflict chosen in part (a)"],
+        "q9": ["jc-english-1-3", null, "what makes the printed poem ‘Seeing and Believing’ suitable for dramatisation"]
+      }
+    },
+    "ordinary": {
+      "sources": {
+        "A": {"label": "Section A", "title": "Getting Dressed", "ack": "by:McNish", "kind": "source-text"},
+        "B": {"label": "Section B", "title": "I Believe in Unicorns", "ack": "by:Morpurgo", "kind": "source-text"},
+        "C": {"label": "Section C", "title": "advertisement for camping equipment", "ack": "p.15", "ackKind": "image", "kind": "source-illustration", "cuts": [[15, 122, 360, 52, 384]]}
+      },
+      "uses": {
+        "A": ["q1", "q2", "q3"],
+        "B": ["q5-a", "q5-b", "q5-c", "q5-d", "q6", "q7"],
+        "C": ["q9"]
+      },
+      "pictures": {
+        "q10": {"label": "Picture A and Picture B", "title": "Picture A and Picture B", "ack": "p.16", "above": 32},
+        "q14": {"label": "Picture A, Picture B and Picture C", "title": "Picture A, Picture B and Picture C", "ack": "p.23"}
+      },
+      "notCarried": {
+        "q7": "The “FREE TIME” picture beside the question’s rough-work box (page 11) decorates it; the question asks how the student likes to spend their own free time.",
+        "q12": "The cover of The Boy in the Dress beside the answer lines (page 19) decorates it; the passage to punctuate is on the card."
+      },
+      "joined": [4, 8, 13], "foci": {},
+      "filing": {
+        "q1": ["jc-english-1-3", null, "how the poet and her daughter dress, from the printed poem ‘Getting Dressed’"],
+        "q2": ["jc-english-1-3", null, "why the poet in the printed poem feels ‘caged’"],
+        "q3": ["jc-english-2-1", null, "the student’s own view: are young people today free to dress as they wish"],
+        "q4-a": ["jc-english-1-3", null, "names a studied poem in which the poet expresses a feeling"],
+        "q4-b": ["jc-english-1-3", null, "names the poet of the chosen studied poem"],
+        "q4-c": ["jc-english-1-3", null, "what the poet of the chosen poem was feeling"],
+        "q4-d": ["jc-english-1-3", null, "why the poet of the chosen poem was feeling that way"],
+        "q4-e": ["jc-english-1-3", null, "whether the chosen poem’s title is a good one"],
+        "q4-f": ["jc-english-1-3", null, "whether the student liked or disliked the chosen poem"],
+        "q5-a": ["jc-english-1-0", null, "Tomas’s age, from the printed extract"],
+        "q5-b": ["jc-english-1-0", null, "why Tomas did not like school, from the printed extract"],
+        "q5-c": ["jc-english-1-0", null, "the false statement about the printed extract"],
+        "q5-d": ["jc-english-1-0", null, "why Tomas was frightened to read on the unicorn, from the printed extract"],
+        "q6": ["jc-english-1-0", "jc-english-1-5", "why The Little Match Girl was the unicorn lady’s most precious book"],
+        "q7": ["jc-english-2-1", null, "how the student likes to spend their own free time"],
+        "q8-a": ["jc-english-1-1", null, "names a studied novel or short story"],
+        "q8-b": ["jc-english-1-1", null, "names the author of the chosen text"],
+        "q8-c": ["jc-english-1-1", null, "a question to put to a character in the chosen text"],
+        "q8-d": ["jc-english-1-1", null, "the character’s answer to that question"],
+        "q8-e": ["jc-english-1-1", null, "whether the student would like the character as a friend"],
+        "q8-f": ["jc-english-1-1", null, "a completely new character added to the chosen text"],
+        "q9": ["jc-english-1-0", "jc-english-1-6", "why the printed camping advertisement uses the phrase ENJOY FREEDOM"],
+        "q10": ["jc-english-2-1", null, "a descriptive paragraph based on one of two printed pictures of freedom"],
+        "q11": ["jc-english-2-0", null, "a talk persuading classmates to camp or stay in hotels on the Wild Atlantic Way"],
+        "q12": ["jc-english-2-3", null, "capital letters, full stops and inverted commas in a printed passage"],
+        "q13-a": ["jc-english-1-2", null, "names a studied play with an important moment"],
+        "q13-b": ["jc-english-1-2", null, "names the playwright of the chosen play"],
+        "q13-c": ["jc-english-1-2", null, "what happens at the chosen moment, in one sentence"],
+        "q13-d": ["jc-english-1-2", null, "why the chosen moment is important"],
+        "q13-e": ["jc-english-1-2", null, "staging the chosen moment as its director"],
+        "q14": ["jc-english-2-1", null, "an opening-scene conversation for a play called ‘Freedom’, from one of three printed pictures"]
+      }
+    }
   }
 }
