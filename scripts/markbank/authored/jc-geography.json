@@ -1,0 +1,4752 @@
+[
+ {
+  "id": "jc-geography-2026-cl-q1-a-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)(i)",
+  "topicId": "jc-geography-2-1",
+  "conceptId": "jc-geography-year-did-production-begin-tara-mines",
+  "questionText": "In what year did production begin in Tara mines?",
+  "stem": "Read the article below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "Boliden Tara Mines",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.134,
+      0.119,
+      0.912,
+      0.374
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1977",
+    "kind": "point",
+    "verbatim": "1977",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q1-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)(ii)",
+  "topicId": "jc-geography-2-1",
+  "conceptId": "jc-geography-many-tonnes-ore-can-be-extracted",
+  "questionText": "How many tonnes of ore can be extracted every year?",
+  "stem": "Read the article below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "Boliden Tara Mines",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.134,
+      0.119,
+      0.912,
+      0.374
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-6-million-tonnes",
+    "kind": "point",
+    "verbatim": "2.6 (million tonnes)",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q1-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)(iii)",
+  "topicId": "jc-geography-2-1",
+  "conceptId": "jc-geography-reason-mine-temporarily-closed-july-2023",
+  "questionText": "State one reason why the mine temporarily closed in July 2023 mentioned in the article above.",
+  "stem": "Read the article below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "Boliden Tara Mines",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.134,
+      0.119,
+      0.912,
+      0.374
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "example-mentioned-article",
+    "kind": "anyN",
+    "verbatim": "One example mentioned in the article",
+    "marks": 2,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Fall in zinc prices",
+      "increase in its energy costs"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q1-a-iv",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)(iv)",
+  "topicId": "jc-geography-2-2",
+  "conceptId": "jc-geography-mining-example-economic-sectors",
+  "questionText": "Mining is an example of which of the following economic sectors?\nTick (✓) the correct box.\nPrimary\nSecondary\nTertiary",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "primary",
+    "kind": "point",
+    "verbatim": "Primary",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q1-a-v",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)(v)",
+  "topicId": "jc-geography-2-3",
+  "conceptId": "jc-geography-rocks-example-natural-resource",
+  "questionText": "Rocks are an example of a natural resource.\nDefine the term natural resource.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-definition",
+    "kind": "anyN",
+    "verbatim": "Valid definition",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q1-b-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(b)(i)",
+  "topicId": "jc-geography-2-2",
+  "conceptId": "jc-geography-factor-influenced-location-mine-circled-at",
+  "questionText": "Briefly explain one factor that influenced the location of the mine, circled at A on the map extract.",
+  "stem": "Examine the map extract below showing Navan.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP EXTRACT",
+   "title": "Map extract showing Navan",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.139,
+      0.094,
+      0.904,
+      0.406
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "factor-named-valid-points",
+    "kind": "anyN",
+    "verbatim": "One factor named with two valid points of explanation",
+    "marks": 6,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    },
+    "contextNote": "N2 + VP2 + VP2\nNaming must be qualified"
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-geography-2-1"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q1-b-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(b)(ii)",
+  "topicId": "jc-geography-2-1",
+  "conceptId": "jc-geography-environmental-social-impact-exploiting-rocks",
+  "questionText": "Explain one environmental or one social impact of exploiting rocks.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "impact-named-valid-points",
+    "kind": "anyN",
+    "verbatim": "One impact named with two valid points of explanation",
+    "marks": 6,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    },
+    "contextNote": "One environmental or one social impact of exploiting rocks\nN2 + VP2 + VP2\nNaming must be qualified"
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q1-c-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(i)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-many-tonnes-lead-mined-2018",
+  "questionText": "How many tonnes of lead were mined in 2018?",
+  "stem": "Examine the chart below showing the production of zinc and lead in tonnes from 2018 to 2022 at Tara Mines and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "CHART",
+   "title": "Zinc and Lead Production, 2018 – 2022",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.091,
+      0.105,
+      0.909,
+      0.409
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "29-299",
+    "kind": "point",
+    "verbatim": "29,299",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-geography-2-1"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q1-c-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(ii)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-identify-trend-zinc-production-2018-2022",
+  "questionText": "Identify the trend for zinc production from 2018 to 2022.\nTick (✓) the correct box.\nIncreasing\nDecreasing",
+  "stem": "Examine the chart below showing the production of zinc and lead in tonnes from 2018 to 2022 at Tara Mines and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "CHART",
+   "title": "Zinc and Lead Production, 2018 – 2022",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.091,
+      0.105,
+      0.909,
+      0.409
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "decreasing",
+    "kind": "point",
+    "verbatim": "Decreasing",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-geography-2-1"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q1-c-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(iii)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-calculate-difference-tonnes-lead-mined-between",
+  "questionText": "Calculate the difference in tonnes of lead mined between 2018 and 2022.",
+  "stem": "Examine the chart below showing the production of zinc and lead in tonnes from 2018 to 2022 at Tara Mines and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "CHART",
+   "title": "Zinc and Lead Production, 2018 – 2022",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.091,
+      0.105,
+      0.909,
+      0.409
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1-945-tonnes",
+    "kind": "point",
+    "verbatim": "1,945 (tonnes)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-geography-2-1"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q1-c-iv",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(iv)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-total-amount-lead-zinc-mined-2022",
+  "questionText": "The total amount of lead and zinc mined in 2022 was greater than 250,000 tonnes.\nTick (✓) the correct box.\nTrue\nFalse",
+  "stem": "Examine the chart below showing the production of zinc and lead in tonnes from 2018 to 2022 at Tara Mines and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "CHART",
+   "title": "Zinc and Lead Production, 2018 – 2022",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.091,
+      0.105,
+      0.909,
+      0.409
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "false",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-geography-2-1"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q10-a-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2026 CL Q10(a)(i)",
+  "topicId": "jc-geography-0-3",
+  "conceptId": "jc-geography-images-best-matches-winter-landscape",
+  "questionText": "Which of the above images best matches a winter landscape? Tick (✓) the correct box.\nA\nB",
+  "stem": "Seasonal lakes can be found across Irish landscapes, especially in karst areas. These lakes fill with water in the winter and dry up during the summer.\nStudy the aerial photographs below showing the same location at different times of the year and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "AERIAL PHOTOGRAPHS",
+   "title": "Aerial photographs A and B: the same location at different times of the year",
+   "pages": [
+    27
+   ],
+   "regions": [
+    {
+     "p": 27,
+     "r": [
+      0.141,
+      0.198,
+      0.894,
+      0.372
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "b",
+    "kind": "point",
+    "verbatim": "B",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q10-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2026 CL Q10(a)(ii)",
+  "topicId": "jc-geography-1-1",
+  "conceptId": "jc-geography-sedimentary-rock-most-associated-karst-landscapes",
+  "questionText": "Name the sedimentary rock most associated with karst landscapes.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "limestone",
+    "kind": "point",
+    "verbatim": "Limestone",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q10-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2026 CL Q10(a)(iii)",
+  "topicId": "jc-geography-1-2",
+  "conceptId": "jc-geography-example-karst-landscape-have-studied",
+  "questionText": "Name one example of a karst landscape you have studied.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "burren",
+    "kind": "anyN",
+    "verbatim": "The Burren",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "The Burren"
+     ]
+    },
+    "contextNote": "Accept any valid example"
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q10-a-iv",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2026 CL Q10(a)(iv)",
+  "topicId": "jc-geography-1-2",
+  "conceptId": "jc-geography-type-weathering-associated-karst-landscapes",
+  "questionText": "State one type of weathering associated with karst landscapes.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-type-weathering",
+    "kind": "anyN",
+    "verbatim": "Valid type of weathering",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "Accept any valid type of weathering"
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q10-a-v",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2026 CL Q10(a)(v)",
+  "topicId": "jc-geography-1-2",
+  "conceptId": "jc-geography-circle-features-form-underground-karst-landscape",
+  "questionText": "Circle three features in the box below that form underground in a karst landscape.\nLimestone Pavement\nStalactite\nPillar\nSwallow Hole\nGrike\nStalagmite",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "stalactite",
+    "kind": "point",
+    "verbatim": "Stalactite",
+    "marks": 3
+   },
+   {
+    "id": "pillar",
+    "kind": "point",
+    "verbatim": "Pillar",
+    "marks": 3
+   },
+   {
+    "id": "stalagmite",
+    "kind": "point",
+    "verbatim": "Stalagmite",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q10-b",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2026 CL Q10(b)",
+  "topicId": "jc-geography-1-2",
+  "conceptId": "jc-geography-formation-underground-feature-found-karst-landscape",
+  "questionText": "Explain the formation of one underground feature found in a karst landscape. Use a labelled diagram to support your answer.",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "labelled-diagram",
+    "kind": "criterion",
+    "verbatim": "Labelled diagram",
+    "marks": 2,
+    "contextNote": "Diagram must be labelled to receive marks"
+   },
+   {
+    "id": "explanation-valid-points",
+    "kind": "anyN",
+    "verbatim": "Explanation: four valid points",
+    "marks": 8,
+    "openList": true,
+    "group": {
+     "claimMax": 4,
+     "perOption": 2,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "VP2 + VP2 + VP2 + VP2 + DG\nDo not award marks for surface features.\nFocus of question is formation"
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q2-a-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(a)(i)",
+  "topicId": "jc-geography-1-4",
+  "conceptId": "jc-geography-match-each-photographs-b-c-d",
+  "questionText": "Match each of the photographs A, B, C and D with the feature that best matches it in the table below.\nU-shaped valley\nSea arch\nTombolo\nDelta",
+  "stem": "Examine the photographs below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "PHOTOGRAPHS",
+   "title": "Photographs A, B, C and D",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.186,
+      0.121,
+      0.803,
+      0.439
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "d-u-shaped-valley",
+    "kind": "point",
+    "verbatim": "D – U Shaped Valley",
+    "marks": 2
+   },
+   {
+    "id": "c-sea-arch",
+    "kind": "point",
+    "verbatim": "C – Sea Arch",
+    "marks": 2
+   },
+   {
+    "id": "tombolo",
+    "kind": "point",
+    "verbatim": "A – Tombolo",
+    "marks": 2
+   },
+   {
+    "id": "b-delta",
+    "kind": "point",
+    "verbatim": "B – Delta",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q2-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(a)(ii)",
+  "topicId": "jc-geography-1-4",
+  "conceptId": "jc-geography-waterfall-formed-processes-deposition",
+  "questionText": "A waterfall is formed by the processes of deposition.\nTick (✓) the correct box.\nTrue\nFalse",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "false",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q2-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(a)(iii)",
+  "topicId": "jc-geography-1-4",
+  "conceptId": "jc-geography-levee-found-lower-course-river",
+  "questionText": "A levee is found in the lower course of a river.\nTick (✓) the correct box.\nTrue\nFalse",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "true",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q2-b",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(b)",
+  "topicId": "jc-geography-1-4",
+  "conceptId": "jc-geography-processes-erosion-form-coastal-feature-have",
+  "questionText": "Explain how the processes of erosion form one coastal feature that you have studied.\nUse a labelled diagram(s) in your answer.",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "labelled-diagram",
+    "kind": "criterion",
+    "verbatim": "Labelled diagram",
+    "marks": 2,
+    "contextNote": "Diagram must be labelled"
+   },
+   {
+    "id": "explanation-five-valid-points",
+    "kind": "anyN",
+    "verbatim": "Explanation: five valid points",
+    "marks": 10,
+    "openList": true,
+    "group": {
+     "claimMax": 5,
+     "perOption": 2,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "VP2 + VP2 + VP2 + VP2 + VP2 + DG"
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q2-c-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(c)(i)",
+  "topicId": "jc-geography-0-0",
+  "conceptId": "jc-geography-coastal-landforms-found-at-t-27",
+  "questionText": "Which of the following coastal landforms is found at T 27 76?\nTick (✓) the correct box.\nBeach\nSea stack",
+  "stem": "Examine the Ordnance Survey map and legend accompanying this paper and answer the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OS MAP",
+   "title": "Ordnance Survey map, supplied separately to this paper: the coast north of Arklow",
+   "pages": [
+    1
+   ],
+   "sourceLabel": "Map",
+   "regions": [
+    {
+     "p": 1,
+     "r": [
+      0.681,
+      0.3733,
+      0.9551,
+      0.8637
+     ]
+    }
+   ],
+   "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "beach",
+    "kind": "point",
+    "verbatim": "Beach",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q2-c-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(c)(ii)",
+  "topicId": "jc-geography-0-0",
+  "conceptId": "jc-geography-figure-grid-reference-golf-course-arklow",
+  "questionText": "Give a six-figure grid reference for the golf course in Arklow town.",
+  "stem": "Examine the Ordnance Survey map and legend accompanying this paper and answer the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OS MAP",
+   "title": "Ordnance Survey map, supplied separately to this paper: Arklow town",
+   "pages": [
+    1
+   ],
+   "sourceLabel": "Map",
+   "regions": [
+    {
+     "p": 1,
+     "r": [
+      0.5288,
+      0.6432,
+      0.9551,
+      0.8637
+     ]
+    }
+   ],
+   "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "t-249-723",
+    "kind": "point",
+    "verbatim": "T 249 723",
+    "marks": 4,
+    "contextNote": "Do not award marks for four figure grid references\nDo not award marks for grid references where the subzone letter is missing\nGrid references must be accurate"
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q2-c-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(c)(iii)",
+  "topicId": "jc-geography-0-0",
+  "conceptId": "jc-geography-measure-straight-line-distance-m11-motorway",
+  "questionText": "Measure the straight line distance of the M11 motorway, in kilometres, from T 279 830 to where it meets the train line at T 231 743.\nTick (✓) the correct box.\n10 kilometres\n11 kilometres\n12 kilometres",
+  "stem": "Examine the Ordnance Survey map and legend accompanying this paper and answer the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OS MAP",
+   "title": "Ordnance Survey map, supplied separately to this paper: the M11 motorway north of Arklow",
+   "pages": [
+    1
+   ],
+   "sourceLabel": "Map",
+   "regions": [
+    {
+     "p": 1,
+     "r": [
+      0.4327,
+      0.0436,
+      0.9551,
+      0.6489
+     ]
+    }
+   ],
+   "measurementRequired": true,
+   "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "SCALE",
+    "title": "The scale bar printed on the Ordnance Survey legend",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "regions": [
+     {
+      "p": 1,
+      "r": [
+       0.0252,
+       0.9146,
+       0.9827,
+       0.9999
+      ]
+     }
+    ],
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   },
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "10-kilometres",
+    "kind": "point",
+    "verbatim": "10 kilometres",
+    "marks": 5
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q3-a-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(a)(i)",
+  "topicId": "jc-geography-2-0",
+  "conceptId": "jc-geography-nearest-town-eruption",
+  "questionText": "Name the nearest town to the eruption.",
+  "stem": "Read the article below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "Lava Flows into an Icelandic Town",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.134,
+      0.112,
+      0.914,
+      0.33
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "grindavik",
+    "kind": "point",
+    "verbatim": "Grindavik",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q3-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(a)(ii)",
+  "topicId": "jc-geography-2-0",
+  "conceptId": "jc-geography-things-released-into-air-eruption",
+  "questionText": "Name two things that were released into the air from this eruption.",
+  "stem": "Read the article below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "Lava Flows into an Icelandic Town",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.134,
+      0.112,
+      0.914,
+      0.33
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-things",
+    "kind": "anyN",
+    "verbatim": "Any two things",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [],
+     "unlistedAnswersOnly": true
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q3-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(a)(iii)",
+  "topicId": "jc-geography-2-0",
+  "conceptId": "jc-geography-way-emergency-crews-tried-protect-town",
+  "questionText": "State one way emergency crews tried to protect the town from the eruption.",
+  "stem": "Read the article below and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "ARTICLE",
+   "title": "Lava Flows into an Icelandic Town",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.134,
+      0.112,
+      0.914,
+      0.33
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "emergency-crews-worked-build",
+    "kind": "point",
+    "verbatim": "Emergency crews worked to build a protective wall of dirt and rock.",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q3-a-iv",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(a)(iv)",
+  "topicId": "jc-geography-2-0",
+  "conceptId": "jc-geography-volcanic-activity-can-have-positive-negative",
+  "questionText": "Volcanic activity can have positive and negative impacts. Describe one positive impact of volcanic activity, with reference to an example you have studied.",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "impact-volcanic-activity-named",
+    "kind": "criterion",
+    "verbatim": "Impact of volcanic activity named",
+    "marks": 2,
+    "contextNote": "N2 + VP2 + VP2 + VP2 + EX\nValid positive impact only"
+   },
+   {
+    "id": "discussion-valid-points",
+    "kind": "anyN",
+    "verbatim": "Discussion with three valid points",
+    "marks": 6,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "options": [],
+     "unlistedAnswersOnly": true
+    }
+   },
+   {
+    "id": "example",
+    "kind": "criterion",
+    "verbatim": "Example",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q3-b",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(b)",
+  "topicId": "jc-geography-1-1",
+  "conceptId": "jc-geography-formation-igneous-rock-have-studied",
+  "questionText": "Name and describe the formation of one igneous rock that you have studied.",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-example",
+    "kind": "criterion",
+    "verbatim": "Valid Example",
+    "marks": 2,
+    "contextNote": "Accept any valid igneous rock"
+   },
+   {
+    "id": "description-valid-points",
+    "kind": "anyN",
+    "verbatim": "Description with four valid points",
+    "marks": 8,
+    "openList": true,
+    "group": {
+     "claimMax": 4,
+     "perOption": 2,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "VP2 + VP2 + VP2 + VP2\nAward marks for valid points linked to formation"
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q3-c-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(c)(i)",
+  "topicId": "jc-geography-1-0",
+  "conceptId": "jc-geography-terms-complete-paragraph",
+  "questionText": "Use the terms in the box to complete the paragraph below.\nPacific\nconvection currents\ndestructive\nvolcanic\nThe earth’s crust is broken into sections called plates. These plates move due to ____________. Boundaries where plates move towards each other are known as ____________ plate boundaries. The ____________ Ring of Fire is an area that experiences regular earthquake and ____________ activity.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "convection-currents",
+    "kind": "point",
+    "verbatim": "convection currents",
+    "marks": 2
+   },
+   {
+    "id": "destructive",
+    "kind": "point",
+    "verbatim": "destructive",
+    "marks": 2
+   },
+   {
+    "id": "pacific",
+    "kind": "point",
+    "verbatim": "Pacific",
+    "marks": 2
+   },
+   {
+    "id": "volcanic",
+    "kind": "point",
+    "verbatim": "volcanic",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q3-c-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(c)(ii)",
+  "topicId": "jc-geography-1-0",
+  "conceptId": "jc-geography-given-layer-earth-where-magma-found",
+  "questionText": "What is the name given to the layer of the earth where magma is found?\nTick (✓) the correct box.\nMantle\nCore\nCrust",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "mantle",
+    "kind": "point",
+    "verbatim": "Mantle",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q4-a",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)",
+  "topicId": "jc-geography-0-2",
+  "conceptId": "jc-geography-draw-sketch-map-arklow-area-space",
+  "questionText": "Draw a sketch map of the Arklow area in the space below by showing and labelling each of the following:\nThe coastline\nThe M11 Motorway\nA post office\nThe Avoca River\nThe built up area of Arklow south of the Avoca River",
+  "stem": "Examine the Ordnance Survey map of Arklow and the legend supplied separately to this paper and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "OS MAP",
+   "title": "Ordnance Survey map, supplied separately to this paper: Arklow",
+   "pages": [
+    1
+   ],
+   "sourceLabel": "Map",
+   "regions": [
+    {
+     "p": 1,
+     "r": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-marks-each-graded",
+    "kind": "criterion",
+    "verbatim": "Shown @ 2 marks each [Graded: 2/1/0]",
+    "marks": 10,
+    "contextNote": "3 marks for each of the five items\nAccept reasonable accuracy for showing",
+    "parts": [
+     {
+      "id": "coastline",
+      "verbatim": "The coastline",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "m11-motorway",
+      "verbatim": "The M11 Motorway",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "post-office",
+      "verbatim": "A post office",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "avoca-river",
+      "verbatim": "The Avoca River",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "built-up-area-arklow",
+      "verbatim": "The built up area of Arklow south of the Avoca River",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     }
+    ],
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "id": "labelled-1-mark-each",
+    "kind": "criterion",
+    "verbatim": "Labelled @ 1 mark each",
+    "marks": 5,
+    "contextNote": "If item shown incorrectly but labelled correctly, labelling mark can be awarded\nIf item not shown, no marks for labelling",
+    "parts": [
+     {
+      "id": "coastline",
+      "verbatim": "The coastline",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "m11-motorway",
+      "verbatim": "The M11 Motorway",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "post-office",
+      "verbatim": "A post office",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "avoca-river",
+      "verbatim": "The Avoca River",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "built-up-area-arklow",
+      "verbatim": "The built up area of Arklow south of the Avoca River",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q4-b-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)(i)",
+  "topicId": "jc-geography-0-3",
+  "conceptId": "jc-geography-largest-area-solar-farm-can-be",
+  "questionText": "The largest area of the solar farm can be found in which of the following locations on the aerial photograph above? Tick (✓) the correct box.\nCentre middleground\nRight foreground\nLeft background",
+  "stem": "Examine the aerial photograph and information below about the Coolyduff Solar Farm in Cork and answer the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "AERIAL PHOTOGRAPH",
+   "title": "The Coolyduff Solar Farm in Cork",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.134,
+      0.105,
+      0.911,
+      0.498
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "centre-middleground",
+    "kind": "point",
+    "verbatim": "Centre middleground",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q4-b-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)(ii)",
+  "topicId": "jc-geography-1-6",
+  "conceptId": "jc-geography-many-homes-powered-solar-farms-mentioned",
+  "questionText": "How many homes are powered by the solar farms mentioned above?",
+  "stem": "Examine the aerial photograph and information below about the Coolyduff Solar Farm in Cork and answer the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "AERIAL PHOTOGRAPH",
+   "title": "The Coolyduff Solar Farm in Cork",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.134,
+      0.105,
+      0.911,
+      0.498
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "3-000-homes",
+    "kind": "point",
+    "verbatim": "3,000 (homes)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q4-b-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)(iii)",
+  "topicId": "jc-geography-1-6",
+  "conceptId": "jc-geography-factor-influenced-location-solar-farm-aerial",
+  "questionText": "Briefly explain one factor that influenced the location of the solar farm on the aerial photograph.",
+  "stem": "Examine the aerial photograph and information below about the Coolyduff Solar Farm in Cork and answer the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "AERIAL PHOTOGRAPH",
+   "title": "The Coolyduff Solar Farm in Cork",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.134,
+      0.105,
+      0.911,
+      0.498
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 7,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "factor-named-valid-points",
+    "kind": "anyN",
+    "verbatim": "Factor named with two valid points of explanation",
+    "marks": 7,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      3,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    },
+    "contextNote": "N2 + VP3 + VP2\nFactor must be linked to solar farm shown in the photograph"
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q4-b-iv",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)(iv)",
+  "topicId": "jc-geography-1-6",
+  "conceptId": "jc-geography-benefit-using-solar-energy",
+  "questionText": "State one benefit of using solar energy.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "benefit-stated",
+    "kind": "anyN",
+    "verbatim": "One benefit stated",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "Accept valid benefit"
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q4-b-v",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)(v)",
+  "topicId": "jc-geography-1-6",
+  "conceptId": "jc-geography-solar-energy-example-renewable-energy",
+  "questionText": "Solar energy is one example of renewable energy.\nList two examples of non-renewable energy sources.",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-examples",
+    "kind": "anyN",
+    "verbatim": "Two valid examples",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "Accept valid examples"
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q4-c",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(c)",
+  "topicId": "jc-geography-2-1",
+  "conceptId": "jc-geography-large-scale-energy-projects-can-be",
+  "questionText": "Large scale energy projects can be met with opposition as well as support.\nExplain in detail one argument for and one argument against the development of a solar farm that local people may have.",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-argument-stated-valid",
+    "kind": "anyN",
+    "verbatim": "One valid argument for stated and two valid points of explanation",
+    "marks": 6,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    },
+    "contextNote": "N2 + VP2 + VP2"
+   },
+   {
+    "id": "valid-argument-against-stated",
+    "kind": "anyN",
+    "verbatim": "One valid argument against stated and two valid points of explanation",
+    "marks": 6,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    },
+    "contextNote": "N2 + VP2 + VP2"
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q5-a-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(a)(i)",
+  "topicId": "jc-geography-1-5",
+  "conceptId": "jc-geography-match-each-weather-charts-b-c",
+  "questionText": "Match each of the weather charts above A, B and C with the term that best matches it in the table below.\nTemperature\nCloud\nPressure",
+  "stem": "Examine each of the weather charts below and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "WEATHER CHARTS",
+   "title": "Weather charts A, B and C",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.091,
+      0.137,
+      0.899,
+      0.318
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "b-temperature",
+    "kind": "point",
+    "verbatim": "B – Temperature",
+    "marks": 2
+   },
+   {
+    "id": "c-cloud",
+    "kind": "point",
+    "verbatim": "C – Cloud",
+    "marks": 2
+   },
+   {
+    "id": "pressure",
+    "kind": "point",
+    "verbatim": "A – Pressure",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q5-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(a)(ii)",
+  "topicId": "jc-geography-1-5",
+  "conceptId": "jc-geography-given-lines-weather-map-join-places",
+  "questionText": "What is the name given to the lines on a weather map that join places of equal precipitation?\nTick (✓) the correct box.\nIsobars\nIsohyets",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "isohyets",
+    "kind": "point",
+    "verbatim": "Isohyets",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q5-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(a)(iii)",
+  "topicId": "jc-geography-1-5",
+  "conceptId": "jc-geography-isohels-lines-weather-map-join-places",
+  "questionText": "Isohels are the lines on a weather map that join places that experience the same amount of sunshine.\nTick (✓) the correct box.\nTrue\nFalse",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "true",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q5-b-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(b)(i)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-complete-graph-drawing-missing-bars-february",
+  "questionText": "Complete the graph above by drawing in the missing bars for February, May and August, using information from the table.",
+  "stem": "Examine the table below showing average rainfall levels in Ireland, in millimetres (mm), for January to December 2023 and answer the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "TABLE AND GRAPH",
+   "title": "Ireland Monthly Average Rainfall (mm) Jan-Dec 2023",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.094,
+      0.107,
+      0.919,
+      0.543
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "bars-accurately-drawn-chart",
+    "kind": "criterion",
+    "verbatim": "Three bars accurately drawn on the chart @ 2 marks each [Graded: 2/1/0]",
+    "marks": 6,
+    "contextNote": "Reasonable accuracy required\nIf slightly above or below the line, award 1 mark",
+    "parts": [
+     {
+      "id": "february",
+      "verbatim": "February",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "may",
+      "verbatim": "May",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "august",
+      "verbatim": "August",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     }
+    ],
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q5-b-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(b)(ii)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-month-during-2023-highest-average-rainfall",
+  "questionText": "In which month during 2023 was the highest average rainfall?",
+  "stem": "Examine the table below showing average rainfall levels in Ireland, in millimetres (mm), for January to December 2023 and answer the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "TABLE AND GRAPH",
+   "title": "Ireland Monthly Average Rainfall (mm) Jan-Dec 2023",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.094,
+      0.107,
+      0.919,
+      0.543
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "december",
+    "kind": "point",
+    "verbatim": "December",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q5-b-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(b)(iii)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-calculate-total-rainfall-mm-september-october",
+  "questionText": "Calculate the total rainfall (mm) for September, October and November.",
+  "stem": "Examine the table below showing average rainfall levels in Ireland, in millimetres (mm), for January to December 2023 and answer the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "TABLE AND GRAPH",
+   "title": "Ireland Monthly Average Rainfall (mm) Jan-Dec 2023",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.094,
+      0.107,
+      0.919,
+      0.543
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "456-mm",
+    "kind": "point",
+    "verbatim": "456 (mm)",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-geography-1-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q5-b-iv",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(b)(iv)",
+  "topicId": "jc-geography-1-5",
+  "conceptId": "jc-geography-instrument-used-measure-rainfall",
+  "questionText": "Name one instrument used to measure rainfall.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "rain-gauge",
+    "kind": "anyN",
+    "verbatim": "Rain gauge",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Rain gauge"
+     ]
+    },
+    "contextNote": "Accept any valid measuring instrument"
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q5-c-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(c)(i)",
+  "topicId": "jc-geography-1-2",
+  "conceptId": "jc-geography-mudflow-example-type-mass-movement",
+  "questionText": "A mudflow is an example of which type of mass movement?\nTick (✓) the correct box.\nFast\nSlow",
+  "stem": "Rainfall plays a major role in the formation of a mudflow like the one pictured below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "PHOTOGRAPH",
+   "title": "A mudflow",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.18,
+      0.089,
+      0.719,
+      0.306
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "fast",
+    "kind": "point",
+    "verbatim": "Fast",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q5-c-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(c)(ii)",
+  "topicId": "jc-geography-1-2",
+  "conceptId": "jc-geography-loose-weathered-material-moves-downslope-as",
+  "questionText": "Which of the following is the loose weathered material that moves downslope as a result of mass movement. Tick (✓) the correct box.\nRegolith\nMoraine",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "regolith",
+    "kind": "point",
+    "verbatim": "Regolith",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q5-c-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(c)(iii)",
+  "topicId": "jc-geography-1-2",
+  "conceptId": "jc-geography-given-ridges-steps-evidence-soil-creep",
+  "questionText": "What is the name given to the ridges or steps which are evidence of soil creep?\nTick (✓) the correct box.\nLahars\nTerracettes",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "terracettes",
+    "kind": "point",
+    "verbatim": "Terracettes",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q5-d",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(d)",
+  "topicId": "jc-geography-1-2",
+  "conceptId": "jc-geography-factors-influences-mass-movement",
+  "questionText": "Briefly explain how one of the following factors influences mass movement.\nWater\nSlope\nVegetation",
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-points-description",
+    "kind": "anyN",
+    "verbatim": "Two valid points of description",
+    "marks": 5,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true,
+     "perOptionSteps": [
+      3,
+      2
+     ]
+    },
+    "contextNote": "Explanation of one chosen factor\nVP3 + VP2\nExplanation of chosen factor must relate to its influence on mass movement"
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q6-a-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(a)(i)",
+  "topicId": "jc-geography-3-0",
+  "conceptId": "jc-geography-demographic-transition-model-stages",
+  "questionText": "Choose the correct term from the word box below to complete each of the sentences.\nhigh\nlow\nfive\ndecrease\nincrease\nThe Demographic Transition Model shows how a country's population changes over time. It has _____________ stages.",
+  "stem": "Examine the Demographic Transition Model below and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MODEL",
+   "title": "The Demographic Transition Model",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.139,
+      0.12,
+      0.906,
+      0.413
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "five",
+    "kind": "point",
+    "verbatim": "five",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q6-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(a)(ii)",
+  "topicId": "jc-geography-3-0",
+  "conceptId": "jc-geography-demographic-transition-stage-one-rates",
+  "questionText": "Choose the correct term from the word box below to complete each of the sentences.\nhigh\nlow\nfive\ndecrease\nincrease\nIn stage one of the model, the birth and death rates are _____________.",
+  "stem": "Examine the Demographic Transition Model below and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MODEL",
+   "title": "The Demographic Transition Model",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.139,
+      0.12,
+      0.906,
+      0.413
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "high",
+    "kind": "point",
+    "verbatim": "high",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q6-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(a)(iii)",
+  "topicId": "jc-geography-3-0",
+  "conceptId": "jc-geography-demographic-transition-stage-two-growth",
+  "questionText": "Choose the correct term from the word box below to complete each of the sentences.\nhigh\nlow\nfive\ndecrease\nincrease\nIn the second stage the birth rate remains high, while the death rate falls. This leads to a rapid population _____________.",
+  "stem": "Examine the Demographic Transition Model below and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MODEL",
+   "title": "The Demographic Transition Model",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.139,
+      0.12,
+      0.906,
+      0.413
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "increase",
+    "kind": "point",
+    "verbatim": "increase",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q6-a-v",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(a)(v)",
+  "topicId": "jc-geography-3-0",
+  "conceptId": "jc-geography-demographic-transition-natural-decrease",
+  "questionText": "Choose the correct term from the word box below to complete each of the sentences.\nhigh\nlow\nfive\ndecrease\nincrease\nIf the birth rate falls below the death rate, the population will _____________.",
+  "stem": "Examine the Demographic Transition Model below and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MODEL",
+   "title": "The Demographic Transition Model",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.139,
+      0.12,
+      0.906,
+      0.413
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "decrease",
+    "kind": "point",
+    "verbatim": "decrease",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q6-b",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(b)",
+  "topicId": "jc-geography-3-4",
+  "conceptId": "jc-geography-population-change-influenced-level-economic-development",
+  "questionText": "Population change is influenced by the level of economic development in a country.\nRead the statements below that relate to levels of development.\nIndicate whether each statement relates to a developed or developing country by ticking (✓) the correct box.\nAccess to advanced healthcare.\nPoverty, malnutrition and famine are present.\nA large percentage of the population is employed in tertiary economic activities.\nUnfair working conditions and child labour are commonplace, with no signs of improvement.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "access-advanced-healthcare",
+    "kind": "point",
+    "verbatim": "Access to advanced healthcare. — Developed",
+    "marks": 2
+   },
+   {
+    "id": "poverty-malnutrition-famine-present",
+    "kind": "point",
+    "verbatim": "Poverty, malnutrition and famine are present. — Developing",
+    "marks": 2
+   },
+   {
+    "id": "large-percentage-population-employed",
+    "kind": "point",
+    "verbatim": "A large percentage of the population is employed in tertiary economic activities. — Developed",
+    "marks": 2
+   },
+   {
+    "id": "unfair-working-conditions-child",
+    "kind": "point",
+    "verbatim": "Unfair working conditions and child labour are commonplace, with no signs of improvement. — Developing",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-geography-3-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q6-c-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(c)(i)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-country-table-has-highest-female-life",
+  "questionText": "Which country from the table has the highest female life expectancy in 2024?",
+  "stem": "Study the table below which shows data relating to birth and death rates and life expectancy for Ireland, Mali and Mexico, and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "TABLE",
+   "title": "Birth and death rates and life expectancy 2024: Ireland, Mali and Mexico",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.126,
+      0.454,
+      0.907,
+      0.61
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "ireland",
+    "kind": "point",
+    "verbatim": "Ireland",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-geography-3-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q6-c-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(c)(ii)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-calculate-natural-increase-population-per-1",
+  "questionText": "Calculate the natural increase in population (per 1,000) in Mali for 2024.",
+  "stem": "Study the table below which shows data relating to birth and death rates and life expectancy for Ireland, Mali and Mexico, and answer each of the following questions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "TABLE",
+   "title": "Birth and death rates and life expectancy 2024: Ireland, Mali and Mexico",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.126,
+      0.454,
+      0.907,
+      0.61
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "29-6-per-1",
+    "kind": "point",
+    "verbatim": "29.6 (per 1,000)",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-geography-3-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q6-c-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(c)(iii)",
+  "topicId": "jc-geography-3-5",
+  "conceptId": "jc-geography-differences-between-life-chances-young-person",
+  "questionText": "Explain the differences between the life chances of a young person in relation to education opportunities in a developed and developing country.",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "banded-descriptor-0-3",
+    "kind": "criterion",
+    "verbatim": "Banded descriptor @ 0/3/6/9marks",
+    "marks": 9,
+    "contextNote": "Read entire answer first, then award the most accurate descriptor\nDo not accept direct opposites\nN/A (0 marks): Answer does not address the question in any way.\nWeak (3 marks): Answer may have limited detail on education opportunities in either developing or developed countries but fails to link to life chances.\nGood (6 marks): Refers to both a developed and developing country, with some description of education opportunities and life chances.\nExcellent (9 marks): Clear reference and description of education opportunities linked to life chances in both developed and developing countries, with minimum one country named.",
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9
+    ]
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q7-a-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(a)(i)",
+  "topicId": "jc-geography-0-2",
+  "conceptId": "jc-geography-antiquities-can-be-seen-map-extract",
+  "questionText": "Name two antiquities that can be seen on the map extract.",
+  "stem": "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nThe Strandhill area shown above has a long history of rural settlement.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP EXTRACT",
+   "title": "Map extract showing Strandhill",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.111,
+      0.14,
+      0.88,
+      0.679
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-antiquities-named",
+    "kind": "anyN",
+    "verbatim": "Two valid antiquities named",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Ringfort",
+      "Barrow"
+     ]
+    },
+    "contextNote": "Question is linked to map extract shown\nAccept shown antiquities only. For example: Ringfort, Barrow, etc."
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-geography-3-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q7-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(a)(ii)",
+  "topicId": "jc-geography-0-0",
+  "conceptId": "jc-geography-look-at-map-extract-strandhill-area",
+  "questionText": "Look at the map extract of the Strandhill area on the previous page. Give a six figure grid reference for the three features named below.\nA post office\nA caravan site\nSligo Airport",
+  "stem": "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nThe Strandhill area shown above has a long history of rural settlement.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP EXTRACT",
+   "title": "Map extract showing Strandhill",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.111,
+      0.14,
+      0.88,
+      0.679
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "post-office-g-621",
+    "kind": "point",
+    "verbatim": "A post office: G 621 360 or G 593 304",
+    "marks": 3,
+    "contextNote": "Accept reasonable accuracy\nDo not award marks for four figure grid references\nDo not award marks for grid references where subzone letter is missing\nNote there are two post offices, either location is valid"
+   },
+   {
+    "id": "caravan-site-g-606",
+    "kind": "point",
+    "verbatim": "A caravan site: G 606 361",
+    "marks": 3
+   },
+   {
+    "id": "sligo-airport-g-608",
+    "kind": "point",
+    "verbatim": "Sligo Airport: G 608 369",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q7-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(a)(iii)",
+  "topicId": "jc-geography-0-0",
+  "conceptId": "jc-geography-calculate-area-km2-ballysadare-bay-south",
+  "questionText": "Calculate the area (in km2) of Ballysadare Bay, south of Culleenamore Strand, shown on the map.",
+  "stem": "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nThe Strandhill area shown above has a long history of rural settlement.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP EXTRACT",
+   "title": "Map extract showing Strandhill",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.111,
+      0.14,
+      0.88,
+      0.679
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "15km2-16km2",
+    "kind": "point",
+    "verbatim": "15km2 / 16km2",
+    "marks": 4,
+    "contextNote": "Km2 not required for full marks"
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q7-b-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(b)(i)",
+  "topicId": "jc-geography-1-4",
+  "conceptId": "jc-geography-coastal-deposition-has-formed-culleenamore-strand",
+  "questionText": "Coastal deposition has formed the Culleenamore Strand area.\nTrue\nFalse",
+  "stem": "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nIndicate whether each of the statements below is true or false by ticking (✓) the correct box.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP EXTRACT",
+   "title": "Map extract showing Strandhill",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.111,
+      0.14,
+      0.88,
+      0.679
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "true",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q7-b-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(b)(ii)",
+  "topicId": "jc-geography-0-1",
+  "conceptId": "jc-geography-highest-point-map-327m-at-knocknarea",
+  "questionText": "The highest point on the map is 327m at Knocknarea / Cnoc na Riabh.\nTrue\nFalse",
+  "stem": "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nIndicate whether each of the statements below is true or false by ticking (✓) the correct box.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP EXTRACT",
+   "title": "Map extract showing Strandhill",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.111,
+      0.14,
+      0.88,
+      0.679
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "true",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q7-b-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(b)(iii)",
+  "topicId": "jc-geography-0-1",
+  "conceptId": "jc-geography-ballysadare-bay-located-north-strandhill",
+  "questionText": "Ballysadare Bay is located north of Strandhill.\nTrue\nFalse",
+  "stem": "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nIndicate whether each of the statements below is true or false by ticking (✓) the correct box.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP EXTRACT",
+   "title": "Map extract showing Strandhill",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.111,
+      0.14,
+      0.88,
+      0.679
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "false",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q7-b-iv",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(b)(iv)",
+  "topicId": "jc-geography-0-2",
+  "conceptId": "jc-geography-example-linear-settlement-can-be-seen",
+  "questionText": "An example of linear settlement can be seen in the rectangle labelled X.\nTrue\nFalse",
+  "stem": "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nIndicate whether each of the statements below is true or false by ticking (✓) the correct box.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP EXTRACT",
+   "title": "Map extract showing Strandhill",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.111,
+      0.14,
+      0.88,
+      0.679
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "true",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-geography-3-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q7-b-v",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(b)(v)",
+  "topicId": "jc-geography-0-2",
+  "conceptId": "jc-geography-national-primary-road-runs-through-village",
+  "questionText": "A national primary road runs through the village of Strandhill.\nTrue\nFalse",
+  "stem": "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nIndicate whether each of the statements below is true or false by ticking (✓) the correct box.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP EXTRACT",
+   "title": "Map extract showing Strandhill",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.111,
+      0.14,
+      0.88,
+      0.679
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "false",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q7-c-i-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(c)(i)–(ii)",
+  "topicId": "jc-geography-2-7",
+  "conceptId": "jc-geography-i-figure-grid-reference-suitable-location",
+  "questionText": "(i) Give a six figure grid reference for a suitable location for the hotel.\n(ii) Explain two reasons why the location you named in part (i) is suitable for the hotel.",
+  "stem": "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nA new hotel development is proposed for the tourist town of Strandhill and the surrounding area.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "MAP EXTRACT",
+   "title": "Map extract showing Strandhill",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.111,
+      0.14,
+      0.88,
+      0.679
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "LEGEND",
+    "title": "Ordnance Survey legend, supplied separately to this paper",
+    "pages": [
+     1
+    ],
+    "sourceLabel": "Source Paper",
+    "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The official legend supplied with the examination, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-figure-grid-reference",
+    "kind": "anyN",
+    "verbatim": "Valid six figure grid reference",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "Accept reasonable accuracy\nDo not award marks for four figure grid references\nDo not award marks for grid references where subzone letter is missing\nCheck all grid references to ensure location identified is suitable"
+   },
+   {
+    "id": "reasons-explained",
+    "kind": "anyN",
+    "verbatim": "Two reasons explained",
+    "marks": 12,
+    "openList": true,
+    "group": {
+     "claimMax": 6,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    },
+    "contextNote": "(N2 + VP2 + VP2) + (N2 + VP2 + VP2)\nNaming marks must be qualified\nDo not accept vague supporting map evidence\nIf grid reference is incorrect in (i), award naming marks only in (ii)"
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-geography-0-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q8-a-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(a)(i)",
+  "topicId": "jc-geography-0-3",
+  "conceptId": "jc-geography-type-aerial-photograph",
+  "questionText": "What type of aerial photograph is shown above?\nTick (✓) the correct box.\nOblique\nVertical",
+  "stem": "The aerial photograph below shows an area of Arklow town.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "AERIAL PHOTOGRAPH",
+   "title": "An area of Arklow town",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.094,
+      0.126,
+      0.911,
+      0.501
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "vertical",
+    "kind": "point",
+    "verbatim": "Vertical",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q8-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(a)(ii)",
+  "topicId": "jc-geography-0-3",
+  "conceptId": "jc-geography-housing-estate-at-x-located-locations",
+  "questionText": "The housing estate at X is located in which of the following locations?\nTick (✓) the correct box.\nSouth West\nNorth East\nRight Background",
+  "stem": "The aerial photograph below shows an area of Arklow town.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "AERIAL PHOTOGRAPH",
+   "title": "An area of Arklow town",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.094,
+      0.126,
+      0.911,
+      0.501
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "north-east",
+    "kind": "point",
+    "verbatim": "North East",
+    "marks": 3,
+    "contextNote": "Vertical photograph. Do not award marks for right background"
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q8-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(a)(iii)",
+  "topicId": "jc-geography-3-3",
+  "conceptId": "jc-geography-housing-belongs-land-categories",
+  "questionText": "Housing belongs to which of the following land use categories?\nTick (✓) the correct box.\nIndustrial\nResidential\nCommercial",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "residential",
+    "kind": "point",
+    "verbatim": "Residential",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q8-b-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(b)(i)",
+  "topicId": "jc-geography-3-1",
+  "conceptId": "jc-geography-match-each-terms-description-best-matches",
+  "questionText": "Match each of the terms in the box below with the description that best matches it in the table. One has been completed for you.",
+  "stem": "Migration is the movement of people from one place to another.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "TABLE",
+   "title": "Migration terms and descriptions",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.124,
+      0.171,
+      0.914,
+      0.375
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "barrier-migration",
+    "kind": "point",
+    "verbatim": "Barrier to migration. — Family",
+    "marks": 2
+   },
+   {
+    "id": "person-who-leaves-area",
+    "kind": "point",
+    "verbatim": "A person who leaves an area. — Emigrant",
+    "marks": 2
+   },
+   {
+    "id": "persecution-war-famine",
+    "kind": "point",
+    "verbatim": "Persecution, war, famine. — Push factors",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q8-b-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(b)(ii)",
+  "topicId": "jc-geography-3-1",
+  "conceptId": "jc-geography-commuter-towns-around-dublin-such-as",
+  "questionText": "Commuter towns around Dublin, such as Arklow, are receiver regions because they experience high levels of inward migration.\nState one pull factor that encourages inward migration.",
+  "stem": "Migration is the movement of people from one place to another.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-pull-factor",
+    "kind": "anyN",
+    "verbatim": "One valid pull factor",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "Accept one valid pull factor\nDo not accept vague pull factors"
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q8-b-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(b)(iii)",
+  "topicId": "jc-geography-3-1",
+  "conceptId": "jc-geography-receiver-region-place-person-moves-when",
+  "questionText": "A receiver region is the place that a person moves to when they migrate.\nDiscuss one impact of migration on receiver regions.",
+  "stem": "Migration is the movement of people from one place to another.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "impact-named-valid-points",
+    "kind": "anyN",
+    "verbatim": "One impact named and three valid points of discussion",
+    "marks": 8,
+    "openList": true,
+    "group": {
+     "claimMax": 4,
+     "perOption": 2,
+     "perOptionSteps": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "options": [],
+     "responseSlotsOnly": true
+    },
+    "contextNote": "N2 + VP2 + VP2 + VP2\nFocus of question is the impact of migration on receiver regions\nImpact can be positive or negative"
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q9-a-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2026 CL Q9(a)(i)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-many-countries-listed-did-not-reach",
+  "questionText": "How many countries listed above did not reach the recommended UN target of 0.70%?",
+  "stem": "Development assistance is given to a developing country with the aim of helping it to develop economically and socially.\nThe United Nations (UN) recommends that 0.70% of gross national income (GNI) should be spent on development assistance.\nExamine the graph below and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "GRAPH",
+   "title": "Development Assistance Levels 2023",
+   "pages": [
+    25
+   ],
+   "regions": [
+    {
+     "p": 25,
+     "r": [
+      0.173,
+      0.175,
+      0.835,
+      0.443
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "3",
+    "kind": "point",
+    "verbatim": "3 / Three",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-geography-3-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q9-a-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2026 CL Q9(a)(ii)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-luxembourg-gave-0-29-more-than",
+  "questionText": "Luxembourg gave 0.29% more than the recommended UN target.\nTick (✓) the correct box.\nTrue\nFalse",
+  "stem": "Development assistance is given to a developing country with the aim of helping it to develop economically and socially.\nThe United Nations (UN) recommends that 0.70% of gross national income (GNI) should be spent on development assistance.\nExamine the graph below and answer the questions which follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "GRAPH",
+   "title": "Development Assistance Levels 2023",
+   "pages": [
+    25
+   ],
+   "regions": [
+    {
+     "p": 25,
+     "r": [
+      0.173,
+      0.175,
+      0.835,
+      0.443
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "true",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-geography-3-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q9-a-iii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2026 CL Q9(a)(iii)",
+  "topicId": "jc-geography-3-6",
+  "conceptId": "jc-geography-bilateral-aid-aid-given-directly-government",
+  "questionText": "Bilateral aid is aid given directly from one government to another.\nTick (✓) the correct box.\nTrue\nFalse",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "true",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q9-a-iv",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2026 CL Q9(a)(iv)",
+  "topicId": "jc-geography-3-6",
+  "conceptId": "jc-geography-difference-between-emergency-aid-development-aid",
+  "questionText": "Briefly explain the difference between emergency aid and development aid.",
+  "stem": "Development assistance is given to a developing country with the aim of helping it to develop economically and socially.",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-explanation-4-marks",
+    "kind": "criterion",
+    "verbatim": "Valid explanation @ 4 marks [Graded: 4/2/0]",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q9-b",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2026 CL Q9(b)",
+  "topicId": "jc-geography-3-6",
+  "conceptId": "jc-geography-discuss-positive-negative-impact-giving-aid",
+  "questionText": "Discuss one positive and one negative impact of giving aid to developing countries.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "positive-impact-discussed",
+    "kind": "anyN",
+    "verbatim": "One positive impact discussed",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "VP2 + VP2\nFocus of question is the impact of giving aid\nNamed impacts must be qualified\nAccept positive and negative impacts\nImpacts could relate to developed and/or developing countries."
+   },
+   {
+    "id": "negative-impact-discussed",
+    "kind": "anyN",
+    "verbatim": "One negative impact discussed",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [],
+     "unlistedAnswersOnly": true
+    },
+    "contextNote": "VP2 + VP2"
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q9-c-i",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2026 CL Q9(c)(i)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-organisation-received-largest-percentage-irelands-aid",
+  "questionText": "Which organisation received the largest percentage of Ireland’s aid spend in 2023?",
+  "stem": "Study the pie chart below showing the percentage of Ireland’s aid spend, for selected organisations, in 2023. Answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "PIE CHART",
+   "title": "Percentage of Ireland's Aid Spend 2023",
+   "pages": [
+    26
+   ],
+   "regions": [
+    {
+     "p": 26,
+     "r": [
+      0.208,
+      0.468,
+      0.837,
+      0.729
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "tr-caire",
+    "kind": "point",
+    "verbatim": "Trócaire",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-geography-3-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-geography-2026-cl-q9-c-ii",
+  "subjectId": "jc-geography",
+  "year": 2026,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2026 CL Q9(c)(ii)",
+  "topicId": "jc-geography-0-4",
+  "conceptId": "jc-geography-calculate-x-percentage-aid-given-world",
+  "questionText": "Calculate X, the percentage of aid given to World Vision Ireland.",
+  "stem": "Study the pie chart below showing the percentage of Ireland’s aid spend, for selected organisations, in 2023. Answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "PIE CHART",
+   "title": "Percentage of Ireland's Aid Spend 2023",
+   "pages": [
+    26
+   ],
+   "regions": [
+    {
+     "p": 26,
+     "r": [
+      0.208,
+      0.468,
+      0.837,
+      0.729
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Geography 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "9",
+    "kind": "point",
+    "verbatim": "9 (%)",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-geography-3-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ }
+]

@@ -568,6 +568,8 @@ export interface SecCardBase extends CardBase {
   // Junior Cycle History prints eight QUESTIONS and no lettered section, so,
   // as for Latin, the section is the printed question: 'Q1' to 'Q8'.
   | 'Q6' | 'Q7' | 'Q8'
+  // Junior Cycle Geography prints ten questions, every one answered: 'Q9', 'Q10'.
+  | 'Q9' | 'Q10'
   | `Topic ${number}(${'i' | 'ii' | 'iii' | 'iv' | 'v'})`;
   /** Real paper numbering, e.g. "2025 HL Q6(a)–(b)". */
   questionRef: string;

@@ -512,20 +512,20 @@
     },
     "refsHash": "419bed356bc8f2ce"
   },
-  "jc-irish": {
-    "cards": 174,
-    "contentHash": "ba32d469ec26f559",
-    "coveragePct": 64.2,
-    "covered": 176,
+  "jc-geography": {
+    "cards": 79,
+    "contentHash": "49b7e632d2b0b3cf",
+    "coveragePct": 100.0,
+    "covered": 80,
     "excluded": 0,
-    "leaves": 274,
-    "open": 98,
+    "leaves": 80,
+    "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 8,
-      "hash": "b4ea979087fe8b13"
+      "count": 1,
+      "hash": "a26cf1a85be60a96"
     },
-    "refsHash": "4b8a3c93acd307e6"
+    "refsHash": "25bc6c41f9af6401"
   },
   "jc-history": {
     "cards": 74,
@@ -541,6 +541,21 @@
       "hash": "8e1af328f8c9c06f"
     },
     "refsHash": "4ab05ebefe165464"
+  },
+  "jc-irish": {
+    "cards": 174,
+    "contentHash": "ba32d469ec26f559",
+    "coveragePct": 64.2,
+    "covered": 176,
+    "excluded": 0,
+    "leaves": 274,
+    "open": 98,
+    "orphans": 0,
+    "papers": {
+      "count": 8,
+      "hash": "b4ea979087fe8b13"
+    },
+    "refsHash": "4b8a3c93acd307e6"
   },
   "jc-mathematics": {
     "cards": 308,
