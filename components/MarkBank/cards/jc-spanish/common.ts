@@ -1034,337 +1034,21 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "common",
     paperFileid: "JC012CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2026 Common Level — © State Examinations Commission.",
-    id: "jc-spanish-2026-cl-q16-a", topicId: "jc-spanish-0-9", additionalTopicIds: ["jc-spanish-1-0"], conceptId: "jc-spanish-casa-siempre-tengo-sacar-antes-acostarme",
-    section: "C", questionRef: "2026 CL Q16(a)",
-    stem: "Complete the following sentences by inserting the correct Spanish word into the space below:",
-    questionText: "En casa siempre tengo que sacar la _____________________________ antes de acostarme.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    id: "jc-spanish-2026-cl-q16-abcdefghij", topicId: "jc-spanish-0-9", additionalTopicIds: ["jc-spanish-1-0"], conceptId: "jc-spanish-complete-sentences-inserting-correct-word-into",
+    section: "C", questionRef: "2026 CL Q16(a)–(j)",
+    questionText: "Complete the following sentences by inserting the correct Spanish word into the space below:\n(a) En casa siempre tengo que sacar la _____________________________ antes de acostarme.\n(b) Este verano mi hermano _____________________ a viajar por Latinoamérica con su novia.\n(c) Cuando mi padre era pequeño iba al colegio a _____________________________________.\n(d) Ayer Felipe ____________________________________________ café con leche y tostadas.\n(e) Hoy no me __________________________________________________ bien, tengo fiebre.\n(f) La semana pasada ____________________________________ un regalo para mi profesora.\n(g) Ahora mis tíos _____________________________________________ de viaje en Andalucía.\n(h) Durante el año de transición quiero aprender un _____________________________ nuevo.\n(i) Tengo mucha ______________________________ porque no he bebido nada esta mañana.\n(j) Mi hermano quiere ser ______________________________ después del Leaving Certificate.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "q16-a-1", kind: "point", verbatim: "basura", marks: 1, contextNote: "[Spelling must be accurate for full marks]" },
-    ],
-    sourceMaterial: {
-          "kind": "source-text",
-          "displayInline": true,
-          "label": "Section C",
-          "title": "Question 16: the example and the words to choose from",
-          "pages": [
-                17
-          ],
-          "regions": [
-                {
-                      "p": 17,
-                      "r": [
-                            0.084,
-                            0.2,
-                            0.916,
-                            0.399
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Spanish 2026 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
-    },
-  } as SecCard,
-  {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
-    year: 2026, level: "common",
-    paperFileid: "JC012CLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2026 Common Level — © State Examinations Commission.",
-    id: "jc-spanish-2026-cl-q16-b", topicId: "jc-spanish-0-9", additionalTopicIds: ["jc-spanish-1-0"], conceptId: "jc-spanish-este-verano-hermano-viajar-latinoamerica-novia",
-    section: "C", questionRef: "2026 CL Q16(b)",
-    stem: "Complete the following sentences by inserting the correct Spanish word into the space below:",
-    questionText: "Este verano mi hermano _____________________ a viajar por Latinoamérica con su novia.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 1,
-    rows: [
-    { id: "q16-b-1", kind: "point", verbatim: "va", marks: 1, contextNote: "[Spelling must be accurate for full marks]" },
-    ],
-    sourceMaterial: {
-          "kind": "source-text",
-          "displayInline": true,
-          "label": "Section C",
-          "title": "Question 16: the example and the words to choose from",
-          "pages": [
-                17
-          ],
-          "regions": [
-                {
-                      "p": 17,
-                      "r": [
-                            0.084,
-                            0.2,
-                            0.916,
-                            0.399
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Spanish 2026 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
-    },
-  } as SecCard,
-  {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
-    year: 2026, level: "common",
-    paperFileid: "JC012CLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2026 Common Level — © State Examinations Commission.",
-    id: "jc-spanish-2026-cl-q16-c", topicId: "jc-spanish-0-9", additionalTopicIds: ["jc-spanish-1-0"], conceptId: "jc-spanish-padre-era-pequeno-iba-colegio",
-    section: "C", questionRef: "2026 CL Q16(c)",
-    stem: "Complete the following sentences by inserting the correct Spanish word into the space below:",
-    questionText: "Cuando mi padre era pequeño iba al colegio a _____________________________________.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 1,
-    rows: [
-    { id: "q16-c-1", kind: "point", verbatim: "pie", marks: 1, contextNote: "[Spelling must be accurate for full marks]" },
-    ],
-    sourceMaterial: {
-          "kind": "source-text",
-          "displayInline": true,
-          "label": "Section C",
-          "title": "Question 16: the example and the words to choose from",
-          "pages": [
-                17
-          ],
-          "regions": [
-                {
-                      "p": 17,
-                      "r": [
-                            0.084,
-                            0.2,
-                            0.916,
-                            0.399
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Spanish 2026 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
-    },
-  } as SecCard,
-  {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
-    year: 2026, level: "common",
-    paperFileid: "JC012CLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2026 Common Level — © State Examinations Commission.",
-    id: "jc-spanish-2026-cl-q16-d", topicId: "jc-spanish-0-9", additionalTopicIds: ["jc-spanish-1-0"], conceptId: "jc-spanish-ayer-felipe-cafe-leche-tostadas",
-    section: "C", questionRef: "2026 CL Q16(d)",
-    stem: "Complete the following sentences by inserting the correct Spanish word into the space below:",
-    questionText: "Ayer Felipe ____________________________________________ café con leche y tostadas.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 1,
-    rows: [
-    { id: "q16-d-1", kind: "point", verbatim: "desayunó", marks: 1, contextNote: "[Spelling must be accurate for full marks]" },
-    ],
-    sourceMaterial: {
-          "kind": "source-text",
-          "displayInline": true,
-          "label": "Section C",
-          "title": "Question 16: the example and the words to choose from",
-          "pages": [
-                17
-          ],
-          "regions": [
-                {
-                      "p": 17,
-                      "r": [
-                            0.084,
-                            0.2,
-                            0.916,
-                            0.399
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Spanish 2026 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
-    },
-  } as SecCard,
-  {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
-    year: 2026, level: "common",
-    paperFileid: "JC012CLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2026 Common Level — © State Examinations Commission.",
-    id: "jc-spanish-2026-cl-q16-e", topicId: "jc-spanish-0-9", additionalTopicIds: ["jc-spanish-1-0"], conceptId: "jc-spanish-hoy-bien-tengo-fiebre",
-    section: "C", questionRef: "2026 CL Q16(e)",
-    stem: "Complete the following sentences by inserting the correct Spanish word into the space below:",
-    questionText: "Hoy no me __________________________________________________ bien, tengo fiebre.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 1,
-    rows: [
-    { id: "q16-e-1", kind: "point", verbatim: "encuentro", marks: 1, contextNote: "[Spelling must be accurate for full marks]" },
-    ],
-    sourceMaterial: {
-          "kind": "source-text",
-          "displayInline": true,
-          "label": "Section C",
-          "title": "Question 16: the example and the words to choose from",
-          "pages": [
-                17
-          ],
-          "regions": [
-                {
-                      "p": 17,
-                      "r": [
-                            0.084,
-                            0.2,
-                            0.916,
-                            0.399
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Spanish 2026 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
-    },
-  } as SecCard,
-  {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
-    year: 2026, level: "common",
-    paperFileid: "JC012CLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2026 Common Level — © State Examinations Commission.",
-    id: "jc-spanish-2026-cl-q16-f", topicId: "jc-spanish-0-9", additionalTopicIds: ["jc-spanish-1-0"], conceptId: "jc-spanish-semana-pasada-regalo-profesora",
-    section: "C", questionRef: "2026 CL Q16(f)",
-    stem: "Complete the following sentences by inserting the correct Spanish word into the space below:",
-    questionText: "La semana pasada ____________________________________ un regalo para mi profesora.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 1,
-    rows: [
-    { id: "q16-f-1", kind: "point", verbatim: "compré", marks: 1, contextNote: "[Spelling must be accurate for full marks]" },
-    ],
-    sourceMaterial: {
-          "kind": "source-text",
-          "displayInline": true,
-          "label": "Section C",
-          "title": "Question 16: the example and the words to choose from",
-          "pages": [
-                17
-          ],
-          "regions": [
-                {
-                      "p": 17,
-                      "r": [
-                            0.084,
-                            0.2,
-                            0.916,
-                            0.399
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Spanish 2026 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
-    },
-  } as SecCard,
-  {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
-    year: 2026, level: "common",
-    paperFileid: "JC012CLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2026 Common Level — © State Examinations Commission.",
-    id: "jc-spanish-2026-cl-q16-g", topicId: "jc-spanish-0-9", additionalTopicIds: ["jc-spanish-1-0"], conceptId: "jc-spanish-ahora-mis-tios-viaje-andalucia",
-    section: "C", questionRef: "2026 CL Q16(g)",
-    stem: "Complete the following sentences by inserting the correct Spanish word into the space below:",
-    questionText: "Ahora mis tíos _____________________________________________ de viaje en Andalucía.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 1,
-    rows: [
-    { id: "q16-g-1", kind: "point", verbatim: "están", marks: 1, contextNote: "[Spelling must be accurate for full marks]" },
-    ],
-    sourceMaterial: {
-          "kind": "source-text",
-          "displayInline": true,
-          "label": "Section C",
-          "title": "Question 16: the example and the words to choose from",
-          "pages": [
-                17
-          ],
-          "regions": [
-                {
-                      "p": 17,
-                      "r": [
-                            0.084,
-                            0.2,
-                            0.916,
-                            0.399
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Spanish 2026 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
-    },
-  } as SecCard,
-  {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
-    year: 2026, level: "common",
-    paperFileid: "JC012CLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2026 Common Level — © State Examinations Commission.",
-    id: "jc-spanish-2026-cl-q16-h", topicId: "jc-spanish-0-9", additionalTopicIds: ["jc-spanish-1-0"], conceptId: "jc-spanish-durante-ano-transicion-quiero-aprender-nuevo",
-    section: "C", questionRef: "2026 CL Q16(h)",
-    stem: "Complete the following sentences by inserting the correct Spanish word into the space below:",
-    questionText: "Durante el año de transición quiero aprender un _____________________________ nuevo.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 1,
-    rows: [
-    { id: "q16-h-1", kind: "point", verbatim: "idioma", marks: 1, contextNote: "[Spelling must be accurate for full marks]" },
-    ],
-    sourceMaterial: {
-          "kind": "source-text",
-          "displayInline": true,
-          "label": "Section C",
-          "title": "Question 16: the example and the words to choose from",
-          "pages": [
-                17
-          ],
-          "regions": [
-                {
-                      "p": 17,
-                      "r": [
-                            0.084,
-                            0.2,
-                            0.916,
-                            0.399
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Spanish 2026 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
-    },
-  } as SecCard,
-  {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
-    year: 2026, level: "common",
-    paperFileid: "JC012CLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2026 Common Level — © State Examinations Commission.",
-    id: "jc-spanish-2026-cl-q16-i", topicId: "jc-spanish-0-9", additionalTopicIds: ["jc-spanish-1-0"], conceptId: "jc-spanish-tengo-mucha-porque-bebido-nada-esta",
-    section: "C", questionRef: "2026 CL Q16(i)",
-    stem: "Complete the following sentences by inserting the correct Spanish word into the space below:",
-    questionText: "Tengo mucha ______________________________ porque no he bebido nada esta mañana.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 1,
-    rows: [
-    { id: "q16-i-1", kind: "point", verbatim: "sed", marks: 1, contextNote: "[Spelling must be accurate for full marks]" },
-    ],
-    sourceMaterial: {
-          "kind": "source-text",
-          "displayInline": true,
-          "label": "Section C",
-          "title": "Question 16: the example and the words to choose from",
-          "pages": [
-                17
-          ],
-          "regions": [
-                {
-                      "p": 17,
-                      "r": [
-                            0.084,
-                            0.2,
-                            0.916,
-                            0.399
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Spanish 2026 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
-    },
-  } as SecCard,
-  {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
-    year: 2026, level: "common",
-    paperFileid: "JC012CLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2026 Common Level — © State Examinations Commission.",
-    id: "jc-spanish-2026-cl-q16-j", topicId: "jc-spanish-0-9", additionalTopicIds: ["jc-spanish-1-0"], conceptId: "jc-spanish-hermano-quiere-ser-despues-leaving-certificate",
-    section: "C", questionRef: "2026 CL Q16(j)",
-    stem: "Complete the following sentences by inserting the correct Spanish word into the space below:",
-    questionText: "Mi hermano quiere ser ______________________________ después del Leaving Certificate.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 1,
-    rows: [
-    { id: "q16-j-1", kind: "point", verbatim: "electricista", marks: 1, contextNote: "[Spelling must be accurate for full marks]" },
+    { id: "q16-abcdefghij-1", kind: "point", verbatim: "(a) — basura", marks: 1, contextNote: "[Spelling must be accurate for full marks]" },
+    { id: "q16-abcdefghij-2", kind: "point", verbatim: "(b) — va", marks: 1 },
+    { id: "q16-abcdefghij-3", kind: "point", verbatim: "(c) — pie", marks: 1 },
+    { id: "q16-abcdefghij-4", kind: "point", verbatim: "(d) — desayunó", marks: 1 },
+    { id: "q16-abcdefghij-5", kind: "point", verbatim: "(e) — encuentro", marks: 1 },
+    { id: "q16-abcdefghij-6", kind: "point", verbatim: "(f) — compré", marks: 1 },
+    { id: "q16-abcdefghij-7", kind: "point", verbatim: "(g) — están", marks: 1 },
+    { id: "q16-abcdefghij-8", kind: "point", verbatim: "(h) — idioma", marks: 1 },
+    { id: "q16-abcdefghij-9", kind: "point", verbatim: "(i) — sed", marks: 1 },
+    { id: "q16-abcdefghij-10", kind: "point", verbatim: "(j) — electricista", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -1556,6 +1240,1378 @@ export const CARDS: SecCard[] = [
                 {
                       "id": "p8",
                       "label": "¿Qué vas a hacer durante las próximas vacaciones?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Top",
+                                  "marks": [19,20,21,22,23,24],
+                                  "guidance": [
+                                        "Vocabulary – possibly rich and idiomatic",
+                                        "Verbs and tenses – correct"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [13,14,15,16,17,18],
+                                  "guidance": [
+                                        "Vocabulary – very good",
+                                        "Verbs and tenses – mostly correct"
+                                  ]
+                            },
+                            {
+                                  "label": "Lower",
+                                  "marks": [7,8,9,10,11,12],
+                                  "guidance": [
+                                        "Vocabulary – reasonably good",
+                                        "Verbs and tenses – mostly incorrect"
+                                  ]
+                            },
+                            {
+                                  "label": "Bottom",
+                                  "marks": [1,2,3,4,5,6],
+                                  "guidance": [
+                                        "Vocabulary – limited",
+                                        "Verbs and tenses – limited"
+                                  ]
+                            },
+                            {
+                                  "label": "Incomprehensible / irrelevant",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Candidates are expected to answer all points.\nContent 16 marks + Expression 24 marks = 40 marks\nCONTENT 8 points x 2m = 16 marks\nMark each point individually using the criteria below:\nTop • Content mostly clear and relevant 2m\n• Point developed\nBottom • Content partially clear and relevant 1m\n• Point not developed\n• Content unclear/irrelevant 0\nAward marks for the overall expression the candidate demonstrates across all points answered.\nIn order to award marks in the Top category all 8 points must be answered – proceed to Table B.\nIf less than 8 points are answered, please refer to Table A and then proceed to Table B to mark.\nTable A\nPoints answered: 1 2 3 4 5 6 7\nMaximum marks awarded: 6m 7m 9m 11m 13m 15m 18m",
+          "practiceNotes": [
+                "One card for the whole letter: give each of the eight points its content mark first (2 marks each), then place the whole letter in one expression category.",
+                "Answered fewer than eight points? The scheme caps the expression mark (Table A): one point answered, at most 6 marks; two, 7; three, 9; four, 11; five, 13; six, 15; seven, 18. Only a letter that answers all eight can reach the Top category."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q9", topicId: "jc-spanish-0-6", conceptId: "jc-spanish-match-words-images-filling-grid",
+    section: "B", questionRef: "2025 CL Q9",
+    questionText: "Match the words and images by filling in the grid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q9-1", kind: "point", verbatim: "La cama — 6", marks: 1 },
+    { id: "q9-2", kind: "point", verbatim: "El frigorífico — 8", marks: 1 },
+    { id: "q9-3", kind: "point", verbatim: "La ducha — 7", marks: 1 },
+    { id: "q9-4", kind: "point", verbatim: "El lavavajillas — 3", marks: 1 },
+    { id: "q9-5", kind: "point", verbatim: "El secador de pelo — 1", marks: 1 },
+    { id: "q9-6", kind: "point", verbatim: "Las escaleras — 2", marks: 1 },
+    { id: "q9-7", kind: "point", verbatim: "La cocina de gas — 5", marks: 1 },
+    { id: "q9-8", kind: "point", verbatim: "Las cortinas rojas — 4", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 9: the words, the pictures and the grid",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084,
+                            0.172,
+                            0.907,
+                            0.867
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q10-abcdef", topicId: "jc-spanish-0-6", conceptId: "jc-spanish-look-images-below-match-correct-number",
+    section: "B", questionRef: "2025 CL Q10(a)–(f)",
+    questionText: "Look at the images below and match the correct number with the SPANISH phrase.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q10-abcdef-1", kind: "point", verbatim: "Enviar mensajes — 6", marks: 2 },
+    { id: "q10-abcdef-2", kind: "point", verbatim: "Hacer alpinismo — 1", marks: 2 },
+    { id: "q10-abcdef-3", kind: "point", verbatim: "Jugar al ping-pong — 5", marks: 2 },
+    { id: "q10-abcdef-4", kind: "point", verbatim: "Pintar cuadros — 2", marks: 2 },
+    { id: "q10-abcdef-5", kind: "point", verbatim: "Planchar la ropa — 3", marks: 2 },
+    { id: "q10-abcdef-6", kind: "point", verbatim: "Levantar pesas — 4", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 10: the pictures and the phrases",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.087,
+                            0.131,
+                            0.914,
+                            0.763
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q11-a", topicId: "jc-spanish-0-5", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-esta-fiesta-san-juan",
+    section: "B", questionRef: "2025 CL Q11(a)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿Dónde está la fiesta de San Juan?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q11-a-1", kind: "anyN", verbatim: "One of:", marks: null, group: {"claimMax":1,"perOption":5,"options":["(la) Playa del Tajo","Málaga"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Fiesta de San Juan en La Playa del Tajo",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.143,
+                            0.131,
+                            0.857,
+                            0.502
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q11-b", topicId: "jc-spanish-0-5", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-fiesta",
+    section: "B", questionRef: "2025 CL Q11(b)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿Cuándo es la fiesta?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q11-b-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "[First correct answer =2m]", group: {"claimMax":3,"perOption":2,"options":["(el) jueves","23","(de) junio"],"perOptionSteps":[2,2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Fiesta de San Juan en La Playa del Tajo",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.143,
+                            0.131,
+                            0.857,
+                            0.502
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q11-c", topicId: "jc-spanish-0-5", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-hora-empieza",
+    section: "B", questionRef: "2025 CL Q11(c)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿A qué hora empieza?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q11-c-1", kind: "criterion", verbatim: "a las diez de la noche", marks: 5, contextNote: "[diez de la noche = 3m]; [a las diez= 3m]; [diez = 1m]", permittedMarks: [0,1,3,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Fiesta de San Juan en La Playa del Tajo",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.143,
+                            0.131,
+                            0.857,
+                            0.502
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q11-d", topicId: "jc-spanish-0-5", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-actividades-hay",
+    section: "B", questionRef: "2025 CL Q11(d)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿Qué actividades hay?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q11-d-1", kind: "anyN", verbatim: "Two of:", marks: null, group: {"claimMax":2,"perOption":5,"options":["actuaciones","música or DJs","fuegos artificiales"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Fiesta de San Juan en La Playa del Tajo",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.143,
+                            0.131,
+                            0.857,
+                            0.502
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q12-a", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-where-jaime-waiting-carmen",
+    section: "B", questionRef: "2025 CL Q12(a)",
+    stem: "Read the dialogue below and answer the questions in ENGLISH.",
+    questionText: "Where is Jaime waiting for Carmen?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q12-a-1", kind: "point", verbatim: "(The) main door of the train station", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the dialogue between Jaime and Carmen",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084,
+                            0.133,
+                            0.916,
+                            0.43
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q12-b", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-carmen-wake-late",
+    section: "B", questionRef: "2025 CL Q12(b)",
+    stem: "Read the dialogue below and answer the questions in ENGLISH.",
+    questionText: "Why did Carmen wake up late?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q12-b-1", kind: "point", verbatim: "(She) forgot (to set the) alarm", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the dialogue between Jaime and Carmen",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084,
+                            0.133,
+                            0.916,
+                            0.43
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q12-c", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-when-taxi-going-arrive",
+    section: "B", questionRef: "2025 CL Q12(c)",
+    stem: "Read the dialogue below and answer the questions in ENGLISH.",
+    questionText: "When is the taxi going to arrive?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q12-c-1", kind: "criterion", verbatim: "Right now", marks: 2, contextNote: "[now = 1m]", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the dialogue between Jaime and Carmen",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084,
+                            0.133,
+                            0.916,
+                            0.43
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q12-d", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-jaime-offer-buy-her-shop",
+    section: "B", questionRef: "2025 CL Q12(d)",
+    stem: "Read the dialogue below and answer the questions in ENGLISH.",
+    questionText: "What does Jaime offer to buy her in the shop?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q12-d-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "[First correct answer = 3m]", group: {"claimMax":2,"perOption":3,"options":["roll/sandwich","coffee"],"perOptionSteps":[3,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the dialogue between Jaime and Carmen",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084,
+                            0.133,
+                            0.916,
+                            0.43
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q12-e", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-jaime-tell-carmen-not-forget",
+    section: "B", questionRef: "2025 CL Q12(e)",
+    stem: "Read the dialogue below and answer the questions in ENGLISH.",
+    questionText: "What does Jaime tell Carmen not to forget?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q12-e-1", kind: "point", verbatim: "Concert/Rosalía tickets", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the dialogue between Jaime and Carmen",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084,
+                            0.133,
+                            0.916,
+                            0.43
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q12-f", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-mention-jaime-suggests-they-can-tomorrow",
+    section: "B", questionRef: "2025 CL Q12(f)",
+    stem: "Read the dialogue below and answer the questions in ENGLISH.",
+    questionText: "Mention what Jaime suggests they can do tomorrow.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q12-f-1", kind: "point", verbatim: "visit the museum", marks: 2 },
+    { id: "q12-f-2", kind: "point", verbatim: "buy post cards", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the dialogue between Jaime and Carmen",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.084,
+                            0.133,
+                            0.916,
+                            0.43
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q13-a", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-where-spain-carlos",
+    section: "B", questionRef: "2025 CL Q13(a)",
+    stem: "Read about Carlos Alcaraz and answer the questions in ENGLISH.",
+    questionText: "Where in Spain is Carlos from?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-a-1", kind: "point", verbatim: "El Palmar/town (on the) outskirts (of) Murcia", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text about Carlos Alcaraz",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.084,
+                            0.118,
+                            0.916,
+                            0.366
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q13-b", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-describe-himself-physically",
+    section: "B", questionRef: "2025 CL Q13(b)",
+    stem: "Read about Carlos Alcaraz and answer the questions in ENGLISH.",
+    questionText: "How does he describe himself physically?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q13-b-1", kind: "anyN", verbatim: "Two of:", marks: null, contextNote: "[Two of: tall/strong/thin = 2+2m]; [Correct qualifier needed with correct noun]", group: {"claimMax":2,"perOption":3,"options":["very tall","quite strong","a little thin","tall","strong","thin"],"optionMarks":[3,3,3,2,2,2],"optionOf":[null,null,null,0,1,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text about Carlos Alcaraz",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.084,
+                            0.118,
+                            0.916,
+                            0.366
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q13-c", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-who-say-fanatical-about-tennis",
+    section: "B", questionRef: "2025 CL Q13(c)",
+    stem: "Read about Carlos Alcaraz and answer the questions in ENGLISH.",
+    questionText: "Who does he say is fanatical about tennis?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q13-c-1", kind: "criterion", verbatim: "all/generations of his family", marks: 3, contextNote: "[family=2m]", permittedMarks: [0,2,3] },
+    { id: "q13-c-2", kind: "criterion", verbatim: "paternal grandfather", marks: 3, contextNote: "[grandfather=2m]", permittedMarks: [0,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text about Carlos Alcaraz",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.084,
+                            0.118,
+                            0.916,
+                            0.366
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q13-d", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-admire-novak-djokovic-tennis-player",
+    section: "B", questionRef: "2025 CL Q13(d)",
+    stem: "Read about Carlos Alcaraz and answer the questions in ENGLISH.",
+    questionText: "Why does he admire Novak Djokovic as a tennis player?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-d-1", kind: "point", verbatim: "Inspired (him)", marks: 2 },
+    { id: "q13-d-2", kind: "point", verbatim: "since (he was a) child", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text about Carlos Alcaraz",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.084,
+                            0.118,
+                            0.916,
+                            0.366
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q13-e", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-happy-see-king-felipe-wimbledon",
+    section: "B", questionRef: "2025 CL Q13(e)",
+    stem: "Read about Carlos Alcaraz and answer the questions in ENGLISH.",
+    questionText: "Why was he happy to see King Felipe in Wimbledon?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-e-1", kind: "point", verbatim: "(He) always brings (him) luck", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text about Carlos Alcaraz",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.084,
+                            0.118,
+                            0.916,
+                            0.366
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q14-a", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-where-city-almeria",
+    section: "B", questionRef: "2025 CL Q14(a)",
+    stem: "Read about Almeria and answer the questions in ENGLISH.",
+    questionText: "Where is the city of Almeria?\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q14-a-1", kind: "anyN", verbatim: "One of:", marks: null, contextNote: "[Spain/southeast = 1m]", group: {"claimMax":1,"perOption":2,"options":["Andalusia","southeast of Spain","Spain/southeast"],"optionMarks":[2,2,1],"optionOf":[null,null,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Almería",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.089,
+                            0.137,
+                            0.916,
+                            0.875
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q14-b", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-said-about-name-almeria",
+    section: "B", questionRef: "2025 CL Q14(b)",
+    stem: "Read about Almeria and answer the questions in ENGLISH.",
+    questionText: "What is said about the name Almeria?\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q14-b-1", kind: "anyN", verbatim: "One of:", marks: null, contextNote: "[tower = 1m]", group: {"claimMax":1,"perOption":2,"options":["Arabic","(means) watch tower","tower"],"optionMarks":[2,2,1],"optionOf":[null,null,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Almería",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.089,
+                            0.137,
+                            0.916,
+                            0.875
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q14-c", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-great-religions-mentioned",
+    section: "B", questionRef: "2025 CL Q14(c)",
+    stem: "Read about Almeria and answer the questions in ENGLISH.",
+    questionText: "What great religions are mentioned?\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q14-c-1", kind: "point", verbatim: "Islam", marks: 2 },
+    { id: "q14-c-2", kind: "point", verbatim: "Judaism", marks: 2 },
+    { id: "q14-c-3", kind: "point", verbatim: "Christianity", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Almería",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.089,
+                            0.137,
+                            0.916,
+                            0.875
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q14-d", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-landscape-cabo-gata-described",
+    section: "B", questionRef: "2025 CL Q14(d)",
+    stem: "Read about Almeria and answer the questions in ENGLISH.",
+    questionText: "How is the landscape of Cabo de Gata described?\n(paragraph 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-d-1", kind: "anyN", verbatim: "One of:", marks: null, group: {"claimMax":1,"perOption":4,"options":["volcanic","arid"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Almería",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.089,
+                            0.137,
+                            0.916,
+                            0.875
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q14-e", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-oasys-mini-hollywood",
+    section: "B", questionRef: "2025 CL Q14(e)",
+    stem: "Read about Almeria and answer the questions in ENGLISH.",
+    questionText: "What is the Oasys Mini Hollywood?\n(paragraph 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-e-1", kind: "criterion", verbatim: "Theme park", marks: 4, contextNote: "[park=2m]", permittedMarks: [0,2,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Almería",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.089,
+                            0.137,
+                            0.916,
+                            0.875
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q14-f", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-name-ingredients-remojon",
+    section: "B", questionRef: "2025 CL Q14(f)",
+    stem: "Read about Almeria and answer the questions in ENGLISH.",
+    questionText: "Name the ingredients in remojón.\n(paragraph 5)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q14-f-1", kind: "point", verbatim: "potatoes", marks: 1 },
+    { id: "q14-f-2", kind: "point", verbatim: "fish", marks: 1 },
+    { id: "q14-f-3", kind: "point", verbatim: "red pepper", marks: 1 },
+    { id: "q14-f-4", kind: "point", verbatim: "garlic", marks: 1 },
+    { id: "q14-f-5", kind: "point", verbatim: "oil", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Almería",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.089,
+                            0.137,
+                            0.916,
+                            0.875
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q14-g", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-said-about-agriculture-region",
+    section: "B", questionRef: "2025 CL Q14(g)",
+    stem: "Read about Almeria and answer the questions in ENGLISH.",
+    questionText: "What is said about agriculture in the region?\n(paragraph 6)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q14-g-1", kind: "anyN", verbatim: "Two of:", marks: null, contextNote: "[fruit/vegetables = 2m]", group: {"claimMax":2,"perOption":4,"options":["intensive","fruit (and) vegetables","grown (in plastic) greenhouses","fruit/vegetables"],"optionMarks":[4,4,4,2],"optionOf":[null,null,null,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Almería",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.089,
+                            0.137,
+                            0.916,
+                            0.875
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q14-h", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-area-called-sea-plastic",
+    section: "B", questionRef: "2025 CL Q14(h)",
+    stem: "Read about Almeria and answer the questions in ENGLISH.",
+    questionText: "Why is the area called the ‘sea of plastic’?\n(paragraph 6)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q14-h-1", kind: "criterion", verbatim: "(It is) so big", marks: 3, contextNote: "[big = 2m]", permittedMarks: [0,2,3] },
+    { id: "q14-h-2", kind: "point", verbatim: "(it is possible to) see it from space", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Almería",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.089,
+                            0.137,
+                            0.916,
+                            0.875
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q15-a", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-when-carnival-celebrated",
+    section: "B", questionRef: "2025 CL Q15(a)",
+    stem: "Read the text about Carnival and answer the questions in ENGLISH.",
+    questionText: "When is Carnival celebrated?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q15-a-1", kind: "point", verbatim: "Between February (and) March", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "El Carnaval en el mundo hispano",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.086,
+                            0.131,
+                            0.914,
+                            0.422
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q15-b", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-festival-hispanic-world-described",
+    section: "B", questionRef: "2025 CL Q15(b)",
+    stem: "Read the text about Carnival and answer the questions in ENGLISH.",
+    questionText: "How is the festival in the Hispanic world described?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q15-b-1", kind: "point", verbatim: "colourful", marks: 2 },
+    { id: "q15-b-2", kind: "point", verbatim: "impressive", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "El Carnaval en el mundo hispano",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.086,
+                            0.131,
+                            0.914,
+                            0.422
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q15-c", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-said-about-carnival-santa-cruz-tenerife",
+    section: "B", questionRef: "2025 CL Q15(c)",
+    stem: "Read the text about Carnival and answer the questions in ENGLISH.",
+    questionText: "What is said about the Carnival in Santa Cruz de Tenerife?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q15-c-1", kind: "point", verbatim: "one of the most important in the world", marks: 2 },
+    { id: "q15-c-2", kind: "criterion", verbatim: "streets (are full of) people/music/rhythm", marks: 2, contextNote: "[people/music/rhythm = 1m]", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "El Carnaval en el mundo hispano",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.086,
+                            0.131,
+                            0.914,
+                            0.422
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q15-d", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-barranquilla-carnival-famous",
+    section: "B", questionRef: "2025 CL Q15(d)",
+    stem: "Read the text about Carnival and answer the questions in ENGLISH.",
+    questionText: "Why is the Barranquilla Carnival famous?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q15-d-1", kind: "point", verbatim: "battle of flowers", marks: 2 },
+    { id: "q15-d-2", kind: "point", verbatim: "dancers", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "El Carnaval en el mundo hispano",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.086,
+                            0.131,
+                            0.914,
+                            0.422
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q15-e", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-oruro-carnival-finish",
+    section: "B", questionRef: "2025 CL Q15(e)",
+    stem: "Read the text about Carnival and answer the questions in ENGLISH.",
+    questionText: "How does the Oruro Carnival finish?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q15-e-1", kind: "point", verbatim: "Procession (that lasts) more than 15 hours", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "El Carnaval en el mundo hispano",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.086,
+                            0.131,
+                            0.914,
+                            0.422
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q16-abcdefghij", topicId: "jc-spanish-0-9", additionalTopicIds: ["jc-spanish-1-0"], conceptId: "jc-spanish-complete-sentences-inserting-correct-word-into",
+    section: "C", questionRef: "2025 CL Q16(a)–(j)",
+    questionText: "Complete the following sentences by inserting the correct Spanish word into the appropriate space below:\n(a) En casa siempre tengo que ______________________________________________ la mesa.\n(b) En ___________________________________________ voy a trabajar en la tienda de mi tío.\n(c) Cuando Juan era ________________________________ en la universidad estudiaba mucho.\n(d) Nunca he ____________________________________________________ en Latinoamérica.\n(e) Hoy no me encuentro ___________________________________________ , estoy resfriado.\n(f) Ayer fui a la _______________________________________ con mis amigos Pedro y Marta.\n(g) Esta semana José _________________________________________ de vacaciones en Cádiz.\n(h) El año que viene quiero hacer un intercambio_____________________________ Pamplona.\n(i) Tengo _____________________________________ porque no desayuné nada esta mañana.\n(j) Mi hermano _______________________________________________ carpintero en Huelva.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q16-abcdefghij-1", kind: "point", verbatim: "(a) — poner", marks: 1 },
+    { id: "q16-abcdefghij-2", kind: "point", verbatim: "(b) — julio", marks: 1 },
+    { id: "q16-abcdefghij-3", kind: "point", verbatim: "(c) — estudiante", marks: 1 },
+    { id: "q16-abcdefghij-4", kind: "point", verbatim: "(d) — estado", marks: 1 },
+    { id: "q16-abcdefghij-5", kind: "point", verbatim: "(e) — bien", marks: 1 },
+    { id: "q16-abcdefghij-6", kind: "point", verbatim: "(f) — playa", marks: 1 },
+    { id: "q16-abcdefghij-7", kind: "point", verbatim: "(g) — está", marks: 1 },
+    { id: "q16-abcdefghij-8", kind: "point", verbatim: "(h) — en", marks: 1 },
+    { id: "q16-abcdefghij-9", kind: "point", verbatim: "(i) — hambre", marks: 1 },
+    { id: "q16-abcdefghij-10", kind: "point", verbatim: "(j) — es", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 16: the example and the words to choose from",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.084,
+                            0.2,
+                            0.921,
+                            0.398
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level, p.11 — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q17-abcde", topicId: "jc-spanish-0-10", conceptId: "jc-spanish-staying-friend-maria-seville-write-email",
+    section: "C", questionRef: "2025 CL Q17(a)–(e)",
+    questionText: "You are staying with your friend María in Seville.\nWrite an email in SPANISH giving answers to the following:\n(a) ¿Cómo viajaste de tu casa a Sevilla?\n(b) Describe la familia de María.\n(c) ¿Qué hiciste ayer por la tarde?\n(d) ¿Qué es lo que más te gusta de España?\n(e) ¿Cómo vais a celebrar el cumpleaños de María?",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a",
+                      "label": "¿Cómo viajaste de tu casa a Sevilla?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "b",
+                      "label": "Describe la familia de María.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "c",
+                      "label": "¿Qué hiciste ayer por la tarde?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "d",
+                      "label": "¿Qué es lo que más te gusta de España?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "e",
+                      "label": "¿Cómo vais a celebrar el cumpleaños de María?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Top",
+                                  "marks": [17,18,19,20],
+                                  "guidance": [
+                                        "Vocabulary – possibly rich and idiomatic",
+                                        "Verbs tenses – correct"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [10,11,12,13,14,15,16],
+                                  "guidance": [
+                                        "Vocabulary – very good",
+                                        "Verbs and tenses – mostly correct"
+                                  ]
+                            },
+                            {
+                                  "label": "Lower",
+                                  "marks": [5,6,7,8,9],
+                                  "guidance": [
+                                        "Vocabulary – reasonably good",
+                                        "Verbs and tenses – mostly incorrect"
+                                  ]
+                            },
+                            {
+                                  "label": "Bottom",
+                                  "marks": [1,2,3,4],
+                                  "guidance": [
+                                        "Vocabulary – limited",
+                                        "Verbs and tenses – limited"
+                                  ]
+                            },
+                            {
+                                  "label": "Incomprehensible / irrelevant",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Candidates are expected to answer all points.\nContent 10 marks + Expression 20 marks = 30 marks\nCONTENT 5 points x 2m = 10 marks\nMark each point individually using the criteria below:\nTop • Content mostly clear and relevant 2m\n• Point developed\nBottom • Content partially clear and relevant 1m\n• Point not developed\n• Content unclear/irrelevant 0m\nAward marks for the overall expression the candidate demonstrates across all points answered.\nIn order to award marks in the Top category all 5 points must be answered – proceed to Table B.\nIf less than 5 points are answered, please refer to Table A and then proceed to Table B to mark.\nTable A\nPoints answered: 1 2 3 4\nMaximum marks awarded: 4m 8m 12m 16m",
+          "practiceNotes": [
+                "One card for the whole email: give each of the five points its content mark first (2 marks each), then place the whole email in one expression category.",
+                "Answered fewer than five points? The scheme caps the expression mark (Table A): one point answered, at most 4 marks; two, 8; three, 12; four, 16. Only an email that answers all five can reach the Top category."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Spanish 2025 Common Level, p.12 — © State Examinations Commission.",
+    id: "jc-spanish-2025-cl-q18", topicId: "jc-spanish-0-10", conceptId: "jc-spanish-mexican-student-pedro-coming-stay-house",
+    section: "C", questionRef: "2025 CL Q18",
+    questionText: "A Mexican student, Pedro is coming to stay in your house to learn English.\nWrite a response in SPANISH to his questions below. (Write approximately 200 words)\n¿Cómo es tu barrio?\n¿Cómo es la comida irlandesa?\n¿Qué tiempo hace en Irlanda en mayo?\nDescribe tu rutina diaria durante un día escolar.\n¿Qué instalaciones hay en tu colegio?\n¿Cuáles son las normas del colegio?\n¿Qué vamos a hacer cuando no hay clase?\n¿Qué hiciste durante las vacaciones de Pascua?",
+    totalMarks: 40,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "p1",
+                      "label": "¿Cómo es tu barrio?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p2",
+                      "label": "¿Cómo es la comida irlandesa?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p3",
+                      "label": "¿Qué tiempo hace en Irlanda en mayo?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p4",
+                      "label": "Describe tu rutina diaria durante un día escolar.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p5",
+                      "label": "¿Qué instalaciones hay en tu colegio?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p6",
+                      "label": "¿Cuáles son las normas del colegio?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p7",
+                      "label": "¿Qué vamos a hacer cuando no hay clase?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p8",
+                      "label": "¿Qué hiciste durante las vacaciones de Pascua?",
                       "maxMarks": 2,
                       "permittedMarks": [0,1,2],
                       "guidance": []

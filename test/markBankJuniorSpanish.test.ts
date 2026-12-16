@@ -32,8 +32,12 @@ const card = (id: string) => authored.find(c => c.id === `jc-spanish-${id}`)!;
 // The marks the scheme prints for each question, and the cards each sitting makes. Listening (Section A, 140) has no card.
 const SITTINGS: Record<number, { cards: number; B: number; C: number; questions: Record<string, number> }> = {
   2026: {
-    cards: 39, B: 140, C: 80,
+    cards: 30, B: 140, C: 80,
     questions: { Q9: 9, Q10: 12, Q11: 25, Q12: 20, Q13: 23, Q14: 28, Q15: 23, Q16: 10, Q17: 30, Q18: 40 },
+  },
+  2025: {
+    cards: 33, B: 140, C: 80,
+    questions: { Q9: 8, Q10: 12, Q11: 25, Q12: 19, Q13: 21, Q14: 37, Q15: 18, Q16: 10, Q17: 30, Q18: 40 },
   },
 };
 
@@ -62,23 +66,25 @@ describe('Junior Cycle Spanish deck', () => {
 
   // The language to answer in is part of the question (spanish.md): Q11 prints SPANISH, Q12-Q15 ENGLISH, each above
   // its text, so every part carries its own instruction.
-  it('2026: every reading part keeps the printed language to answer in', () => {
-    const parts = (q: string) => authored.filter(c => c.year === 2026 && c.questionRef.startsWith(`2026 CL ${q}`));
-    expect(parts('Q11')).toHaveLength(4);
-    for (const c of parts('Q11')) {
-      expect(c.stem, c.id).toMatch(/answer the questions in SPANISH\.$/);
-      expect(c.questionText, c.id).toMatch(/^¿.+\?$/);
-    }
-    const english = ['Q12', 'Q13', 'Q14', 'Q15'].flatMap(parts);
-    expect(english).toHaveLength(21);
-    for (const c of english) expect(c.stem, c.id).toMatch(/answer the questions in ENGLISH\.$/);
-  });
+  for (const [year, english] of [[2026, 21], [2025, 24]]) {
+    it(`${year}: every reading part keeps the printed language to answer in`, () => {
+      const parts = (q: string) => authored.filter(c => c.year === year && c.questionRef.startsWith(`${year} CL ${q}`));
+      expect(parts('Q11')).toHaveLength(4);
+      for (const c of parts('Q11')) {
+        expect(c.stem, c.id).toMatch(/answer the questions in SPANISH\.$/);
+        expect(c.questionText, c.id).toMatch(/^¿.+\?$/);
+      }
+      const inEnglish = ['Q12', 'Q13', 'Q14', 'Q15'].flatMap(parts);
+      expect(inEnglish).toHaveLength(english);
+      for (const c of inEnglish) expect(c.stem, c.id).toMatch(/answer the questions in ENGLISH\.$/);
+    });
 
-  it('2026: a reading text is on the card, drawn whole', () => {
-    for (const c of authored.filter(c => c.year === 2026 && c.section === 'B')) {
-      expect(c.sourceMaterial?.displayInline, c.id).toBe(true);
-    }
-  });
+    it(`${year}: a reading text is on the card, drawn whole`, () => {
+      for (const c of authored.filter(c => c.year === year && c.section === 'B')) {
+        expect(c.sourceMaterial?.displayInline, c.id).toBe(true);
+      }
+    });
+  }
 
   it('2026: each matching question is one card, a row per printed word or phrase with the scheme\'s number', () => {
     expect(card('2026-cl-q9').rows!.map(row => row.verbatim)).toEqual([
@@ -86,6 +92,27 @@ describe('Junior Cycle Spanish deck', () => {
       'El reloj — 2', 'La gorra — 3', 'El cinturón — 6']);
     expect(card('2026-cl-q10-abcdef').rows!.map(row => [row.verbatim.split(' — ')[1], row.marks]))
       .toEqual([['3', 2], ['5', 2], ['6', 2], ['2', 2], ['1', 2], ['4', 2]]);
+  });
+
+  // 2025 Q10: the paper prints "ping-pong" (a plain hyphen), the scheme "ping‐pong" (U+2010); the card shows the paper's.
+  it('2025: each matching question is one card, a row per printed word or phrase with the scheme\'s number', () => {
+    expect(card('2025-cl-q9').rows!.map(row => row.verbatim)).toEqual([
+      'La cama — 6', 'El frigorífico — 8', 'La ducha — 7', 'El lavavajillas — 3', 'El secador de pelo — 1',
+      'Las escaleras — 2', 'La cocina de gas — 5', 'Las cortinas rojas — 4']);
+    expect(card('2025-cl-q10-abcdef').rows!.map(row => [row.verbatim, row.marks])).toEqual([
+      ['Enviar mensajes — 6', 2], ['Hacer alpinismo — 1', 2], ['Jugar al ping-pong — 5', 2], ['Pintar cuadros — 2', 2],
+      ['Planchar la ropa — 3', 2], ['Levantar pesas — 4', 2]]);
+  });
+
+  it('2025: "N of" answers are one row at the scheme\'s tariff; "First correct answer" is the uneven scale', () => {
+    const groups = (id: string) => card(id).rows!.filter(row => row.kind === 'anyN')
+      .map(row => [row.group!.claimMax, row.group!.perOption, row.group!.perOptionSteps ?? null]);
+    expect(groups('2025-cl-q11-a')).toEqual([[1, 5, null]]);
+    expect(groups('2025-cl-q11-b')).toEqual([[3, 2, [2, 2, 1]]]);
+    expect(groups('2025-cl-q11-d')).toEqual([[2, 5, null]]);
+    expect(groups('2025-cl-q12-d')).toEqual([[2, 3, [3, 1]]]);
+    expect(groups('2025-cl-q13-b')).toEqual([[2, 3, null]]);
+    expect(groups('2025-cl-q14-g')).toEqual([[2, 4, null]]);
   });
 
   it('2026: the one true-or-false statement offers the two printed boxes', () => {
@@ -113,26 +140,34 @@ describe('Junior Cycle Spanish deck', () => {
     expect(steps('2026-cl-q15-b').map(s => s[0])).toEqual([[0, 1, 2], [0, 1, 2], [0, 1, 2]]);
   });
 
-  it('2026: each missing word is a card of 1 mark, with the scheme\'s spelling rule', () => {
-    const words = authored.filter(c => c.year === 2026 && c.questionRef.startsWith('2026 CL Q16'));
-    expect(words.map(c => c.rows!.map(row => row.verbatim)).flat()).toEqual(
-      ['basura', 'va', 'pie', 'desayunó', 'encuentro', 'compré', 'están', 'idioma', 'sed', 'electricista']);
-    for (const c of words) {
-      expect([c.totalMarks, c.rows!.length, c.rows![0].contextNote], c.id).toEqual([1, 1, '[Spelling must be accurate for full marks]']);
-    }
+  // The ten sentences share one box of ten words, each used once: one card, a one-mark row per printed letter (desk,
+  // 16 Dec 2026). 2026's scheme prints its spelling rule once; 2025's prints none.
+  it('the missing-word question is one card, ten one-mark rows with the printed letter in front', () => {
+    const words = (year: number) => authored.filter(c => c.year === year && c.questionRef.startsWith(`${year} CL Q16`));
+    expect(words(2026).map(c => [c.id, c.totalMarks])).toEqual([['jc-spanish-2026-cl-q16-abcdefghij', 10]]);
+    expect(words(2026)[0].rows!.map(row => [row.verbatim, row.marks])).toEqual(
+      ['basura', 'va', 'pie', 'desayunó', 'encuentro', 'compré', 'están', 'idioma', 'sed', 'electricista']
+        .map((word, i) => [`(${'abcdefghij'[i]}) — ${word}`, 1]));
+    expect(words(2026)[0].rows!.map(row => row.contextNote).filter(Boolean)).toEqual(['[Spelling must be accurate for full marks]']);
+    expect(words(2025).map(c => [c.id, c.totalMarks])).toEqual([['jc-spanish-2025-cl-q16-abcdefghij', 10]]);
+    expect(words(2025)[0].rows!.map(row => row.verbatim)).toEqual(
+      ['poner', 'julio', 'estudiante', 'estado', 'bien', 'playa', 'está', 'en', 'hambre', 'es']
+        .map((word, i) => `(${'abcdefghij'[i]}) — ${word}`));
   });
 
   // Content is marked point by point (0, 1 or 2) and expression once for the whole piece, on the scheme's Table B;
   // the scheme's Table A (the most an expression mark may be when points are missing) is printed in the marking note.
-  it('2026: each writing question is one card, content point by point and one expression mark', () => {
-    const grid = (id: string) => card(id).rubric!.criteria.map(c => [c.id, c.maxMarks, (c.bands ?? []).length]);
-    expect(grid('2026-cl-q17-abcde')).toEqual([
-      ['a', 2, 0], ['b', 2, 0], ['c', 2, 0], ['d', 2, 0], ['e', 2, 0], ['expression', 20, 5]]);
-    expect(grid('2026-cl-q18')).toEqual([
-      ['p1', 2, 0], ['p2', 2, 0], ['p3', 2, 0], ['p4', 2, 0], ['p5', 2, 0], ['p6', 2, 0], ['p7', 2, 0], ['p8', 2, 0], ['expression', 24, 5]]);
-    expect(card('2026-cl-q17-abcde').rubric!.markingGuideNote).toContain('Points answered: 1 2 3 4\nMaximum marks awarded: 4m 8m 12m 16m');
-    expect(card('2026-cl-q18').rubric!.markingGuideNote).toContain('Points answered: 1 2 3 4 5 6 7\nMaximum marks awarded: 6m 7m 9m 11m 13m 15m 18m');
-  });
+  for (const year of [2026, 2025]) {
+    it(`${year}: each writing question is one card, content point by point and one expression mark`, () => {
+      const grid = (id: string) => card(id).rubric!.criteria.map(c => [c.id, c.maxMarks, (c.bands ?? []).length]);
+      expect(grid(`${year}-cl-q17-abcde`)).toEqual([
+        ['a', 2, 0], ['b', 2, 0], ['c', 2, 0], ['d', 2, 0], ['e', 2, 0], ['expression', 20, 5]]);
+      expect(grid(`${year}-cl-q18`)).toEqual([
+        ['p1', 2, 0], ['p2', 2, 0], ['p3', 2, 0], ['p4', 2, 0], ['p5', 2, 0], ['p6', 2, 0], ['p7', 2, 0], ['p8', 2, 0], ['expression', 24, 5]]);
+      expect(card(`${year}-cl-q17-abcde`).rubric!.markingGuideNote).toContain('Points answered: 1 2 3 4\nMaximum marks awarded: 4m 8m 12m 16m');
+      expect(card(`${year}-cl-q18`).rubric!.markingGuideNote).toContain('Points answered: 1 2 3 4 5 6 7\nMaximum marks awarded: 6m 7m 9m 11m 13m 15m 18m');
+    });
+  }
 
   // A card's introduction never sends the student to a source the card does not show (desk, 15 Dec 2026).
   const SOURCE = '(?:article|account|sources?|extracts?|photographs?|posters?|documents?|pictures?|images?|illustrations?|diary(?: entry)?|letters?|email|blog|table|text|box|advertisements?|listings?|comments)';

@@ -249,10 +249,12 @@ def build(year):
                             # one key line: the phrase and its answer are lifted together, as printed. A phrase
                             # that wraps carries its number at the end of its first line (2024 Q11 "... sont
                             # restés 3" over "sauvages."), so the number may sit anywhere in the phrase.
-                            phrase, number = squash(r['s']), squash(r['v'])
+                            # Where the scheme spells the phrase its own way (2025 Q10 "ping‐pong" with U+2010 for the
+                            # paper's "ping-pong"), the scheme's spelling is given as schemeS and lifted with the number.
+                            phrase, number = squash(r.get('schemeS') or r['s']), squash(r['v'])
                             if not any(phrase[:i] + number + phrase[i:] in texts['scheme']
                                        for i in range(len(phrase), -1, -1)):
-                                lifted(f"{r['s']} {r['v']}", 'scheme', f'{cid} pair')
+                                lifted(f"{r.get('schemeS') or r['s']} {r['v']}", 'scheme', f'{cid} pair')
                         else:
                             answers.append(v)
                     row = {'id': rid, 'kind': 'point', 'verbatim': verbatim, 'marks': r['m']}

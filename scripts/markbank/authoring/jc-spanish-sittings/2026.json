@@ -1063,280 +1063,102 @@
   {
    "q": 16,
    "parts": [
-    "a"
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j"
    ],
    "kind": "question",
-   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
    "question": [
-    "En casa siempre tengo que sacar la _____________________________ antes de acostarme."
+    "Complete the following sentences by inserting the correct Spanish word into the space below:",
+    "(a) En casa siempre tengo que sacar la _____________________________ antes de acostarme.",
+    "(b) Este verano mi hermano _____________________ a viajar por Latinoamérica con su novia.",
+    "(c) Cuando mi padre era pequeño iba al colegio a _____________________________________.",
+    "(d) Ayer Felipe ____________________________________________ café con leche y tostadas.",
+    "(e) Hoy no me __________________________________________________ bien, tengo fiebre.",
+    "(f) La semana pasada ____________________________________ un regalo para mi profesora.",
+    "(g) Ahora mis tíos _____________________________________________ de viaje en Andalucía.",
+    "(h) Durante el año de transición quiero aprender un _____________________________ nuevo.",
+    "(i) Tengo mucha ______________________________ porque no he bebido nada esta mañana.",
+    "(j) Mi hermano quiere ser ______________________________ después del Leaving Certificate."
    ],
    "source": "q16",
    "topic": "0-9",
    "extra": [
     "1-0"
    ],
-   "marks": 1,
+   "marks": 10,
    "schemePage": 10,
+   "joinReason": "Ten sentences share one box of ten words, each used once, so the parts lean on each other.",
    "rows": [
     {
      "t": "point",
+     "part": "(a)",
      "v": "basura",
      "m": 1,
      "schemeNote": [
       "[Spelling must be accurate for full marks]"
      ]
-    }
-   ]
-  },
-  {
-   "q": 16,
-   "parts": [
-    "b"
-   ],
-   "kind": "question",
-   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
-   "question": [
-    "Este verano mi hermano _____________________ a viajar por Latinoamérica con su novia."
-   ],
-   "source": "q16",
-   "topic": "0-9",
-   "extra": [
-    "1-0"
-   ],
-   "marks": 1,
-   "schemePage": 10,
-   "rows": [
+    },
     {
      "t": "point",
+     "part": "(b)",
      "v": "va",
-     "m": 1,
-     "schemeNote": [
-      "[Spelling must be accurate for full marks]"
-     ]
-    }
-   ]
-  },
-  {
-   "q": 16,
-   "parts": [
-    "c"
-   ],
-   "kind": "question",
-   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
-   "question": [
-    "Cuando mi padre era pequeño iba al colegio a _____________________________________."
-   ],
-   "source": "q16",
-   "topic": "0-9",
-   "extra": [
-    "1-0"
-   ],
-   "marks": 1,
-   "schemePage": 10,
-   "rows": [
+     "m": 1
+    },
     {
      "t": "point",
+     "part": "(c)",
      "v": "pie",
-     "m": 1,
-     "schemeNote": [
-      "[Spelling must be accurate for full marks]"
-     ]
-    }
-   ]
-  },
-  {
-   "q": 16,
-   "parts": [
-    "d"
-   ],
-   "kind": "question",
-   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
-   "question": [
-    "Ayer Felipe ____________________________________________ café con leche y tostadas."
-   ],
-   "source": "q16",
-   "topic": "0-9",
-   "extra": [
-    "1-0"
-   ],
-   "marks": 1,
-   "schemePage": 10,
-   "rows": [
+     "m": 1
+    },
     {
      "t": "point",
+     "part": "(d)",
      "v": "desayunó",
-     "m": 1,
-     "schemeNote": [
-      "[Spelling must be accurate for full marks]"
-     ]
-    }
-   ]
-  },
-  {
-   "q": 16,
-   "parts": [
-    "e"
-   ],
-   "kind": "question",
-   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
-   "question": [
-    "Hoy no me __________________________________________________ bien, tengo fiebre."
-   ],
-   "source": "q16",
-   "topic": "0-9",
-   "extra": [
-    "1-0"
-   ],
-   "marks": 1,
-   "schemePage": 10,
-   "rows": [
+     "m": 1
+    },
     {
      "t": "point",
+     "part": "(e)",
      "v": "encuentro",
-     "m": 1,
-     "schemeNote": [
-      "[Spelling must be accurate for full marks]"
-     ]
-    }
-   ]
-  },
-  {
-   "q": 16,
-   "parts": [
-    "f"
-   ],
-   "kind": "question",
-   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
-   "question": [
-    "La semana pasada ____________________________________ un regalo para mi profesora."
-   ],
-   "source": "q16",
-   "topic": "0-9",
-   "extra": [
-    "1-0"
-   ],
-   "marks": 1,
-   "schemePage": 10,
-   "rows": [
+     "m": 1
+    },
     {
      "t": "point",
+     "part": "(f)",
      "v": "compré",
-     "m": 1,
-     "schemeNote": [
-      "[Spelling must be accurate for full marks]"
-     ]
-    }
-   ]
-  },
-  {
-   "q": 16,
-   "parts": [
-    "g"
-   ],
-   "kind": "question",
-   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
-   "question": [
-    "Ahora mis tíos _____________________________________________ de viaje en Andalucía."
-   ],
-   "source": "q16",
-   "topic": "0-9",
-   "extra": [
-    "1-0"
-   ],
-   "marks": 1,
-   "schemePage": 10,
-   "rows": [
+     "m": 1
+    },
     {
      "t": "point",
+     "part": "(g)",
      "v": "están",
-     "m": 1,
-     "schemeNote": [
-      "[Spelling must be accurate for full marks]"
-     ]
-    }
-   ]
-  },
-  {
-   "q": 16,
-   "parts": [
-    "h"
-   ],
-   "kind": "question",
-   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
-   "question": [
-    "Durante el año de transición quiero aprender un _____________________________ nuevo."
-   ],
-   "source": "q16",
-   "topic": "0-9",
-   "extra": [
-    "1-0"
-   ],
-   "marks": 1,
-   "schemePage": 10,
-   "rows": [
+     "m": 1
+    },
     {
      "t": "point",
+     "part": "(h)",
      "v": "idioma",
-     "m": 1,
-     "schemeNote": [
-      "[Spelling must be accurate for full marks]"
-     ]
-    }
-   ]
-  },
-  {
-   "q": 16,
-   "parts": [
-    "i"
-   ],
-   "kind": "question",
-   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
-   "question": [
-    "Tengo mucha ______________________________ porque no he bebido nada esta mañana."
-   ],
-   "source": "q16",
-   "topic": "0-9",
-   "extra": [
-    "1-0"
-   ],
-   "marks": 1,
-   "schemePage": 10,
-   "rows": [
+     "m": 1
+    },
     {
      "t": "point",
+     "part": "(i)",
      "v": "sed",
-     "m": 1,
-     "schemeNote": [
-      "[Spelling must be accurate for full marks]"
-     ]
-    }
-   ]
-  },
-  {
-   "q": 16,
-   "parts": [
-    "j"
-   ],
-   "kind": "question",
-   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
-   "question": [
-    "Mi hermano quiere ser ______________________________ después del Leaving Certificate."
-   ],
-   "source": "q16",
-   "topic": "0-9",
-   "extra": [
-    "1-0"
-   ],
-   "marks": 1,
-   "schemePage": 10,
-   "rows": [
+     "m": 1
+    },
     {
      "t": "point",
+     "part": "(j)",
      "v": "electricista",
-     "m": 1,
-     "schemeNote": [
-      "[Spelling must be accurate for full marks]"
-     ]
+     "m": 1
     }
    ]
   },

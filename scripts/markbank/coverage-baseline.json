@@ -603,19 +603,19 @@
     "refsHash": "30dd8250bd57560c"
   },
   "jc-spanish": {
-    "cards": 39,
-    "contentHash": "c62e2a4f78cab012",
-    "coveragePct": 60.0,
-    "covered": 48,
+    "cards": 63,
+    "contentHash": "ad9b205259440801",
+    "coveragePct": 60.4,
+    "covered": 99,
     "excluded": 0,
-    "leaves": 80,
-    "open": 32,
+    "leaves": 164,
+    "open": 65,
     "orphans": 0,
     "papers": {
-      "count": 1,
-      "hash": "682477385152cc97"
+      "count": 2,
+      "hash": "2c02eae9dbb6bb08"
     },
-    "refsHash": "c2a1d7546e98c048"
+    "refsHash": "936e76b9119ef581"
   },
   "latin": {
     "cards": 231,
