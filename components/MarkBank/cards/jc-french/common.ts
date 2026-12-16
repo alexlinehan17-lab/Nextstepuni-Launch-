@@ -2759,10 +2759,11 @@ export const CARDS: SecCard[] = [
     year: 2024, level: "common",
     paperFileid: "JC010CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2024 Common Level — © State Examinations Commission.",
-    id: "jc-french-2024-cl-q9-c", topicId: "jc-french-0-5", additionalTopicIds: ["jc-french-0-7"], conceptId: "jc-french-phrases-suivantes-sont-vraies-fausses-cochez",
+    id: "jc-french-2024-cl-q9-c", topicId: "jc-french-0-5", additionalTopicIds: ["jc-french-0-7"], conceptId: "jc-french-vous-pouvez-visiter-grotte-printemps-vrai",
     section: "B", questionRef: "2024 CL Q9(c)",
-    stem: "Read the visitor information for La Grotte de Lascaux, a cave famous for its prehistoric paintings. Then answer the questions below in French.",
-    questionText: "Est-ce que les phrases suivantes sont vraies ou fausses ? Cochez (✓) la bonne case.\n1. Vous pouvez visiter la grotte au printemps\n2. La grotte est ouverte le lundi\n3. L’entrée est gratuite",
+    stem: "Read the visitor information for La Grotte de Lascaux, a cave famous for its prehistoric paintings. Then answer the questions below in French.\nEst-ce que les phrases suivantes sont vraies ou fausses ? Cochez (✓) la bonne case.",
+    questionText: "1. Vous pouvez visiter la grotte au printemps\nVrai\nFaux\n2. La grotte est ouverte le lundi\nVrai\nFaux\n3. L’entrée est gratuite\nVrai\nFaux",
+    partChoices: [{"part":"1","options":["Vrai","Faux"]},{"part":"2","options":["Vrai","Faux"]},{"part":"3","options":["Vrai","Faux"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
     { id: "q9-c-1", kind: "point", verbatim: "1. Vous pouvez visiter la grotte au printemps — Vrai", marks: 4 },
@@ -2785,15 +2786,6 @@ export const CARDS: SecCard[] = [
                             0.147,
                             0.916,
                             0.464
-                      ]
-                },
-                {
-                      "p": 11,
-                      "r": [
-                            0.121,
-                            0.716,
-                            0.879,
-                            0.868
                       ]
                 }
           ],
@@ -5094,6 +5086,1196 @@ export const CARDS: SecCard[] = [
           "markingGuideNote": "Content mark = 20 (5 x 4)\nAward content marks for each individual point first.\nExpression mark = 16",
           "practiceNotes": [
                 "One card for the whole blog: give each of the five points its content mark (0 to 3) first, then one extra mark for each point you develop with more relevant content, elaboration, reaction or comment (up to 5), then place the whole piece in one expression category. If your content marks add to 10 or less, the scheme places expression on its smaller scale, out of 10."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q8-abcdef", topicId: "jc-french-0-6", conceptId: "jc-french-match-signs-corresponding-phrases-all-cases",
+    section: "B", questionRef: "2022 CL Q8(a)–(f)",
+    questionText: "Match the signs with the corresponding phrases. In all cases, indicate your answer by inserting the letters which correspond to the phrases in the boxes below.\n(a) Wifi gratuit\n(b) Téléphone portable interdit\n(c) Chien méchant\n(d) Baignade interdite\n(e) Masque obligatoire\n(f) Sortie de secours",
+    tariffModel: {"kind":"fixed"}, totalMarks: 24,
+    rows: [
+    { id: "q8-abcdef-1", kind: "point", verbatim: "Wifi gratuit — E", marks: 4 },
+    { id: "q8-abcdef-2", kind: "point", verbatim: "Téléphone portable interdit — C", marks: 4 },
+    { id: "q8-abcdef-3", kind: "point", verbatim: "Chien méchant — A", marks: 4 },
+    { id: "q8-abcdef-4", kind: "point", verbatim: "Baignade interdite — F", marks: 4 },
+    { id: "q8-abcdef-5", kind: "point", verbatim: "Masque obligatoire — B", marks: 4 },
+    { id: "q8-abcdef-6", kind: "point", verbatim: "Sortie de secours — D", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 8: the signs",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.181,
+                            0.176,
+                            0.819,
+                            0.641
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q9", topicId: "jc-french-0-6", conceptId: "jc-french-match-pictures-descriptions-these-teenagers-volunteer",
+    section: "B", questionRef: "2022 CL Q9",
+    questionText: "Match the pictures with the descriptions of how these teenagers volunteer. In all cases, indicate your answer by inserting the letters which correspond to the numbers in the boxes below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "q9-1", kind: "point", verbatim: "1 — B", marks: 4, contextNote: "Antoine" },
+    { id: "q9-2", kind: "point", verbatim: "2 — D", marks: 4, contextNote: "Luc" },
+    { id: "q9-3", kind: "point", verbatim: "3 — E", marks: 4, contextNote: "Inès" },
+    { id: "q9-4", kind: "point", verbatim: "4 — A", marks: 4, contextNote: "Marine" },
+    { id: "q9-5", kind: "point", verbatim: "5 — C", marks: 4, contextNote: "Sarah" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Tous bénévoles ! Cinq adolescents aident dans leurs villes",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.089,
+                            0.14,
+                            0.877,
+                            0.784
+                      ]
+                }
+          ],
+          "attribution": "Modified from Bonjour novembre – décembre 2019. As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q10-a", topicId: "jc-french-0-5", conceptId: "jc-french-date-commence-levenement",
+    section: "B", questionRef: "2022 CL Q10(a)",
+    stem: "Read the following text and answer the questions below in French.",
+    questionText: "À quelle date commence l’événement ?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-a-1", kind: "point", verbatim: "(Le) 26 mars (2022)", marks: 4, contextNote: "[Note: minus 2 marks if closing date included]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 10: the event information",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.089,
+                            0.125,
+                            0.893,
+                            0.451
+                      ]
+                }
+          ],
+          "attribution": "Adapté de Allons‐y ! novembre – décembre 2019. As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q10-b", topicId: "jc-french-0-5", additionalTopicIds: ["jc-french-2-0"], conceptId: "jc-french-trouve-lhopital-nounours",
+    section: "B", questionRef: "2022 CL Q10(b)",
+    stem: "Read the following text and answer the questions below in French.",
+    questionText: "Où se trouve l’Hôpital des Nounours ?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-b-1", kind: "point", verbatim: "(à) Neuchâtel", marks: 2 },
+    { id: "q10-b-2", kind: "point", verbatim: "(en) Suisse", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 10: the event information",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.089,
+                            0.125,
+                            0.893,
+                            0.451
+                      ]
+                }
+          ],
+          "attribution": "Adapté de Allons‐y ! novembre – décembre 2019. As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q10-c", topicId: "jc-french-0-5", conceptId: "jc-french-visite-lhopital-commence-heure",
+    section: "B", questionRef: "2022 CL Q10(c)",
+    stem: "Read the following text and answer the questions below in French.",
+    questionText: "La visite à l’hôpital commence à quelle heure ?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-c-1", kind: "point", verbatim: "(à) 9h00/9 heures", marks: 4, contextNote: "[Note: minus 2 marks if closing time included]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 10: the event information",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.089,
+                            0.125,
+                            0.893,
+                            0.451
+                      ]
+                }
+          ],
+          "attribution": "Adapté de Allons‐y ! novembre – décembre 2019. As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q10-d", topicId: "jc-french-0-5", conceptId: "jc-french-combien-coute-billet-pour-enfant-moins",
+    section: "B", questionRef: "2022 CL Q10(d)",
+    stem: "Read the following text and answer the questions below in French.",
+    questionText: "Combien coûte un billet pour un enfant de moins de 12 ans ?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-d-1", kind: "point", verbatim: "(c’est) gratuit", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 10: the event information",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.089,
+                            0.125,
+                            0.893,
+                            0.451
+                      ]
+                }
+          ],
+          "attribution": "Adapté de Allons‐y ! novembre – décembre 2019. As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q10-e", topicId: "jc-french-0-5", conceptId: "jc-french-comment-peuton-reserver-billet",
+    section: "B", questionRef: "2022 CL Q10(e)",
+    stem: "Read the following text and answer the questions below in French.",
+    questionText: "Comment peut‐on réserver un billet ?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-e-1", kind: "point", verbatim: "(Vous pouvez réserver vos billets) en ligne", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 10: the event information",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.089,
+                            0.125,
+                            0.893,
+                            0.451
+                      ]
+                }
+          ],
+          "attribution": "Adapté de Allons‐y ! novembre – décembre 2019. As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q11-a", topicId: "jc-french-0-4", conceptId: "jc-french-describe-new-boy-class",
+    section: "B", questionRef: "2022 CL Q11(a)",
+    stem: "Read the following extract from a French novel and answer the questions below in English.",
+    questionText: "Describe the new boy in the class.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q11-a-1", kind: "anyN", verbatim: "Two details required for full marks", marks: null, group: {"claimMax":2,"perOption":3,"options":["small","red hair","blue eyes","freckles"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Le Petit Nicolas de Sempé‐Goscinny",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.064,
+                            0.126,
+                            0.893,
+                            0.441
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q11-b", topicId: "jc-french-0-4", conceptId: "jc-french-new-boys-parents-send-him-school",
+    section: "B", questionRef: "2022 CL Q11(b)",
+    stem: "Read the following extract from a French novel and answer the questions below in English.",
+    questionText: "Why did the new boy’s parents send him to this school?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q11-b-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":4,"options":["To study/learn French","For French"],"optionMarks":[4,2],"optionOf":[null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Le Petit Nicolas de Sempé‐Goscinny",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.064,
+                            0.126,
+                            0.893,
+                            0.441
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q11-c", topicId: "jc-french-0-4", conceptId: "jc-french-teacher-ask-class-one-detail",
+    section: "B", questionRef: "2022 CL Q11(c)",
+    stem: "Read the following extract from a French novel and answer the questions below in English.",
+    questionText: "What does the teacher ask the class to do? (One detail)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q11-c-1", kind: "anyN", verbatim: "One of", marks: null, group: {"claimMax":1,"perOption":4,"options":["To help her","To help","To be kind/nice to him/the new boy","To be kind/nice"],"optionMarks":[4,2,4,2],"optionOf":[null,0,null,2]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Le Petit Nicolas de Sempé‐Goscinny",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.064,
+                            0.126,
+                            0.893,
+                            0.441
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q11-d", topicId: "jc-french-0-4", conceptId: "jc-french-new-student-not-give-class-his",
+    section: "B", questionRef: "2022 CL Q11(d)",
+    stem: "Read the following extract from a French novel and answer the questions below in English.",
+    questionText: "Why did the new student not give the class his name?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q11-d-1", kind: "point", verbatim: "He didn’t understand (the question/the teacher)", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Le Petit Nicolas de Sempé‐Goscinny",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.064,
+                            0.126,
+                            0.893,
+                            0.441
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q12-a", topicId: "jc-french-0-4", additionalTopicIds: ["jc-french-2-0"], conceptId: "jc-french-nationality-angele",
+    section: "B", questionRef: "2022 CL Q12(a)",
+    stem: "Read the following and answer the questions in English.",
+    questionText: "What nationality is Angèle?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q12-a-1", kind: "point", verbatim: "Belgian", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Les jeunes talentueux",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.118,
+                            0.135,
+                            0.9,
+                            0.872
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q12-b", topicId: "jc-french-0-4", additionalTopicIds: ["jc-french-0-7"], conceptId: "jc-french-type-medal-sebastien-win",
+    section: "B", questionRef: "2022 CL Q12(b)",
+    stem: "Read the following and answer the questions in English.",
+    questionText: "What type of medal did Sébastien win?",
+    questionChoices: ["gold","silver","bronze"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q12-b-1", kind: "point", verbatim: "Gold", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Les jeunes talentueux",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.118,
+                            0.135,
+                            0.9,
+                            0.872
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q12-c", topicId: "jc-french-0-4", conceptId: "jc-french-emilies-mission",
+    section: "B", questionRef: "2022 CL Q12(c)",
+    stem: "Read the following and answer the questions in English.",
+    questionText: "What is Émilie’s mission?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q12-c-1", kind: "point", verbatim: "To end bullying/harassment (in schools)", marks: 8 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Les jeunes talentueux",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.118,
+                            0.135,
+                            0.9,
+                            0.872
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q12-d", topicId: "jc-french-0-4", conceptId: "jc-french-group-people-has-david-given-conferences",
+    section: "B", questionRef: "2022 CL Q12(d)",
+    stem: "Read the following and answer the questions in English.",
+    questionText: "To what group of people has David given conferences?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q12-d-1", kind: "point", verbatim: "Engineers", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Les jeunes talentueux",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.118,
+                            0.135,
+                            0.9,
+                            0.872
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q12-e", topicId: "jc-french-0-4", conceptId: "jc-french-apart-sport-name-justines-hobbies",
+    section: "B", questionRef: "2022 CL Q12(e)",
+    stem: "Read the following and answer the questions in English.",
+    questionText: "Apart from sport, name two of Justine’s hobbies.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q12-e-1", kind: "point", verbatim: "Cooking", marks: 4 },
+    { id: "q12-e-2", kind: "point", verbatim: "Photography", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Les jeunes talentueux",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.118,
+                            0.135,
+                            0.9,
+                            0.872
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q13-a", topicId: "jc-french-0-4", conceptId: "jc-french-domitille-say-about-her-family-section",
+    section: "B", questionRef: "2022 CL Q13(a)",
+    stem: "Read the following interview with Domitille, 14, about her life and that of her sister Sophie, a 16 year old with Down syndrome. Answer the questions in English.",
+    questionText: "What does Domitille say about her family?\nSection 1",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-a-1", kind: "anyN", verbatim: "Three details required for full marks", marks: null, group: {"claimMax":3,"perOption":1,"options":["seven people in family","two brothers","two sisters","aged between 6 and 20","She is in the middle / she is the third child","a big family is great/super","share (a lot of) things (together)"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "« Ma sœur est différente, et alors ? »",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.148,
+                            0.915,
+                            0.793
+                      ]
+                }
+          ],
+          "attribution": "Article adapted from OKAPI 2019. As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q13-b", topicId: "jc-french-0-4", conceptId: "jc-french-domitille-sophie-together-section",
+    section: "B", questionRef: "2022 CL Q13(b)",
+    stem: "Read the following interview with Domitille, 14, about her life and that of her sister Sophie, a 16 year old with Down syndrome. Answer the questions in English.",
+    questionText: "What do Domitille and Sophie do together?\nSection 2",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-b-1", kind: "anyN", verbatim: "Dance, sing and (play) board games / Monopoly", marks: null, group: {"claimMax":3,"perOption":1,"options":["Dance","Sing","(Play) board games / Monopoly"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "« Ma sœur est différente, et alors ? »",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.148,
+                            0.915,
+                            0.793
+                      ]
+                }
+          ],
+          "attribution": "Article adapted from OKAPI 2019. As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q13-c", topicId: "jc-french-0-4", conceptId: "jc-french-domitille-think-her-parents-treat-her",
+    section: "B", questionRef: "2022 CL Q13(c)",
+    stem: "Read the following interview with Domitille, 14, about her life and that of her sister Sophie, a 16 year old with Down syndrome. Answer the questions in English.",
+    questionText: "Does Domitille think that her parents treat her differently from Sophie? Explain your answer.\nSection 3",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-c-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":2,"options":["(Maybe) a (little) bit","Yes"],"optionMarks":[2,1],"optionOf":[null,0]} },
+    { id: "q13-c-2", kind: "anyN", verbatim: "Explanation", marks: null, group: {"claimMax":1,"perOption":1,"options":["Her parents have to tell Sophie to do the housework","Domitille tidies her room / hoovers before her parents ask her"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "« Ma sœur est différente, et alors ? »",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.148,
+                            0.915,
+                            0.793
+                      ]
+                }
+          ],
+          "attribution": "Article adapted from OKAPI 2019. As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q13-d", topicId: "jc-french-0-4", conceptId: "jc-french-school-life-like-sophie-section",
+    section: "B", questionRef: "2022 CL Q13(d)",
+    stem: "Read the following interview with Domitille, 14, about her life and that of her sister Sophie, a 16 year old with Down syndrome. Answer the questions in English.",
+    questionText: "What is school life like for Sophie?\nSection 4",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q13-d-1", kind: "anyN", verbatim: "Three details required for full marks", marks: null, group: {"claimMax":3,"perOption":3,"options":["going well","learning to read / to write","needs more time to learn","making progress","works hard","teachers are happy (with her)"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "« Ma sœur est différente, et alors ? »",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.148,
+                            0.915,
+                            0.793
+                      ]
+                }
+          ],
+          "attribution": "Article adapted from OKAPI 2019. As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q13-e", topicId: "jc-french-0-4", conceptId: "jc-french-domitilles-say-about-future-section-sophie",
+    section: "B", questionRef: "2022 CL Q13(e)",
+    stem: "Read the following interview with Domitille, 14, about her life and that of her sister Sophie, a 16 year old with Down syndrome. Answer the questions in English.",
+    questionText: "What does Domitille’s say about the future\nSection 5\n1. for Sophie?\n2. for herself?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q13-e-1", kind: "anyN", verbatim: "Sophie", marks: null, group: {"claimMax":1,"perOption":9,"options":["(She is) worried","Positive / Hopeful"],"optionMarks":[9,1],"optionOf":[null,0]} },
+    { id: "q13-e-2", kind: "anyN", verbatim: "Herself", marks: null, group: {"claimMax":1,"perOption":3,"options":["wants to be an interior designer","hopes to be close to her sister (in the future)"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "« Ma sœur est différente, et alors ? »",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.148,
+                            0.915,
+                            0.793
+                      ]
+                }
+          ],
+          "attribution": "Article adapted from OKAPI 2019. As printed in the SEC Junior Cycle French 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q14-abcdefg", topicId: "jc-french-1-0", additionalTopicIds: ["jc-french-0-9"], conceptId: "jc-french-lennikim-septembre-fils-guy-lalande-myriam",
+    section: "C", questionRef: "2022 CL Q14(a)–(g)",
+    stem: "You have been asked to write a profile of your favourite singer, Lenni‐Kim. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+    questionText: "(a) Lenni‐Kim est né _____________ 8 septembre 2001.\nle\nau\nà la\n(b) Il est le _____________ fils de Guy Lalande et Myriam Landry.\nseul\nseule\nseuls\n(c) _____________ famille a un chien qui s’appelle Bruno.\nSon\nSa\nSes\n(d) En 2015, il _____________ à l’émission The Voice Kids en France.\na participée\nest participé\na participé\n(e) À l’âge de 16 ans, il a dansé dans _____________ émission Danse avec les Stars.\nle\nla\nl’\n(f) Il a organisé des concerts _____________ France.\nen\nau\ndans\n(g) Ses passe‐temps _____________ sont le sport et le cinéma.\npréféré\npréférés\npréférées",
+    partChoices: [{"part":"a","options":["le","au","à la"]},{"part":"b","options":["seul","seule","seuls"]},{"part":"c","options":["Son","Sa","Ses"]},{"part":"d","options":["a participée","est participé","a participé"]},{"part":"e","options":["le","la","l’"]},{"part":"f","options":["en","au","dans"]},{"part":"g","options":["préféré","préférés","préférées"]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "q14-abcdefg-1", kind: "criterion", verbatim: "Q14", marks: 14, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14], parts: [{"id":"p1","verbatim":"(a) Le","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"(b) seul","marks":3,"permittedMarks":[0,3]},{"id":"p3","verbatim":"(c) Sa","marks":3,"permittedMarks":[0,3]},{"id":"p4","verbatim":"(d) a participé","marks":1,"permittedMarks":[0,1]},{"id":"p5","verbatim":"(e) l’","marks":1,"permittedMarks":[0,1]},{"id":"p6","verbatim":"(f) en","marks":1,"permittedMarks":[0,1]},{"id":"p7","verbatim":"(g) préférés","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level, p.12 — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q15", topicId: "jc-french-0-11", conceptId: "jc-french-class-participating-exchange-programme-school-bordeaux",
+    section: "C", questionRef: "2022 CL Q15",
+    questionText: "Your class is participating in an exchange programme with a school in Bordeaux. In order to match you with a suitable exchange partner (correspondant / correspondante) fill in the following form in French.\nPrénom :\nÂge :\nDécris ta famille.\nQu’est‐ce que tu aimes manger ?\nQuelle est ta matière préférée ? Pourquoi ?",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "prenom",
+                      "label": "Prénom",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "[Minus 1 mark if surname is included]"
+                      ]
+                },
+                {
+                      "id": "age",
+                      "label": "Âge",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "[Minus 1 mark if the word “ans” is omitted]"
+                      ]
+                },
+                {
+                      "id": "c",
+                      "label": "Décris ta famille",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [3,4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1,2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "d",
+                      "label": "Qu’est-ce que tu aimes manger ?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [3,4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1,2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "e",
+                      "label": "Quelle est ta matière préférée ? Pourquoi ?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [3,4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1,2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 14,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Top category",
+                                  "marks": [11,12,13,14],
+                                  "guidance": [
+                                        "Use of good to rich vocabulary possibly including idiomatic French",
+                                        "Few mistakes in verbs – tenses, agreements, etc.",
+                                        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+                                        "Few mistakes in spelling"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle category",
+                                  "marks": [5,6,7,8,9,10],
+                                  "guidance": [
+                                        "Barely adequate to adequate vocabulary",
+                                        "Verbs generally or sometimes incorrect",
+                                        "Barely adequate to adequate use of the other grammatical elements as listed above",
+                                        "Spellings generally or sometimes incorrect"
+                                  ]
+                            },
+                            {
+                                  "label": "Bottom category",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": [
+                                        "Very poor to poor use of vocabulary",
+                                        "All or most verbs incorrect",
+                                        "No or little correct use of other grammatical elements as listed above",
+                                        "All or most spellings incorrect"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Content mark = 16\nExpression mark = 14",
+          "practiceNotes": [
+                "One card for the whole form: mark each line on its own (your first name and your age 2 marks each, each full-sentence answer up to 4), then place the whole form in one expression category."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC010CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle French 2022 Common Level, p.13 — © State Examinations Commission.",
+    id: "jc-french-2022-cl-q16", topicId: "jc-french-0-10", conceptId: "jc-french-imagine-exchange-programme-bordeaux-asked-write",
+    section: "C", questionRef: "2022 CL Q16",
+    questionText: "Imagine that you are on the exchange programme in Bordeaux. You are asked to write a blog in French about your experience for your school website.\nIn your blog, write about each of the following:\nton voyage à Bordeaux la semaine dernière\nla personnalité de ton correspondant / ta correspondante\nla maison de ton correspondant / ta correspondante\nl’école en France\nles activités que tu fais\ntes projets pour le weekend prochain",
+    totalMarks: 36,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "p1",
+                      "label": "P1 ton voyage à Bordeaux la semaine dernière",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p2",
+                      "label": "P2 la personnalité de ton correspondant / ta correspondante",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p3",
+                      "label": "P3 la maison de ton correspondant / ta correspondante",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p4",
+                      "label": "P4 l’école en France",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p5",
+                      "label": "P5 les activités que tu fais",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p6",
+                      "label": "P6 tes projets pour le weekend prochain",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Point very clear",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point more or less comprehensible",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Point inadequate or incomprehensible to French monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "extra",
+                      "label": "Award an extra one mark for additional relevant content, elaboration, reaction or comment for each point.",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 18,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Top category",
+                                  "marks": [13,14,15,16,17,18],
+                                  "guidance": [
+                                        "Use of good to rich vocabulary possibly including idiomatic French",
+                                        "Few mistakes in verbs – tenses, agreements, etc.",
+                                        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+                                        "Spellings generally correct"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle category",
+                                  "marks": [7,8,9,10,11,12],
+                                  "guidance": [
+                                        "Barely adequate to adequate vocabulary",
+                                        "Verbs generally or sometimes incorrect",
+                                        "Barely adequate to adequate use of the other grammatical elements as listed above",
+                                        "Spellings generally or sometimes incorrect"
+                                  ]
+                            },
+                            {
+                                  "label": "Bottom category",
+                                  "marks": [0,1,2,3,4,5,6],
+                                  "guidance": [
+                                        "Very poor to poor use of vocabulary",
+                                        "All or most verbs incorrect",
+                                        "No or little correct use of other grammatical elements as listed above",
+                                        "All or most spellings incorrect"
+                                  ]
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Content mark ≤ 10",
+                            "maxMarks": 10,
+                            "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                            "bands": [
+                                  {
+                                        "label": "Top category",
+                                        "marks": [8,9,10],
+                                        "guidance": [
+                                              "Use of good to rich vocabulary possibly including idiomatic French",
+                                              "Few mistakes in verbs – tenses, agreements, etc.",
+                                              "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+                                              "Spellings generally correct"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Middle category",
+                                        "marks": [4,5,6,7],
+                                        "guidance": [
+                                              "Barely adequate to adequate vocabulary",
+                                              "Verbs generally or sometimes incorrect",
+                                              "Barely adequate to adequate use of the other grammatical elements as listed above",
+                                              "Spellings generally or sometimes incorrect"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Bottom category",
+                                        "marks": [0,1,2,3],
+                                        "guidance": [
+                                              "Very poor to poor use of vocabulary",
+                                              "All or most verbs incorrect",
+                                              "No or little correct use of other grammatical elements as listed above",
+                                              "All or most spellings incorrect"
+                                        ]
+                                  }
+                            ],
+                            "contentCriteria": [
+                                  "p1",
+                                  "p2",
+                                  "p3",
+                                  "p4",
+                                  "p5",
+                                  "p6",
+                                  "extra"
+                            ],
+                            "contentAtMost": 10,
+                            "rule": "Content mark ≤ 10"
+                      }
+                }
+          ],
+          "markingGuideNote": "Content mark = 18 (6 x 3)\nAward content marks for each individual point first.\nExpression mark = 18",
+          "practiceNotes": [
+                "One card for the whole blog: give each of the six points its content mark (0 to 2) first, then one extra mark for each point you develop with more relevant content, elaboration, reaction or comment (up to 6), then place the whole piece in one expression category. If your content marks add to 10 or less, the scheme places expression on its smaller scale, out of 10."
           ]
     },
   } as SecCard,

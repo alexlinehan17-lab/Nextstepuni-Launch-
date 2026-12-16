@@ -27,6 +27,154 @@
   }
  ],
  "asks": {
+  "jc-french-2022-cl-q10-a": [
+   [
+    "jc-french-0-5"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q10-b": [
+   [
+    "jc-french-0-5",
+    "jc-french-2-0"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q10-c": [
+   [
+    "jc-french-0-5"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q10-d": [
+   [
+    "jc-french-0-5"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q10-e": [
+   [
+    "jc-french-0-5"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q11-a": [
+   [
+    "jc-french-0-4"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q11-b": [
+   [
+    "jc-french-0-4"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q11-c": [
+   [
+    "jc-french-0-4"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q11-d": [
+   [
+    "jc-french-0-4"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q12-a": [
+   [
+    "jc-french-0-4",
+    "jc-french-2-0"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q12-b": [
+   [
+    "jc-french-0-4",
+    "jc-french-0-7"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q12-c": [
+   [
+    "jc-french-0-4"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q12-d": [
+   [
+    "jc-french-0-4"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q12-e": [
+   [
+    "jc-french-0-4"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q13-a": [
+   [
+    "jc-french-0-4"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q13-b": [
+   [
+    "jc-french-0-4"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q13-c": [
+   [
+    "jc-french-0-4"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q13-d": [
+   [
+    "jc-french-0-4"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q13-e": [
+   [
+    "jc-french-0-4"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q14-abcdefg": [
+   [
+    "jc-french-1-0",
+    "jc-french-0-9"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q15": [
+   [
+    "jc-french-0-11"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q16": [
+   [
+    "jc-french-0-10"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q8-abcdef": [
+   [
+    "jc-french-0-6"
+   ],
+   "r1"
+  ],
+  "jc-french-2022-cl-q9": [
+   [
+    "jc-french-0-6"
+   ],
+   "r1"
+  ],
   "jc-french-2023-cl-q10-abcdef": [
    [
     "jc-french-0-6",

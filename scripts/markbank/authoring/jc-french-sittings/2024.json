@@ -26,29 +26,6 @@
     391
    ]
   },
-  "q9c": {
-   "kind": "source-text",
-   "label": "Section B",
-   "title": "LA GROTTE DE LASCAUX",
-   "p": 11,
-   "box": [
-    50,
-    124,
-    545,
-    391
-   ],
-   "more": [
-    {
-     "p": 11,
-     "box": [
-      72,
-      603,
-      523,
-      731
-     ]
-    }
-   ]
-  },
   "q10": {
    "kind": "source-text",
    "label": "Section B",
@@ -320,14 +297,45 @@
     "c"
    ],
    "kind": "question",
-   "stem": "Read the visitor information for La Grotte de Lascaux, a cave famous for its prehistoric paintings. Then answer the questions below in French.",
-   "question": [
-    "Est-ce que les phrases suivantes sont vraies ou fausses ? Cochez (✓) la bonne case.",
-    "1. Vous pouvez visiter la grotte au printemps",
-    "2. La grotte est ouverte le lundi",
-    "3. L’entrée est gratuite"
+   "stem": [
+    "Read the visitor information for La Grotte de Lascaux, a cave famous for its prehistoric paintings. Then answer the questions below in French.",
+    "Est-ce que les phrases suivantes sont vraies ou fausses ? Cochez (✓) la bonne case."
    ],
-   "source": "q9c",
+   "question": [
+    "1. Vous pouvez visiter la grotte au printemps",
+    "Vrai",
+    "Faux",
+    "2. La grotte est ouverte le lundi",
+    "Vrai",
+    "Faux",
+    "3. L’entrée est gratuite",
+    "Vrai",
+    "Faux"
+   ],
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "Vrai",
+      "Faux"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "Vrai",
+      "Faux"
+     ]
+    },
+    {
+     "part": "3",
+     "options": [
+      "Vrai",
+      "Faux"
+     ]
+    }
+   ],
+   "source": "q9",
    "topic": "0-5",
    "extra": [
     "0-7"

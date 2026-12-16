@@ -157,7 +157,11 @@ def build(year):
         part_choices = [{'part': pc['part'], 'options': [lifted(o, 'paper', f'{cid} part choice') for o in pc['options']]}
                         for pc in c.get('partChoices', [])]
         question_text = '\n'.join(lines)
-        stem = lifted(c['stem'], 'paper', f'{cid} stem') if c.get('stem') else None
+        # A stem is one paper line, or several (2024 Q9(c): the text's instruction, then the tick table's own
+        # instruction above its Vrai / Faux rows), each lifted, one line each.
+        stem = c.get('stem')
+        if stem:
+            stem = '\n'.join(lifted(x, 'paper', f'{cid} stem') for x in ([stem] if isinstance(stem, str) else stem))
         cpt = concept(question_text, address)
         if cpt in concepts:
             cpt = f'{cpt}-{year}-cl-{address}'

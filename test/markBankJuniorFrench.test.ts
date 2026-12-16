@@ -49,6 +49,11 @@ const SITTINGS: Record<number, { cards: number; B: number; C: number; questions:
     cards: 23, B: 140, C: 80,
     questions: { Q9: 20, Q10: 24, Q11: 16, Q12: 24, Q13: 10, Q14: 22, Q15: 24, Q16: 14, Q17: 30, Q18: 36 },
   },
+  // 2022 prints seven Listening questions and three Writing ones, so Reading runs Q8 to Q13 and Writing Q14 to Q16.
+  2022: {
+    cards: 24, B: 140, C: 80,
+    questions: { Q8: 24, Q9: 20, Q10: 20, Q11: 20, Q12: 26, Q13: 30, Q14: 14, Q15: 30, Q16: 36 },
+  },
 };
 
 describe('Junior Cycle French deck', () => {
@@ -155,7 +160,7 @@ describe('Junior Cycle French deck', () => {
     expect(q17.questionText).toContain('(Write approximately 200 words)');
   });
 
-  it('2024: every reading part keeps the printed language; the true-or-false table keeps its picture and a row per line', () => {
+  it('2024: every reading part keeps the printed language; the true-or-false table is a row of Vrai / Faux buttons per line', async () => {
     // Q11, the matching, prints no answer language.
     const governed = authored.filter(card => card.year === 2024 && /^2024 CL Q(9|1[02-4])/.test(card.questionRef));
     expect(governed).toHaveLength(20);
@@ -166,13 +171,21 @@ describe('Junior Cycle French deck', () => {
     // The writing tasks print it in their own instruction: "below in French", "on the form in French".
     expect(authored.find(card => card.id === 'jc-french-2024-cl-q15-abcdefg')!.questionText).toContain('(a) to (g) below in French');
     expect(authored.find(card => card.id === 'jc-french-2024-cl-q16-abcde')!.questionText).toContain('on the form in French');
-    // Q9(c) prints three numbered statements under Vrai / Faux: a row for each line as printed, the table drawn.
+    // Q9(c) prints three numbered statements under Vrai / Faux: a row for each line as printed, and each line offers
+    // the table's two column heads as buttons (desk, 16 Dec 2026), so the table itself is no longer drawn.
     const q9c = authored.find(card => card.id === 'jc-french-2024-cl-q9-c')!;
     expect(q9c.rows!.map(row => [row.verbatim, row.marks])).toEqual([
       ['1. Vous pouvez visiter la grotte au printemps — Vrai', 4], ['2. La grotte est ouverte le lundi — Faux', 4],
       ['3. L’entrée est gratuite — Vrai', 4]]);
     expect(q9c.questionChoices).toBeUndefined();
-    expect(q9c.sourceMaterial!.regions!.map(region => region.p)).toEqual([11, 11]);
+    expect(q9c.stem!.split('\n')).toEqual([
+      'Read the visitor information for La Grotte de Lascaux, a cave famous for its prehistoric paintings. Then answer the questions below in French.',
+      'Est-ce que les phrases suivantes sont vraies ou fausses ? Cochez (✓) la bonne case.']);
+    expect(q9c.partChoices).toEqual(['1', '2', '3'].map(part => ({ part, options: ['Vrai', 'Faux'] })));
+    expect(q9c.questionText.split('\n').slice(0, 3)).toEqual(['1. Vous pouvez visiter la grotte au printemps', 'Vrai', 'Faux']);
+    expect(q9c.sourceMaterial!.regions!.map(region => region.p)).toEqual([11]);
+    const built = (await loadCards('jc-french', 'common')).find(card => card.id === q9c.id)!;
+    expect(built.partChoices).toEqual(q9c.partChoices);
   });
 
   it('2024: a picture question shows the conversation and its own row of pictures; Q12(a) draws both pages', () => {
@@ -276,6 +289,43 @@ describe('Junior Cycle French deck', () => {
     expect(criteria[0].bands!.map(band => band.marks)).toEqual([[3], [2], [1], [0]]);
     const lower = criteria[6].lowerScale!;
     expect([lower.maxMarks, lower.contentAtMost, lower.contentCriteria]).toEqual([10, 10, ['p1', 'p2', 'p3', 'p4', 'p5', 'extra']]);
+    expect(lower.bands.map(band => [band.marks[0], band.marks.at(-1)])).toEqual([[8, 10], [4, 7], [0, 3]]);
+  });
+
+  it('2022: every reading part keeps the printed language; the signs and the volunteers are one matching card each', () => {
+    const governed = authored.filter(card => card.year === 2022 && /^2022 CL Q1[0-3]/.test(card.questionRef));
+    expect(governed).toHaveLength(19);
+    for (const card of governed) {
+      const language = card.questionRef.startsWith('2022 CL Q10') ? 'French' : 'English';
+      expect(card.stem ?? '', card.id).toMatch(new RegExp(`answer the questions (?:below )?in ${language}`, 'i'));
+    }
+    expect(authored.find(card => card.id === 'jc-french-2022-cl-q8-abcdef')!.rows!.map(row => row.verbatim)).toEqual([
+      'Wifi gratuit — E', 'Téléphone portable interdit — C', 'Chien méchant — A', 'Baignade interdite — F',
+      'Masque obligatoire — B', 'Sortie de secours — D']);
+    expect(authored.find(card => card.id === 'jc-french-2022-cl-q9')!.rows!.map(row => [row.verbatim, row.marks])).toEqual(
+      [['1 — B', 4], ['2 — D', 4], ['3 — E', 4], ['4 — A', 4], ['5 — C', 4]]);
+  });
+
+  it('2022: Q14\'s gaps carry the scheme\'s uneven marks; Q13(e) prices "Positive / Hopeful" below "worried"; the blog\'s lower scale', async () => {
+    const q14 = authored.find(card => card.id === 'jc-french-2022-cl-q14-abcdefg')!;
+    const [row] = q14.rows!;
+    expect(row.parts!.map(part => [part.verbatim, part.marks])).toEqual([
+      ['(a) Le', 1], ['(b) seul', 3], ['(c) Sa', 3], ['(d) a participé', 1], ['(e) l’', 1], ['(f) en', 1], ['(g) préférés', 4]]);
+    expect(q14.partChoices![3].options).toEqual(['a participée', 'est participé', 'a participé']);
+    const built = (await loadCards('jc-french', 'common')).find(card => card.id === q14.id)!;
+    expect(built.partChoices).toEqual(q14.partChoices);
+    // The scheme indents "− Positive / Hopeful 1 mark" under "(She is) worried", as it does "− Yes 1 mark" in (c).
+    const [sophie, herself] = authored.find(card => card.id === 'jc-french-2022-cl-q13-e')!.rows!;
+    expect([sophie.verbatim, sophie.group]).toEqual(['Sophie', { claimMax: 1, perOption: 9,
+      options: ['(She is) worried', 'Positive / Hopeful'], optionMarks: [9, 1], optionOf: [null, 0] }]);
+    expect([herself.verbatim, herself.group?.claimMax, herself.group?.perOption]).toEqual(['Herself', 1, 3]);
+    expect(authored.find(card => card.id === 'jc-french-2022-cl-q15')!.rubric!.criteria.map(c => [c.id, c.maxMarks])).toEqual(
+      [['prenom', 2], ['age', 2], ['c', 4], ['d', 4], ['e', 4], ['expression', 14]]);
+    const criteria = authored.find(card => card.id === 'jc-french-2022-cl-q16')!.rubric!.criteria;
+    expect(criteria.map(c => [c.id, c.maxMarks])).toEqual(
+      [['p1', 2], ['p2', 2], ['p3', 2], ['p4', 2], ['p5', 2], ['p6', 2], ['extra', 6], ['expression', 18]]);
+    const lower = criteria[7].lowerScale!;
+    expect([lower.maxMarks, lower.contentAtMost]).toEqual([10, 10]);
     expect(lower.bands.map(band => [band.marks[0], band.marks.at(-1)])).toEqual([[8, 10], [4, 7], [0, 3]]);
   });
 

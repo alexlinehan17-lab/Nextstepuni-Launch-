@@ -224,28 +224,43 @@
   "paperKey": "single",
   "q": [
    {
-    "n": "1",
+    "n": "8",
     "primary": "jc-french-0-6"
    },
    {
-    "n": "2",
+    "n": "9",
     "primary": "jc-french-0-6"
    },
    {
-    "n": "3",
-    "primary": "jc-french-0-5"
+    "n": "10",
+    "primary": "jc-french-0-5",
+    "secondary": "jc-french-2-0"
    },
    {
-    "n": "4",
+    "n": "11",
     "primary": "jc-french-0-4"
    },
    {
-    "n": "5",
+    "n": "12",
+    "primary": "jc-french-0-4",
+    "secondary": "jc-french-0-7"
+   },
+   {
+    "n": "13",
     "primary": "jc-french-0-4"
    },
    {
-    "n": "6",
-    "primary": "jc-french-0-4"
+    "n": "14",
+    "primary": "jc-french-1-0",
+    "secondary": "jc-french-0-9"
+   },
+   {
+    "n": "15",
+    "primary": "jc-french-0-11"
+   },
+   {
+    "n": "16",
+    "primary": "jc-french-0-10"
    }
   ]
  },
