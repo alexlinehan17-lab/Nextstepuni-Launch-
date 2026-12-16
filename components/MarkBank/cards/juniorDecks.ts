@@ -22,6 +22,9 @@ export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader
   'jc-history': {
     common: () => import('./jc-history/common'),
   },
+  'jc-home-economics': {
+    common: () => import('./jc-home-economics/common'),
+  },
   'jc-irish': {
     higher: () => import('./jc-irish/higher'),
     ordinary: () => import('./jc-irish/ordinary'),

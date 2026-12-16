@@ -13309,22 +13309,184 @@ export const CURRICULUM: CurriculumSubject[] = [
     ],
     "strands": [
       {
-        "id": "jc-home-economics-0",
-        "name": "Section A — Short Questions",
+        "id": "jc-home-economics-2",
+        "name": "Food, health and culinary skills",
         "subtopics": [
           {
-            "id": "jc-home-economics-0-0",
-            "name": "Short questions (food, health, home & consumer)"
+            "id": "jc-home-economics-2-1",
+            "name": "Factors that affect personal food choices"
+          },
+          {
+            "id": "jc-home-economics-2-2",
+            "name": "Planning, preparing, costing and evaluating healthy meals and snacks"
+          },
+          {
+            "id": "jc-home-economics-2-3",
+            "name": "Cooking principles and techniques for healthy meals on a budget"
+          },
+          {
+            "id": "jc-home-economics-2-4",
+            "name": "Culinary and creative skills: preparing, cooking and presenting food"
+          },
+          {
+            "id": "jc-home-economics-2-5",
+            "name": "Safe and hygienic food handling, preparation, storage and serving"
+          },
+          {
+            "id": "jc-home-economics-2-6",
+            "name": "Applying nutritional knowledge to planning and preparing food for the family"
+          },
+          {
+            "id": "jc-home-economics-2-7",
+            "name": "Technology for food planning and preparation"
+          },
+          {
+            "id": "jc-home-economics-2-8",
+            "name": "Elements of a healthy lifestyle"
+          },
+          {
+            "id": "jc-home-economics-2-9",
+            "name": "Nutrition and diet for health and wellbeing"
+          },
+          {
+            "id": "jc-home-economics-2-10",
+            "name": "The role of the nutrients in a healthy balanced diet"
+          },
+          {
+            "id": "jc-home-economics-2-11",
+            "name": "The digestive system: basic structure and functions"
+          },
+          {
+            "id": "jc-home-economics-2-12",
+            "name": "Nutritional requirements at each stage of the lifecycle"
+          },
+          {
+            "id": "jc-home-economics-2-13",
+            "name": "Meals for individuals with diet-related diseases"
+          },
+          {
+            "id": "jc-home-economics-2-14",
+            "name": "Meals for special dietary considerations"
+          },
+          {
+            "id": "jc-home-economics-2-15",
+            "name": "Food choices from an ecological and ethical perspective"
+          },
+          {
+            "id": "jc-home-economics-2-16",
+            "name": "Sustainable practices in managing food and material resources"
+          },
+          {
+            "id": "jc-home-economics-2-17",
+            "name": "Comparing common foods: nutrition and sensory quality"
+          },
+          {
+            "id": "jc-home-economics-2-18",
+            "name": "Commercial and homemade food products"
+          },
+          {
+            "id": "jc-home-economics-2-19",
+            "name": "Food labels: front-of-pack and back-of-pack information"
           }
         ]
       },
       {
-        "id": "jc-home-economics-1",
-        "name": "Section B — Structured Questions",
+        "id": "jc-home-economics-3",
+        "name": "Responsible family living",
         "subtopics": [
           {
-            "id": "jc-home-economics-1-0",
-            "name": "Structured questions (applied food, family & resource tasks)"
+            "id": "jc-home-economics-3-1",
+            "name": "Different forms of the family"
+          },
+          {
+            "id": "jc-home-economics-3-2",
+            "name": "Roles and responsibilities of the family"
+          },
+          {
+            "id": "jc-home-economics-3-3",
+            "name": "Family relationships and strengthening them"
+          },
+          {
+            "id": "jc-home-economics-3-4",
+            "name": "A safe and nurturing home environment"
+          },
+          {
+            "id": "jc-home-economics-3-5",
+            "name": "Making informed and responsible decisions in everyday life"
+          },
+          {
+            "id": "jc-home-economics-3-6",
+            "name": "Design principles and guidelines: room planning and interior design"
+          },
+          {
+            "id": "jc-home-economics-3-7",
+            "name": "Contributing to sustainable and responsible living"
+          },
+          {
+            "id": "jc-home-economics-3-8",
+            "name": "Sustainable practices in the home: energy efficiency, waste management and water conservation"
+          },
+          {
+            "id": "jc-home-economics-3-9",
+            "name": "Technology and the management of personal, family and household resources"
+          },
+          {
+            "id": "jc-home-economics-3-10",
+            "name": "Consumer decision-making skills"
+          },
+          {
+            "id": "jc-home-economics-3-11",
+            "name": "Consumers' rights and responsibilities"
+          },
+          {
+            "id": "jc-home-economics-3-12",
+            "name": "Consumer protection in Ireland: legislation, statutory and non-statutory agencies"
+          },
+          {
+            "id": "jc-home-economics-3-13",
+            "name": "Financial literacy: a budget for independent living"
+          }
+        ]
+      },
+      {
+        "id": "jc-home-economics-4",
+        "name": "Textiles and craft",
+        "subtopics": [
+          {
+            "id": "jc-home-economics-4-1",
+            "name": "Basic hand and machine sewing techniques"
+          },
+          {
+            "id": "jc-home-economics-4-2",
+            "name": "The design brief process for a creative textile item"
+          },
+          {
+            "id": "jc-home-economics-4-3",
+            "name": "Making a textile item safely by hand and/or machine sewing"
+          },
+          {
+            "id": "jc-home-economics-4-4",
+            "name": "Fabric embellishment techniques"
+          },
+          {
+            "id": "jc-home-economics-4-5",
+            "name": "The therapeutic and leisure role of textile work"
+          },
+          {
+            "id": "jc-home-economics-4-6",
+            "name": "Repairing, reusing, re-purposing, recycling and upcycling textiles"
+          },
+          {
+            "id": "jc-home-economics-4-7",
+            "name": "Textile care in the home from an environmental perspective"
+          },
+          {
+            "id": "jc-home-economics-4-8",
+            "name": "Trends and choices in textiles and clothing: ethical and ecological considerations"
+          },
+          {
+            "id": "jc-home-economics-4-9",
+            "name": "Textile care symbols"
           }
         ]
       }
