@@ -1,0 +1,223 @@
+{
+ "v": 1,
+ "subject": "jc-italian",
+ "headingSource": "curriculum.ts jc-italian outline (Junior Cycle Italian: strands of the specification)",
+ "groups": [
+  {
+   "id": "jc-italian-common",
+   "level": "common",
+   "label": "Common Level",
+   "topics": [
+    "jc-italian-0-0",
+    "jc-italian-0-1",
+    "jc-italian-0-2",
+    "jc-italian-0-3",
+    "jc-italian-0-4",
+    "jc-italian-0-5",
+    "jc-italian-0-6",
+    "jc-italian-0-7",
+    "jc-italian-0-8",
+    "jc-italian-0-9",
+    "jc-italian-0-10",
+    "jc-italian-0-11",
+    "jc-italian-0-12",
+    "jc-italian-1-0",
+    "jc-italian-2-0"
+   ]
+  }
+ ],
+ "asks": {
+  "jc-italian-2026-cl-q10-a": [
+   [
+    "jc-italian-0-5"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q10-b": [
+   [
+    "jc-italian-0-5",
+    "jc-italian-2-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q10-c": [
+   [
+    "jc-italian-0-5"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q10-d": [
+   [
+    "jc-italian-0-5",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q11-abcdegh": [
+   [
+    "jc-italian-0-6"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q12-a": [
+   [
+    "jc-italian-0-4",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q12-b": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q12-c": [
+   [
+    "jc-italian-0-4",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q12-d": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q13-a": [
+   [
+    "jc-italian-0-4",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q13-b": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q13-c": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q14-ai": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q14-aii": [
+   [
+    "jc-italian-0-4",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q14-bi": [
+   [
+    "jc-italian-0-4",
+    "jc-italian-2-0"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q14-bii": [
+   [
+    "jc-italian-0-4",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q14-c": [
+   [
+    "jc-italian-0-4",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q14-d": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q14-e": [
+   [
+    "jc-italian-2-0",
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q15-a": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q15-bi": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q15-bii": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q15-biii": [
+   [
+    "jc-italian-0-4",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q15-ci": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q15-cii": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q15-d": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q16": [
+   [
+    "jc-italian-0-10"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q17-abcde": [
+   [
+    "jc-italian-0-10"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q18-abcdefg": [
+   [
+    "jc-italian-1-0",
+    "jc-italian-0-9"
+   ],
+   "r1"
+  ],
+  "jc-italian-2026-cl-q9-abcde": [
+   [
+    "jc-italian-0-6"
+   ],
+   "r1"
+  ]
+ }
+}

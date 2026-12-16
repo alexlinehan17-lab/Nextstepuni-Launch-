@@ -209,6 +209,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-french',
     blocked: new Set(),
   },
+  'jc-italian': {
+    title: 'Junior Cycle Italian',
+    specVersion: 'jc-italian-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Italian specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    figureDir: 'public/exam-figures/jc-italian',
+    blocked: new Set(),
+  },
   'jc-home-economics': {
     title: 'Junior Cycle Home Economics',
     specVersion: 'jc-home-economics-specification',
@@ -914,7 +921,7 @@ function historyEssayFault(c, scheme) {
 // Junior Cycle English joins for the parts its scheme marks by level of
 // answering (bands of marks against printed descriptors); its tick-box and
 // point marks are ordinary point rows. Groundwork lane, 15 Dec 2026.
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish', 'jc-french']);
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish', 'jc-french', 'jc-italian']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -925,7 +932,9 @@ const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elec
  * band name also traces where its words stand in that order with nothing but
  * range digits between them. Only band NAMES take this path; descriptors and
  * requirements trace as before. */
-const SPLIT_BAND_NAMES = new Set(['polish']);
+// Junior Cycle Italian: the 2026 scheme p15 prints Question 17's last content band "Point inadequate or
+// incomprehensible" over "to Italian monoglot" with its mark, 0, between the two lines.
+const SPLIT_BAND_NAMES = new Set(['polish', 'jc-italian']);
 const bandNameTraces = (scheme, label) => {
   if (!SPLIT_BAND_NAMES.has(SUBJECT_ID)) return false;
   const words = String(label).split(/\s+/).map(w => normalise(w)).filter(Boolean);

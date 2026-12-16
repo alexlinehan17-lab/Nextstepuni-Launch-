@@ -537,6 +537,11 @@ JUNIOR_SUBJECTS = {
     # form, a matching grid, a gap-fill) and a part letter may sit in a table
     # row (x 62) or beside a writing task's points (x 75). French lane only.
     'jc-french': {'mode': 'merged', 'walker': 'jfr'},
+    # One Common Level paper in Sections A (Listening), B (Reading) and C
+    # (Writing), Questions 1-18 numbered straight through; its own reader
+    # (jc_italian_paper.py), French's with romans: it keys each printed ask
+    # (n, letter, roman). Italian lane only.
+    'jc-italian': {'mode': 'merged', 'walker': 'jit'},
     # One Common Level paper: Section A Questions 1-10, Section B Questions
     # 11-13 with lettered parts and romans; its own reader
     # (jc_home_economics_paper.py) keys each printed ask (n, letter, roman).
@@ -1015,6 +1020,14 @@ SHORT_ASKS = {
     ('jc-french', 2025, 'cl', 'Q2(d)'): ('Rémy', 'p4: a row of the pastime tick table'),
     ('jc-french', 2025, 'cl', 'Q7(d)'): ('(i)', 'p9: "(d) (i) To what country are the students travelling on their '
                                                 'school tour?" and "(ii) On what day will the group depart?"'),
+    # Junior Cycle Italian 2026: Listening Q3(b), (c) are the names in the first column of a table (p5); Reading Q9's
+    # rows each print a picture under its letter with a numbered sentence beside it (p10), so (a) and (e) read only
+    # the row's number; Q11(d) is a one-word job in the matching table (p12). Each is the whole of its ask.
+    ('jc-italian', 2026, 'cl', 'Q3(b)'): ('Emma', 'p5: a row of the languages table'),
+    ('jc-italian', 2026, 'cl', 'Q3(c)'): ('Pavel', 'p5: a row of the languages table'),
+    ('jc-italian', 2026, 'cl', 'Q9(a)'): ('1', 'p10: row (a) of the matching table: a picture, with sentence 1 beside it'),
+    ('jc-italian', 2026, 'cl', 'Q9(e)'): ('5', 'p10: row (e) of the matching table: a picture, with sentence 5 beside it'),
+    ('jc-italian', 2026, 'cl', 'Q11(d)'): ('Cuoca', 'p12: the job "Cuoca" in the matching table'),
     # Junior Cycle French 2024 Q16(a): the form prints the field "Nom :" beside an answer box, under Q16's lead-in
     # "Answer the following questions on the form in French." (p20); the field is the whole of the ask.
     ('jc-french', 2024, 'cl', 'Q16(a)'): ('Nom :', 'p20: the form field "Nom :" under Q16\'s lead-in "Answer the '
@@ -1112,6 +1125,13 @@ PRINTED_EXAMPLES = {
     ('polish', 2026, 'ol', 'Section A Q3(g)(i)'): (
         'Uzupełnij po polsku zdania (ii) – (v), zgodnie z przykładem (i). Wybierz brakujące wyrazy z tabeli, użyj właściwej formy gramatycznej. Uwaga, jeden wyraz pozostanie niewykorzystany. Martyna i Filip mają różne zainteresowania.',
         'paper p16: The paper prints the sentence completed with "zainteresowania" in bold ("zgodnie z przykładem (i)"); scheme p.9 prints no mark for this row.'),
+    # Junior Cycle Italian (Italian lane, 16 Dec 2026): the answer grid prints "8" beside (f) under "Match the job
+    # to the place of work by filling the grid. One answer is given."; jc_italian_paper.py reads the example off the
+    # page too.
+    ('jc-italian', 2026, 'cl', 'Q11(f)'): (
+        'Poliziotto',
+        'paper p12: the grid prints 8 in the box beside (f) Poliziotto ("One answer is given"); scheme p9 strikes '
+        '"F – 8" through and pays "14 marks 2 each" to the other seven.'),
 }
 
 
@@ -4379,6 +4399,27 @@ def census_jc_french(subject, year, level):
     return set(texts), texts, [paper_path(year)], s['total']
 
 
+def census_jc_italian(subject, year, level):
+    """Junior Cycle Italian: the Italian lane's reader, jc_italian_paper.py.
+
+    One Common Level paper a sitting. The reader keys each printed ask by its
+    question, part letter and roman, (n, letter, roman), or (n, None, None)
+    for a question that prints no lettered part -- 2026: 18 questions, 79
+    asks, checked by eye against the paper -- and the checksum is the total
+    the paper prints on its own cover (360). Section A's asks are answered
+    from a recording and stay open until recordings are hosted. A part the
+    paper answers for the candidate (2026 Q11(f)) stands down through
+    PRINTED_EXAMPLES.
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from jc_italian_paper import paper_path, summary, key        # noqa: E402
+    s = summary(year)
+    texts = {key(leaf): leaf['text'] for leaf in s['leaves']}
+    if len(texts) != len(s['leaves']):
+        raise AssertionError(f'jc-italian {year}: two printed asks share one key')
+    return set(texts), texts, [paper_path(year)], s['total']
+
+
 def census_jc_history(subject, year, level):
     """Junior Cycle History: the History lane's reader, jc_history_paper.py.
 
@@ -5042,6 +5083,9 @@ def _census_subject(subject):
                 elif cfg.get('walker') == 'jhe':
                     parts, texts, files, jce_total = census_jc_home_economics(
                         subject, year, level)
+                elif cfg.get('walker') == 'jit':
+                    parts, texts, files, jce_total = census_jc_italian(
+                        subject, year, level)
                 elif cfg.get('walker') == 'lcvp':
                     parts, texts, files, marks, _stems = census_lcvp(
                         subject, year, level)
@@ -5241,7 +5285,7 @@ def _census_subject(subject):
             elif cfg.get('walker') == 're':
                 total = re_cover_marks(files[0])
                 marks = {(None, 0): total} if total else {}
-            elif cfg.get('walker') in ('jce', 'jci', 'jch', 'jfr', 'jhe'):
+            elif cfg.get('walker') in ('jce', 'jci', 'jch', 'jfr', 'jhe', 'jit'):
                 marks = {(None, 0): jce_total}
             elif subject == 'physics' and year == 2022:
                 # Both official 2022 papers print Section B as 224 marks and
