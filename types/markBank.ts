@@ -551,6 +551,9 @@ export interface SecCardBase extends CardBase {
   // of the paper. So the section is the printed question — the unit a student
   // navigates by, and the unit each of the syllabus's task types belongs to.
   | 'Q1' | 'Q2' | 'Q3' | 'Q4' | 'Q5'
+  // Junior Cycle Business Studies prints eighteen QUESTIONS (2026: Section A
+  // Questions 1-15, Section B 16-18) and files each under its question.
+  | 'Q9' | 'Q10' | 'Q11' | 'Q12' | 'Q13' | 'Q14' | 'Q15' | 'Q16' | 'Q17' | 'Q18'
   // Lithuanian, Latvian and Czech print no lettered section a card could be
   // filed under either: "Dalis A" and "Dalis B" divide reading from writing
   // and nothing else, while the unit a student navigates by is the TASK —
@@ -642,7 +645,9 @@ export interface SecCardBase extends CardBase {
   questionChoices?: string[];
   /** The printed options of each part, for one question whose tick-box parts share one mark
    *  (Junior Cycle English 2024 Ordinary Q1). In paper order; no answer key is included here.
-   *  Each part's options are also the last lines of that part in `questionText`. */
+   *  Each part's options are also the last lines of that part in `questionText`. A printed tick
+   *  table with no part letters (Business Studies' true-or-false tables) names its rows "1", "2", ...:
+   *  each row is its own words, then the table's column heads (components/MarkBank/partChoices.ts). */
   partChoices?: { part: string; options: string[] }[];
   /** NextStepUni's own notes on using a question card, never SEC text: shown apart from the scheme under
    *  an explicit app label, as a grid card's are (FrenchRubric.practiceNotes). For a part the scheme answers

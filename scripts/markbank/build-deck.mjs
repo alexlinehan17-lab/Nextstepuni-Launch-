@@ -32,6 +32,7 @@ import { fileURLToPath } from 'node:url';
 
 import { resolvePaperFileid, resolveIndexedPaperFileid, resolveCompanionFileid, corpusSubjectFor, paperEntry, deferredPaperEntry } from './paperIndex.mjs';
 import { normalise, comparableScheme, comparableSchemeWithCells, comparableSchemeWithoutRangeLines, claimMatches, rangeLabelFault } from './schemeText.mjs';
+import { askedText, businessStudiesRowTraces, businessStudiesSchemeForm } from './businessStudiesScheme.mjs';
 import { bandsCoverFault } from './gridBands.mjs';
 import { optionCapFor, MAX_LONG_OPTION_ROWS } from './optionCap.mjs';
 import { isContentFreeRow } from './contentFree.mjs';
@@ -213,6 +214,13 @@ const SUBJECTS = {
     specVersion: 'jc-science-specification',
     specNote: 'Cards are tagged to the strands of the Junior Cycle Science specification.\n * One Common Level paper a sitting.',
     figureDir: 'public/exam-figures/jc-science',
+    blocked: new Set(),
+  },
+  'jc-business-studies': {
+    title: 'Junior Cycle Business Studies',
+    specVersion: 'jc-business-studies-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Business Studies specification.\n * One Common Level paper a sitting.',
+    figureDir: 'public/exam-figures/jc-business-studies',
     blocked: new Set(),
   },
   chemistry: {
@@ -1113,8 +1121,9 @@ function schemeFor(subjectId, card, { cells = false, ranges = false } = {}) {
   const key = cells ? `${file}|cells` : ranges ? `${file}|ranges` : file;
   if (!schemeCache.has(key)) {
     const raw = existsSync(file) ? readFileSync(file, 'utf8') : '';
-    schemeCache.set(key, cells ? comparableSchemeWithCells(raw)
-      : ranges ? comparableSchemeWithoutRangeLines(raw) : comparableScheme(raw));
+    schemeCache.set(key, (cells ? comparableSchemeWithCells(raw)
+      : ranges ? comparableSchemeWithoutRangeLines(raw) : comparableScheme(raw))
+      + businessStudiesSchemeForm(subjectId, raw));
   }
   return schemeCache.get(key);
 }
@@ -1283,6 +1292,32 @@ function printedParts(lines, names) {
   return printed.filter((name, i) => !(split.has(name) && !names.includes(name) && printed[i + 1]?.startsWith(`${name}-`)));
 }
 
+/** Where each row of a printed tick table starts: components/MarkBank/partChoices.ts (rowStarts), the
+ *  same rule. A row is its own words (none where the row is a picture) and then its options. */
+function rowStarts(lines, parts) {
+  const starts = [];
+  let from = 0;
+  for (const { options } of parts) {
+    starts.push(from);
+    if (from < 0) continue;
+    const at = lines.findIndex((_, index) => index >= from && options.length > 0
+      && options.every((option, k) => lines[index + k] === option));
+    from = at < 0 ? -1 : at + options.length;
+  }
+  return { starts, end: from };
+}
+
+/** A printed tick table that prints no part letters (a true-or-false table): its rows are named "1", "2", ...
+ *  in order, every row has two or more options, and the rows take up the whole question text, the last row's
+ *  options ending it. The table's instruction is the card's stem. */
+function tableRowsFault(lines, parts) {
+  if (parts.some(({ part }, i) => String(part) !== String(i + 1))) return 'a tick table names its rows "1", "2", ... in order, and no lettered part';
+  if (parts.some(({ options }) => !Array.isArray(options) || options.length < 2)) return 'every row of a tick table has two or more options';
+  const { starts, end } = rowStarts(lines, parts);
+  if (starts.some(at => at < 0) || end !== lines.length) return 'a tick table\'s rows are not its words and options, in order, to the end of the question';
+  return null;
+}
+
 /** Tick-box parts that share one mark keep their own options (`partChoices`): every lettered part (or roman sub-part) of the
  *  question is named once, in order, and its options are exactly the last lines of that part. Junior Cycle decks only. */
 function partChoicesFault(card) {
@@ -1291,6 +1326,7 @@ function partChoicesFault(card) {
   if (card.questionChoices) return 'a card has questionChoices or partChoices, never both';
   const lines = card.questionText.split('\n');
   const names = card.partChoices.map(x => x.part);
+  if (names.some(name => /^\d+$/.test(String(name)))) return tableRowsFault(lines, card.partChoices);
   if (names.some(name => !/^[a-z](?:-[ivx]+)?$/.test(String(name)))) return 'a partChoices part is a letter or a letter and a roman sub-part ("b-i")';
   const starts = partStarts(lines, names);
   if (starts[0] !== 0 || starts.some(at => at < 0) || printedParts(lines, names).join() !== names.join()) {
@@ -2474,7 +2510,8 @@ for (const c of cards) {
        * scheme: it must be the card's own question text, and the answer must
        * be the scheme's print, held back as a solution figure. */
       const rec = c.figureKey ? figureRecord(c.figureKey) : null;
-      if (!normalise(c.questionText ?? '').includes(normalise(r.verbatim))) {
+      const asked = askedText(SUBJECT_ID, c);
+      if (!normalise(asked).includes(normalise(r.verbatim))) {
         untraceable.push(`${r.verbatim} (an ask row that is not the card's question text)`);
       } else if (!rec || rec.error || !rec.solution) {
         untraceable.push(`${r.verbatim} (an ask row with no scheme solution figure)`);
@@ -2495,7 +2532,7 @@ for (const c of cards) {
       // mharc √ / mar nach raibh ...", Q4(a)), so the answer is never
       // contiguous. For jc-irish only, a point also traces in the scheme with
       // its printed mark notes ("6 mharc") lifted out.
-      if (!claimMatches(scheme, claim)
+      if (!claimMatches(scheme, claim) && !businessStudiesRowTraces(SUBJECT_ID, scheme, c, r, claim)
         && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))
         && !(SUBJECT_ID === 'jc-irish' && claimMatches(scheme.replace(/\d+mh?arc/g, ''), claim))) {
         untraceable.push(claim);

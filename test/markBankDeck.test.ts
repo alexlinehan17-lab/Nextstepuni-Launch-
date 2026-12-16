@@ -25,6 +25,7 @@ import { resolve } from 'node:path';
 // One implementation of the provenance comparison, shared with build-deck.mjs —
 // two copies drifted once and reported four correct cards as untraceable.
 import { comparableScheme, claimMatches, normalise } from '../scripts/markbank/schemeText.mjs';
+import { askedText, businessStudiesRowTraces, businessStudiesSchemeForm } from '../scripts/markbank/businessStudiesScheme.mjs';
 import { japaneseBoundBankAnswers } from '../scripts/markbank/japanese-source-answers.mjs';
 import { questionStandsAlone } from '../scripts/markbank/questionText.mjs';
 import { reviewedPhysicsSourceMetadata } from '../scripts/markbank/physicsSources.mjs';
@@ -273,7 +274,8 @@ const schemeCache = new Map<string, string>();
 const schemeText = (card: SchemeCard) => {
   const path = schemeFor(card);
   if (!schemeCache.has(path)) {
-    schemeCache.set(path, existsSync(path) ? comparable(readFileSync(path, 'utf8')) : '');
+    const raw = existsSync(path) ? readFileSync(path, 'utf8') : '';
+    schemeCache.set(path, raw && comparable(raw) + businessStudiesSchemeForm(card.subjectId, raw));
   }
   return schemeCache.get(path)!;
 };
@@ -386,7 +388,7 @@ describe('every card traces to the marking scheme on disk', () => {
         if (row.ask) {
           // An ask row claims nothing from the scheme: it is the card's own
           // question, answered by the scheme's print held back as a solution.
-          if (!normalise(card.questionText).includes(normalise(row.verbatim))
+          if (!normalise(askedText(card.subjectId, card)).includes(normalise(row.verbatim))
             || !('figure' in card && card.figure?.solution)) {
             bad.push(`${card.questionRef}: ask row "${row.verbatim}" without its question or solution figure`);
           }
@@ -403,6 +405,7 @@ describe('every card traces to the marking scheme on disk', () => {
           // As the build: Junior Cycle Irish 2022 Higher Q4(a)'s scheme prints the answer's mark note ("= 6 mharc
           // √") inside it, so a jc-irish point also traces with the printed "N mharc" notes lifted out.
           if (!claimMatches(scheme, claim) && !boundAnswers.has(claim)
+            && !businessStudiesRowTraces(card.subjectId, scheme, card, row, claim)
             && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))
             && !(card.subjectId === 'jc-irish' && claimMatches(scheme.replace(/\d+mh?arc/g, ''), claim))) {
             bad.push(`${card.questionRef}: "${claim}"`);
