@@ -15,6 +15,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
+import { CURRICULUM } from '../curriculum';
 
 const ROOT = resolve(__dirname, '..');
 type AuthoredRow = { marks: number; route?: string; alone?: boolean; permittedMarks?: number[]; parts?: { marks: number; permittedMarks?: number[] }[] };
@@ -25,6 +26,7 @@ const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filin
 
 // The scheme's total for each question, as it prints them.
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2025: { cards: 32, questions: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 80, 80, 80] },
   2026: { cards: 32, questions: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 80, 80, 80] },
 };
 
@@ -100,5 +102,16 @@ describe('Junior Cycle Home Economics deck', () => {
       expect(topics.every(topic => /^jc-home-economics-\d+-\d+$/.test(topic)), card.id).toBe(true);
       expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
     }
+  });
+
+  // The topics are the specification's 41 learning outcomes under its three strands (desk, 16 Dec 2026), and
+  // every card files under one of them; the placeholder topics 2-0, 3-0 and 4-0 are gone and never reused.
+  it('Home Economics topics are the 41 learning outcomes, and every card files under one', () => {
+    const subject = CURRICULUM.find(entry => entry.id === 'jc-home-economics');
+    const outcomes = (subject?.strands ?? []).map(strand => [strand.id, strand.subtopics.length]);
+    expect(outcomes).toEqual([['jc-home-economics-2', 19], ['jc-home-economics-3', 13], ['jc-home-economics-4', 9]]);
+    const ids = new Set((subject?.strands ?? []).flatMap(strand => strand.subtopics.map(topic => topic.id)));
+    expect([...ids].some(id => /-\d-0$/.test(id))).toBe(false);
+    for (const card of authored) for (const topic of [card.topicId, ...(card.additionalTopicIds ?? [])]) expect(ids.has(topic), `${card.id} ${topic}`).toBe(true);
   });
 });

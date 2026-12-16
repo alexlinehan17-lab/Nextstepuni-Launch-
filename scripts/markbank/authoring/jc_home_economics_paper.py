@@ -37,7 +37,7 @@ ROMAN = re.compile(r'^\((i|ii|iii|iv|v|vi)\)\s*(.*)$')
 COVER_TOTAL = re.compile(r'\b(\d{3}) marks\b')
 SECTION = re.compile(r'^(Section [AB]|\d{2,3} marks|Answer all questions\.)$')
 LEFT = 70             # heads and part letters sit at x 50-64
-ROMAN_X = (80, 92)    # romans sit at x = 85
+ROMAN_X = (76, 92)    # romans sit at x = 85 (78 for a lone "(i)" in 2025)
 LABEL_X = (88, 100)   # answer-space labels and table rows
 ASK_MAX_X = 145       # an introduction beside a head starts at x 135-142
 FOOTER_Y = 775
@@ -53,7 +53,8 @@ def fileid(year, level=LEVEL):
 
 
 def fold(text):
-    return re.sub(r'[\s ]+', ' ', text).strip()
+    # 2025 sets "ti" as one ligature glyph that reads as "Ɵ" ("nutriƟonal", Q12(c)(i)).
+    return re.sub(r'[\s ]+', ' ', text.replace('Ɵ', 'ti')).strip()
 
 
 def lines(year, level=LEVEL):

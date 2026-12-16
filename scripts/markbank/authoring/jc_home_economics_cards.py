@@ -326,6 +326,10 @@ def update_filings(year, cards):
                'headingSource': 'curriculum.ts jc-home-economics outline (Junior Cycle Home Economics: strands of the specification)',
                'groups': [{'id': f'{SUBJECT}-common', 'level': 'common', 'label': 'Common Level', 'topics': topics()}],
                'asks': {}}
+    # The headings are the curriculum's topics as they stand: when the topics change (the 41 learning outcomes
+    # replaced the three strand placeholders on 16 Dec 2026), the filing's heading list follows them.
+    for group in fil['groups']:
+        group['topics'] = topics()
     # File exactly the cards the deck build kept: a card the build dropped is not an ask the Atlas can show.
     built = set(re.findall(r'\bid: "([^"]+)"', open(BUILT).read())) if os.path.exists(BUILT) else set()
     fil['asks'] = {k: v for k, v in fil['asks'].items() if int(k.split('-')[3]) != year}
