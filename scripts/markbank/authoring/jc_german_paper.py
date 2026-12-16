@@ -67,13 +67,14 @@ def fileid(year, level=LEVEL):
 
 
 class Line:
-    __slots__ = ('page', 'x0', 'y0', 'x1', 'y1', 'text', 'bold')
+    __slots__ = ('page', 'x0', 'y0', 'x1', 'y1', 'text', 'bold', 'lead_bold')
 
-    def __init__(self, page, bbox, text, bold):
+    def __init__(self, page, bbox, text, bold, lead_bold=False):
         self.page = page
         self.x0, self.y0, self.x1, self.y1 = bbox
         self.text = text
         self.bold = bold
+        self.lead_bold = lead_bold   # the line's first printed span is bold: a bold "(c)" before plain words (2024 Q14)
 
     def __repr__(self):
         return f'<p{self.page} y{round(self.y0)} x{round(self.x0)} {self.text[:40]!r}>'
@@ -116,7 +117,8 @@ def page_lines(doc, pno):
             text = re.sub(r'\s+', ' ', ''.join(span_text(s) for s in line['spans'])).strip()
             if text:
                 bold = all(s['flags'] & 16 or 'Bold' in s['font'] for s in spans)
-                out.append(Line(pno, line['bbox'], text, bold))
+                lead = re.match(r'\s*\([a-j]\)\s*$', span_text(spans[0])) and (spans[0]['flags'] & 16 or 'Bold' in spans[0]['font'])
+                out.append(Line(pno, line['bbox'], text, bold, bool(lead)))
     out.sort(key=lambda l: (round(l.y0), l.x0))
     return out
 
@@ -153,7 +155,7 @@ def census(year, level=LEVEL):
                 questions.append(q)
                 continue
             m = LABEL.match(line.text)
-            if m and q and (line.x0 < LABEL_MARGIN or (line.bold and line.x0 < RIGHT)):
+            if m and q and (line.x0 < LABEL_MARGIN or ((line.bold or line.lead_bold) and line.x0 < RIGHT)):
                 if m.group(1) == 'i' and not m.group(2) and not (q['parts'] and q['parts'][-1]['label'] == 'h'):
                     continue   # a roman (i) of the part above, not a letter
                 beside = sorted((l for l in same_row if line.x0 < l.x0 < RIGHT), key=lambda l: l.x0)

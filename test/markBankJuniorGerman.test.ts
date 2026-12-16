@@ -20,6 +20,7 @@ type Region = { p: number; r: number[] };
 type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
   additionalTopicIds?: string[]; stem?: string; questionText: string; questionChoices?: string[];
+  partChoices?: { part: string; options: string[] }[];
   rows?: { kind: string; verbatim: string; marks: number | null; permittedMarks?: number[]; contextNote?: string;
     group?: { claimMax: number; perOption: number; perOptionSteps?: number[] } }[];
   rubric?: { criteria: { id: string; maxMarks: number }[] };
@@ -31,6 +32,10 @@ const card = (id: string) => authored.find(c => c.id === `jc-german-${id}`)!;
 
 // The marks the scheme prints for each question, and the cards each sitting makes. Listening (Section A, 140) has no card.
 const SITTINGS: Record<number, { cards: number; B: number; C: number; questions: Record<string, number> }> = {
+  2024: {
+    cards: 28, B: 140, C: 80,
+    questions: { Q12: 20, Q13: 16, Q14: 8, Q15: 15, Q16: 24, Q17: 30, Q18: 12, Q19: 15, Q20: 15, Q21: 15, Q22: 50 },
+  },
   2025: {
     cards: 39, B: 140, C: 80,
     questions: { Q11: 15, Q12: 15, Q13: 9, Q14: 15, Q15: 24, Q16: 30, Q17: 14, Q18: 18, Q19: 10, Q20: 20, Q21: 50 },
@@ -71,7 +76,11 @@ describe('Junior Cycle German deck', () => {
       && !['jc-german-2026-cl-q14-a', 'jc-german-2026-cl-q15-a'].includes(c.id));
     expect(governed).toHaveLength(17);
     for (const c of governed) expect([c.stem ?? '', c.questionText].join('\n'), c.id).toMatch(/answer the (following )?questions in English/i);
-    for (const id of ['2026-cl-q14-a', '2026-cl-q15-a']) expect(card(id).questionText, id).toMatch(/true or false\? Tick \(✓\) the correct box\./);
+    // The true-or-false parts keep their own printed instruction as the stem, with no "in English".
+    for (const id of ['2026-cl-q14-a', '2026-cl-q15-a']) {
+      expect(card(id).stem, id).toMatch(/true or false\? Tick \(✓\) the correct box\./);
+      expect(card(id).stem, id).not.toMatch(/in English/);
+    }
   });
 
   it('2026: a reading text is on the card, drawn whole; the multiple-choice parts offer the printed choices', () => {
@@ -159,7 +168,8 @@ describe('Junior Cycle German deck', () => {
   it('2025: headings in front of their answers; "Any two: 2,1" keeps its uneven marks', () => {
     expect(card('2025-cl-q12').rows!.map(row => [row.verbatim, row.permittedMarks])).toEqual(
       [['a. — Handys', [0, 2, 3]], ['b. — Eis', [0, 2, 3]], ['c. — Rauchen', [0, 2, 3]], ['d. — Autos', [0, 2, 3]], ['e. — Klettern', [0, 2, 3]]]);
-    expect(card('2025-cl-q15-d').rows!.map(row => row.verbatim)).toEqual(['Length — 12 metres/m', 'Width — 3 metres/m', 'Depth — 1.35 metres/m', '(up to) 8']);
+    expect(card('2025-cl-q15-d').rows!.map(row => row.verbatim)).toEqual(
+      ['(i) Length — 12 metres/m', '(i) Width — 3 metres/m', '(i) Depth — 1.35 metres/m', '(ii) — (up to) 8']);
     expect(card('2025-cl-q16-d').rows!.map(row => row.verbatim)).toEqual(
       ['(caretaker) — rolls (out) lawn/grass/astro turf // palm tree', '(neighbour) — tent for two', '(Tamika)']);
     const steps = (id: string) => card(id).rows!.map(row => [row.verbatim, row.group?.perOptionSteps]);
@@ -178,6 +188,62 @@ describe('Junior Cycle German deck', () => {
     }
     expect(card('2025-cl-q21-abcdefghij').rubric!.criteria.map(c => [c.id, c.maxMarks])).toEqual([
       ['a', 2], ['b', 2], ['c', 4], ['d', 2], ['e', 2], ['f', 4], ['g', 2], ['h', 2], ['i', 2], ['j', 4],
+      ['elaboration', 4], ['expression', 20]]);
+  });
+
+  // A true-or-false table is the paper's table: each statement a row of the card's own, its True and False under it,
+  // the instruction above (the desk, 16 Dec 2026; release 5's partChoices). The answers stay a row per statement.
+  const TABLES: Record<string, number> = {
+    '2026-cl-q14-a': 4, '2026-cl-q15-a': 4, '2025-cl-q17-a': 4, '2025-cl-q18-b': 3, '2024-cl-q15-a': 4, '2024-cl-q19-a': 3 };
+  it('every true-or-false table offers True and False under each statement', () => {
+    for (const [id, n] of Object.entries(TABLES)) {
+      const c = card(id);
+      const names = Array.from({ length: n }, (_, i) => String(i + 1));
+      expect(c.partChoices!.map(p => [p.part, p.options]), id).toEqual(names.map(name => [name, ['True', 'False']]));
+      expect(c.questionChoices, id).toBeUndefined();
+      const statements = c.rows!.map(row => row.verbatim.split(' — ')[0]);
+      expect(c.questionText, id).toBe(statements.map(s => `${s}\nTrue\nFalse`).join('\n'));
+      expect(c.stem, id).toMatch(/true or false\?[\s\S]*Tick \(✓\) the correct box\./);
+    }
+    // A true-or-false part printed with a written part under one letter keeps its own boxes; the written part has none.
+    expect(card('2024-cl-q17-a').partChoices!.map(p => [p.part, p.options])).toEqual([['a-i', ['True', 'False']], ['a-ii', []]]);
+    expect(card('2024-cl-q17-a').questionText).toMatch(/^\(a\) \(i\) [\s\S]*\nTrue\nFalse\n\(ii\) /);
+    expect(authored.filter(c => c.partChoices).map(c => c.id.replace('jc-german-', '')).sort())
+      .toEqual([...Object.keys(TABLES), '2024-cl-q17-a'].sort());
+  });
+
+  // On a card that joins (i) and (ii), the part letter goes in front of its answers (the desk, 16 Dec 2026).
+  it('a card printed as (i) and (ii) under one letter names each answer\'s part', () => {
+    const parts = (id: string) => card(id).rows!.map(row => row.verbatim.match(/^\((i+)\)/)?.[1] ?? '');
+    expect(parts('2026-cl-q16-a')).toEqual(['i', 'ii', 'ii']);
+    expect(card('2025-cl-q16-a').rows!.map(row => row.verbatim)).toEqual(['(i) Any two', '(ii) Any two']);
+    expect(card('2025-cl-q18-c').rows!.map(row => row.verbatim)).toEqual(['(i) Any three', '(ii) Any one']);
+    expect(card('2024-cl-q16-d').rows!.map(row => [row.verbatim, row.group!.claimMax, row.group!.perOption]))
+      .toEqual([['(i) Any two', 2, 2], ['(ii) Any two', 2, 3]]);
+    expect(card('2024-cl-q17-a').rows!.map(row => row.verbatim)).toEqual(['(i) — false', '(ii) Any two']);
+    expect(card('2024-cl-q19-c').rows!.map(row => [row.verbatim, row.group?.perOptionSteps ?? null]))
+      .toEqual([['(i) — made him feel good / felt good', null], ['(ii) Any two', [4, 1]]]);
+  });
+
+  it('2024: matching rows; signs answered in English; the short German answers carry the scheme\'s deductions; the blog is one card', () => {
+    // Q12: A is the paper's example (A 4). Q13 and Q18: the scheme keys the paper's letters ("A. 4"), the row shows the
+    // paper's own sentence. Q18's D and E are the paper's examples.
+    expect(card('2024-cl-q12').rows!.map(row => row.verbatim)).toEqual(['B — 5', 'C — 6', 'D — 2', 'E — 1', 'F — 3']);
+    expect(card('2024-cl-q13').rows!.map(row => row.verbatim.split(' — ')[1])).toEqual(['4', '3', '1', '2']);
+    expect(card('2024-cl-q18').rows!.map(row => row.verbatim.split(' — ')[1])).toEqual(['5', '4', '2', '3']);
+    // Q14(c)'s letter is printed bold before plain words: the paper reader keeps it a part of its own.
+    expect(['a', 'b', 'c'].map(p => card(`2024-cl-q14-${p}`).questionText)).toEqual(
+      ['What must dogs do outside?', expect.stringMatching(/\?$/), 'Why are friends compared to stars?']);
+    expect(card('2024-cl-q14-b').rows!.map(row => row.verbatim)).toEqual(['How — slow(ly)', 'Why — children playing']);
+    for (const c of authored.filter(c => /^2024 CL Q2[01]/.test(c.questionRef))) {
+      for (const row of c.rows!) {
+        expect(row.permittedMarks, c.id).toEqual([0, 2, 3]);
+        expect(row.contextNote, c.id).toMatch(/^Incorrect capitalisation: 2 marks/);
+      }
+    }
+    expect(card('2024-cl-q21').rows!.map(row => row.verbatim.split(' — ')[0])).toEqual(['(1)', '(2)', '(3)', '(4)', '(5)']);
+    expect(card('2024-cl-q22-abcdefghij').rubric!.criteria.map(c => [c.id, c.maxMarks])).toEqual([
+      ['a', 2], ['b', 2], ['c', 2], ['d', 4], ['e', 2], ['f', 2], ['g', 2], ['h', 4], ['i', 4], ['j', 2],
       ['elaboration', 4], ['expression', 20]]);
   });
 

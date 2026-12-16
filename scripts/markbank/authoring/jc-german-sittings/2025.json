@@ -643,27 +643,30 @@
    "rows": [
     {
      "t": "point",
+     "part": "(i)",
      "head": "Length:",
      "v": "12 metres/m",
      "m": 3
     },
     {
      "t": "point",
+     "part": "(i)",
      "head": "Width:",
      "v": "3 metres/m",
      "m": 3
     },
     {
      "t": "point",
+     "part": "(i)",
      "head": "Depth:",
      "v": "1.35 metres/m",
      "m": 3
     },
     {
      "t": "point",
+     "part": "(ii)",
      "v": "(up to) 8",
-     "m": 3,
-     "note": "(ii)"
+     "m": 3
     }
    ]
   },
@@ -746,7 +749,7 @@
      "label": "Any two",
      "claim": 2,
      "per": 3,
-     "note": "(i)",
+     "part": "(i)",
      "options": [
       "is in new apartment/flat",
       "she sits/is at (breakfast) table",
@@ -760,7 +763,7 @@
      "label": "Any two",
      "claim": 2,
      "per": 2,
-     "note": "(ii)",
+     "part": "(ii)",
      "options": [
       "she doesn’t want to /can’t go bowling on her own / Go bowling alone?",
       "you can’t build a sandcastle without a beach / A sand castle without a beach?",
@@ -900,6 +903,10 @@
    "marks": 8,
    "schemePage": 12,
    "ticks": true,
+   "table": [
+    "True",
+    "False"
+   ],
    "rows": [
     {
      "t": "match",
@@ -1016,6 +1023,10 @@
    "marks": 6,
    "schemePage": 13,
    "ticks": true,
+   "table": [
+    "True",
+    "False"
+   ],
    "rows": [
     {
      "t": "match",
@@ -1062,7 +1073,7 @@
      "label": "Any three",
      "claim": 3,
      "per": 2,
-     "note": "(i)",
+     "part": "(i)",
      "schemeNote": [
       "Accept plurals"
      ],
@@ -1081,7 +1092,7 @@
      "label": "Any one",
      "claim": 1,
      "per": 2,
-     "note": "(ii)",
+     "part": "(ii)",
      "options": [
       "Dentists warn against /about too many sweets",
       "bad/not healthy for teeth"

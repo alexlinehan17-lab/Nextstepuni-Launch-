@@ -336,7 +336,9 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2026 Common Level — © State Examinations Commission.",
     id: "jc-german-2026-cl-q14-a", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-0-7"], conceptId: "jc-german-text-statements-true-false-tick-correct",
     section: "B", questionRef: "2026 CL Q14(a)",
-    questionText: "According to the text, are the following statements true or false? Tick (✓) the correct box.\nJosia Topf comes from Hamburg.\nHis birthday is in April.\nHe was born without legs.\nHe is a top athlete in swimming.",
+    stem: "According to the text, are the following statements true or false? Tick (✓) the correct box.",
+    questionText: "Josia Topf comes from Hamburg.\nTrue\nFalse\nHis birthday is in April.\nTrue\nFalse\nHe was born without legs.\nTrue\nFalse\nHe is a top athlete in swimming.\nTrue\nFalse",
+    partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]},{"part":"4","options":["True","False"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "q14-a-1", kind: "point", verbatim: "Josia Topf comes from Hamburg. — False", marks: 2 },
@@ -447,7 +449,9 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2026 Common Level — © State Examinations Commission.",
     id: "jc-german-2026-cl-q15-a", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-0-7"], conceptId: "jc-german-statements-true-false-tick-correct-box",
     section: "B", questionRef: "2026 CL Q15(a)",
-    questionText: "Are the following statements true or false? Tick (✓) the correct box. (paragraph 1)\nMargit Auer wrote a series of fourteen books.\nHer books were translated into thirty languages.\nTwo of her books became films.\n1.8 million people saw the first film in German cinemas.",
+    stem: "Are the following statements true or false? Tick (✓) the correct box. (paragraph 1)",
+    questionText: "Margit Auer wrote a series of fourteen books.\nTrue\nFalse\nHer books were translated into thirty languages.\nTrue\nFalse\nTwo of her books became films.\nTrue\nFalse\n1.8 million people saw the first film in German cinemas.\nTrue\nFalse",
+    partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]},{"part":"4","options":["True","False"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "q15-a-1", kind: "point", verbatim: "Margit Auer wrote a series of fourteen books. — True", marks: 2 },
@@ -640,9 +644,9 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Who is invited to Grandad’s barbecue?\n(paragraph 1)\n(ii) What food did Grandma prepare?\n(paragraph 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "q16-a-1", kind: "point", verbatim: "his (two) grandchildren /granddaughter (Pia) and grandson (Andreas)", marks: 1, contextNote: "(i)" },
-    { id: "q16-a-2", kind: "point", verbatim: "potato salad", marks: 1, contextNote: "(ii)" },
-    { id: "q16-a-3", kind: "point", verbatim: "dessert", marks: 2, contextNote: "(ii)" },
+    { id: "q16-a-1", kind: "point", verbatim: "(i) — his (two) grandchildren /granddaughter (Pia) and grandson (Andreas)", marks: 1 },
+    { id: "q16-a-2", kind: "point", verbatim: "(ii) — potato salad", marks: 1 },
+    { id: "q16-a-3", kind: "point", verbatim: "(ii) — dessert", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2032,10 +2036,10 @@ export const CARDS: SecCard[] = [
     questionText: "(i) What are the dimensions of the pool?\n(paragraph 3)\n(ii) How many children can use it at any given time?\n(paragraph 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "q15-d-1", kind: "point", verbatim: "Length — 12 metres/m", marks: 3 },
-    { id: "q15-d-2", kind: "point", verbatim: "Width — 3 metres/m", marks: 3 },
-    { id: "q15-d-3", kind: "point", verbatim: "Depth — 1.35 metres/m", marks: 3 },
-    { id: "q15-d-4", kind: "point", verbatim: "(up to) 8", marks: 3, contextNote: "(ii)" },
+    { id: "q15-d-1", kind: "point", verbatim: "(i) Length — 12 metres/m", marks: 3 },
+    { id: "q15-d-2", kind: "point", verbatim: "(i) Width — 3 metres/m", marks: 3 },
+    { id: "q15-d-3", kind: "point", verbatim: "(i) Depth — 1.35 metres/m", marks: 3 },
+    { id: "q15-d-4", kind: "point", verbatim: "(ii) — (up to) 8", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2144,8 +2148,8 @@ export const CARDS: SecCard[] = [
     questionText: "(i) How does the first day of the summer holidays begin for Tamika?\n(paragraph 1)\n(ii) Why is Tamika disappointed with some suggested holiday activities?\n(paragraph 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "q16-a-1", kind: "anyN", verbatim: "Any two", marks: null, contextNote: "(i)", group: {"claimMax":2,"perOption":3,"options":["is in new apartment/flat","she sits/is at (breakfast) table","doesn’t (want to) eat her cornflakes","puts milk back into fridge","looks at/reads a list of /with tips for the summer holidays"]} },
-    { id: "q16-a-2", kind: "anyN", verbatim: "Any two", marks: null, contextNote: "(ii)", group: {"claimMax":2,"perOption":2,"options":["she doesn’t want to /can’t go bowling on her own / Go bowling alone?","you can’t build a sandcastle without a beach / A sand castle without a beach?","nowhere to go camping there/Where can one camp here"]} },
+    { id: "q16-a-1", kind: "anyN", verbatim: "(i) Any two", marks: null, group: {"claimMax":2,"perOption":3,"options":["is in new apartment/flat","she sits/is at (breakfast) table","doesn’t (want to) eat her cornflakes","puts milk back into fridge","looks at/reads a list of /with tips for the summer holidays"]} },
+    { id: "q16-a-2", kind: "anyN", verbatim: "(ii) Any two", marks: null, group: {"claimMax":2,"perOption":2,"options":["she doesn’t want to /can’t go bowling on her own / Go bowling alone?","you can’t build a sandcastle without a beach / A sand castle without a beach?","nowhere to go camping there/Where can one camp here"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2287,7 +2291,9 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
     id: "jc-german-2025-cl-q17-a", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-0-7"], conceptId: "jc-german-text-statements-true-false-tick-correct",
     section: "B", questionRef: "2025 CL Q17(a)",
-    questionText: "According to the text, are the following statements true or false? Tick (✓) the correct box.\nGerman Railways have developed this app.\nIn the app, you can choose from over 300 trips.\nThe app focuses only on trips in East Germany.\nYou can download the app for free.",
+    stem: "According to the text, are the following statements true or false? Tick (✓) the correct box.",
+    questionText: "German Railways have developed this app.\nTrue\nFalse\nIn the app, you can choose from over 300 trips.\nTrue\nFalse\nThe app focuses only on trips in East Germany.\nTrue\nFalse\nYou can download the app for free.\nTrue\nFalse",
+    partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]},{"part":"4","options":["True","False"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "q17-a-1", kind: "point", verbatim: "German Railways have developed this app. — True", marks: 2 },
@@ -2396,8 +2402,9 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2025 Common Level — © State Examinations Commission.",
     id: "jc-german-2025-cl-q18-b", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-0-7","jc-german-2-0"], conceptId: "jc-german-text-statements-true-false-tick-correct-2025-cl-q18-b",
     section: "B", questionRef: "2025 CL Q18(b)",
-    stem: "Answer the following questions in English.",
-    questionText: "According to the text, are the following statements true or false? Tick (✓) the correct box.\n(paragraph 2)\nSchool cones are a German tradition.\nThey first appeared in West Germany one hundred years ago.\nChildren love going to school with their school cone.",
+    stem: "Answer the following questions in English.\nAccording to the text, are the following statements true or false? Tick (✓) the correct box.\n(paragraph 2)",
+    questionText: "School cones are a German tradition.\nTrue\nFalse\nThey first appeared in West Germany one hundred years ago.\nTrue\nFalse\nChildren love going to school with their school cone.\nTrue\nFalse",
+    partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "q18-b-1", kind: "point", verbatim: "School cones are a German tradition. — True", marks: 2 },
@@ -2438,8 +2445,8 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Apart from sweets, what else goes into a school cone? Give examples. (paragraph 3)\n(ii) Why should it only contain a few sweets?\n(paragraph 3)",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q18-c-1", kind: "anyN", verbatim: "Any three", marks: null, contextNote: "(i); Accept plurals", group: {"claimMax":3,"perOption":2,"options":["pencil case","colouring pencil(s)","eraser/rubber","ruler","cuddly toy / soft toy / teddy","small toy(s)","book"]} },
-    { id: "q18-c-2", kind: "anyN", verbatim: "Any one", marks: null, contextNote: "(ii)", group: {"claimMax":1,"perOption":2,"options":["Dentists warn against /about too many sweets","bad/not healthy for teeth"]} },
+    { id: "q18-c-1", kind: "anyN", verbatim: "(i) Any three", marks: null, contextNote: "Accept plurals", group: {"claimMax":3,"perOption":2,"options":["pencil case","colouring pencil(s)","eraser/rubber","ruler","cuddly toy / soft toy / teddy","small toy(s)","book"]} },
+    { id: "q18-c-2", kind: "anyN", verbatim: "(ii) Any one", marks: null, group: {"claimMax":1,"perOption":2,"options":["Dentists warn against /about too many sweets","bad/not healthy for teeth"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3107,6 +3114,1180 @@ export const CARDS: SecCard[] = [
           "markingGuideNote": "Content (C) 30 marks\nExpression (E) 20 marks\nAward content mark first.\nMake a global judgement of use of language, placing and refining it in the appropriate category as outlined below.",
           "practiceNotes": [
                 "One card for the whole blog: give each of the ten questions its content mark first (2 marks each; (c), (f) and (j) have two points of 2 marks), then up to 4 discretionary marks for elaboration, then place the whole blog in one expression category. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 15.",
+                "The scheme splits the middle category in two: 9 to 12 and 13 to 16 (7 to 9 and 10 to 12 on the smaller scale)."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q12", topicId: "jc-german-0-6", conceptId: "jc-german-match-words-pictures-filling-grid",
+    section: "B", questionRef: "2024 CL Q12",
+    questionText: "Match the following words and pictures by filling in the grid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "q12-1", kind: "point", verbatim: "B — 5", marks: 4, contextNote: "lachen" },
+    { id: "q12-2", kind: "point", verbatim: "C — 6", marks: 4, contextNote: "klettern" },
+    { id: "q12-3", kind: "point", verbatim: "D — 2", marks: 4, contextNote: "malen" },
+    { id: "q12-4", kind: "point", verbatim: "E — 1", marks: 4, contextNote: "gärtnern" },
+    { id: "q12-5", kind: "point", verbatim: "F — 3", marks: 4, contextNote: "putzen" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the words, the pictures and the grid",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.185,
+                            0.86,
+                            0.869
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q13", topicId: "jc-german-0-6", conceptId: "jc-german-match-pictures-phrases-write-correct-number",
+    section: "B", questionRef: "2024 CL Q13",
+    questionText: "Match the pictures with the phrases. Write the correct number in the boxes below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "q13-1", kind: "point", verbatim: "Ich möchte diese Bücher kaufen. — 4", marks: 4 },
+    { id: "q13-2", kind: "point", verbatim: "Ich gehe zum Mülleimer. — 3", marks: 4 },
+    { id: "q13-3", kind: "point", verbatim: "Setz dich doch zu uns! — 1", marks: 4 },
+    { id: "q13-4", kind: "point", verbatim: "Die Fahrscheine, bitte! — 2", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the four pictures",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.101,
+                            0.145,
+                            0.895,
+                            0.581
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q14-a", topicId: "jc-german-0-4", conceptId: "jc-german-must-dogs-outside",
+    section: "B", questionRef: "2024 CL Q14(a)",
+    stem: "Look at each of the following German signs and answer the questions in English.",
+    questionText: "What must dogs do outside?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q14-a-1", kind: "point", verbatim: "wait (outside)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the sign for (a)",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.147,
+                            0.38,
+                            0.264
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q14-b", topicId: "jc-german-0-4", conceptId: "jc-german-people-asked-drive",
+    section: "B", questionRef: "2024 CL Q14(b)",
+    stem: "Look at each of the following German signs and answer the questions in English.",
+    questionText: "How are people asked to drive and why?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-b-1", kind: "point", verbatim: "How — slow(ly)", marks: 2 },
+    { id: "q14-b-2", kind: "point", verbatim: "Why — children playing", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the sign for (b)",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.118,
+                            0.304,
+                            0.388,
+                            0.545
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q14-c", topicId: "jc-german-0-4", conceptId: "jc-german-friends-compared-stars",
+    section: "B", questionRef: "2024 CL Q14(c)",
+    stem: "Look at each of the following German signs and answer the questions in English.",
+    questionText: "Why are friends compared to stars?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q14-c-1", kind: "anyN", verbatim: "Any one", marks: null, group: {"claimMax":1,"perOption":2,"options":["You can’t always see them","They are always there"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the sign for (c)",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.57,
+                            0.385,
+                            0.782
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q15-a", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-0-7"], conceptId: "jc-german-text-statements-true-false-tick-correct",
+    section: "B", questionRef: "2024 CL Q15(a)",
+    stem: "According to the text, are the following statements true or false? Tick (✓) the correct box.",
+    questionText: "800,000 visitors come to the museum every year.\nTrue\nFalse\nTickets are available at reception.\nTrue\nFalse\nEntry for children under 6 years of age is free of charge.\nTrue\nFalse\nThe museum is open seven days a week.\nTrue\nFalse",
+    partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]},{"part":"4","options":["True","False"]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q15-a-1", kind: "point", verbatim: "800,000 visitors come to the museum every year. — True", marks: 3 },
+    { id: "q15-a-2", kind: "point", verbatim: "Tickets are available at reception. — False", marks: 3 },
+    { id: "q15-a-3", kind: "point", verbatim: "Entry for children under 6 years of age is free of charge. — True", marks: 3 },
+    { id: "q15-a-4", kind: "point", verbatim: "The museum is open seven days a week. — False", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Ein Besuch im Naturkundemuseum Berlin",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.087,
+                            0.097,
+                            0.921,
+                            0.485
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q15-b", topicId: "jc-german-0-4", conceptId: "jc-german-type-bookings-cannot-made-moment",
+    section: "B", questionRef: "2024 CL Q15(b)",
+    questionText: "What type of bookings cannot be made at the moment? Answer in English.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q15-b-1", kind: "point", verbatim: "group (bookings)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Ein Besuch im Naturkundemuseum Berlin",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.087,
+                            0.097,
+                            0.921,
+                            0.485
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q16-a", topicId: "jc-german-0-4", conceptId: "jc-german-type-courses-offer-acodemy-school",
+    section: "B", questionRef: "2024 CL Q16(a)",
+    stem: "Answer the following questions in English.",
+    questionText: "What type of courses are on offer at the acodemy school?\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q16-a-1", kind: "anyN", verbatim: "Any two", marks: null, group: {"claimMax":2,"perOption":2,"options":["live","online","programming/coding"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 16: the advertisement for the acodemy courses",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.071,
+                            0.102,
+                            0.927,
+                            0.713
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q16-b", topicId: "jc-german-0-4", conceptId: "jc-german-who-can-these-courses",
+    section: "B", questionRef: "2024 CL Q16(b)",
+    stem: "Answer the following questions in English.",
+    questionText: "Who can do these courses?\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q16-b-1", kind: "point", verbatim: "Children and teenagers/young people // 9 to 17 year-olds", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 16: the advertisement for the acodemy courses",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.071,
+                            0.102,
+                            0.927,
+                            0.713
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q16-c", topicId: "jc-german-0-4", conceptId: "jc-german-courses-offered-particular-time-year",
+    section: "B", questionRef: "2024 CL Q16(c)",
+    stem: "Answer the following questions in English.",
+    questionText: "Why are the courses offered at this particular time of the year? Give details.\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q16-c-1", kind: "anyN", verbatim: "Any one", marks: null, group: {"claimMax":1,"perOption":2,"options":["cold season/November begins/starts","days are getting shorter","one likes/prefers to stay at home/it is warm at home"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 16: the advertisement for the acodemy courses",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.071,
+                            0.102,
+                            0.927,
+                            0.713
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q16-d", topicId: "jc-german-0-4", conceptId: "jc-german-these-courses-popular-young-people-when",
+    section: "B", questionRef: "2024 CL Q16(d)",
+    stem: "Answer the following questions in English.",
+    questionText: "(i) These courses are popular with young people. Why?\n(paragraph 2)\n(ii) When can you do these courses?\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q16-d-1", kind: "anyN", verbatim: "(i) Any two", marks: null, group: {"claimMax":2,"perOption":2,"options":["Make/get head/mind/brain fit/in shape","fun","learn (new) coding skills","learn from cool/young team/trainers","(work in) mini groups/groups of 5 max."]} },
+    { id: "q16-d-2", kind: "anyN", verbatim: "(ii) Any two", marks: null, group: {"claimMax":2,"perOption":3,"options":["afternoon(s)/after school","on Saturday(s)","in/during holidays"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 16: the advertisement for the acodemy courses",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.071,
+                            0.102,
+                            0.927,
+                            0.713
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q16-e", topicId: "jc-german-0-4", conceptId: "jc-german-can-try-out-course-before-booking",
+    section: "B", questionRef: "2024 CL Q16(e)",
+    stem: "Answer the following questions in English.",
+    questionText: "How can you try out a course before booking it? Give details.\n(paragraph 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q16-e-1", kind: "anyN", verbatim: "Any two", marks: null, group: {"claimMax":2,"perOption":3,"options":["go to acodemy.at","show / watch /there are three videos","see how programming works","program a computer game","program animation","program with/in Minecraft"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 16: the advertisement for the acodemy courses",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.071,
+                            0.102,
+                            0.927,
+                            0.713
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q17-a", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-0-7"], conceptId: "jc-german-jenny-zora-jana-all-girls-school",
+    section: "B", questionRef: "2024 CL Q17(a)",
+    stem: "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+    questionText: "(a) (i) Jenny, Zora and Jana go to an all-girls’ school. True or false?\n(paragraph 1)\nTrue\nFalse\n(ii) What do twins Zora and Jana have in common?\n(paragraph 1)",
+    partChoices: [{"part":"a-i","options":["True","False"]},{"part":"a-ii","options":[]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q17-a-1", kind: "point", verbatim: "(i) — false", marks: 2 },
+    { id: "q17-a-2", kind: "anyN", verbatim: "(ii) Any two", marks: null, group: {"claimMax":2,"perOption":4,"options":["in the same class","red hair","blue eyes","freckles","(often) same clothes"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 17: the story of Jenny, Zora and Jana",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.105,
+                            0.921,
+                            0.489
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q17-b", topicId: "jc-german-0-4", conceptId: "jc-german-jenny-lying-grass-schoolyard-one-day",
+    section: "B", questionRef: "2024 CL Q17(b)",
+    stem: "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+    questionText: "Why is Jenny lying on the grass in the schoolyard one day?\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q17-b-1", kind: "anyN", verbatim: "Any one", marks: null, group: {"claimMax":1,"perOption":4,"options":["She was hit by a ball (on the head)","She fell from the bench/off the seat"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 17: the story of Jenny, Zora and Jana",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.105,
+                            0.921,
+                            0.489
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q17-c", topicId: "jc-german-0-4", conceptId: "jc-german-zora-when-she-sees-jenny-grass",
+    section: "B", questionRef: "2024 CL Q17(c)",
+    stem: "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+    questionText: "What does Zora do when she sees Jenny on the grass?\n(paragraph 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q17-c-1", kind: "anyN", verbatim: "Any one", marks: null, group: {"claimMax":1,"perOption":4,"options":["screams/shouts","calls Anton an idiot","shakes Jenny","says ‘please wake up’"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 17: the story of Jenny, Zora and Jana",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.105,
+                            0.921,
+                            0.489
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q17-d", topicId: "jc-german-0-4", conceptId: "jc-german-jenny-gets-again-happens-next",
+    section: "B", questionRef: "2024 CL Q17(d)",
+    stem: "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+    questionText: "Jenny gets up again. What happens next?\n(paragraph 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q17-d-1", kind: "anyN", verbatim: "Any two", marks: null, group: {"claimMax":2,"perOption":4,"options":["Anton apologises/says sorry","Jenny remembers what happened","Jenny says it’s no problem/ok / she forgives Anton","(Jenny says) all’s well that ends well","everybody is relieved","especially Anton is relieved"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 17: the story of Jenny, Zora and Jana",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.105,
+                            0.921,
+                            0.489
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q17-e", topicId: "jc-german-1-0", additionalTopicIds: ["jc-german-0-5"], conceptId: "jc-german-sentences-below-based-text-then-fill",
+    section: "B", questionRef: "2024 CL Q17(e)",
+    questionText: "Read the two sentences below which are based on the text.\nThen fill in the correct definite article (= der OR den) into the spaces.\nAnton kickt (1) __________ Ball aus der Ecke des Schulhofs.\n(2) ___________ Ball trifft Jenny am Kopf.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q17-e-1", kind: "point", verbatim: "(1) — den", marks: 2 },
+    { id: "q17-e-2", kind: "point", verbatim: "(2) — Der", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 17: the story of Jenny, Zora and Jana",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.105,
+                            0.921,
+                            0.489
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q18", topicId: "jc-german-0-6", conceptId: "jc-german-pictures-below-tell-story-look-them",
+    section: "B", questionRef: "2024 CL Q18",
+    questionText: "The pictures below tell a story. Look at them and match each picture to the correct sentence. Write the numbers 2 – 6 in the spaces below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q18-1", kind: "point", verbatim: "In der Schule ist er müde und schläft im Unterricht ein. — 5", marks: 3 },
+    { id: "q18-2", kind: "point", verbatim: "Morgens beim Frühstück hat Ben keinen Hunger. — 4", marks: 3 },
+    { id: "q18-3", kind: "point", verbatim: "Um drei Uhr morgens spielt er immer noch mit seinem neuen Hund Rex. — 2", marks: 3 },
+    { id: "q18-4", kind: "point", verbatim: "In der Nacht vor Schulbeginn will Rex wieder spielen, aber Ben will schlafen! — 3", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 18: the six pictures",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.269,
+                            0.133,
+                            0.786,
+                            0.632
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q19-a", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-0-7"], conceptId: "jc-german-text-statements-true-false-tick-correct-2024-cl-q19-a",
+    section: "B", questionRef: "2024 CL Q19(a)",
+    stem: "According to the text, are the following statements true or false?\n(paragraph 1)\nTick (✓) the correct box.",
+    questionText: "Tim Bendzko sold cars in Berlin.\nTrue\nFalse\nThe song Nur noch kurz die Welt retten is his latest hit.\nTrue\nFalse\nFilter is his 5th album.\nTrue\nFalse",
+    partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q19-a-1", kind: "point", verbatim: "Tim Bendzko sold cars in Berlin. — True", marks: 1 },
+    { id: "q19-a-2", kind: "point", verbatim: "The song Nur noch kurz die Welt retten is his latest hit. — False", marks: 1 },
+    { id: "q19-a-3", kind: "point", verbatim: "Filter is his 5th album. — False", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 19: the text about Tim Bendzko",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.921,
+                            0.328
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q19-b", topicId: "jc-german-0-4", conceptId: "jc-german-describe-tims-life-potsdam",
+    section: "B", questionRef: "2024 CL Q19(b)",
+    stem: "Answer the following questions in English.",
+    questionText: "Describe Tim’s life in Potsdam.\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q19-b-1", kind: "anyN", verbatim: "Any two", marks: null, contextNote: "allow answers in past tense", group: {"claimMax":2,"perOption":5,"options":["has been there a year/for the past year","lives in a small apartment/flat","lives near park/Sanssouci","has a dog","takes his dog/Fridolin for a walk","takes his dog/Fridolin to park/Sanssouci","takes photos/photography is his favourite hobby","goes to the old town/city","goes to a café"],"perOptionSteps":[5,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 19: the text about Tim Bendzko",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.921,
+                            0.328
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q19-c", topicId: "jc-german-0-4", conceptId: "jc-german-buy-many-shoes-berlin-tim-has",
+    section: "B", questionRef: "2024 CL Q19(c)",
+    stem: "Answer the following questions in English.",
+    questionText: "(i) Why did he buy so many shoes in Berlin?\n(paragraph 3)\n(ii) Tim has only five pairs of shoes now. Name two.\n(paragraph 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q19-c-1", kind: "point", verbatim: "(i) — made him feel good / felt good", marks: 1 },
+    { id: "q19-c-2", kind: "anyN", verbatim: "(ii) Any two", marks: null, group: {"claimMax":2,"perOption":4,"options":["summer (shoes)","winter (shoes)","concert(s) (shoes)","birthday(s) (shoes)","Christmas (shoes)"],"perOptionSteps":[4,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 19: the text about Tim Bendzko",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.921,
+                            0.328
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q20-a", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-not-hear-friend-has-said-want",
+    section: "C", questionRef: "2024 CL Q20(a)",
+    stem: "Complete the following phrases by writing only one German word into each space below:",
+    questionText: "You did not hear what your German friend has said to you. You want him/her to repeat it. What do you say?\nWie ____________________?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q20-a-1", kind: "criterion", verbatim: "bitte", marks: 3, contextNote: "Incorrect capitalisation: 2 marks", permittedMarks: [0,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 20: the example",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.087,
+                            0.196,
+                            0.907,
+                            0.333
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q20-b", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-going-library-friend-want-tell-him",
+    section: "C", questionRef: "2024 CL Q20(b)",
+    stem: "Complete the following phrases by writing only one German word into each space below:",
+    questionText: "You are going to the library with your German friend. You want to tell him/her that mobile phones are banned. What do you say?\n__________________ sind verboten!",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q20-b-1", kind: "criterion", verbatim: "Handys", marks: 3, contextNote: "Incorrect capitalisation: 2 marks", permittedMarks: [0,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 20: the example",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.087,
+                            0.196,
+                            0.907,
+                            0.333
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q20-c", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-want-wish-swiss-exchange-partner-safe",
+    section: "C", questionRef: "2024 CL Q20(c)",
+    stem: "Complete the following phrases by writing only one German word into each space below:",
+    questionText: "You want to wish your Swiss exchange partner “a safe trip”. What do you say?\nGute ____________________!",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q20-c-1", kind: "criterion", verbatim: "Fahrt/Reise", marks: 3, contextNote: "Incorrect capitalisation: 2 marks", permittedMarks: [0,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 20: the example",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.087,
+                            0.196,
+                            0.907,
+                            0.333
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q20-d", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-austrian-friend-asks-question-but-dont",
+    section: "C", questionRef: "2024 CL Q20(d)",
+    stem: "Complete the following phrases by writing only one German word into each space below:",
+    questionText: "Your Austrian friend asks you a question, but you don’t know the answer. What do you say?\nIch weiß ____________________.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q20-d-1", kind: "criterion", verbatim: "nicht", marks: 3, contextNote: "Incorrect capitalisation: 2 marks", permittedMarks: [0,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 20: the example",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.087,
+                            0.196,
+                            0.907,
+                            0.333
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q20-e", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-friend-has-test-school-want-wish",
+    section: "C", questionRef: "2024 CL Q20(e)",
+    stem: "Complete the following phrases by writing only one German word into each space below:",
+    questionText: "Your German friend has to do a test in school. You want to wish him/her “good luck”. What do you say?\nViel ____________________!",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q20-e-1", kind: "criterion", verbatim: "Glück/Erfolg", marks: 3, contextNote: "Incorrect capitalisation: 2 marks", permittedMarks: [0,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 20: the example",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.087,
+                            0.196,
+                            0.907,
+                            0.333
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q21", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-pharmacy-because-have-upset-stomach-speak",
+    section: "C", questionRef: "2024 CL Q21",
+    questionText: "You go to a German pharmacy because you have an upset stomach. You speak with the pharmacist.\nComplete the following dialogue in German:\nApotheker: Guten Tag, wie kann ich dir helfen?\nDu: Ich (1) ________________________ Magenschmerzen.\nApotheker: Seit wann hast du die Schmerzen?\nDu: Seit (2) ________________________________________ .\nApotheker: Ich habe da einen ganz besonderen Tee.\nDu: Wie oft muss ich den Tee (3) ________________________ ?\nApotheker: Den Tee trinkst du zweimal am Tag, einmal morgens und einmal abends.\nDu: Und wie lange (4) ________________________ ich das machen?\nApotheker: Fünf Tage lang. Gute Besserung!\nDu: (5) ________________________________________ .",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "q21-1", kind: "criterion", verbatim: "(1) — habe", marks: 3, contextNote: "Incorrect capitalisation: 2 marks", permittedMarks: [0,2,3] },
+    { id: "q21-2", kind: "criterion", verbatim: "(2) — [time/day of week/seit einem Tag/einer Stunde/drei Tagen/...]", marks: 3, contextNote: "Incorrect capitalisation: 2 marks; Incorrect use of Dative case: 2 marks", permittedMarks: [0,2,3] },
+    { id: "q21-3", kind: "criterion", verbatim: "(3) — trinken", marks: 3, contextNote: "Incorrect capitalisation: 2 marks", permittedMarks: [0,2,3] },
+    { id: "q21-4", kind: "criterion", verbatim: "(4) — muss/soll/sollte/werde", marks: 3, contextNote: "Incorrect capitalisation: 2 marks; (allow: kann)", permittedMarks: [0,2,3] },
+    { id: "q21-5", kind: "criterion", verbatim: "(5) — Danke (schön) / Vielen Dank", marks: 3, contextNote: "Incorrect capitalisation: 2 marks", permittedMarks: [0,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 21: the pictures",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.094,
+                            0.147,
+                            0.894,
+                            0.283
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle German 2024 Common Level, p.15 — © State Examinations Commission.",
+    id: "jc-german-2024-cl-q22-abcdefghij", topicId: "jc-german-0-10", conceptId: "jc-german-want-write-blog-about-yourself-upcoming",
+    section: "C", questionRef: "2024 CL Q22(a)–(j)",
+    questionText: "You want to write a blog about yourself for an upcoming exchange programme with a school in\nGermany. Write this blog in German, giving detailed answers to the following:\n(a) Wie alt bist du?\n(b) Wo wohnst du?\n(c) Was machst du gern, wenn das Wetter schön ist?\n(d) Beschreibe deine Schule.\n(e) Was isst du gern in der Schulpause?\n(f) Was ist dein Lieblingshobby?\n(g) Wann hast du Zeit für dein Hobby?\n(h) Wie hilfst du zu Hause?\n(i) Was hast du letztes Wochenende mit deinen Freunden gemacht?\n(j) Was findest du an Deutschland interessant?\n(Write approximately 200 words)",
+    totalMarks: 50,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a",
+                      "label": "Wie alt bist du?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "b",
+                      "label": "Wo wohnst du?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "c",
+                      "label": "Was machst du gern, wenn das Wetter schön ist?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "d",
+                      "label": "Beschreibe deine Schule.",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "e",
+                      "label": "Was isst du gern in der Schulpause?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "Allow: in der Pause"
+                      ]
+                },
+                {
+                      "id": "f",
+                      "label": "Was ist dein Lieblingshobby?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "g",
+                      "label": "Wann hast du Zeit für dein Hobby?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "h",
+                      "label": "Wie hilfst du zu Hause?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "i",
+                      "label": "Was hast du letztes Wochenende mit deinen Freunden gemacht?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "j",
+                      "label": "Was findest du an Deutschland interessant?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "(reference to Germany required)"
+                      ]
+                },
+                {
+                      "id": "elaboration",
+                      "label": "Discretionary marks for relevant elaboration",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Vocabulary use good - rich, idiomatic and appropriate.",
+                                  "marks": [17,18,19,20],
+                                  "guidance": [
+                                        "Few if any word order mistakes.",
+                                        "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+                                  ]
+                            },
+                            {
+                                  "label": "Vocabulary use quite good - generally adequate and appropriate.",
+                                  "marks": [9,10,11,12,13,14,15,16],
+                                  "guidance": [
+                                        "Occasional word order mistakes.",
+                                        "Not too many spelling mistakes. Few serious or frequent minor",
+                                        "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+                                  ]
+                            },
+                            {
+                                  "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+                                  ]
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Lower Exp: C ≤ 15",
+                            "maxMarks": 15,
+                            "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                            "bands": [
+                                  {
+                                        "label": "Vocabulary use good - rich, idiomatic and appropriate.",
+                                        "marks": [13,14,15],
+                                        "guidance": [
+                                              "Few if any word order mistakes.",
+                                              "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+                                        ]
+                                  },
+                                  {
+                                        "label": "Vocabulary use quite good - generally adequate and appropriate.",
+                                        "marks": [7,8,9,10,11,12],
+                                        "guidance": [
+                                              "Occasional word order mistakes.",
+                                              "Not too many spelling mistakes. Few serious or frequent minor",
+                                              "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+                                        ]
+                                  },
+                                  {
+                                        "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+                                        "marks": [0,1,2,3,4,5,6],
+                                        "guidance": [
+                                              "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+                                        ]
+                                  }
+                            ],
+                            "contentCriteria": [
+                                  "a",
+                                  "b",
+                                  "c",
+                                  "d",
+                                  "e",
+                                  "f",
+                                  "g",
+                                  "h",
+                                  "i",
+                                  "j",
+                                  "elaboration"
+                            ],
+                            "contentAtMost": 15,
+                            "rule": "Lower E: If content mark is 15 or less, use the reduced scale for expression and select the annotation: (Lower E) to indicate this."
+                      }
+                }
+          ],
+          "markingGuideNote": "Content (C) 30 marks\nExpression (E) 20 marks\nAward content mark first.\nMake a global judgement of use of language, placing and refining it in the appropriate category as outlined below.",
+          "practiceNotes": [
+                "One card for the whole blog: give each of the ten questions its content mark first (2 marks each; (d), (h) and (i) have two points of 2 marks), then up to 4 discretionary marks for elaboration, then place the whole blog in one expression category. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 15.",
                 "The scheme splits the middle category in two: 9 to 12 and 13 to 16 (7 to 9 and 10 to 12 on the smaller scale)."
           ]
     },

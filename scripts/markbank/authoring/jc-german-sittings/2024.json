@@ -1,0 +1,1388 @@
+{
+ "year": 2024,
+ "sources": {
+  "q12": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 12: the words, the pictures and the grid",
+   "ownTitle": true,
+   "p": 12,
+   "box": [
+    52,
+    156,
+    512,
+    732
+   ]
+  },
+  "q13": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 13: the four pictures",
+   "ownTitle": true,
+   "p": 13,
+   "box": [
+    60,
+    122,
+    533,
+    489
+   ]
+  },
+  "q14a": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 14: the sign for (a)",
+   "ownTitle": true,
+   "p": 14,
+   "box": [
+    52,
+    124,
+    226,
+    222
+   ]
+  },
+  "q14b": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 14: the sign for (b)",
+   "ownTitle": true,
+   "p": 14,
+   "box": [
+    70,
+    256,
+    231,
+    459
+   ]
+  },
+  "q14c": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 14: the sign for (c)",
+   "ownTitle": true,
+   "p": 14,
+   "box": [
+    52,
+    480,
+    229,
+    658
+   ]
+  },
+  "q15": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Ein Besuch im Naturkundemuseum Berlin",
+   "p": 15,
+   "box": [
+    52,
+    82,
+    548,
+    408
+   ]
+  },
+  "q16": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 16: the advertisement for the acodemy courses",
+   "ownTitle": true,
+   "p": 16,
+   "box": [
+    42,
+    53,
+    552,
+    600
+   ]
+  },
+  "q17": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 17: the story of Jenny, Zora and Jana",
+   "ownTitle": true,
+   "p": 18,
+   "box": [
+    52,
+    88,
+    548,
+    412
+   ]
+  },
+  "q18": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 18: the six pictures",
+   "ownTitle": true,
+   "p": 20,
+   "box": [
+    160,
+    112,
+    468,
+    532
+   ]
+  },
+  "q19": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 19: the text about Tim Bendzko",
+   "ownTitle": true,
+   "p": 21,
+   "box": [
+    52,
+    74,
+    548,
+    276
+   ]
+  },
+  "q20": {
+   "kind": "source-illustration",
+   "label": "Section C",
+   "title": "Question 20: the example",
+   "ownTitle": true,
+   "p": 22,
+   "box": [
+    52,
+    127,
+    540,
+    284
+   ]
+  },
+  "q21": {
+   "kind": "source-illustration",
+   "label": "Section C",
+   "title": "Question 21: the pictures",
+   "ownTitle": true,
+   "p": 23,
+   "box": [
+    56,
+    124,
+    532,
+    238
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 12,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Match the following words and pictures by filling in the grid."
+   ],
+   "source": "q12",
+   "topic": "0-6",
+   "marks": 20,
+   "schemePage": 10,
+   "pairs": true,
+   "rows": [
+    {
+     "t": "match",
+     "s": "B",
+     "v": "5",
+     "m": 4,
+     "note": "lachen"
+    },
+    {
+     "t": "match",
+     "s": "C",
+     "v": "6",
+     "m": 4,
+     "note": "klettern"
+    },
+    {
+     "t": "match",
+     "s": "D",
+     "v": "2",
+     "m": 4,
+     "note": "malen"
+    },
+    {
+     "t": "match",
+     "s": "E",
+     "v": "1",
+     "m": 4,
+     "note": "gärtnern"
+    },
+    {
+     "t": "match",
+     "s": "F",
+     "v": "3",
+     "m": 4,
+     "note": "putzen"
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Match the pictures with the phrases. Write the correct number in the boxes below."
+   ],
+   "source": "q13",
+   "topic": "0-6",
+   "marks": 16,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "match",
+     "s": "Ich möchte diese Bücher kaufen.",
+     "key": "A.",
+     "v": "4",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Ich gehe zum Mülleimer.",
+     "key": "B.",
+     "v": "3",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Setz dich doch zu uns!",
+     "key": "C.",
+     "v": "1",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Die Fahrscheine, bitte!",
+     "key": "D.",
+     "v": "2",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Look at each of the following German signs and answer the questions in English.",
+   "question": [
+    "What must dogs do outside?"
+   ],
+   "source": "q14a",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "wait (outside)",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Look at each of the following German signs and answer the questions in English.",
+   "question": [
+    "How are people asked to drive and why?"
+   ],
+   "source": "q14b",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "head": "How:",
+     "v": "slow(ly)",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "head": "Why:",
+     "v": "children playing",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Look at each of the following German signs and answer the questions in English.",
+   "question": [
+    "Why are friends compared to stars?"
+   ],
+   "source": "q14c",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 2,
+     "options": [
+      "You can’t always see them",
+      "They are always there"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "question": [
+    "According to the text, are the following statements true or false? Tick (✓) the correct box.",
+    "800,000 visitors come to the museum every year.",
+    "Tickets are available at reception.",
+    "Entry for children under 6 years of age is free of charge.",
+    "The museum is open seven days a week."
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 12,
+   "schemePage": 11,
+   "ticks": true,
+   "table": [
+    "True",
+    "False"
+   ],
+   "rows": [
+    {
+     "t": "match",
+     "s": "800,000 visitors come to the museum every year.",
+     "v": "True",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Tickets are available at reception.",
+     "v": "False",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Entry for children under 6 years of age is free of charge.",
+     "v": "True",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "The museum is open seven days a week.",
+     "v": "False",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "question": [
+    "What type of bookings cannot be made at the moment? Answer in English."
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "v": "group (bookings)",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "What type of courses are on offer at the acodemy school?",
+    "(paragraph 1)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "live",
+      "online",
+      "programming/coding"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "Who can do these courses?",
+    "(paragraph 1)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Children and teenagers/young people // 9 to 17 year-olds",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "Why are the courses offered at this particular time of the year? Give details.",
+    "(paragraph 1)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 2,
+     "options": [
+      "cold season/November begins/starts",
+      "days are getting shorter",
+      "one likes/prefers to stay at home/it is warm at home"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "(i) These courses are popular with young people. Why?",
+    "(paragraph 2)",
+    "(ii) When can you do these courses?",
+    "(paragraph 2)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 10,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 2,
+     "part": "(i)",
+     "options": [
+      "Make/get head/mind/brain fit/in shape",
+      "fun",
+      "learn (new) coding skills",
+      "learn from cool/young team/trainers",
+      "(work in) mini groups/groups of 5 max."
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "part": "(ii)",
+     "options": [
+      "afternoon(s)/after school",
+      "on Saturday(s)",
+      "in/during holidays"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "How can you try out a course before booking it? Give details.",
+    "(paragraph 3)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "go to acodemy.at",
+      "show / watch /there are three videos",
+      "see how programming works",
+      "program a computer game",
+      "program animation",
+      "program with/in Minecraft"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "(a) (i) Jenny, Zora and Jana go to an all-girls’ school. True or false?",
+    "(paragraph 1)",
+    "True",
+    "False",
+    "(ii) What do twins Zora and Jana have in common?",
+    "(paragraph 1)"
+   ],
+   "partChoices": [
+    {
+     "part": "a-i",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "part": "a-ii",
+     "options": []
+    }
+   ],
+   "source": "q17",
+   "topic": "0-4",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 10,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "point",
+     "part": "(i)",
+     "v": "false",
+     "m": 2
+    },
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 4,
+     "part": "(ii)",
+     "options": [
+      "in the same class",
+      "red hair",
+      "blue eyes",
+      "freckles",
+      "(often) same clothes"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "Why is Jenny lying on the grass in the schoolyard one day?",
+    "(paragraph 2)"
+   ],
+   "source": "q17",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "She was hit by a ball (on the head)",
+      "She fell from the bench/off the seat"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "What does Zora do when she sees Jenny on the grass?",
+    "(paragraph 3)"
+   ],
+   "source": "q17",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "screams/shouts",
+      "calls Anton an idiot",
+      "shakes Jenny",
+      "says ‘please wake up’"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Tick (✓) the correct box where boxes are given. Otherwise answer the questions in English.",
+   "question": [
+    "Jenny gets up again. What happens next?",
+    "(paragraph 4)"
+   ],
+   "source": "q17",
+   "topic": "0-4",
+   "marks": 8,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 4,
+     "options": [
+      "Anton apologises/says sorry",
+      "Jenny remembers what happened",
+      "Jenny says it’s no problem/ok / she forgives Anton",
+      "(Jenny says) all’s well that ends well",
+      "everybody is relieved",
+      "especially Anton is relieved"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "question": [
+    "Read the two sentences below which are based on the text.",
+    "Then fill in the correct definite article (= der OR den) into the spaces.",
+    "Anton kickt (1) __________ Ball aus der Ecke des Schulhofs.",
+    "(2) ___________ Ball trifft Jenny am Kopf."
+   ],
+   "source": "q17",
+   "topic": "1-0",
+   "extra": [
+    "0-5"
+   ],
+   "marks": 4,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "point",
+     "head": "(1)",
+     "v": "den",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "head": "(2)",
+     "v": "Der",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "The pictures below tell a story. Look at them and match each picture to the correct sentence. Write the numbers 2 – 6 in the spaces below."
+   ],
+   "source": "q18",
+   "topic": "0-6",
+   "marks": 12,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "match",
+     "s": "In der Schule ist er müde und schläft im Unterricht ein.",
+     "key": "A.",
+     "v": "5",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Morgens beim Frühstück hat Ben keinen Hunger.",
+     "key": "B.",
+     "v": "4",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Um drei Uhr morgens spielt er immer noch mit seinem neuen Hund Rex.",
+     "key": "C.",
+     "v": "2",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "In der Nacht vor Schulbeginn will Rex wieder spielen, aber Ben will schlafen!",
+     "key": "F.",
+     "v": "3",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "question": [
+    "According to the text, are the following statements true or false?",
+    "(paragraph 1)",
+    "Tick (✓) the correct box.",
+    "Tim Bendzko sold cars in Berlin.",
+    "The song Nur noch kurz die Welt retten is his latest hit.",
+    "Filter is his 5th album."
+   ],
+   "source": "q19",
+   "topic": "0-4",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 3,
+   "schemePage": 13,
+   "ticks": true,
+   "table": [
+    "True",
+    "False"
+   ],
+   "rows": [
+    {
+     "t": "match",
+     "s": "Tim Bendzko sold cars in Berlin.",
+     "v": "True",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "s": "The song Nur noch kurz die Welt retten is his latest hit.",
+     "v": "False",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "s": "Filter is his 5th album.",
+     "v": "False",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "Describe Tim’s life in Potsdam.",
+    "(paragraph 2)"
+   ],
+   "source": "q19",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 5,
+     "steps": [
+      5,
+      1
+     ],
+     "schemeNote": [
+      "allow answers in past tense"
+     ],
+     "options": [
+      "has been there a year/for the past year",
+      "lives in a small apartment/flat",
+      "lives near park/Sanssouci",
+      "has a dog",
+      "takes his dog/Fridolin for a walk",
+      "takes his dog/Fridolin to park/Sanssouci",
+      "takes photos/photography is his favourite hobby",
+      "goes to the old town/city",
+      "goes to a café"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "(i) Why did he buy so many shoes in Berlin?",
+    "(paragraph 3)",
+    "(ii) Tim has only five pairs of shoes now. Name two.",
+    "(paragraph 3)"
+   ],
+   "source": "q19",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "point",
+     "part": "(i)",
+     "v": "made him feel good / felt good",
+     "m": 1
+    },
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 4,
+     "steps": [
+      4,
+      1
+     ],
+     "part": "(ii)",
+     "options": [
+      "summer (shoes)",
+      "winter (shoes)",
+      "concert(s) (shoes)",
+      "birthday(s) (shoes)",
+      "Christmas (shoes)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing only one German word into each space below:",
+   "question": [
+    "You did not hear what your German friend has said to you. You want him/her to repeat it. What do you say?",
+    "Wie ____________________?"
+   ],
+   "source": "q20",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 3,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "bitte",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing only one German word into each space below:",
+   "question": [
+    "You are going to the library with your German friend. You want to tell him/her that mobile phones are banned. What do you say?",
+    "__________________ sind verboten!"
+   ],
+   "source": "q20",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 3,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Handys",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing only one German word into each space below:",
+   "question": [
+    "You want to wish your Swiss exchange partner “a safe trip”. What do you say?",
+    "Gute ____________________!"
+   ],
+   "source": "q20",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 3,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Fahrt/Reise",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing only one German word into each space below:",
+   "question": [
+    "Your Austrian friend asks you a question, but you don’t know the answer. What do you say?",
+    "Ich weiß ____________________."
+   ],
+   "source": "q20",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 3,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "nicht",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing only one German word into each space below:",
+   "question": [
+    "Your German friend has to do a test in school. You want to wish him/her “good luck”. What do you say?",
+    "Viel ____________________!"
+   ],
+   "source": "q20",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 3,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Glück/Erfolg",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 21,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "You go to a German pharmacy because you have an upset stomach. You speak with the pharmacist.",
+    "Complete the following dialogue in German:",
+    "Apotheker: Guten Tag, wie kann ich dir helfen?",
+    "Du: Ich (1) ________________________ Magenschmerzen.",
+    "Apotheker: Seit wann hast du die Schmerzen?",
+    "Du: Seit (2) ________________________________________ .",
+    "Apotheker: Ich habe da einen ganz besonderen Tee.",
+    "Du: Wie oft muss ich den Tee (3) ________________________ ?",
+    "Apotheker: Den Tee trinkst du zweimal am Tag, einmal morgens und einmal abends.",
+    "Du: Und wie lange (4) ________________________ ich das machen?",
+    "Apotheker: Fünf Tage lang. Gute Besserung!",
+    "Du: (5) ________________________________________ ."
+   ],
+   "source": "q21",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 15,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "head": "(1)",
+     "v": "habe",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks"
+     ]
+    },
+    {
+     "t": "step",
+     "head": "(2)",
+     "v": "[time/day of week/seit einem Tag/einer Stunde/drei Tagen/...]",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks",
+      "Incorrect use of Dative case: 2 marks"
+     ]
+    },
+    {
+     "t": "step",
+     "head": "(3)",
+     "v": "trinken",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks"
+     ]
+    },
+    {
+     "t": "step",
+     "head": "(4)",
+     "v": "muss/soll/sollte/werde",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks",
+      "(allow: kann)"
+     ]
+    },
+    {
+     "t": "step",
+     "head": "(5)",
+     "v": "Danke (schön) / Vielen Dank",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation: 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j"
+   ],
+   "kind": "rubric",
+   "question": [
+    "You want to write a blog about yourself for an upcoming exchange programme with a school in",
+    "Germany. Write this blog in German, giving detailed answers to the following:",
+    "(a) Wie alt bist du?",
+    "(b) Wo wohnst du?",
+    "(c) Was machst du gern, wenn das Wetter schön ist?",
+    "(d) Beschreibe deine Schule.",
+    "(e) Was isst du gern in der Schulpause?",
+    "(f) Was ist dein Lieblingshobby?",
+    "(g) Wann hast du Zeit für dein Hobby?",
+    "(h) Wie hilfst du zu Hause?",
+    "(i) Was hast du letztes Wochenende mit deinen Freunden gemacht?",
+    "(j) Was findest du an Deutschland interessant?",
+    "(Write approximately 200 words)"
+   ],
+   "topic": "0-10",
+   "marks": 50,
+   "schemePage": 15,
+   "joinReason": "One blog, marked as one: the scheme gives a content mark for each of the ten questions, discretionary marks for elaboration and one expression mark for the whole.",
+   "notes": [
+    "Content (C) 30 marks",
+    "Expression (E) 20 marks",
+    "Award content mark first.",
+    "Make a global judgement of use of language, placing and refining it in the appropriate category as outlined below."
+   ],
+   "practice": [
+    "One card for the whole blog: give each of the ten questions its content mark first (2 marks each; (d), (h) and (i) have two points of 2 marks), then up to 4 discretionary marks for elaboration, then place the whole blog in one expression category. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 15.",
+    "The scheme splits the middle category in two: 9 to 12 and 13 to 16 (7 to 9 and 10 to 12 on the smaller scale)."
+   ],
+   "criteria": [
+    {
+     "id": "a",
+     "label": "Wie alt bist du?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "b",
+     "label": "Wo wohnst du?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "c",
+     "label": "Was machst du gern, wenn das Wetter schön ist?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "d",
+     "label": "Beschreibe deine Schule.",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "e",
+     "label": "Was isst du gern in der Schulpause?",
+     "labelFrom": "paper",
+     "max": 2,
+     "guidance": [
+      "Allow: in der Pause"
+     ]
+    },
+    {
+     "id": "f",
+     "label": "Was ist dein Lieblingshobby?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "g",
+     "label": "Wann hast du Zeit für dein Hobby?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "h",
+     "label": "Wie hilfst du zu Hause?",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "i",
+     "label": "Was hast du letztes Wochenende mit deinen Freunden gemacht?",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "j",
+     "label": "Was findest du an Deutschland interessant?",
+     "labelFrom": "paper",
+     "max": 2,
+     "guidance": [
+      [
+       "(reference to Germany",
+       "required)"
+      ]
+     ]
+    },
+    {
+     "id": "elaboration",
+     "label": "Discretionary marks for relevant elaboration",
+     "max": 4
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 20,
+     "bands": [
+      {
+       "label": "Vocabulary use good - rich, idiomatic and appropriate.",
+       "range": "17 – 20",
+       "guidance": [
+        "Few if any word order mistakes.",
+        "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+       ]
+      },
+      {
+       "label": "Vocabulary use quite good - generally adequate and appropriate.",
+       "range": "9 – 16",
+       "guidance": [
+        "Occasional word order mistakes.",
+        "Not too many spelling mistakes. Few serious or frequent minor",
+        "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+       ]
+      },
+      {
+       "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+       "range": "0 – 8",
+       "guidance": [
+        "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+       ]
+      }
+     ],
+     "lower": {
+      "label": "Lower Exp: C ≤ 15",
+      "rule": "Lower E: If content mark is 15 or less, use the reduced scale for expression and select the annotation: (Lower E) to indicate this.",
+      "max": 15,
+      "bands": [
+       {
+        "label": "Vocabulary use good - rich, idiomatic and appropriate.",
+        "range": "13 – 15",
+        "guidance": [
+         "Few if any word order mistakes.",
+         "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+        ]
+       },
+       {
+        "label": "Vocabulary use quite good - generally adequate and appropriate.",
+        "range": "7 – 12",
+        "guidance": [
+         "Occasional word order mistakes.",
+         "Not too many spelling mistakes. Few serious or frequent minor",
+         "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+        ]
+       },
+       {
+        "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+        "range": "0 – 6",
+        "guidance": [
+         "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+        ]
+       }
+      ],
+      "contentCriteria": [
+       "a",
+       "b",
+       "c",
+       "d",
+       "e",
+       "f",
+       "g",
+       "h",
+       "i",
+       "j",
+       "elaboration"
+      ],
+      "contentAtMost": 15
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -123,10 +123,14 @@ def build(year):
         """A row's heading in front of its answer, "Why — garden table too big" (the desk, 16 Dec 2026: the scheme's
         headings go in front of the answer, not in the note under it). The heading is the paper's word for it
         ("Why:", "(caretaker)"), lifted from the paper unless headFrom says the scheme; a closing colon is dropped
-        because the dash stands in its place. Build-deck traces the part after the dash."""
+        because the dash stands in its place. Build-deck traces the part after the dash. On a card that joins (i)
+        and (ii), the part the answer belongs to goes first, "(ii) — (up to) 8", "(i) Length — 12 metres/m" (the
+        desk, 16 Dec 2026)."""
+        own = lifted(r['part'], 'paper', f'{cid} row part') if r.get('part') else ''
         if not r.get('head'):
-            return ''
-        return lifted(r['head'], r.get('headFrom', 'paper'), f'{cid} row heading').rstrip(':').rstrip() + SEP
+            return own + SEP if own else ''
+        heading = lifted(r['head'], r.get('headFrom', 'paper'), f'{cid} row heading').rstrip(':').rstrip()
+        return ' '.join(x for x in (own, heading) if x) + SEP
 
     def context(r, cid):
         """A row's note: the paper's words it answers ("Tokyo:", "Why:"), then the scheme's own notes under it."""
@@ -172,6 +176,24 @@ def build(year):
         question_text = '\n'.join(lines)
         stem = lifted(c['stem'], 'paper', f'{cid} stem') if c.get('stem') else None
         cpt = concept(question_text, address)
+        part_choices = None
+        if c.get('table'):
+            # A true-or-false table (the desk, 16 Dec 2026, release 5): every statement gets the paper's column
+            # heads as its buttons, rows named "1", "2", ... (partChoices, as Business Studies). The statements are
+            # the match rows' own; the question's other lines (the instruction, "(paragraph 1)") go to the stem,
+            # under any stem the card has. The concept stays the printed question's.
+            heads = [lifted(x, 'paper', f'{cid} column head') for x in c['table']]
+            statements = [flat(r['s']) for r in c['rows']]
+            if [x for x in lines if x in statements] != statements:
+                refusals.append(f'{cid}: the table\'s statements are not the question\'s lines, in order')
+            stem = '\n'.join(([stem] if stem else []) + [x for x in lines if x not in statements])
+            question_text = '\n'.join('\n'.join([s] + heads) for s in statements)
+            part_choices = [{'part': str(i), 'options': heads} for i in range(1, len(statements) + 1)]
+        elif c.get('partChoices'):
+            # Lettered parts that keep their own buttons (2024 Q17(a): (i) True or False, (ii) written): each part
+            # names its options, lifted from the paper; a written part has none.
+            part_choices = [{'part': x['part'], 'options': [lifted(o, 'paper', f'{cid} part option') for o in x['options']]}
+                            for x in c['partChoices']]
         if cpt in concepts:
             cpt = f'{cpt}-{year}-cl-{address}'
         concepts[cpt] = cid
@@ -215,6 +237,12 @@ def build(year):
                             # trips in East Germany exclusively." for the paper's "...only on trips in East
                             # Germany."), the scheme's words are given as schemeS and lifted from the scheme.
                             lifted(r.get('schemeS') or r['s'], 'scheme', f'{cid} ticked statement')
+                        elif r.get('key'):
+                            # A scheme that keys the paper's letters, not its words ("A. 4" for the paper's "A. Ich
+                            # möchte diese Bücher kaufen.", 2024 Q13 and Q18): the row shows the paper's sentence;
+                            # the letter the paper prints before it and the scheme's number are lifted together.
+                            lifted(r['key'], 'paper', f'{cid} letter')
+                            lifted(f"{r['key']} {r['v']}", 'scheme', f'{cid} keyed pair')
                         elif c.get('pairs'):
                             # A scheme that prints each pair on its own line (2025 Q9 "Laver la voiture 5"), not
                             # one key line: the phrase and its answer are lifted together, as printed. A phrase
@@ -253,8 +281,12 @@ def build(year):
                         # The group's name: the scheme's opening words ("Any two"), or the heading the answers stand
                         # under, as the paper prints it ("Ida:", "Table:"; the desk, 16 Dec 2026).
                         lifted(r['label'], r.get('labelFrom', 'scheme'), f'{cid} group label')
-                    row = {'id': rid, 'kind': 'anyN', 'verbatim': r.get('label') or 'The answers the scheme accepts in full',
-                           'marks': None, 'group': group}
+                    name = r.get('label') or 'The answers the scheme accepts in full'
+                    if r.get('part'):
+                        # On a card that joins (i) and (ii), the group is named by its part first: "(ii) Any one"
+                        # (the desk, 16 Dec 2026).
+                        name = f"{lifted(r['part'], 'paper', f'{cid} group part')} {name}"
+                    row = {'id': rid, 'kind': 'anyN', 'verbatim': name, 'marks': None, 'group': group}
                     if context(r, cid):
                         row['contextNote'] = context(r, cid)
                     rows.append(row)
@@ -282,11 +314,13 @@ def build(year):
             total = sum((sum(r['group'].get('perOptionSteps') or [r['group']['perOption']] * r['group']['claimMax'])
                          if r['kind'] == 'anyN' else r['marks']) for r in rows)
             gates = ['paper-text-lift', 'scheme-text-lift', 'printed-tariff']
-            if choices or c.get('ticks'):
+            if choices or part_choices or c.get('ticks'):
                 gates.append('tick-read-from-page')
             card['kind'] = 'question'
             if choices:
                 card['questionChoices'] = choices
+            if part_choices:
+                card['partChoices'] = part_choices
             card.update(totalMarks=total, tariffModel={'kind': 'fixed'}, rows=rows,
                         schemePages=[c['schemePage']],
                         qa={'gates': gates, 'humanReviewedBy': 'agent-verified', 'humanReviewedAt': REVIEWED_AT})

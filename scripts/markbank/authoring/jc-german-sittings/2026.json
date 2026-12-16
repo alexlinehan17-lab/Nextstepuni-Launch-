@@ -446,6 +446,10 @@
    "marks": 8,
    "schemePage": 11,
    "ticks": true,
+   "table": [
+    "True",
+    "False"
+   ],
    "rows": [
     {
      "t": "match",
@@ -553,6 +557,10 @@
    "marks": 8,
    "schemePage": 12,
    "ticks": true,
+   "table": [
+    "True",
+    "False"
+   ],
    "rows": [
     {
      "t": "match",
@@ -749,19 +757,19 @@
      "t": "point",
      "v": "his (two) grandchildren /granddaughter (Pia) and grandson (Andreas)",
      "m": 1,
-     "note": "(i)"
+     "part": "(i)"
     },
     {
      "t": "point",
+     "part": "(ii)",
      "v": "potato salad",
-     "m": 1,
-     "note": "(ii)"
+     "m": 1
     },
     {
      "t": "point",
+     "part": "(ii)",
      "v": "dessert",
-     "m": 2,
-     "note": "(ii)"
+     "m": 2
     }
    ]
   },

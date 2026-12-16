@@ -224,50 +224,6 @@
   "paperKey": "single",
   "q": [
    {
-    "n": "1",
-    "primary": "jc-german-0-0"
-   },
-   {
-    "n": "2",
-    "primary": "jc-german-0-1"
-   },
-   {
-    "n": "3",
-    "primary": "jc-german-0-1"
-   },
-   {
-    "n": "4",
-    "primary": "jc-german-0-2"
-   },
-   {
-    "n": "5",
-    "primary": "jc-german-0-1"
-   },
-   {
-    "n": "6",
-    "primary": "jc-german-0-2"
-   },
-   {
-    "n": "7",
-    "primary": "jc-german-0-2"
-   },
-   {
-    "n": "8",
-    "primary": "jc-german-0-1"
-   },
-   {
-    "n": "9",
-    "primary": "jc-german-0-1"
-   },
-   {
-    "n": "10",
-    "primary": "jc-german-0-3"
-   },
-   {
-    "n": "11",
-    "primary": "jc-german-0-2"
-   },
-   {
     "n": "12",
     "primary": "jc-german-0-6"
    },
@@ -281,7 +237,8 @@
    },
    {
     "n": "15",
-    "primary": "jc-german-0-7"
+    "primary": "jc-german-0-4",
+    "secondary": "jc-german-0-7"
    },
    {
     "n": "16",
@@ -303,11 +260,13 @@
    },
    {
     "n": "20",
-    "primary": "jc-german-0-9"
+    "primary": "jc-german-0-9",
+    "secondary": "jc-german-1-0"
    },
    {
     "n": "21",
-    "primary": "jc-german-0-9"
+    "primary": "jc-german-0-9",
+    "secondary": "jc-german-1-0"
    },
    {
     "n": "22",
