@@ -1,0 +1,2388 @@
+[
+ {
+  "id": "jc-french-2026-cl-q8",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q8",
+  "topicId": "jc-french-0-6",
+  "conceptId": "jc-french-match-pictures-corresponding-tourist-sites-all",
+  "questionText": "Match the pictures with the corresponding tourist sites. In all cases, indicate your answer by inserting the letters which correspond to the numbers in the boxes below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Les sites touristiques",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.16,
+      0.178,
+      0.84,
+      0.79
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 20,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q8-1",
+    "kind": "point",
+    "verbatim": "1 — C",
+    "marks": 4,
+    "contextNote": "L’office de tourisme"
+   },
+   {
+    "id": "q8-2",
+    "kind": "point",
+    "verbatim": "2 — A",
+    "marks": 4,
+    "contextNote": "Le parc"
+   },
+   {
+    "id": "q8-3",
+    "kind": "point",
+    "verbatim": "3 — E",
+    "marks": 4,
+    "contextNote": "Le château"
+   },
+   {
+    "id": "q8-4",
+    "kind": "point",
+    "verbatim": "4 — B",
+    "marks": 4,
+    "contextNote": "Le musée"
+   },
+   {
+    "id": "q8-5",
+    "kind": "point",
+    "verbatim": "5 — D",
+    "marks": 4,
+    "contextNote": "Le théâtre"
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q9-abcdef",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q9(a)–(f)",
+  "topicId": "jc-french-0-6",
+  "conceptId": "jc-french-match-comments-below-name-corresponding-subject",
+  "questionText": "Match the comments below with the name of the corresponding subject in French.\n(a) J’aime les chiffres et faire des calculs.\n(b) J’aime découvrir de nouveaux pays.\n(c) J’aime faire des expériences dans le laboratoire.\n(d) J’aime chanter et jouer du piano.\n(e) J’aime jouer au foot et au rugby.\n(f) J’aime cuisiner.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 9: the subjects, as pictured",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.151,
+      0.127,
+      0.848,
+      0.494
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 24,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q9-abcdef-1",
+    "kind": "point",
+    "verbatim": "Les maths",
+    "marks": 4,
+    "contextNote": "(a) J’aime les chiffres et faire des calculs."
+   },
+   {
+    "id": "q9-abcdef-2",
+    "kind": "point",
+    "verbatim": "La géographie",
+    "marks": 4,
+    "contextNote": "(b) J’aime découvrir de nouveaux pays."
+   },
+   {
+    "id": "q9-abcdef-3",
+    "kind": "point",
+    "verbatim": "Les sciences",
+    "marks": 4,
+    "contextNote": "(c) J’aime faire des expériences dans le laboratoire."
+   },
+   {
+    "id": "q9-abcdef-4",
+    "kind": "point",
+    "verbatim": "La musique",
+    "marks": 4,
+    "contextNote": "(d) J’aime chanter et jouer du piano."
+   },
+   {
+    "id": "q9-abcdef-5",
+    "kind": "point",
+    "verbatim": "L’EPS",
+    "marks": 4,
+    "contextNote": "(e) J’aime jouer au foot et au rugby."
+   },
+   {
+    "id": "q9-abcdef-6",
+    "kind": "point",
+    "verbatim": "Les arts ménagers",
+    "marks": 4,
+    "contextNote": "(f) J’aime cuisiner."
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q10-a",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q10(a)",
+  "topicId": "jc-french-0-5",
+  "conceptId": "jc-french-fruit-estce-quon-utilise-dans-recette",
+  "questionText": "Quel fruit est‐ce qu’on utilise dans la recette du jour ?",
+  "stem": "Read the following and answer the questions in French.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 10: the television listings",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.087,
+      0.12,
+      0.914,
+      0.512
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-a-1",
+    "kind": "point",
+    "verbatim": "Pommes",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q10-b",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q10(b)",
+  "topicId": "jc-french-0-5",
+  "additionalTopicIds": [
+   "jc-french-0-7"
+  ],
+  "conceptId": "jc-french-ducobu-veut",
+  "questionText": "Ducobu veut",
+  "stem": "Read the following and answer the questions in French.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 10: the television listings",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.087,
+      0.12,
+      0.914,
+      0.512
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "partir en vacances",
+   "sauver la planète",
+   "apprendre une langue",
+   "être célèbre"
+  ],
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-b-1",
+    "kind": "point",
+    "verbatim": "sauver la planète",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q10-c",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q10(c)",
+  "topicId": "jc-french-0-5",
+  "conceptId": "jc-french-documentaire-sagit-profession",
+  "questionText": "Le documentaire s’agit de quelle profession ?",
+  "stem": "Read the following and answer the questions in French.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 10: the television listings",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.087,
+      0.12,
+      0.914,
+      0.512
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-c-1",
+    "kind": "point",
+    "verbatim": "Infirmiers",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q10-d",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q10(d)",
+  "topicId": "jc-french-0-5",
+  "conceptId": "jc-french-nationalite-lecrivain-marc-levy",
+  "questionText": "De quelle nationalité est l’écrivain Marc Levy ?",
+  "stem": "Read the following and answer the questions in French.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 10: the television listings",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.087,
+      0.12,
+      0.914,
+      0.512
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-d-1",
+    "kind": "point",
+    "verbatim": "(Il est) français",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q11-a",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q11(a)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-hugo-want-study-abroad",
+  "questionText": "Why did Hugo want to study abroad?",
+  "stem": "Read the following article and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Ma vie au Québec",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.086,
+      0.118,
+      0.914,
+      0.595
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-a-1",
+    "kind": "anyN",
+    "verbatim": "One of",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "He loves travelling",
+      "Discovering new cultures"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q11-b",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q11(b)",
+  "topicId": "jc-french-0-4",
+  "additionalTopicIds": [
+   "jc-french-2-0"
+  ],
+  "conceptId": "jc-french-life-quebec-different-life-paris",
+  "questionText": "How is life in Quebec different to life in Paris?",
+  "stem": "Read the following article and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Ma vie au Québec",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.086,
+      0.118,
+      0.914,
+      0.595
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-b-1",
+    "kind": "anyN",
+    "verbatim": "One of",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "There is (a lot) less stress",
+      "There is more free-time"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q11-c",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q11(c)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-winter-sports-hugo-mention",
+  "questionText": "What two winter sports does Hugo mention?",
+  "stem": "Read the following article and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Ma vie au Québec",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.086,
+      0.118,
+      0.914,
+      0.595
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-c-1",
+    "kind": "point",
+    "verbatim": "Ice hockey",
+    "marks": 4
+   },
+   {
+    "id": "q11-c-2",
+    "kind": "point",
+    "verbatim": "Skiing",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q12-a",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q12(a)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-thomas-most-popular-games-festival",
+  "questionText": "According to Thomas, what are the most popular games at the festival?",
+  "stem": "Read the following and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 12: what Thomas, Nancy and Mathieu say",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.087,
+      0.117,
+      0.902,
+      0.523
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q12-a-1",
+    "kind": "point",
+    "verbatim": "Board games",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q12-b",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q12(b)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-thomas-long-festival-last",
+  "questionText": "According to Thomas, how long does the festival last?",
+  "stem": "Read the following and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 12: what Thomas, Nancy and Mathieu say",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.087,
+      0.117,
+      0.902,
+      0.523
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q12-b-1",
+    "kind": "point",
+    "verbatim": "3 days",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q12-c",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q12(c)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-nancy-say-about-authors-festival",
+  "questionText": "What does Nancy say about the authors at this festival?",
+  "stem": "Read the following and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 12: what Thomas, Nancy and Mathieu say",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.087,
+      0.117,
+      0.902,
+      0.523
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q12-c-1",
+    "kind": "point",
+    "verbatim": "They are from all over the world",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q12-d",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q12(d)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-nancy-find-interesting-about-one-juries",
+  "questionText": "What did Nancy find interesting about one of the juries at the festival?",
+  "stem": "Read the following and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 12: what Thomas, Nancy and Mathieu say",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.087,
+      0.117,
+      0.902,
+      0.523
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q12-d-1",
+    "kind": "point",
+    "verbatim": "It was made up (entirely) of children",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q12-e",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q12(e)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-mathieu-like-festival",
+  "questionText": "Why does Mathieu like this festival?",
+  "stem": "Read the following and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 12: what Thomas, Nancy and Mathieu say",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.087,
+      0.117,
+      0.902,
+      0.523
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q12-e-1",
+    "kind": "point",
+    "verbatim": "He loves reading the newspaper",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q13-a",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q13(a)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-johanne-learn-surf",
+  "questionText": "How did Johanne learn to surf?",
+  "stem": "Read the following article about the surfer, Johanne Defay and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 13: the article about Johanne Defay",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.084,
+      0.119,
+      0.909,
+      0.481
+     ]
+    }
+   ],
+   "attribution": "Adapted from www.surfingfrance.com. As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-a-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "Her father (taught her)",
+      "She took lessons"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q13-b",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q13(b)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-johannes-former-trainer-describe-her-when",
+  "questionText": "How did Johanne’s former trainer describe her when she surfs?",
+  "stem": "Read the following article about the surfer, Johanne Defay and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 13: the article about Johanne Defay",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.084,
+      0.119,
+      0.909,
+      0.481
+     ]
+    }
+   ],
+   "attribution": "Adapted from www.surfingfrance.com. As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-b-1",
+    "kind": "point",
+    "verbatim": "A lioness",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q13-c",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q13(c)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-johanne-not-train-sea-every-day",
+  "questionText": "Why does Johanne not train in the sea every day? (Two reasons)",
+  "stem": "Read the following article about the surfer, Johanne Defay and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 13: the article about Johanne Defay",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.084,
+      0.119,
+      0.909,
+      0.481
+     ]
+    }
+   ],
+   "attribution": "Adapted from www.surfingfrance.com. As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-c-1",
+    "kind": "anyN",
+    "verbatim": "Any two of",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 4,
+     "options": [
+      "(There are) no waves",
+      "The wind is (too) strong",
+      "She swims in the pool / she goes to the pool"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q13-d",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q13(d)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-part-her-body-johanne-injure-olympic",
+  "questionText": "What part of her body did Johanne injure at the Olympic Games?",
+  "stem": "Read the following article about the surfer, Johanne Defay and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 13: the article about Johanne Defay",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.084,
+      0.119,
+      0.909,
+      0.481
+     ]
+    }
+   ],
+   "attribution": "Adapted from www.surfingfrance.com. As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-d-1",
+    "kind": "point",
+    "verbatim": "Her head",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q13-e",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q13(e)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-johanne-have-wear-order-remain-competition",
+  "questionText": "What did Johanne have to wear in order to remain in the competition?",
+  "stem": "Read the following article about the surfer, Johanne Defay and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 13: the article about Johanne Defay",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.084,
+      0.119,
+      0.909,
+      0.481
+     ]
+    }
+   ],
+   "attribution": "Adapted from www.surfingfrance.com. As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-e-1",
+    "kind": "point",
+    "verbatim": "A helmet",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q14-a",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q14(a)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-learn-about-solange-section",
+  "questionText": "What do we learn about Solange?\nSection 1",
+  "stem": "Read the following article and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Partage ma passion !",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.079,
+      0.139,
+      0.919,
+      0.846
+     ]
+    }
+   ],
+   "attribution": "Adapted from OKAPI. As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-a-1",
+    "kind": "anyN",
+    "verbatim": "Two details required for full marks",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "She is Élisa’s / her grandmother",
+      "She is 68",
+      "She is of average height",
+      "She is (always) in good humour",
+      "She looks after Élisa / her",
+      "She is passionate about cooking"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q14-b",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q14(b)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-things-elisa-find-difficult-when-preparing",
+  "questionText": "What two things does Élisa find difficult when preparing the ingredients?\nSection 2",
+  "stem": "Read the following article and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Partage ma passion !",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.079,
+      0.139,
+      0.919,
+      0.846
+     ]
+    }
+   ],
+   "attribution": "Adapted from OKAPI. As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-b-1",
+    "kind": "anyN",
+    "verbatim": "Any two of",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Separating the eggs",
+      "Using a knife",
+      "Cutting the pears"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q14-c",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q14(c)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-solange-happy-watch-programme-elisa-section",
+  "questionText": "Why is Solange happy to watch the programme with Élisa? (Two reasons)\nSection 3",
+  "stem": "Read the following article and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Partage ma passion !",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.079,
+      0.139,
+      0.919,
+      0.846
+     ]
+    }
+   ],
+   "attribution": "Adapted from OKAPI. As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-c-1",
+    "kind": "anyN",
+    "verbatim": "Any two of",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "She wants to learn English / perfect her English",
+      "She finds it funny",
+      "They enjoy themselves"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q14-d",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q14(d)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-describe-elisas-relationship-her-grandmother-section",
+  "questionText": "Describe Élisa’s relationship with her grandmother.\nSection 4",
+  "stem": "Read the following article and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Partage ma passion !",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.079,
+      0.139,
+      0.919,
+      0.846
+     ]
+    }
+   ],
+   "attribution": "Adapted from OKAPI. As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-d-1",
+    "kind": "anyN",
+    "verbatim": "Two details required for full marks",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "She is close to her",
+      "She is like her best friend",
+      "She tells her everything",
+      "She tells her things that she does not tell her parents"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q14-e",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q14(e)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-outcome-challenge-elisa-solange-section",
+  "questionText": "What is the outcome of this challenge\nfor Élisa?\nfor Solange?\nSection 5",
+  "stem": "Read the following article and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Partage ma passion !",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.079,
+      0.139,
+      0.919,
+      0.846
+     ]
+    }
+   ],
+   "attribution": "Adapted from OKAPI. As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-e-1",
+    "kind": "point",
+    "verbatim": "Élisa: (always) ready to learn (new things)",
+    "marks": 2,
+    "contextNote": "for Élisa?"
+   },
+   {
+    "id": "q14-e-2",
+    "kind": "point",
+    "verbatim": "Solange: (learned that) she likes American series",
+    "marks": 2,
+    "contextNote": "for Solange?"
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q15",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q15",
+  "topicId": "jc-french-1-0",
+  "additionalTopicIds": [
+   "jc-french-0-9"
+  ],
+  "conceptId": "jc-french-diary-entry-fill-blanks-using-words",
+  "questionText": "Read the following diary entry and fill in the blanks using the words provided in the box below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section C",
+   "title": "Question 15: the word box and the diary entry",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.067,
+      0.176,
+      0.937,
+      0.912
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 14,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q15-1",
+    "kind": "criterion",
+    "verbatim": "Q15",
+    "marks": 14,
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14
+    ],
+    "parts": [
+     {
+      "id": "p1",
+      "verbatim": "mon",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "p2",
+      "verbatim": "vidéo",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "p3",
+      "verbatim": "aime",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "p4",
+      "verbatim": "groupe",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "p5",
+      "verbatim": "mère",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "p6",
+      "verbatim": "contente",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "p7",
+      "verbatim": "nuit",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2026-cl-q16-abcde",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q16(a)–(e)",
+  "topicId": "jc-french-0-11",
+  "conceptId": "jc-french-have-been-asked-complete-survey-school",
+  "questionText": "You have been asked to complete a survey by the school bank. Answer the following questions on the survey in French. Answer parts (c), (d) and (e) using full sentences.\n(a) Nom :\n(b) Prénom :\n(c) Qu’est‐ce que tu fais pour gagner de l’argent de poche ?\n(d) Comment dépenses‐tu ton argent de poche ?\n(e) Qu’est‐ce que tu aimes faire le week‐end ?",
+  "kind": "rubric",
+  "totalMarks": 30,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "nom",
+     "label": "Nom",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": [
+      "[Minus 1 mark if first name is included]"
+     ]
+    },
+    {
+     "id": "prenom",
+     "label": "Prénom",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": [
+      "[Minus 1 mark if surname is included]"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "Qu’est-ce que tu fais pour gagner de l’argent de poche ?",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point very clear",
+       "marks": [
+        3,
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        1,
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "label": "Comment dépenses-tu ton argent de poche ?",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point very clear",
+       "marks": [
+        3,
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        1,
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "label": "Qu’est-ce que tu aimes faire le week-end ?",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point very clear",
+       "marks": [
+        3,
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        1,
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "maxMarks": 14,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Top category",
+       "marks": [
+        11,
+        12,
+        13,
+        14
+       ],
+       "guidance": [
+        "Use of good to rich vocabulary possibly including idiomatic French",
+        "Few mistakes in verbs – tenses, agreements, etc.",
+        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+        "Few mistakes in spelling"
+       ]
+      },
+      {
+       "label": "Middle category",
+       "marks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "guidance": [
+        "Barely adequate to adequate vocabulary",
+        "Verbs generally or sometimes incorrect",
+        "Barely adequate to adequate use of the other grammatical elements as listed above",
+        "Spellings generally or sometimes incorrect"
+       ]
+      },
+      {
+       "label": "Bottom category",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "Very poor to poor use of vocabulary",
+        "All or most verbs incorrect",
+        "No or little correct use of other grammatical elements as listed above",
+        "All or most spellings incorrect"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "Content mark = 16\nExpression mark = 14",
+   "practiceNotes": [
+    "One card for the whole survey: mark each line on its own (your surname and first name 2 marks each, each full-sentence answer up to 4), then place the whole form in one expression category."
+   ]
+  },
+  "schemePages": [
+   15
+  ]
+ },
+ {
+  "id": "jc-french-2026-cl-q17-abcdef",
+  "subjectId": "jc-french",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q17(a)–(f)",
+  "topicId": "jc-french-0-10",
+  "conceptId": "jc-french-working-project-class-teacher-has-asked",
+  "questionText": "You are working on a project for French class. Your teacher has asked you to prepare a short presentation about yourself in French.\nIn your presentation, write about each of the following:\n(a) Décris toi‐même.\n(b) Décris ta chambre.\n(c) Quelle est ta matière préférée ? Pourquoi ?\n(d) Quels sont tes projets pour les vacances de Noël ?\n(e) Comment as‐tu fêté ton anniversaire ?\n(f) Quelle est ta ville française préférée ? Pourquoi ?\n(Write approximately 200 words)",
+  "kind": "rubric",
+  "totalMarks": 36,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "P1 Décris toi-même.",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point clearly comprehensible and very well developed in a relevant manner",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point comprehensible and reasonably well developed in a relevant manner",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "P2 Décris ta chambre.",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point clearly comprehensible and very well developed in a relevant manner",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point comprehensible and reasonably well developed in a relevant manner",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "label": "P3 Quelle est ta matière préférée ? Pourquoi ?",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point clearly comprehensible and very well developed in a relevant manner",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point comprehensible and reasonably well developed in a relevant manner",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "label": "P4 Quels sont tes projets pour les vacances de Noël ?",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point clearly comprehensible and very well developed in a relevant manner",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point comprehensible and reasonably well developed in a relevant manner",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "label": "P5 Comment as-tu fêté ton anniversaire ?",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point clearly comprehensible and very well developed in a relevant manner",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point comprehensible and reasonably well developed in a relevant manner",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "label": "P6 Quelle est ta ville française préférée ? Pourquoi ?",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point clearly comprehensible and very well developed in a relevant manner",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point comprehensible and reasonably well developed in a relevant manner",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "maxMarks": 18,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Top category",
+       "marks": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ],
+       "guidance": [
+        "Use of good to rich vocabulary possibly including idiomatic French",
+        "Few mistakes in verbs – tenses, agreements, etc.",
+        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+        "Spellings generally correct"
+       ]
+      },
+      {
+       "label": "Middle category",
+       "marks": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "guidance": [
+        "Barely adequate to adequate vocabulary",
+        "Verbs generally or sometimes incorrect",
+        "Barely adequate to adequate use of the other grammatical elements as listed above",
+        "Spellings generally or sometimes incorrect"
+       ]
+      },
+      {
+       "label": "Bottom category",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "guidance": [
+        "Very poor to poor use of vocabulary",
+        "All or most verbs incorrect",
+        "No or little correct use of other grammatical elements as listed above",
+        "All or most spellings incorrect"
+       ]
+      }
+     ],
+     "lowerScale": {
+      "label": "Content mark ≤ 10",
+      "maxMarks": 10,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "bands": [
+       {
+        "label": "Top category",
+        "marks": [
+         8,
+         9,
+         10
+        ],
+        "guidance": [
+         "Use of good to rich vocabulary possibly including idiomatic French",
+         "Few mistakes in verbs – tenses, agreements, etc.",
+         "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+         "Spellings generally correct"
+        ]
+       },
+       {
+        "label": "Middle category",
+        "marks": [
+         4,
+         5,
+         6,
+         7
+        ],
+        "guidance": [
+         "Barely adequate to adequate vocabulary",
+         "Verbs generally or sometimes incorrect",
+         "Barely adequate to adequate use of the other grammatical elements as listed above",
+         "Spellings generally or sometimes incorrect"
+        ]
+       },
+       {
+        "label": "Bottom category",
+        "marks": [
+         0,
+         1,
+         2,
+         3
+        ],
+        "guidance": [
+         "Very poor to poor use of vocabulary",
+         "All or most verbs incorrect",
+         "No or little correct use of other grammatical elements as listed above",
+         "All or most spellings incorrect"
+        ]
+       }
+      ],
+      "contentCriteria": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6"
+      ],
+      "contentAtMost": 10,
+      "rule": "Content mark ≤ 10"
+     }
+    }
+   ],
+   "markingGuideNote": "Content mark = 18 (6 x 3)\nAward content marks for each individual point first.\nExpression mark = 18",
+   "practiceNotes": [
+    "One card for the whole presentation: give each of the six points its content mark first, then place the whole piece in one expression category. If your content marks add to 10 or less, the scheme places expression on its smaller scale, out of 10."
+   ]
+  },
+  "schemePages": [
+   16
+  ]
+ }
+]
