@@ -558,19 +558,19 @@
     "refsHash": "4eb3afd95de2f819"
   },
   "jc-wood-technology": {
-    "cards": 71,
-    "contentHash": "7eb93f6cbf780282",
+    "cards": 102,
+    "contentHash": "0dc776de2652c688",
     "coveragePct": 100.0,
-    "covered": 71,
+    "covered": 102,
     "excluded": 0,
-    "leaves": 71,
+    "leaves": 102,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 2,
-      "hash": "6fc855af9e49c604"
+      "count": 3,
+      "hash": "caffe13cb55d4ff3"
     },
-    "refsHash": "d545ba72354f56a6"
+    "refsHash": "1e1252c44dcd027c"
   },
   "latin": {
     "cards": 231,
