@@ -15,6 +15,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
+import { isPointCard } from '../types/markBank';
 
 const ROOT = resolve(__dirname, '..');
 type Region = { p: number; r: number[] };
@@ -33,6 +34,7 @@ const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2026: { cards: 79, questions: [35, 38, 39, 47, 42, 32, 42, 26, 28, 31] },
   2025: { cards: 66, questions: [33, 45, 45, 48, 26, 30, 49, 44, 40] },
   2024: { cards: 70, questions: [40, 36, 53, 43, 58, 31, 29, 39, 31] },
+  2023: { cards: 63, questions: [35, 52, 36, 26, 33, 32, 33, 31, 53, 29] },
 };
 
 describe('Junior Cycle Geography deck', () => {
@@ -55,13 +57,15 @@ describe('Junior Cycle Geography deck', () => {
 
   // paperIndex.mjs: the map and its legend are sheets beside the paper, not booklets holding questions, so every
   // question resolves to the one written paper, and each sheet resolves by its own label.
+  // 2023's map is held in the archive as a picture, not a PDF (Ordnance Survey 1:50,000, Dungarvan).
+  const MAP_FILE: Record<number, string> = { 2023: 'JC005CLP003EV.jpg' };
   it('every question resolves to the written paper, and each sheet to its own file', async () => {
     const { resolvePaperFileid, resolveCompanionFileid } = await import('../scripts/markbank/paperIndex.mjs');
     for (const [year, sitting] of Object.entries(SITTINGS)) {
       for (let q = 1; q <= sitting.questions.length; q += 1) {
         expect(resolvePaperFileid('jc-geography', Number(year), 'common', `Q${q}`)).toBe('JC005CLP000EV');
       }
-      expect(resolveCompanionFileid('jc-geography', Number(year), 'common', 'Map')).toBe('JC005CLP003EV');
+      expect(resolveCompanionFileid('jc-geography', Number(year), 'common', 'Map')).toBe(MAP_FILE[Number(year)] ?? 'JC005CLP003EV');
       expect(resolveCompanionFileid('jc-geography', Number(year), 'common', 'Source Paper')).toBe('JC005CLPC00EV');
     }
   });
@@ -106,6 +110,26 @@ describe('Junior Cycle Geography deck', () => {
   // with its last line whole. jc_geography_edges.py cuts every region out of the page it comes from (the paper, the
   // map or the legend) and records what lies in its outermost pixels; a region with print on an edge passes only as
   // a photograph or map cut that fills its crop, looked at.
+  // A card draws a picture sheet whole when it has no light picture of it, and 2023's map is a 9 MB picture 6987
+  // pixels across with the copyright panel beside the extract: every card cut from it draws from the light picture
+  // (1300 pixels across, cut to the map's frame) that scripts/markbank/pictures/build.py makes for Geography's
+  // picture sheets.
+  it('a card on the map printed as a picture draws it from a light picture', () => {
+    const pictures = JSON.parse(readFileSync(resolve(ROOT, 'components/MarkBank/cards/pictures/jc-geography.json'), 'utf8')) as {
+      previews: [string, number, number][]; cards: Record<string, [number, string[], Record<string, number>?][]>;
+    };
+    const onMap = authored.filter(card => card.year === 2023 && sourcesOf(card).some(source => source.sourceLabel === 'Map'));
+    expect(onMap.length).toBe(5);
+    for (const card of onMap) {
+      const index = sourcesOf(card).findIndex(source => source.sourceLabel === 'Map');
+      const entry = pictures.cards[card.id]?.find(([source]) => source === index);
+      expect(entry?.[2], card.id).toEqual({ 1: expect.any(Number) });
+      const [file, width] = pictures.previews[entry![2]![1]];
+      expect(file, card.id).toBe('/exam-figures/markbank-sheets/jc-geography/2023-JC005CLP003EV-p1.webp');
+      expect(width).toBe(1300);
+    }
+  });
+
   it('no source picture is cut through its own print', () => {
     const edges: Record<string, { edges: Record<string, number>; fills: boolean }> = JSON.parse(
       readFileSync(resolve(ROOT, 'scripts/markbank/authoring/jc-geography-sittings/edges.json'), 'utf8'));
@@ -122,16 +146,23 @@ describe('Junior Cycle Geography deck', () => {
   // Desk, 16 Dec 2026: a part with one box to tick shows its printed options as buttons (questionChoices, the card's
   // last lines), true/false included, whether the tick instruction is printed with the part or in the question's
   // introduction. The scheme's answer is one of them, or the option it names in other words (WORDED). A table of
-  // several ticks keeps its rows.
-  const WORDED: Record<string, string> = { 'jc-geography-2025-cl-q7-b-iv': '3 mm – 6 mm' };
+  // several ticks keeps its rows. A tick whose scheme marks only the justification, either box (EITHER), has its
+  // buttons and no answer among them.
+  const WORDED: Record<string, string> = {
+    'jc-geography-2025-cl-q7-b-iv': '3 mm – 6 mm',
+    'jc-geography-2023-cl-q5-a-i': 'The left background', // the scheme prints "Left background"
+  };
+  // 2023 Q3(b)(iv): "Answer can reference population rise or population fall, or both" (the scheme's bands).
+  const EITHER = new Set(['jc-geography-2023-cl-q3-b-iv']);
   it('a part with one box to tick shows its options as buttons', async () => {
-    const built = await loadCards('jc-geography', 'common');
+    const built = (await loadCards('jc-geography', 'common')).filter(isPointCard);
     const ticks = built.filter(card => card.rows.length === 1 && /tick(?:ing)? \(✓\)/i.test(`${card.questionText}\n${card.stem ?? ''}`));
     expect(ticks.length).toBeGreaterThan(0);
     for (const card of ticks) {
       const choices = card.questionChoices ?? [];
       expect(choices.length, card.id).toBeGreaterThanOrEqual(2);
       expect(card.questionText.split('\n').slice(-choices.length), card.id).toEqual(choices);
+      if (EITHER.has(card.id)) continue;
       expect(choices, card.id).toContain(WORDED[card.id] ?? card.rows[0].verbatim);
     }
   });
@@ -149,7 +180,7 @@ describe('Junior Cycle Geography deck', () => {
   // marks" and a numbered tick as a "valid point", so each naming is its own row and the valid points are slots;
   // the shorthand stays in the note.
   it('a shorthand allocation is claimed in the key\'s own words', async () => {
-    const built = await loadCards('jc-geography', 'common');
+    const built = (await loadCards('jc-geography', 'common')).filter(isPointCard);
     const rows = built.flatMap(card => card.rows.map(row => ({ card: card.id, row })));
     const shorthand = /\b(?:N|VP|Ev|Dg|DG|EX)\d\b/;
     for (const { card, row } of rows) {

@@ -81,7 +81,9 @@ def main():
                 k = key(card['year'], sheet, region)
                 if k in receipt:
                     continue
-                path = (os.path.join(G.CORPUS, str(card['year']), f"{sheets[card['year']][sheet]}.pdf") if sheet
+                fileid = sheets[card['year']][sheet] if sheet else None
+                # A sheet printed as a picture (2023's map, JC005CLP003EV.jpg) carries its extension; fitz opens it too.
+                path = (os.path.join(G.CORPUS, str(card['year']), fileid if os.path.splitext(fileid)[1] else f'{fileid}.pdf') if sheet
                         else P.paper_path(card['year']))
                 if path not in docs:
                     docs[path] = fitz.open(path)

@@ -38,6 +38,14 @@ NET_HEIGHT = 0.62          # rule 2 stops here: a taller cut is a page to read, 
 SHEET_MODES = ('sheet', 'pictures of the sheet', 'named picture', 'pictures of the attached page')
 PREVIEW_OVER = 1_500_000   # a picture sheet in a file larger than this is drawn on the card from a light preview picture
 PREVIEW_WIDTH = 1300
+# A sheet printed as a picture, not a PDF: Junior Cycle Geography's 2023 map (JC005CLP003EV.jpg, 9 MB, 6987 px). Its
+# card cuts it to the map's own frame, which only a light picture can draw (the image itself is drawn whole), so for
+# these subjects it is drawn from one like a PDF sheet. Every other subject's picture sheets are left as they are.
+IMAGE_SHEET_SUBJECTS = ('jc-geography',)
+
+
+def image_sheet(subject, path):
+    return subject in IMAGE_SHEET_SUBJECTS and bool(path) and path.lower().endswith(('.jpg', '.jpeg', '.png')) and os.path.exists(path)
 PREVIEWS = os.path.join(ROOT, 'public', 'exam-figures', 'markbank-sheets')
 NET_NOVEL = 4              # rule 2 needs this many words or numbers in the figure that the card's own words lack
 OWN_FIGURES = 'its own figures and tables, as its author cut them'      # rule 4
@@ -347,7 +355,7 @@ def build_subject(job):
             if regions == []:
                 if not flagged:
                     continue
-                if pdf and not light:
+                if (pdf or image_sheet(subject, sheet_file)) and not light:
                     make_light()
                 entry.append([source_index, []] + ([light] if light else []))
                 modes[info['mode']] += 1

@@ -6499,4 +6499,1877 @@ export const CARDS: SecCard[] = [
     { id: "valid-point-2", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
     ],
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q1-a-i", topicId: "jc-geography-1-6", conceptId: "jc-geography-match-each-images-b-c-d",
+    section: "Q1", questionRef: "2023 CL Q1(a)(i)",
+    stem: "Examine the images below and answer each of the following questions.",
+    questionText: "Match each of the images A, B, C and D with the energy type that best matches it in the table below.\nEnergy Type\nCoal\nSolar\nTidal\nOil",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "coal", kind: "point", verbatim: "Coal — D", marks: 3 },
+    { id: "solar", kind: "point", verbatim: "Solar — B", marks: 3 },
+    { id: "tidal", kind: "point", verbatim: "Tidal — C", marks: 3 },
+    { id: "oil", kind: "point", verbatim: "Oil — A", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "IMAGES",
+          "title": "Images A, B, C and D",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.215,
+                            0.124,
+                            0.771,
+                            0.387
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q1-a-ii", topicId: "jc-geography-1-6", conceptId: "jc-geography-meant-term-finite-energy",
+    section: "Q1", questionRef: "2023 CL Q1(a)(ii)",
+    questionText: "State what is meant by the term finite energy.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "valid-statement-3-1", kind: "criterion", verbatim: "Valid statement (3/1/0)", marks: 3, contextNote: "If an example only = 1 mark", permittedMarks: [0,1,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q1-b-i", topicId: "jc-geography-1-5", conceptId: "jc-geography-measured-using-instrument-image",
+    section: "Q1", questionRef: "2023 CL Q1(b)(i)",
+    stem: "The instruments shown below are used to gather weather data.",
+    questionText: "Which of the following is measured using the instrument in image A?\nTick (✓) the correct box.\nWind speed\nWind direction\nRainfall",
+    questionChoices: ["Wind speed","Wind direction","Rainfall"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "rainfall", kind: "point", verbatim: "Rainfall", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "IMAGES",
+          "title": "Weather instruments A, B and C",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.188,
+                            0.089,
+                            0.811,
+                            0.219
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q1-b-ii", topicId: "jc-geography-1-5", conceptId: "jc-geography-instrument-image-b",
+    section: "Q1", questionRef: "2023 CL Q1(b)(ii)",
+    stem: "The instruments shown below are used to gather weather data.",
+    questionText: "What is the name of the instrument in image B?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "anemometer", kind: "point", verbatim: "Anemometer", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "IMAGES",
+          "title": "Weather instruments A, B and C",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.188,
+                            0.089,
+                            0.811,
+                            0.219
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q1-b-iii", topicId: "jc-geography-1-6", additionalTopicIds: ["jc-geography-0-2"], conceptId: "jc-geography-examine-ordnance-survey-map-legend-accompanying",
+    section: "Q1", questionRef: "2023 CL Q1(b)(iii)",
+    questionText: "Examine the Ordnance Survey map and legend accompanying this paper. Planning permission has been granted to build a wind farm at X 20 89.\nExplain two reasons why the site chosen at X 20 89 is suitable for a wind farm. Use evidence from the Ordnance Survey map to support your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "Two reasons explained @ 6m each\n(N2 + VP2 + VP2) + (N2 + VP2 + VP2) + Ev2\nFor each reason:\nReason named and one valid point\nOne piece of map evidence @ 2m\nIf only one piece of evidence given 2m can be awarded.\nReasons could include:\nLack of settlement in the area, gentle slope, close to coastal area, etc." },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming-2", kind: "point", verbatim: "Naming", marks: 2 },
+    { id: "valid-point-2", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "evidence", kind: "point", verbatim: "Evidence", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OS MAP",
+          "title": "Ordnance Survey map, supplied separately to this paper: Dungarvan",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0143,
+                            0.0242,
+                            0.8909,
+                            0.9766
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV.jpg"
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Ordnance Survey legend, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q10-a-i", topicId: "jc-geography-2-7", additionalTopicIds: ["jc-geography-0-2"], conceptId: "jc-geography-cycle-routes-map",
+    section: "Q10", questionRef: "2023 CL Q10(a)(i)",
+    stem: "Each of the questions below relate to tourism in the Dungarvan area shown on the Ordnance Survey map accompanying this paper. Use the map and legend supplied to answer each of the following questions.",
+    questionText: "Name two cycle routes shown on the map.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "any-valid-cycle-routes", kind: "anyN", verbatim: "Any two valid cycle routes named @ 3m each.", marks: 6, contextNote: "Examples could be:", openList: true, group: {"claimMax":2,"perOption":3,"options":["Heritage Route","The Kelly Legacy","Waterford Greenway","Railway Loop"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OS MAP",
+          "title": "Ordnance Survey map, supplied separately to this paper: Dungarvan",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0143,
+                            0.0242,
+                            0.8909,
+                            0.9766
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV.jpg"
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Ordnance Survey legend, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q10-a-ii-iii", topicId: "jc-geography-2-7", additionalTopicIds: ["jc-geography-0-0"], conceptId: "jc-geography-ii-figure-grid-reference-other-tourist",
+    section: "Q10", questionRef: "2023 CL Q10(a)(ii)–(iii)",
+    stem: "Each of the questions below relate to tourism in the Dungarvan area shown on the Ordnance Survey map accompanying this paper. Use the map and legend supplied to answer each of the following questions.",
+    questionText: "(ii) Name and give a six figure grid reference for one other tourist attraction from the area shown on the map, not mentioned in part (i).\n(iii) Explain why the attraction you named in part (ii) would attract tourists to the area.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 11,
+    rows: [
+    { id: "tourist-attraction-named-2m", kind: "point", verbatim: "Tourist attraction named @ 2m", marks: 2, contextNote: "If valid attraction only 2 marks can be awarded.\nTourist attractions could include:\nHistoric sites such as the castle, golf course, boating activities, etc." },
+    { id: "figure-grid-reference-3", kind: "criterion", verbatim: "Six figure grid reference @ 3 / 1 / 0", marks: 3, contextNote: "If attraction named correctly but evidence is incorrect award 2m for naming and mark grid reference 0m.\nIf no subzone letter but six figures are accurate then max 1m for grid reference.", permittedMarks: [0,1,3] },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 6, contextNote: "Explanation with 3 valid points.\nVP2 + VP2 + VP2", openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OS MAP",
+          "title": "Ordnance Survey map, supplied separately to this paper: Dungarvan",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0143,
+                            0.0242,
+                            0.8909,
+                            0.9766
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV.jpg"
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Ordnance Survey legend, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q10-b-i", topicId: "jc-geography-2-7", additionalTopicIds: ["jc-geography-2-3"], conceptId: "jc-geography-many-forests-will-be-part-project",
+    section: "Q10", questionRef: "2023 CL Q10(b)(i)",
+    stem: "Read the article below about forestry in the Dublin Mountains and answer each of the following questions.",
+    questionText: "How many forests will be part of the project?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "nine", kind: "point", verbatim: "Nine", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "ARTICLE",
+          "title": "Dublin Mountains Makeover to Positively Transform Forests for Generations to Come",
+          "pages": [
+                28
+          ],
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0.136,
+                            0.112,
+                            0.911,
+                            0.359
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q10-b-ii", topicId: "jc-geography-2-7", conceptId: "jc-geography-many-people-estimated-visit-dublin-mountains",
+    section: "Q10", questionRef: "2023 CL Q10(b)(ii)",
+    stem: "Read the article below about forestry in the Dublin Mountains and answer each of the following questions.",
+    questionText: "How many people are estimated to visit the Dublin Mountains forest parks each year?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "600-000", kind: "point", verbatim: "600,000", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "ARTICLE",
+          "title": "Dublin Mountains Makeover to Positively Transform Forests for Generations to Come",
+          "pages": [
+                28
+          ],
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0.136,
+                            0.112,
+                            0.911,
+                            0.359
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q10-b-iii", topicId: "jc-geography-2-7", conceptId: "jc-geography-way-tourists-can-have-negative-impact",
+    section: "Q10", questionRef: "2023 CL Q10(b)(iii)",
+    questionText: "Explain one way that tourists can have a negative impact on the areas they visit.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "Negative impact named 2m\nN2 + VP2 + VP2\nNegative impact explained with two valid points\nNegative impacts could include:\nLeaving behind rubbish, increased transport can cause traffic congestion, natural habitats can be damaged by large numbers of people, etc." },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q2-a-i", topicId: "jc-geography-1-4", additionalTopicIds: ["jc-geography-0-3"], conceptId: "jc-geography-part-river-tidal-labelled",
+    section: "Q2", questionRef: "2023 CL Q2(a)(i)",
+    stem: "Examine the satellite photograph below showing part of Dungarvan Harbour and answer each of the following questions.",
+    questionText: "Which of the following is the name for the part of a river that is tidal, labelled A above?\nTick (✓) the correct box.\nSource\nEstuary\nTributary",
+    questionChoices: ["Source","Estuary","Tributary"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "estuary", kind: "point", verbatim: "Estuary", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "SATELLITE PHOTOGRAPH",
+          "title": "Part of Dungarvan Harbour",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.138,
+                            0.144,
+                            0.864,
+                            0.537
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q2-a-ii", topicId: "jc-geography-1-4", additionalTopicIds: ["jc-geography-0-3"], conceptId: "jc-geography-bend-turn-river-labelled-b",
+    section: "Q2", questionRef: "2023 CL Q2(a)(ii)",
+    stem: "Examine the satellite photograph below showing part of Dungarvan Harbour and answer each of the following questions.",
+    questionText: "What is the name for a bend or turn in a river, labelled B above?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "meander", kind: "point", verbatim: "Meander", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "SATELLITE PHOTOGRAPH",
+          "title": "Part of Dungarvan Harbour",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.138,
+                            0.144,
+                            0.864,
+                            0.537
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q2-a-iii", topicId: "jc-geography-1-4", conceptId: "jc-geography-feature-labelled-c-satellite-photograph-known",
+    section: "Q2", questionRef: "2023 CL Q2(a)(iii)",
+    stem: "Examine the satellite photograph below showing part of Dungarvan Harbour and answer each of the following questions.",
+    questionText: "The feature labelled C on the satellite photograph above is known as a sand spit.\nWhat is the name of the process of coastal transportation that led to its formation?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "longshore-drift", kind: "point", verbatim: "Longshore drift", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "SATELLITE PHOTOGRAPH",
+          "title": "Part of Dungarvan Harbour",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.138,
+                            0.144,
+                            0.864,
+                            0.537
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q2-b-i", topicId: "jc-geography-1-4", conceptId: "jc-geography-river-have-studied",
+    section: "Q2", questionRef: "2023 CL Q2(b)(i)",
+    questionText: "Name one river that you have studied.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "any-valid-river", kind: "point", verbatim: "Any valid river", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q2-b-ii", topicId: "jc-geography-1-4", conceptId: "jc-geography-list-features-formed-process-river-deposition",
+    section: "Q2", questionRef: "2023 CL Q2(b)(ii)",
+    questionText: "List two features that are formed by the process of river deposition.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "any-features-formed-deposition", kind: "anyN", verbatim: "Any two features formed by deposition (3 + 3)", marks: 6, contextNote: "Features named could include:", openList: true, group: {"claimMax":2,"perOption":3,"options":["Delta","levee","flood plain","meander","ox-box lake"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q2-b-iii", topicId: "jc-geography-1-4", conceptId: "jc-geography-process-deposition-forms-river-feature-have",
+    section: "Q2", questionRef: "2023 CL Q2(b)(iii)",
+    questionText: "Explain how the process of deposition forms one river feature that you have studied. Use a labelled diagram(s) in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 10, contextNote: "Explanation with 5 valid points @ 2m each\nVP2 + VP2 + VP2 + VP2 + VP2 + Dg2", openList: true, group: {"claimMax":5,"perOption":2,"perOptionSteps":[2,2,2,2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "labelled-diagram-1m-if", kind: "criterion", verbatim: "Labelled diagram (1m if no labels) = 2m", marks: 2, permittedMarks: [0,1,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q2-c-i", topicId: "jc-geography-0-2", conceptId: "jc-geography-complete-sketch-map-dungarvan-area-showing",
+    section: "Q2", questionRef: "2023 CL Q2(c)(i)",
+    stem: "Use the Ordnance Survey map and legend supplied with this paper to answer the following questions.",
+    questionText: "Complete the sketch map of the Dungarvan area by showing and labelling each of the following:\nThe Colligan River\nTwo different historical sites\nThe N72 road\nAn area of linear settlement along the N72 road.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "show-1m", kind: "criterion", verbatim: "Show = 1m", marks: 5, contextNote: "For each of the five items:", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"colligan-river","verbatim":"The Colligan River","marks":1,"permittedMarks":[0,1]},{"id":"different-historical-sites","verbatim":"Two different historical sites","marks":2,"permittedMarks":[0,1,2]},{"id":"n72-road","verbatim":"The N72 road","marks":1,"permittedMarks":[0,1]},{"id":"area-linear-settlement-along","verbatim":"An area of linear settlement along the N72 road.","marks":1,"permittedMarks":[0,1]}] },
+    { id: "label-1m", kind: "criterion", verbatim: "Label = 1m", marks: 5, contextNote: "If item shown incorrectly can award label mark, expect reasonable accuracy for showing mark.\nIf item not shown, no mark for labelling.\nIf shown but not labelled in anyway cannot award mark for showing.", permittedMarks: [0,1,2,3,4,5], parts: [{"id":"colligan-river","verbatim":"The Colligan River","marks":1,"permittedMarks":[0,1]},{"id":"different-historical-sites","verbatim":"Two different historical sites","marks":2,"permittedMarks":[0,1,2]},{"id":"n72-road","verbatim":"The N72 road","marks":1,"permittedMarks":[0,1]},{"id":"area-linear-settlement-along","verbatim":"An area of linear settlement along the N72 road.","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "SKETCH MAP",
+          "title": "Sketch map of the Dungarvan area",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.089,
+                            0.258,
+                            0.917,
+                            0.797
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "OS MAP",
+                "title": "Ordnance Survey map, supplied separately to this paper: Dungarvan",
+                "pages": [
+                      1
+                ],
+                "regions": [
+                      {
+                            "p": 1,
+                            "r": [
+                                  0.0143,
+                                  0.0242,
+                                  0.8909,
+                                  0.9766
+                            ]
+                      }
+                ],
+                "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+                "sourceFileid": "JC005CLP003EV.jpg"
+          },
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Ordnance Survey legend, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q2-c-ii", topicId: "jc-geography-3-2", additionalTopicIds: ["jc-geography-0-2"], conceptId: "jc-geography-reasons-town-dungarvan-developed-at-location",
+    section: "Q2", questionRef: "2023 CL Q2(c)(ii)",
+    stem: "Use the Ordnance Survey map and legend supplied with this paper to answer the following questions.",
+    questionText: "Explain two reasons why the town of Dungarvan developed at this location. Use evidence from the map to support each reason.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "Two reasons explained @ 6m each\n(N2 + VP2 + EV2) + (N2 + VP2+ EV2)\nFor each: reason named and one valid point of explanation\nReasons could include:\nPort location on the coast, use of the river for trade, fertile farmland linked to Market town, etc." },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"perOptionSteps":[2],"options":[],"responseSlotsOnly":true} },
+    { id: "evidence", kind: "point", verbatim: "Evidence", marks: 2 },
+    { id: "naming-2", kind: "point", verbatim: "Naming", marks: 2 },
+    { id: "valid-point-2", kind: "anyN", verbatim: "Valid point", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"perOptionSteps":[2],"options":[],"responseSlotsOnly":true} },
+    { id: "evidence-2", kind: "point", verbatim: "Evidence", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OS MAP",
+          "title": "Ordnance Survey map, supplied separately to this paper: Dungarvan",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0143,
+                            0.0242,
+                            0.8909,
+                            0.9766
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV.jpg"
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Ordnance Survey legend, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q3-a-i", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-0"], conceptId: "jc-geography-percentage-males-0-4-age-group",
+    section: "Q3", questionRef: "2023 CL Q3(a)(i)",
+    stem: "Examine the population pyramids below and answer each of the following questions.\nIndicate whether each of the following statements is true or false by ticking (✓) the correct box.",
+    questionText: "The percentage of males in the 0-4 age group in Country A is 4%.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "false", kind: "point", verbatim: "False", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "POPULATION PYRAMIDS",
+          "title": "Country A and Country B",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.087,
+                            0.126,
+                            0.922,
+                            0.515
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q3-a-ii", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-0"], conceptId: "jc-geography-country-b-has-high-birth-rate",
+    section: "Q3", questionRef: "2023 CL Q3(a)(ii)",
+    stem: "Examine the population pyramids below and answer each of the following questions.\nIndicate whether each of the following statements is true or false by ticking (✓) the correct box.",
+    questionText: "Country B has a high birth rate.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "true", kind: "point", verbatim: "True", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "POPULATION PYRAMIDS",
+          "title": "Country A and Country B",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.087,
+                            0.126,
+                            0.922,
+                            0.515
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q3-a-iii", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-0"], conceptId: "jc-geography-lowest-percentage-people-country-85-age",
+    section: "Q3", questionRef: "2023 CL Q3(a)(iii)",
+    stem: "Examine the population pyramids below and answer each of the following questions.\nIndicate whether each of the following statements is true or false by ticking (✓) the correct box.",
+    questionText: "The lowest percentage of people in Country A are in the 85+ age group.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "true", kind: "point", verbatim: "True", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "POPULATION PYRAMIDS",
+          "title": "Country A and Country B",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.087,
+                            0.126,
+                            0.922,
+                            0.515
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q3-a-iv", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-0","jc-geography-3-4"], conceptId: "jc-geography-evidence-population-pyramid-shows-country-b",
+    section: "Q3", questionRef: "2023 CL Q3(a)(iv)",
+    stem: "Examine the population pyramids below and answer each of the following questions.\nIndicate whether each of the following statements is true or false by ticking (✓) the correct box.",
+    questionText: "The evidence in this population pyramid shows that Country B is a developed country.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "false", kind: "point", verbatim: "False", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "POPULATION PYRAMIDS",
+          "title": "Country A and Country B",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.087,
+                            0.126,
+                            0.922,
+                            0.515
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q3-a-v", topicId: "jc-geography-3-5", conceptId: "jc-geography-way-life-young-people-different-developed",
+    section: "Q3", questionRef: "2023 CL Q3(a)(v)",
+    questionText: "Explain one way the life of young people is different in developed and developing countries.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "Difference named and three valid points of explanation\nN2 + VP2 + VP2 + VP2\nIf no element of comparison in answer, max of 4m." },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 6, openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q3-b-i", topicId: "jc-geography-3-6", conceptId: "jc-geography-percentage-children-malawi-do-not-have",
+    section: "Q3", questionRef: "2023 CL Q3(b)(i)",
+    stem: "Read the article below and answer each of the following questions.",
+    questionText: "What percentage of children in Malawi do not have enough Vitamin A in their diet?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "73", kind: "point", verbatim: "73%", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "ARTICLE",
+          "title": "Irish aid and the sweet potato in Malawi",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.136,
+                            0.482,
+                            0.912,
+                            0.698
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q3-b-ii", topicId: "jc-geography-3-6", conceptId: "jc-geography-items-made-sweet-potatoes-mentioned-article",
+    section: "Q3", questionRef: "2023 CL Q3(b)(ii)",
+    stem: "Read the article below and answer each of the following questions.",
+    questionText: "Name two items made from sweet potatoes that are mentioned in the article.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "any-items-list-2", kind: "anyN", verbatim: "Any two items from the list below (2 + 2)", marks: 4, group: {"claimMax":2,"perOption":2,"options":["Cakes","Juice","Sweet beer","Fritters","Doughnuts"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "ARTICLE",
+          "title": "Irish aid and the sweet potato in Malawi",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.136,
+                            0.482,
+                            0.912,
+                            0.698
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q3-b-iii", topicId: "jc-geography-3-6", conceptId: "jc-geography-types-aid-outlined-article",
+    section: "Q3", questionRef: "2023 CL Q3(b)(iii)",
+    stem: "Read the article below and answer each of the following questions.",
+    questionText: "Which of the following types of aid is outlined in the article?\nTick (✓) the correct box.\nBilateral aid\nNon-Governmental Organisation (NGO)\nEmergency aid",
+    questionChoices: ["Bilateral aid","Non-Governmental Organisation (NGO)","Emergency aid"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "bilateral-aid", kind: "point", verbatim: "Bilateral aid", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "ARTICLE",
+          "title": "Irish aid and the sweet potato in Malawi",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.136,
+                            0.482,
+                            0.912,
+                            0.698
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q3-b-iv", topicId: "jc-geography-3-6", additionalTopicIds: ["jc-geography-3-0"], conceptId: "jc-geography-will-aid-developing-countries-cause-population",
+    section: "Q3", questionRef: "2023 CL Q3(b)(iv)",
+    questionText: "Will aid to developing countries cause the population in these countries to rise or fall?\nTick (✓) the box beside your choice and justify your answer in the space below.\nRise\nFall",
+    questionChoices: ["Rise","Fall"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "banded-descriptor-marking-6", kind: "criterion", verbatim: "Banded descriptor marking for 6 marks", marks: 6, contextNote: "Answer can reference population rise or population fall, or both, to be awarded marks.\nThe marking is based on the justification.\nOne point that is well developed can get full marks e.g. aid improves healthcare with training for doctors and building of hospitals so populations live longer leading to a population to increase etc.\nOnly marks listed in table should be awarded (0 or 2 or 4 or 6).\nN/A (0 marks): If answer does not address the question in any way\nPoor (2 marks): Answer may have limited detail on aid or population change but fails to explain how aid impacts on population change.\nGood (4 marks): Answer will have some detail on both aid and population change but a limited reference to how aid impacts upon population change.\nExcellent (6 marks): Will demonstrate an understanding of the impact aid can have on population change and may explain one impact aid has in detail or list multiple impacts.", permittedMarks: [0,2,4,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q4-a-i", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-0"], conceptId: "jc-geography-complete-graph-using-information-table-years",
+    section: "Q4", questionRef: "2023 CL Q4(a)(i)",
+    stem: "Examine the table below showing how the population of Co. Dublin has changed from 1956 to 2016 and answer the following questions.",
+    questionText: "Complete the graph above using the information from the table for the years 1966, 1996 and 2006.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "bars-correctly-drawn-chart", kind: "criterion", verbatim: "Three bars correctly drawn on chart @ 2/1/0 marks each", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"1966","verbatim":"1966","marks":2,"permittedMarks":[0,1,2]},{"id":"1996","verbatim":"1996","marks":2,"permittedMarks":[0,1,2]},{"id":"2006","verbatim":"2006","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "TABLE AND GRAPH",
+          "title": "Population of Co. Dublin in Selected Years",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.131,
+                            0.132,
+                            0.907,
+                            0.548
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q4-a-ii", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-0"], conceptId: "jc-geography-population-thousands-co-dublin-1956",
+    section: "Q4", questionRef: "2023 CL Q4(a)(ii)",
+    stem: "Examine the table below showing how the population of Co. Dublin has changed from 1956 to 2016 and answer the following questions.",
+    questionText: "What was the population (in thousands) of Co. Dublin in 1956?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "700", kind: "point", verbatim: "700", marks: 3, contextNote: "Also accept 700,000 or 700 thousand" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "TABLE AND GRAPH",
+          "title": "Population of Co. Dublin in Selected Years",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.131,
+                            0.132,
+                            0.907,
+                            0.548
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q4-a-iii", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-0"], conceptId: "jc-geography-year-did-population-thousands-reach-1",
+    section: "Q4", questionRef: "2023 CL Q4(a)(iii)",
+    stem: "Examine the table below showing how the population of Co. Dublin has changed from 1956 to 2016 and answer the following questions.",
+    questionText: "In which year did the population (in thousands) reach 1,100 in Co. Dublin?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "1996", kind: "point", verbatim: "1996", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "TABLE AND GRAPH",
+          "title": "Population of Co. Dublin in Selected Years",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.131,
+                            0.132,
+                            0.907,
+                            0.548
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q4-a-iv", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-0"], conceptId: "jc-geography-calculate-difference-population-thousands-co-dublin",
+    section: "Q4", questionRef: "2023 CL Q4(a)(iv)",
+    stem: "Examine the table below showing how the population of Co. Dublin has changed from 1956 to 2016 and answer the following questions.",
+    questionText: "Calculate the difference in population (in thousands) in Co. Dublin between 1956 and 2016.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "640", kind: "point", verbatim: "640", marks: 4, contextNote: "Also accept 640,000 or 640 thousand" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "TABLE AND GRAPH",
+          "title": "Population of Co. Dublin in Selected Years",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.131,
+                            0.132,
+                            0.907,
+                            0.548
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q4-b-i", topicId: "jc-geography-3-3", conceptId: "jc-geography-town-city-ireland-have-studied",
+    section: "Q4", questionRef: "2023 CL Q4(b)(i)",
+    questionText: "Name one town or city in Ireland that you have studied.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "any-town-city-ireland", kind: "point", verbatim: "Any town or city in Ireland named", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q4-b-ii", topicId: "jc-geography-3-3", conceptId: "jc-geography-problem-found-town-city-have-studied",
+    section: "Q4", questionRef: "2023 CL Q4(b)(ii)",
+    questionText: "Explain one problem that is found in a town or city that you have studied.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "One problem named 2m\nN2 + VP2 + VP2 + VP2\nProblem explained with 3 valid points @ 2m each\nMarks credited for explanation of problem cannot include solutions.\nProblems could include:\nTraffic congestion, lack of services, poor public transport etc." },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 6, openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PHOTOGRAPHS",
+          "title": "A town or city",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.25,
+                            0.152,
+                            0.79,
+                            0.28
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q5-a-i", topicId: "jc-geography-0-3", additionalTopicIds: ["jc-geography-2-1"], conceptId: "jc-geography-areas-photograph-can-area-bog-be",
+    section: "Q5", questionRef: "2023 CL Q5(a)(i)",
+    stem: "Examine the headline and the aerial photograph below about the closure of bogs and peat burning power stations and answer each of the following questions.",
+    questionText: "In which of the following areas of the photograph can an area of bog be seen?\nTick (✓) the correct box.\nThe left foreground\nThe left background\nThe right middleground",
+    questionChoices: ["The left foreground","The left background","The right middleground"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "left-background", kind: "point", verbatim: "Left background", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "HEADLINE AND AERIAL PHOTOGRAPH",
+          "title": "End of an era as Ireland closes its peat bogs ‘to fight climate change’",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.168,
+                            0.151,
+                            0.838,
+                            0.443
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q5-a-ii", topicId: "jc-geography-2-2", conceptId: "jc-geography-extraction-removal-peat-bog-example-type",
+    section: "Q5", questionRef: "2023 CL Q5(a)(ii)",
+    questionText: "The extraction (removal) of peat from a bog is an example of which type of economic activity:\nTick (✓) the correct box.\nPrimary\nSecondary\nTertiary",
+    questionChoices: ["Primary","Secondary","Tertiary"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "primary", kind: "point", verbatim: "Primary", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q5-a-iii", topicId: "jc-geography-2-4", additionalTopicIds: ["jc-geography-0-3","jc-geography-1-6"], conceptId: "jc-geography-factor-influenced-location-peat-burning-power",
+    section: "Q5", questionRef: "2023 CL Q5(a)(iii)",
+    stem: "Examine the headline and the aerial photograph below about the closure of bogs and peat burning power stations and answer each of the following questions.",
+    questionText: "Describe one factor that influenced the location of the peat burning power station shown in the photograph on the previous page.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "Factor named 2m + description 3m\n(N2 + VP3)\nFactors could include:\nLarge site, raw material is nearby, close to transport link, etc." },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"perOptionSteps":[3],"options":[],"responseSlotsOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "HEADLINE AND AERIAL PHOTOGRAPH",
+          "title": "End of an era as Ireland closes its peat bogs ‘to fight climate change’",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.168,
+                            0.151,
+                            0.838,
+                            0.443
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q5-b-i", topicId: "jc-geography-2-5", conceptId: "jc-geography-terms-complete-paragraph",
+    section: "Q5", questionRef: "2023 CL Q5(b)(i)",
+    questionText: "Use the terms in the box to complete the paragraph below.\nFossil fuels\nDeforestation\nClimate change\nCarbon dioxide\nThe average temperature of the earth is rising due to increased greenhouse gases in the atmosphere, this is causing ____________. When ____________ are burned in our homes, factories and by travelling in cars and planes gases, for example ____________, are released into the atmosphere. The removal of trees, known as ____________, is also making this problem worse.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "climate-change", kind: "point", verbatim: "Climate Change", marks: 2, contextNote: "Each term inserted correctly for 2m each." },
+    { id: "fossil-fuels", kind: "point", verbatim: "fossil fuels", marks: 2 },
+    { id: "carbon-dioxide", kind: "point", verbatim: "carbon dioxide", marks: 2 },
+    { id: "deforestation", kind: "point", verbatim: "deforestation", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PHOTOGRAPHS",
+          "title": "Climate change",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.197,
+                            0.379,
+                            0.805,
+                            0.596
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q5-b-ii", topicId: "jc-geography-2-5", conceptId: "jc-geography-impacts-climate-change",
+    section: "Q5", questionRef: "2023 CL Q5(b)(ii)",
+    questionText: "Explain two impacts of climate change.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "Two impacts explained @ 7m each\n(N2 + VP2 + VP2 + VP1) + (N2 + VP2 + VP2 + VP1)\nFor each impact:\nImpact named 2m + three valid points of explanation\nImpacts could include:\nIce caps melting, increase in number of wildfires, sea levels rising, climate migration, increasing global temperatures etc." },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 5, openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,1],"options":[],"responseSlotsOnly":true} },
+    { id: "naming-2", kind: "point", verbatim: "Naming", marks: 2 },
+    { id: "valid-point-2", kind: "anyN", verbatim: "Valid point", marks: 5, openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,1],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q6-a-i", topicId: "jc-geography-3-4", conceptId: "jc-geography-area-blue-commonly-referred-as-global",
+    section: "Q6", questionRef: "2023 CL Q6(a)(i)",
+    stem: "Examine the map below which shows the world divided into economically developed and economically developing countries and answer each of the following questions.",
+    questionText: "The area in blue is commonly referred to as the Global North.\nTick (✓) the correct box.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "true", kind: "point", verbatim: "True", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "MAP",
+          "title": "Economically developed and economically developing countries",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.089,
+                            0.135,
+                            0.884,
+                            0.438
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q6-a-ii", topicId: "jc-geography-3-4", conceptId: "jc-geography-area-red-made-up-developed-countries",
+    section: "Q6", questionRef: "2023 CL Q6(a)(ii)",
+    stem: "Examine the map below which shows the world divided into economically developed and economically developing countries and answer each of the following questions.",
+    questionText: "The area in red is made up of developed countries.\nTick (✓) the correct box.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "false", kind: "point", verbatim: "False", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "MAP",
+          "title": "Economically developed and economically developing countries",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.089,
+                            0.135,
+                            0.884,
+                            0.438
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q6-a-iii", topicId: "jc-geography-3-4", conceptId: "jc-geography-ireland-example-economically-developed-country",
+    section: "Q6", questionRef: "2023 CL Q6(a)(iii)",
+    stem: "Examine the map below which shows the world divided into economically developed and economically developing countries and answer each of the following questions.",
+    questionText: "Ireland is an example of an economically developed country.\nTick (✓) the correct box.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "true", kind: "point", verbatim: "True", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "MAP",
+          "title": "Economically developed and economically developing countries",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.089,
+                            0.135,
+                            0.884,
+                            0.438
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q6-a-iv", topicId: "jc-geography-3-7", additionalTopicIds: ["jc-geography-3-4"], conceptId: "jc-geography-reason-multinational-companies-mncs-attracted-build",
+    section: "Q6", questionRef: "2023 CL Q6(a)(iv)",
+    stem: "Examine the map below which shows the world divided into economically developed and economically developing countries and answer each of the following questions.",
+    questionText: "One reason multinational companies (MNCs) are attracted to build factories in the countries in red is because of cheaper wage costs.\nTick (✓) the correct box.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "true", kind: "point", verbatim: "True", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "MAP",
+          "title": "Economically developed and economically developing countries",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.089,
+                            0.135,
+                            0.884,
+                            0.438
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q6-b-i", topicId: "jc-geography-3-7", additionalTopicIds: ["jc-geography-3-3"], conceptId: "jc-geography-table-lists-possible-impacts-plan-indicate",
+    section: "Q6", questionRef: "2023 CL Q6(b)(i)",
+    stem: "A large multinational company is planning to build a supermarket on the edge of a town in Ireland.",
+    questionText: "The table below lists possible impacts of this plan. Indicate whether each is a positive impact or a negative impact by ticking (✓) the correct box for each statement.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "proposed-supermarket-will-provide", kind: "point", verbatim: "The proposed supermarket will provide jobs for people in the surrounding area. — Positive", marks: 2, contextNote: "Each impact labelled correctly for 2 marks each" },
+    { id: "local-family-owned-shops", kind: "point", verbatim: "Local, family-owned shops will not be able to compete and may be forced to close. — Negative", marks: 2 },
+    { id: "new-supermarket-could-provide", kind: "point", verbatim: "A new supermarket could provide a new market for local food producers. — Positive", marks: 2 },
+    { id: "people-employed-at-new", kind: "point", verbatim: "People employed at the new supermarket will pay tax and this money will be used for essential services like hospitals and schools. — Positive", marks: 2 },
+    { id: "people-will-not-travel", kind: "point", verbatim: "People will not travel to shops in the town centre causing a loss of business. — Negative", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "TABLE",
+          "title": "Possible impacts of the supermarket",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.099,
+                            0.153,
+                            0.912,
+                            0.373
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q6-b-ii", topicId: "jc-geography-3-1", conceptId: "jc-geography-job-opportunities-push-factors-pull-factors",
+    section: "Q6", questionRef: "2023 CL Q6(b)(ii)",
+    questionText: "Are job opportunities push factors or pull factors?\nTick (✓) the correct box.\nPush factors\nPull factors",
+    questionChoices: ["Push factors","Pull factors"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "pull-factors", kind: "point", verbatim: "Pull factors", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q6-c", topicId: "jc-geography-3-1", conceptId: "jc-geography-when-people-move-live-new-place",
+    section: "Q6", questionRef: "2023 CL Q6(c)",
+    questionText: "When people move to live in a new place it can have an impact on the place they leave and the place they move to. Explain one impact of migration.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "One impact named 2m\nN2 + VP2 + VP2 + VP2\nImpact explained with 3 valid points @ 2m each\nAnswer can be based on an impact on a donor or receiver region.\nImpacts could include:\nBrain drain, population decline, urban sprawl, overcrowding, etc." },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 6, openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q7-a", topicId: "jc-geography-1-0", conceptId: "jc-geography-examine-diagram-showing-different-layers-earth",
+    section: "Q7", questionRef: "2023 CL Q7(a)",
+    questionText: "Examine the diagram showing the different layers of the earth.\nMatch each of the letters A, B, C and D with the term that best matches it in the table below.\nTerm\nInner core\nCrust\nOuter core\nMantle",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "inner-core", kind: "point", verbatim: "Inner core — B", marks: 2 },
+    { id: "crust", kind: "point", verbatim: "Crust — A", marks: 2 },
+    { id: "outer-core", kind: "point", verbatim: "Outer core — C", marks: 2 },
+    { id: "mantle", kind: "point", verbatim: "Mantle — D", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "DIAGRAM",
+          "title": "The layers of the earth",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.22,
+                            0.195,
+                            0.805,
+                            0.46
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q7-b-i", topicId: "jc-geography-1-0", conceptId: "jc-geography-terms-best-describes-volcano-has-not",
+    section: "Q7", questionRef: "2023 CL Q7(b)(i)",
+    questionText: "Which of the following terms best describes a volcano that has not erupted in a long time but may erupt again?\nTick (✓) the correct box.\nActive volcano\nDormant volcano\nExtinct volcano",
+    questionChoices: ["Active volcano","Dormant volcano","Extinct volcano"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "dormant-volcano", kind: "point", verbatim: "Dormant volcano", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q7-b-ii", topicId: "jc-geography-1-0", conceptId: "jc-geography-using-terms-volcano-formed-labelled-diagram",
+    section: "Q7", questionRef: "2023 CL Q7(b)(ii)",
+    questionText: "Using the terms in the box below, explain how a volcano is formed. Use a labelled diagram(s) to support your answer.\nVent\nMagma chamber\nCrater\nLayers of ash and rock\nLava",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 12, contextNote: "Explanation with 6 valid points @ 2m each\nVP2 + VP2 + VP2 + VP2 + VP2 + VP2 + DG2\nExplanation of formation of a volcano @ 12m.", openList: true, group: {"claimMax":6,"perOption":2,"perOptionSteps":[2,2,2,2,2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "labelled-diagram-2m-1m", kind: "criterion", verbatim: "Labelled diagram 2m (1m if no labels).", marks: 2, permittedMarks: [0,1,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q7-b-iii", topicId: "jc-geography-2-0", additionalTopicIds: ["jc-geography-1-0"], conceptId: "jc-geography-using-example-have-studied-discuss-impact",
+    section: "Q7", questionRef: "2023 CL Q7(b)(iii)",
+    questionText: "Using an example that you have studied, discuss one impact of volcanic activity.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "Impact of volcanic activity named 2m\nN2 + VP2 + VP2 + EV2\nDiscussion with two valid points @ 2m and example 2m\nImpacts of volcanic activity could include:\nGeothermal energy, increased fertility of soils, destruction of property, etc.\nExamples can be specific volcanoes or locations that have experienced volcanic activity including:\nMt Etna, Iceland, Hawaii, Mt St Helens, etc." },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
+    { id: "example", kind: "point", verbatim: "Example", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q8-a-i", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-1-3"], conceptId: "jc-geography-component-soil-has-highest-percentage",
+    section: "Q8", questionRef: "2023 CL Q8(a)(i)",
+    stem: "Study the pie chart below showing the composition of soil and answer each of the following questions.",
+    questionText: "Which component of soil has the highest percentage?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "mineral-matter", kind: "point", verbatim: "Mineral matter", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PIE CHART",
+          "title": "Soil Composition",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.227,
+                            0.442,
+                            0.847,
+                            0.657
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q8-a-ii", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-1-3"], conceptId: "jc-geography-calculate-x-percentage-humus-found-soil",
+    section: "Q8", questionRef: "2023 CL Q8(a)(ii)",
+    stem: "Study the pie chart below showing the composition of soil and answer each of the following questions.",
+    questionText: "Calculate X, the percentage of humus found in soil.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "5", kind: "point", verbatim: "5 (%)", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PIE CHART",
+          "title": "Soil Composition",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.227,
+                            0.442,
+                            0.847,
+                            0.657
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q8-a-iii", topicId: "jc-geography-1-3", conceptId: "jc-geography-vegetation-plants-influences-soil",
+    section: "Q8", questionRef: "2023 CL Q8(a)(iii)",
+    questionText: "Explain how vegetation (plants) influences soil.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 6, contextNote: "Influence of vegetation on soil explained in three valid points\nVP2 + VP2 + VP2\nInfluences of vegetation on soil could include reference to:\nPlant litter, prevention of soil erosion, leaching, etc.", openList: true, group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,2],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q8-b-i-ii", topicId: "jc-geography-1-2", additionalTopicIds: ["jc-geography-0-1"], conceptId: "jc-geography-i-at-location-example-fast-type",
+    section: "Q8", questionRef: "2023 CL Q8(b)(i)–(ii)",
+    stem: "Study the slopes shown on the two map extracts below and answer each of the following questions.",
+    questionText: "(i) At which location is an example of a fast type of mass movement most likely to occur?\nLocation A\nLocation B\n(ii) State briefly two reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "location-b", kind: "point", verbatim: "Location B", marks: 2 },
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "Two reasons briefly stated @ 2m each.\nN2 + N2\nReasons could include:\nThe contour lines are close together, no forestry or trees in Location B, etc." },
+    { id: "naming-2", kind: "point", verbatim: "Naming", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OS MAP",
+          "title": "Ordnance Survey map extracts: Location A and Location B",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.161,
+                            0.398,
+                            0.84,
+                            0.652
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q8-c-i", topicId: "jc-geography-2-2", additionalTopicIds: ["jc-geography-0-3"], conceptId: "jc-geography-types-primary-economic-activity-can-be",
+    section: "Q8", questionRef: "2023 CL Q8(c)(i)",
+    stem: "The photographs below were taken after a bogburst in Co. Leitrim in 2020 where tonnes of waterlogged peat flowed downhill. Primary economic activities in the area were greatly affected.",
+    questionText: "Name two types of primary economic activity that can be seen in the photographs above.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "types-primary-economic-activity", kind: "anyN", verbatim: "Two types of primary economic activity named @ 3m each.", marks: 6, openList: true, group: {"claimMax":2,"perOption":3,"options":[],"unlistedAnswersOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PHOTOGRAPHS",
+          "title": "After the bogburst in Co. Leitrim, 2020",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.089,
+                            0.122,
+                            0.904,
+                            0.369
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q8-c-ii", topicId: "jc-geography-1-2", conceptId: "jc-geography-effect-bogburst-had-landscape-photographs",
+    section: "Q8", questionRef: "2023 CL Q8(c)(ii)",
+    stem: "The photographs below were taken after a bogburst in Co. Leitrim in 2020 where tonnes of waterlogged peat flowed downhill. Primary economic activities in the area were greatly affected.",
+    questionText: "Describe one effect that the bogburst had on the landscape shown in the photographs.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "One effect named with 2 valid points\nN2 + VP2 + VP2\nEffects could include:\nDestruction of farmland, blocked roads, etc." },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,2],"options":[],"responseSlotsOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PHOTOGRAPHS",
+          "title": "After the bogburst in Co. Leitrim, 2020",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.089,
+                            0.122,
+                            0.904,
+                            0.369
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q9-a-i", topicId: "jc-geography-1-1", conceptId: "jc-geography-insert-category-rock-list-into-table",
+    section: "Q9", questionRef: "2023 CL Q9(a)(i)",
+    questionText: "Insert the correct category of rock from the list below into the table for each rock type.\nIgneous\nSedimentary\nMetamorphic.\nRock Type\nLimestone\nMarble\nBasalt",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "limestone", kind: "point", verbatim: "Limestone — Sedimentary", marks: 3, contextNote: "Each category inserted correctly for 3m each." },
+    { id: "marble", kind: "point", verbatim: "Marble — Metamorphic", marks: 3 },
+    { id: "basalt", kind: "point", verbatim: "Basalt — Igneous", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q9-a-ii", topicId: "jc-geography-1-1", conceptId: "jc-geography-location-ireland-where-each-rock-type",
+    section: "Q9", questionRef: "2023 CL Q9(a)(ii)",
+    questionText: "Name a location in Ireland where each rock type named below can be found.\nLimestone\nMarble\nBasalt",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "valid-location-each-rock", kind: "criterion", verbatim: "Valid location for each rock type @ 2m each", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"limestone","verbatim":"Limestone","marks":2,"permittedMarks":[0,2]},{"id":"marble","verbatim":"Marble","marks":2,"permittedMarks":[0,2]},{"id":"basalt","verbatim":"Basalt","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q9-b-i", topicId: "jc-geography-2-1", conceptId: "jc-geography-location-have-studied-where-rocks-exploited",
+    section: "Q9", questionRef: "2023 CL Q9(b)(i)",
+    stem: "Rocks can be exploited in different ways and this exploitation can have many impacts.",
+    questionText: "Name one location that you have studied where rocks are exploited and state how rocks are being exploited at this location.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "Any valid example of a location stated for 2 marks.\nN2 + EV2\nValid statement on how rocks are being exploited at this location for 2 marks.\nExamples could include:\nTara Mines where zinc and lead are dug underground, Irish Cement in Platin where there are limestone quarries, etc." },
+    { id: "evidence", kind: "point", verbatim: "Evidence", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PHOTOGRAPHS",
+          "title": "Rocks being exploited",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.089,
+                            0.523,
+                            0.911,
+                            0.695
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q9-b-ii", topicId: "jc-geography-2-1", conceptId: "jc-geography-economic-environmental-impact-exploiting-rocks",
+    section: "Q9", questionRef: "2023 CL Q9(b)(ii)",
+    questionText: "Explain one economic and one environmental impact of exploiting rocks.\nEconomic Impact:\nEnvironmental Impact:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "naming", kind: "point", verbatim: "Naming", marks: 2, contextNote: "Two impacts explained @ 4m each\n(N2 + VP2) + (N2 + VP2)\nFor each impact named 2m and explanation with one valid point\nExamples of economic impacts could include:\nJobs are created, improved roads in the area, etc.\nExamples of environmental impacts could include:\nNoise pollution, water pollution, harmful emissions produced from extraction, etc." },
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"perOptionSteps":[2],"options":[],"responseSlotsOnly":true} },
+    { id: "naming-2", kind: "point", verbatim: "Naming", marks: 2 },
+    { id: "valid-point-2", kind: "anyN", verbatim: "Valid point", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"perOptionSteps":[2],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q9-c-i", topicId: "jc-geography-1-2", additionalTopicIds: ["jc-geography-1-1"], conceptId: "jc-geography-each-features-labelled-b-c",
+    section: "Q9", questionRef: "2023 CL Q9(c)(i)",
+    stem: "Study the diagram below which shows some of the features that are found in a limestone landscape and answer each of the following questions.",
+    questionText: "Name each of the features labelled A, B and C.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "point", kind: "point", verbatim: "A — Stalactite", marks: 3, contextNote: "Each feature labelled correctly for 3m each." },
+    { id: "b", kind: "point", verbatim: "B — Stalagmite", marks: 3 },
+    { id: "c", kind: "point", verbatim: "C — Pillar/column", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "DIAGRAM",
+          "title": "Features of a limestone landscape",
+          "pages": [
+                25
+          ],
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0.255,
+                            0.537,
+                            0.743,
+                            0.741
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q9-c-ii", topicId: "jc-geography-1-2", additionalTopicIds: ["jc-geography-1-1"], conceptId: "jc-geography-surface-features-can-be-found-karst",
+    section: "Q9", questionRef: "2023 CL Q9(c)(ii)",
+    questionText: "Name two surface features that can be found in karst landscapes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "any-valid-surface-features", kind: "anyN", verbatim: "Any two valid surface features for 3m each", marks: 6, contextNote: "Examples could include:", openList: true, group: {"claimMax":2,"perOption":3,"options":["Grikes","clints","swallow holes"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q9-c-iii", topicId: "jc-geography-1-2", conceptId: "jc-geography-process-leads-development-karst-landscape-carbonation",
+    section: "Q9", questionRef: "2023 CL Q9(c)(iii)",
+    questionText: "One process that leads to the development of a karst landscape is carbonation. What type of weathering is carbonation?\nTick (✓) the correct box.\nChemical\nMechanical",
+    questionChoices: ["Chemical","Mechanical"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "chemical", kind: "point", verbatim: "Chemical", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2023 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2023-cl-q9-c-iv", topicId: "jc-geography-1-2", conceptId: "jc-geography-limestone-rock-weathered-process-carbonation",
+    section: "Q9", questionRef: "2023 CL Q9(c)(iv)",
+    questionText: "Explain how limestone rock is weathered by the process of carbonation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "valid-point", kind: "anyN", verbatim: "Valid point", marks: 8, contextNote: "Explanation of the process of carbonation with 4 valid points\nVP2 + VP2 + VP2 + VP2", openList: true, group: {"claimMax":4,"perOption":2,"perOptionSteps":[2,2,2,2],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
 ];

@@ -140,6 +140,13 @@ def slug(text, words=6):
 
 
 def sheet_size(year, fileid):
+    # A sheet printed as a picture (2023's map, JC005CLP003EV.jpg) carries its extension, and its box is in its own
+    # pixels (fitz would give the jpg at 96 dpi, three quarters of them).
+    if os.path.splitext(fileid)[1]:
+        from PIL import Image
+        Image.MAX_IMAGE_PIXELS = None
+        with Image.open(os.path.join(CORPUS, str(year), fileid)) as im:
+            return im.size
     with fitz.open(os.path.join(CORPUS, str(year), f'{fileid}.pdf')) as doc:
         r = doc[0].rect
     return r.width, r.height
@@ -366,8 +373,10 @@ def build(year, only=None):
         if opts is not None:
             # The scheme's answer must be one of the options, or, where the scheme words it differently (2025
             # Q7(b)(iv): "3-6 mm" for the printed "3 mm – 6 mm"), the option named in `chosen`.
+            # A tick whose scheme marks only the justification, either box (2023 Q3(b)(iv): "Answer can reference
+            # population rise or population fall, or both"), has buttons and no answer among them (`either`).
             pick = spec.get('chosen') or rows[0]['verbatim']
-            if len(rows) != 1 or len(opts) < 2 or pick not in opts:
+            if len(rows) != 1 or len(opts) < 2 or (pick not in opts and not spec.get('either')):
                 refusals.append(f'{cid}: tick options {opts} do not hold the answer {pick}')
             card['questionChoices'] = opts
         elif len(rows) == 1 and re.search(r'tick(?:ing)? \(✓\)', qtext + '\n' + '\n'.join(stem), re.I):
