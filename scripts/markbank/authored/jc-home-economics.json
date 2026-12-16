@@ -4972,5 +4972,2585 @@
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-16"
   }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q1-i",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(i)",
+  "topicId": "jc-home-economics-3-7",
+  "conceptId": "jc-home-economics-identify-harmful-effect-plastic-waste",
+  "questionText": "Identify one harmful effect of plastic waste.",
+  "stem": "‘74% of households rate plastic waste as a very important environmental concern.’ (CSO, 2021)",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1-identified-harmful-effect",
+    "kind": "criterion",
+    "verbatim": "1 identified harmful effect of plastic waste",
+    "marks": 2,
+    "contextNote": "Litter, chokes wildlife, forms microplastics in oceans harming marine life, produces toxins as it breaks down- damages soil- pollutes groundwater, etc.",
+    "permittedMarks": [
+     0,
+     2
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q1-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(ii)",
+  "topicId": "jc-home-economics-3-8",
+  "conceptId": "jc-home-economics-outline-different-ways-households-can-reduce",
+  "questionText": "Outline two different ways households can reduce plastic waste.",
+  "stem": "‘74% of households rate plastic waste as a very important environmental concern.’ (CSO, 2021)",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-outlined-ways-households",
+    "kind": "criterion",
+    "verbatim": "2 outlined ways households can reduce plastic waste",
+    "marks": 6,
+    "contextNote": "Buy products loose, choose products packaged in paper/glass/ cardboard, use reusable water/coffee cup/ water bottle, re-use plastic containers/boxes, recycle plastic bottles/ packaging, etc.\nuse non-plastic items versions of items e.g. toothbrushes/ straws, use cling film alternatives- fabric/silicone/ceramic lids, etc, choose product refills, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "parts": [
+     {
+      "id": "way-1",
+      "verbatim": "Way 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "way-2",
+      "verbatim": "Way 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q10",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2024 CL Q10",
+  "topicId": "jc-home-economics-4-7",
+  "conceptId": "jc-home-economics-adjust-care-label-instructions-make-caring",
+  "questionText": "We can make environmentally friendly choices when caring for textile items.\nThese care label instructions are found on a white towel.\nExplain how to adjust the care label instructions to make caring for the towel more environmentally friendly.\nRefer to two of the care label instructions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Care label",
+   "title": "Care label: the towel's care label printed with Question 10",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.292,
+      0.481,
+      0.707,
+      0.608
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Home Economics 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-adjustments-different-instructions",
+    "kind": "criterion",
+    "verbatim": "2 adjustments of two different instructions on the label",
+    "marks": 8,
+    "contextNote": "reduce washing temperature from 40°C, to 15°C - 30°C, do not bleach-damages environment, do not tumble dry, air dry, line dry, avoid ironing/ reduce ironing temperature-from medium to low, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "adjustment-1",
+      "verbatim": "Adjustment 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "adjustment-2",
+      "verbatim": "Adjustment 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-4-9"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q11-a-i",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2024 CL Q11(a)(i)",
+  "topicId": "jc-home-economics-2-15",
+  "conceptId": "jc-home-economics-discuss-benefits-using-local-seasonal-foods",
+  "questionText": "Discuss three benefits of using local seasonal foods in meals.",
+  "stem": "The Nolan family enjoyed a day out at the Reduce and Reuse Together Festival. They attended a cookery demonstration, a creative textiles workshop and a talk on reducing energy costs at home.\nA cookery demonstration at the festival featured local seasonal foods.",
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "3-discussed-benefits",
+    "kind": "criterion",
+    "verbatim": "3 discussed benefits",
+    "marks": 15,
+    "contextNote": "Local seasonal foods may be fresher, seasonal foods have better flavour, seasonal foods may be more nutritious, may be cheaper, less environmental impact/lower carbon footprint -less transport emissions/ air miles, builds local economy/jobs, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     12,
+     15
+    ],
+    "parts": [
+     {
+      "id": "benefit-1",
+      "verbatim": "Benefit 1",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     },
+     {
+      "id": "benefit-2",
+      "verbatim": "Benefit 2",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     },
+     {
+      "id": "benefit-3",
+      "verbatim": "Benefit 3",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-2-16"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q11-a-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2024 CL Q11(a)(ii)",
+  "topicId": "jc-home-economics-2-19",
+  "conceptId": "jc-home-economics-information-symbol-found-food-packaging-gives",
+  "questionText": "Describe the information this symbol found on food packaging gives to a consumer.",
+  "stem": "The Nolan family enjoyed a day out at the Reduce and Reuse Together Festival. They attended a cookery demonstration, a creative textiles workshop and a talk on reducing energy costs at home.\nA cookery demonstration at the festival featured local seasonal foods.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Symbol",
+   "title": "Symbol: the food packaging symbol printed with part (a)(ii)",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.166,
+      0.088,
+      0.309,
+      0.224
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Home Economics 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1-piece-information",
+    "kind": "criterion",
+    "verbatim": "1 piece of information",
+    "marks": 3,
+    "contextNote": "Food is produced under the Bord Bia origin Ireland quality assurance scheme,\nFood is good quality, food is safe, food is traceable, food is produced in Ireland, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q11-b-i",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2024 CL Q11(b)(i)",
+  "topicId": "jc-home-economics-2-5",
+  "conceptId": "jc-home-economics-analyse-different-hygiene-guidelines-should-be",
+  "questionText": "Analyse four different hygiene guidelines that should be followed to reduce the risk of food poisoning.",
+  "stem": "The Nolan family enjoyed a day out at the Reduce and Reuse Together Festival. They attended a cookery demonstration, a creative textiles workshop and a talk on reducing energy costs at home.",
+  "kind": "question",
+  "totalMarks": 16,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "4-different-analysed-hygiene",
+    "kind": "criterion",
+    "verbatim": "4 different analysed hygiene guidelines",
+    "marks": 16,
+    "contextNote": "Personal Hygiene-wash hands regularly, cover cuts, tie back hair, wear gloves as appropriate,\nKitchen hygiene-keep kitchen floors/surfaces/ bins clean and disinfect as necessary, wash / disinfect kitchen cloths regularly,\nstore foods at the correct temperature-cold foods in fridge, hot foods above the danger zone temperature,\ncook foods thoroughly, check for traces of pink, use of temperature probe/ food thermometer,\nfollow rules re defrosting/ cooking frozen foods,\nprotect foods from insects/flies/pets, etc",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14,
+     16
+    ],
+    "parts": [
+     {
+      "id": "guideline-1",
+      "verbatim": "Guideline 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "guideline-2",
+      "verbatim": "Guideline 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "guideline-3",
+      "verbatim": "Guideline 3",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "guideline-4",
+      "verbatim": "Guideline 4",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q11-b-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2024 CL Q11(b)(ii)",
+  "topicId": "jc-home-economics-2-5",
+  "conceptId": "jc-home-economics-groups-people-who-most-at-risk",
+  "questionText": "Name two groups of people who are most at risk from food poisoning.\nSuggest why these groups of people are more at risk.",
+  "stem": "The Nolan family enjoyed a day out at the Reduce and Reuse Together Festival. They attended a cookery demonstration, a creative textiles workshop and a talk on reducing energy costs at home.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-groups-people-most",
+    "kind": "criterion",
+    "verbatim": "2 groups of people most at risk of food poisoning",
+    "marks": 6,
+    "contextNote": "Pregnant women, elderly, infants/small children, those with weakened immune system, etc.",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ],
+    "parts": [
+     {
+      "id": "group-1",
+      "verbatim": "Group 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       3
+      ]
+     },
+     {
+      "id": "group-2",
+      "verbatim": "Group 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "id": "1-suggested-reason",
+    "kind": "criterion",
+    "verbatim": "1 suggested reason",
+    "marks": 2,
+    "contextNote": "Less able to fight off food poisoning bacterial infection, likely to be made more unwell if they ingest food poisoning bacteria, food poisoning bacteria can impact on an unborn baby, etc.",
+    "permittedMarks": [
+     0,
+     2
+    ]
+   }
+  ],
+  "schemePages": [
+   7,
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q11-c",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2024 CL Q11(c)",
+  "topicId": "jc-home-economics-3-8",
+  "conceptId": "jc-home-economics-devise-five-different-strategies-family-could",
+  "questionText": "Devise five different strategies that a family could use to reduce energy costs in the home.",
+  "stem": "The Nolan family enjoyed a day out at the Reduce and Reuse Together Festival. They attended a cookery demonstration, a creative textiles workshop and a talk on reducing energy costs at home.",
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "5-different-strategies-reduce",
+    "kind": "criterion",
+    "verbatim": "5 different strategies to reduce energy costs",
+    "marks": 15,
+    "contextNote": "Switch off lights, appliances, electronics on standby when not in use, use eco settings/ energy saving programmes on washing machines/ dishwashers, wash clothes on cold, use air fryers/microwaves instead of oven, use toasters instead of the grill, replace lighting with eco versions/use led bulbs, etc.\nboil only the water you need in the kettle, service boilers/ heating systems regularly, use night saver electricity, turn down thermostat controls, turn off radiators in unused rooms/turn off heating when not at home/use apps to manage home heating, avoid tumble drying clothes, insulate to reduce heat loss/save money on heating costs, use night-saver electricity, generate own electricity/solar panels, home wind turbines, etc\nshop around/change energy provider to get best energy price rate, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "parts": [
+     {
+      "id": "strategy-1",
+      "verbatim": "Strategy 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "strategy-2",
+      "verbatim": "Strategy 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "strategy-3",
+      "verbatim": "Strategy 3",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "strategy-4",
+      "verbatim": "Strategy 4",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "strategy-5",
+      "verbatim": "Strategy 5",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q11-d-i",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2024 CL Q11(d)(i)",
+  "topicId": "jc-home-economics-4-1",
+  "conceptId": "jc-home-economics-sewing-machine-stitch-shown",
+  "questionText": "Name the sewing machine stitch shown.",
+  "stem": "The Nolan family enjoyed a day out at the Reduce and Reuse Together Festival. They attended a cookery demonstration, a creative textiles workshop and a talk on reducing energy costs at home.\nAt the textiles workshop, the family members learned how to use a sewing machine.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Stitch",
+   "title": "Stitch: the sewing machine stitch printed with part (d)(i)",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.608,
+      0.2,
+      0.909,
+      0.242
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Home Economics 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "zig-zag-stitch",
+    "kind": "criterion",
+    "verbatim": "Zig-zag stitch",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     5
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q11-d-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2024 CL Q11(d)(ii)",
+  "topicId": "jc-home-economics-4-1",
+  "conceptId": "jc-home-economics-guidelines-should-be-followed-when-using",
+  "questionText": "Explain three guidelines that should be followed when using a sewing machine.",
+  "stem": "The Nolan family enjoyed a day out at the Reduce and Reuse Together Festival. They attended a cookery demonstration, a creative textiles workshop and a talk on reducing energy costs at home.\nAt the textiles workshop, the family members learned how to use a sewing machine.",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "3-explained-guidelines",
+    "kind": "criterion",
+    "verbatim": "3 explained guidelines",
+    "marks": 12,
+    "contextNote": "Follow manufacturer’s instructions\nensure machine is threaded correctly, use good quality thread, avoid pushing/ pulling fabric through the machine\nensure needle is inserted correctly, accept a safety point, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12
+    ],
+    "parts": [
+     {
+      "id": "guideline-1",
+      "verbatim": "Guideline 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "guideline-2",
+      "verbatim": "Guideline 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "guideline-3",
+      "verbatim": "Guideline 3",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-4-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q11-e",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2024 CL Q11(e)",
+  "topicId": "jc-home-economics-3-3",
+  "conceptId": "jc-home-economics-family-days-out-can-strengthen-family",
+  "questionText": "Describe how family days out can strengthen family relationships.",
+  "stem": "The Nolan family enjoyed a day out at the Reduce and Reuse Together Festival. They attended a cookery demonstration, a creative textiles workshop and a talk on reducing energy costs at home.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1-described-point",
+    "kind": "criterion",
+    "verbatim": "1 described point",
+    "marks": 6,
+    "contextNote": "Time together builds bonds, encourages communication, provides an opportunity to build memories, etc.",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q12-a",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2024 CL Q12(a)",
+  "topicId": "jc-home-economics-2-8",
+  "conceptId": "jc-home-economics-discuss-healthy-diet-exercise-spending-time",
+  "questionText": "Discuss how a healthy diet, exercise and spending time with friends and family contribute to good health in older people.",
+  "stem": "Diet, exercise and spending time with friends and family are among the elements of a healthy lifestyle that contribute to good health.",
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "healthy-diet",
+    "kind": "criterion",
+    "verbatim": "Healthy diet",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "exercise",
+    "kind": "criterion",
+    "verbatim": "Exercise",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "id": "spending-time-friends-family",
+    "kind": "criterion",
+    "verbatim": "Spending time with friends and family",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     2,
+     5
+    ]
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-2-12"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q12-b-i",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2024 CL Q12(b)(i)",
+  "topicId": "jc-home-economics-2-12",
+  "conceptId": "jc-home-economics-menu-below-has-been-designed-meet",
+  "questionText": "The menu below has been designed to meet the needs of an older person.\nAnalyse this menu and explain how the menu meets the nutritional and dietary needs of an older person. Give four different points.",
+  "stem": "Diet, exercise and spending time with friends and family are among the elements of a healthy lifestyle that contribute to good health.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Menu",
+   "title": "Menu: the menu printed with part (b)(i)",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.138,
+      0.099,
+      0.882,
+      0.35
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Home Economics 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 16,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "4-points-related-menu",
+    "kind": "criterion",
+    "verbatim": "4 points related to menu and correctly explained",
+    "marks": 16,
+    "contextNote": "One nutritional point and one dietary point and any two others.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14,
+     16
+    ],
+    "parts": [
+     {
+      "id": "point-1",
+      "verbatim": "Point 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-2",
+      "verbatim": "Point 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-3",
+      "verbatim": "Point 3",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-4",
+      "verbatim": "Point 4",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-2-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q12-b-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2024 CL Q12(b)(ii)",
+  "topicId": "jc-home-economics-2-12",
+  "conceptId": "jc-home-economics-outline-advantages-including-frozen-vegetables-diet",
+  "questionText": "Outline three advantages of including frozen vegetables in the diet of older people.",
+  "stem": "Diet, exercise and spending time with friends and family are among the elements of a healthy lifestyle that contribute to good health.",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "3-advantages",
+    "kind": "criterion",
+    "verbatim": "3 advantages",
+    "marks": 12,
+    "contextNote": "Little preparation required, freezing as a method of processing-retains nutrients in vegetables, fast to cook, easy to portion, easy to store, variety of vegetables available, good value/relatively cheap, nutritious, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12
+    ],
+    "parts": [
+     {
+      "id": "advantage-1",
+      "verbatim": "Advantage 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "advantage-2",
+      "verbatim": "Advantage 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "advantage-3",
+      "verbatim": "Advantage 3",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-2-18"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q12-b-iii",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2024 CL Q12(b)(iii)",
+  "topicId": "jc-home-economics-2-4",
+  "conceptId": "jc-home-economics-identify-vegetable-dishes-could-be-made",
+  "questionText": "Identify two vegetable dishes that could be made using frozen vegetables.",
+  "stem": "Diet, exercise and spending time with friends and family are among the elements of a healthy lifestyle that contribute to good health.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-dishes",
+    "kind": "criterion",
+    "verbatim": "2 dishes",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "parts": [
+     {
+      "id": "dish-1",
+      "verbatim": "Dish 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "dish-2",
+      "verbatim": "Dish 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q12-c",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2024 CL Q12(c)",
+  "topicId": "jc-home-economics-2-8",
+  "conceptId": "jc-home-economics-suggest-different-ways-older-person-could",
+  "questionText": "Suggest three different ways an older person could increase their daily physical activity.",
+  "stem": "Diet, exercise and spending time with friends and family are among the elements of a healthy lifestyle that contribute to good health.",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "3-ways-increase-daily",
+    "kind": "criterion",
+    "verbatim": "3 ways to increase daily physical activity",
+    "marks": 9,
+    "contextNote": "Walk to the shops, gardening, housework, meet friends for a walk, join a fitness class/ active group, spend time in light active play when childminding, park in car parks- furthest away from shop entrance, if travelling on a bus, get off a stop early, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "parts": [
+     {
+      "id": "way-1",
+      "verbatim": "Way 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "way-2",
+      "verbatim": "Way 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "way-3",
+      "verbatim": "Way 3",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q12-d",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2024 CL Q12(d)",
+  "topicId": "jc-home-economics-3-2",
+  "conceptId": "jc-home-economics-discuss-aspects-grandparents-role-family",
+  "questionText": "Discuss two aspects of a grandparent’s role in the family.",
+  "stem": "Diet, exercise and spending time with friends and family are among the elements of a healthy lifestyle that contribute to good health.",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-discussed-aspects-grandparents",
+    "kind": "criterion",
+    "verbatim": "2 discussed aspects of a grandparent’s role",
+    "marks": 10,
+    "contextNote": "Childminding, providing love and support, wisdom offering advice, financial contribution, passing on skills, can be primary carers, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     10
+    ],
+    "parts": [
+     {
+      "id": "aspect-1",
+      "verbatim": "Aspect 1",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     },
+     {
+      "id": "aspect-2",
+      "verbatim": "Aspect 2",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q12-e",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2024 CL Q12(e)",
+  "topicId": "jc-home-economics-4-5",
+  "conceptId": "jc-home-economics-benefits-taking-part-textile-craft-work",
+  "questionText": "Creative Ireland hold annual craft project events.\nExplain three benefits of taking part in textile craft work.",
+  "stem": "Diet, exercise and spending time with friends and family are among the elements of a healthy lifestyle that contribute to good health.",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "3-benefits-taking-part",
+    "kind": "criterion",
+    "verbatim": "3 benefits of taking part in textile craft work",
+    "marks": 12,
+    "contextNote": "Relaxing/absorbing/reduces stress/good for mental health, group /community craft classes /projects- develop communication skills/ can offer opportunity to meet others, feeling of accomplishment, builds craft skills/motor skills, allows for creativity/self-expression, textile craft items can be used as home décor pieces, can help to use waste textiles, saves money, keeps traditional crafts alive, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12
+    ],
+    "parts": [
+     {
+      "id": "benefit-1",
+      "verbatim": "Benefit 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "benefit-2",
+      "verbatim": "Benefit 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "benefit-3",
+      "verbatim": "Benefit 3",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q13-a-i",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2024 CL Q13(a)(i)",
+  "topicId": "jc-home-economics-3-10",
+  "conceptId": "jc-home-economics-outline-shopping-guidelines-follow-ensure-making",
+  "questionText": "You would like to purchase new running shoes for the fun run.\nOutline three shopping guidelines to follow to ensure you are making an informed and responsible choice.",
+  "stem": "Your school community is organising a fun run for Diabetes Ireland.",
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "3-shopping-guidelines-follow",
+    "kind": "criterion",
+    "verbatim": "3 shopping guidelines to follow when purchasing the runners",
+    "marks": 15,
+    "contextNote": "Consider your budget, shop around, evaluate your needs/wants, consider suitability for purpose, consider brand/ quality, try on to evaluate the comfort level, read customer feedback/reviews, ask for/listen to recommendations from others, consider the balance between quality/cost and value for money, consider environment/ ethical factors related to the materials, production, etc\ndetermine/read the returns/ refund policy, keep the receipt, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     12,
+     15
+    ],
+    "parts": [
+     {
+      "id": "guideline-1",
+      "verbatim": "Guideline 1",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     },
+     {
+      "id": "guideline-2",
+      "verbatim": "Guideline 2",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     },
+     {
+      "id": "guideline-3",
+      "verbatim": "Guideline 3",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-3-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q13-a-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2024 CL Q13(a)(ii)",
+  "topicId": "jc-home-economics-3-12",
+  "conceptId": "jc-home-economics-role-competition-consumer-protection-commission",
+  "questionText": "Describe the role of the Competition and Consumer Protection Commission.",
+  "stem": "Your school community is organising a fun run for Diabetes Ireland.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-described-points-re",
+    "kind": "criterion",
+    "verbatim": "2 described points re. role",
+    "marks": 6,
+    "contextNote": "Enforces consumer law, enforces product safety legislation, provides consumer information/consumer helpline/website/ public awareness campaigns\nenforces competition law, assesses effects of company mergers, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "parts": [
+     {
+      "id": "point-1",
+      "verbatim": "Point 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "point-2",
+      "verbatim": "Point 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q13-b",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2024 CL Q13(b)",
+  "topicId": "jc-home-economics-2-9",
+  "conceptId": "jc-home-economics-each-snack-meets-healthy-eating-guidelines",
+  "questionText": "Food stalls will sell snacks on the day of the fun run.\nKeeping the healthy eating guidelines in mind, recommend two healthy snacks that could be sold from a food stall.\nExplain how each snack meets the healthy eating guidelines.",
+  "stem": "Your school community is organising a fun run for Diabetes Ireland.",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-healthy-snacks-named",
+    "kind": "criterion",
+    "verbatim": "2 healthy snacks named",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ],
+    "parts": [
+     {
+      "id": "snack-1",
+      "verbatim": "Snack 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       3
+      ]
+     },
+     {
+      "id": "snack-2",
+      "verbatim": "Snack 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2-explanations-snack-meets",
+    "kind": "criterion",
+    "verbatim": "2 explanations of how the snack meets the healthy eating guidelines",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "parts": [
+     {
+      "id": "explanation-1",
+      "verbatim": "Explanation 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "explanation-2",
+      "verbatim": "Explanation 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-2-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q13-c-i",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2024 CL Q13(c)(i)",
+  "topicId": "jc-home-economics-2-13",
+  "conceptId": "jc-home-economics-outline-some-people-may-be-at",
+  "questionText": "Outline why some people may be at risk of developing diabetes.\nGive two points.",
+  "stem": "Your school community is organising a fun run for Diabetes Ireland.\nThe number of people in Ireland with diabetes is growing rapidly.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-reasons-some-people",
+    "kind": "criterion",
+    "verbatim": "2 reasons why some people may be at risk of developing diabetes",
+    "marks": 8,
+    "contextNote": "Being obese/overweight adds to the risk of diabetes, inability to use the insulin produced correctly, pregnancy related/-gestational diabetes, location of excess body fat, dietary considerations, inability to make insulin/insufficient insulin, genetic reasons, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "reason-1",
+      "verbatim": "Reason 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "reason-2",
+      "verbatim": "Reason 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q13-c-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2024 CL Q13(c)(ii)",
+  "topicId": "jc-home-economics-2-13",
+  "conceptId": "jc-home-economics-guidelines-follow-when-planning-meals-person",
+  "questionText": "Describe two guidelines to follow when planning meals for a person with diabetes.",
+  "stem": "Your school community is organising a fun run for Diabetes Ireland.\nThe number of people in Ireland with diabetes is growing rapidly.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-described-guidelines",
+    "kind": "criterion",
+    "verbatim": "2 described guidelines",
+    "marks": 8,
+    "contextNote": "Eat a healthy balanced diet, eat regular meals and do not skip meals, manage /avoid sugary food intake, choose high fibre carbohydrate foods, choose low GI carbohydrate foods, avoid high fat foods, choose low fat cooking methods, avoid high salt foods, etc,",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "guideline-1",
+      "verbatim": "Guideline 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "guideline-2",
+      "verbatim": "Guideline 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q13-c-iii",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2024 CL Q13(c)(iii)",
+  "topicId": "jc-home-economics-2-19",
+  "conceptId": "jc-home-economics-person-would-information-found-food-labels",
+  "questionText": "Explain how a person would use the information found on food labels to help them when selecting food products.\nGive four different points.",
+  "stem": "Your school community is organising a fun run for Diabetes Ireland.\nThe number of people in Ireland with diabetes is growing rapidly.",
+  "kind": "question",
+  "totalMarks": 16,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "4-explained-points",
+    "kind": "criterion",
+    "verbatim": "4 explained points",
+    "marks": 16,
+    "contextNote": "Nutritional content- meeting a person’s nutritional needs, Ingredients, allergy warnings, food intolerances, calorie content, portion size/ number of servings in packet,\ninfo. re reference intake (RI)\ninfo. re. recommended portion size/number as applicable to the general population,\ninformation presented in traffic light format, use-by /best before date, fair trade symbol, country of origin, organic, packaging recycling symbols, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14,
+     16
+    ],
+    "parts": [
+     {
+      "id": "point-1",
+      "verbatim": "Point 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-2",
+      "verbatim": "Point 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-3",
+      "verbatim": "Point 3",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-4",
+      "verbatim": "Point 4",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q13-d",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2024 CL Q13(d)",
+  "topicId": "jc-home-economics-4-6",
+  "conceptId": "jc-home-economics-sketch-label-would-upcycle-item-make",
+  "questionText": "You have been asked to make a banner for the fun run by upcycling an old textile item.\nSketch, label and describe how you would upcycle the item to make the banner.\nInclude reference to colour and sewing techniques/stitches you would use.",
+  "stem": "Your school community is organising a fun run for Diabetes Ireland.",
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "sketch",
+    "kind": "criterion",
+    "verbatim": "Sketch",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "label",
+    "kind": "criterion",
+    "verbatim": "label",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "ref-colour-can-be",
+    "kind": "criterion",
+    "verbatim": "ref to colour – can be visible on the diagram",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "sewing-techniques-stitches",
+    "kind": "criterion",
+    "verbatim": "sewing techniques/stitches",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "id": "other-point",
+    "kind": "criterion",
+    "verbatim": "one other point",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-4-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q2",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2",
+  "topicId": "jc-home-economics-3-13",
+  "conceptId": "jc-home-economics-advantage-disadvantage-buying-goods-credit",
+  "questionText": "Describe one advantage and one disadvantage of buying goods on credit.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1-described-advantage-buying",
+    "kind": "criterion",
+    "verbatim": "1 described advantage of buying goods on credit",
+    "marks": 4,
+    "contextNote": "use of goods immediately, allows credit profile (credit rating) to be created, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "1-identified-disadvantage-buying",
+    "kind": "criterion",
+    "verbatim": "1 identified disadvantage of buying goods on credit",
+    "marks": 4,
+    "contextNote": "higher cost- added interest, encourages impulse buying, may lead to debt problems, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-3-10"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q3",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3",
+  "topicId": "jc-home-economics-3-6",
+  "conceptId": "jc-home-economics-indicate-tick-whether-each-statement-relation",
+  "questionText": "Indicate with a tick (✓) whether each statement in relation to room design is true or false.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Room design",
+   "title": "Room design: the table printed with Question 3",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.131,
+      0.221,
+      0.907,
+      0.381
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Home Economics 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "good-lighting-needed-prevent",
+    "kind": "point",
+    "verbatim": "Good lighting is needed to prevent eyestrain and accidents — True",
+    "marks": 2
+   },
+   {
+    "id": "green-primary-colour",
+    "kind": "point",
+    "verbatim": "Green is a primary colour — False",
+    "marks": 2
+   },
+   {
+    "id": "feature-wall-adds-emphasis",
+    "kind": "point",
+    "verbatim": "A feature wall adds emphasis to a room — True",
+    "marks": 2
+   },
+   {
+    "id": "cool-colours-work-very",
+    "kind": "point",
+    "verbatim": "Cool colours work very well in north facing rooms — False",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q4",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4",
+  "topicId": "jc-home-economics-3-9",
+  "conceptId": "jc-home-economics-discuss-overuse-internet-could-affect-social",
+  "questionText": "‘Children say using the internet is better than playing with friends.’ (The Irish Times, June 2021)\nDiscuss how the overuse of the internet could affect the social and physical development of children.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1-discussed-effect-social",
+    "kind": "criterion",
+    "verbatim": "1 discussed effect on social development",
+    "marks": 4,
+    "contextNote": "Less developed social skills, fewer non-virtual friends, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "1-discussed-effect-physical",
+    "kind": "criterion",
+    "verbatim": "1 discussed effect on physical development",
+    "marks": 4,
+    "contextNote": "Less developed motor skills, reduced physical fitness, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-3-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q5",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2024 CL Q5",
+  "topicId": "jc-home-economics-2-12",
+  "conceptId": "jc-home-economics-recommend-guidelines-should-be-followed-when",
+  "questionText": "Recommend two guidelines that should be followed when planning meals for toddlers.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-guidelines",
+    "kind": "criterion",
+    "verbatim": "2 guidelines",
+    "marks": 8,
+    "contextNote": "Choose nutritious foods, finger foods, appropriate portion /amount size, Choose colourful attractive foods, special diets, food pyramid, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "guideline-1",
+      "verbatim": "Guideline 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "guideline-2",
+      "verbatim": "Guideline 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-2-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q6",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2024 CL Q6",
+  "topicId": "jc-home-economics-2-11",
+  "conceptId": "jc-home-economics-indicate-tick-whether-each-statement-relation",
+  "questionText": "Indicate with a tick (✓) whether each statement in relation to digestion is true or false.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Digestion",
+   "title": "Digestion: the drawing and table printed with Question 6",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.134,
+      0.625,
+      0.895,
+      0.81
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Home Economics 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "physical-digestion-happens-mouth",
+    "kind": "point",
+    "verbatim": "Physical digestion happens in the mouth — True",
+    "marks": 2
+   },
+   {
+    "id": "acid-stomach-helps-kill",
+    "kind": "point",
+    "verbatim": "Acid in the stomach helps to kill bacteria — True",
+    "marks": 2
+   },
+   {
+    "id": "vitamin-b-made-small",
+    "kind": "point",
+    "verbatim": "Vitamin B is made in the small intestine — False",
+    "marks": 2
+   },
+   {
+    "id": "water-absorbed-large-intestine",
+    "kind": "point",
+    "verbatim": "Water is absorbed in the large intestine — True",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q7",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2024 CL Q7",
+  "topicId": "jc-home-economics-2-17",
+  "conceptId": "jc-home-economics-using-butter-baked-product-affects-nutrition",
+  "questionText": "Explain how using butter in a baked product affects the nutrition and texture of the product.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1-explained-effect-nutrition",
+    "kind": "criterion",
+    "verbatim": "1 explained effect on nutrition",
+    "marks": 4,
+    "contextNote": "The fat content affects the calorie content of the product, increases risk of overweight, increases cholesterol levels, etc.\nthe fat content affects the fat-soluble vitamins (A, D, E, K) in the product, increases nutritive value,\nbutter contains salt so the products sodium/salt content increases, effect on blood pressure, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "1-explained-effect-texture",
+    "kind": "criterion",
+    "verbatim": "1 explained effect on texture of a baked product",
+    "marks": 4,
+    "contextNote": "adds moistness to cakes, adds flakiness to pastry, adds softness to cakes, may create greasy texture, etc",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-2-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q8-i",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2024 CL Q8(i)",
+  "topicId": "jc-home-economics-2-10",
+  "conceptId": "jc-home-economics-state-food-sources-high-biological-value",
+  "questionText": "State two food sources of High Biological Value HBV (animal) protein.",
+  "stem": "Protein is a key macronutrient in the diet.",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-correct-sources",
+    "kind": "criterion",
+    "verbatim": "2 correct sources",
+    "marks": 4,
+    "contextNote": "Meat, milk, cheese, soya beans, soya-based products, etc.",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ],
+    "parts": [
+     {
+      "id": "source-1",
+      "verbatim": "Source 1",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "source-2",
+      "verbatim": "Source 2",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q8-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2024 CL Q8(ii)",
+  "topicId": "jc-home-economics-2-10",
+  "conceptId": "jc-home-economics-outline-functions-protein-body",
+  "questionText": "Outline two functions of protein in the body.",
+  "stem": "Protein is a key macronutrient in the diet.",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-correct-functions-outlined",
+    "kind": "criterion",
+    "verbatim": "2 correct functions outlined",
+    "marks": 4,
+    "contextNote": "Growth, repair, heat/energy, makes hormones, makes enzymes, makes antibodies, etc.",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "parts": [
+     {
+      "id": "function-1",
+      "verbatim": "Function 1",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "function-2",
+      "verbatim": "Function 2",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q9-i",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2024 CL Q9(i)",
+  "topicId": "jc-home-economics-2-10",
+  "conceptId": "jc-home-economics-deficiency-disease-iron",
+  "questionText": "Name the deficiency disease of iron.",
+  "stem": "Iron deficiency may occur if teenagers’ diets do not include enough food sources of iron.",
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "anaemia",
+    "kind": "criterion",
+    "verbatim": "Anaemia",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     3,
+     5
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-home-economics-2-12"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-home-economics-2024-cl-q9-ii",
+  "subjectId": "jc-home-economics",
+  "year": 2024,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2024 CL Q9(ii)",
+  "topicId": "jc-home-economics-2-10",
+  "conceptId": "jc-home-economics-list-food-sources-iron",
+  "questionText": "List three food sources of iron.",
+  "stem": "Iron deficiency may occur if teenagers’ diets do not include enough food sources of iron.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "3-correct-sources",
+    "kind": "criterion",
+    "verbatim": "3 correct sources",
+    "marks": 3,
+    "contextNote": "Red meat, eggs, whole cereals, green vegetables, iron fortified breakfast cereals, etc.",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "parts": [
+     {
+      "id": "source-1",
+      "verbatim": "Source 1",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "source-2",
+      "verbatim": "Source 2",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "source-3",
+      "verbatim": "Source 3",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
  }
 ]

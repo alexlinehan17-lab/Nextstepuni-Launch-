@@ -53,6 +53,230 @@
   }
  ],
  "asks": {
+  "jc-home-economics-2024-cl-q1-i": [
+   [
+    "jc-home-economics-3-7"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q1-ii": [
+   [
+    "jc-home-economics-3-8"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q10": [
+   [
+    "jc-home-economics-4-7",
+    "jc-home-economics-4-9"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q11-a-i": [
+   [
+    "jc-home-economics-2-15",
+    "jc-home-economics-2-16"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q11-a-ii": [
+   [
+    "jc-home-economics-2-19"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q11-b-i": [
+   [
+    "jc-home-economics-2-5"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q11-b-ii": [
+   [
+    "jc-home-economics-2-5"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q11-c": [
+   [
+    "jc-home-economics-3-8"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q11-d-i": [
+   [
+    "jc-home-economics-4-1"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q11-d-ii": [
+   [
+    "jc-home-economics-4-1",
+    "jc-home-economics-4-3"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q11-e": [
+   [
+    "jc-home-economics-3-3"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q12-a": [
+   [
+    "jc-home-economics-2-8",
+    "jc-home-economics-2-12"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q12-b-i": [
+   [
+    "jc-home-economics-2-12",
+    "jc-home-economics-2-6"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q12-b-ii": [
+   [
+    "jc-home-economics-2-12",
+    "jc-home-economics-2-18"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q12-b-iii": [
+   [
+    "jc-home-economics-2-4"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q12-c": [
+   [
+    "jc-home-economics-2-8"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q12-d": [
+   [
+    "jc-home-economics-3-2"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q12-e": [
+   [
+    "jc-home-economics-4-5"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q13-a-i": [
+   [
+    "jc-home-economics-3-10",
+    "jc-home-economics-3-5"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q13-a-ii": [
+   [
+    "jc-home-economics-3-12"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q13-b": [
+   [
+    "jc-home-economics-2-9",
+    "jc-home-economics-2-2"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q13-c-i": [
+   [
+    "jc-home-economics-2-13"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q13-c-ii": [
+   [
+    "jc-home-economics-2-13"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q13-c-iii": [
+   [
+    "jc-home-economics-2-19"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q13-d": [
+   [
+    "jc-home-economics-4-6",
+    "jc-home-economics-4-4"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q2": [
+   [
+    "jc-home-economics-3-13",
+    "jc-home-economics-3-10"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q3": [
+   [
+    "jc-home-economics-3-6"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q4": [
+   [
+    "jc-home-economics-3-9",
+    "jc-home-economics-3-4"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q5": [
+   [
+    "jc-home-economics-2-12",
+    "jc-home-economics-2-2"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q6": [
+   [
+    "jc-home-economics-2-11"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q7": [
+   [
+    "jc-home-economics-2-17",
+    "jc-home-economics-2-3"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q8-i": [
+   [
+    "jc-home-economics-2-10"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q8-ii": [
+   [
+    "jc-home-economics-2-10"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q9-i": [
+   [
+    "jc-home-economics-2-10",
+    "jc-home-economics-2-12"
+   ],
+   "r1"
+  ],
+  "jc-home-economics-2024-cl-q9-ii": [
+   [
+    "jc-home-economics-2-10"
+   ],
+   "r1"
+  ],
   "jc-home-economics-2025-cl-q1": [
    [
     "jc-home-economics-2-9"

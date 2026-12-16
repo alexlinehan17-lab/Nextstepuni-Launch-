@@ -26,6 +26,7 @@ const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filin
 
 // The scheme's total for each question, as it prints them.
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2024: { cards: 35, questions: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 80, 80, 80] },
   2025: { cards: 32, questions: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 80, 80, 80] },
   2026: { cards: 32, questions: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 80, 80, 80] },
 };

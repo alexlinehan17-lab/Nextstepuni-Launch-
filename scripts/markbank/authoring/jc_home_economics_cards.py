@@ -77,6 +77,8 @@ def paper_forms(year):
 def scheme_forms(year):
     md = open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl.md')).read()
     md = re.sub(r'^## Page \d+\s*$', '', md, flags=re.M)
+    # 2024 prints a degree as a raised small "o" ("40" + raised "o" + "C"), which the md reads as "40oC" or "15 o C".
+    md = re.sub(r'(\d) ?o ?C\b', r'\1°C', md)
     stripped = MARKS_COLUMN.sub('', md)
     no_lone = '\n'.join(l for l in stripped.split('\n') if not re.fullmatch(r'\s*\d{1,3}\s*', l))
     return [norm(md), norm(stripped), norm(no_lone)]

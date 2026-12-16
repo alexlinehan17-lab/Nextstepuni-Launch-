@@ -127,7 +127,7 @@ def summary(year, level=LEVEL):
                 nodes[(q, letter, roman)]['text'].append(rest)
             continue
         m = ROMAN.match(text)
-        if bold and ROMAN_X[0] <= x <= ROMAN_X[1] and m and letter:
+        if bold and ROMAN_X[0] <= x <= ROMAN_X[1] and m:   # under a letter, or straight under the question (2024 Q9)
             roman = m.group(1)
             node((q, letter, roman), pno)
             if m.group(2):
@@ -138,7 +138,7 @@ def summary(year, level=LEVEL):
     leaves = []
     for key in order:
         q, letter, roman = key
-        if roman is None and any(k[0] == q and (k[1] if letter is None else k[1] == letter and k[2]) for k in order):
+        if roman is None and any(k[0] == q and ((k[1] or k[2]) if letter is None else k[1] == letter and k[2]) for k in order):
             continue          # a question or letter with parts under it: an introduction, not an ask
         stem = nodes[(q, None, None)]['text'] if letter else []
         if roman:
