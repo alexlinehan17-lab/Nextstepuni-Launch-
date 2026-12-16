@@ -14,7 +14,7 @@ try {
     stdin: { resolveDir: process.cwd(), sourcefile: 'serving-inventory.ts', loader: 'ts', contents: `
       import { readFile, writeFile } from 'node:fs/promises';
       import { createHash } from 'node:crypto';
-      import { builtDecks, deckSize, isShownDeck, loadCards, SUBJECTS } from './components/MarkBank/deck';
+      import { builtDecks, deckSize, isShownDeck, loadCards, SUBJECTS, JUNIOR_SUBJECTS } from './components/MarkBank/deck';
       import { askRecord, modelHeadingGroups, registerAtlasModelFile } from './components/PaperTrail/atlasModel';
       import { cardsForMenuTopic, markBankCurriculumMenu, menuTopicIds } from './components/MarkBank/curriculumMenu';
       import { listeningSittings, LISTENING_SUBJECT_IDS } from './components/ListeningStudio/model';
@@ -33,7 +33,7 @@ try {
         const topics = new Set(menu.strands.flatMap(g => g.topics.map(t => t.id)));
         const sittings = listeningSittings(cards);
         const studio = new Set(sittings.flatMap(s => s.sections.flatMap(section => section.cards.map(c => c.id))));
-        decks.push({ subjectId, level, title: SUBJECTS.find(s => s.id === subjectId).title,
+        decks.push({ subjectId, level, title: [...SUBJECTS, ...JUNIOR_SUBJECTS].find(s => s.id === subjectId).title,
           advertisedCount: deckSize(subjectId, level), loadedCount: cards.length,
           writtenCount: written.length, listeningCount: cards.length - written.length,
           fallbackMenu: !menu.model,
