@@ -603,9 +603,9 @@ def build(year, crops_dir=None):
                         first_focus, grid_focus = focus if focus else ('name', f'{thing}s')
                         named = dict(base, id=f'{cid}-1', questionRef=f'{ref} \u2014 {first_focus}', kind='question',
                                      totalMarks=sum(r['marks'] for r in rows), tariffModel={'kind': 'fixed'}, rows=rows,
-                                     conceptId=base['conceptId'] + f'-{first_focus}')
+                                     conceptId=base['conceptId'] + '-' + first_focus.replace(' ', '-'))
                         rubric_card = dict(rubric_card, id=f'{cid}-2', questionRef=f'{ref} \u2014 {grid_focus}',
-                                           conceptId=base['conceptId'] + f'-{grid_focus}')
+                                           conceptId=base['conceptId'] + '-' + grid_focus.replace(' ', '-'))
                         extra = [named]
                         total += named['totalMarks']
                     else:
@@ -856,12 +856,12 @@ def join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat):
         shown.add(label)
         if c['kind'] == 'question':
             for i, r in enumerate(c['rows'], 1):
-                criteria.append({'id': f'{label}-{i}', 'label': r['verbatim'], 'maxMarks': r['marks'],
+                criteria.append({'id': f"{label.replace(' ', '-')}-{i}", 'label': r['verbatim'], 'maxMarks': r['marks'],
                                  'permittedMarks': r.get('permittedMarks') or list(range(r['marks'] + 1)),
                                  'guidance': (heading if i == 1 else []) + ([r['contextNote']] if r.get('contextNote') else [])})
         else:
             for k in c['rubric']['criteria']:
-                criteria.append(dict(k, id=f"{label}-{k['id']}", guidance=heading + k['guidance']))
+                criteria.append(dict(k, id=f"{label.replace(' ', '-')}-{k['id']}", guidance=heading + k['guidance']))
             own_notes[label] = c['rubric']['practiceNotes']
             notes += [x for x in c['rubric']['practiceNotes'] if x not in notes]
             pages += [x for x in c.get('schemePages', []) if x not in pages]
@@ -893,9 +893,13 @@ def join_parts(cards, leaves_out, n, year, tok, refusals, scheme_flat):
         note = note.replace(', and ', ', ' + ', '.join(f'({l}) gets one mark out of {m}' for l, m in ungraded) + ', and ', 1)
     if whole:
         note = WHOLE_NOTE.format(first=labels[0], rest=listed(labels[1:]))
-        if len(labels) == 2 and not labels[1].endswith('s'):
-            # one grid for one thing (2024 OL Q6, "the article")
-            note = note.replace(' each go in one band of their own grid', ' goes in one band of its own grid')
+        if ' and ' in labels[0]:
+            # two name lines named together (2022 OL Q10 "Title of novel", "Author")
+            note = note.replace(f'the {labels[0]} earns its own marks', f'the {labels[0]} earn their own marks')
+        if sum(len(c['rubric']['criteria']) for c in parts if c['kind'] == 'rubric') == 1:
+            # one grid for the rest (2024 OL Q6 "the article"; 2022 OL Q10 "the images", marked together)
+            note = note.replace(' each go in one band of their own grid', ' go together in one band of one grid'
+                                if labels[-1].endswith('s') else ' goes in one band of its own grid')
     free = [l for l, c in zip(labels, parts) if c['id'] in FREE]
     if free:
         # 2017 OL Q16: (a) and (b) name the person (c) is about, and the scheme gives them no marks
