@@ -246,6 +246,17 @@ export interface MarkRow {
      */
     perOptionSteps?: number[];
     /**
+     * Sets of this menu's options that the scheme limits inside the menu: "(e)
+     * Any three" of six differences, pooled with (f) and (g) in one
+     * 4 + 3 + 3 + 3 + 2 ladder (Junior Cycle Science 2026 Q13(e)–(g)). Only the
+     * first `claimMax` options claimed from a set count towards the menu
+     * (withinSubsets); the screen locks the rest of the set once that many are
+     * claimed and prints `label`, the scheme's own words, beside it. Each set is
+     * a run of consecutive options. The build refuses a set that would lower
+     * what the whole menu is worth. Absent: the menu scores exactly as before.
+     */
+    subsets?: { options: number[]; claimMax: number; label: string }[];
+    /**
      * Each option's own printed price, where the scheme credits a different
      * answer, or part of the answer, at a price of its own: "A recognised
      * qualification (2m) [degree = 2m]", "to understand how the language works
@@ -570,7 +581,9 @@ export interface SecCardBase extends CardBase {
   | 'Q6' | 'Q7' | 'Q8'
   // Junior Cycle Home Economics prints thirteen questions (Section A Q1-Q10,
   // Section B Q11-Q13), cited by question the same way: 'Q9' to 'Q13'.
-  | 'Q9' | 'Q10' | 'Q11' | 'Q12' | 'Q13'
+  // Junior Cycle Science prints sixteen QUESTIONS (2026) or seventeen (2024)
+  // and no lettered section, so it files the same way, 'Q1' to 'Q17'.
+  | 'Q9' | 'Q10' | 'Q11' | 'Q12' | 'Q13' | 'Q14' | 'Q15' | 'Q16' | 'Q17'
   | `Topic ${number}(${'i' | 'ii' | 'iii' | 'iv' | 'v'})`;
   /** Real paper numbering, e.g. "2025 HL Q6(a)–(b)". */
   questionRef: string;
@@ -631,6 +644,11 @@ export interface SecCardBase extends CardBase {
    *  (Junior Cycle English 2024 Ordinary Q1). In paper order; no answer key is included here.
    *  Each part's options are also the last lines of that part in `questionText`. */
   partChoices?: { part: string; options: string[] }[];
+  /** NextStepUni's own notes on using a question card, never SEC text: shown apart from the scheme under
+   *  an explicit app label, as a grid card's are (FrenchRubric.practiceNotes). For a part the scheme answers
+   *  with a drawing only: "(c): the scheme's answer is the drawing shown under the question." Junior Cycle
+   *  question cards (build-deck.mjs). */
+  practiceNotes?: string[];
   /** The tariff printed on the paper. Row marks must reconcile against this. */
   totalMarks: number;
   schemeCitation: string;
@@ -2241,15 +2259,35 @@ export function bestClaimedMarks(values: readonly number[], count: number): numb
  * bestClaimedMarks over the claimed prices, as before.
  */
 export function optionGroupMarks(
-  g: { claimMax: number; optionMarks: readonly number[]; optionOf?: readonly (number | null)[] },
+  g: { claimMax: number; optionMarks: readonly number[]; optionOf?: readonly (number | null)[]; subsets?: readonly MenuSubset[] },
   picked: readonly number[],
 ): number {
   const best = new Map<number, number>();
-  for (const i of new Set(picked)) {
+  for (const i of withinSubsets(g, picked)) {
     const answer = g.optionOf?.[i] ?? i;
     best.set(answer, Math.max(best.get(answer) ?? 0, g.optionMarks[i] ?? 0));
   }
   return bestClaimedMarks([...best.values()], g.claimMax);
+}
+
+/** One set of a menu's options limited inside the menu (MarkRow.group.subsets). */
+export type MenuSubset = { readonly options: readonly number[]; readonly claimMax: number; readonly label: string };
+
+/**
+ * The claimed options a menu counts, each once, in the order claimed: past a
+ * set's own limit (MarkRow.group.subsets, "(e) Any three") a further option of
+ * that set counts for nothing. A menu with no sets counts every distinct
+ * option claimed, as before.
+ */
+export function withinSubsets(g: { subsets?: readonly MenuSubset[] }, picked: readonly number[]): number[] {
+  const distinct = [...new Set(picked)];
+  const sets = g.subsets;
+  if (!sets?.length) return distinct;
+  const used = sets.map(() => 0);
+  return distinct.filter(option => {
+    const at = sets.findIndex(set => set.options.includes(option));
+    return at < 0 || used[at]++ < sets[at].claimMax;
+  });
 }
 
 /**
@@ -2267,9 +2305,10 @@ export function optionGroupMarks(
  * as printed, exactly as before (claimedMarks).
  */
 export function ladderGroupMarks(
-  g: { claimMax: number; perOptionSteps: readonly number[]; optionMarks?: readonly number[]; optionOf?: readonly (number | null)[] },
-  picked: readonly number[],
+  g: { claimMax: number; perOptionSteps: readonly number[]; optionMarks?: readonly number[]; optionOf?: readonly (number | null)[]; subsets?: readonly MenuSubset[] },
+  claimed: readonly number[],
 ): number {
+  const picked = withinSubsets(g, claimed);
   if (!g.optionMarks) {
     return g.perOptionSteps.slice(0, Math.min(new Set(picked).size, g.claimMax)).reduce((n, m) => n + m, 0);
   }

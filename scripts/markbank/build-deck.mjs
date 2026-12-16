@@ -208,6 +208,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-home-economics',
     blocked: new Set(),
   },
+  'jc-science': {
+    title: 'Junior Cycle Science',
+    specVersion: 'jc-science-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Science specification.\n * One Common Level paper a sitting.',
+    figureDir: 'public/exam-figures/jc-science',
+    blocked: new Set(),
+  },
   chemistry: {
     title: 'Chemistry',
     /* The syllabus examined before the 2027 redevelopment. Named by what it is
@@ -1227,19 +1234,71 @@ function repairText(text) {
 /** Decks whose language is written in Cyrillic: a Cyrillic letter in them is real. */
 const CYRILLIC_DECKS = new Set(['bulgarian', 'ukrainian', 'russian']);
 
-/** Tick-box parts that share one mark keep their own options (`partChoices`): every lettered part of the question
- *  is named once, in order, and its options are exactly the last lines of that part. Junior Cycle decks only. */
+/** NextStepUni's own notes on a question card (types/markBank.ts practiceNotes): Junior Cycle only, a list of
+ *  lines, never one of the card's scheme rows. */
+function practiceNotesFault(card) {
+  if (card.practiceNotes === undefined) return null;
+  if (!isJuniorDeck(SUBJECT_ID)) return 'practiceNotes on a question card belong to Junior Cycle decks';
+  if (!Array.isArray(card.practiceNotes) || !card.practiceNotes.length || card.practiceNotes.some(n => typeof n !== 'string' || !n.trim())) {
+    return 'practiceNotes is a list of lines';
+  }
+  return null;
+}
+
+/** Where each named part of a partChoices card starts: components/MarkBank/partChoices.ts (partStarts), the
+ *  screen's own rule, repeated here. A letter, or the first sub-part named under a new letter ("b-i"), starts at
+ *  its `(b) ` line; a later sub-part of the same letter at its `(ii) ` line. */
+function partStarts(lines, names) {
+  const starts = [];
+  let from = 0;
+  let letter = null;
+  for (const name of names) {
+    const [own, sub] = name.split('-');
+    const mark = sub && own === letter ? `(${sub}) ` : `(${own}) `;
+    const at = lines.findIndex((line, index) => index >= from && line.startsWith(mark));
+    starts.push(at);
+    from = at + 1;
+    letter = own;
+  }
+  return starts;
+}
+
+/** The parts a question's lines print, in order: `(a) `, `(a) (i) `, and a `(ii) ` under a letter whose
+ *  sub-parts the card names. A letter line above its named sub-parts is their lead-in, not a part. Lines that
+ *  begin `(ii) ` under a letter the card does not split are words, as before sub-parts were named. */
+function printedParts(lines, names) {
+  const split = new Set(names.filter(name => name.includes('-')).map(name => name.split('-')[0]));
+  const printed = [];
+  let letter = null;
+  for (const line of lines) {
+    const m = /^\(([a-z]+)\) (?:\(([ivx]+)\) )?/.exec(line);
+    if (!m) continue;
+    const [, own, sub] = m;
+    if (letter && split.has(letter) && !sub && /^[ivx]+$/.test(own)) printed.push(`${letter}-${own}`);
+    else if (own.length === 1) {
+      letter = own;
+      printed.push(sub && split.has(own) ? `${own}-${sub}` : own);
+    }
+  }
+  return printed.filter((name, i) => !(split.has(name) && !names.includes(name) && printed[i + 1]?.startsWith(`${name}-`)));
+}
+
+/** Tick-box parts that share one mark keep their own options (`partChoices`): every lettered part (or roman sub-part) of the
+ *  question is named once, in order, and its options are exactly the last lines of that part. Junior Cycle decks only. */
 function partChoicesFault(card) {
   if (!card.partChoices) return null;
   if (!isJuniorDeck(SUBJECT_ID)) return 'partChoices belongs to Junior Cycle decks';
   if (card.questionChoices) return 'a card has questionChoices or partChoices, never both';
   const lines = card.questionText.split('\n');
-  const starts = lines.map((line, at) => ({ part: /^\(([a-z])\) /.exec(line)?.[1], at })).filter(x => x.part);
-  if (!starts.length || starts[0].at !== 0 || starts.map(x => x.part).join() !== card.partChoices.map(x => x.part).join()) {
+  const names = card.partChoices.map(x => x.part);
+  if (names.some(name => !/^[a-z](?:-[ivx]+)?$/.test(String(name)))) return 'a partChoices part is a letter or a letter and a roman sub-part ("b-i")';
+  const starts = partStarts(lines, names);
+  if (starts[0] !== 0 || starts.some(at => at < 0) || printedParts(lines, names).join() !== names.join()) {
     return 'partChoices does not name every lettered part of the question, in order';
   }
   for (const [i, { part, options }] of card.partChoices.entries()) {
-    const own = lines.slice(starts[i].at, starts[i + 1]?.at ?? lines.length);
+    const own = lines.slice(starts[i], starts[i + 1] ?? lines.length);
+    if (Array.isArray(options) && options.length === 0) continue;
     if (!(options?.length >= 2) || own.length <= options.length || own.slice(-options.length).some((line, k) => line !== options[k])) {
       return `part (${part})'s options are not the last lines of that part`;
     }
@@ -1818,6 +1877,21 @@ function groupFault(c) {
     if (g.perOptionSteps && g.perOptionSteps.length !== g.claimMax) {
       return `row "${r.id}" lists ${g.perOptionSteps.length} mark step(s) for ${g.claimMax} claimable option(s)`;
     }
+    // Sets limited inside the menu ("(e) Any three", group.subsets in types/
+    // markBank.ts): each a run of consecutive options no other set shares, its
+    // limit below its size, its label printed, and never beside option prices.
+    // Never lowering what the whole menu is worth either, so every worth above
+    // (and groupMarks) stays what the menu pays when fully claimed.
+    if (g.subsets !== undefined) {
+      const seen = new Set();
+      const bad = !Array.isArray(g.subsets) || !g.subsets.length || g.optionMarks || g.subsets.some(set => !set.label?.trim()
+        || !Number.isInteger(set.claimMax) || set.claimMax < 1 || !Array.isArray(set.options) || set.options.length <= set.claimMax
+        || set.options.some((o, k) => !Number.isInteger(o) || o < 0 || o >= g.options.length || seen.has(o)
+          || (k > 0 && o !== set.options[k - 1] + 1) || (seen.add(o), false)));
+      if (bad) return `row "${r.id}" limits a set of its options inconsistently`;
+      const countable = g.options.length - g.subsets.reduce((n, set) => n + set.options.length - set.claimMax, 0);
+      if (countable < g.claimMax) return `row "${r.id}" limits its sets below the ${g.claimMax} options it lets a student claim`;
+    }
     // Nothing enforced this before: rowCapFor() caps how many ROWS a card has,
     // and a menu's options live inside ONE row, so a group could list any number
     // at all. Ten Business groups had drifted past the cap unnoticed.
@@ -2063,7 +2137,7 @@ for (const c of cards) {
     const fault = spanishGridFault(c, scheme, schemeFor(SUBJECT_ID, c, { cells: true }),
       schemeFor(SUBJECT_ID, c, { ranges: true }));
     if (fault) { dropped.push(`${c.id}: ${fault}`); continue; }
-    const badParts = partChoicesFault(c);
+    const badParts = partChoicesFault(c) ?? practiceNotesFault(c);
     if (badParts) { dropped.push(`${c.id}: ${badParts}`); continue; }
     const source = c.sourceMaterial;
     if (source?.sourceLabel) {
@@ -2563,7 +2637,7 @@ for (const c of cards) {
     : `Marking points quoted from the SEC marking scheme, ${SUBJECT.title} ${year} ${levelWord} Level${deferredEntry || reviewedSource?.sitting === 'deferred' ? ', deferred examination' : ''} — © State Examinations Commission.`)},
     id: ${q(c.id)}, topicId: ${q(c.topicId)},${c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
-    questionText: ${q(c.questionText)},${c.answerPresentation ? `\n    answerPresentation: ${q(c.answerPresentation)},` : ''}${c.practiceFocus ? `\n    practiceFocus: ${q(c.practiceFocus)},` : ''}${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}
+    questionText: ${q(c.questionText)},${c.answerPresentation ? `\n    answerPresentation: ${q(c.answerPresentation)},` : ''}${c.practiceFocus ? `\n    practiceFocus: ${q(c.practiceFocus)},` : ''}${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}${c.partChoices ? `\n    partChoices: ${JSON.stringify(c.partChoices)},` : ''}${c.practiceNotes ? `\n    practiceNotes: ${JSON.stringify(c.practiceNotes)},` : ''}
     tariffModel: ${JSON.stringify(c.tariffModel)}, totalMarks: ${c.totalMarks},${c.conditionalMarks ? `\n    conditionalMarks: ${JSON.stringify(c.conditionalMarks)},` : ''}${c.noScheme ? '\n    noScheme: true,' : ''}${c.noAward ? `\n    noAward: ${JSON.stringify(c.noAward)},` : ''}${c.unpricedSection ? `\n    unpricedSection: ${JSON.stringify(c.unpricedSection)},` : ''}
     rows: [
 ${rows}

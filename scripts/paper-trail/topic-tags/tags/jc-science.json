@@ -3,6 +3,93 @@
   "subjectId": "jc-science",
   "level": "common",
   "lang": "ev",
+  "year": 2026,
+  "fileid": "JC057CLP000EV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-science-3-3"
+   },
+   {
+    "n": "2",
+    "primary": "jc-science-4-3",
+    "secondary": "jc-science-2-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-science-1-2",
+    "secondary": "jc-science-1-0"
+   },
+   {
+    "n": "4",
+    "primary": "jc-science-4-6"
+   },
+   {
+    "n": "5",
+    "primary": "jc-science-3-4",
+    "secondary": "jc-science-3-6"
+   },
+   {
+    "n": "6",
+    "primary": "jc-science-1-0",
+    "secondary": "jc-science-0-3"
+   },
+   {
+    "n": "7",
+    "primary": "jc-science-4-0",
+    "secondary": "jc-science-4-1"
+   },
+   {
+    "n": "8",
+    "primary": "jc-science-1-5",
+    "secondary": "jc-science-1-6"
+   },
+   {
+    "n": "9",
+    "primary": "jc-science-2-4",
+    "secondary": "jc-science-0-3"
+   },
+   {
+    "n": "10",
+    "primary": "jc-science-4-2"
+   },
+   {
+    "n": "11",
+    "primary": "jc-science-2-5",
+    "secondary": "jc-science-2-7"
+   },
+   {
+    "n": "12",
+    "primary": "jc-science-3-7",
+    "secondary": "jc-science-3-0"
+   },
+   {
+    "n": "13",
+    "primary": "jc-science-4-2",
+    "secondary": "jc-science-4-0"
+   },
+   {
+    "n": "14",
+    "primary": "jc-science-3-2",
+    "secondary": "jc-science-3-4"
+   },
+   {
+    "n": "15",
+    "primary": "jc-science-1-1",
+    "secondary": "jc-science-0-4"
+   },
+   {
+    "n": "16",
+    "primary": "jc-science-2-2",
+    "secondary": "jc-science-2-6"
+   }
+  ]
+ },
+ {
+  "subjectId": "jc-science",
+  "level": "common",
+  "lang": "ev",
   "year": 2025,
   "fileid": "JC057CLP000EV.pdf",
   "paperKey": "single",
@@ -13,7 +100,8 @@
    },
    {
     "n": "2",
-    "primary": "jc-science-2-0"
+    "primary": "jc-science-2-0",
+    "secondary": "jc-science-2-2"
    },
    {
     "n": "3",
@@ -26,7 +114,8 @@
    },
    {
     "n": "5",
-    "primary": "jc-science-2-1"
+    "primary": "jc-science-2-1",
+    "secondary": "jc-science-2-3"
    },
    {
     "n": "6",
@@ -34,7 +123,8 @@
    },
    {
     "n": "7",
-    "primary": "jc-science-3-8"
+    "primary": "jc-science-3-8",
+    "secondary": "jc-science-4-5"
    },
    {
     "n": "8",
@@ -42,7 +132,8 @@
    },
    {
     "n": "9",
-    "primary": "jc-science-1-0"
+    "primary": "jc-science-1-0",
+    "secondary": "jc-science-2-0"
    },
    {
     "n": "10",
@@ -50,21 +141,23 @@
    },
    {
     "n": "11",
-    "primary": "jc-science-1-4",
-    "secondary": "jc-science-1-3"
+    "primary": "jc-science-1-3",
+    "secondary": "jc-science-1-4"
    },
    {
     "n": "12",
-    "primary": "jc-science-1-0",
-    "secondary": "jc-science-3-3"
+    "primary": "jc-science-2-5",
+    "secondary": "jc-science-0-2"
    },
    {
     "n": "13",
-    "primary": "jc-science-4-1"
+    "primary": "jc-science-4-1",
+    "secondary": "jc-science-4-2"
    },
    {
     "n": "14",
-    "primary": "jc-science-3-6"
+    "primary": "jc-science-3-6",
+    "secondary": "jc-science-0-4"
    }
   ]
  },
@@ -79,17 +172,17 @@
    {
     "n": "1",
     "primary": "jc-science-3-6",
-    "secondary": "jc-science-3-4"
+    "secondary": "jc-science-1-5"
    },
    {
     "n": "2",
-    "primary": "jc-science-1-7",
-    "secondary": "jc-science-4-4"
+    "primary": "jc-science-4-4",
+    "secondary": "jc-science-1-7"
    },
    {
     "n": "3",
-    "primary": "jc-science-2-4",
-    "secondary": "jc-science-1-0"
+    "primary": "jc-science-1-0",
+    "secondary": "jc-science-2-2"
    },
    {
     "n": "4",
@@ -97,7 +190,8 @@
    },
    {
     "n": "5",
-    "primary": "jc-science-1-4"
+    "primary": "jc-science-1-4",
+    "secondary": "jc-science-1-3"
    },
    {
     "n": "6",
@@ -113,45 +207,48 @@
    },
    {
     "n": "9",
-    "primary": "jc-science-1-3"
+    "primary": "jc-science-1-5",
+    "secondary": "jc-science-1-3"
    },
    {
     "n": "10",
-    "primary": "jc-science-2-8"
+    "primary": "jc-science-2-8",
+    "secondary": "jc-science-0-6"
    },
    {
     "n": "11",
-    "primary": "jc-science-1-1",
-    "secondary": "jc-science-1-2"
+    "primary": "jc-science-1-2",
+    "secondary": "jc-science-1-5"
    },
    {
     "n": "12",
-    "primary": "jc-science-0-2",
-    "secondary": "jc-science-2-5"
+    "primary": "jc-science-2-5",
+    "secondary": "jc-science-0-4"
    },
    {
     "n": "13",
-    "primary": "jc-science-0-2",
-    "secondary": "jc-science-0-1"
+    "primary": "jc-science-0-1",
+    "secondary": "jc-science-0-2"
    },
    {
     "n": "14",
-    "primary": "jc-science-4-2"
+    "primary": "jc-science-4-2",
+    "secondary": "jc-science-0-5"
    },
    {
     "n": "15",
     "primary": "jc-science-3-4",
-    "secondary": "jc-science-0-2"
+    "secondary": "jc-science-0-4"
    },
    {
     "n": "16",
     "primary": "jc-science-2-0",
-    "secondary": "jc-science-2-4"
+    "secondary": "jc-science-2-7"
    },
    {
     "n": "17",
     "primary": "jc-science-4-3",
-    "secondary": "jc-science-4-5"
+    "secondary": "jc-science-4-1"
    }
   ]
  },
@@ -182,16 +279,17 @@
    {
     "n": "5",
     "primary": "jc-science-1-3",
-    "secondary": "jc-science-1-4"
+    "secondary": "jc-science-0-5"
    },
    {
     "n": "6",
     "primary": "jc-science-3-4",
-    "secondary": "jc-science-3-8"
+    "secondary": "jc-science-0-3"
    },
    {
     "n": "7",
-    "primary": "jc-science-1-1"
+    "primary": "jc-science-1-1",
+    "secondary": "jc-science-0-5"
    },
    {
     "n": "8",
@@ -205,32 +303,32 @@
    {
     "n": "10",
     "primary": "jc-science-2-1",
-    "secondary": "jc-science-0-7"
+    "secondary": "jc-science-4-4"
    },
    {
     "n": "11",
-    "primary": "jc-science-4-3",
-    "secondary": "jc-science-3-6"
+    "primary": "jc-science-3-6",
+    "secondary": "jc-science-4-3"
    },
    {
     "n": "12",
     "primary": "jc-science-0-4",
-    "secondary": "jc-science-0-5"
+    "secondary": "jc-science-0-3"
    },
    {
     "n": "13",
-    "primary": "jc-science-4-2",
-    "secondary": "jc-science-4-1"
+    "primary": "jc-science-4-0",
+    "secondary": "jc-science-4-2"
    },
    {
     "n": "14",
     "primary": "jc-science-0-5",
-    "secondary": "jc-science-1-2"
+    "secondary": "jc-science-3-3"
    },
    {
     "n": "15",
     "primary": "jc-science-3-3",
-    "secondary": "jc-science-0-0"
+    "secondary": "jc-science-3-6"
    }
   ]
  },
@@ -265,22 +363,22 @@
    {
     "n": "5",
     "primary": "jc-science-2-4",
-    "secondary": "jc-science-2-2"
+    "secondary": "jc-science-1-0"
    },
    {
     "n": "6",
     "primary": "jc-science-4-2",
-    "secondary": "jc-science-4-0"
+    "secondary": "jc-science-1-2"
    },
    {
     "n": "7",
     "primary": "jc-science-1-1",
-    "secondary": "jc-science-0-2"
+    "secondary": "jc-science-0-1"
    },
    {
     "n": "8",
-    "primary": "jc-science-4-1",
-    "secondary": "jc-science-4-6"
+    "primary": "jc-science-4-6",
+    "secondary": "jc-science-4-1"
    },
    {
     "n": "9",
@@ -293,7 +391,8 @@
    },
    {
     "n": "11",
-    "primary": "jc-science-4-2"
+    "primary": "jc-science-4-2",
+    "secondary": "jc-science-0-2"
    },
    {
     "n": "12",
@@ -303,16 +402,17 @@
    {
     "n": "13",
     "primary": "jc-science-2-4",
-    "secondary": "jc-science-2-0"
+    "secondary": "jc-science-1-4"
    },
    {
     "n": "14",
-    "primary": "jc-science-4-5",
-    "secondary": "jc-science-3-8"
+    "primary": "jc-science-3-3",
+    "secondary": "jc-science-3-5"
    },
    {
     "n": "15",
-    "primary": "jc-science-1-5"
+    "primary": "jc-science-1-2",
+    "secondary": "jc-science-0-4"
    }
   ]
  },
@@ -340,12 +440,12 @@
    {
     "n": "4",
     "primary": "jc-science-2-0",
-    "secondary": "jc-science-2-2"
+    "secondary": "jc-science-2-3"
    },
    {
     "n": "5",
     "primary": "jc-science-3-1",
-    "secondary": "jc-science-3-5"
+    "secondary": "jc-science-3-3"
    },
    {
     "n": "6",
@@ -354,7 +454,8 @@
    },
    {
     "n": "7",
-    "primary": "jc-science-1-1"
+    "primary": "jc-science-1-1",
+    "secondary": "jc-science-0-3"
    },
    {
     "n": "8",
@@ -367,37 +468,38 @@
    },
    {
     "n": "10",
-    "primary": "jc-science-4-0"
+    "primary": "jc-science-4-0",
+    "secondary": "jc-science-0-5"
    },
    {
     "n": "11",
-    "primary": "jc-science-2-4",
+    "primary": "jc-science-0-3",
     "secondary": "jc-science-0-1"
    },
    {
     "n": "12",
-    "primary": "jc-science-1-4",
-    "secondary": "jc-science-0-2"
+    "primary": "jc-science-0-4",
+    "secondary": "jc-science-1-3"
    },
    {
     "n": "13",
-    "primary": "jc-science-1-5",
-    "secondary": "jc-science-1-3"
+    "primary": "jc-science-1-3",
+    "secondary": "jc-science-1-5"
    },
    {
     "n": "14",
     "primary": "jc-science-3-5",
-    "secondary": "jc-science-0-6"
+    "secondary": "jc-science-0-2"
    },
    {
     "n": "15",
-    "primary": "jc-science-2-3",
-    "secondary": "jc-science-2-8"
+    "primary": "jc-science-2-2",
+    "secondary": "jc-science-2-3"
    },
    {
     "n": "16",
     "primary": "jc-science-4-2",
-    "secondary": "jc-science-4-0"
+    "secondary": "jc-science-4-1"
    }
   ]
  },

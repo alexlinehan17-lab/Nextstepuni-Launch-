@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, describe, expect, it } from 'vitest';
 import PartQuestionChoices from '../components/MarkBank/PartQuestionChoices';
-import { splitPartChoices } from '../components/MarkBank/partChoices';
+import { choicesAreBareLetters, splitPartChoices } from '../components/MarkBank/partChoices';
 import { builtDecks, loadCards } from '../components/MarkBank/deck';
 import { isJuniorDeck } from '../utils/markBankSubjectFamily.mjs';
 
@@ -25,6 +25,43 @@ describe('tick-box parts that share one mark', () => {
     expect(within(first).getByRole('radio', { name: 'After' })).toBeChecked();
     expect(within(third).getByRole('radio', { name: 'Before' })).toBeChecked();
     expect(within(first).getByRole('radio', { name: 'Before' })).not.toBeChecked();
+  });
+
+  it('knows when the choices are only letters, so the table that names them can come first', () => {
+    const letters = { part: 'a', options: ['A', 'B', 'C'] };
+    expect(choicesAreBareLetters([letters, { ...letters, part: 'b' }])).toBe(true);
+    expect(choicesAreBareLetters([letters, { part: 'b', options: ['Before', 'After'] }])).toBe(false);
+    expect(choicesAreBareLetters([letters, { part: 'b', options: [] }])).toBe(false);
+    expect(choicesAreBareLetters(parts)).toBe(false);
+    expect(choicesAreBareLetters([])).toBe(false);
+    expect(choicesAreBareLetters(undefined)).toBe(false);
+  });
+
+  it('a part with nothing to tick keeps its words and offers no options', () => {
+    const drawn = '(a) Which position?\nPosition 1\nPosition 2\n(b) Which diagram below shows the Moon?\n(c) Which effect?\nOne\nTwo';
+    const drawnParts = [{ part: 'a', options: ['Position 1', 'Position 2'] }, { part: 'b', options: [] }, { part: 'c', options: ['One', 'Two'] }];
+    expect(splitPartChoices(drawn, drawnParts).flatMap(part => [part.text, ...part.options]).join('\n')).toBe(drawn);
+    render(<PartQuestionChoices text={drawn} parts={drawnParts} renderText={value => <p>{value}</p>} />);
+    expect(screen.getByText('(b) Which diagram below shows the Moon?')).toBeInTheDocument();
+    expect(screen.queryByRole('group', { name: 'Part (b): select one answer' })).toBeNull();
+    expect(screen.getAllByRole('group')).toHaveLength(2);
+  });
+
+  it("gives a sub-part its own options, with its letter's lead-in on the first sub-part", () => {
+    const nested = '(a) (i) Which particle orbits?\nElectron\nProton\n(ii) Which particle has no charge?\nElectron\nNeutron\n(b) Element X reacts.\n(i) Which element is X?\nLithium\nNitrogen\n(ii) Name compound Y.';
+    const nestedParts = [{ part: 'a-i', options: ['Electron', 'Proton'] }, { part: 'a-ii', options: ['Electron', 'Neutron'] },
+      { part: 'b-i', options: ['Lithium', 'Nitrogen'] }, { part: 'b-ii', options: [] }];
+    const split = splitPartChoices(nested, nestedParts);
+    expect(split.map(part => part.text)).toEqual(['(a) (i) Which particle orbits?', '(ii) Which particle has no charge?',
+      '(b) Element X reacts.\n(i) Which element is X?', '(ii) Name compound Y.']);
+    expect(split.flatMap(part => [part.text, ...part.options]).join('\n')).toBe(nested);
+    render(<PartQuestionChoices text={nested} parts={nestedParts} renderText={value => <p>{value}</p>} />);
+    const second = screen.getByRole('group', { name: 'Part (a)(ii): select one answer' });
+    fireEvent.click(within(second).getByRole('radio', { name: 'Neutron' }));
+    expect(within(second).getByRole('radio', { name: 'Neutron' })).toBeChecked();
+    expect(within(screen.getByRole('group', { name: 'Part (a)(i): select one answer' })).getByRole('radio', { name: 'Electron' })).not.toBeChecked();
+    expect(screen.queryByRole('group', { name: 'Part (b)(ii): select one answer' })).toBeNull();
+    expect(screen.getAllByRole('group')).toHaveLength(3);
   });
 
   it('every card that carries part choices prints exactly those lines', async () => {

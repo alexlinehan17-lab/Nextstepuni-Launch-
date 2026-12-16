@@ -535,6 +535,9 @@ JUNIOR_SUBJECTS = {
     # 11-13 with lettered parts and romans; its own reader
     # (jc_home_economics_paper.py) keys each printed ask (n, letter, roman).
     'jc-home-economics': {'mode': 'merged', 'walker': 'jhe'},
+    # One Common Level paper, Questions 1 onwards numbered straight through
+    # (Section A Questions 1-10, Section B the rest).
+    'jc-science': {'mode': 'merged'},
 }
 
 

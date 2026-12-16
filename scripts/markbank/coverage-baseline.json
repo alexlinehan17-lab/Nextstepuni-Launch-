@@ -572,6 +572,21 @@
     },
     "refsHash": "4eb3afd95de2f819"
   },
+  "jc-science": {
+    "cards": 369,
+    "contentHash": "31919749c3268bdd",
+    "coveragePct": 100.0,
+    "covered": 440,
+    "excluded": 0,
+    "leaves": 440,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 6,
+      "hash": "586d147fc8277b39"
+    },
+    "refsHash": "30dd8250bd57560c"
+  },
   "latin": {
     "cards": 231,
     "contentHash": "1824b58aa2fa3d6a",
