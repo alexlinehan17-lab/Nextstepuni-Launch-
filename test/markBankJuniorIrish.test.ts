@@ -16,7 +16,7 @@ import PICTURES from '../components/MarkBank/cards/pictures/jc-irish.json';
 import { rubricLanguage } from '../components/MarkBank/frenchRubric';
 
 type Card = (typeof HIGHER)[number] & Record<string, unknown>;
-type Criterion = { id: string; maxMarks: number; permittedMarks: number[]; bands?: { label: string; marks: number[] }[] };
+type Criterion = { id: string; label: string; maxMarks: number; permittedMarks: number[]; bands?: { label: string; marks: number[] }[] };
 const all = [...HIGHER, ...ORDINARY] as Card[];
 const sitting = (cards: Card[], year: number) => cards.filter(card => card.year === year);
 const question = (card: Card) => Number(/Q(\d+)/.exec(String(card.questionRef))![1]);
