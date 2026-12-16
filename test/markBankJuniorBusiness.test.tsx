@@ -44,6 +44,7 @@ const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2025: { cards: 40, questions: SECTIONS },
   2024: { cards: 35, questions: SECTIONS },
   2023: { cards: 36, questions: SECTIONS },
+  2022: { cards: 39, questions: SECTIONS },
 };
 // The papers are not in the repository (.gitignore): the census is read only where they are on disk.
 const hasPyMuPDF = (() => { try { execFileSync('python3', ['-c', 'import fitz'], { stdio: 'ignore' }); return true; } catch { return false; } })();
@@ -111,6 +112,9 @@ describe('Junior Cycle Business Studies deck', () => {
       'jc-business-studies-2025-cl-q18-b-i', 'jc-business-studies-2025-cl-q6', 'jc-business-studies-2025-cl-q9']);
     expect(tables.map(card => card.id).filter(id => id.includes('-2024-')).sort()).toEqual(['jc-business-studies-2024-cl-q1',
       'jc-business-studies-2024-cl-q8']);
+    expect(tables.map(card => card.id).filter(id => id.includes('-2022-')).sort()).toEqual(['jc-business-studies-2022-cl-q10',
+      'jc-business-studies-2022-cl-q14', 'jc-business-studies-2022-cl-q16-a-ii', 'jc-business-studies-2022-cl-q16-c-iii',
+      'jc-business-studies-2022-cl-q16-c-iv', 'jc-business-studies-2022-cl-q18-a-i', 'jc-business-studies-2022-cl-q18-b-i']);
     // A heading printed one word over the other ("Visible" over "Export") is still one of the row's columns.
     const trade = authored.find(c => c.id === 'jc-business-studies-2025-cl-q18-b-i')!;
     expect(trade.rows.map(row => String(row.verbatim).split(' — ')[1])).toEqual(['Visible Export', 'Invisible Import', 'Visible Import']);
@@ -246,6 +250,21 @@ print(json.dumps(sorted(k[2] for k in parts if k[0] == 6)))
     expect(parts.map(part => part.marks).reduce((a, b) => a + b, 0)).toBe(42);
     expect(parts.map(part => part.verbatim)).toContain('P&L balance 31/12/22 / Closing reserves/retained profit/earnings 48,360 OF');
     expect(parts.map(part => part.verbatim)).toContain('Share Capital €1 Ordinary Shares 600,000 340,000');
+  });
+
+  // 2022 (batch 5): two ways the scheme prints an answer that jc_business_cards.py now reads, each Business-only.
+  it('2022: a letter written under its heading, and column heads printed side by side on one line', async () => {
+    const built = await loadCards('jc-business-studies', 'common');
+    const answers = (id: string) => built.find(c => c.id === id)!.rows.map(row => String(row.verbatim).split(' — ')[1]);
+    // Q10 and Q18(a)(i): the scheme writes each letter in the box under a heading, so its text runs the headings and
+    // then the letters; under_answer pairs them by where they sit on the page.
+    expect(answers('jc-business-studies-2022-cl-q10')).toEqual(['A', 'C', 'B']);
+    expect(answers('jc-business-studies-2022-cl-q18-a-i')).toEqual(['C', 'A', 'B']);
+    // Q16(a)(ii): "Shop Steward Labour Court Trade Union" is one printed line; each head is found as a run of its words.
+    expect(answers('jc-business-studies-2022-cl-q16-a-ii')).toEqual(['Trade Union', 'Shop Steward', 'Labour Court']);
+    // Q17(a)-(b): every line of both completed forms claimed by itself, 17 + 24 marks.
+    const accounts = authored.find(c => c.id === 'jc-business-studies-2022-cl-q17-a-b')!;
+    expect(accounts.rows.flatMap(row => row.parts ?? []).reduce((sum, part) => sum + part.marks, 0)).toBe(41);
   });
 
   it('a card whose answer is the scheme\'s own print carries it, with a note marked as ours', async () => {

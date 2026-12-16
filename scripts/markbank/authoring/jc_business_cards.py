@@ -275,12 +275,9 @@ def question_ref(year, q, parts):
     return ref
 
 
-def tick_answer(year, spec, statement):
-    """The column the scheme ticks for one statement, read from where its tick sits on the scheme page: the
-    statement's own printed lines give the row's height, the header word nearest the tick names its column."""
-    with fitz.open(scheme_pdf(year)) as doc:
-        words = doc[spec['page'] - 1].get_text('words')
-    marks = [((w[0] + w[2]) / 2, (w[1] + w[3]) / 2) for w in words if any(t in w[4] for t in TICK)]
+def heading_places(words, columns):
+    """Every printed place each of a row of column headings could be on a page, as (x-centre, top), with the
+    page's printed lines (tick marks left out) and their text."""
     lines = {}
     for w in words:
         if not any(t in w[4] for t in TICK):
@@ -288,12 +285,12 @@ def tick_answer(year, spec, statement):
     texts = {key: norm(' '.join(w[4] for w in sorted(ws, key=lambda w: w[0]))) for key, ws in lines.items()}
     # every printed place a heading could be, as (x-centre, top); the question's own sentence can hold the same
     # words ("true or false", "in an ethical manner"), so the heading used is the one nearest above the statement
-    cands = {col: [] for col in spec['columns']}
+    cands = {col: [] for col in columns}
     for w in words:
-        for col in spec['columns']:
+        for col in columns:
             if norm(w[4]) == norm(col):
                 cands[col].append(((w[0] + w[2]) / 2, w[1]))
-    for col in spec['columns']:
+    for col in columns:
         # a heading of several words ("Mainly due to human activity") is matched as a whole printed line
         for key, text in texts.items():
             if ' ' in col and text == norm(col):
@@ -316,6 +313,26 @@ def tick_answer(year, spec, statement):
                     if norm(a[4]) == top and norm(b[4]) == bottom and 0 < b[1] - a[1] < 20 \
                             and abs((a[0] + a[2]) / 2 - (b[0] + b[2]) / 2) < 20:
                         cands[col].append((((a[0] + a[2]) / 2 + (b[0] + b[2]) / 2) / 2, a[1]))
+        # headings of several words printed side by side on one line ("Shop Steward Labour Court Trade Union",
+        # 2022 Q16(a)(ii)): a run of neighbouring words of the line that reads as the heading
+        n = len(col.split())
+        if n > 1:
+            for key, ws in lines.items():
+                ws = sorted(ws, key=lambda w: w[0])
+                for i in range(len(ws) - n + 1) if len(ws) > n else ():
+                    run = ws[i:i + n]
+                    if norm(' '.join(w[4] for w in run)) == norm(col):
+                        cands[col].append(((run[0][0] + run[-1][2]) / 2, run[0][1]))
+    return lines, texts, cands
+
+
+def tick_answer(year, spec, statement):
+    """The column the scheme ticks for one statement, read from where its tick sits on the scheme page: the
+    statement's own printed lines give the row's height, the header word nearest the tick names its column."""
+    with fitz.open(scheme_pdf(year)) as doc:
+        words = doc[spec['page'] - 1].get_text('words')
+    marks = [((w[0] + w[2]) / 2, (w[1] + w[3]) / 2) for w in words if any(t in w[4] for t in TICK)]
+    lines, texts, cands = heading_places(words, spec['columns'])
     target = norm(statement)
     # a line of five letters or more inside the statement, or the whole of a short one ("Cash", 2025 Q1)
     hit = [key for key, text in texts.items() if (len(text) >= 5 and text in target) or text == target]
@@ -346,6 +363,31 @@ def tick_answer(year, spec, statement):
         if top and bottom:
             hits = [min(heads, key=lambda c: abs(heads[c] - x)) for x, y in marks if top[-1] < y < bottom[0]]
     return hits[0] if len(hits) == 1 else None
+
+
+def under_answer(year, spec, heading):
+    """The letter the scheme writes under one of a row of printed headings, read from where it sits (2022 Q10: the
+    complaint A, B or C placed under the body it goes to; Q18(a)(i): the definition placed under its principle of
+    insurance). The scheme prints the letters in the boxes under the headings, so its text runs every heading and
+    then every letter and gives no order to pair them. The heading's place is the one with letters close below it
+    (the paper's own lettered list sits above the row); its letter is the one close below it that is nearer to it
+    than to any other heading of the row."""
+    with fitz.open(scheme_pdf(year)) as doc:
+        words = doc[spec['page'] - 1].get_text('words')
+    _, _, cands = heading_places(words, spec['columns'])
+    letters = [((w[0] + w[2]) / 2, w[1], w[4]) for w in words if w[4] in spec['letters']]
+
+    def below(place):
+        return [lt for lt in letters if 0 < lt[1] - place[1] < 60]
+    heads = {}
+    for col, places in cands.items():
+        places = [c for c in places if below(c)]
+        if len(places) == 1:
+            heads[col] = places[0]
+    if len(heads) != len(spec['columns']) or heading not in heads:
+        return None
+    mine = [lt for lt in below(heads[heading]) if min(heads, key=lambda c: abs(heads[c][0] - lt[0])) == heading]
+    return mine[0][2] if len(mine) == 1 else None
 
 
 def blank_answer(year, spec, statement):
@@ -554,6 +596,10 @@ def build(year):
                     word = blank_answer(year, spec['blanks'], statement)
                     if word is None or norm(word) != norm(answer):
                         refusals.append(f'{cid}: the scheme writes {word!r} on this blank, the card says {answer!r}: {statement[:60]}')
+                elif spec.get('under'):
+                    word = under_answer(year, spec['under'], statement)
+                    if word is None or word != answer:
+                        refusals.append(f'{cid}: the scheme writes {word!r} under this heading, the card says {answer!r}: {statement[:60]}')
                 elif spec.get('beside'):
                     word = beside_answer(year, spec['beside'], statement)
                     if word is None or norm(word) != norm(answer):

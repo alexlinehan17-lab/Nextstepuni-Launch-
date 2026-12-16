@@ -370,8 +370,7 @@
    },
    {
     "n": "2",
-    "primary": "jc-business-studies-1-9",
-    "secondary": "jc-business-studies-1-1"
+    "primary": "jc-business-studies-1-9"
    },
    {
     "n": "3",
@@ -391,13 +390,11 @@
    },
    {
     "n": "7",
-    "primary": "jc-business-studies-0-3",
-    "secondary": "jc-business-studies-2-8"
+    "primary": "jc-business-studies-0-3"
    },
    {
     "n": "8",
-    "primary": "jc-business-studies-0-9",
-    "secondary": "jc-business-studies-0-7"
+    "primary": "jc-business-studies-0-9"
    },
    {
     "n": "9",
@@ -405,8 +402,7 @@
    },
    {
     "n": "10",
-    "primary": "jc-business-studies-0-8",
-    "secondary": "jc-business-studies-0-7"
+    "primary": "jc-business-studies-0-8"
    },
    {
     "n": "11",
@@ -427,21 +423,22 @@
    },
    {
     "n": "15",
-    "primary": "jc-business-studies-2-3",
-    "secondary": "jc-business-studies-2-9"
+    "primary": "jc-business-studies-2-3"
    },
    {
     "n": "16",
-    "primary": "jc-business-studies-1-4"
+    "primary": "jc-business-studies-2-2",
+    "secondary": "jc-business-studies-1-4"
    },
    {
     "n": "17",
     "primary": "jc-business-studies-1-13",
-    "secondary": "jc-business-studies-1-12"
+    "secondary": "jc-business-studies-2-6"
    },
    {
     "n": "18",
-    "primary": "jc-business-studies-0-4"
+    "primary": "jc-business-studies-0-4",
+    "secondary": "jc-business-studies-0-3"
    }
   ]
  },
