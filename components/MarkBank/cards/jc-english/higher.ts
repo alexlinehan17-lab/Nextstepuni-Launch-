@@ -6242,4 +6242,844 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
     },
   } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Higher Level, pp.7-8 — © State Examinations Commission.",
+    id: "jc-english-2018-hl-q1", topicId: "jc-english-1-0", conceptId: "jc-english-based-reading-texts-page-three-explain",
+    section: "A", questionRef: "2018 HL Q1",
+    questionText: "Based on your reading of the texts on page three:\n• Explain in your own words why the game Factitious was developed\n• Give reasons why, in your view, the game is or is not useful to young people today.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to give a clear explanation as to why the game Factitious was developed. This could include the background to the game’s development, the purpose of the game, how the game is played etc. A candidate may develop his / her thinking in any of these areas. Candidates should also analyse the extent to which, the game would be useful to young people today. Candidates should address both parts of the question though not necessarily equally. Reward clarity, coherence, development and quality of expression.",
+                            "Indicative content:",
+                            "• The context of the game in today’s world",
+                            "• The background to the development of the game",
+                            "• The purpose of the game",
+                            "• How the game is played",
+                            "• An evaluation of the usefulness of the game",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Gives a clear explanation of why the game was developed, suggests clear reasons as to why the game is or is not useful to young people today",
+                                        "• Develops ideas / thoughts",
+                                        "• Uses the text to illustrate ideas",
+                                        "• Clear and lively expression",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Some loss of focus / lack of clarity",
+                                        "• Limited development",
+                                        "• Some use of supporting ideas",
+                                        "• Some flaws in expression",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the question",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Factitious",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1378,
+                            0.9257,
+                            0.9097
+                      ]
+                }
+          ],
+          "attribution": "Ahmed, Tufayel. http://www.newsweek.com (4/7/17). As printed in the SEC Junior Cycle English 2018 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Higher Level, pp.8-9 — © State Examinations Commission.",
+    id: "jc-english-2018-hl-q2", topicId: "jc-english-1-0", conceptId: "jc-english-words-bold-appear-passage-printed-page",
+    section: "A", questionRef: "2018 HL Q2(a)–(e)",
+    questionText: "(a) The following words, in bold, appear in the passage printed on page three. In the case of each word, indicate what that word means, as it is used in the passage, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nDuped\ndeceived\nduplicated\ndedicated\n(b) The following words, in bold, appear in the passage printed on page three. In the case of each word, indicate what that word means, as it is used in the passage, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nReputable\nfamous\ntrustworthy\npopular\n(c) The following words, in bold, appear in the passage printed on page three. In the case of each word, indicate what that word means, as it is used in the passage, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nPreposterous\npompous\nsensible\nludicrous\n(d) The following words, in bold, appear in the passage printed on page three. In the case of each word, indicate what that word means, as it is used in the passage, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nCollaborative\na group working together\nsomething believable\na boring conversation\n(e) The following words, in bold, appear in the passage printed on page three. In the case of each word, indicate what that word means, as it is used in the passage, by placing a tick ✓ in the appropriate box. Tick one box only in each case.\nDiscern\nreject\ntalk about\ndistinguish",
+    partChoices: [{"part":"a","options":["deceived","duplicated","dedicated"]},{"part":"b","options":["famous","trustworthy","popular"]},{"part":"c","options":["pompous","sensible","ludicrous"]},{"part":"d","options":["a group working together","something believable","a boring conversation"]},{"part":"e","options":["reject","talk about","distinguish"]}],
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "markingGuideNote": "",
+          "criteria": [
+                {
+                      "id": "question",
+                      "label": "Question 2",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": [
+                            "(a) Duped",
+                            "deceived",
+                            "(b) Reputable",
+                            "trustworthy",
+                            "(c) Preposterous",
+                            "ludicrous",
+                            "(d) Collaborative",
+                            "a group working together",
+                            "(e) Discern",
+                            "distinguish"
+                      ]
+                }
+          ],
+          "practiceNotes": [
+                "One card for the whole question: the scheme prints 5 marks for Question 2 and no mark for each part. Check your answers against the ticked answers, then give the question one mark out of 5."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "Factitious",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0739,
+                            0.1378,
+                            0.9257,
+                            0.9097
+                      ]
+                }
+          ],
+          "attribution": "Ahmed, Tufayel. http://www.newsweek.com (4/7/17). As printed in the SEC Junior Cycle English 2018 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Higher Level, pp.9-10 — © State Examinations Commission.",
+    id: "jc-english-2018-hl-q3", topicId: "jc-english-1-0", additionalTopicIds: ["jc-english-1-5"], conceptId: "jc-english-think-writer-article-uses-language-effectively",
+    section: "A", questionRef: "2018 HL Q3",
+    questionText: "Do you think that the writer of this article uses language effectively, to convey her views to the reader? Explain your answer with reference to the article.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to base responses on the written article. Candidates may outline the writer’s views implicitly or explicitly. Expect candidates to focus on the writer’s use of language and to analyse the effectiveness and the impact of the writer’s language choices. Candidates may or may not think that the writer’s use of language is effective. If positing that it is not effective, clear reasons must be given that still address language use. Reward candidates who demonstrate the ability to analyse the way language techniques can elicit a response in a reader. Expect candidates to highlight and explore examples from the passage. Reward good focus, clarity, development, coherence and quality of expression.",
+                            "Indicative points:",
+                            "• Opening with a children’s song hooks the reader",
+                            "• Use of anecdote",
+                            "• The song evokes a simple view of the world that she further explores effectively",
+                            "• Effective use of triads for emphasis",
+                            "• Effective use of emotive language – elicits sympathetic response",
+                            "• Effective contrast between past and present",
+                            "• She gives the elephants human traits",
+                            "• Use of colloquial language – accessible",
+                            "• Uses alliteration - fluency",
+                            "• Effective use of emotive imagery",
+                            "• Clever use of sentences of varying length",
+                            "• Use of factual information / reference, to give weight to her view",
+                            "• Shows, doesn’t tell – gets her point of view across subtly",
+                            "• Not effective – boring, not enough detail",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Analyses the effectiveness of the writer’s use of language by exploring the impact of language choices made by the writer",
+                                        "• Develops ideas / thoughts",
+                                        "• Uses the text to illustrate ideas",
+                                        "• Clear and lively expression",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Some loss of focus / lack of clarity – deviates from language analysis",
+                                        "• Limited development",
+                                        "• Some use of supporting ideas",
+                                        "• Some flaws in expression",
+                                        "• Writing organised in some respects"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the question",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "At first glance… Why did the elephant cross the road?",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0739,
+                            0.1069,
+                            0.9257,
+                            0.8717
+                      ]
+                }
+          ],
+          "attribution": "Wallace, Arminta. “At first glance – Why did the elephant cross the road?” The Irish Times (22/7/17). As printed in the SEC Junior Cycle English 2018 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Higher Level, pp.10-11 — © State Examinations Commission.",
+    id: "jc-english-2018-hl-q4", topicId: "jc-english-2-0", conceptId: "jc-english-now-against-law-circuses-ireland-use",
+    section: "A", questionRef: "2018 HL Q4",
+    questionText: "It is now against the law for circuses in Ireland to use wild animals. You are participating in a debate on the motion that: ‘The use of all animals in circuses should be banned and zoos should be closed down.’ You must either agree or disagree with the motion. State and develop any two points you would make to persuade an audience attending the debate that your views are correct.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 20",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Expect candidates to make two arguments for or against the motion that: ‘The use of all animals in circuses should be banned and zoos should be closed down.’ They are free to argue on either side of the motion but they should sustain their argument on the side that they choose. Candidates are free to focus on the motion in relation to zoos or circuses or both and are not expected to deal with both areas equally. Reward clarity of ideas and development of argument. Reward responses that show an awareness of language techniques that strengthen argument and are persuasive. Reward responses that show an awareness of register and audience.",
+                            "Indicative points:",
+                            "Agree",
+                            "• Using any animal for our entertainment is fundamentally cruel",
+                            "• Performing tricks is unnatural",
+                            "• What conditions are animals kept in when circuses are on the road?",
+                            "• A zoo is not a natural environment – even with the best conditions, it is still captivity",
+                            "• Some conditions in zoos are still very poor",
+                            "• People can now experience wild life in the virtual world",
+                            "Disagree",
+                            "• Zoos are part of a long-standing tradition",
+                            "• The pleasure both give to children",
+                            "• When will children ever get a chance to see wild animals in real life?",
+                            "• Zoo’s conservation policies are critical in protecting threatened species",
+                            "• The animals currently in zoos would never survive in the wild",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [18,19,20],
+                                  "guidance": [
+                                        "• Clearly states and develops two arguments proposing or opposing the motion",
+                                        "• High quality ideas and observations",
+                                        "• Develops ideas / thoughts",
+                                        "• Uses illustration effectively",
+                                        "• Clear and lively expression / register appropriate to the task",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "• Some loss of focus",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section A",
+          "title": "At first glance… Why did the elephant cross the road?",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0739,
+                            0.1069,
+                            0.9257,
+                            0.8717
+                      ]
+                }
+          ],
+          "attribution": "Wallace, Arminta. “At first glance – Why did the elephant cross the road?” The Irish Times (22/7/17). As printed in the SEC Junior Cycle English 2018 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Higher Level, pp.12-13 — © State Examinations Commission.",
+    id: "jc-english-2018-hl-q5", topicId: "jc-english-1-1", conceptId: "jc-english-choose-novel-studied-extent-understanding-people",
+    section: "B", questionRef: "2018 HL Q5",
+    questionText: "Choose a novel you have studied. To what extent has your understanding of people and human behaviour been shaped by reading this novel? Explain your answer with reference to your chosen text.",
+    totalMarks: 40,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 40",
+                      "maxMarks": 40,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40],
+                      "guidance": [
+                            "Expect candidates to nominate a novel from the texts prescribed for study in 2018. Expect candidates to identify the author. Expect responses to address the issue of what they have discovered from studying their chosen text, about human nature and how people behave. Expect candidates to address, explicitly or implicitly, the extent to which studying this text has informed their views. Candidates are free to offer their own interpretations or viewpoints but they are expected to support their responses with reference to the texts. Reward clarity, focus, the development of ideas, structuring, the use of supporting evidence and the overall coherence of the writing. Candidates may explore many different points or fewer points in greater depth.",
+                            "Indicative material:",
+                            "• Responses will vary depending on the texts chosen",
+                            "• The texts may reveal positive human attributes",
+                            "• The texts may reveal negative human attributes",
+                            "• Response may focus on treatment of others",
+                            "• Responses may focus on important moments or turning points",
+                            "• Responses may reach definitive conclusions",
+                            "• Responses may reach more nuanced conclusions",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [36,37,38,39,40],
+                                  "guidance": [
+                                        "• Candidate offers a clear, fluent and sustained response to the task",
+                                        "• High quality ideas and observations",
+                                        "• Develops ideas / thoughts",
+                                        "• Uses illustration effectively",
+                                        "• Clear and lively expression / register appropriate to the task",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [22,23,24,25,26,27,28,29,30,31,32,33,34,35],
+                                  "guidance": [
+                                        "• Some loss of focus",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task / lapses into summary",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Higher Level, pp.13-14 — © State Examinations Commission.",
+    id: "jc-english-2018-hl-q6", topicId: "jc-english-2-1", conceptId: "jc-english-imagine-two-pictures-shows-character-story",
+    section: "B", questionRef: "2018 HL Q6",
+    questionText: "Imagine that one of the following two pictures shows a character from a story that you are writing. In your story, the character is not all that he or she appears to be. Write a descriptive passage that introduces your character to readers. Choose one picture only.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 20",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [
+                            "Expect candidates to write a descriptive passage using one of the pictures provided. Good responses will demonstrate effective descriptive writing skills and an ability to create character. Story / plot may or may not be addressed; attempts to turn the piece of writing into a complete story could detract from the piece however elements of plot could be introduced effectively. Good responses will give the reader a sense that character is being introduced into a story. A good response will not be laboured, may be intriguing. Responses should address the idea that the character is not all that he or she appears to be although it may not be explicit. Reward creativity, good descriptive writing, fluency, structure and a sense of coherence.",
+                            "Elements of effective descriptive writing in the context of this task:",
+                            "• Use of imagery",
+                            "• Use of descriptive adjectives / adverbs",
+                            "• Describing their body language and movement",
+                            "• Creating a past for the character",
+                            "• Physical appearance",
+                            "• Creating a convincing inner voice – that may be contrary to outward appearance",
+                            "• Creating mood / tension / intrigue",
+                            "• Creating an appropriate setting",
+                            "• Use of inner dialogue",
+                            "• Writing may be nuanced",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [18,19,20],
+                                  "guidance": [
+                                        "• Candidate shows impressive descriptive writing skills in creating character.",
+                                        "• Original content / clever ideas",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [11,12,13,14,15,16,17],
+                                  "guidance": [
+                                        "• Some loss of focus on the task",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Picture A and Picture B",
+          "title": "Picture A and Picture B",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.0739,
+                            0.1688,
+                            0.9257,
+                            0.4502
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2018 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Higher Level, p.15 — © State Examinations Commission.",
+    id: "jc-english-2018-hl-q7", topicId: "jc-english-2-3", conceptId: "jc-english-pupils-placed-there-coats-hooks-sat",
+    section: "B", questionRef: "2018 HL Q7(b)–(f)",
+    stem: "In each of the following sentences, one of the homophones used is correct and one is incorrect. In each case circle the one homophone that is correct. Homophones are words that sound the same but have different meanings. The first example has been completed for you.",
+    questionText: "(b) The pupils placed there / their coats on hooks and sat down quietly.\nthere\ntheir\n(c) I had to alter / altar my costume before the show.\nalter\naltar\n(d) I was not allowed / aloud to swim in the old quarry.\nallowed\naloud\n(e) My brother was so proud, he finally passed his test and got his driver’s licence / license.\nlicence\nlicense\n(f) I stood at the end of the pier / peer and watched the sunset.\npier\npeer",
+    partChoices: [{"part":"b","options":["there","their"]},{"part":"c","options":["alter","altar"]},{"part":"d","options":["allowed","aloud"]},{"part":"e","options":["licence","license"]},{"part":"f","options":["pier","peer"]}],
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "markingGuideNote": "",
+          "criteria": [
+                {
+                      "id": "question",
+                      "label": "Question 7",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": [
+                            "(b) The pupils placed there / their coats on hooks and sat down quietly.",
+                            "their",
+                            "(c) I had to alter / altar my costume before the show.",
+                            "alter",
+                            "(d) I was not allowed / aloud to swim in the old quarry.",
+                            "allowed",
+                            "(e) My brother was so proud, he finally passed his test and got his driver’s licence / license.",
+                            "licence",
+                            "(f) I stood at the end of the pier / peer and watched the sunset.",
+                            "pier"
+                      ]
+                }
+          ],
+          "practiceNotes": [
+                "One card for the whole question: the scheme prints 5 marks for Question 7 and no mark for each part. Check your answers against the circled answers, then give the question one mark out of 5."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Question 7",
+          "title": "The first example has been completed for you.",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.121,
+                            0.658,
+                            0.6653,
+                            0.7007
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle English 2018 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Higher Level, pp.15-18 — © State Examinations Commission.",
+    id: "jc-english-2018-hl-q8", topicId: "jc-english-1-2", conceptId: "jc-english-conflict-centre-all-drama-prescribed-shakespearean",
+    section: "C", questionRef: "2018 HL Q8(a)–(b)",
+    questionText: "(a) Conflict is at the centre of all drama. From a prescribed Shakespearean play you have studied, select two moments where there is conflict. Discuss how this conflict contributes to making these moments dramatic. Support your response with reference to your chosen moments.\n(b) Choose one of the moments of conflict that you discussed in part (a). In your view, was the conflict that you discussed, resolved satisfactorily in the play? Explain your answer.",
+    totalMarks: 45,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-impression",
+                      "label": "Mark by impression Ex 30",
+                      "maxMarks": 30,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+                      "guidance": [
+                            "(a) Conflict is at the centre of all drama. From a prescribed Shakespearean play you have studied, select two moments where there is conflict. Discuss how this conflict contributes to making these moments dramatic. Support your response with reference to your chosen moments.",
+                            "Expect candidates to nominate a Shakespearean play from the texts prescribed for study in 2018. Expect candidates to explore the impact conflict makes in two moments in the prescribed play they have studied. Allow for a liberal interpretation of ‘conflict’ in that it could refer to physical action, a dispute between characters, an internal conflict for a character struggling with a dilemma, or all of the above. Good responses will engage with the word ‘contributes’ and will explore what the dimension of conflict does to enhance the dramatic qualities of the chosen play. Candidates are expected to explore two key moments in responding though not necessarily equally. Reward focused, well-developed, well-supported and well-organised answers. Reward coherence and evidence that the candidate can sustain a focused response in a lengthier piece of writing.",
+                            "Indicative points:",
+                            "• Physical conflict created tension and drama",
+                            "• Opening with violent conflict has immediacy",
+                            "• Ending with conflict creates an ominous mood",
+                            "• Conflict between heroes and villains adds intrigue",
+                            "• Unexpected / unanticipated conflict adds to the drama",
+                            "• Friendships degenerating into conflict creates poignancy",
+                            "• Characters with inner conflicts to resolve contribute to the drama, adds interest",
+                            "• The conflict between appearance and reality could be explored",
+                            "• Conflict creates suspense / heightens the mood",
+                            "• Moves the plot",
+                            "• Reference to dialogue and conflict therein",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [27,28,29,30],
+                                  "guidance": [
+                                        "• Candidate skilfully analyses the ways in which conflict has a dramatic impact in two moments in their chosen play",
+                                        "• Candidate shows a good awareness of drama and performance",
+                                        "• Original content / clever ideas",
+                                        "• Ideas well developed",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [17,18,19,20,21,22,23,24,25,26],
+                                  "guidance": [
+                                        "• Some loss of focus",
+                                        "• Candidate shows some awareness of drama and performance",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task / Drifts into summary",
+                                        "• Candidate shows little or no awareness of drama and performance",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "b-impression",
+                      "label": "Mark",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "(b) Choose one of the moments of conflict that you discussed in part (a). In your view, was the conflict that you discussed, resolved satisfactorily in the play? Explain your answer.",
+                            "Expect candidates to discuss how the conflict discussed in one of their chosen moments is / is not resolved. Candidates may argue that it is or is not satisfactorily resolved. A sad ending could be a satisfactory resolution and vice versa. Reward focused, well-developed, well-supported and well- organised answers.",
+                            "Indicative points:",
+                            "• One character triumphs over another",
+                            "• Conflict results in tragedy",
+                            "• Right triumphs over wrong",
+                            "• Wrong triumphs over right",
+                            "• The resolution is only partial",
+                            "• Conflict may be resolved in the moment or at a later point",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate skilfully analyses the ways in which the conflict in one of their chosen moments is resolved",
+                                        "• Candidate appreciates the concept of resolution",
+                                        "• Original content / clever ideas",
+                                        "• Ideas well developed",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient."
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Some loss of focus",
+                                        "• Candidate only partially appreciates the concept of resolution",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task / Drifts into summary",
+                                        "• No appreciation of resolution",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for the whole question: (b) builds on your answer to (a). Mark each part on its own: (a) and (b) each go in one band of their own grid.",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "higher",
+    paperFileid: "JC002ALP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle English 2018 Higher Level, pp.18-19 — © State Examinations Commission.",
+    id: "jc-english-2018-hl-q9", topicId: "jc-english-1-3", conceptId: "jc-english-aspects-poem-seeing-believing-make-suitable",
+    section: "C", questionRef: "2018 HL Q9",
+    questionText: "What aspects of the poem, Seeing and Believing, would make it suitable for dramatisation? Explain your answer with reference to the poem.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "impression",
+                      "label": "Mark by impression Ex 15",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Expect candidates to explore aspects of the poem that would make it suitable for dramatisation. Candidates may bring in aspects they have learned from their drama studies. Candidates should explain the thinking behind their points. Candidates should support their responses with quotation from the poem. Reward well-focused, well-developed responses with good expression.",
+                            "Indicative points:",
+                            "• Very strong sense of setting – with the other school children’s voices",
+                            "• Use of dialogue",
+                            "• Characterisation – a villain and a hero",
+                            "• Use of dramatic tension – when the teacher bullies the child and encourages the other children to get involved",
+                            "• Unity of story – resolution",
+                            "• Sense of good triumphing over ‘bad’",
+                            "• Sense of individual overcoming adversity",
+                            "• There is conflict",
+                            "• There are strong visual aspects of the poem",
+                            "• There is rich emotional content",
+                            "• Etc."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "High",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "• Candidate analyses aspects of the poem that would make it suitable for dramatisation",
+                                        "• Original content / clever ideas",
+                                        "• Ideas well developed",
+                                        "• Uses supporting evidence effectively",
+                                        "• Clear and lively expression / fluency, variety",
+                                        "• Writing well organised",
+                                        "• Spelling and written punctuation proficient"
+                                  ]
+                            },
+                            {
+                                  "label": "Medium",
+                                  "marks": [9,10,11,12,13],
+                                  "guidance": [
+                                        "• Some loss of focus",
+                                        "• Limited development",
+                                        "• Some use of supporting reference",
+                                        "• Some flaws in expression - unconvincing",
+                                        "• Writing organised in some respects",
+                                        "• Reasonably good spelling and written punctuation"
+                                  ]
+                            },
+                            {
+                                  "label": "Low",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "• Struggles to focus, may not appear to understand the task / Drifts into summary",
+                                        "• Ideas undeveloped",
+                                        "• Ideas unsupported",
+                                        "• Many flaws in expression",
+                                        "• Writing disorganised",
+                                        "• Many spelling and written punctuation errors."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its indicative material is examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Section C",
+          "title": "Seeing and Believing",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.0739,
+                            0.0879,
+                            0.9257,
+                            0.6342
+                      ]
+                }
+          ],
+          "attribution": "Romond, Edwin. “Seeing and Believing”. Dream Teaching. Grayson Books, 2005. As printed in the SEC Junior Cycle English 2018 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
 ];
