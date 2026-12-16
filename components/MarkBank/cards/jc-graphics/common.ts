@@ -1544,4 +1544,1446 @@ export const CARDS: SecCard[] = [
           "lettersVisible": []
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q1-a", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-sections-of-a-cone",
+    section: "Q1", questionRef: "2025 CL Q1(a)",
+    questionText: "The table below shows five terms associated with the cone.\nComplete the table by matching each term with the correct letter.\nThe first term is completed for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "c", kind: "point", verbatim: "PARABOLA — C", marks: 2 },
+    { id: "b", kind: "point", verbatim: "ELLIPSE — B", marks: 2 },
+    { id: "a", kind: "point", verbatim: "CIRCLE — A", marks: 2 },
+    { id: "d", kind: "point", verbatim: "TRIANGLE — D", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The five terms and the lettered pictures of the cone",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0798,
+                            0.152,
+                            0.361,
+                            0.7031
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q1-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q1-a.png",
+          "srcHash": "d4101bbba6aed980c8e449b46d301e78",
+          "alt": "The scheme's table, each term matched with its letter.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q1-b-i", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-elevation-of-a-right-cone",
+    section: "Q1", questionRef: "2025 CL Q1(b)(i)",
+    stem: "Using a ✔ indicate whether each of these statements is true or false.",
+    questionText: "(i) The elevation of a right cone appears as a circle.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "i-the-elevation-of", kind: "criterion", verbatim: "(i) The elevation of a right cone appears as a circle.", marks: 2, ask: true },
+    ],
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q1-b-i",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q1-b-i.png",
+          "srcHash": "d2e90e8d9cc4ffaa64b63b6af5be516e",
+          "alt": "The scheme's tick for statement (i): False.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q1-b-ii", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-plan-of-a-right-cone",
+    section: "Q1", questionRef: "2025 CL Q1(b)(ii)",
+    stem: "Using a ✔ indicate whether each of these statements is true or false.",
+    questionText: "(ii) The plan of a right cone appears as an ellipse.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "ii-the-plan-of", kind: "criterion", verbatim: "(ii) The plan of a right cone appears as an ellipse.", marks: 2, ask: true },
+    ],
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q1-b-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q1-b-ii.png",
+          "srcHash": "1562ebe1694c83462e5526c3a7883aa4",
+          "alt": "The scheme's tick for statement (ii): False.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q1-b-iii", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-axis-of-a-right-cone",
+    section: "Q1", questionRef: "2025 CL Q1(b)(iii)",
+    stem: "Using a ✔ indicate whether each of these statements is true or false.",
+    questionText: "(iii) The axis of a right cone is perpendicular to its base.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "iii-the-axis-of", kind: "criterion", verbatim: "(iii) The axis of a right cone is perpendicular to its base.", marks: 2, ask: true },
+    ],
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q1-b-iii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q1-b-iii.png",
+          "srcHash": "9711f343e6f22bfa321d73144d21c625",
+          "alt": "The scheme's tick for statement (iii): True.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q1-c-i-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-centre-of-a-circle-and-arcs",
+    section: "Q1", questionRef: "2025 CL Q1(c)(i)–(ii)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image on the right shows a design for a globe.\nComplete the globe design below by:",
+    questionText: "(i) Locating the centre of the circle.\n(ii) Completing the drawing as shown in the image on the right.\nShow all constructions clearly.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "locating-centre-point", kind: "criterion", verbatim: "Locating centre point", marks: 4 },
+    { id: "draw-arcs-2-x", kind: "criterion", verbatim: "Draw arcs (2 x 1 mark)", marks: 2, permittedMarks: [0,1,2] },
+    { id: "draw-arcs-on-base", kind: "criterion", verbatim: "Draw arcs on base (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "5-lines-5-x", kind: "criterion", verbatim: "5 lines (5 x 1 mark)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The design for the globe",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.7809,
+                            0.0499,
+                            0.9589,
+                            0.3302
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The incomplete globe drawing",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.6507,
+                                  0.3979,
+                                  0.8102,
+                                  0.62
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q1-c-i-c-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q1-c-i-c-ii.png",
+          "srcHash": "4d085d3455ef629f317f14cf5be0d064",
+          "alt": "The scheme's completed globe drawing, with the centre of the circle located.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q2-a", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-approximate-area-on-a-grid",
+    section: "Q2", questionRef: "2025 CL Q2(a)",
+    questionText: "The outline of a Google Street View symbol is shown.\nWrite down the approximate area of the symbol in square units.\n1 square = 1 square unit.\nArea of the symbol = _______ square units.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "correct-answer-34", kind: "point", verbatim: "Correct answer = 34", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The outline of the symbol on a grid of squares",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.3174,
+                            0.0689,
+                            0.4719,
+                            0.3646
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The Street View symbol",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.0714,
+                                  0.2613,
+                                  0.1327,
+                                  0.3527
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q2-b", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-auxiliary-elevation-true-shape",
+    section: "Q2", questionRef: "2025 CL Q2(b)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "The image on the right shows a sign for a campsite.\nShown below is an outline elevation and plan of a similar sign.\nProject an auxiliary elevation on the line X1-Y1 to show the true shape of the campsite sign.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "perpendicular-projections", kind: "criterion", verbatim: "Perpendicular projections", marks: 2 },
+    { id: "correct-heights-3-x", kind: "criterion", verbatim: "Correct heights (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "locating-additional-points", kind: "criterion", verbatim: "Locating additional points", marks: 2 },
+    { id: "completion", kind: "criterion", verbatim: "Completion", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The campsite sign",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.3384,
+                            0.3955,
+                            0.4979,
+                            0.5487
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The outline elevation and plan of the sign, with the line X1-Y1",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.1217,
+                                  0.5796,
+                                  0.4072,
+                                  0.9264
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q2-b",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q2-b.png",
+          "srcHash": "586d1e0ac6e67d05020c916aa34b9d89",
+          "alt": "The scheme's auxiliary elevation on X1-Y1, showing the true shape of the sign.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q2-c", topicId: "jc-graphics-3-0", conceptId: "jc-graphics-freehand-sketch-elevation-and-plan",
+    section: "Q2", questionRef: "2025 CL Q2(c)",
+    questionText: "The pictorial view of a park bench is shown below on an isometric grid.\nIn the square grid provided make a freehand sketch of the elevation and plan of the bench.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "vertical-lines-in-elevation", kind: "criterion", verbatim: "Vertical lines in elevation (8 x 1 mark)", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "horizontal-lines-in-elevation", kind: "criterion", verbatim: "Horizontal lines in elevation (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "vertical-lines-in-plan", kind: "criterion", verbatim: "Vertical lines in plan (2 x 1 mark)", marks: 2, permittedMarks: [0,1,2] },
+    { id: "horizontal-lines-in-plan", kind: "criterion", verbatim: "Horizontal lines in plan (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "hidden-detail-1-mark", kind: "criterion", verbatim: "Hidden detail (1 mark)", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The park bench on an isometric grid, and the square grid for the sketch",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.5273,
+                            0.1401,
+                            0.9471,
+                            0.3872
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q2-c",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q2-c.png",
+          "srcHash": "981ba56e865715f5c824b48dba336b92",
+          "alt": "The scheme's sketch of the elevation and plan of the bench on the square grid.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q2-d", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-matching-a-development-to-its-solid",
+    section: "Q2", questionRef: "2025 CL Q2(d)",
+    questionText: "Shown below is the development of a travel kennel for a pet.\nThree images of different kennels before development are shown on the right.\nFrom the images on the right, use a ✔ to indicate the correct match for the development shown below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "correct-box", kind: "criterion", verbatim: "Correct box", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The development of the travel kennel",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.5223,
+                            0.6176,
+                            0.733,
+                            0.8171
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The three kennels to choose from",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.8102,
+                                  0.4893,
+                                  0.9505,
+                                  0.8527
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q2-d",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q2-d.png",
+          "srcHash": "5137f547318e019c6b005c2edc0a92b7",
+          "alt": "The scheme's development and three kennels, with the matching kennel ticked.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q3-a", topicId: "jc-graphics-3-0", conceptId: "jc-graphics-freehand-pictorial-sketch-and-render",
+    section: "Q3", questionRef: "2025 CL Q3(a)",
+    questionText: "The elevation and plan of a traffic cone are shown below.\nIn the space provided, draw a freehand pictorial sketch of the traffic cone.\nColour or shade the sketch.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 4 },
+    { id: "appropriate-render", kind: "criterion", verbatim: "Appropriate render", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The elevation and plan of the traffic cone",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.0588,
+                            0.1758,
+                            0.1973,
+                            0.4394
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q3-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q3-a.png",
+          "srcHash": "a566b7dd05771a3db00bc9159953b2de",
+          "alt": "The scheme's coloured pictorial sketch of the traffic cone.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q3-b", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-dividing-a-line-into-equal-parts",
+    section: "Q3", questionRef: "2025 CL Q3(b)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "Shown on the right is a road sign.\nThe outline of a similar sign is shown below.\nDivide AB into six equal parts, and complete the drawing of the road sign below.\nColour or shade the completed drawing.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 11,
+    rows: [
+    { id: "division-of-line", kind: "criterion", verbatim: "Division of line", marks: 3 },
+    { id: "lines-6-x-1", kind: "criterion", verbatim: "Lines (6 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "appropriate-render", kind: "criterion", verbatim: "Appropriate render", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The road sign",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.2704,
+                            0.5285,
+                            0.4912,
+                            0.6295
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The outline of the sign, with the line AB",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.0823,
+                                  0.6722,
+                                  0.4316,
+                                  0.8195
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q3-b",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q3-b.png",
+          "srcHash": "790c9cae8def3fea28e52c1b0e1a30b1",
+          "alt": "The scheme's road sign, with AB divided into six equal parts and the stripes coloured.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q3-c-i", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-naming-regular-polygons",
+    section: "Q3", questionRef: "2025 CL Q3(c)(i)",
+    stem: "Shown on the right is a stop sign.\nThe outline of the stop sign is based on a regular polygon.",
+    questionText: "(i) Name the polygon.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "octagon", kind: "point", verbatim: "Octagon", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The stop sign, with angle A",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.8044,
+                            0.057,
+                            0.9673,
+                            0.2672
+                      ],
+                      "h": [
+                            [
+                                  0.8044,
+                                  0.095,
+                                  0.8161,
+                                  0.12
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q3-c-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-angles-in-a-regular-polygon",
+    section: "Q3", questionRef: "2025 CL Q3(c)(ii)",
+    stem: "Shown on the right is a stop sign.\nThe outline of the stop sign is based on a regular polygon.",
+    questionText: "(ii) Write down the measure of angle A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "45", kind: "point", verbatim: "45°", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The stop sign, with angle A",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.8044,
+                            0.057,
+                            0.9673,
+                            0.2672
+                      ],
+                      "h": [
+                            [
+                                  0.8044,
+                                  0.095,
+                                  0.8161,
+                                  0.12
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q3-d", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-reading-measurements-on-a-tape",
+    section: "Q3", questionRef: "2025 CL Q3(d)",
+    questionText: "The image on the right shows a measuring tape.\nShown below are three measurements A, B, and C marked on the tape.\nIn the spaces provided write down the measurements of A, B, and C.\nA =\nB =\nC =",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "a-25", kind: "point", verbatim: "A = 25", marks: 2 },
+    { id: "b-47", kind: "point", verbatim: "B= 47", marks: 2 },
+    { id: "c-22", kind: "point", verbatim: "C= 22", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The tape, with the measurements A, B and C",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.5835,
+                            0.4216,
+                            0.7893,
+                            0.5523
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The measuring tape",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.8749,
+                                  0.3088,
+                                  0.9505,
+                                  0.3979
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q3-e", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-similar-figures-enlargement",
+    section: "Q3", questionRef: "2025 CL Q3(e)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "Shown below is the outline elevation of a similar measuring tape.\nDraw a new tape similar to the given tape with height AB increased to AB1.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "radiating-lines", kind: "criterion", verbatim: "Radiating lines", marks: 2 },
+    { id: "completion", kind: "criterion", verbatim: "Completion", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The outline elevation of the tape, with AB and AB1",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.5743,
+                            0.677,
+                            0.7154,
+                            0.9038
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q3-e",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q3-e.png",
+          "srcHash": "56970a093a9c51cf51ec51dea52bf62f",
+          "alt": "The scheme's enlarged tape, drawn with radiating lines from A.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q3-f-i-ii-iii-iv", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-orthographic-views-and-true-shape",
+    section: "Q3", questionRef: "2025 CL Q3(f)(i)–(iv)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image below shows the design of a road roller.\nDraw:",
+    questionText: "(i) An elevation in the direction of arrow A.\n(ii) A plan projected from the elevation.\n(iii) An end view in the direction of arrow B.\n(iv) In elevation, colour or shade the surface which is not a true shape.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 49,
+    rows: [
+    { id: "vertical-lines-5-x", kind: "criterion", verbatim: "Elevation — Vertical lines (5 x 1 mark)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "horizontal-lines-6-x", kind: "criterion", verbatim: "Elevation — Horizontal lines (6 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "sloping-line-1-mark", kind: "criterion", verbatim: "Elevation — Sloping line (1 mark)", marks: 1 },
+    { id: "circles-2-x-2", kind: "criterion", verbatim: "Elevation — Circles (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "hidden-detail-1-mark", kind: "criterion", verbatim: "Elevation — Hidden detail (1 mark)", marks: 1 },
+    { id: "vertical-lines-8-x", kind: "criterion", verbatim: "Plan — Vertical lines (8 x 1 mark)", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "horizontal-lines-4-x", kind: "criterion", verbatim: "Plan — Horizontal lines (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "hidden-detail-1-mark-2", kind: "criterion", verbatim: "Plan — Hidden detail (1 mark)", marks: 1 },
+    { id: "vertical-lines-3-x", kind: "criterion", verbatim: "End View — Vertical lines (3 x 1 mark)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "horizontal-lines-6-x-2", kind: "criterion", verbatim: "End View — Horizontal lines (6 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "sloped-lines-2-marks", kind: "criterion", verbatim: "End View — Sloped lines (2 marks)", marks: 2 },
+    { id: "hidden-detail-2-marks", kind: "criterion", verbatim: "End View — Hidden detail (2 marks)", marks: 2 },
+    { id: "correct-surface", kind: "criterion", verbatim: "Identify required surface — Correct surface", marks: 3 },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The road roller, with arrows A and B",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0462,
+                            0.2304,
+                            0.2955,
+                            0.6116
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q3-f-i-f-ii-f-iii-f-iv",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q3-f-i-f-ii-f-iii-f-iv.png",
+          "srcHash": "d8dc6f7b9613ba148a66233b641fe3ad",
+          "alt": "The scheme's elevation, plan and end view of the road roller, and the elevation with the surface that is not a true shape shaded.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q4-a", topicId: "jc-graphics-3-0", conceptId: "jc-graphics-freehand-sketch-elevation",
+    section: "Q4", questionRef: "2025 CL Q4(a)",
+    stem: "A company sells a range of educational toys for children.",
+    questionText: "Shown below is a toy garage.\nIn the space provided, draw a well proportioned freehand sketch of the elevation of the garage looking in the direction of arrow A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The toy garage, with arrow A",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0504,
+                            0.196,
+                            0.2225,
+                            0.4299
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q4-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q4-a.png",
+          "srcHash": "668daa18ec81aab18361c8faff8ca79f",
+          "alt": "The scheme's freehand sketch of the elevation of the garage.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q4-b", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-counting-blocks-in-a-stack",
+    section: "Q4", questionRef: "2025 CL Q4(b)",
+    stem: "A company sells a range of educational toys for children.",
+    questionText: "Shown below is a stack of building blocks for a child.\nIn the space provided, write down the number of blocks in the stack.\nNumber of blocks:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "correct-number-of-blocks", kind: "point", verbatim: "Correct number of blocks = 14 blocks", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The stack of building blocks",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0655,
+                            0.6176,
+                            0.283,
+                            0.8694
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q4-c", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-matching-a-plan-to-a-3d-image",
+    section: "Q4", questionRef: "2025 CL Q4(c)",
+    stem: "A company sells a range of educational toys for children.",
+    questionText: "A 3D image of a stacking puzzle is shown across.\nShown below are plan views of similar puzzles.\nUse a ✔ to indicate which one of the plans below matches the 3D image given.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "use-a-to-indicate", kind: "criterion", verbatim: "Use a ✔ to indicate which one of the plans below matches the 3D image given.", marks: 2, ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The stacking puzzle",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.8018,
+                            0.0534,
+                            0.9656,
+                            0.1876
+                      ],
+                      "h": [
+                            [
+                                  0.8018,
+                                  0.1793,
+                                  0.8438,
+                                  0.1876
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The three plans to choose from",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.5416,
+                                  0.1781,
+                                  0.848,
+                                  0.399
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q4-c",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q4-c.png",
+          "srcHash": "ef21cb0fa1e8e98c4a7b117b0e9454f6",
+          "alt": "The scheme's three plans, with the plan that matches the 3D image ticked.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q4-d-i-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-tangents-and-points-of-contact",
+    section: "Q4", questionRef: "2025 CL Q4(d)(i)–(ii)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nA company sells a range of educational toys for children.\n\nShown on the right is the elevation of a bowling ball A and a pin B in contact.\nShown below is the incomplete elevation of the bowling equipment.",
+    questionText: "(i) On the drawing below, locate all points of contact between the curves of the bowling pin.\n(ii) Complete the drawing below by finding the centre of the ball A and drawing it in contact with pin B as shown.\nShow all constructions clearly.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "points-of-contact-4", kind: "criterion", verbatim: "Points of contact (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "location-of-centre", kind: "criterion", verbatim: "Location of centre", marks: 2 },
+    { id: "circle", kind: "criterion", verbatim: "Circle", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The elevation of the ball A and the pin B in contact",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.8111,
+                            0.4181,
+                            0.9673,
+                            0.6081
+                      ],
+                      "h": [
+                            [
+                                  0.806,
+                                  0.4133,
+                                  0.8665,
+                                  0.4727
+                            ],
+                            [
+                                  0.806,
+                                  0.4727,
+                                  0.8186,
+                                  0.4964
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The incomplete elevation of the bowling equipment",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.5642,
+                                  0.576,
+                                  0.8581,
+                                  0.9086
+                            ],
+                            "h": [
+                                  [
+                                        0.8111,
+                                        0.576,
+                                        0.8581,
+                                        0.6105
+                                  ]
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q4-d-i-d-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q4-d-i-d-ii.png",
+          "srcHash": "cbfc465445fa77b2cb1b3f553e41b399",
+          "alt": "The scheme's bowling pin with its points of contact marked, and the ball A drawn in contact with it.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q4-e", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-perspective-drawing",
+    section: "Q4", questionRef: "2025 CL Q4(e)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nA company sells a range of educational toys for children.",
+    questionText: "Shown below is an incomplete perspective drawing of the toy garage.\nA 3D graphic is also shown.\nComplete the perspective drawing of the toy garage.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
+    rows: [
+    { id: "complete-front-section-6", kind: "criterion", verbatim: "Complete front section (6 x 2 marks)", marks: 12, permittedMarks: [0,2,4,6,8,10,12] },
+    { id: "complete-side-section-2", kind: "criterion", verbatim: "Complete side section (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "complete-top-section-3", kind: "criterion", verbatim: "Complete top section (3 x 2 marks)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "presentation", kind: "criterion", verbatim: "Presentation", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The incomplete perspective drawing of the toy garage, with VP1 and VP2, and the 3D graphic",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.1134,
+                            0.228,
+                            0.953,
+                            0.9145
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q4-e",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q4-e.png",
+          "srcHash": "46eac49bf6c78c4e2957960c56438dc4",
+          "alt": "The scheme's completed perspective drawing of the toy garage, with VP1 and VP2.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q5-a", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-axial-symmetry",
+    section: "Q5", questionRef: "2025 CL Q5(a)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "Shown below is an incomplete logo for a birdwatching location at a campsite.\nComplete the logo by constructing an axial symmetry in the line L-L1.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "correct-focus", kind: "criterion", verbatim: "Correct focus", marks: 2 },
+    { id: "correct-lens", kind: "criterion", verbatim: "Correct lens", marks: 2 },
+    { id: "complete-barrel", kind: "criterion", verbatim: "Complete barrel", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The incomplete logo, with the line L-L1",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.0924,
+                            0.1544,
+                            0.2225,
+                            0.4335
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q5-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q5-a.png",
+          "srcHash": "fac08e189c0a7196d179155c2d9581fd",
+          "alt": "The scheme's completed binoculars logo, symmetrical in L-L1.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q5-b", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-parabola-in-a-rectangle",
+    section: "Q5", questionRef: "2025 CL Q5(b)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "The images across show a glamping pod.\nThe design includes a parabola doc with vertex at o.\nDraw the parabola doc in the rectangle abcd below and complete the elevation of the pod to include the door.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 13,
+    rows: [
+    { id: "parabola-construction-1-1", kind: "criterion", verbatim: "Parabola construction (1,1,2,2)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "draw-curve", kind: "criterion", verbatim: "Draw curve", marks: 3 },
+    { id: "draw-door", kind: "criterion", verbatim: "Draw door", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The glamping pod",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.3359,
+                            0.4751,
+                            0.4458,
+                            0.5938
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The design of the pod",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.309,
+                                  0.6295,
+                                  0.4752,
+                                  0.8432
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          },
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The rectangle abcd",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.0739,
+                                  0.6235,
+                                  0.2821,
+                                  0.8812
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q5-b",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q5-b.png",
+          "srcHash": "666704d0e4aaf4f035a526bf258651f2",
+          "alt": "The scheme's parabola doc in the rectangle abcd, with the door of the pod.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q5-c", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-rotation-about-a-point",
+    section: "Q5", questionRef: "2025 CL Q5(c)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "The image across shows a mallet for driving tent pegs into the ground.\nShown below is the outline of a similar mallet and a tent peg.\nRedraw the mallet below, rotated anti-clockwise about point O until point A reaches the line LL1.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 11,
+    rows: [
+    { id: "rotating-points-about-o", kind: "criterion", verbatim: "Rotating points about O", marks: 2 },
+    { id: "location-of-points", kind: "criterion", verbatim: "Location of points", marks: 2 },
+    { id: "completion-7-x-1", kind: "criterion", verbatim: "Completion (7 x 1 mark)", marks: 7, permittedMarks: [0,1,2,3,4,5,6,7] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The mallet",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.8463,
+                            0.0713,
+                            0.9303,
+                            0.1663
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The outline of the mallet and the tent peg, with point O and the line LL1",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.5584,
+                                  0.1734,
+                                  0.9118,
+                                  0.4703
+                            ],
+                            "h": [
+                                  [
+                                        0.8354,
+                                        0.1734,
+                                        0.9118,
+                                        0.2031
+                                  ]
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q5-c",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q5-c.png",
+          "srcHash": "f8af364ca8c16379a2d75369f889b65c",
+          "alt": "The scheme's mallet rotated about O until A reaches the line LL1.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q5-d-i-ii", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-end-view-and-indexing",
+    section: "Q5", questionRef: "2025 CL Q5(d)(i)–(ii)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image across shows a tent.\nShown below is the plan, elevation, and incomplete end view of a similar tent.",
+    questionText: "(i) Complete the end view of the tent.\n(ii) Complete the indexing of the end view from the given elevation and plan.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "completion-of-end-view", kind: "criterion", verbatim: "Completion of end view (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "correct-indexing-5-x", kind: "criterion", verbatim: "Correct indexing (5 x 1 mark)", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The tent",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.848,
+                            0.5166,
+                            0.9731,
+                            0.6378
+                      ],
+                      "h": [
+                            [
+                                  0.848,
+                                  0.5202,
+                                  0.8581,
+                                  0.5428
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The plan, elevation and incomplete end view of the tent",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.5626,
+                                  0.6211,
+                                  0.8447,
+                                  0.8967
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q5-d-i-d-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q5-d-i-d-ii.png",
+          "srcHash": "1da53cecdec7c5633ef4e62fd0555656",
+          "alt": "The scheme's plan, elevation and completed end view of the tent, indexed.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2025-cl-q5-e-i-ii-iii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-ellipse-arc-and-tangent",
+    section: "Q5", questionRef: "2025 CL Q5(e)(i)–(iii)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nShown on the right is a dimensioned drawing of the logo for a campsite.\nThe curve ABC is a semi ellipse.\nOB is half the minor axis, and F₁ and F₂ are the focal points of the ellipse.\nDP is a tangent to the ellipse from point D.\nQRS is an arc.",
+    questionText: "(i) The length of half the minor axis OB, the focal points F₁ and F₂ and the position of the major axis are given below.\nFind the length of the major axis and draw the semi ellipse.\n(ii) Locate the centre of the arc QRS and draw the arc.\n(iii) Using the dimensions given, complete the drawing of the logo.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "draw-minor-circle-2", kind: "criterion", verbatim: "Ellipse — Draw minor circle (2 marks), establish length of major axis and draw major circle (4 marks)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "locating-additional-points-on", kind: "criterion", verbatim: "Ellipse — Locating additional points on the curve (2, 2, 2)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "draw-curve", kind: "criterion", verbatim: "Ellipse — Draw curve", marks: 4 },
+    { id: "outline-verticals-2-marks", kind: "criterion", verbatim: "Completion — Outline: Verticals (2 marks), horizontals (2 marks), sloped line (2 marks)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "arc-qrs-centre-3", kind: "criterion", verbatim: "Completion — Arc QRS: centre (3 marks), arc (1 mark)", marks: 4, permittedMarks: [0,1,3,4] },
+    { id: "wheel-circles-3-marks", kind: "criterion", verbatim: "Completion — Wheel: circles (3 marks), wheel arch (2 marks)", marks: 5, permittedMarks: [0,2,3,5] },
+    { id: "windows-2-x-2", kind: "criterion", verbatim: "Completion — Windows: (2 x 2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "door-outline-2-marks", kind: "criterion", verbatim: "Completion — Door outline (2 marks), door window (3 marks)", marks: 5, permittedMarks: [0,2,3,5] },
+    { id: "tangent-construction-5-marks", kind: "criterion", verbatim: "Completion — Tangent construction (5 marks), tangent line (2 marks)", marks: 7, permittedMarks: [0,2,5,7] },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The dimensioned drawing of the campsite logo",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.5273,
+                            0.0451,
+                            0.9614,
+                            0.3634
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The given half minor axis OB and the focal points F1 and F2",
+                "pages": [
+                      10
+                ],
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.1175,
+                                  0.3563,
+                                  0.4954,
+                                  0.5321
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2025-CL-scheme-q5-e-i-e-ii-e-iii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2025-CL-scheme-q5-e-i-e-ii-e-iii.png",
+          "srcHash": "08a2a69632fc97618fe793721edcbaec",
+          "alt": "The scheme's completed campsite logo: the semi-ellipse, the arc QRS, the tangent DP, the wheel, windows and door.",
+          "attribution": "SEC Junior Cycle Graphics 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
 ];

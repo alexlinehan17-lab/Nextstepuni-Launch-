@@ -165,17 +165,23 @@ def card_ref(year, q, parts):
     return f'{year} CL Q{q}{paren(parts[0])}–({parts[-1].split("-")[-1]})'
 
 
-def scheme_ticks(year, page):
+def scheme_ticks(year, page, grid=None):
     """The scheme's true-or-false answers, top to bottom: each row's drawn boxes under the True and False headers,
-    and which of them holds the green tick (the ticks are pictures, so they are counted by their colour)."""
+    and which of them holds the green tick (the ticks are pictures, so they are counted by their colour). When the
+    scheme prints the whole block as a picture (2025), there are no words or boxes to find: the sitting file's
+    tickGrids gives the True and False columns and the rows, in the page's points, and the same count is made there."""
     doc = fitz.open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl.pdf'))
     pg = doc[page - 1]
+    boxes = []
+    if grid:
+        for y0, y1 in grid['rows']:
+            for name, (x0, x1) in grid['cols'].items():
+                boxes.append((round(y0), name, fitz.Rect(x0, y0, x1, y1)))
     heads = {}
-    for x0, y0, x1, y1, word, *_ in pg.get_text('words'):
+    for x0, y0, x1, y1, word, *_ in ([] if grid else pg.get_text('words')):
         if word in ('True', 'False'):
             heads[word] = ((x0 + x1) / 2, y1)
-    boxes = []
-    for d in pg.get_drawings():
+    for d in ([] if grid else pg.get_drawings()):
         r = d['rect']
         if 10 <= r.width <= 20 and 8 <= r.height <= 16:
             for name, (cx, hy) in heads.items():
@@ -231,14 +237,31 @@ def build(year):
         ids, rows = set(), []
         for r in spec['rows']:
             row = make_row(r, ids)
-            if not r.get('ask'):
-                if not found(r.get('claim') or r['verbatim'], sforms):
+            if r.get('labelFrom') == 'paper':
+                # A table the scheme prints as a picture with only its answers as text (2025 Q1(a)): the label is the
+                # paper's own term, looked for in the paper; the answers are checked together below (claimsFollow).
+                if not r.get('claim') or not spec.get('claimsFollow'):
+                    refusals.append(f'{cid}: a paper-labelled row needs its claim and the card\'s claimsFollow')
+                elif not found(r['verbatim'][:-len(r['claim'])].rstrip(': '), pforms):
+                    refusals.append(f'{cid}: label not in the paper: {r["verbatim"][:90]}')
+            elif not r.get('ask'):
+                # A true-or-false answer is read off the scheme's own tick below; 2025 prints that block as a picture,
+                # with no words to find.
+                if not spec.get('tick') and not found(r.get('claim') or r['verbatim'], sforms):
                     refusals.append(f'{cid}: not in the scheme: {r["verbatim"][:90]}')
                 if r.get('claim') and not found(r['verbatim'][:-len(r['claim'])].rstrip(': '), sforms):
                     refusals.append(f'{cid}: sub-head not in the scheme: {r["verbatim"][:90]}')
             elif norm(r['verbatim']) not in norm(qtext) or not spec.get('answerPicture'):
                 refusals.append(f'{cid}: an ask row must be the card\'s own words, answered by the scheme\'s drawing')
             rows.append(row)
+        if spec.get('claimsFollow'):
+            # The answers in the scheme's own order straight after its heading for the part, and the labels in the
+            # paper's own order: so each answer sits against the term the scheme's table puts it against.
+            labelled = [r for r in spec['rows'] if r.get('labelFrom') == 'paper']
+            if not labelled or not found(spec['claimsFollow'] + ' ' + ' '.join(r['claim'] for r in labelled), sforms):
+                refusals.append(f'{cid}: the answers do not follow "{spec["claimsFollow"]}" in the scheme in this order')
+            if not found(' '.join(r['verbatim'][:-len(r['claim'])].rstrip(': ') for r in labelled), pforms):
+                refusals.append(f'{cid}: the labels are not in the paper in this order')
         if spec.get('choices'):
             opts = spec['choices']
             if spec['text'][-len(opts):] != opts:
@@ -248,10 +271,15 @@ def build(year):
         if spec.get('tick'):
             t = spec['tick']
             if t['p'] not in ticks:
-                ticks[t['p']] = scheme_ticks(year, t['p'])
+                ticks[t['p']] = scheme_ticks(year, t['p'], sit.get('tickGrids', {}).get(str(t['p'])))
             said = ticks[t['p']][t['row']] if t['row'] < len(ticks[t['p']]) else None
-            if said != rows[0]['verbatim']:
-                refusals.append(f'{cid}: the scheme ticks {said}, the card says {rows[0]["verbatim"]}')
+            # The deck traces a point row in the scheme's text, and a tick printed in a picture is not text (2025
+            # Q1(b)): there the part's own statement is an ask row, the answer is the scheme's ticked row shown after
+            # the reveal, and the tick read here must be the one the picture's description gives.
+            says = t.get('says') or rows[0]['verbatim']
+            alt = (spec.get('answerPicture') or {}).get('alt', '')
+            if said != says or (t.get('says') and not alt.endswith(f': {says}.')):
+                refusals.append(f'{cid}: the scheme ticks {said}, the card says {says}')
         total = sum(r['marks'] for r in rows)
         per_q[q] = per_q.get(q, 0) + total
         if spec['topic'] not in known:
@@ -263,7 +291,9 @@ def build(year):
         if stem:
             card['stem'] = '\n\n'.join('\n'.join(sit['stems'][key]) for key in groups)
         srcs = [source_material(year, qs['sources'][s], paper) for s in spec['sources']]
-        card['sourceMaterial'] = srcs[0]
+        if srcs:
+            # A part with no printed figure (2025 Q1(b), statements about a right cone) has no picture.
+            card['sourceMaterial'] = srcs[0]
         if len(srcs) > 1:
             card['additionalSourceMaterials'] = srcs[1:]
         card.update({'kind': 'question', 'totalMarks': total, 'tariffModel': {'kind': 'fixed'}, 'rows': rows,
@@ -334,6 +364,20 @@ def answer_key(year, q, parts):
     return f'{SUBJECT}-{year}-CL-scheme-q{q}-' + '-'.join(parts)
 
 
+def kept_bands(page, clip, bands, dpi):
+    """The box's horizontal bands (page points, top to bottom) stacked with nothing between them: a scheme table's
+    headings and one of its rows, without the rows of the other parts in between (2025 Q1(b))."""
+    parts = [page.get_pixmap(dpi=dpi, clip=fitz.Rect(clip.x0, y0, clip.x1, y1)) for y0, y1 in bands]
+    out = fitz.Pixmap(parts[0].colorspace, fitz.IRect(0, 0, parts[0].width, sum(p.height for p in parts)), False)
+    out.set_rect(out.irect, (255, 255, 255))
+    y = 0
+    for part in parts:
+        part.set_origin(0, y)
+        out.copy(part, part.irect)
+        y += part.height
+    return out
+
+
 def answer_pictures(year, sit):
     """Cut each answer drawing from the scheme page and record it in the subject's figure manifest."""
     manifest = json.load(open(FIGURES)) if os.path.exists(FIGURES) else {}
@@ -348,6 +392,8 @@ def answer_pictures(year, sit):
             os.makedirs(os.path.join(ROOT, 'public', os.path.dirname(rel)), exist_ok=True)
             clip = fitz.Rect(*pic['box'])
             pix = doc[pic['p'] - 1].get_pixmap(dpi=pic.get('dpi', DPI), clip=clip)
+            if pic.get('keep'):
+                pix = kept_bands(doc[pic['p'] - 1], clip, pic['keep'], pic.get('dpi', DPI))
             k = pic.get('dpi', DPI) / 72
             for hx0, hy0, hx1, hy1 in pic.get('h', []):
                 # Print of the scheme's own (its marks column) inside the drawing's box: painted white, as a source hole is.

@@ -23,7 +23,7 @@ type Authored = {
   additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string; stem?: string;
   sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
 };
-type Figure = { src: string; solution?: boolean; questionRef: string; year: number };
+type Figure = { src: string; solution?: boolean; questionRef: string; year: number; alt?: string };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-graphics.json'), 'utf8'));
 const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-graphics.json'), 'utf8'));
 const figures: Record<string, Figure> = JSON.parse(readFileSync(resolve(ROOT, 'components/MarkBank/figures-jc-graphics.json'), 'utf8'));
@@ -32,11 +32,17 @@ const edges: Record<string, { edges: Record<string, number>; fills: boolean }> =
 
 // The scheme's total for each question, as it prints them.
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2025: { cards: 26, questions: [29, 32, 84, 43, 92] },
   2026: { cards: 28, questions: [36, 26, 65, 97, 56] },
 };
 
 // Parts that cannot be answered without an earlier part share one card (the join rule of 15 Dec 2026).
 const JOINS: Record<string, string> = {
+  'jc-graphics-2025-cl-q1-c-i-ii': '2025 CL Q1(c)(i)–(ii)',
+  'jc-graphics-2025-cl-q3-f-i-ii-iii-iv': '2025 CL Q3(f)(i)–(iv)',
+  'jc-graphics-2025-cl-q4-d-i-ii': '2025 CL Q4(d)(i)–(ii)',
+  'jc-graphics-2025-cl-q5-d-i-ii': '2025 CL Q5(d)(i)–(ii)',
+  'jc-graphics-2025-cl-q5-e-i-ii-iii': '2025 CL Q5(e)(i)–(iii)',
   'jc-graphics-2026-cl-q3-e-i-ii-iii-iv': '2026 CL Q3(e)(i)–(iv)',
   'jc-graphics-2026-cl-q4-d-i-ii': '2026 CL Q4(d)(i)–(ii)',
   'jc-graphics-2026-cl-q5-b-i-ii': '2026 CL Q5(b)(i)–(ii)',
@@ -62,8 +68,8 @@ describe('Junior Cycle Graphics deck', () => {
 
   it('ids and citations name the printed part, and joined parts share one card', () => {
     for (const card of authored) {
-      expect(card.id, card.id).toMatch(/^jc-graphics-\d{4}-cl-q[1-5](?:-[a-e](?:-[iv]+)*)?(?:-[iv]+)*$/);
-      expect(card.questionRef, card.id).toMatch(/^\d{4} CL Q[1-5](?:\([a-e]\))?(?:\([iv]+\)(?:–\([iv]+\))?)?$/);
+      expect(card.id, card.id).toMatch(/^jc-graphics-\d{4}-cl-q[1-5](?:-[a-f](?:-[iv]+)*)?(?:-[iv]+)*$/);
+      expect(card.questionRef, card.id).toMatch(/^\d{4} CL Q[1-5](?:\([a-f]\))?(?:\([iv]+\)(?:–\([iv]+\))?)?$/);
     }
     for (const [id, ref] of Object.entries(JOINS)) {
       expect(authored.find(card => card.id === id)?.questionRef, id).toBe(ref);
@@ -92,10 +98,21 @@ describe('Junior Cycle Graphics deck', () => {
     expect(Object.keys(choices)).toHaveLength(7);
   });
 
+  // 2025 Q1(b): the scheme prints its ticks only in a picture, so the statement is the card's ask and the answer is
+  // the scheme's own ticked row, after the reveal; the builder reads the tick and its description names it.
+  it("a true-or-false the scheme ticks in a picture is answered by that picture", () => {
+    const said = { i: 'False', ii: 'False', iii: 'True' };
+    for (const [part, tick] of Object.entries(said)) {
+      const card = authored.find(c => c.id === `jc-graphics-2025-cl-q1-b-${part}`)!;
+      expect(card.questionChoices, card.id).toBeUndefined();
+      expect(figures[card.figureKey!]?.alt, card.id).toMatch(new RegExp(`\\(${part}\\): ${tick}\\.$`));
+    }
+  });
+
   // The scheme's finished drawing is the answer: it is drawn only after the reveal.
   it("the scheme's drawing is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
-    expect(keyed).toHaveLength(19);
+    expect(keyed).toHaveLength(40);
     for (const card of keyed) {
       const figure = figures[card.figureKey!];
       expect(figure, card.id).toBeDefined();
@@ -115,7 +132,7 @@ describe('Junior Cycle Graphics deck', () => {
       .flatMap(source => source?.regions ?? [])
       .map(region => `${card.year} p${region.p} ${region.r.map(v => v.toFixed(3)).join(',')}`)));
     for (const card of authored) if (card.figureKey) shown.add(`answer ${card.figureKey}`);
-    expect(shown.size).toBeGreaterThan(19);
+    expect(shown.size).toBeGreaterThan(100);
     for (const key of shown) {
       expect(edges[key], `${key}: run scripts/markbank/authoring/jc_graphics_edges.py`).toBeDefined();
       expect(edges[key].fills || Object.keys(edges[key].edges).length === 0, `${key}: ${JSON.stringify(edges[key].edges)}`).toBe(true);

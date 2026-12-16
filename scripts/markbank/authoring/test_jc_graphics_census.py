@@ -29,6 +29,42 @@ class JcGraphicsCensusTest(unittest.TestCase):
         deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-graphics.json')))
         self.assertEqual([c for c in deck if c['year'] == 2026], sorted(cards, key=lambda c: c['id']))
 
+    def test_2025_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_graphics('jc-graphics', 2025, 'common')
+        self.assertEqual(total, 280)
+        self.assertEqual(len(keys), 34)
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (3, 'f')), ['i', 'ii', 'iii', 'iv'])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (5, 'e')), ['i', 'ii', 'iii'])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2025-cl-paper.pdf'))
+
+    def test_2025_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2025)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 26)
+        self.assertEqual(sum(c['totalMarks'] for c in cards), 280)
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-graphics.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2025], sorted(cards, key=lambda c: c['id']))
+
+    def test_a_tick_the_picture_does_not_name_is_refused(self):
+        sit = json.load(open(os.path.join(C.SITTINGS, '2025.json')))
+        for tamper in ('says', 'alt'):
+            bad = copy.deepcopy(sit)
+            card = next(c for c in bad['cards'] if c['q'] == 1 and c['parts'] == ['b-iii'])
+            if tamper == 'says':
+                card['tick']['says'] = 'False'
+            else:
+                card['answerPicture']['alt'] = card['answerPicture']['alt'].replace(': True.', ': False.')
+            with tempfile.TemporaryDirectory() as tmp:
+                with open(os.path.join(tmp, '2025.json'), 'w') as f:
+                    json.dump(bad, f)
+                saved, C.SITTINGS = C.SITTINGS, tmp
+                try:
+                    _, _, refusals = C.build(2025)
+                finally:
+                    C.SITTINGS = saved
+            self.assertTrue(refusals, tamper)
+
     def test_a_mark_or_a_word_not_printed_is_refused(self):
         sit = json.load(open(os.path.join(C.SITTINGS, '2026.json')))
         for tamper in ('marks', 'words'):

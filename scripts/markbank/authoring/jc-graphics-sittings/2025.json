@@ -1,0 +1,1921 @@
+{
+ "year": 2025,
+ "_note": "Boxes are in the page's points as displayed: the paper is A3 landscape (1191 x 842, stored rotated 90), the scheme A4 portrait (595 x 842). A hole (h) blanks print inside a box that belongs to another part or to a picture shown on its own. Every line of a card's words is looked for in the paper's own text, every step in the scheme's. Q1(a): the scheme prints its table as a picture with only the four letters as text, so each term is looked for in the paper and the letters together, in order, after the scheme's heading for the part (claimsFollow). Q1(b): the scheme's true-or-false block is a picture, so its ticks are read in the cells the tickGrids entry gives (the True and False columns and the three rows, in the scheme page's points); the deck traces only text, so each statement is an ask row and the answer is the scheme's ticked row, whose description must name the tick read there.",
+ "stems": {
+  "given": [
+   "All measurements are in millimetres",
+   "The graphics presented are not necessarily drawn to scale"
+  ],
+  "q1b": [
+   "Using a ✔ indicate whether each of these statements is true or false."
+  ],
+  "q1c": [
+   "The image on the right shows a design for a globe.",
+   "Complete the globe design below by:"
+  ],
+  "q3c": [
+   "Shown on the right is a stop sign.",
+   "The outline of the stop sign is based on a regular polygon."
+  ],
+  "q3f": [
+   "The image below shows the design of a road roller.",
+   "Draw:"
+  ],
+  "q4": [
+   "A company sells a range of educational toys for children."
+  ],
+  "q4d": [
+   "Shown on the right is the elevation of a bowling ball A and a pin B in contact.",
+   "Shown below is the incomplete elevation of the bowling equipment."
+  ],
+  "q5d": [
+   "The image across shows a tent.",
+   "Shown below is the plan, elevation, and incomplete end view of a similar tent."
+  ],
+  "q5e": [
+   "Shown on the right is a dimensioned drawing of the logo for a campsite.",
+   "The curve ABC is a semi ellipse.",
+   "OB is half the minor axis, and F₁ and F₂ are the focal points of the ellipse.",
+   "DP is a tangent to the ellipse from point D.",
+   "QRS is an arc."
+  ]
+ },
+ "tickGrids": {
+  "4": {
+   "cols": {
+    "True": [
+     460,
+     496
+    ],
+    "False": [
+     500,
+     537
+    ]
+   },
+   "rows": [
+    [
+     436,
+     464
+    ],
+    [
+     474,
+     502
+    ],
+    [
+     511,
+     539
+    ]
+   ]
+  }
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 29,
+   "sources": {
+    "1a": {
+     "p": 3,
+     "box": [
+      95,
+      128,
+      430,
+      592
+     ],
+     "title": "The five terms and the lettered pictures of the cone"
+    },
+    "1c-photo": {
+     "p": 3,
+     "box": [
+      930,
+      42,
+      1142,
+      278
+     ],
+     "title": "The design for the globe"
+    },
+    "1c-draw": {
+     "p": 3,
+     "box": [
+      775,
+      335,
+      965,
+      522
+     ],
+     "title": "The incomplete globe drawing"
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 32,
+   "sources": {
+    "2a-grid": {
+     "p": 4,
+     "box": [
+      378,
+      58,
+      562,
+      307
+     ],
+     "title": "The outline of the symbol on a grid of squares"
+    },
+    "2a-icon": {
+     "p": 4,
+     "box": [
+      85,
+      220,
+      158,
+      297
+     ],
+     "title": "The Street View symbol"
+    },
+    "2b-photo": {
+     "p": 4,
+     "box": [
+      403,
+      333,
+      593,
+      462
+     ],
+     "title": "The campsite sign"
+    },
+    "2b-draw": {
+     "p": 4,
+     "box": [
+      145,
+      488,
+      485,
+      780
+     ],
+     "title": "The outline elevation and plan of the sign, with the line X1-Y1"
+    },
+    "2c": {
+     "p": 4,
+     "box": [
+      628,
+      118,
+      1128,
+      326
+     ],
+     "title": "The park bench on an isometric grid, and the square grid for the sketch"
+    },
+    "2d-dev": {
+     "p": 4,
+     "box": [
+      622,
+      520,
+      873,
+      688
+     ],
+     "title": "The development of the travel kennel"
+    },
+    "2d-kennels": {
+     "p": 4,
+     "box": [
+      965,
+      412,
+      1132,
+      718
+     ],
+     "title": "The three kennels to choose from"
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 84,
+   "sources": {
+    "3a": {
+     "p": 5,
+     "box": [
+      70,
+      148,
+      235,
+      370
+     ],
+     "title": "The elevation and plan of the traffic cone"
+    },
+    "3b-photo": {
+     "p": 5,
+     "box": [
+      322,
+      445,
+      585,
+      530
+     ],
+     "title": "The road sign"
+    },
+    "3b-draw": {
+     "p": 5,
+     "box": [
+      98,
+      566,
+      514,
+      690
+     ],
+     "title": "The outline of the sign, with the line AB"
+    },
+    "3c": {
+     "p": 5,
+     "box": [
+      958,
+      48,
+      1152,
+      225
+     ],
+     "h": [
+      [
+       958,
+       80,
+       972,
+       101
+      ]
+     ],
+     "title": "The stop sign, with angle A"
+    },
+    "3d-tape": {
+     "p": 5,
+     "box": [
+      695,
+      355,
+      940,
+      465
+     ],
+     "title": "The tape, with the measurements A, B and C"
+    },
+    "3d-photo": {
+     "p": 5,
+     "box": [
+      1042,
+      260,
+      1132,
+      335
+     ],
+     "title": "The measuring tape"
+    },
+    "3e": {
+     "p": 5,
+     "box": [
+      684,
+      570,
+      852,
+      761
+     ],
+     "title": "The outline elevation of the tape, with AB and AB1"
+    },
+    "3f": {
+     "p": 6,
+     "box": [
+      55,
+      194,
+      352,
+      515
+     ],
+     "title": "The road roller, with arrows A and B"
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 43,
+   "sources": {
+    "4a": {
+     "p": 7,
+     "box": [
+      60,
+      165,
+      265,
+      362
+     ],
+     "title": "The toy garage, with arrow A"
+    },
+    "4b": {
+     "p": 7,
+     "box": [
+      78,
+      520,
+      337,
+      732
+     ],
+     "title": "The stack of building blocks"
+    },
+    "4c-photo": {
+     "p": 7,
+     "box": [
+      955,
+      45,
+      1150,
+      158
+     ],
+     "h": [
+      [
+       955,
+       151,
+       1005,
+       158
+      ]
+     ],
+     "title": "The stacking puzzle"
+    },
+    "4c-plans": {
+     "p": 7,
+     "box": [
+      645,
+      150,
+      1010,
+      336
+     ],
+     "title": "The three plans to choose from"
+    },
+    "4d-ball": {
+     "p": 7,
+     "box": [
+      966,
+      352,
+      1152,
+      512
+     ],
+     "h": [
+      [
+       960,
+       348,
+       1032,
+       398
+      ],
+      [
+       960,
+       398,
+       975,
+       418
+      ]
+     ],
+     "title": "The elevation of the ball A and the pin B in contact"
+    },
+    "4d-draw": {
+     "p": 7,
+     "box": [
+      672,
+      485,
+      1022,
+      765
+     ],
+     "h": [
+      [
+       966,
+       485,
+       1022,
+       514
+      ]
+     ],
+     "title": "The incomplete elevation of the bowling equipment"
+    },
+    "4e": {
+     "p": 8,
+     "box": [
+      135,
+      192,
+      1135,
+      770
+     ],
+     "title": "The incomplete perspective drawing of the toy garage, with VP1 and VP2, and the 3D graphic"
+    }
+   }
+  },
+  "5": {
+   "schemeTotal": 92,
+   "sources": {
+    "5a": {
+     "p": 9,
+     "box": [
+      110,
+      130,
+      265,
+      365
+     ],
+     "title": "The incomplete logo, with the line L-L1"
+    },
+    "5b-photo": {
+     "p": 9,
+     "box": [
+      400,
+      400,
+      531,
+      500
+     ],
+     "title": "The glamping pod"
+    },
+    "5b-pod": {
+     "p": 9,
+     "box": [
+      368,
+      530,
+      566,
+      710
+     ],
+     "title": "The design of the pod"
+    },
+    "5b-rect": {
+     "p": 9,
+     "box": [
+      88,
+      525,
+      336,
+      742
+     ],
+     "title": "The rectangle abcd"
+    },
+    "5c-photo": {
+     "p": 9,
+     "box": [
+      1008,
+      60,
+      1108,
+      140
+     ],
+     "title": "The mallet"
+    },
+    "5c-draw": {
+     "p": 9,
+     "box": [
+      665,
+      146,
+      1086,
+      396
+     ],
+     "h": [
+      [
+       995,
+       146,
+       1086,
+       171
+      ]
+     ],
+     "title": "The outline of the mallet and the tent peg, with point O and the line LL1"
+    },
+    "5d-photo": {
+     "p": 9,
+     "box": [
+      1010,
+      435,
+      1159,
+      537
+     ],
+     "h": [
+      [
+       1010,
+       438,
+       1022,
+       457
+      ]
+     ],
+     "title": "The tent"
+    },
+    "5d-views": {
+     "p": 9,
+     "box": [
+      670,
+      523,
+      1006,
+      755
+     ],
+     "title": "The plan, elevation and incomplete end view of the tent"
+    },
+    "5e-logo": {
+     "p": 10,
+     "box": [
+      628,
+      38,
+      1145,
+      306
+     ],
+     "title": "The dimensioned drawing of the campsite logo"
+    },
+    "5e-given": {
+     "p": 10,
+     "box": [
+      140,
+      300,
+      590,
+      448
+     ],
+     "title": "The given half minor axis OB and the focal points F1 and F2"
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "sections-of-a-cone",
+   "about": "The sections of a right cone: the parabola, ellipse, circle and triangle, with the generator given.",
+   "text": [
+    "The table below shows five terms associated with the cone.",
+    "Complete the table by matching each term with the correct letter.",
+    "The first term is completed for you."
+   ],
+   "sources": [
+    "1a"
+   ],
+   "schemePages": [
+    4
+   ],
+   "claimsFollow": "Q1 (a) (4 x 2 marks)",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "PARABOLA: C",
+     "marks": 2,
+     "claim": "C",
+     "labelFrom": "paper"
+    },
+    {
+     "kind": "point",
+     "verbatim": "ELLIPSE: B",
+     "marks": 2,
+     "claim": "B",
+     "labelFrom": "paper"
+    },
+    {
+     "kind": "point",
+     "verbatim": "CIRCLE: A",
+     "marks": 2,
+     "claim": "A",
+     "labelFrom": "paper"
+    },
+    {
+     "kind": "point",
+     "verbatim": "TRIANGLE: D",
+     "marks": 2,
+     "claim": "D",
+     "labelFrom": "paper"
+    }
+   ],
+   "answerPicture": {
+    "p": 4,
+    "box": [
+     280,
+     105,
+     481,
+     380
+    ],
+    "alt": "The scheme's table, each term matched with its letter."
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-i"
+   ],
+   "stem": [
+    "q1b"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "elevation-of-a-right-cone",
+   "about": "How a right cone appears in elevation.",
+   "text": [
+    "(i) The elevation of a right cone appears as a circle."
+   ],
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "(i) The elevation of a right cone appears as a circle.",
+     "marks": 2,
+     "ask": true
+    }
+   ],
+   "tick": {
+    "p": 4,
+    "row": 0,
+    "says": "False"
+   },
+   "answerPicture": {
+    "p": 4,
+    "box": [
+     182,
+     418,
+     532,
+     468
+    ],
+    "alt": "The scheme's tick for statement (i): False."
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-ii"
+   ],
+   "stem": [
+    "q1b"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "plan-of-a-right-cone",
+   "about": "How a right cone appears in plan.",
+   "text": [
+    "(ii) The plan of a right cone appears as an ellipse."
+   ],
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "(ii) The plan of a right cone appears as an ellipse.",
+     "marks": 2,
+     "ask": true
+    }
+   ],
+   "tick": {
+    "p": 4,
+    "row": 1,
+    "says": "False"
+   },
+   "answerPicture": {
+    "p": 4,
+    "box": [
+     182,
+     418,
+     532,
+     506
+    ],
+    "alt": "The scheme's tick for statement (ii): False.",
+    "keep": [
+     [
+      418,
+      435
+     ],
+     [
+      471,
+      506
+     ]
+    ]
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-iii"
+   ],
+   "stem": [
+    "q1b"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "axis-of-a-right-cone",
+   "about": "The axis of a right cone and its base.",
+   "text": [
+    "(iii) The axis of a right cone is perpendicular to its base."
+   ],
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "(iii) The axis of a right cone is perpendicular to its base.",
+     "marks": 2,
+     "ask": true
+    }
+   ],
+   "tick": {
+    "p": 4,
+    "row": 2,
+    "says": "True"
+   },
+   "answerPicture": {
+    "p": 4,
+    "box": [
+     182,
+     418,
+     532,
+     543
+    ],
+    "alt": "The scheme's tick for statement (iii): True.",
+    "keep": [
+     [
+      418,
+      435
+     ],
+     [
+      508,
+      543
+     ]
+    ]
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-i",
+    "c-ii"
+   ],
+   "stem": [
+    "q1c",
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "centre-of-a-circle-and-arcs",
+   "about": "Finding the centre of a circle, then arcs and lines to complete a design.",
+   "text": [
+    "(i) Locating the centre of the circle.",
+    "(ii) Completing the drawing as shown in the image on the right.",
+    "Show all constructions clearly."
+   ],
+   "sources": [
+    "1c-photo",
+    "1c-draw"
+   ],
+   "schemePages": [
+    4
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Locating centre point",
+     "marks": 4
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Draw arcs (2 x 1 mark)",
+     "marks": 2,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Draw arcs on base (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "5 lines (5 x 1 mark)",
+     "marks": 5,
+     "each": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 4,
+    "box": [
+     398,
+     587,
+     545,
+     768
+    ],
+    "alt": "The scheme's completed globe drawing, with the centre of the circle located."
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "approximate-area-on-a-grid",
+   "about": "Estimating an area by counting squares.",
+   "text": [
+    "The outline of a Google Street View symbol is shown.",
+    "Write down the approximate area of the symbol in square units.",
+    "1 square = 1 square unit.",
+    "Area of the symbol = _______ square units."
+   ],
+   "sources": [
+    "2a-grid",
+    "2a-icon"
+   ],
+   "schemePages": [
+    5
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Correct answer = 34",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "auxiliary-elevation-true-shape",
+   "about": "Projecting an auxiliary elevation to show the true shape of an inclined surface.",
+   "text": [
+    "The image on the right shows a sign for a campsite.",
+    "Shown below is an outline elevation and plan of a similar sign.",
+    "Project an auxiliary elevation on the line X1-Y1 to show the true shape of the campsite sign."
+   ],
+   "sources": [
+    "2b-photo",
+    "2b-draw"
+   ],
+   "schemePages": [
+    5
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Perpendicular projections",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Correct heights (3 x 1 mark)",
+     "marks": 3,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Locating additional points",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion",
+     "marks": 3
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     356,
+     180,
+     558,
+     372
+    ],
+    "alt": "The scheme's auxiliary elevation on X1-Y1, showing the true shape of the sign."
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "topic": "jc-graphics-3-0",
+   "concept": "freehand-sketch-elevation-and-plan",
+   "about": "A freehand sketch of an elevation and plan from an isometric view.",
+   "text": [
+    "The pictorial view of a park bench is shown below on an isometric grid.",
+    "In the square grid provided make a freehand sketch of the elevation and plan of the bench."
+   ],
+   "sources": [
+    "2c"
+   ],
+   "schemePages": [
+    5
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Vertical lines in elevation (8 x 1 mark)",
+     "marks": 8,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Horizontal lines in elevation (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Vertical lines in plan (2 x 1 mark)",
+     "marks": 2,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Horizontal lines in plan (3 x 1 mark)",
+     "marks": 3,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Hidden detail (1 mark)",
+     "marks": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     383,
+     400,
+     550,
+     562
+    ],
+    "alt": "The scheme's sketch of the elevation and plan of the bench on the square grid."
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "matching-a-development-to-its-solid",
+   "about": "Matching a surface development to the solid it folds into.",
+   "text": [
+    "Shown below is the development of a travel kennel for a pet.",
+    "Three images of different kennels before development are shown on the right.",
+    "From the images on the right, use a ✔ to indicate the correct match for the development shown below."
+   ],
+   "sources": [
+    "2d-dev",
+    "2d-kennels"
+   ],
+   "schemePages": [
+    5
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correct box",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     305,
+     594,
+     550,
+     747
+    ],
+    "alt": "The scheme's development and three kennels, with the matching kennel ticked."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-graphics-3-0",
+   "concept": "freehand-pictorial-sketch-and-render",
+   "about": "A freehand pictorial sketch from an elevation and plan, coloured or shaded.",
+   "text": [
+    "The elevation and plan of a traffic cone are shown below.",
+    "In the space provided, draw a freehand pictorial sketch of the traffic cone.",
+    "Colour or shade the sketch."
+   ],
+   "sources": [
+    "3a"
+   ],
+   "schemePages": [
+    6
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sketch",
+     "marks": 4
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Appropriate render",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     397,
+     74,
+     510,
+     225
+    ],
+    "alt": "The scheme's coloured pictorial sketch of the traffic cone."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "dividing-a-line-into-equal-parts",
+   "about": "Dividing a line into equal parts to complete a sign.",
+   "text": [
+    "Shown on the right is a road sign.",
+    "The outline of a similar sign is shown below.",
+    "Divide AB into six equal parts, and complete the drawing of the road sign below.",
+    "Colour or shade the completed drawing."
+   ],
+   "sources": [
+    "3b-photo",
+    "3b-draw"
+   ],
+   "schemePages": [
+    6
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Division of line",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Lines (6 x 1 mark)",
+     "marks": 6,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Appropriate render",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     345,
+     245,
+     550,
+     354
+    ],
+    "alt": "The scheme's road sign, with AB divided into six equal parts and the stripes coloured."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c-i"
+   ],
+   "stem": [
+    "q3c"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "naming-regular-polygons",
+   "about": "Naming a regular polygon by its sides.",
+   "text": [
+    "(i) Name the polygon."
+   ],
+   "sources": [
+    "3c"
+   ],
+   "schemePages": [
+    6
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Octagon",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c-ii"
+   ],
+   "stem": [
+    "q3c"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "angles-in-a-regular-polygon",
+   "about": "An angle in a regular polygon.",
+   "text": [
+    "(ii) Write down the measure of angle A."
+   ],
+   "sources": [
+    "3c"
+   ],
+   "schemePages": [
+    6
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "45°",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "reading-measurements-on-a-tape",
+   "about": "Reading measurements off a scale.",
+   "text": [
+    "The image on the right shows a measuring tape.",
+    "Shown below are three measurements A, B, and C marked on the tape.",
+    "In the spaces provided write down the measurements of A, B, and C.",
+    "A =",
+    "B =",
+    "C ="
+   ],
+   "sources": [
+    "3d-tape",
+    "3d-photo"
+   ],
+   "schemePages": [
+    6
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A = 25",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "B= 47",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "C= 22",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "e"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "similar-figures-enlargement",
+   "about": "Enlarging a figure with radiating lines.",
+   "text": [
+    "Shown below is the outline elevation of a similar measuring tape.",
+    "Draw a new tape similar to the given tape with height AB increased to AB1."
+   ],
+   "sources": [
+    "3e"
+   ],
+   "schemePages": [
+    6
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Radiating lines",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion",
+     "marks": 6
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     363,
+     632,
+     540,
+     772
+    ],
+    "alt": "The scheme's enlarged tape, drawn with radiating lines from A."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "f-i",
+    "f-ii",
+    "f-iii",
+    "f-iv"
+   ],
+   "stem": [
+    "q3f",
+    "given"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "orthographic-views-and-true-shape",
+   "about": "An elevation, a plan projected from it and an end view, and finding the surface that is not a true shape.",
+   "text": [
+    "(i) An elevation in the direction of arrow A.",
+    "(ii) A plan projected from the elevation.",
+    "(iii) An end view in the direction of arrow B.",
+    "(iv) In elevation, colour or shade the surface which is not a true shape."
+   ],
+   "sources": [
+    "3f"
+   ],
+   "schemePages": [
+    7
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: Vertical lines (5 x 1 mark)",
+     "claim": "Vertical lines (5 x 1 mark)",
+     "marks": 5,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: Horizontal lines (6 x 1 mark)",
+     "claim": "Horizontal lines (6 x 1 mark)",
+     "marks": 6,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: Sloping line (1 mark)",
+     "claim": "Sloping line (1 mark)",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: Circles (2 x 2 marks)",
+     "claim": "Circles (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: Hidden detail (1 mark)",
+     "claim": "Hidden detail (1 mark)",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Plan: Vertical lines (8 x 1 mark)",
+     "claim": "Vertical lines (8 x 1 mark)",
+     "marks": 8,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Plan: Horizontal lines (4 x 1 mark)",
+     "claim": "Horizontal lines (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Plan: Hidden detail (1 mark)",
+     "claim": "Hidden detail (1 mark)",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: Vertical lines (3 x 1 mark)",
+     "claim": "Vertical lines (3 x 1 mark)",
+     "marks": 3,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: Horizontal lines (6 x 1 mark)",
+     "claim": "Horizontal lines (6 x 1 mark)",
+     "marks": 6,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: Sloped lines (2 marks)",
+     "claim": "Sloped lines (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: Hidden detail (2 marks)",
+     "claim": "Hidden detail (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Identify required surface: Correct surface",
+     "claim": "Correct surface",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation (3 marks)",
+     "marks": 3
+    }
+   ],
+   "answerPicture": {
+    "p": 7,
+    "box": [
+     345,
+     95,
+     548,
+     756
+    ],
+    "alt": "The scheme's elevation, plan and end view of the road roller, and the elevation with the surface that is not a true shape shaded.",
+    "h": [
+     [
+      345,
+      278,
+      548,
+      306
+     ],
+     [
+      345,
+      430,
+      548,
+      458
+     ],
+     [
+      345,
+      604,
+      548,
+      632
+     ]
+    ],
+    "hNote": "The scheme's grey heading bands between the views (Plan, End View, Identify required surface) run across the picture; they are blanked, the drawings are not touched."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "stem": [
+    "q4"
+   ],
+   "topic": "jc-graphics-3-0",
+   "concept": "freehand-sketch-elevation",
+   "about": "A well proportioned freehand sketch of an elevation from a pictorial view.",
+   "text": [
+    "Shown below is a toy garage.",
+    "In the space provided, draw a well proportioned freehand sketch of the elevation of the garage looking in the direction of arrow A."
+   ],
+   "sources": [
+    "4a"
+   ],
+   "schemePages": [
+    8
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sketch",
+     "marks": 6
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     345,
+     84,
+     525,
+     215
+    ],
+    "alt": "The scheme's freehand sketch of the elevation of the garage."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "stem": [
+    "q4"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "counting-blocks-in-a-stack",
+   "about": "Counting the blocks in a 3D stack, the hidden ones included.",
+   "text": [
+    "Shown below is a stack of building blocks for a child.",
+    "In the space provided, write down the number of blocks in the stack.",
+    "Number of blocks:"
+   ],
+   "sources": [
+    "4b"
+   ],
+   "schemePages": [
+    8
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Correct number of blocks = 14 blocks",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "stem": [
+    "q4"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "matching-a-plan-to-a-3d-image",
+   "about": "Matching a plan view to a 3D image.",
+   "text": [
+    "A 3D image of a stacking puzzle is shown across.",
+    "Shown below are plan views of similar puzzles.",
+    "Use a ✔ to indicate which one of the plans below matches the 3D image given."
+   ],
+   "sources": [
+    "4c-photo",
+    "4c-plans"
+   ],
+   "schemePages": [
+    8
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Use a ✔ to indicate which one of the plans below matches the 3D image given.",
+     "marks": 2,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     276,
+     322,
+     536,
+     458
+    ],
+    "alt": "The scheme's three plans, with the plan that matches the 3D image ticked."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d-i",
+    "d-ii"
+   ],
+   "stem": [
+    "q4",
+    "q4d",
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "tangents-and-points-of-contact",
+   "about": "Points of contact between curves, and a circle drawn in contact with a curve.",
+   "text": [
+    "(i) On the drawing below, locate all points of contact between the curves of the bowling pin.",
+    "(ii) Complete the drawing below by finding the centre of the ball A and drawing it in contact with pin B as shown.",
+    "Show all constructions clearly."
+   ],
+   "sources": [
+    "4d-ball",
+    "4d-draw"
+   ],
+   "schemePages": [
+    8
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Points of contact (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Location of centre",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Circle",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     341,
+     520,
+     551,
+     701
+    ],
+    "alt": "The scheme's bowling pin with its points of contact marked, and the ball A drawn in contact with it."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e"
+   ],
+   "stem": [
+    "q4",
+    "given"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "perspective-drawing",
+   "about": "Completing a two-point perspective drawing.",
+   "text": [
+    "Shown below is an incomplete perspective drawing of the toy garage.",
+    "A 3D graphic is also shown.",
+    "Complete the perspective drawing of the toy garage."
+   ],
+   "sources": [
+    "4e"
+   ],
+   "schemePages": [
+    9
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Complete front section (6 x 2 marks)",
+     "marks": 12,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Complete side section (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Complete top section (3 x 2 marks)",
+     "marks": 6,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation",
+     "marks": 3
+    }
+   ],
+   "answerPicture": {
+    "p": 9,
+    "box": [
+     78,
+     78,
+     550,
+     365
+    ],
+    "alt": "The scheme's completed perspective drawing of the toy garage, with VP1 and VP2."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "axial-symmetry",
+   "about": "Constructing an axial symmetry in a line.",
+   "text": [
+    "Shown below is an incomplete logo for a birdwatching location at a campsite.",
+    "Complete the logo by constructing an axial symmetry in the line L-L1."
+   ],
+   "sources": [
+    "5a"
+   ],
+   "schemePages": [
+    10
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correct focus",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Correct lens",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Complete barrel",
+     "marks": 5
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     360,
+     76,
+     530,
+     214
+    ],
+    "alt": "The scheme's completed binoculars logo, symmetrical in L-L1."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "parabola-in-a-rectangle",
+   "about": "Constructing a parabola in a rectangle.",
+   "text": [
+    "The images across show a glamping pod.",
+    "The design includes a parabola doc with vertex at o.",
+    "Draw the parabola doc in the rectangle abcd below and complete the elevation of the pod to include the door."
+   ],
+   "sources": [
+    "5b-photo",
+    "5b-pod",
+    "5b-rect"
+   ],
+   "schemePages": [
+    10
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Parabola construction (1,1,2,2)",
+     "marks": 6,
+     "list": [
+      1,
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Draw curve",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Draw door",
+     "marks": 4
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     372,
+     222,
+     556,
+     382
+    ],
+    "alt": "The scheme's parabola doc in the rectangle abcd, with the door of the pod."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "rotation-about-a-point",
+   "about": "Rotating a figure about a point.",
+   "text": [
+    "The image across shows a mallet for driving tent pegs into the ground.",
+    "Shown below is the outline of a similar mallet and a tent peg.",
+    "Redraw the mallet below, rotated anti-clockwise about point O until point A reaches the line LL1."
+   ],
+   "sources": [
+    "5c-photo",
+    "5c-draw"
+   ],
+   "schemePages": [
+    10
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Rotating points about O",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Location of points",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion (7 x 1 mark)",
+     "marks": 7,
+     "each": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     388,
+     398,
+     550,
+     560
+    ],
+    "alt": "The scheme's mallet rotated about O until A reaches the line LL1."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d-i",
+    "d-ii"
+   ],
+   "stem": [
+    "q5d",
+    "given"
+   ],
+   "topic": "jc-graphics-2-0",
+   "concept": "end-view-and-indexing",
+   "about": "Completing an end view from an elevation and plan, and indexing it.",
+   "text": [
+    "(i) Complete the end view of the tent.",
+    "(ii) Complete the indexing of the end view from the given elevation and plan."
+   ],
+   "sources": [
+    "5d-photo",
+    "5d-views"
+   ],
+   "schemePages": [
+    10
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Completion of end view (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Correct indexing (5 x 1 mark)",
+     "marks": 5,
+     "each": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     362,
+     592,
+     546,
+     756
+    ],
+    "alt": "The scheme's plan, elevation and completed end view of the tent, indexed."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "e-i",
+    "e-ii",
+    "e-iii"
+   ],
+   "stem": [
+    "q5e",
+    "given"
+   ],
+   "topic": "jc-graphics-1-0",
+   "concept": "ellipse-arc-and-tangent",
+   "about": "A semi-ellipse from its half minor axis and focal points, an arc through three points and a tangent from a point, in a logo.",
+   "text": [
+    "(i) The length of half the minor axis OB, the focal points F₁ and F₂ and the position of the major axis are given below.",
+    "Find the length of the major axis and draw the semi ellipse.",
+    "(ii) Locate the centre of the arc QRS and draw the arc.",
+    "(iii) Using the dimensions given, complete the drawing of the logo."
+   ],
+   "sources": [
+    "5e-logo",
+    "5e-given"
+   ],
+   "schemePages": [
+    11
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Draw minor circle (2 marks), establish length of major axis and draw major circle (4 marks)",
+     "claim": "Draw minor circle (2 marks), establish length of major axis and draw major circle (4 marks)",
+     "marks": 6,
+     "list": [
+      2,
+      4
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Locating additional points on the curve (2, 2, 2)",
+     "claim": "Locating additional points on the curve (2, 2, 2)",
+     "marks": 6,
+     "list": [
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Draw curve",
+     "claim": "Draw curve",
+     "marks": 4
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion: Outline: Verticals (2 marks), horizontals (2 marks), sloped line (2 marks)",
+     "claim": "Outline: Verticals (2 marks), horizontals (2 marks), sloped line (2 marks)",
+     "marks": 6,
+     "list": [
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion: Arc QRS: centre (3 marks), arc (1 mark)",
+     "claim": "Arc QRS: centre (3 marks), arc (1 mark)",
+     "marks": 4,
+     "list": [
+      3,
+      1
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion: Wheel: circles (3 marks), wheel arch (2 marks)",
+     "claim": "Wheel: circles (3 marks), wheel arch (2 marks)",
+     "marks": 5,
+     "list": [
+      3,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion: Windows: (2 x 2 marks)",
+     "claim": "Windows: (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion: Door outline (2 marks), door window (3 marks)",
+     "claim": "Door outline (2 marks), door window (3 marks)",
+     "marks": 5,
+     "list": [
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion: Tangent construction (5 marks), tangent line (2 marks)",
+     "claim": "Tangent construction (5 marks), tangent line (2 marks)",
+     "marks": 7,
+     "list": [
+      5,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation (3 marks)",
+     "marks": 3
+    }
+   ],
+   "answerPicture": {
+    "p": 11,
+    "box": [
+     110,
+     78,
+     545,
+     362
+    ],
+    "alt": "The scheme's completed campsite logo: the semi-ellipse, the arc QRS, the tangent DP, the wheel, windows and door."
+   }
+  }
+ ]
+}

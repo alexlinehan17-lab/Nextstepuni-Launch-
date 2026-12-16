@@ -18,8 +18,8 @@ the column's left margin (x 38-40 from the column's edge), letters "(a)" at
 x 59-62, romans "(i)" at x 87 (Q4(d) and Q5 at 87-88), ask text from x 87 or
 116. Everything else on the page is a drawing's lettering (A, B, X, Y, F1, a
 list of terms to choose from), short and placed anywhere. The SEC's font sets
-"ti", "tt" and "ft" as single glyphs that read as "Ɵ", "Ʃ" and "Ō"; every line
-is folded back to letters.
+"ti", "tt" and "ft" as single glyphs that read as "Ɵ", "Ʃ" and "Ō" (and 2025
+the standard "ff" and "ffi" ligatures); every line is folded back to letters.
 """
 import os
 import re
@@ -31,14 +31,14 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..')
 SUBJECT = 'jc-graphics'
 LEVEL = 'common'
 LEVEL_TOKEN = {'common': 'cl'}
-HEAD = re.compile(r'^(\d)\.$')
+HEAD = re.compile(r'^(\d)\.(?:\s+(.*))?$')   # "2." alone, or "2. (a)" / "3. Shown below is ..." on the head's line
 LETTER = re.compile(r'^\(([a-h])\)\s*(.*)$')
 ROMAN = re.compile(r'^\((i|ii|iii|iv|v|vi)\)\s*(.*)$')
 COVER_TOTAL = re.compile(r'\b(\d{3}) marks\b')
 COLUMN = 596          # the right-hand column starts here
 FOOT = 780            # the page's running foot (page number, "Previous Page Running") sits below this
 ASK_MAX_X = 130       # ask lines start within this of the column's edge; lettering on a drawing sits further in
-FOLD = {'Ɵ': 'ti', 'Ʃ': 'tt', 'Ō': 'ft', 'ﬁ': 'fi', 'ﬂ': 'fl', '': ' ', '': '•', ' ': ' '}
+FOLD = {'Ɵ': 'ti', 'Ʃ': 'tt', 'Ō': 'ft', 'ﬀ': 'ff', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬃ': 'ffi', 'ﬄ': 'ffl', '': ' ', '': '•', ' ': ' '}
 
 
 def paper_path(year, level=LEVEL):
@@ -108,19 +108,23 @@ def summary(year, level=LEVEL):
             q = int(m.group(1))
             questions.append({'n': q, 'page': p})
             intro = []
-            continue
+            if not m.group(2):
+                continue
+            text = m.group(2)                             # the head's line goes on: a letter or the introduction
         if q is None:
             continue
         m = LETTER.match(text)
         if m and col_x(x) < 70:
             nodes.append({'q': q, 'label': m.group(1), 'roman': None, 'page': p, 'lines': [m.group(2)] if m.group(2) else [],
-                          'intro': list(intro)})
+                          'intro': list(intro), 'x': col_x(x)})
             continue
         m = ROMAN.match(text)
-        if m and 80 <= col_x(x) < 100 and nodes and nodes[-1]['q'] == q:
+        # A roman sits 20-35 pt in from its letter: (a) at 59-62 and (i) at 87 in most columns, but (d) at 31 and (i)
+        # at 58 in 2025's Q4 right-hand column.
+        if m and nodes and nodes[-1]['q'] == q and 15 <= col_x(x) - nodes[-1].get('x', col_x(x)) <= 45:
             letter = nodes[-1]['label']
             nodes.append({'q': q, 'label': letter, 'roman': m.group(1), 'page': p, 'lines': [m.group(2)] if m.group(2) else [],
-                          'intro': []})
+                          'intro': [], 'x': nodes[-1]['x']})
             continue
         if not is_ask(x, text):
             continue
