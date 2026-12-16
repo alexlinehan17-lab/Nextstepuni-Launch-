@@ -84,6 +84,14 @@ def cover_total(year, level=LEVEL):
 def summary(year, level=LEVEL):
     """{'questions': [{'n', 'page'}], 'leaves': [{'q', 'label', 'page', 'text'}], 'total'}."""
     rows = lines(year, level)
+    # An ask set a point or two above its part letter (2024 page 6: the ask at y 604, "(a)" at y 605) sorts before
+    # the letter and was lost: it moves down to the letter's line.
+    letters = {(p, y) for (p, x, y, b, t) in rows if b and x < LEFT and PART.match(t)}
+    for i, (p, x, y, b, t) in enumerate(rows):
+        below = next((y + d for d in (1, 2) if (p, y + d) in letters), None)
+        if below is not None and ASK_X[0] <= x <= ASK_X[1]:
+            rows[i] = (p, x, below, b, t)
+    rows.sort(key=lambda r: (r[0], r[2], r[1]))
     questions, leaves = [], []
     q = None
     current = None

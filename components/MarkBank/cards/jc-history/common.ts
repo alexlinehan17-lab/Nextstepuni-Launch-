@@ -2482,4 +2482,1262 @@ export const CARDS: SecCard[] = [
     { id: "reasons-change-most-significant", kind: "criterion", verbatim: "Two reasons why this change is the most significant", marks: 6, contextNote: "Mark the quality of each reason on a sliding scale of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"reason-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,1,2,3]}] },
     ],
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q1-a", topicId: "jc-history-0-3", additionalTopicIds: ["jc-history-1-0"], conceptId: "jc-history-many-years-represented-timeline-500-1200",
+    section: "Q1", questionRef: "2024 CL Q1(a)",
+    stem: "Monasterboice was an Early Christian monastery founded by Saint Buite in the late 400s.\nStudy the timeline below and answer the questions which follow.",
+    questionText: "How many years are represented on the timeline, 500-1200?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "700-years", kind: "point", verbatim: "700 years", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Timeline",
+          "title": "Timeline: Monasterboice, 500-1200",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.091,
+                            0.28,
+                            0.916,
+                            0.793
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q1-b", topicId: "jc-history-0-3", additionalTopicIds: ["jc-history-1-0"], conceptId: "jc-history-draw-five-arrows-link-events-listed",
+    section: "Q1", questionRef: "2024 CL Q1(b)",
+    stem: "Monasterboice was an Early Christian monastery founded by Saint Buite in the late 400s.\nStudy the timeline below and answer the questions which follow.",
+    questionText: "Draw five arrows to link the events listed below to the correct areas on the timeline. An arrow has been inserted for 520 as an example.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "five-arrows-reasonably-target", kind: "anyN", verbatim: "Five arrows, reasonably on target 5 x 3 marks", marks: 15, openList: true, group: {"claimMax":5,"perOption":3,"options":[],"unlistedAnswersOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Timeline",
+          "title": "Timeline: Monasterboice, 500-1200",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.091,
+                            0.28,
+                            0.916,
+                            0.793
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q1-c", topicId: "jc-history-1-0", conceptId: "jc-history-other-early-christian-monastery-ireland-founder",
+    section: "Q1", questionRef: "2024 CL Q1(c)",
+    stem: "Monasterboice was an Early Christian monastery founded by Saint Buite in the late 400s.",
+    questionText: "Name one other Early Christian monastery in Ireland and name its founder.\nMonastery:\nFounder:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "monastery", kind: "criterion", verbatim: "Name of monastery", marks: 3, contextNote: "Answer may refer to lesser known local monasteries/founders." },
+    { id: "founder", kind: "criterion", verbatim: "Name of its founder", marks: 3, contextNote: "Saint’s name without monastery name 0 marks\nIf the monastery and founder are not correctly matched, award 3m max." },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q1-d", topicId: "jc-history-1-0", conceptId: "jc-history-suggest-possible-uses-round-tower-early",
+    section: "Q1", questionRef: "2024 CL Q1(d)",
+    stem: "Monasterboice was an Early Christian monastery founded by Saint Buite in the late 400s.",
+    questionText: "Suggest two possible uses of a round tower in an Early Christian monastery.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "valid-uses-3-marks", kind: "anyN", verbatim: "Two valid uses 3 marks + 3 marks", marks: 6, contextNote: "Possible uses could include bell-tower/lookout/storage/refuge, etc.", openList: true, group: {"claimMax":2,"perOption":3,"options":["bell-tower","lookout","storage","refuge"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q1-e", topicId: "jc-history-1-0", conceptId: "jc-history-early-irish-monasteries-produced-many-different",
+    section: "Q1", questionRef: "2024 CL Q1(e)",
+    stem: "Monasterboice was an Early Christian monastery founded by Saint Buite in the late 400s.",
+    questionText: "Early Irish monasteries produced many different works of art. Name the type of craftsman who created the artefacts shown below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "book-durrow-scribe-calligrapher", kind: "point", verbatim: "Book of Durrow: scribe/calligrapher/illuminator", marks: 3 },
+    { id: "derrynaflan-chalice-gold-silver", kind: "point", verbatim: "Derrynaflan Chalice: gold, silver, metal or black smith/smith/metal worker", marks: 3 },
+    { id: "cross-muiredach-stone-mason", kind: "point", verbatim: "Cross of Muiredach: stone mason/sculptor/stone carver", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Artefacts",
+          "title": "Artefacts: the three works of art printed with part (e)",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.134,
+                            0.325,
+                            0.916,
+                            0.537
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q1-f", topicId: "jc-history-1-0", conceptId: "jc-history-apart-examples-shown-above-other-work",
+    section: "Q1", questionRef: "2024 CL Q1(f)",
+    stem: "Monasterboice was an Early Christian monastery founded by Saint Buite in the late 400s.",
+    questionText: "Apart from the examples shown above, name and describe one other work of art from Early Christian Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "named-item-artefact", kind: "criterion", verbatim: "A named item/artefact", marks: 3 },
+    { id: "description-item-artefact", kind: "criterion", verbatim: "Description of item/artefact", marks: 3, contextNote: "Mark the quality of the description on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Artefacts",
+          "title": "Artefacts: the three works of art printed with part (e)",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.134,
+                            0.325,
+                            0.916,
+                            0.537
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q1-g", topicId: "jc-history-1-0", additionalTopicIds: ["jc-history-0-5"], conceptId: "jc-history-early-christian-era-ireland-ended-around",
+    section: "Q1", questionRef: "2024 CL Q1(g)",
+    stem: "Monasterboice was an Early Christian monastery founded by Saint Buite in the late 400s.",
+    questionText: "The Early Christian era in Ireland ended around 1200. Describe two ways in which Christianity influenced Irish life after 1200.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "description-ways-christianity-influenced", kind: "criterion", verbatim: "Description of two ways in which Christianity influenced Irish life after 1200.", marks: 12, contextNote: "Mark the quality of each point on a sliding scale out of 6 marks each.\n5-6 marks = excellent\n3-4 marks = good/very good\n1-2 marks = poor/fair\n0 marks = no merit/incorrect/irrelevant\nAccept relevant points after 1200 up to modern times.\nPoints that lack any development/descriptive element, award 2 max. per point.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"way-1","verbatim":"Way 1","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"way-2","verbatim":"Way 2","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q2-a", topicId: "jc-history-0-3", conceptId: "jc-history-years-8th-century-tick",
+    section: "Q2", questionRef: "2024 CL Q2(a)",
+    stem: "Archaeology students at University College Dublin (UCD) built a medieval round house based on an 8th century house uncovered during excavations in Co. Antrim.",
+    questionText: "Which of the following years are in the 8th century? Tick (√) one of the following.\n700s AD\n800s AD\n900s AD",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "700s-ad", kind: "point", verbatim: "700s AD", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q2-b", topicId: "jc-history-0-8", additionalTopicIds: ["jc-history-2-1"], conceptId: "jc-history-if-archaeology-student-would-learn-experience",
+    section: "Q2", questionRef: "2024 CL Q2(b)",
+    stem: "Archaeology students at University College Dublin (UCD) built a medieval round house based on an 8th century house uncovered during excavations in Co. Antrim.\nLook at the sources below and answer the questions which follow.",
+    questionText: "If you were an archaeology student, what would you learn from the experience of building and using the round house? Use evidence from the sources to support your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "look-different-points-3", kind: "criterion", verbatim: "Look for three different points 3 x 3 marks", marks: 9, contextNote: "Answers could refer to the building materials used for the walls/the roof/temperature/smoke, pollution/bedding/animals and insects, etc.\nIf the answer contains no direct or implied reference to the source(s), award 2 marks max. per point.", permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,2,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,2,3]},{"id":"point-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: Photographs of the UCD medieval round house.",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.091,
+                            0.176,
+                            0.916,
+                            0.418
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Source 2",
+                "title": "Source 2: Information about the UCD medieval round house.",
+                "pages": [
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.091,
+                                  0.431,
+                                  0.916,
+                                  0.689
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q2-c", topicId: "jc-history-0-5", additionalTopicIds: ["jc-history-2-1"], conceptId: "jc-history-differences-between-medieval-round-house-typical",
+    section: "Q2", questionRef: "2024 CL Q2(c)",
+    stem: "Archaeology students at University College Dublin (UCD) built a medieval round house based on an 8th century house uncovered during excavations in Co. Antrim.\nLook at the sources below and answer the questions which follow.",
+    questionText: "What are three differences between a medieval round house and a typical house or apartment in Ireland today? Refer to the sources in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "differences-3-x-3", kind: "criterion", verbatim: "Three differences 3 x 3 marks", marks: 9, contextNote: "If the answer contains no direct or implied reference to the source(s), award 2 marks max. per point.", permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"difference-1","verbatim":"Difference 1","marks":3,"permittedMarks":[0,2,3]},{"id":"difference-2","verbatim":"Difference 2","marks":3,"permittedMarks":[0,2,3]},{"id":"difference-3","verbatim":"Difference 3","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: Photographs of the UCD medieval round house.",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.091,
+                            0.176,
+                            0.916,
+                            0.418
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Source 2",
+                "title": "Source 2: Information about the UCD medieval round house.",
+                "pages": [
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.091,
+                                  0.431,
+                                  0.916,
+                                  0.689
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q2-d", topicId: "jc-history-2-1", conceptId: "jc-history-aspects-medieval-life-lowered-average-life",
+    section: "Q2", questionRef: "2024 CL Q2(d)",
+    stem: "Archaeology students at University College Dublin (UCD) built a medieval round house based on an 8th century house uncovered during excavations in Co. Antrim.",
+    questionText: "Explain the aspects of medieval life which lowered average life expectancy during medieval times.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "award-3-marks-each", kind: "anyN", verbatim: "Award 3 marks to each of the following to a maximum of 15 marks: • A key point explaining low average life expectancy • A development of a key point offering new information", marks: 15, contextNote: "Answers could refer to lack of hygiene, disease/Black Death, famine/food shortages/poor diet, deaths in childbirth, high infant/child mortality, poor medical care, warfare, etc.", openList: true, group: {"claimMax":5,"perOption":3,"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q3-a", topicId: "jc-history-2-4", conceptId: "jc-history-terms-given-list-fill-gaps-below",
+    section: "Q3", questionRef: "2024 CL Q3(a)",
+    stem: "Answer the questions below which deal with exploration and colonisation in the 1400-1500s.",
+    questionText: "Use terms from the given list to fill the gaps below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 24,
+    rows: [
+    { id: "12-x-2-marks", kind: "anyN", verbatim: "12 x 2 marks", marks: 24, contextNote: "Award 2 marks or 0 marks for each term.", group: {"claimMax":12,"perOption":2,"options":["1 = caravel","2 = hull","3 = sails","4 = compass","5 = astrolabe","6 = log and line","7 = lead and line","8 = water","9 = scurvy","10 = cartography","11 = portolan","12 = circumnavigation"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Terms and gaps",
+          "title": "Terms and gaps: the list and passage printed with part (a)",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.091,
+                            0.152,
+                            0.916,
+                            0.594
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q3-b", topicId: "jc-history-2-4", conceptId: "jc-history-reasons-europeans-began-colonise-other-parts",
+    section: "Q3", questionRef: "2024 CL Q3(b)",
+    stem: "Answer the questions below which deal with exploration and colonisation in the 1400-1500s.",
+    questionText: "Give two reasons why Europeans began to colonise other parts of the world in the 1500s.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "valid-reasons-3-marks", kind: "anyN", verbatim: "Two valid reasons 3 marks + 3 marks", marks: 6, contextNote: "Answers may refer to aims such as expanding empires, finding new trade routes, exploiting the natural resources of new territories, growing cash crops such as sugar, coffee and cotton, establishing trading posts, spreading Christianity, fame and glory, etc.", openList: true, group: {"claimMax":2,"perOption":3,"options":["expanding empires","finding new trade routes","exploiting the natural resources of new territories","growing cash crops such as sugar, coffee and cotton","establishing trading posts","spreading Christianity","fame and glory"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q3-c", topicId: "jc-history-0-7", additionalTopicIds: ["jc-history-0-6","jc-history-2-4"], conceptId: "jc-history-does-statue-illustrate-different-perspectives-points",
+    section: "Q3", questionRef: "2024 CL Q3(c)",
+    stem: "Answer the questions below which deal with exploration and colonisation in the 1400-1500s.",
+    questionText: "How does this statue illustrate two different perspectives (points of view) on how Columbus is remembered?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "different-perspectives", kind: "criterion", verbatim: "Two different perspectives", marks: 6, contextNote: "Mark the quality of each point on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant\nPoints should refer to people’s views of Columbus rather than to Columbus himself to gain full marks.\nAward 1 mark max. each to basic statements such as “some people like him” and “some people hate him”.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"perspective-1","verbatim":"Perspective 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"perspective-2","verbatim":"Perspective 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: Statue of Christopher Columbus.",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.091,
+                            0.062,
+                            0.916,
+                            0.475
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q3-d", topicId: "jc-history-2-9", additionalTopicIds: ["jc-history-2-4"], conceptId: "jc-history-meant-term-genocide",
+    section: "Q3", questionRef: "2024 CL Q3(d)",
+    stem: "Answer the questions below which deal with exploration and colonisation in the 1400-1500s.",
+    questionText: "What is meant by the term ‘genocide’?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "crime-trying-deliberately-destroy", kind: "criterion", verbatim: "The crime of trying to deliberately destroy, in whole or in part, a group of people based on their religious, national, racial or ethnic background (or similar definition).", marks: 3, contextNote: "Mark the answer on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant", permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q3-e", topicId: "jc-history-2-4", additionalTopicIds: ["jc-history-2-9"], conceptId: "jc-history-opinion-it-fair-link-columbus-genocide",
+    section: "Q3", questionRef: "2024 CL Q3(e)",
+    stem: "Answer the questions below which deal with exploration and colonisation in the 1400-1500s.",
+    questionText: "In your opinion, is it fair to link Columbus to genocide? Tick (√) one of the following.\nYes\nNo\nExplain your opinion using your knowledge of American history after 1492.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "tick-yes-no", kind: "criterion", verbatim: "Tick for yes or no", marks: 3 },
+    { id: "explanation-opinion", kind: "anyN", verbatim: "Explanation of opinion", marks: 6, contextNote: "Award 3 marks for each valid point supported by reference to relevant aspect(s) of North or South American history after 1492, to a maximum of six marks.", openList: true, group: {"claimMax":2,"perOption":3,"options":[],"unlistedAnswersOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q4-a-b-c-d-e", topicId: "jc-history-2-6", additionalTopicIds: ["jc-history-0-5"], conceptId: "jc-history-technological-development-innovation-studied-as-part",
+    section: "Q4", questionRef: "2024 CL Q4(a)–(e)",
+    stem: "Answer the questions below which deal with the contribution of technological developments and innovation to historical change.",
+    questionText: "(a) Name a technological development or innovation you studied as part of your Junior Cycle History course.\n(b) Give the date or time period during which this technological development or innovation occurred.\n(c) In what area of life did this development or innovation bring about change? (e.g. agriculture, industry, transport, etc.)\n(d) Give details about the technological development or innovation that you studied.\n(e) Do you think this development or innovation in technology made people’s lives better or worse? Tick (√) one of the following.\nBetter\nWorse\nExplain your opinion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 33,
+    rows: [
+    { id: "clear-identification-specific-development", kind: "criterion", verbatim: "Clear identification of a specific development/innovation", marks: 3 },
+    { id: "date-time-period-relevant", kind: "criterion", verbatim: "Date/time period relevant to the named development/innovation", marks: 3, contextNote: "Note: award 3 marks to accurate dates and/or to a specific time period, e.g. during the Renaissance/the Industrial Revolution/World War II, etc." },
+    { id: "area-life-relevant-named", kind: "criterion", verbatim: "Area of life relevant to the named development/innovation", marks: 3 },
+    { id: "award-3-marks-valid", kind: "anyN", verbatim: "Award 3 marks to valid points to a maximum of 12 marks: • The background/context for the technological development or innovation being described • Relevant information about the person(s) involved • How the innovation/development was made/created • How the innovation/development worked • Relevant impact/consequences • A development of a key point offering new information", marks: 12, openList: true, group: {"claimMax":4,"perOption":3,"options":[],"responseSlotsOnly":true} },
+    { id: "tick-better-worse", kind: "criterion", verbatim: "Tick for better or worse", marks: 3 },
+    { id: "explanation-opinion", kind: "anyN", verbatim: "Explanation of opinion", marks: 9, contextNote: "Award 3 marks for valid points supported by reference to the impact of the development/innovation on people’s lives, to a maximum of nine marks.", openList: true, group: {"claimMax":3,"perOption":3,"options":[],"unlistedAnswersOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q5-a", topicId: "jc-history-1-3", conceptId: "jc-history-fill-names-leaders-box-below-leader",
+    section: "Q5", questionRef: "2024 CL Q5(a)",
+    stem: "The introduction of the Third Home Rule Bill in the House of Commons led to the “Home Rule Crisis”, 1912-1914.\nStudy the source below and answer the questions which follow.",
+    questionText: "Fill in the names of the leaders in the box below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "leader-unionist-party", kind: "point", verbatim: "Leader of the Unionist Party — Edward Carson", marks: 3 },
+    { id: "leader-home-rule-party", kind: "point", verbatim: "Leader of the Home Rule Party (Irish Parliamentary Party) — John Redmond", marks: 3 },
+    { id: "prime-minister-leader-liberal", kind: "point", verbatim: "Prime Minister and leader of the Liberal Party — H. H. Asquith", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: Extracts from speeches by party leaders in the House of Commons, 11 April 1912.",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.148,
+                            0.916,
+                            0.653
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Leaders and roles",
+                "title": "Leaders and roles: the box printed with part (a)",
+                "pages": [
+                      14
+                ],
+                "regions": [
+                      {
+                            "p": 14,
+                            "r": [
+                                  0.134,
+                                  0.707,
+                                  0.916,
+                                  0.846
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q5-b", topicId: "jc-history-1-3", conceptId: "jc-history-insert-tick-each-party-leader-indicate",
+    section: "Q5", questionRef: "2024 CL Q5(b)",
+    stem: "The introduction of the Third Home Rule Bill in the House of Commons led to the “Home Rule Crisis”, 1912-1914.\nStudy the source below and answer the questions which follow.",
+    questionText: "Insert a tick (√) for each party leader to indicate whether he was for or against Home Rule.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "h-h-asquith-home", kind: "point", verbatim: "H. H. Asquith FOR Home Rule", marks: 2 },
+    { id: "edward-carson-against-home", kind: "point", verbatim: "Edward Carson AGAINST Home Rule", marks: 2 },
+    { id: "john-redmond-home-rule", kind: "point", verbatim: "John Redmond FOR Home Rule", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: Extracts from speeches by party leaders in the House of Commons, 11 April 1912.",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.148,
+                            0.916,
+                            0.653
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "For or against",
+                "title": "For or against Home Rule: the table printed with part (b)",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.134,
+                                  0.088,
+                                  0.916,
+                                  0.197
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q5-c", topicId: "jc-history-1-3", additionalTopicIds: ["jc-history-0-0"], conceptId: "jc-history-using-1-know-each-leader-either",
+    section: "Q5", questionRef: "2024 CL Q5(c)",
+    stem: "The introduction of the Third Home Rule Bill in the House of Commons led to the “Home Rule Crisis”, 1912-1914.\nStudy the source below and answer the questions which follow.",
+    questionText: "Using Source 1, explain how you know that each leader was either for or against Home Rule.\nH. H. Asquith:\nEdward Carson:\nJohn Redmond:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "valid-point-each-leader", kind: "criterion", verbatim: "One valid point for each leader 3 x 3 marks", marks: 9, contextNote: "If the answer contains no direct or implied reference to the source, award 2 marks max. per point.", permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"leader-1","verbatim":"Leader 1","marks":3,"permittedMarks":[0,2,3]},{"id":"leader-2","verbatim":"Leader 2","marks":3,"permittedMarks":[0,2,3]},{"id":"leader-3","verbatim":"Leader 3","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: Extracts from speeches by party leaders in the House of Commons, 11 April 1912.",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.148,
+                            0.916,
+                            0.653
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q5-d", topicId: "jc-history-1-3", conceptId: "jc-history-write-account-leader-who-involved-parliamentary",
+    section: "Q5", questionRef: "2024 CL Q5(d)",
+    stem: "The introduction of the Third Home Rule Bill in the House of Commons led to the “Home Rule Crisis”, 1912-1914.",
+    questionText: "Write an account of a leader who was involved in the parliamentary tradition in Irish politics.\nYour account could include points such as:\n• When and why the leader became involved in politics\n• Political events/campaigns in which the leader took part\n• The leader’s role in parliament\n• Success and/or failure in the leader’s political career, etc.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 21,
+    rows: [
+    { id: "leader", kind: "criterion", verbatim: "Name of leader", marks: 3 },
+    { id: "award-3-marks-each", kind: "anyN", verbatim: "Award 3 marks to each of the following to a maximum of 18 marks: • A key point about the leader • A development of a key point offering new information", marks: 18, contextNote: "Biographical information unrelated to the leader’s political career, award 3 marks max.", openList: true, group: {"claimMax":6,"perOption":3,"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q6-a", topicId: "jc-history-0-9", conceptId: "jc-history-1-many-different-data-sets-collected",
+    section: "Q6", questionRef: "2024 CL Q6(a)",
+    stem: "This question deals with archives and census material.",
+    questionText: "According to Source 1, how many different data sets were collected about each individual in 1926? Give examples of two of these types of data.\nNumber of data sets:\nFirst example:\nSecond example:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "21-data-sets", kind: "point", verbatim: "21 data sets", marks: 3 },
+    { id: "types-data-age-sex", kind: "anyN", verbatim: "Two types of data (name, age, sex, etc.) 3 marks + 3 marks", marks: 6, openList: true, group: {"claimMax":2,"perOption":3,"options":["name","age","sex"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 1",
+          "title": "Source 1: Extract from a government announcement about the 1926 census.",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.091,
+                            0.127,
+                            0.916,
+                            0.311
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q6-b", topicId: "jc-history-0-9", conceptId: "jc-history-did-population-ireland-increase-decrease-between",
+    section: "Q6", questionRef: "2024 CL Q6(b)",
+    stem: "This question deals with archives and census material.",
+    questionText: "Did the population of Ireland increase or decrease between the census of 1911 and the census of 1926? Support your answer with evidence from Source 1.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "decreased", kind: "point", verbatim: "Decreased", marks: 3 },
+    { id: "supporting-evidence", kind: "criterion", verbatim: "Supporting evidence from source", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 1",
+          "title": "Source 1: Extract from a government announcement about the 1926 census.",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.091,
+                            0.127,
+                            0.916,
+                            0.311
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q6-c", topicId: "jc-history-0-9", conceptId: "jc-history-statements-true-false-tick-right-answer",
+    section: "Q6", questionRef: "2024 CL Q6(c)",
+    stem: "This question deals with archives and census material.",
+    questionText: "Are the following statements true or false? Tick (√) the right answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "national-archives-provides-access", kind: "point", verbatim: "The National Archives provides access to original records such as government records, court records and census records. — True", marks: 3 },
+    { id: "records-national-archives-primary", kind: "point", verbatim: "The records in the National Archives are primary sources for the study of Irish history. — True", marks: 3 },
+    { id: "can-borrow-records-national", kind: "point", verbatim: "You can borrow records from the National Archives and take them home, like borrowing a book from a library. — False", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "True or false",
+          "title": "True or false: the table printed with part (c)",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.134,
+                            0.645,
+                            0.916,
+                            0.808
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q6-d", topicId: "jc-history-0-0", additionalTopicIds: ["jc-history-1-0"], conceptId: "jc-history-evidence-2-shows-people-lived-scattery",
+    section: "Q6", questionRef: "2024 CL Q6(d)",
+    stem: "This question deals with archives and census material.\nScattery Island is in the River Shannon near Kilrush, Co. Clare.\nLook at the sources below and answer the questions which follow.",
+    questionText: "What evidence from Source 2 shows that people lived on Scattery Island over a thousand years ago?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "round-tower-monastic-ruins", kind: "point", verbatim: "The round tower/monastic ruins", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 2",
+          "title": "Source 2: Photograph of Scattery Island.",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.091,
+                            0.122,
+                            0.916,
+                            0.335
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q6-e", topicId: "jc-history-0-9", additionalTopicIds: ["jc-history-1-12"], conceptId: "jc-history-3-many-generations-griffin-family-included",
+    section: "Q6", questionRef: "2024 CL Q6(e)",
+    stem: "This question deals with archives and census material.\nScattery Island is in the River Shannon near Kilrush, Co. Clare.\nLook at the sources below and answer the questions which follow.",
+    questionText: "According to Source 3, how many generations of the Griffin family are included in the 1911 census? Under which heading in the source can this evidence be found?\nNumber of generations:\nHeading:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "generations", kind: "point", verbatim: "Three generations", marks: 3 },
+    { id: "heading-relation-head", kind: "point", verbatim: "Heading: Relation to head", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 3",
+          "title": "Source 3: An extract from the 1911 census giving details of one household on Scattery Island.",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.091,
+                            0.366,
+                            0.916,
+                            0.732
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q6-f", topicId: "jc-history-0-9", additionalTopicIds: ["jc-history-1-12"], conceptId: "jc-history-3-many-sons-daughters-had-michael",
+    section: "Q6", questionRef: "2024 CL Q6(f)",
+    stem: "This question deals with archives and census material.\nScattery Island is in the River Shannon near Kilrush, Co. Clare.\nLook at the sources below and answer the questions which follow.",
+    questionText: "According to Source 3, how many sons and daughters had Michael and Mary Griffin?\nSons:\nDaughters:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "3-sons", kind: "point", verbatim: "3 sons", marks: 3 },
+    { id: "4-daughters", kind: "point", verbatim: "4 daughters", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 3",
+          "title": "Source 3: An extract from the 1911 census giving details of one household on Scattery Island.",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.091,
+                            0.366,
+                            0.916,
+                            0.732
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q6-g", topicId: "jc-history-0-9", additionalTopicIds: ["jc-history-1-12"], conceptId: "jc-history-member-household-who-not-member-family",
+    section: "Q6", questionRef: "2024 CL Q6(g)",
+    stem: "This question deals with archives and census material.\nScattery Island is in the River Shannon near Kilrush, Co. Clare.\nLook at the sources below and answer the questions which follow.",
+    questionText: "Name one member of the household who was not a member of the family. Give two pieces of evidence from Source 3 to show that this person was not a member of the family.\nName:\n1.\n2.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "thomas-blake", kind: "point", verbatim: "Thomas Blake", marks: 3 },
+    { id: "different-surname", kind: "point", verbatim: "different surname", marks: 3 },
+    { id: "servant", kind: "point", verbatim: "servant", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 3",
+          "title": "Source 3: An extract from the 1911 census giving details of one household on Scattery Island.",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.091,
+                            0.366,
+                            0.916,
+                            0.732
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q6-h", topicId: "jc-history-0-3", additionalTopicIds: ["jc-history-1-12"], conceptId: "jc-history-table-below-gives-five-facts-about",
+    section: "Q6", questionRef: "2024 CL Q6(h)",
+    stem: "This question deals with archives and census material.\nScattery Island is in the River Shannon near Kilrush, Co. Clare.",
+    questionText: "The table below gives five facts about Scattery Island. Number the facts 1-to-5 in chronological order, beginning with the earliest.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "there-84-people-living", kind: "point", verbatim: "There were 84 people living on Scattery Island in 1936. — 1", marks: 3, contextNote: "Award 3 marks or 0 marks to each number." },
+    { id: "visitors-can-now-take", kind: "point", verbatim: "Visitors can now take boat trips to Scattery from Kilrush Marina. — 5", marks: 3 },
+    { id: "1948-island-school-closed", kind: "point", verbatim: "In 1948, the island school closed down. — 3", marks: 3 },
+    { id: "scattery-has-been-uninhabited", kind: "point", verbatim: "Scattery has been uninhabited since the last two residents left in 1978. — 4", marks: 3 },
+    { id: "during-world-war-ii", kind: "point", verbatim: "During World War II (1939-1945), 12 island men lost their lives at sea. — 2", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Facts",
+          "title": "Facts about Scattery Island: the table printed with part (h)",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.134,
+                            0.57,
+                            0.916,
+                            0.841
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q7-a", topicId: "jc-history-2-8", conceptId: "jc-history-change-did-stalin-introduce-farming-1929",
+    section: "Q7", questionRef: "2024 CL Q7(a)",
+    stem: "In 1929, the communist dictator of Soviet Russia, Josef Stalin, abolished Individual farms.\nAll land, crops and animals were collectivised into large state farms.",
+    questionText: "What change did Stalin introduce in farming in 1929?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "collectivisation-abolished-individual-farms", kind: "point", verbatim: "Collectivisation/abolished individual farms", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q7-b", topicId: "jc-history-2-8", additionalTopicIds: ["jc-history-0-2"], conceptId: "jc-history-life-like-collective-farm-1-support",
+    section: "Q7", questionRef: "2024 CL Q7(b)",
+    stem: "In 1929, the communist dictator of Soviet Russia, Josef Stalin, abolished Individual farms.\nAll land, crops and animals were collectivised into large state farms.\nLook at the sources below and answer the questions which follow.",
+    questionText: "What was life like on a collective farm, according to Source 1? Support your points with evidence from the source.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "award-3-marks-each", kind: "criterion", verbatim: "Award 3 marks each to two valid points", marks: 6, contextNote: "Answer could refer to people working together in a co-operative manner, plentiful harvest, horse-power and machinery, children having a picnic, etc.\nIf the answer contains no direct or implied reference to the source, award 2 marks max. per point.", permittedMarks: [0,2,3,4,5,6], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,2,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: a Soviet poster from 1930 showing life on a collective farm.",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.091,
+                            0.158,
+                            0.916,
+                            0.534
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q7-c", topicId: "jc-history-2-8", additionalTopicIds: ["jc-history-0-0"], conceptId: "jc-history-did-eye-witness-2-villagers-who",
+    section: "Q7", questionRef: "2024 CL Q7(c)",
+    stem: "In 1929, the communist dictator of Soviet Russia, Josef Stalin, abolished Individual farms.\nAll land, crops and animals were collectivised into large state farms.\nLook at the sources below and answer the questions which follow.",
+    questionText: "How did the eye-witness in Source 2 describe the villagers who came into Kharkiv?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "award-3-marks-valid", kind: "criterion", verbatim: "Award 3 marks to one valid point", marks: 3, contextNote: "Answer could refer to famine, starvation, etc.\nIf the answer contains no direct or implied reference to the source, award 2 marks max. per point.", permittedMarks: [0,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 2",
+          "title": "Source 2: an eye-witness account of the Ukrainian famine, 1932-1933, which was caused by Stalin’s policy of collectivisation.",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.091,
+                            0.543,
+                            0.916,
+                            0.703
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q7-d", topicId: "jc-history-0-1", additionalTopicIds: ["jc-history-2-8"], conceptId: "jc-history-meant-term-propaganda",
+    section: "Q7", questionRef: "2024 CL Q7(d)",
+    stem: "In 1929, the communist dictator of Soviet Russia, Josef Stalin, abolished Individual farms.\nAll land, crops and animals were collectivised into large state farms.",
+    questionText: "What is meant by the term ‘propaganda’?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "information-especially-biased-misleading", kind: "criterion", verbatim: "Information (especially of a biased or misleading nature) used to promote a political cause/point of view (or similar definition).", marks: 3, contextNote: "Mark the answer on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant", permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q7-e", topicId: "jc-history-0-1", additionalTopicIds: ["jc-history-0-2","jc-history-2-8"], conceptId: "jc-history-opinion-poster-1-example-propaganda-answer",
+    section: "Q7", questionRef: "2024 CL Q7(e)",
+    stem: "In 1929, the communist dictator of Soviet Russia, Josef Stalin, abolished Individual farms.\nAll land, crops and animals were collectivised into large state farms.\nLook at the sources below and answer the questions which follow.",
+    questionText: "In your opinion, is the poster in Source 1 an example of propaganda? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "mark-quality-explanation-sliding", kind: "criterion", verbatim: "Mark the quality of the explanation on a sliding scale out of 6 marks", marks: 6, contextNote: "5-6 marks = excellent\n3-4 marks = good/very good\n1-2 marks = poor/fair\n0 marks = no merit/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: a Soviet poster from 1930 showing life on a collective farm.",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.091,
+                            0.158,
+                            0.916,
+                            0.534
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q7-f-g", topicId: "jc-history-2-8", conceptId: "jc-history-fascist-country-studied-as-part-junior",
+    section: "Q7", questionRef: "2024 CL Q7(f)–(g)",
+    stem: "In 1929, the communist dictator of Soviet Russia, Josef Stalin, abolished Individual farms.\nAll land, crops and animals were collectivised into large state farms.",
+    questionText: "(f) Name the fascist country you studied as part of your Junior Cycle History course and name the country’s leader.\n(g) How did fascism affect life in that country?\nYour answer could include points relating to one or more of the following:\n• Political and/or economic life\n• Family life, education and/or youth groups\n• Propaganda and/or terror, etc.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 21,
+    rows: [
+    { id: "fascist-country", kind: "criterion", verbatim: "Name of fascist country", marks: 3 },
+    { id: "countrys-leader", kind: "criterion", verbatim: "That country’s leader", marks: 3, contextNote: "Do not award marks for the name of a communist country/leader." },
+    { id: "award-3-marks-each", kind: "anyN", verbatim: "Award 3 marks to each of the following to a maximum of 15 marks: • A key point about life in the named fascist country • A development of a key point offering new information", marks: 15, contextNote: "Answer must relate to a fascist country to gain marks.", openList: true, group: {"claimMax":5,"perOption":3,"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q8-a", topicId: "jc-history-2-12", conceptId: "jc-history-age-bob-dylan-when-times-they",
+    section: "Q8", questionRef: "2024 CL Q8(a)",
+    stem: "The 1960s was an important decade in Ireland, Europe and the wider world.\nBob Dylan, an American singer and songwriter, born in 1941, became a major figure in popular culture during the 1960s.\nExamine the sources below and answer the questions which follow.",
+    questionText: "What age was Bob Dylan when The Times They Are A-Changin’ was released in 1964?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "accept-22-23-years", kind: "point", verbatim: "Accept 22 or 23 years", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: Vinyl album cover for The Times They Are A-Changin’, released on January 13, 1964.",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.091,
+                            0.169,
+                            0.916,
+                            0.473
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q8-b", topicId: "jc-history-2-12", additionalTopicIds: ["jc-history-0-0"], conceptId: "jc-history-when-where-times-they-changin-recorded",
+    section: "Q8", questionRef: "2024 CL Q8(b)",
+    stem: "The 1960s was an important decade in Ireland, Europe and the wider world.\nBob Dylan, an American singer and songwriter, born in 1941, became a major figure in popular culture during the 1960s.\nExamine the sources below and answer the questions which follow.",
+    questionText: "When and where was The Times They Are A-Changin’ recorded?\nWhen:\nWhere:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "august-6-october-31", kind: "criterion", verbatim: "August 6 – October 31, 1963", marks: 3, contextNote: "1963 1 mark", permittedMarks: [0,1,3] },
+    { id: "columbia-studio-7th-avenue", kind: "criterion", verbatim: "Columbia Studio, 7th Avenue, New York (2 or 3 parts)", marks: 3, contextNote: "One part of location 1 mark", permittedMarks: [0,1,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Source 2",
+          "title": "Source 2: Extract from the lyrics of The Times They Are A-Changin’ recorded in Columbia Studio, 7th Avenue, New York City, August 6 – October 31, 1963.",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.091,
+                            0.481,
+                            0.916,
+                            0.715
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q8-c", topicId: "jc-history-0-5", additionalTopicIds: ["jc-history-2-12"], conceptId: "jc-history-1964-album-released-format-vinyl-disc",
+    section: "Q8", questionRef: "2024 CL Q8(c)",
+    stem: "The 1960s was an important decade in Ireland, Europe and the wider world.\nBob Dylan, an American singer and songwriter, born in 1941, became a major figure in popular culture during the 1960s.\nExamine the sources below and answer the questions which follow.",
+    questionText: "In 1964, this album was released in the format of a vinyl disc, as shown in Source 1. Explain two ways in which access to music has changed since the 1960s.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "look-valid-points-3", kind: "criterion", verbatim: "Look for two valid points 3 marks + 3 marks", marks: 6, contextNote: "Mark each point on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant\nAnswers may refer to cassette tapes, MTV, compact discs, iPods, online streaming services, etc.", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: Vinyl album cover for The Times They Are A-Changin’, released on January 13, 1964.",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.091,
+                            0.169,
+                            0.916,
+                            0.473
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q8-d", topicId: "jc-history-0-0", additionalTopicIds: ["jc-history-2-12"], conceptId: "jc-history-opinion-songs-album-covers-useful-sources",
+    section: "Q8", questionRef: "2024 CL Q8(d)",
+    stem: "The 1960s was an important decade in Ireland, Europe and the wider world.\nBob Dylan, an American singer and songwriter, born in 1941, became a major figure in popular culture during the 1960s.\nExamine the sources below and answer the questions which follow.",
+    questionText: "In your opinion, are songs and/or album covers useful sources of evidence about the past? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "look-valid-points-3", kind: "criterion", verbatim: "Look for two valid points 3 marks + 3 marks", marks: 6, contextNote: "Mark each point on a sliding scale out of 3 marks:\n3 marks = very good\n2 marks = good/fair\n1 mark = poor\n0 marks = no merit/incorrect/irrelevant", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Source 1",
+          "title": "Source 1: Vinyl album cover for The Times They Are A-Changin’, released on January 13, 1964.",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.091,
+                            0.169,
+                            0.916,
+                            0.473
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Source 2",
+                "title": "Source 2: Extract from the lyrics of The Times They Are A-Changin’ recorded in Columbia Studio, 7th Avenue, New York City, August 6 – October 31, 1963.",
+                "pages": [
+                      23
+                ],
+                "regions": [
+                      {
+                            "p": 23,
+                            "r": [
+                                  0.091,
+                                  0.481,
+                                  0.916,
+                                  0.715
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle History 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-15"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC004CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle History 2024 Common Level — © State Examinations Commission.",
+    id: "jc-history-2024-cl-q8-e-f", topicId: "jc-history-2-12", additionalTopicIds: ["jc-history-1-10","jc-history-0-5"], conceptId: "jc-history-study-1960s-as-important-decade-irish",
+    section: "Q8", questionRef: "2024 CL Q8(e)–(f)",
+    stem: "The 1960s was an important decade in Ireland, Europe and the wider world.\nBob Dylan, an American singer and songwriter, born in 1941, became a major figure in popular culture during the 1960s.",
+    questionText: "Do not write about Bob Dylan in your answers to parts (e) and (f) below.\n(e) From your study of the 1960s as an important decade in Irish, European and/or world history, give the name of one personality, issue or event from the 1960s.\n(f) Does this personality, issue or event show that the 1960s was a time of change? Tick (√) one of the following.\nYes\nNo\nExplain your answer, using information about the personality, issue or event you studied.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "clear-identification-personality-issue", kind: "criterion", verbatim: "Clear identification of personality, issue or event", marks: 3 },
+    { id: "tick-yes-no", kind: "criterion", verbatim: "Tick for yes or no", marks: 3 },
+    { id: "explanation-opinion", kind: "anyN", verbatim: "Explanation of opinion", marks: 9, contextNote: "Award 3 marks for each valid point to a maximum of nine marks.\nPoints should relate the personality, issue or event to the concept of change.\nNarrative accounts which make no reference to the concept of change should be capped at 3 marks.", openList: true, group: {"claimMax":3,"perOption":3,"options":[],"unlistedAnswersOnly":true} },
+    ],
+  } as SecCard,
 ];
