@@ -13281,6 +13281,46 @@ export const CURRICULUM: CurriculumSubject[] = [
     ]
   },
   {
+    "id": "jc-graphics",
+    "name": "Graphics (Junior Cycle)",
+    "category": "practical-applied",
+    "levels": [
+      "common"
+    ],
+    "strands": [
+      {
+        "id": "jc-graphics-1",
+        "name": "2D Graphics",
+        "subtopics": [
+          {
+            "id": "jc-graphics-1-0",
+            "name": "2D Graphics"
+          }
+        ]
+      },
+      {
+        "id": "jc-graphics-2",
+        "name": "3D Graphics",
+        "subtopics": [
+          {
+            "id": "jc-graphics-2-0",
+            "name": "3D Graphics"
+          }
+        ]
+      },
+      {
+        "id": "jc-graphics-3",
+        "name": "Applied Graphics",
+        "subtopics": [
+          {
+            "id": "jc-graphics-3-0",
+            "name": "Applied Graphics"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "jc-music",
     "name": "Music (Junior Cycle)",
     "category": "arts",
