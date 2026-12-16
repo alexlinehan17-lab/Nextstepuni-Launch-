@@ -2534,7 +2534,13 @@ for (const c of cards) {
       // around the heading ("Pension, interest on saving, rental / Source of income for a retired person: / income",
       // 2025 Q16(a)(ii)): the row traces when the answer, split at one word, sits either side of the heading.
       const headed = SUBJECT_ID === 'jc-business-studies' && wrappedHeadingMatches(scheme, String(claim));
-      if (!claimMatches(scheme, claim) && !stacked && !headed
+      // Junior Cycle Business Studies: a row of several printed lines that the scheme does not print together (the
+      // working, then "Answer: - €1,250 million" and "Deficit", 2026 Q16(c)(ii); the desk, 16 Dec 2026) traces when
+      // every line of the whole row does, as those lines did when they were notes.
+      const lines = String(r.verbatim ?? '').split('\n').filter(line => line.trim());
+      const lined = SUBJECT_ID === 'jc-business-studies' && r.kind !== 'anyN' && lines.length > 1
+        && lines.every(line => claimMatches(scheme, line));
+      if (!claimMatches(scheme, claim) && !stacked && !headed && !lined
         && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))) {
         untraceable.push(claim);
       }

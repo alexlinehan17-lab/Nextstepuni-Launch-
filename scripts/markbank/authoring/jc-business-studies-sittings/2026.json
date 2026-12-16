@@ -1545,13 +1545,9 @@
    "rows": [
     {
      "kind": "point",
-     "verbatim": "6,500 – 7,750 = -1,250",
+     "verbatim": "6,500 – 7,750 = -1,250\nAnswer: - €1,250 million\nDeficit",
      "marks": 7,
-     "each": true,
-     "contextNote": [
-      "Answer: - €1,250 million",
-      "Deficit"
-     ]
+     "each": true
     },
     {
      "kind": "anyN",

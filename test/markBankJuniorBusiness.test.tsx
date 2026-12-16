@@ -221,6 +221,11 @@ print(json.dumps(sorted(k[2] for k in parts if k[0] == 6)))
       'A want for a dependent/reliant person: Sweets, toys, holidays',
       'Source of income for a retired person: Pension, interest on saving, rental income',
     ]);
+    // An answer is the row's own, under its working, as printed, though the scheme prints the question's
+    // "State whether..." between them (the desk, 16 Dec): the build traces it line by line, so the card is kept.
+    const budget = built.find(card => card.id === 'jc-business-studies-2026-cl-q16-c-ii-c-iii')?.rows[0];
+    expect(budget?.verbatim).toBe('6,500 – 7,750 = -1,250\nAnswer: - €1,250 million\nDeficit');
+    expect(budget?.contextNote).toBeUndefined();
   });
 
   it('a card whose answer is the scheme\'s own print carries it, with a note marked as ours', async () => {

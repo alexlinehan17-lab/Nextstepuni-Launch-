@@ -591,7 +591,7 @@ export const CARDS: SecCard[] = [
     questionText: "(ii) The Government expects to have the following revenue and expenditure figures in their upcoming National Budget.\nRevenue € 6,500 million\nExpenditure € 7,750 million\nUsing these figures, calculate the balance of the National Budget.\nState whether this is a Surplus or a Deficit.\n(iii) Based on your answer in (c) (ii), what advice would you give to the Government?",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "6-500-7-750", kind: "criterion", verbatim: "6,500 – 7,750 = -1,250", marks: 7, contextNote: "Answer: - €1,250 million\nDeficit", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "6-500-7-750", kind: "criterion", verbatim: "6,500 – 7,750 = -1,250\nAnswer: - €1,250 million\nDeficit", marks: 7, permittedMarks: [0,1,2,3,4,5,6,7] },
     { id: "reduce-planned-spending-public", kind: "anyN", verbatim: "Reduce planned spending on public services i.e., health, education. / Increase taxes which will increase government revenue. / Borrow money from the European Central Bank (ECB), foreign banks/ IMF or other countries which will increase government revenue.", marks: 3, group: {"claimMax":1,"perOption":3,"options":["Reduce planned spending on public services i.e., health, education.","Increase taxes which will increase government revenue.","Borrow money from the European Central Bank (ECB), foreign banks/ IMF or other countries which will increase government revenue."]} },
     ],
   } as SecCard,

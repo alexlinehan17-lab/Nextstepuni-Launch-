@@ -214,6 +214,14 @@ def found_headed(claim, forms):
     return bool(colon and answer) and found_interleaved(heading + ':', answer, forms)
 
 
+def found_lines(claim, forms):
+    """A row of several printed lines that the scheme does not print together (the desk, 16 Dec 2026, 2026
+    Q16(c)(ii): the working, then "Answer: - €1,250 million", the question's own "State whether this is a Surplus or a
+    Deficit." and "Deficit"): it traces when every line does, as it did when the later lines were notes."""
+    lines = [line for line in claim.split('\n') if line.strip()]
+    return len(lines) > 1 and all(found(line, forms) for line in lines)
+
+
 def cover_total(year):
     with fitz.open(paper_path(year)) as doc:
         text = ' '.join(doc[0].get_text().split())
@@ -522,7 +530,7 @@ def build(year):
                 # a note's answer may be printed around the row's own statement (2025 Q16(a)(ii), a two-column
                 # table whose answer wraps above and below the statement)
                 if not found(c, sforms) and not (c in notes and found_interleaved(r['verbatim'], c, sforms)) \
-                        and not found_headed(c, sforms):
+                        and not found_headed(c, sforms) and not found_lines(c, sforms):
                     refusals.append(f'{cid}: not in the scheme: {c[:90]}')
             rows.append(row)
         total = spec['total'] if not priced else sum(r['marks'] for r in rows)
