@@ -1,0 +1,2992 @@
+[
+ {
+  "id": "jc-german-2026-cl-q10",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q10",
+  "topicId": "jc-german-0-6",
+  "conceptId": "jc-german-match-words-pictures-filling-grid",
+  "questionText": "Match the following words and pictures by filling in the grid.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 10: the words, the pictures and the grid",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.087,
+      0.166,
+      0.921,
+      0.885
+     ]
+    }
+   ],
+   "attribution": "moemax.de, ajproducts.ie, architonic.com, mitienda.de, xxxlutz.ch, massbett.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-1",
+    "kind": "point",
+    "verbatim": "A — 5",
+    "marks": 3,
+    "contextNote": "Bücherregal"
+   },
+   {
+    "id": "q10-2",
+    "kind": "point",
+    "verbatim": "C — 6",
+    "marks": 3,
+    "contextNote": "Bett"
+   },
+   {
+    "id": "q10-3",
+    "kind": "point",
+    "verbatim": "D — 3",
+    "marks": 3,
+    "contextNote": "Stuhl"
+   },
+   {
+    "id": "q10-4",
+    "kind": "point",
+    "verbatim": "E — 2",
+    "marks": 3,
+    "contextNote": "Uhr"
+   },
+   {
+    "id": "q10-5",
+    "kind": "point",
+    "verbatim": "F — 1",
+    "marks": 3,
+    "contextNote": "Schreibtisch"
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q11",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q11",
+  "topicId": "jc-german-0-6",
+  "conceptId": "jc-german-look-images-below-match-correct-number",
+  "questionText": "Look at the images below and match the correct number with the German phrase.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 11: the pictures and the phrases",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.087,
+      0.143,
+      0.921,
+      0.834
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-1",
+    "kind": "point",
+    "verbatim": "Auto waschen — 3",
+    "marks": 3
+   },
+   {
+    "id": "q11-2",
+    "kind": "point",
+    "verbatim": "staubsaugen — 5",
+    "marks": 3
+   },
+   {
+    "id": "q11-3",
+    "kind": "point",
+    "verbatim": "Geschirr spülen — 1",
+    "marks": 3
+   },
+   {
+    "id": "q11-4",
+    "kind": "point",
+    "verbatim": "Wäsche aufhängen — 6",
+    "marks": 3
+   },
+   {
+    "id": "q11-5",
+    "kind": "point",
+    "verbatim": "Kuchen backen — 4",
+    "marks": 3
+   },
+   {
+    "id": "q11-6",
+    "kind": "point",
+    "verbatim": "im Garten helfen — 2",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q12",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q12",
+  "topicId": "jc-german-0-6",
+  "conceptId": "jc-german-four-local-weather-reports-match-them",
+  "questionText": "Read the four local weather reports and match them with the corresponding picture sequence below by inserting the correct number.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 12: the weather reports and the picture sequences",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.087,
+      0.157,
+      0.921,
+      0.812
+     ]
+    }
+   ],
+   "attribution": "abendblatt.de, komoot.com, wiesbadener‐kurier.de, zugspitzarena.com, de.freepik.com. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q12-1",
+    "kind": "point",
+    "verbatim": "First picture sequence from the top — 3",
+    "marks": 3
+   },
+   {
+    "id": "q12-2",
+    "kind": "point",
+    "verbatim": "Second picture sequence from the top — 1",
+    "marks": 3
+   },
+   {
+    "id": "q12-3",
+    "kind": "point",
+    "verbatim": "Third picture sequence from the top — 4",
+    "marks": 3
+   },
+   {
+    "id": "q12-4",
+    "kind": "point",
+    "verbatim": "Fourth picture sequence from the top — 2",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q13-a",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q13(a)",
+  "topicId": "jc-german-0-7",
+  "conceptId": "jc-german-museumspark-rudersdorf-feiert",
+  "questionText": "Der Museumspark Rüdersdorf feiert",
+  "stem": "Read the advertisement about an event. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Der Museumspark Rüdersdorf lädt alle herzlich zu Ostern ein!",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.084,
+      0.133,
+      0.921,
+      0.71
+     ]
+    }
+   ],
+   "attribution": "museumspark.de, miet24.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "ein Sommerfestival.",
+   "Geburtstag.",
+   "Ostern.",
+   "sein Jubiläum."
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-a-1",
+    "kind": "point",
+    "verbatim": "Ostern",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q13-b",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q13(b)",
+  "topicId": "jc-german-0-7",
+  "conceptId": "jc-german-heit-alle-willkommen",
+  "questionText": "heißt alle willkommen.",
+  "stem": "Read the advertisement about an event. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Der Museumspark Rüdersdorf lädt alle herzlich zu Ostern ein!",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.084,
+      0.133,
+      0.921,
+      0.71
+     ]
+    }
+   ],
+   "attribution": "museumspark.de, miet24.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Der Park‐Chef",
+   "Der Osterhase",
+   "Der Theaterdirektor",
+   "Die Event‐Managerin"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-b-1",
+    "kind": "point",
+    "verbatim": "Der Park-Chef",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q13-c",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q13(c)",
+  "topicId": "jc-german-0-7",
+  "conceptId": "jc-german-gibt",
+  "questionText": "(c) Es gibt",
+  "stem": "Read the advertisement about an event. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Der Museumspark Rüdersdorf lädt alle herzlich zu Ostern ein!",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.084,
+      0.133,
+      0.921,
+      0.71
+     ]
+    }
+   ],
+   "attribution": "museumspark.de, miet24.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "eine GPS‐Schatzsuche.",
+   "ein Jazzkonzert.",
+   "einen Kunstmarkt.",
+   "eine Ostereiersuche."
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-c-1",
+    "kind": "point",
+    "verbatim": "eine Ostereiersuche",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q13-d",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q13(d)",
+  "topicId": "jc-german-0-7",
+  "conceptId": "jc-german-theaterstuck-sommernachtstraum-sehen",
+  "questionText": "Das Theaterstück „Ein Sommernachtstraum“ ist\nzu sehen.",
+  "stem": "Read the advertisement about an event. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Der Museumspark Rüdersdorf lädt alle herzlich zu Ostern ein!",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.084,
+      0.133,
+      0.921,
+      0.71
+     ]
+    }
+   ],
+   "attribution": "museumspark.de, miet24.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "an beiden Tagen",
+   "am Ostermontag",
+   "am Ostersonntag",
+   "im Sommer"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-d-1",
+    "kind": "point",
+    "verbatim": "an beiden Tagen",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q13-e",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q13(e)",
+  "topicId": "jc-german-0-7",
+  "conceptId": "jc-german-eintritt-kostenlos",
+  "questionText": "Der Eintritt ist\nkostenlos.",
+  "stem": "Read the advertisement about an event. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Der Museumspark Rüdersdorf lädt alle herzlich zu Ostern ein!",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.084,
+      0.133,
+      0.921,
+      0.71
+     ]
+    }
+   ],
+   "attribution": "museumspark.de, miet24.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "für alle",
+   "für Einwohner in Rüdersdorf",
+   "für Kinder",
+   "für Senioren"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-e-1",
+    "kind": "point",
+    "verbatim": "für Einwohner in Rüdersdorf",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q14-a",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q14(a)",
+  "topicId": "jc-german-0-4",
+  "additionalTopicIds": [
+   "jc-german-0-7"
+  ],
+  "conceptId": "jc-german-text-statements-true-false-tick-correct",
+  "questionText": "According to the text, are the following statements true or false? Tick (✓) the correct box.\nJosia Topf comes from Hamburg.\nHis birthday is in April.\nHe was born without legs.\nHe is a top athlete in swimming.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 14: the text about Josia Topf",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.054,
+      0.038,
+      0.931,
+      0.831
+     ]
+    }
+   ],
+   "attribution": "nn.de, jesus.de, br.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-a-1",
+    "kind": "point",
+    "verbatim": "Josia Topf comes from Hamburg. — False",
+    "marks": 2
+   },
+   {
+    "id": "q14-a-2",
+    "kind": "point",
+    "verbatim": "His birthday is in April. — True",
+    "marks": 2
+   },
+   {
+    "id": "q14-a-3",
+    "kind": "point",
+    "verbatim": "He was born without legs. — False",
+    "marks": 2
+   },
+   {
+    "id": "q14-a-4",
+    "kind": "point",
+    "verbatim": "He is a top athlete in swimming. — True",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q14-b",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q14(b)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-josia-like-being-water-much",
+  "questionText": "Why does Josia like being in the water so much? Give details.",
+  "stem": "Answer the following questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 14: the text about Josia Topf",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.054,
+      0.038,
+      0.931,
+      0.831
+     ]
+    }
+   ],
+   "attribution": "nn.de, jesus.de, br.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-b-1",
+    "kind": "anyN",
+    "verbatim": "Any 2",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "feels/is free",
+      "can do what he wants",
+      "swims fast",
+      "with dolphin kicks",
+      "doesn’t need help in water // needs help on land"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q14-c",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q14(c)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-well-josia-paralympics-both-tokyo-paris",
+  "questionText": "How well did Josia do in the Paralympics in both Tokyo and Paris?",
+  "stem": "Answer the following questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 14: the text about Josia Topf",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.054,
+      0.038,
+      0.931,
+      0.831
+     ]
+    }
+   ],
+   "attribution": "nn.de, jesus.de, br.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-c-1",
+    "kind": "point",
+    "verbatim": "(Tokyo) reached/made the final(s) (in four disciplines)",
+    "marks": 1,
+    "contextNote": "Tokyo:"
+   },
+   {
+    "id": "q14-c-2",
+    "kind": "point",
+    "verbatim": "(Paris) (won a) gold, silver and bronze (medal) (all needed)",
+    "marks": 3,
+    "contextNote": "Paris:"
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q15-a",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q15(a)",
+  "topicId": "jc-german-0-4",
+  "additionalTopicIds": [
+   "jc-german-0-7"
+  ],
+  "conceptId": "jc-german-statements-true-false-tick-correct-box",
+  "questionText": "Are the following statements true or false? Tick (✓) the correct box. (paragraph 1)\nMargit Auer wrote a series of fourteen books.\nHer books were translated into thirty languages.\nTwo of her books became films.\n1.8 million people saw the first film in German cinemas.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 15: the text about Die Schule der magischen Tiere",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.084,
+      0.093,
+      0.924,
+      0.584
+     ]
+    }
+   ],
+   "attribution": "deutscher‐filmpreis.de, kinozeit.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q15-a-1",
+    "kind": "point",
+    "verbatim": "Margit Auer wrote a series of fourteen books. — True",
+    "marks": 2
+   },
+   {
+    "id": "q15-a-2",
+    "kind": "point",
+    "verbatim": "Her books were translated into thirty languages. — False",
+    "marks": 2
+   },
+   {
+    "id": "q15-a-3",
+    "kind": "point",
+    "verbatim": "Two of her books became films. — False",
+    "marks": 2
+   },
+   {
+    "id": "q15-a-4",
+    "kind": "point",
+    "verbatim": "1.8 million people saw the first film in German cinemas. — True",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q15-b",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q15(b)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-learn-about-main-characters-ida-benni",
+  "questionText": "What do we learn about the two main characters Ida and Benni?\n(paragraph 2)",
+  "stem": "Answer the following questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 15: the text about Die Schule der magischen Tiere",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.084,
+      0.093,
+      0.924,
+      0.584
+     ]
+    }
+   ],
+   "attribution": "deutscher‐filmpreis.de, kinozeit.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q15-b-1",
+    "kind": "anyN",
+    "verbatim": "Any two",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "new in town/city",
+      "sits next to Benni",
+      "misses her old school/friends"
+     ]
+    },
+    "contextNote": "Ida:"
+   },
+   {
+    "id": "q15-b-2",
+    "kind": "anyN",
+    "verbatim": "Any two",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "very/really quiet (still = 0 marks)",
+      "has not many friends",
+      "not the best skateboarder",
+      "sits next to Ida"
+     ]
+    },
+    "contextNote": "Benni:"
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q15-c",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q15(c)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-surprise-will-all-pupils-receive-their",
+  "questionText": "What surprise will all pupils receive from their class teacher? Give details.\n(paragraph 3)",
+  "stem": "Answer the following questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 15: the text about Die Schule der magischen Tiere",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.084,
+      0.093,
+      0.924,
+      0.584
+     ]
+    }
+   ],
+   "attribution": "deutscher‐filmpreis.de, kinozeit.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q15-c-1",
+    "kind": "point",
+    "verbatim": "their own/magical/talking",
+    "marks": 1
+   },
+   {
+    "id": "q15-c-2",
+    "kind": "point",
+    "verbatim": "animal/pet",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q15-d",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q15(d)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-important-rule-everybody-class-has-follow",
+  "questionText": "What is an important rule everybody in class has to follow?\n(paragraph 3)",
+  "stem": "Answer the following questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 15: the text about Die Schule der magischen Tiere",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.084,
+      0.093,
+      0.924,
+      0.584
+     ]
+    }
+   ],
+   "attribution": "deutscher‐filmpreis.de, kinozeit.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q15-d-1",
+    "kind": "point",
+    "verbatim": "not to tell anybody / talk about the animals/pets",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q15-e",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q15(e)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-ida-benni-receive-they-happy-about",
+  "questionText": "What do Ida and Benni receive and why are they happy about it? Give details. (paragraph 4)",
+  "stem": "Answer the following questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 15: the text about Die Schule der magischen Tiere",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.084,
+      0.093,
+      0.924,
+      0.584
+     ]
+    }
+   ],
+   "attribution": "deutscher‐filmpreis.de, kinozeit.de. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q15-e-1",
+    "kind": "point",
+    "verbatim": "fox",
+    "marks": 1,
+    "contextNote": "What:"
+   },
+   {
+    "id": "q15-e-2",
+    "kind": "point",
+    "verbatim": "called Rabbat / 1 year old / from Norway",
+    "marks": 1,
+    "contextNote": "What:"
+   },
+   {
+    "id": "q15-e-3",
+    "kind": "point",
+    "verbatim": "turtle",
+    "marks": 1,
+    "contextNote": "What:"
+   },
+   {
+    "id": "q15-e-4",
+    "kind": "point",
+    "verbatim": "called Henrietta / 200 years old / from Australia",
+    "marks": 1,
+    "contextNote": "What:"
+   },
+   {
+    "id": "q15-e-5",
+    "kind": "point",
+    "verbatim": "animals (soon) their best friends",
+    "marks": 2,
+    "contextNote": "Why:"
+   },
+   {
+    "id": "q15-e-6",
+    "kind": "point",
+    "verbatim": "help them with (all) problems in school",
+    "marks": 2,
+    "contextNote": "Why:"
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q16-a",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q16(a)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-who-invited-grandads-barbecue-food-grandma",
+  "questionText": "(i) Who is invited to Grandad’s barbecue?\n(paragraph 1)\n(ii) What food did Grandma prepare?\n(paragraph 1)",
+  "stem": "Answer the following questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 16: the story of Grandad’s barbecue",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.084,
+      0.064,
+      0.921,
+      0.451
+     ]
+    }
+   ],
+   "attribution": "create.vista.com. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q16-a-1",
+    "kind": "point",
+    "verbatim": "his (two) grandchildren /granddaughter (Pia) and grandson (Andreas)",
+    "marks": 1,
+    "contextNote": "(i)"
+   },
+   {
+    "id": "q16-a-2",
+    "kind": "point",
+    "verbatim": "potato salad",
+    "marks": 1,
+    "contextNote": "(ii)"
+   },
+   {
+    "id": "q16-a-3",
+    "kind": "point",
+    "verbatim": "dessert",
+    "marks": 2,
+    "contextNote": "(ii)"
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q16-b",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q16(b)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-grandad-little-nervous",
+  "questionText": "Why is Grandad a little nervous? Give details.\n(paragraph 2)",
+  "stem": "Answer the following questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 16: the story of Grandad’s barbecue",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.084,
+      0.064,
+      0.921,
+      0.451
+     ]
+    }
+   ],
+   "attribution": "create.vista.com. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q16-b-1",
+    "kind": "criterion",
+    "verbatim": "he hasn’t used a barbecue / barbecued in a long time",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Allow grill 1 mark"
+   },
+   {
+    "id": "q16-b-2",
+    "kind": "criterion",
+    "verbatim": "barbecue is old/rusty",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Allow grill 1 mark"
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q16-c",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q16(c)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-table-grandad-pia-choose-barbecue",
+  "questionText": "Which table do Grandad and Pia choose for the barbecue and why?\n(paragraph 2)",
+  "stem": "Answer the following questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 16: the story of Grandad’s barbecue",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.084,
+      0.064,
+      0.921,
+      0.451
+     ]
+    }
+   ],
+   "attribution": "create.vista.com. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q16-c-1",
+    "kind": "anyN",
+    "verbatim": "Any three",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "options": [
+      "small",
+      "old",
+      "green",
+      "(was in back of) garage"
+     ]
+    },
+    "contextNote": "Table:"
+   },
+   {
+    "id": "q16-c-2",
+    "kind": "point",
+    "verbatim": "garden table too big",
+    "marks": 1,
+    "contextNote": "Why:"
+   },
+   {
+    "id": "q16-c-3",
+    "kind": "point",
+    "verbatim": "kitchen table too heavy",
+    "marks": 1,
+    "contextNote": "Why:"
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q16-d",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q16(d)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-who-lights-barbecue",
+  "questionText": "Who lights the barbecue and why?\n(paragraph 3)",
+  "stem": "Answer the following questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 16: the story of Grandad’s barbecue",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.084,
+      0.064,
+      0.921,
+      0.451
+     ]
+    }
+   ],
+   "attribution": "create.vista.com. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q16-d-1",
+    "kind": "point",
+    "verbatim": "the neighbour// Mr/Herr Becker",
+    "marks": 1,
+    "contextNote": "Who:"
+   },
+   {
+    "id": "q16-d-2",
+    "kind": "point",
+    "verbatim": "Andreas is too young",
+    "marks": 1,
+    "contextNote": "Why:"
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q16-e",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q16(e)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-who-extra-guest-barbecue",
+  "questionText": "Who is the extra guest at the barbecue?\n(paragraph 4)",
+  "stem": "Answer the following questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 16: the story of Grandad’s barbecue",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.084,
+      0.064,
+      0.921,
+      0.451
+     ]
+    }
+   ],
+   "attribution": "create.vista.com. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q16-e-1",
+    "kind": "point",
+    "verbatim": "the neighbour// Mr/Herr Becker",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q17-a",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q17(a)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-jan-not-able-meet-mia",
+  "questionText": "Why is Jan not able to meet Mia?",
+  "stem": "Read the text messages and answer the questions in English. NOTE: Jan’s messages are in grey, Mia’s messages are in green.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 17: the text messages",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.087,
+      0.143,
+      0.544,
+      0.887
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q17-a-1",
+    "kind": "point",
+    "verbatim": "(has to go to) dentist/dental appointment",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q17-b",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q17(b)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-jan-missing",
+  "questionText": "What is Jan missing?",
+  "stem": "Read the text messages and answer the questions in English. NOTE: Jan’s messages are in grey, Mia’s messages are in green.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 17: the text messages",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.087,
+      0.143,
+      0.544,
+      0.887
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q17-b-1",
+    "kind": "point",
+    "verbatim": "piece/part of / chipped",
+    "marks": 1
+   },
+   {
+    "id": "q17-b-2",
+    "kind": "point",
+    "verbatim": "his tooth",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q17-c",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q17(c)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-describe-happened-jan-after-school",
+  "questionText": "Describe what happened to Jan after school.",
+  "stem": "Read the text messages and answer the questions in English. NOTE: Jan’s messages are in grey, Mia’s messages are in green.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 17: the text messages",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.087,
+      0.143,
+      0.544,
+      0.887
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q17-c-1",
+    "kind": "point",
+    "verbatim": "(drove on) e-scooter",
+    "marks": 1
+   },
+   {
+    "id": "q17-c-2",
+    "kind": "point",
+    "verbatim": "(Too/very) fast",
+    "marks": 2
+   },
+   {
+    "id": "q17-c-3",
+    "kind": "point",
+    "verbatim": "fell",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q17-d",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q17(d)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-time-jans-appointment",
+  "questionText": "What time is Jan’s appointment?",
+  "stem": "Read the text messages and answer the questions in English. NOTE: Jan’s messages are in grey, Mia’s messages are in green.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 17: the text messages",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.087,
+      0.143,
+      0.544,
+      0.887
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q17-d-1",
+    "kind": "point",
+    "verbatim": "3 (pm)",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q17-e",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q17(e)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-mia-suggest",
+  "questionText": "What does Mia suggest?",
+  "stem": "Read the text messages and answer the questions in English. NOTE: Jan’s messages are in grey, Mia’s messages are in green.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 17: the text messages",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.087,
+      0.143,
+      0.544,
+      0.887
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q17-e-1",
+    "kind": "anyN",
+    "verbatim": "Any 2",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "she will go there/meet him there/at the dentist",
+      "wait",
+      "(wait) until he is finished"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q17-f",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2026 CL Q17(f)",
+  "topicId": "jc-german-0-4",
+  "conceptId": "jc-german-jan-happy-her-suggestion",
+  "questionText": "Why is Jan happy with her suggestion?",
+  "stem": "Read the text messages and answer the questions in English. NOTE: Jan’s messages are in grey, Mia’s messages are in green.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 17: the text messages",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.087,
+      0.143,
+      0.544,
+      0.887
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q17-f-1",
+    "kind": "criterion",
+    "verbatim": "less afraid if she is there",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Allow he is afraid/scared/anxious (1)"
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q18-a",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q18(a)",
+  "topicId": "jc-german-0-9",
+  "additionalTopicIds": [
+   "jc-german-1-0"
+  ],
+  "conceptId": "jc-german-want-know-programme-friend-likes-watch",
+  "questionText": "You want to know which programme your German friend likes to watch on television. What would you say?\nWelche Sendung siehst du gerne im ________________________?",
+  "stem": "Complete the following phrases by writing only one German word into each space below.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q18-a-1",
+    "kind": "criterion",
+    "verbatim": "Fernsehen allow Fernseher",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling: 0 marks"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q18-b",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q18(b)",
+  "topicId": "jc-german-0-9",
+  "additionalTopicIds": [
+   "jc-german-1-0"
+  ],
+  "conceptId": "jc-german-germany-want-know-where-train-station",
+  "questionText": "You are in Germany and want to know where the train station is. What would you say?\nWo ist der __________________________, bitte?",
+  "stem": "Complete the following phrases by writing only one German word into each space below.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q18-b-1",
+    "kind": "criterion",
+    "verbatim": "Bahnhof",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling: 0 marks"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q18-c",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q18(c)",
+  "topicId": "jc-german-0-9",
+  "additionalTopicIds": [
+   "jc-german-1-0"
+  ],
+  "conceptId": "jc-german-class-want-open-window-would-say",
+  "questionText": "You are in German class and want to open the window. What would you say?\nDarf ich das _____________________ aufmachen?",
+  "stem": "Complete the following phrases by writing only one German word into each space below.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q18-c-1",
+    "kind": "criterion",
+    "verbatim": "Fenster",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling: 0 marks"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q18-d",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q18(d)",
+  "topicId": "jc-german-0-9",
+  "additionalTopicIds": [
+   "jc-german-1-0"
+  ],
+  "conceptId": "jc-german-ask-friends-they-have-breakfast-would",
+  "questionText": "You ask your German friends what they have for breakfast. What would you say?\nWas esst ihr zum _________________________?",
+  "stem": "Complete the following phrases by writing only one German word into each space below.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q18-d-1",
+    "kind": "criterion",
+    "verbatim": "Frühstück",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling: 0 marks"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q18-e",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q18(e)",
+  "topicId": "jc-german-0-9",
+  "additionalTopicIds": [
+   "jc-german-1-0"
+  ],
+  "conceptId": "jc-german-want-wish-austrian-exchange-partner-good",
+  "questionText": "You want to wish your Austrian exchange partner good night. What would you say?\nGute ___________________!",
+  "stem": "Complete the following phrases by writing only one German word into each space below.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q18-e-1",
+    "kind": "criterion",
+    "verbatim": "Nacht",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling: 0 marks"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q19-a",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q19(a)",
+  "topicId": "jc-german-0-9",
+  "additionalTopicIds": [
+   "jc-german-1-0"
+  ],
+  "conceptId": "jc-german-geburtsnamen-maximilian",
+  "questionText": "Er _________________________ mit Geburtsnamen Maximilian.",
+  "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section C",
+   "title": "Mexify – ein beliebter deutscher YouTuber",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.092,
+      0.166,
+      0.916,
+      0.59
+     ]
+    }
+   ],
+   "attribution": "youtube.com/c/MexiFy; quotenmeter.de; twitchtracker.com. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q19-a-1",
+    "kind": "criterion",
+    "verbatim": "heißt",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling/verb ending: 0 marks"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q19-b",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q19(b)",
+  "topicId": "jc-german-0-9",
+  "additionalTopicIds": [
+   "jc-german-1-0"
+  ],
+  "conceptId": "jc-german-hat-namens-lina",
+  "questionText": "Er hat eine _________________________ namens Lina.",
+  "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section C",
+   "title": "Mexify – ein beliebter deutscher YouTuber",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.092,
+      0.166,
+      0.916,
+      0.59
+     ]
+    }
+   ],
+   "attribution": "youtube.com/c/MexiFy; quotenmeter.de; twitchtracker.com. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q19-b-1",
+    "kind": "criterion",
+    "verbatim": "Schwester",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling/verb ending: 0 marks"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q19-c",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q19(c)",
+  "topicId": "jc-german-0-9",
+  "additionalTopicIds": [
+   "jc-german-1-0"
+  ],
+  "conceptId": "jc-german-mexify-webvideoproduzent-von-beruf",
+  "questionText": "Mexify _________________________ Webvideoproduzent und _______________________ von Beruf.",
+  "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section C",
+   "title": "Mexify – ein beliebter deutscher YouTuber",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.092,
+      0.166,
+      0.916,
+      0.59
+     ]
+    }
+   ],
+   "attribution": "youtube.com/c/MexiFy; quotenmeter.de; twitchtracker.com. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q19-c-1",
+    "kind": "criterion",
+    "verbatim": "ist",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling/verb ending: 0 marks"
+   },
+   {
+    "id": "q19-c-2",
+    "kind": "criterion",
+    "verbatim": "Buchautor",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling/verb ending: 0 marks"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q19-d",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q19(d)",
+  "topicId": "jc-german-0-9",
+  "additionalTopicIds": [
+   "jc-german-1-0"
+  ],
+  "conceptId": "jc-german-sein-erstes-kommt-top-ten-bestsellerliste",
+  "questionText": "Sein erstes _________________________ kommt in die Top Ten der Bestsellerliste in _________________________.",
+  "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section C",
+   "title": "Mexify – ein beliebter deutscher YouTuber",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.092,
+      0.166,
+      0.916,
+      0.59
+     ]
+    }
+   ],
+   "attribution": "youtube.com/c/MexiFy; quotenmeter.de; twitchtracker.com. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q19-d-1",
+    "kind": "criterion",
+    "verbatim": "Buch",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling/verb ending: 0 marks"
+   },
+   {
+    "id": "q19-d-2",
+    "kind": "criterion",
+    "verbatim": "Österreich",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling/verb ending: 0 marks"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q19-e",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q19(e)",
+  "topicId": "jc-german-0-9",
+  "additionalTopicIds": [
+   "jc-german-1-0"
+  ],
+  "conceptId": "jc-german-sein-hauptkanal-youtube-mexify",
+  "questionText": "Sein Hauptkanal auf YouTube _________________ ‚Mexify‘.",
+  "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section C",
+   "title": "Mexify – ein beliebter deutscher YouTuber",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.092,
+      0.166,
+      0.916,
+      0.59
+     ]
+    }
+   ],
+   "attribution": "youtube.com/c/MexiFy; quotenmeter.de; twitchtracker.com. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q19-e-1",
+    "kind": "criterion",
+    "verbatim": "heißt/ist",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling/verb ending: 0 marks"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q19-f",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q19(f)",
+  "topicId": "jc-german-0-9",
+  "additionalTopicIds": [
+   "jc-german-1-0"
+  ],
+  "conceptId": "jc-german-seine-hunde-oft",
+  "questionText": "Seine Hunde _________________________ oft in den _________________________.",
+  "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section C",
+   "title": "Mexify – ein beliebter deutscher YouTuber",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.092,
+      0.166,
+      0.916,
+      0.59
+     ]
+    }
+   ],
+   "attribution": "youtube.com/c/MexiFy; quotenmeter.de; twitchtracker.com. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q19-f-1",
+    "kind": "criterion",
+    "verbatim": "sind",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling/verb ending: 0 marks"
+   },
+   {
+    "id": "q19-f-2",
+    "kind": "criterion",
+    "verbatim": "Videos",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling/verb ending: 0 marks"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q19-g",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q19(g)",
+  "topicId": "jc-german-0-9",
+  "additionalTopicIds": [
+   "jc-german-1-0"
+  ],
+  "conceptId": "jc-german-dinosaurierkleidung-seinen-videos",
+  "questionText": "Er _________________________ Dinosaurier‐Kleidung in seinen Videos.",
+  "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section C",
+   "title": "Mexify – ein beliebter deutscher YouTuber",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.092,
+      0.166,
+      0.916,
+      0.59
+     ]
+    }
+   ],
+   "attribution": "youtube.com/c/MexiFy; quotenmeter.de; twitchtracker.com. As printed in the SEC Junior Cycle German 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q19-g-1",
+    "kind": "criterion",
+    "verbatim": "trägt/hat",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Incorrect capitals: 1 mark; Incorrect spelling/verb ending: 0 marks"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-german-2026-cl-q20-abcdefghij",
+  "subjectId": "jc-german",
+  "year": 2026,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2026 CL Q20(a)–(j)",
+  "topicId": "jc-german-0-10",
+  "conceptId": "jc-german-want-write-blog-about-yourself-student",
+  "questionText": "You want to write a blog about yourself for your Student Language Portfolio.\nWrite this blog, in German, giving detailed answers to the following.\n(a) Wie ist heute das Wetter bei dir?\n(b) Wie kommst du jeden Morgen zur Schule?\n(c) Beschreibe deine Schuluniform.\n(d) Welches Fach magst du am liebsten und warum?\n(e) Was lernst du im Deutschunterricht über Deutschland, Österreich oder die Schweiz?\n(f) Wer ist dein(e) Lieblingssänger(in)?\n(g) Was machst du gern auf deinem Handy?\n(h) Was planst du für deine nächste Geburtstagsparty?\n(i) Um wie viel Uhr gehst du am Wochenende ins Bett?\n(j) Was hast du gestern nach der Schule gemacht?\n(Write approximately 200 words)",
+  "kind": "rubric",
+  "totalMarks": 50,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "a",
+     "label": "Wie ist heute das Wetter bei dir?",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": []
+    },
+    {
+     "id": "b",
+     "label": "Wie kommst du jeden Morgen zur Schule?",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": []
+    },
+    {
+     "id": "c",
+     "label": "Beschreibe deine Schuluniform.",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": []
+    },
+    {
+     "id": "d",
+     "label": "Welches Fach magst du am liebsten und warum?",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": []
+    },
+    {
+     "id": "e",
+     "label": "Was lernst du im Deutschunterricht über Deutschland, Österreich oder die Schweiz?",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": []
+    },
+    {
+     "id": "f",
+     "label": "Wer ist dein(e) Lieblingssänger(in)?",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": []
+    },
+    {
+     "id": "g",
+     "label": "Was machst du gern auf deinem Handy?",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": []
+    },
+    {
+     "id": "h",
+     "label": "Was planst du für deine nächste Geburtstagsparty?",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": []
+    },
+    {
+     "id": "i",
+     "label": "Um wie viel Uhr gehst du am Wochenende ins Bett?",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": []
+    },
+    {
+     "id": "j",
+     "label": "Was hast du gestern nach der Schule gemacht?",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": []
+    },
+    {
+     "id": "elaboration",
+     "label": "Discretionary marks for elaboration",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": []
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Vocabulary use good – rich, idiomatic and appropriate.",
+       "marks": [
+        17,
+        18,
+        19,
+        20
+       ],
+       "guidance": [
+        "Few if any word order mistakes.",
+        "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+       ]
+      },
+      {
+       "label": "Vocabulary use quite good – generally adequate and appropriate.",
+       "marks": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ],
+       "guidance": [
+        "Occasional word order mistakes.",
+        "Not too many spelling mistakes. Few serious or frequent minor",
+        "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+       ]
+      },
+      {
+       "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "guidance": [
+        "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+       ]
+      }
+     ],
+     "lowerScale": {
+      "label": "Lower Exp: C ≤ 15",
+      "maxMarks": 15,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "bands": [
+       {
+        "label": "Vocabulary use good – rich, idiomatic and appropriate.",
+        "marks": [
+         13,
+         14,
+         15
+        ],
+        "guidance": [
+         "Few if any word order mistakes.",
+         "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+        ]
+       },
+       {
+        "label": "Vocabulary use quite good – generally adequate and appropriate.",
+        "marks": [
+         7,
+         8,
+         9,
+         10,
+         11,
+         12
+        ],
+        "guidance": [
+         "Occasional word order mistakes.",
+         "Not too many spelling mistakes. Few serious or frequent minor",
+         "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+        ]
+       },
+       {
+        "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+        "marks": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6
+        ],
+        "guidance": [
+         "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+        ]
+       }
+      ],
+      "contentCriteria": [
+       "a",
+       "b",
+       "c",
+       "d",
+       "e",
+       "f",
+       "g",
+       "h",
+       "i",
+       "j",
+       "elaboration"
+      ],
+      "contentAtMost": 15,
+      "rule": "Lower E: If content mark is 15 or less, use the reduced scale for expression."
+     }
+    }
+   ],
+   "markingGuideNote": "Content (C) 30 marks\nExpression (E) 20 marks\nMake a global judgement of use of language, placing and refining it in the appropriate category as outlined below.",
+   "practiceNotes": [
+    "One card for the whole blog: give each of the ten questions its content mark first (2 marks each; (d), (h) and (j) have two points of 2 marks), then up to 4 discretionary marks for elaboration, then place the whole blog in one expression category. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 15.",
+    "The scheme splits the middle category in two: 9 to 12 and 13 to 16 (7 to 9 and 10 to 12 on the smaller scale)."
+   ]
+  },
+  "schemePages": [
+   16
+  ]
+ }
+]

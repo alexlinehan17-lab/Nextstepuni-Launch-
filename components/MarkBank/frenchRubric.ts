@@ -7,7 +7,7 @@ const RUBRIC_LANGUAGE: Record<string, string> = {
   french: 'French', spanish: 'Spanish', german: 'German', music: 'Music', polish: 'Polish',
   italian: 'Italian', portuguese: 'Portuguese', lithuanian: 'Lithuanian', arabic: 'Arabic',
   'hebrew-studies': 'Hebrew Studies', 'mandarin-chinese': 'Mandarin Chinese', 'jc-english': 'English',
-  'jc-irish': 'Irish',
+  'jc-irish': 'Irish', 'jc-german': 'German',
 };
 export const rubricLanguage = (subjectId: string): string => RUBRIC_LANGUAGE[subjectId] ?? 'French';
 
