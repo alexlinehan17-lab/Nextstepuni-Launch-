@@ -14,12 +14,13 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
+import { stemKeepsPrintedBreaks, stemWithPrintedBreaks } from '../components/MarkBank/stemText';
 
 const ROOT = resolve(__dirname, '..');
 type Region = { p: number; r: number[] };
 type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
-  additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string;
+  additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string; stem?: string;
   sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
 };
 type Figure = { src: string; solution?: boolean; questionRef: string; year: number };
@@ -66,6 +67,19 @@ describe('Junior Cycle Graphics deck', () => {
     }
     for (const [id, ref] of Object.entries(JOINS)) {
       expect(authored.find(card => card.id === id)?.questionRef, id).toBe(ref);
+    }
+  });
+
+  // The paper's two general instructions are two lines of their own, before the question's lead-in and apart from
+  // it, with no full stop the paper does not print (desk, 16 Dec 2026).
+  it('the general instructions keep their own lines', () => {
+    const given = 'All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale';
+    expect(stemKeepsPrintedBreaks('jc-graphics')).toBe(true);
+    const stems = authored.filter(card => card.stem?.includes('All measurements'));
+    expect(stems.length).toBeGreaterThan(10);
+    for (const card of stems) {
+      const shown = stemWithPrintedBreaks(card.stem!);
+      expect(shown === given || shown.startsWith(`${given}\n\n`), card.id).toBe(true);
     }
   });
 

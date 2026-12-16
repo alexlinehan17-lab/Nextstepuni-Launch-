@@ -723,7 +723,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2026 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2026-cl-q3-e-i-ii-iii-iv", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-orthographic-views-and-true-shape",
     section: "Q3", questionRef: "2026 CL Q3(e)(i)–(iv)",
-    stem: "The images below show the design of the docking station for a robot hoover.\nNote: The top truncated semi-cylinder has been omitted.\nDraw:\nAll measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe images below show the design of the docking station for a robot hoover.\nNote: The top truncated semi-cylinder has been omitted.\nDraw:",
     questionText: "(i) An elevation in the direction of arrow A.\n(ii) A plan projected from the elevation.\n(iii) An end view in the direction of arrow B.\n(iv) Determine the true shape of surface S.",
     tariffModel: {"kind":"fixed"}, totalMarks: 36,
     rows: [
@@ -1071,7 +1071,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2026 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2026-cl-q4-d-i-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-ellipse-parabola-normal",
     section: "Q4", questionRef: "2026 CL Q4(d)(i)–(ii)",
-    stem: "Shown below is a dimensioned drawing of the spaceship and an alien.\nThe curve ABC is a semi-ellipse. AC is the major axis and OB is half the minor axis of the ellipse.\nF₁ and F₂ are focal points of the ellipse. Point P is a point on the ellipse.\nPT is a normal to the ellipse at point P.\nThe curve F₁DE is a parabola with vertex at D.\nAll measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nShown below is a dimensioned drawing of the spaceship and an alien.\nThe curve ABC is a semi-ellipse. AC is the major axis and OB is half the minor axis of the ellipse.\nF₁ and F₂ are focal points of the ellipse. Point P is a point on the ellipse.\nPT is a normal to the ellipse at point P.\nThe curve F₁DE is a parabola with vertex at D.",
     questionText: "(i) The length of the major axis AC, the focal points F₁ and F₂ and position of the minor axis are given across. Find the length of half the minor axis and draw the semi-ellipse.\n(ii) Using the dimensions given, complete the drawing.",
     tariffModel: {"kind":"fixed"}, totalMarks: 51,
     rows: [
@@ -1198,7 +1198,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2026 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2026-cl-q5-b-i-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-dividing-a-line-into-equal-parts",
     section: "Q5", questionRef: "2026 CL Q5(b)(i)–(ii)",
-    stem: "Shown opposite is a drawing of a science beaker.\nThe outline of a similar beaker is shown below.\nAll measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nShown opposite is a drawing of a science beaker.\nThe outline of a similar beaker is shown below.",
     questionText: "(i) Divide the line AB into 5 equal parts to complete the measuring scale on the beaker.\n(ii) Draw a horizontal line to indicate a level of 400 ml of liquid in the beaker. Colour or shade the liquid.\nShow all constructions clearly.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -1268,7 +1268,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2026 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2026-cl-q5-c-i", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-indexing-plan-from-elevation",
     section: "Q5", questionRef: "2026 CL Q5(c)(i)",
-    stem: "The image below shows a tripod stand.\nShown across is the elevation and plan of a similar tripod stand.\nThe tripod is based on a truncated triangular based pyramid.\nAll measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image below shows a tripod stand.\nShown across is the elevation and plan of a similar tripod stand.\nThe tripod is based on a truncated triangular based pyramid.",
     questionText: "(i) Complete the indexing of the plan from the given elevation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [

@@ -221,7 +221,10 @@ def build(year):
                 refusals.append(f'{cid}: Q{q}{paren(p)} is not a printed part')
             seen.append((q, p))
         qtext = '\n'.join(spec['text'])
-        stem = [line for key in spec.get('stem', []) for line in sit['stems'][key]]
+        # The paper's general instructions first, each on its own line, then a gap and the question's own lead-in,
+        # one printed line to a line (stemText.ts keeps Graphics' breaks).
+        groups = sorted(spec.get('stem', []), key=lambda k: k != 'given')
+        stem = [line for key in groups for line in sit['stems'][key]]
         for line in spec['text'] + stem:
             if not found(re.sub(r'^\([a-z]+\) ', '', line).lstrip('• '), pforms):
                 refusals.append(f'{cid}: not in the paper: {line[:90]}')
@@ -258,7 +261,7 @@ def build(year):
         if spec.get('choices'):
             card['questionChoices'] = spec['choices']
         if stem:
-            card['stem'] = '\n'.join(stem)
+            card['stem'] = '\n\n'.join('\n'.join(sit['stems'][key]) for key in groups)
         srcs = [source_material(year, qs['sources'][s], paper) for s in spec['sources']]
         card['sourceMaterial'] = srcs[0]
         if len(srcs) > 1:
