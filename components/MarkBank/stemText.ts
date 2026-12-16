@@ -40,4 +40,5 @@ export const stemWithPrintedBreaks = (stem: string): string =>
 
 /** The subjects whose stems record the paper's own line breaks. */
 export const stemKeepsPrintedBreaks = (subjectId: string): boolean =>
-  subjectId === 'history' || subjectId === 'music' || subjectId === 'classical-studies' || subjectId === 'physics';
+  subjectId === 'history' || subjectId === 'music' || subjectId === 'classical-studies' || subjectId === 'physics'
+  || subjectId === 'jc-business-studies';

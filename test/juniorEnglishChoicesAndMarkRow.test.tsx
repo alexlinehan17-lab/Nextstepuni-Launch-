@@ -94,7 +94,7 @@ describe('the mark row of a marking grid', () => {
     expect(screen.queryByText(`${sentence} mark`)).not.toBeInTheDocument();
   });
 
-  it.each(['Mark', 'Mark by impression Ex 10', 'Mark by impression Ex 10 x 3'])('never doubles the word: "%s" reads "Your mark"', label => {
+  it.each(['Mark', 'Mark by impression Ex 10', 'Mark by impression Ex 10 x 3', 'P3 Qu’est-ce que tu aimes manger ?'])('never doubles the word: "%s" reads "Your mark"', label => {
     render(<FrenchRubricPanel card={grid([criterion(label, 10)])} scores={{}} onScore={() => undefined} />);
     expect(screen.getByText('Your mark')).toBeInTheDocument();
     expect(screen.queryByText(`${label} mark`)).not.toBeInTheDocument();

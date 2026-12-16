@@ -132,7 +132,8 @@ describe('which deck', () => {
     for (const { subjectId, level } of builtDecks().filter(deck => isJuniorDeck(deck.subjectId))) {
       const subjectName = JUNIOR_SUBJECTS.find(subject => subject.id === subjectId)!.title;
       const deck = resolveQuizDeck(subjectName, undefined, [{ subjectName, level }]);
-      expect(deck && isJuniorDeck(deck.subjectId), subjectId).toBe(false);
+      // Null where no Leaving Certificate subject shares the name (Science): no deck is served at all.
+      expect(Boolean(deck && isJuniorDeck(deck.subjectId)), subjectId).toBe(false);
     }
     expect(studyQuizOpenForCycle('junior')).toBe(false);
     expect(studyQuizOpenForCycle('senior')).toBe(true);
