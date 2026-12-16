@@ -6479,52 +6479,17 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
     year: 2023, level: "common",
     paperFileid: "JC057CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
-    id: "jc-science-2023-cl-q10-a-i", topicId: "jc-science-2-1", conceptId: "jc-science-other-type-particle-found-nucleus-atom",
-    section: "Q10", questionRef: "2023 CL Q10(a)(i)",
+    id: "jc-science-2023-cl-q10-a-i-a-ii", topicId: "jc-science-2-1", conceptId: "jc-science-i-other-type-particle-found-nucleus",
+    section: "Q10", questionRef: "2023 CL Q10(a)(i)–(ii)",
     stem: "In 1932, the Irish physicist Ernest Walton and the English physicist John Cockroft produced the first artificial splitting of a nucleus by bombarding atoms of lithium with high speed protons.\nWalton and Cockroft showed that mass is converted into energy when a nucleus is split. This was the first experimental proof of Albert Einstein's famous equation, E = mc².\nThe photograph shows Walton carrying out this experiment.\nFor their work, Walton and Cockroft won the Nobel Prize in physics in 1951.\nProtons are one type of particle found in the nucleus of an atom.",
-    questionText: "Name the other type of particle found in the nucleus of an atom.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    questionText: "(i) Name the other type of particle found in the nucleus of an atom.\n(ii) Compare the charge of the proton with the charge of the other particle you have named.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "neutron", kind: "point", verbatim: "Neutron", marks: 3 },
-    ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "displayInline": true,
-          "label": "Photograph",
-          "title": "Question 10: Walton carrying out the experiment",
-          "pages": [
-                12
-          ],
-          "regions": [
-                {
-                      "p": 12,
-                      "r": [
-                            0.736,
-                            0.087,
-                            0.912,
-                            0.274
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Science 2023 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The diagram this question is about, as the examination printed it."
-    },
-  } as SecCard,
-  {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
-    year: 2023, level: "common",
-    paperFileid: "JC057CLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2023 Common Level — © State Examinations Commission.",
-    id: "jc-science-2023-cl-q10-a-ii", topicId: "jc-science-2-1", conceptId: "jc-science-compare-charge-proton-charge-other-particle",
-    section: "Q10", questionRef: "2023 CL Q10(a)(ii)",
-    stem: "In 1932, the Irish physicist Ernest Walton and the English physicist John Cockroft produced the first artificial splitting of a nucleus by bombarding atoms of lithium with high speed protons.\nWalton and Cockroft showed that mass is converted into energy when a nucleus is split. This was the first experimental proof of Albert Einstein's famous equation, E = mc².\nThe photograph shows Walton carrying out this experiment.\nFor their work, Walton and Cockroft won the Nobel Prize in physics in 1951.\nProtons are one type of particle found in the nucleus of an atom.",
-    questionText: "Compare the charge of the proton with the charge of the other particle you have named.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
-    rows: [
     { id: "proton-positive-1-neutron", kind: "point", verbatim: "Proton: positive or +1 or + and Neutron: neutral or 0 or no charge", marks: 3 },
     ],
     sourceMaterial: {
@@ -9877,21 +9842,22 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
     year: 2022, level: "common",
     paperFileid: "JC057CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
-    id: "jc-science-2022-cl-q15-d", topicId: "jc-science-0-4", additionalTopicIds: ["jc-science-1-2"], conceptId: "jc-science-space-below-draw-line-graph-force",
-    section: "Q15", questionRef: "2022 CL Q15(d)",
+    id: "jc-science-2022-cl-q15-d-e", topicId: "jc-science-0-4", additionalTopicIds: ["jc-science-1-2","jc-science-0-5"], conceptId: "jc-science-d-space-below-draw-line-graph",
+    section: "Q15", questionRef: "2022 CL Q15(d)–(e)",
     stem: "An experiment was carried out to investigate the relationship between the length of a trampoline spring and the force applied to it.\nThe experiment was carried out using spring P as shown. It was then repeated using spring Q, taken from a different trampoline.\nForces were applied to the springs by attaching known weights.\nThe extension of the springs was calculated for each force applied.\nThe results are shown in the table.",
-    questionText: "In the space below, draw a line graph of force against extension for each spring.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 21,
+    questionText: "(d) In the space below, draw a line graph of force against extension for each spring.\n(e) State two conclusions supported by the graphs you have drawn.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 27,
     rows: [
     { id: "spring-p-8-points", kind: "criterion", verbatim: "Spring P – 8 points plotted correctly (8 x 1)", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "spring-p-correct-line", kind: "point", verbatim: "Spring P – correct line drawn through all 8 plotted points", marks: 2 },
     { id: "spring-q-8-points", kind: "criterion", verbatim: "Spring Q - 8 points plotted correctly (8 x 1)", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
     { id: "spring-q-correct-line", kind: "point", verbatim: "Spring Q – correct line drawn through all 8 plotted points", marks: 2 },
     { id: "legend-either-line-correctly", kind: "point", verbatim: "Legend (either line correctly labelled)", marks: 1 },
+    { id: "valid-conclusions", kind: "criterion", verbatim: "Two valid conclusions", marks: 6, permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -9959,66 +9925,6 @@ export const CARDS: SecCard[] = [
                 ],
                 "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
                 "presentationNote": "The diagram this question is about, as the examination printed it."
-          }
-    ],
-  } as SecCard,
-  {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
-    year: 2022, level: "common",
-    paperFileid: "JC057CLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
-    id: "jc-science-2022-cl-q15-e", topicId: "jc-science-0-5", additionalTopicIds: ["jc-science-1-2"], conceptId: "jc-science-conclusions-supported-graphs-have-drawn",
-    section: "Q15", questionRef: "2022 CL Q15(e)",
-    stem: "An experiment was carried out to investigate the relationship between the length of a trampoline spring and the force applied to it.\nThe experiment was carried out using spring P as shown. It was then repeated using spring Q, taken from a different trampoline.\nForces were applied to the springs by attaching known weights.\nThe extension of the springs was calculated for each force applied.\nThe results are shown in the table.",
-    questionText: "State two conclusions supported by the graphs you have drawn.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 6,
-    rows: [
-    { id: "valid-conclusions", kind: "criterion", verbatim: "Two valid conclusions", marks: 6, permittedMarks: [0,3,6] },
-    ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "displayInline": true,
-          "label": "Diagram",
-          "title": "Question 15: spring P with the metal weights",
-          "pages": [
-                24
-          ],
-          "regions": [
-                {
-                      "p": 24,
-                      "r": [
-                            0.709,
-                            0.062,
-                            0.916,
-                            0.295
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The diagram this question is about, as the examination printed it."
-    },
-    additionalSourceMaterials: [
-          {
-                "kind": "source-text",
-                "displayInline": true,
-                "label": "Table",
-                "title": "Question 15: the force and extension results",
-                "pages": [
-                      24
-                ],
-                "regions": [
-                      {
-                            "p": 24,
-                            "r": [
-                                  0.087,
-                                  0.317,
-                                  0.916,
-                                  0.429
-                            ]
-                      }
-                ],
-                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
-                "presentationNote": "The printed material this question is about, exactly as the examination set it."
           }
     ],
   } as SecCard,
@@ -10865,17 +10771,18 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
     year: 2022, level: "common",
     paperFileid: "JC057CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
-    id: "jc-science-2022-cl-q7-b", topicId: "jc-science-0-1", additionalTopicIds: ["jc-science-1-1"], conceptId: "jc-science-write-suitable-hypothesis-second-investigation",
-    section: "Q7", questionRef: "2022 CL Q7(b)",
+    id: "jc-science-2022-cl-q7-b-d", topicId: "jc-science-0-1", additionalTopicIds: ["jc-science-1-1","jc-science-0-4"], conceptId: "jc-science-b-write-suitable-hypothesis-second-investigation",
+    section: "Q7", questionRef: "2022 CL Q7(b), (d)",
     stem: "A trolley moves along a horizontal track. The distance of the trolley from its starting point was measured every second for 8 seconds. The results are shown in the graph below.\nThe student carried out a second distance-time investigation when the track was sloped.",
-    questionText: "Write a suitable hypothesis for this second investigation.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    questionText: "(b) Write a suitable hypothesis for this second investigation.\n(d) On the graph above, sketch the expected result for your hypothesis.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "any-valid-hypothesis", kind: "point", verbatim: "Any valid hypothesis", marks: 3 },
+    { id: "graph-matching-hypothesis", kind: "point", verbatim: "Graph matching hypothesis", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10936,66 +10843,6 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "same-trolley-same-mass", kind: "point", verbatim: "Same trolley or same mass of trolley / same track or same length of track or same surface of track / start trolley in same position / same starting force exerted on trolley / same friction or same air resistance", marks: 3 },
-    ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "displayInline": true,
-          "label": "Graph",
-          "title": "Question 7: the distance of the trolley against time",
-          "pages": [
-                9
-          ],
-          "regions": [
-                {
-                      "p": 9,
-                      "r": [
-                            0.207,
-                            0.138,
-                            0.801,
-                            0.419
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The diagram this question is about, as the examination printed it."
-    },
-    additionalSourceMaterials: [
-          {
-                "kind": "source-illustration",
-                "displayInline": true,
-                "label": "Diagram",
-                "title": "Question 7: the trolley on the sloped track",
-                "pages": [
-                      9
-                ],
-                "regions": [
-                      {
-                            "p": 9,
-                            "r": [
-                                  0.341,
-                                  0.581,
-                                  0.654,
-                                  0.644
-                            ]
-                      }
-                ],
-                "attribution": "As printed in the SEC Junior Cycle Science 2022 Common Level paper — © State Examinations Commission.",
-                "presentationNote": "The diagram this question is about, as the examination printed it."
-          }
-    ],
-  } as SecCard,
-  {
-    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
-    year: 2022, level: "common",
-    paperFileid: "JC057CLP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Science 2022 Common Level — © State Examinations Commission.",
-    id: "jc-science-2022-cl-q7-d", topicId: "jc-science-1-1", additionalTopicIds: ["jc-science-0-4"], conceptId: "jc-science-graph-above-sketch-expected-result-hypothesis",
-    section: "Q7", questionRef: "2022 CL Q7(d)",
-    stem: "A trolley moves along a horizontal track. The distance of the trolley from its starting point was measured every second for 8 seconds. The results are shown in the graph below.\nThe student carried out a second distance-time investigation when the track was sloped.",
-    questionText: "On the graph above, sketch the expected result for your hypothesis.",
-    tariffModel: {"kind":"fixed"}, totalMarks: 3,
-    rows: [
-    { id: "graph-matching-hypothesis", kind: "point", verbatim: "Graph matching hypothesis", marks: 3 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",

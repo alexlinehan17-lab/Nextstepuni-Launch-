@@ -769,17 +769,11 @@
    ],
    "r1"
   ],
-  "jc-science-2022-cl-q15-d": [
+  "jc-science-2022-cl-q15-d-e": [
    [
     "jc-science-0-4",
-    "jc-science-1-2"
-   ],
-   "r1"
-  ],
-  "jc-science-2022-cl-q15-e": [
-   [
-    "jc-science-0-5",
-    "jc-science-1-2"
+    "jc-science-1-2",
+    "jc-science-0-5"
    ],
    "r1"
   ],
@@ -931,10 +925,11 @@
    ],
    "r1"
   ],
-  "jc-science-2022-cl-q7-b": [
+  "jc-science-2022-cl-q7-b-d": [
    [
     "jc-science-0-1",
-    "jc-science-1-1"
+    "jc-science-1-1",
+    "jc-science-0-4"
    ],
    "r1"
   ],
@@ -942,13 +937,6 @@
    [
     "jc-science-0-2",
     "jc-science-1-1"
-   ],
-   "r1"
-  ],
-  "jc-science-2022-cl-q7-d": [
-   [
-    "jc-science-1-1",
-    "jc-science-0-4"
    ],
    "r1"
   ],
@@ -1008,13 +996,7 @@
    ],
    "r1"
   ],
-  "jc-science-2023-cl-q10-a-i": [
-   [
-    "jc-science-2-1"
-   ],
-   "r1"
-  ],
-  "jc-science-2023-cl-q10-a-ii": [
+  "jc-science-2023-cl-q10-a-i-a-ii": [
    [
     "jc-science-2-1"
    ],
