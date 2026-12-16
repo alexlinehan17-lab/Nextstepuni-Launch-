@@ -207,6 +207,11 @@
   "schemePages": [
    4
   ],
+  "questionChoices": [
+   "Primary",
+   "Secondary",
+   "Tertiary"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -495,6 +500,10 @@
   "additionalTopicIds": [
    "jc-geography-2-1"
   ],
+  "questionChoices": [
+   "Increasing",
+   "Decreasing"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -617,6 +626,10 @@
   "additionalTopicIds": [
    "jc-geography-2-1"
   ],
+  "questionChoices": [
+   "True",
+   "False"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -677,6 +690,10 @@
   ],
   "additionalTopicIds": [
    "jc-geography-1-2"
+  ],
+  "questionChoices": [
+   "A",
+   "B"
   ],
   "qa": {
    "gates": [
@@ -1017,6 +1034,10 @@
   "schemePages": [
    5
   ],
+  "questionChoices": [
+   "True",
+   "False"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -1052,6 +1073,10 @@
   ],
   "schemePages": [
    5
+  ],
+  "questionChoices": [
+   "True",
+   "False"
   ],
   "qa": {
    "gates": [
@@ -1178,6 +1203,10 @@
   ],
   "additionalTopicIds": [
    "jc-geography-1-4"
+  ],
+  "questionChoices": [
+   "Beach",
+   "Sea stack"
   ],
   "qa": {
    "gates": [
@@ -1346,6 +1375,11 @@
   ],
   "schemePages": [
    5
+  ],
+  "questionChoices": [
+   "10 kilometres",
+   "11 kilometres",
+   "12 kilometres"
   ],
   "qa": {
    "gates": [
@@ -1734,6 +1768,11 @@
   "schemePages": [
    6
   ],
+  "questionChoices": [
+   "Mantle",
+   "Core",
+   "Crust"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -1767,10 +1806,10 @@
     {
      "p": 1,
      "r": [
-      0.0,
-      0.0,
-      1.0,
-      1.0
+      0.0474,
+      0.0319,
+      0.9525,
+      0.8736
      ]
     }
    ],
@@ -1994,6 +2033,11 @@
   ],
   "additionalTopicIds": [
    "jc-geography-1-6"
+  ],
+  "questionChoices": [
+   "Centre middleground",
+   "Right foreground",
+   "Left background"
   ],
   "qa": {
    "gates": [
@@ -2395,6 +2439,10 @@
   "schemePages": [
    8
   ],
+  "questionChoices": [
+   "Isobars",
+   "Isohyets"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -2430,6 +2478,10 @@
   ],
   "schemePages": [
    8
+  ],
+  "questionChoices": [
+   "True",
+   "False"
   ],
   "qa": {
    "gates": [
@@ -2759,6 +2811,10 @@
   "schemePages": [
    8
   ],
+  "questionChoices": [
+   "Fast",
+   "Slow"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -2795,6 +2851,10 @@
   "schemePages": [
    8
   ],
+  "questionChoices": [
+   "Regolith",
+   "Moraine"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -2830,6 +2890,10 @@
   ],
   "schemePages": [
    8
+  ],
+  "questionChoices": [
+   "Lahars",
+   "Terracettes"
   ],
   "qa": {
    "gates": [
@@ -3520,7 +3584,7 @@
   "questionRef": "2026 CL Q7(a)(iii)",
   "topicId": "jc-geography-0-0",
   "conceptId": "jc-geography-calculate-area-km2-ballysadare-bay-south",
-  "questionText": "Calculate the area (in km2) of Ballysadare Bay, south of Culleenamore Strand, shown on the map.",
+  "questionText": "Calculate the area (in km²) of Ballysadare Bay, south of Culleenamore Strand, shown on the map.",
   "stem": "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nThe Strandhill area shown above has a long history of rural settlement.",
   "sourceMaterial": {
    "kind": "source-illustration",
@@ -3565,9 +3629,9 @@
    {
     "id": "15km2-16km2",
     "kind": "point",
-    "verbatim": "15km2 / 16km2",
+    "verbatim": "15km² / 16km²",
     "marks": 4,
-    "contextNote": "Km2 not required for full marks"
+    "contextNote": "Km² not required for full marks"
    }
   ],
   "schemePages": [
@@ -3647,6 +3711,10 @@
   "additionalTopicIds": [
    "jc-geography-0-2"
   ],
+  "questionChoices": [
+   "True",
+   "False"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -3718,6 +3786,10 @@
   "schemePages": [
    10
   ],
+  "questionChoices": [
+   "True",
+   "False"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -3788,6 +3860,10 @@
   ],
   "schemePages": [
    10
+  ],
+  "questionChoices": [
+   "True",
+   "False"
   ],
   "qa": {
    "gates": [
@@ -3863,6 +3939,10 @@
   "additionalTopicIds": [
    "jc-geography-3-2"
   ],
+  "questionChoices": [
+   "True",
+   "False"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -3933,6 +4013,10 @@
   ],
   "schemePages": [
    10
+  ],
+  "questionChoices": [
+   "True",
+   "False"
   ],
   "qa": {
    "gates": [
@@ -4098,6 +4182,10 @@
   "schemePages": [
    11
   ],
+  "questionChoices": [
+   "Oblique",
+   "Vertical"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -4157,6 +4245,11 @@
   "schemePages": [
    11
   ],
+  "questionChoices": [
+   "South West",
+   "North East",
+   "Right Background"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -4192,6 +4285,11 @@
   ],
   "schemePages": [
    11
+  ],
+  "questionChoices": [
+   "Industrial",
+   "Residential",
+   "Commercial"
   ],
   "qa": {
    "gates": [
@@ -4481,6 +4579,10 @@
   "additionalTopicIds": [
    "jc-geography-3-6"
   ],
+  "questionChoices": [
+   "True",
+   "False"
+  ],
   "qa": {
    "gates": [
     "paper-text-lift",
@@ -4516,6 +4618,10 @@
   ],
   "schemePages": [
    12
+  ],
+  "questionChoices": [
+   "True",
+   "False"
   ],
   "qa": {
    "gates": [

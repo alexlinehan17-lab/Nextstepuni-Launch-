@@ -55,17 +55,23 @@ describe('Junior Cycle Geography deck', () => {
   // question resolves to the one written paper, and each sheet resolves by its own label.
   it('every question resolves to the written paper, and each sheet to its own file', async () => {
     const { resolvePaperFileid, resolveCompanionFileid } = await import('../scripts/markbank/paperIndex.mjs');
-    for (let q = 1; q <= 10; q += 1) expect(resolvePaperFileid('jc-geography', 2026, 'common', `Q${q}`)).toBe('JC005CLP000EV');
-    expect(resolveCompanionFileid('jc-geography', 2026, 'common', 'Map')).toBe('JC005CLP003EV');
-    expect(resolveCompanionFileid('jc-geography', 2026, 'common', 'Source Paper')).toBe('JC005CLPC00EV');
+    for (const [year, sitting] of Object.entries(SITTINGS)) {
+      for (let q = 1; q <= sitting.questions.length; q += 1) {
+        expect(resolvePaperFileid('jc-geography', Number(year), 'common', `Q${q}`)).toBe('JC005CLP000EV');
+      }
+      expect(resolveCompanionFileid('jc-geography', Number(year), 'common', 'Map')).toBe('JC005CLP003EV');
+      expect(resolveCompanionFileid('jc-geography', Number(year), 'common', 'Source Paper')).toBe('JC005CLPC00EV');
+    }
   });
 
   // A part that measures on the map carries the ruler and the printed scale bar beside the cut of the map.
-  it('the map distance card measures, with the scale bar and the legend one tap away', () => {
-    const card = authored.find(c => c.id === 'jc-geography-2026-cl-q2-c-iii')!;
-    expect(card.sourceMaterial).toMatchObject({ sourceLabel: 'Map', measurementRequired: true });
-    expect(sourcesOf(card).map(source => source.label)).toEqual(['OS MAP', 'SCALE', 'LEGEND']);
-  });
+  for (const id of ['jc-geography-2026-cl-q2-c-iii']) {
+    it(`the map measuring card ${id} carries the ruler, the scale bar and the legend`, () => {
+      const card = authored.find(c => c.id === id)!;
+      expect(card.sourceMaterial).toMatchObject({ sourceLabel: 'Map', measurementRequired: true });
+      expect(sourcesOf(card).map(source => source.label)).toEqual(['OS MAP', 'SCALE', 'LEGEND']);
+    });
+  }
 
   // build-deck.mjs: a Geography part that letters a place on the map or photograph the card prints whole is built
   // (the letter is on the picture), where a lettered part with no picture is still dropped for every subject.
@@ -92,6 +98,32 @@ describe('Junior Cycle Geography deck', () => {
       expect(edges[key], `${key}: run scripts/markbank/authoring/jc_geography_edges.py`).toBeDefined();
       expect(edges[key].fills || Object.keys(edges[key].edges).length === 0, `${key}: ${JSON.stringify(edges[key].edges)}`).toBe(true);
     }
+  });
+
+  // Desk, 16 Dec 2026: a part with one box to tick shows its printed options as buttons (questionChoices, the card's
+  // last lines), true/false included, whether the tick instruction is printed with the part or in the question's
+  // introduction. The scheme's answer is one of them, or the option it names in other words (WORDED). A table of
+  // several ticks keeps its rows.
+  const WORDED: Record<string, string> = {};
+  it('a part with one box to tick shows its options as buttons', async () => {
+    const built = await loadCards('jc-geography', 'common');
+    const ticks = built.filter(card => card.rows.length === 1 && /tick(?:ing)? \(✓\)/i.test(`${card.questionText}\n${card.stem ?? ''}`));
+    expect(ticks.length).toBeGreaterThan(0);
+    for (const card of ticks) {
+      const choices = card.questionChoices ?? [];
+      expect(choices.length, card.id).toBeGreaterThanOrEqual(2);
+      expect(card.questionText.split('\n').slice(-choices.length), card.id).toEqual(choices);
+      expect(choices, card.id).toContain(WORDED[card.id] ?? card.rows[0].verbatim);
+    }
+  });
+
+  // Desk, 16 Dec 2026: a unit the paper prints raised (km², m³) is lifted raised, never as "km2".
+  it('a raised unit is printed raised', async () => {
+    const built = await loadCards('jc-geography', 'common');
+    // What the student reads; ids keep their plain-digit spelling so they stay pinned.
+    const text = JSON.stringify(built, (key, value) => (/(?:^|[a-z])Id$|^id$/.test(key) ? undefined : value));
+    expect(text).not.toMatch(/\b(?:km|cm|m)[23]\b/i);
+    expect(text).toMatch(/km²/);
   });
 
   it('every built card is the authored card, filed under Geography topics in the Topic Atlas', async () => {

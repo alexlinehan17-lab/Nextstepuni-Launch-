@@ -62,9 +62,14 @@ MARKS_COLUMN = re.compile(r'(?<=\S)[ \t]+\d{1,3}[ \t]*$', re.M)
 TICK = ''            # the scheme's tick mark (Wingdings 2)
 
 
+SUPERSCRIPT = str.maketrans('⁰¹²³⁴⁵⁶⁷⁸⁹', '0123456789')
+TICK_LINE = 'Tick (✓) the correct box.'
+
+
 def norm(text):
     """schemeText.mjs normalise(): the same characters survive on both sides."""
-    text = text.replace('', '✓').lower()
+    # A raised digit is the printed unit's own (km², m³): read it as the text layer's plain digit.
+    text = text.replace('', '✓').translate(SUPERSCRIPT).lower()
     text = re.sub(r'[‐-―]', '-', text)
     return re.sub(r'[^a-z0-9Ā-ſЀ-ӿ]+', '', text)
 
@@ -121,7 +126,7 @@ def slug(text, words=6):
             'one', 'two', 'three', 'four', 'six', 'which', 'this', 'you', 'your', 'from', 'on', 'that', 'how', 'with',
             'according', 'give', 'name', 'explain', 'describe', 'use', 'following', 'its', 'his', 'her', 'below',
             'above', 'shown', 'tick', 'correct', 'box', 'state', 'briefly'}
-    kept = [w for w in re.findall(r'[a-z0-9]+', text.lower().replace('’', '')) if w not in stop]
+    kept = [w for w in re.findall(r'[a-z0-9]+', text.translate(SUPERSCRIPT).lower().replace('’', '')) if w not in stop]
     return '-'.join(kept[:words])
 
 
@@ -333,6 +338,28 @@ def build(year, only=None):
                      'schemePages': spec['schemePages']})
         if spec.get('also'):
             card['additionalTopicIds'] = spec['also']
+        lines = qtext.split('\n')
+        ticks = [k for k, line in enumerate(lines) if line.endswith(TICK_LINE)]
+        opts = None
+        if spec.get('choices'):
+            # The tick instruction sits in the question's introduction (2026 Q7(b), 2025 Q8(b)) or the part
+            # stands alone: the printed options are the card's last `choices` lines.
+            opts = lines[-spec['choices']:]
+            if len(lines) <= spec['choices']:
+                refusals.append(f'{cid}: choices={spec["choices"]} leaves no question above the options')
+        elif ticks and len(rows) == 1:
+            # One box to tick: the printed options are the buttons the student taps (the lines after "Tick (✓) the
+            # correct box."). A table of several ticks (2026 Q6(b)) keeps its rows.
+            opts = lines[ticks[-1] + 1:]
+        if opts is not None:
+            # The scheme's answer must be one of the options, or, where the scheme words it differently (2025
+            # Q7(b)(iv): "3-6 mm" for the printed "3 mm – 6 mm"), the option named in `chosen`.
+            pick = spec.get('chosen') or rows[0]['verbatim']
+            if len(rows) != 1 or len(opts) < 2 or pick not in opts:
+                refusals.append(f'{cid}: tick options {opts} do not hold the answer {pick}')
+            card['questionChoices'] = opts
+        elif len(rows) == 1 and re.search(r'tick(?:ing)? \(✓\)', qtext + '\n' + '\n'.join(stem), re.I):
+            refusals.append(f'{cid}: a one-answer tick question has no buttons (set choices=)')
         gates = ['paper-text-lift', 'scheme-text-lift', 'printed-tariff']
         if len(parts) > 1:
             gates += ['wording-join', 'parts-joined']

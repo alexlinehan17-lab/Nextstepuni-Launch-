@@ -140,6 +140,7 @@ export const CARDS: SecCard[] = [
     id: "jc-geography-2026-cl-q1-a-iv", topicId: "jc-geography-2-2", conceptId: "jc-geography-mining-example-economic-sectors",
     section: "Q1", questionRef: "2026 CL Q1(a)(iv)",
     questionText: "Mining is an example of which of the following economic sectors?\nTick (✓) the correct box.\nPrimary\nSecondary\nTertiary",
+    questionChoices: ["Primary","Secondary","Tertiary"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "primary", kind: "point", verbatim: "Primary", marks: 2 },
@@ -250,6 +251,7 @@ export const CARDS: SecCard[] = [
     section: "Q1", questionRef: "2026 CL Q1(c)(ii)",
     stem: "Examine the chart below showing the production of zinc and lead in tonnes from 2018 to 2022 at Tara Mines and answer the questions which follow.",
     questionText: "Identify the trend for zinc production from 2018 to 2022.\nTick (✓) the correct box.\nIncreasing\nDecreasing",
+    questionChoices: ["Increasing","Decreasing"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "decreasing", kind: "point", verbatim: "Decreasing", marks: 3 },
@@ -320,6 +322,7 @@ export const CARDS: SecCard[] = [
     section: "Q1", questionRef: "2026 CL Q1(c)(iv)",
     stem: "Examine the chart below showing the production of zinc and lead in tonnes from 2018 to 2022 at Tara Mines and answer the questions which follow.",
     questionText: "The total amount of lead and zinc mined in 2022 was greater than 250,000 tonnes.\nTick (✓) the correct box.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "false", kind: "point", verbatim: "False", marks: 3 },
@@ -355,6 +358,7 @@ export const CARDS: SecCard[] = [
     section: "Q10", questionRef: "2026 CL Q10(a)(i)",
     stem: "Seasonal lakes can be found across Irish landscapes, especially in karst areas. These lakes fill with water in the winter and dry up during the summer.\nStudy the aerial photographs below showing the same location at different times of the year and answer each of the following questions.",
     questionText: "Which of the above images best matches a winter landscape? Tick (✓) the correct box.\nA\nB",
+    questionChoices: ["A","B"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "b", kind: "point", verbatim: "B", marks: 3 },
@@ -495,6 +499,7 @@ export const CARDS: SecCard[] = [
     id: "jc-geography-2026-cl-q2-a-ii", topicId: "jc-geography-1-4", conceptId: "jc-geography-waterfall-formed-processes-deposition",
     section: "Q2", questionRef: "2026 CL Q2(a)(ii)",
     questionText: "A waterfall is formed by the processes of deposition.\nTick (✓) the correct box.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "false", kind: "point", verbatim: "False", marks: 3 },
@@ -508,6 +513,7 @@ export const CARDS: SecCard[] = [
     id: "jc-geography-2026-cl-q2-a-iii", topicId: "jc-geography-1-4", conceptId: "jc-geography-levee-found-lower-course-river",
     section: "Q2", questionRef: "2026 CL Q2(a)(iii)",
     questionText: "A levee is found in the lower course of a river.\nTick (✓) the correct box.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "true", kind: "point", verbatim: "True", marks: 3 },
@@ -536,6 +542,7 @@ export const CARDS: SecCard[] = [
     section: "Q2", questionRef: "2026 CL Q2(c)(i)",
     stem: "Examine the Ordnance Survey map and legend accompanying this paper and answer the following questions.",
     questionText: "Which of the following coastal landforms is found at T 27 76?\nTick (✓) the correct box.\nBeach\nSea stack",
+    questionChoices: ["Beach","Sea stack"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "beach", kind: "point", verbatim: "Beach", marks: 3 },
@@ -634,6 +641,7 @@ export const CARDS: SecCard[] = [
     section: "Q2", questionRef: "2026 CL Q2(c)(iii)",
     stem: "Examine the Ordnance Survey map and legend accompanying this paper and answer the following questions.",
     questionText: "Measure the straight line distance of the M11 motorway, in kilometres, from T 279 830 to where it meets the train line at T 231 743.\nTick (✓) the correct box.\n10 kilometres\n11 kilometres\n12 kilometres",
+    questionChoices: ["10 kilometres","11 kilometres","12 kilometres"],
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "10-kilometres", kind: "point", verbatim: "10 kilometres", marks: 5 },
@@ -855,6 +863,7 @@ export const CARDS: SecCard[] = [
     id: "jc-geography-2026-cl-q3-c-ii", topicId: "jc-geography-1-0", conceptId: "jc-geography-given-layer-earth-where-magma-found",
     section: "Q3", questionRef: "2026 CL Q3(c)(ii)",
     questionText: "What is the name given to the layer of the earth where magma is found?\nTick (✓) the correct box.\nMantle\nCore\nCrust",
+    questionChoices: ["Mantle","Core","Crust"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "mantle", kind: "point", verbatim: "Mantle", marks: 3 },
@@ -885,10 +894,10 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 1,
                       "r": [
-                            0,
-                            0,
-                            1,
-                            1
+                            0.0474,
+                            0.0319,
+                            0.9525,
+                            0.8736
                       ]
                 }
           ],
@@ -919,6 +928,7 @@ export const CARDS: SecCard[] = [
     section: "Q4", questionRef: "2026 CL Q4(b)(i)",
     stem: "Examine the aerial photograph and information below about the Coolyduff Solar Farm in Cork and answer the following questions.",
     questionText: "The largest area of the solar farm can be found in which of the following locations on the aerial photograph above? Tick (✓) the correct box.\nCentre middleground\nRight foreground\nLeft background",
+    questionChoices: ["Centre middleground","Right foreground","Left background"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "centre-middleground", kind: "point", verbatim: "Centre middleground", marks: 3 },
@@ -1100,6 +1110,7 @@ export const CARDS: SecCard[] = [
     id: "jc-geography-2026-cl-q5-a-ii", topicId: "jc-geography-1-5", conceptId: "jc-geography-given-lines-weather-map-join-places",
     section: "Q5", questionRef: "2026 CL Q5(a)(ii)",
     questionText: "What is the name given to the lines on a weather map that join places of equal precipitation?\nTick (✓) the correct box.\nIsobars\nIsohyets",
+    questionChoices: ["Isobars","Isohyets"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "isohyets", kind: "point", verbatim: "Isohyets", marks: 3 },
@@ -1113,6 +1124,7 @@ export const CARDS: SecCard[] = [
     id: "jc-geography-2026-cl-q5-a-iii", topicId: "jc-geography-1-5", conceptId: "jc-geography-isohels-lines-weather-map-join-places",
     section: "Q5", questionRef: "2026 CL Q5(a)(iii)",
     questionText: "Isohels are the lines on a weather map that join places that experience the same amount of sunshine.\nTick (✓) the correct box.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "true", kind: "point", verbatim: "True", marks: 3 },
@@ -1245,6 +1257,7 @@ export const CARDS: SecCard[] = [
     section: "Q5", questionRef: "2026 CL Q5(c)(i)",
     stem: "Rainfall plays a major role in the formation of a mudflow like the one pictured below.",
     questionText: "A mudflow is an example of which type of mass movement?\nTick (✓) the correct box.\nFast\nSlow",
+    questionChoices: ["Fast","Slow"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "fast", kind: "point", verbatim: "Fast", marks: 3 },
@@ -1279,6 +1292,7 @@ export const CARDS: SecCard[] = [
     id: "jc-geography-2026-cl-q5-c-ii", topicId: "jc-geography-1-2", conceptId: "jc-geography-loose-weathered-material-moves-downslope-as",
     section: "Q5", questionRef: "2026 CL Q5(c)(ii)",
     questionText: "Which of the following is the loose weathered material that moves downslope as a result of mass movement. Tick (✓) the correct box.\nRegolith\nMoraine",
+    questionChoices: ["Regolith","Moraine"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "regolith", kind: "point", verbatim: "Regolith", marks: 3 },
@@ -1292,6 +1306,7 @@ export const CARDS: SecCard[] = [
     id: "jc-geography-2026-cl-q5-c-iii", topicId: "jc-geography-1-2", conceptId: "jc-geography-given-ridges-steps-evidence-soil-creep",
     section: "Q5", questionRef: "2026 CL Q5(c)(iii)",
     questionText: "What is the name given to the ridges or steps which are evidence of soil creep?\nTick (✓) the correct box.\nLahars\nTerracettes",
+    questionChoices: ["Lahars","Terracettes"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "terracettes", kind: "point", verbatim: "Terracettes", marks: 3 },
@@ -1655,10 +1670,10 @@ export const CARDS: SecCard[] = [
     id: "jc-geography-2026-cl-q7-a-iii", topicId: "jc-geography-0-0", conceptId: "jc-geography-calculate-area-km2-ballysadare-bay-south",
     section: "Q7", questionRef: "2026 CL Q7(a)(iii)",
     stem: "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nThe Strandhill area shown above has a long history of rural settlement.",
-    questionText: "Calculate the area (in km2) of Ballysadare Bay, south of Culleenamore Strand, shown on the map.",
+    questionText: "Calculate the area (in km²) of Ballysadare Bay, south of Culleenamore Strand, shown on the map.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "15km2-16km2", kind: "point", verbatim: "15km2 / 16km2", marks: 4, contextNote: "Km2 not required for full marks" },
+    { id: "15km2-16km2", kind: "point", verbatim: "15km² / 16km²", marks: 4, contextNote: "Km² not required for full marks" },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1704,6 +1719,7 @@ export const CARDS: SecCard[] = [
     section: "Q7", questionRef: "2026 CL Q7(b)(i)",
     stem: "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nIndicate whether each of the statements below is true or false by ticking (✓) the correct box.",
     questionText: "Coastal deposition has formed the Culleenamore Strand area.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "true", kind: "point", verbatim: "True", marks: 2 },
@@ -1752,6 +1768,7 @@ export const CARDS: SecCard[] = [
     section: "Q7", questionRef: "2026 CL Q7(b)(ii)",
     stem: "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nIndicate whether each of the statements below is true or false by ticking (✓) the correct box.",
     questionText: "The highest point on the map is 327m at Knocknarea / Cnoc na Riabh.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "true", kind: "point", verbatim: "True", marks: 2 },
@@ -1800,6 +1817,7 @@ export const CARDS: SecCard[] = [
     section: "Q7", questionRef: "2026 CL Q7(b)(iii)",
     stem: "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nIndicate whether each of the statements below is true or false by ticking (✓) the correct box.",
     questionText: "Ballysadare Bay is located north of Strandhill.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "false", kind: "point", verbatim: "False", marks: 2 },
@@ -1848,6 +1866,7 @@ export const CARDS: SecCard[] = [
     section: "Q7", questionRef: "2026 CL Q7(b)(iv)",
     stem: "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nIndicate whether each of the statements below is true or false by ticking (✓) the correct box.",
     questionText: "An example of linear settlement can be seen in the rectangle labelled X.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "true", kind: "point", verbatim: "True", marks: 2 },
@@ -1896,6 +1915,7 @@ export const CARDS: SecCard[] = [
     section: "Q7", questionRef: "2026 CL Q7(b)(v)",
     stem: "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions.\nIndicate whether each of the statements below is true or false by ticking (✓) the correct box.",
     questionText: "A national primary road runs through the village of Strandhill.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "false", kind: "point", verbatim: "False", marks: 2 },
@@ -1993,6 +2013,7 @@ export const CARDS: SecCard[] = [
     section: "Q8", questionRef: "2026 CL Q8(a)(i)",
     stem: "The aerial photograph below shows an area of Arklow town.",
     questionText: "What type of aerial photograph is shown above?\nTick (✓) the correct box.\nOblique\nVertical",
+    questionChoices: ["Oblique","Vertical"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "vertical", kind: "point", verbatim: "Vertical", marks: 3 },
@@ -2028,6 +2049,7 @@ export const CARDS: SecCard[] = [
     section: "Q8", questionRef: "2026 CL Q8(a)(ii)",
     stem: "The aerial photograph below shows an area of Arklow town.",
     questionText: "The housing estate at X is located in which of the following locations?\nTick (✓) the correct box.\nSouth West\nNorth East\nRight Background",
+    questionChoices: ["South West","North East","Right Background"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "north-east", kind: "point", verbatim: "North East", marks: 3, contextNote: "Vertical photograph. Do not award marks for right background" },
@@ -2062,6 +2084,7 @@ export const CARDS: SecCard[] = [
     id: "jc-geography-2026-cl-q8-a-iii", topicId: "jc-geography-3-3", conceptId: "jc-geography-housing-belongs-land-categories",
     section: "Q8", questionRef: "2026 CL Q8(a)(iii)",
     questionText: "Housing belongs to which of the following land use categories?\nTick (✓) the correct box.\nIndustrial\nResidential\nCommercial",
+    questionChoices: ["Industrial","Residential","Commercial"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "residential", kind: "point", verbatim: "Residential", marks: 3 },
@@ -2176,6 +2199,7 @@ export const CARDS: SecCard[] = [
     section: "Q9", questionRef: "2026 CL Q9(a)(ii)",
     stem: "Development assistance is given to a developing country with the aim of helping it to develop economically and socially.\nThe United Nations (UN) recommends that 0.70% of gross national income (GNI) should be spent on development assistance.\nExamine the graph below and answer the questions which follow.",
     questionText: "Luxembourg gave 0.29% more than the recommended UN target.\nTick (✓) the correct box.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "true", kind: "point", verbatim: "True", marks: 3 },
@@ -2210,6 +2234,7 @@ export const CARDS: SecCard[] = [
     id: "jc-geography-2026-cl-q9-a-iii", topicId: "jc-geography-3-6", conceptId: "jc-geography-bilateral-aid-aid-given-directly-government",
     section: "Q9", questionRef: "2026 CL Q9(a)(iii)",
     questionText: "Bilateral aid is aid given directly from one government to another.\nTick (✓) the correct box.\nTrue\nFalse",
+    questionChoices: ["True","False"],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "true", kind: "point", verbatim: "True", marks: 3 },
