@@ -6996,5 +6996,2223 @@
   "schemePages": [
    16
   ]
+ },
+ {
+  "id": "jc-french-2023-cl-q9",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q9",
+  "topicId": "jc-french-0-6",
+  "conceptId": "jc-french-match-pictures-corresponding-phrases-all-cases",
+  "questionText": "Match the pictures with the corresponding phrases. In all cases, indicate your answer by inserting the letters which correspond to the numbers in the boxes below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Qu’est‐ce qu’on dit?",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.23,
+      0.181,
+      0.769,
+      0.788
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 20,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q9-1",
+    "kind": "point",
+    "verbatim": "1 — C",
+    "marks": 2,
+    "contextNote": "Bonne chance !"
+   },
+   {
+    "id": "q9-2",
+    "kind": "point",
+    "verbatim": "2 — D",
+    "marks": 2,
+    "contextNote": "À tes souhaits !"
+   },
+   {
+    "id": "q9-3",
+    "kind": "point",
+    "verbatim": "3 — A",
+    "marks": 7,
+    "contextNote": "Bon appétit !"
+   },
+   {
+    "id": "q9-4",
+    "kind": "point",
+    "verbatim": "4 — E",
+    "marks": 7,
+    "contextNote": "Bon voyage !"
+   },
+   {
+    "id": "q9-5",
+    "kind": "point",
+    "verbatim": "5 — B",
+    "marks": 2,
+    "contextNote": "Bonne année !"
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q10-abcdef",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q10(a)–(f)",
+  "topicId": "jc-french-0-6",
+  "additionalTopicIds": [
+   "jc-french-0-5"
+  ],
+  "conceptId": "jc-french-each-question-space-provided-using-one",
+  "questionText": "Answer each question in the space provided in French, using one of the options in the boxes below.\n(a) Où est‐ce qu’on peut acheter du pain ?\n(b) Où est‐ce qu’on peut se faire couper les cheveux ?\n(c) Où est‐ce qu’on peut nager ?\n(d) Où est‐ce qu’on peut rendre visite aux malades ?\n(e) Où est‐ce qu’on peut promener son chien ?\n(f) Où est‐ce qu’on peut acheter des livres ?",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 10: the places, as pictured",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.24,
+      0.15,
+      0.761,
+      0.415
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 24,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-abcdef-1",
+    "kind": "point",
+    "verbatim": "À la boulangerie",
+    "marks": 5,
+    "contextNote": "(a) Où est‐ce qu’on peut acheter du pain ?"
+   },
+   {
+    "id": "q10-abcdef-2",
+    "kind": "point",
+    "verbatim": "Au salon de coiffure",
+    "marks": 3,
+    "contextNote": "(b) Où est‐ce qu’on peut se faire couper les cheveux ?"
+   },
+   {
+    "id": "q10-abcdef-3",
+    "kind": "point",
+    "verbatim": "À la piscine",
+    "marks": 3,
+    "contextNote": "(c) Où est‐ce qu’on peut nager ?"
+   },
+   {
+    "id": "q10-abcdef-4",
+    "kind": "point",
+    "verbatim": "À l’hôpital",
+    "marks": 3,
+    "contextNote": "(d) Où est‐ce qu’on peut rendre visite aux malades ?"
+   },
+   {
+    "id": "q10-abcdef-5",
+    "kind": "point",
+    "verbatim": "Au jardin public",
+    "marks": 5,
+    "contextNote": "(e) Où est‐ce qu’on peut promener son chien ?"
+   },
+   {
+    "id": "q10-abcdef-6",
+    "kind": "point",
+    "verbatim": "À la librairie",
+    "marks": 5,
+    "contextNote": "(f) Où est‐ce qu’on peut acheter des livres ?"
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q11-a",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q11(a)",
+  "topicId": "jc-french-0-5",
+  "conceptId": "jc-french-quand-estce-noemie-alex-vont-aller",
+  "questionText": "Quand est‐ce que Noémie et Alex vont aller à la fête ?",
+  "stem": "Read the following text conversation and answer the questions below in French.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 11: the text conversation",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.282,
+      0.122,
+      0.717,
+      0.422
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-a-1",
+    "kind": "point",
+    "verbatim": "Vendredi soir",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q11-b",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q11(b)",
+  "topicId": "jc-french-0-5",
+  "additionalTopicIds": [
+   "jc-french-0-7"
+  ],
+  "conceptId": "jc-french-questce-qualex-apporter-fete-cochez-bonne",
+  "questionText": "Qu’est‐ce qu’Alex va apporter à la fête ? Cochez (✓) la bonne réponse.",
+  "stem": "Read the following text conversation and answer the questions below in French.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 11: the text conversation, and the pictures for (b)",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.282,
+      0.122,
+      0.717,
+      0.422
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.134,
+      0.52,
+      0.865,
+      0.657
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-b-1",
+    "kind": "point",
+    "verbatim": "First picture",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q11-c",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q11(c)",
+  "topicId": "jc-french-0-5",
+  "additionalTopicIds": [
+   "jc-french-0-7"
+  ],
+  "conceptId": "jc-french-noemie-preparer-pizza-saveur-cochez-bonne",
+  "questionText": "Noémie va préparer une pizza à quelle saveur ? Cochez (✓) la bonne réponse.",
+  "stem": "Read the following text conversation and answer the questions below in French.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 11: the text conversation, and the pictures for (c)",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.282,
+      0.122,
+      0.717,
+      0.422
+     ]
+    },
+    {
+     "p": 12,
+     "r": [
+      0.134,
+      0.679,
+      0.865,
+      0.812
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-c-1",
+    "kind": "point",
+    "verbatim": "Second picture",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q11-d",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q11(d)",
+  "topicId": "jc-french-0-5",
+  "conceptId": "jc-french-comment-estce-quils-vont-aller-fete",
+  "questionText": "Comment est‐ce qu’ils vont aller à la fête ?",
+  "stem": "Read the following text conversation and answer the questions below in French.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 11: the text conversation",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.282,
+      0.122,
+      0.717,
+      0.422
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-d-1",
+    "kind": "point",
+    "verbatim": "(En) voiture",
+    "marks": 4,
+    "contextNote": "[Award 1 mark for a full sentence or part thereof]"
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q12-abcdef",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q12(a)–(f)",
+  "topicId": "jc-french-0-6",
+  "additionalTopicIds": [
+   "jc-french-0-5"
+  ],
+  "conceptId": "jc-french-match-answers-below-inserting-numbers-spaces",
+  "questionText": "Match the questions (a) to (f) with the answers 1 to 6 below by inserting the numbers in the spaces provided.\n(a) As‐tu un message pour les footballeuses de demain ?\n(b) Quels étaient tes passe‐temps en Martinique ?\n(c) Quelle était l’attitude de ta famille quand tu as commencé à jouer au football ?\n(d) Comment était ton enfance ?\n(e) Tu viens d’où ?\n(f) Quel était le meilleur moment de ta carrière ?",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Wendie Renard, la lionne tricolore",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.092,
+      0.146,
+      0.895,
+      0.551
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 24,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q12-abcdef-1",
+    "kind": "point",
+    "verbatim": "As‐tu un message pour les footballeuses de demain ? — 6",
+    "marks": 4
+   },
+   {
+    "id": "q12-abcdef-2",
+    "kind": "point",
+    "verbatim": "Quels étaient tes passe‐temps en Martinique ? — 3",
+    "marks": 4
+   },
+   {
+    "id": "q12-abcdef-3",
+    "kind": "point",
+    "verbatim": "Quelle était l’attitude de ta famille quand tu as commencé à jouer au football ? — 4",
+    "marks": 4
+   },
+   {
+    "id": "q12-abcdef-4",
+    "kind": "point",
+    "verbatim": "Comment était ton enfance ? — 2",
+    "marks": 4
+   },
+   {
+    "id": "q12-abcdef-5",
+    "kind": "point",
+    "verbatim": "Tu viens d’où ? — 1",
+    "marks": 4
+   },
+   {
+    "id": "q12-abcdef-6",
+    "kind": "point",
+    "verbatim": "Quel était le meilleur moment de ta carrière ? — 5",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q13-a",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q13(a)",
+  "topicId": "jc-french-0-4",
+  "additionalTopicIds": [
+   "jc-french-0-7"
+  ],
+  "conceptId": "jc-french-poet-uses-first-match-see-tick",
+  "questionText": "The poet uses the first match to see\nTick (✓) the correct box.",
+  "stem": "Read the following poem and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Paris by Night",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.124,
+      0.175,
+      0.875,
+      0.391
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "her hair",
+   "her hand",
+   "her face"
+  ],
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-a-1",
+    "kind": "point",
+    "verbatim": "her face",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q13-b",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q13(b)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-poet-use-second-match-see",
+  "questionText": "What does the poet use the second match to see?",
+  "stem": "Read the following poem and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Paris by Night",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.124,
+      0.175,
+      0.875,
+      0.391
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-b-1",
+    "kind": "point",
+    "verbatim": "Eyes",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q13-c",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q13(c)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-poet-use-last-match-see",
+  "questionText": "What does the poet use the last match to see?",
+  "stem": "Read the following poem and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Paris by Night",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.124,
+      0.175,
+      0.875,
+      0.391
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-c-1",
+    "kind": "point",
+    "verbatim": "Mouth",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q13-d",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q13(d)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-body-part-mentioned-last-line",
+  "questionText": "What body part is mentioned in the last line?",
+  "stem": "Read the following poem and answer the questions in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Paris by Night",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.124,
+      0.175,
+      0.875,
+      0.391
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-d-1",
+    "kind": "point",
+    "verbatim": "Arms",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q14-a",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q14(a)",
+  "topicId": "jc-french-0-4",
+  "additionalTopicIds": [
+   "jc-french-2-0"
+  ],
+  "conceptId": "jc-french-whom-these-holiday-camps-aimed",
+  "questionText": "At whom are these holiday camps aimed?",
+  "stem": "Read the following text and answer the questions below in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Dino, Dis‐moi tout – Vacances Scientifiques",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.092,
+      0.134,
+      0.937,
+      0.405
+     ]
+    }
+   ],
+   "attribution": "Okapi no 1092 – 15 juin 2019. As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-a-1",
+    "kind": "point",
+    "verbatim": "Families with children (aged between 7 and 14)",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q14-b",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q14(b)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-during-month-can-participate-holiday-camp",
+  "questionText": "During what month can you participate in this holiday camp?",
+  "stem": "Read the following text and answer the questions below in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Dino, Dis‐moi tout – Vacances Scientifiques",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.092,
+      0.134,
+      0.937,
+      0.405
+     ]
+    }
+   ],
+   "attribution": "Okapi no 1092 – 15 juin 2019. As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-b-1",
+    "kind": "point",
+    "verbatim": "August",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q14-c",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q14(c)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-name-three-activities-can-holiday-camp",
+  "questionText": "Name three activities that you can do at the holiday camp.",
+  "stem": "Read the following text and answer the questions below in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Dino, Dis‐moi tout – Vacances Scientifiques",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.092,
+      0.134,
+      0.937,
+      0.405
+     ]
+    }
+   ],
+   "attribution": "Okapi no 1092 – 15 juin 2019. As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-c-1",
+    "kind": "anyN",
+    "verbatim": "Three details required for full marks",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "options": [
+      "Find (real) dinosaur fossils",
+      "Study fossils (in a lab)",
+      "(Have a) picnic (by the river)",
+      "Hike / Walk (in nature)"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q14-d",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q14(d)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-can-get-reduction-price-holiday-camp",
+  "questionText": "How can you get a €100 reduction on the price of the holiday camp?",
+  "stem": "Read the following text and answer the questions below in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Dino, Dis‐moi tout – Vacances Scientifiques",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.092,
+      0.134,
+      0.937,
+      0.405
+     ]
+    }
+   ],
+   "attribution": "Okapi no 1092 – 15 juin 2019. As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-d-1",
+    "kind": "point",
+    "verbatim": "Book before 15th May",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q14-e",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q14(e)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-can-use-gift-will-receive",
+  "questionText": "For what can you use the gift that you will receive?",
+  "stem": "Read the following text and answer the questions below in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Dino, Dis‐moi tout – Vacances Scientifiques",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.092,
+      0.134,
+      0.937,
+      0.405
+     ]
+    }
+   ],
+   "attribution": "Okapi no 1092 – 15 juin 2019. As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-e-1",
+    "kind": "point",
+    "verbatim": "To prepare for your holiday",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q15-a",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q15(a)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-write-about-vairarupe-his-life-under",
+  "questionText": "Write about Vairarupe and his life in English under the following headings:\nFamily\nSection 2",
+  "stem": "Read the following article and answer the questions that follow in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Voyage au bout de la Terre",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.084,
+      0.14,
+      0.916,
+      0.782
+     ]
+    }
+   ],
+   "attribution": "Article adapted from OKAPI Numéro 1091 Juin 2019. As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q15-a-1",
+    "kind": "anyN",
+    "verbatim": "Three details required for full marks",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "options": [
+      "He lives with (his) father (Rému), (his) mother (Hiri), (older) sister and (younger) brother",
+      "His father’s name is Rému",
+      "His mother’s name is Hiri",
+      "He has an older sister",
+      "He has a sister",
+      "He has a younger brother",
+      "He has a brother",
+      "He has lots of cousins",
+      "His grandparents are called Martin and Hélène",
+      "His grandparents have a garden / grow fruit and vegetables"
+     ],
+     "optionMarks": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2,
+      2
+     ],
+     "optionOf": [
+      null,
+      null,
+      null,
+      null,
+      3,
+      null,
+      5,
+      null,
+      null,
+      null
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q15-b",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q15(b)",
+  "topicId": "jc-french-0-4",
+  "additionalTopicIds": [
+   "jc-french-2-0"
+  ],
+  "conceptId": "jc-french-write-about-vairarupe-his-life-under-2023-cl-q15-b",
+  "questionText": "Write about Vairarupe and his life in English under the following headings:\nHolidays\nSection 3",
+  "stem": "Read the following article and answer the questions that follow in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Voyage au bout de la Terre",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.084,
+      0.14,
+      0.916,
+      0.782
+     ]
+    }
+   ],
+   "attribution": "Article adapted from OKAPI Numéro 1091 Juin 2019. As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q15-b-1",
+    "kind": "anyN",
+    "verbatim": "Three details required for full marks",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "options": [
+      "He spends his time with his best friend",
+      "Playing football",
+      "Fishing",
+      "Swimming",
+      "Cycling",
+      "He is never at home",
+      "He wants to make the most of the island",
+      "He wants to make the most of his free time",
+      "He goes to his grandparents’ garden to look for food / when he is hungry"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q15-c",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q15(c)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-write-about-vairarupe-his-life-under-2023-cl-q15-c",
+  "questionText": "Write about Vairarupe and his life in English under the following headings:\nSchool\nSection 4",
+  "stem": "Read the following article and answer the questions that follow in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Voyage au bout de la Terre",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.084,
+      0.14,
+      0.916,
+      0.782
+     ]
+    }
+   ],
+   "attribution": "Article adapted from OKAPI Numéro 1091 Juin 2019. As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q15-c-1",
+    "kind": "anyN",
+    "verbatim": "Three details required for full marks",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "options": [
+      "He takes the boat to school",
+      "His school is 750 km away",
+      "It is a boarding school",
+      "It is difficult to be far away from his parents",
+      "He can use his mobile phone to contact his parents",
+      "His favourite subjects are Maths, Art, and English",
+      "He thinks that English will be (very) useful for travelling"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q15-d",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2023 CL Q15(d)",
+  "topicId": "jc-french-0-4",
+  "conceptId": "jc-french-write-about-vairarupe-his-life-under-2023-cl-q15-d",
+  "questionText": "Write about Vairarupe and his life in English under the following headings:\nFuture plans\nSection 5",
+  "stem": "Read the following article and answer the questions that follow in English.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Voyage au bout de la Terre",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.084,
+      0.14,
+      0.916,
+      0.782
+     ]
+    }
+   ],
+   "attribution": "Article adapted from OKAPI Numéro 1091 Juin 2019. As printed in the SEC Junior Cycle French 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q15-d-1",
+    "kind": "anyN",
+    "verbatim": "Three details required for full marks",
+    "marks": null,
+    "group": {
+     "claimMax": 3,
+     "perOption": 2,
+     "options": [
+      "He has lots of plans",
+      "He wants to study in a French-speaking country / France / Belgium",
+      "He wants to be an engineer",
+      "He wants to work in an English-speaking country / the USA / Australia"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q16-abcdefg",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2023 CL Q16(a)–(g)",
+  "topicId": "jc-french-1-0",
+  "additionalTopicIds": [
+   "jc-french-0-9"
+  ],
+  "conceptId": "jc-french-acteur-prefere-omar-mon-mes-grandi",
+  "questionText": "(a) _____________ acteur préféré est Omar Sy.\nMon\nMa\nMes\n(b) Il _____________ né en 1978.\na\nes\nest\n(c) Il a grandi _____________ Paris.\nà\nen\nau\n(d) Son partenaire _____________ Fred Testot.\ns’appelles\ns’appelle\ns’appelons\n(e) La _____________ fois qu’il a apparu à la télévision était en 2007.\npremier\npremière\npremières\n(f) Il a joué le rôle de Driss dans un film très _____________ qui s’appelle Intouchable.\namusant\namusants\namusantes\n(g) Il a _____________ un César pour sa performance dans ce film.\ngagnée\ngagnés\ngagné",
+  "stem": "You have been asked to write a profile about your favourite French actor, Omar Sy. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+  "kind": "question",
+  "partChoices": [
+   {
+    "part": "a",
+    "options": [
+     "Mon",
+     "Ma",
+     "Mes"
+    ]
+   },
+   {
+    "part": "b",
+    "options": [
+     "a",
+     "es",
+     "est"
+    ]
+   },
+   {
+    "part": "c",
+    "options": [
+     "à",
+     "en",
+     "au"
+    ]
+   },
+   {
+    "part": "d",
+    "options": [
+     "s’appelles",
+     "s’appelle",
+     "s’appelons"
+    ]
+   },
+   {
+    "part": "e",
+    "options": [
+     "premier",
+     "première",
+     "premières"
+    ]
+   },
+   {
+    "part": "f",
+    "options": [
+     "amusant",
+     "amusants",
+     "amusantes"
+    ]
+   },
+   {
+    "part": "g",
+    "options": [
+     "gagnée",
+     "gagnés",
+     "gagné"
+    ]
+   }
+  ],
+  "totalMarks": 14,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q16-abcdefg-1",
+    "kind": "criterion",
+    "verbatim": "Q16",
+    "marks": 14,
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14
+    ],
+    "parts": [
+     {
+      "id": "p1",
+      "verbatim": "(a) Mon",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "p2",
+      "verbatim": "(b) est",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "p3",
+      "verbatim": "(c) à",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "p4",
+      "verbatim": "(d) s’appelle",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "p5",
+      "verbatim": "(e) première",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "p6",
+      "verbatim": "(f) amusant",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "p7",
+      "verbatim": "(g) gagné",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-french-2023-cl-q17-abcde",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2023 CL Q17(a)–(e)",
+  "topicId": "jc-french-0-11",
+  "conceptId": "jc-french-teacher-organising-exchange-between-school-school",
+  "questionText": "Your French teacher is organising a French exchange between your school and a school in Lyon. You want to take part in the exchange. Answer the following in French.\nAnswer parts (c), (d) and (e) using full sentences.\n(a) Âge :\n(b) Date de naissance :\n(c) Décris ta famille :\n(d) Qu’est‐ce que tu aimes manger ?\n(e) Quels sont tes passe‐temps ?",
+  "kind": "rubric",
+  "totalMarks": 30,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "age",
+     "label": "Âge",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": [
+      "[Minus 1 mark if the word “ans” is omitted]"
+     ]
+    },
+    {
+     "id": "naissance",
+     "label": "Date de naissance",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": [
+      "[Minus 1 mark if not fully correct]"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "Décris ta famille",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point very clear",
+       "marks": [
+        3,
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        1,
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "label": "Qu’est-ce que tu aimes manger ?",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point very clear",
+       "marks": [
+        3,
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        1,
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "label": "Quels sont tes passe-temps ?",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point very clear",
+       "marks": [
+        3,
+        4
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        1,
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "maxMarks": 14,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Top category",
+       "marks": [
+        11,
+        12,
+        13,
+        14
+       ],
+       "guidance": [
+        "Use of good to rich vocabulary possibly including idiomatic French",
+        "Few mistakes in verbs – tenses, agreements, etc.",
+        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+        "Few mistakes in spelling"
+       ]
+      },
+      {
+       "label": "Middle category",
+       "marks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "guidance": [
+        "Barely adequate to adequate vocabulary",
+        "Verbs generally or sometimes incorrect",
+        "Barely adequate to adequate use of the other grammatical elements as listed above",
+        "Spellings generally or sometimes incorrect"
+       ]
+      },
+      {
+       "label": "Bottom category",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "Very poor to poor use of vocabulary",
+        "All or most verbs incorrect",
+        "No or little correct use of other grammatical elements as listed above",
+        "All or most spellings incorrect"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "Content mark = 16\nExpression mark = 14",
+   "practiceNotes": [
+    "One card for the whole form: mark each line on its own (your age and date of birth 2 marks each, each full-sentence answer up to 4), then place the whole form in one expression category."
+   ]
+  },
+  "schemePages": [
+   16
+  ]
+ },
+ {
+  "id": "jc-french-2023-cl-q18-abcde",
+  "subjectId": "jc-french",
+  "year": 2023,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2023 CL Q18(a)–(e)",
+  "topicId": "jc-french-0-10",
+  "conceptId": "jc-french-imagine-exchange-programme-write-blog-language",
+  "questionText": "Imagine that you are on the exchange programme. Write a blog in French for your language portfolio about your stay.\nDans ton blog, réponds aux questions suivantes :\n(a) Comment as‐tu voyagé à Lyon ?\n(b) Décris le quartier de ton correspondant / ta correspondante.\n(c) Quelles sont les activités que tu fais tous les jours avec ton correspondant / ta correspondante ?\n(d) Qu’est‐ce que tu n’aimes pas à Lyon ?\n(e) Quels sont tes projets pour le week‐end prochain ?\n(Write approximately 200 words)",
+  "kind": "rubric",
+  "totalMarks": 36,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "P1 Comment as-tu voyagé à Lyon ?",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point very clear",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point barely comprehensible",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "P2 Décris le quartier de ton correspondant / ta correspondante.",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point very clear",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point barely comprehensible",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "label": "P3 Quelles sont les activités que tu fais tous les jours avec ton correspondant / ta correspondante ?",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point very clear",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point barely comprehensible",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "label": "P4 Qu’est-ce que tu n’aimes pas à Lyon ?",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point very clear",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point barely comprehensible",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "label": "P5 Quels sont tes projets pour le week-end prochain ?",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Point very clear",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point barely comprehensible",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "extra",
+     "label": "Award an extra one mark for additional relevant content, elaboration, reaction or comment for each point.",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": []
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "maxMarks": 16,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Top category",
+       "marks": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ],
+       "guidance": [
+        "Use of good to rich vocabulary possibly including idiomatic French",
+        "Few mistakes in verbs – tenses, agreements, etc.",
+        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+        "Spellings generally correct"
+       ]
+      },
+      {
+       "label": "Middle category",
+       "marks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "guidance": [
+        "Barely adequate to adequate vocabulary",
+        "Verbs generally or sometimes incorrect",
+        "Barely adequate to adequate use of the other grammatical elements as listed above",
+        "Spellings generally or sometimes incorrect"
+       ]
+      },
+      {
+       "label": "Bottom category",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "Very poor to poor use of vocabulary",
+        "All or most verbs incorrect",
+        "No or little correct use of other grammatical elements as listed above",
+        "All or most spellings incorrect"
+       ]
+      }
+     ],
+     "lowerScale": {
+      "label": "Content mark ≤ 10",
+      "maxMarks": 10,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "bands": [
+       {
+        "label": "Top category",
+        "marks": [
+         8,
+         9,
+         10
+        ],
+        "guidance": [
+         "Use of good to rich vocabulary possibly including idiomatic French",
+         "Few mistakes in verbs – tenses, agreements, etc.",
+         "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+         "Spellings generally correct"
+        ]
+       },
+       {
+        "label": "Middle category",
+        "marks": [
+         4,
+         5,
+         6,
+         7
+        ],
+        "guidance": [
+         "Barely adequate to adequate vocabulary",
+         "Verbs generally or sometimes incorrect",
+         "Barely adequate to adequate use of the other grammatical elements as listed above",
+         "Spellings generally or sometimes incorrect"
+        ]
+       },
+       {
+        "label": "Bottom category",
+        "marks": [
+         0,
+         1,
+         2,
+         3
+        ],
+        "guidance": [
+         "Very poor to poor use of vocabulary",
+         "All or most verbs incorrect",
+         "No or little correct use of other grammatical elements as listed above",
+         "All or most spellings incorrect"
+        ]
+       }
+      ],
+      "contentCriteria": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "extra"
+      ],
+      "contentAtMost": 10,
+      "rule": "Content mark ≤ 10"
+     }
+    }
+   ],
+   "markingGuideNote": "Content mark = 20 (5 x 4)\nAward content marks for each individual point first.\nExpression mark = 16",
+   "practiceNotes": [
+    "One card for the whole blog: give each of the five points its content mark (0 to 3) first, then one extra mark for each point you develop with more relevant content, elaboration, reaction or comment (up to 5), then place the whole piece in one expression category. If your content marks add to 10 or less, the scheme places expression on its smaller scale, out of 10."
+   ]
+  },
+  "schemePages": [
+   17
+  ]
  }
 ]

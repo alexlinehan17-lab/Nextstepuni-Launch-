@@ -20,8 +20,11 @@ type Region = { p: number; r: number[] };
 type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
   additionalTopicIds?: string[]; stem?: string; questionText: string; questionChoices?: string[];
+  partChoices?: { part: string; options: string[] }[];
   rows?: { kind: string; verbatim: string; marks: number | null; permittedMarks?: number[]; contextNote?: string; group?: { claimMax: number; perOption: number };
-    parts?: { verbatim: string; marks: number; permittedMarks: number[] }[] }[]; rubric?: { criteria: { id: string; maxMarks: number }[] };
+    parts?: { verbatim: string; marks: number; permittedMarks: number[] }[] }[];
+  rubric?: { criteria: { id: string; maxMarks: number; bands?: { marks: number[] }[];
+    lowerScale?: { maxMarks: number; contentAtMost: number; contentCriteria: string[]; bands: { marks: number[] }[] } }[] };
   sourceMaterial?: { regions?: Region[]; displayInline?: boolean }; additionalSourceMaterials?: { regions?: Region[] }[];
 };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-french.json'), 'utf8'));
@@ -40,6 +43,11 @@ const SITTINGS: Record<number, { cards: number; B: number; C: number; questions:
   2024: {
     cards: 25, B: 140, C: 80,
     questions: { Q8: 20, Q9: 20, Q10: 12, Q11: 18, Q12: 28, Q13: 26, Q14: 16, Q15: 14, Q16: 30, Q17: 36 },
+  },
+  // 2023 prints eight Listening questions, so Reading starts at Q9 and Writing runs to Q18.
+  2023: {
+    cards: 23, B: 140, C: 80,
+    questions: { Q9: 20, Q10: 24, Q11: 16, Q12: 24, Q13: 10, Q14: 22, Q15: 24, Q16: 14, Q17: 30, Q18: 36 },
   },
 };
 
@@ -206,6 +214,69 @@ describe('Junior Cycle French deck', () => {
     const q17 = authored.find(card => card.id === 'jc-french-2024-cl-q17-abcdef')!;
     expect(q17.rubric!.criteria.map(c => [c.id, c.maxMarks])).toEqual(
       [['p1', 2], ['p2', 2], ['p3', 2], ['p4', 2], ['p5', 2], ['p6', 2], ['extra', 6], ['expression', 18]]);
+  });
+
+  it('2023: every reading part keeps the printed language; Q10 and Q12, which print their parts as one list, are one card each', () => {
+    // Q9 and Q12 are matchings and print no answer language; Q10 prints it in its own instruction.
+    expect(authored.find(card => card.id === 'jc-french-2023-cl-q10-abcdef')!.questionText).toContain('in the space provided in French');
+    const governed = authored.filter(card => card.year === 2023 && /^2023 CL Q1[13-5]/.test(card.questionRef));
+    expect(governed).toHaveLength(17);
+    for (const card of governed) {
+      const language = card.questionRef.startsWith('2023 CL Q11') ? 'French' : 'English';
+      expect(card.stem ?? '', card.id).toMatch(new RegExp(`answer the questions (?:below |that follow )?in ${language}`, 'i'));
+    }
+    expect(authored.find(card => card.id === 'jc-french-2023-cl-q10-abcdef')!.rows).toHaveLength(6);
+    expect(authored.find(card => card.id === 'jc-french-2023-cl-q13-a')!.questionChoices).toEqual(['her hair', 'her hand', 'her face']);
+  });
+
+  it('2023: the matchings carry the scheme\'s own marks, uneven in Q9, and Q12(c) pairs whole where the scheme clips it', () => {
+    const q9 = authored.find(card => card.id === 'jc-french-2023-cl-q9')!;
+    expect(q9.rows!.map(row => [row.verbatim, row.marks])).toEqual(
+      [['1 — C', 2], ['2 — D', 2], ['3 — A', 7], ['4 — E', 7], ['5 — B', 2]]);
+    const q12 = authored.find(card => card.id === 'jc-french-2023-cl-q12-abcdef')!;
+    expect(q12.rows!.map(row => row.verbatim.split(' — ')[1])).toEqual(['6', '3', '4', '2', '1', '5']);
+    expect(q12.rows![2].verbatim).toBe('Quelle était l’attitude de ta famille quand tu as commencé à jouer au football ? — 4');
+  });
+
+  it('2023: Q11(d)\'s scheme note is a note, never a mark; each picture part shows the conversation and its own row', () => {
+    const [d] = authored.find(card => card.id === 'jc-french-2023-cl-q11-d')!.rows!;
+    expect([d.verbatim, d.marks, d.contextNote]).toEqual(['(En) voiture', 4, '[Award 1 mark for a full sentence or part thereof]']);
+    const [conversation] = authored.find(card => card.id === 'jc-french-2023-cl-q11-a')!.sourceMaterial!.regions!;
+    const own = ['b', 'c'].map(part => {
+      const card = authored.find(c => c.id === `jc-french-2023-cl-q11-${part}`)!;
+      const [same, pictures] = card.sourceMaterial!.regions!;
+      expect(same).toEqual(conversation);
+      return pictures.r;
+    });
+    expect(own[0]).not.toEqual(own[1]);
+  });
+
+  it('2023: Q16 prints three words in each gap; each part offers its own three as buttons, one row for the seven answers', async () => {
+    const q16 = authored.find(card => card.id === 'jc-french-2023-cl-q16-abcdefg')!;
+    expect(q16.questionChoices).toBeUndefined();
+    // The built question card carries them too (build-deck wrote partChoices only on rubric cards before 2023 Q16).
+    const built = (await loadCards('jc-french', 'common')).find(card => card.id === q16.id)!;
+    expect(built.partChoices).toEqual(q16.partChoices);
+    expect(q16.partChoices!.map(choice => choice.part)).toEqual(['a', 'b', 'c', 'd', 'e', 'f', 'g']);
+    expect(q16.partChoices![0].options).toEqual(['Mon', 'Ma', 'Mes']);
+    expect(q16.partChoices![6].options).toEqual(['gagnée', 'gagnés', 'gagné']);
+    expect(q16.questionText.startsWith('(a) _____________ acteur préféré est Omar Sy.\nMon\nMa\nMes\n(b)')).toBe(true);
+    const [row] = q16.rows!;
+    expect(row.parts!.map(part => [part.verbatim, part.marks])).toEqual(
+      [['(a) Mon', 2], ['(b) est', 2], ['(c) à', 2], ['(d) s’appelle', 2], ['(e) première', 2], ['(f) amusant', 2], ['(g) gagné', 2]]);
+  });
+
+  it('2023: the blog gives each point 3, 2, 1 or 0, up to 5 extra, and expression out of 16, or 10 when content is 10 or less', () => {
+    const q17 = authored.find(card => card.id === 'jc-french-2023-cl-q17-abcde')!;
+    expect(q17.rubric!.criteria.map(c => [c.id, c.maxMarks])).toEqual(
+      [['age', 2], ['naissance', 2], ['c', 4], ['d', 4], ['e', 4], ['expression', 14]]);
+    const criteria = authored.find(card => card.id === 'jc-french-2023-cl-q18-abcde')!.rubric!.criteria;
+    expect(criteria.map(c => [c.id, c.maxMarks])).toEqual(
+      [['p1', 3], ['p2', 3], ['p3', 3], ['p4', 3], ['p5', 3], ['extra', 5], ['expression', 16]]);
+    expect(criteria[0].bands!.map(band => band.marks)).toEqual([[3], [2], [1], [0]]);
+    const lower = criteria[6].lowerScale!;
+    expect([lower.maxMarks, lower.contentAtMost, lower.contentCriteria]).toEqual([10, 10, ['p1', 'p2', 'p3', 'p4', 'p5', 'extra']]);
+    expect(lower.bands.map(band => [band.marks[0], band.marks.at(-1)])).toEqual([[8, 10], [4, 7], [0, 3]]);
   });
 
   // A card's introduction never sends the student to a source the card does not show (desk, 15 Dec 2026).

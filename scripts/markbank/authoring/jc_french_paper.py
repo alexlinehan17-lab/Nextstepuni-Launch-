@@ -31,7 +31,8 @@ page shows. Any OTHER Wingdings glyph stops the reader.
 Checked by eye against the rendered 2026 paper: 17 questions, 68 asks
 (Listening 27, Reading 29, Writing 12), 360 marks (140 + 140 + 80). And
 the 2025 paper: 17 questions, 73 asks (Listening 32, Reading 23, Writing 18),
-360 marks; its Q15 prints (a) to (g).
+360 marks; its Q15 prints (a) to (g). And the 2023 paper: 18 questions (Listening
+Q1-Q8, Reading Q9-Q15, Writing Q16-Q18), 76 asks (29, 30, 17), 360 marks.
 """
 import json
 import os
@@ -45,6 +46,7 @@ SUBJECT = 'jc-french'
 LEVEL = 'common'
 LEVEL_TOKEN = {'common': 'cl'}
 WINGDINGS = {0xF0FC: '✓'}
+WHITE = 0xFFFFFF
 
 SECTION = re.compile(r'^Section ([ABC])$')
 SECTION_MARKS = re.compile(r'^(\d+) marks$')
@@ -114,8 +116,11 @@ def page_lines(doc, pno):
         for line in block['lines']:
             if line['bbox'][1] > FOOTER_Y:
                 continue
-            spans = [s for s in line['spans'] if ''.join(c['c'] for c in s['chars']).strip()]
-            text = re.sub(r'\s+', ' ', ''.join(span_text(s) for s in line['spans'])).strip()
+            # A span printed in white is not on the page a student sees: 2023's
+            # "Question 13" carries a white "o" after its number (p14).
+            shown = [s for s in line['spans'] if s['color'] != WHITE]
+            spans = [s for s in shown if ''.join(c['c'] for c in s['chars']).strip()]
+            text = re.sub(r'\s+', ' ', ''.join(span_text(s) for s in shown)).strip()
             if text:
                 bold = all(s['flags'] & 16 or 'Bold' in s['font'] for s in spans)
                 out.append(Line(pno, line['bbox'], text, bold))

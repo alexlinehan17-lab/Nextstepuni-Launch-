@@ -42,6 +42,10 @@ BUILT = os.path.join(ROOT, 'components/MarkBank/cards/jc-french/common.ts')
 SITTINGS = os.path.join(HERE, 'jc-french-sittings')
 REVIEWED_AT = '2026-12-16'
 SEP = ' — '
+# Where a sentence prints its options stacked in the gap, not a blank (2023 Q16: "Il a grandi à / en / au Paris."):
+# the deck's own blank, as 2024's and 2025's Q15 print it, marks where the options stand. Only a part line of a
+# card with partChoices may carry it.
+GAP = '_____________'
 LISTENING = 'A'   # Section A, Listening: no recording is hosted yet
 MANGLED = re.compile('[ƀ-ɏﬀ-ﬆ-�]')
 ATTRIBUTION = 'As printed in the SEC Junior Cycle French {year} Common Level paper — © State Examinations Commission.'
@@ -101,9 +105,11 @@ def build(year):
     page = P.open_pdf(P.paper_path(year))[0]
     pw, ph = page.rect.width, page.rect.height
 
-    def lifted(text, where, label):
+    def lifted(text, where, label, gap=False):
         pieces = text if isinstance(text, list) else [text]
         for t in pieces:
+            if gap and t == GAP:
+                continue
             if MANGLED.search(t):
                 refusals.append(f'{label}: mangled glyph in {t!r}')
             if squash(t) not in texts[where]:
@@ -143,8 +149,13 @@ def build(year):
             continue
         for p in parts or [None]:
             covered.setdefault((n, p), []).append(cid)
-        lines = [lifted(x, 'paper', cid) for x in c['question']]
+        lines = [lifted(x, 'paper', cid, gap=bool(c.get('partChoices'))) for x in c['question']]
         choices = [lifted(x, 'paper', f'{cid} choice') for x in c.get('choices', [])]
+        # A question whose parts each offer their own printed options to tick (2023 Q16: seven sentences, three
+        # words stacked in each): every option is the paper's, and build-deck checks they are the last lines of
+        # their part.
+        part_choices = [{'part': pc['part'], 'options': [lifted(o, 'paper', f'{cid} part choice') for o in pc['options']]}
+                        for pc in c.get('partChoices', [])]
         question_text = '\n'.join(lines)
         stem = lifted(c['stem'], 'paper', f'{cid} stem') if c.get('stem') else None
         cpt = concept(question_text, address)
@@ -182,16 +193,29 @@ def build(year):
                             # one key line: the phrase and its answer are lifted together, as printed. A phrase
                             # that wraps carries its number at the end of its first line (2024 Q11 "... sont
                             # restés 3" over "sauvages."), so the number may sit anywhere in the phrase.
-                            phrase, number = squash(r['s']), squash(r['v'])
+                            # A scheme row too short for its phrase prints only the start (2023 Q12(c): "... à
+                            # jouer au" with "football ?" cut off): schemeShows names that start, which must begin
+                            # the paper's phrase, and the pair is checked with it.
+                            shown = r.get('schemeShows', r['s'])
+                            if not squash(r['s']).startswith(squash(shown)):
+                                refusals.append(f'{cid}: {shown!r} does not begin {r["s"]!r}')
+                            # The paper sets "As‐tu" with U+2010 and the scheme "As-tu" with a plain hyphen (2023
+                            # Q12): the same printed mark, folded for this pairing only; the phrase itself was lifted
+                            # from the paper exactly.
+                            phrase, number = squash(shown).replace('\u2010', '-'), squash(r['v'])
                             if not any(phrase[:i] + number + phrase[i:] in texts['scheme']
                                        for i in range(len(phrase), -1, -1)):
-                                lifted(f"{r['s']} {r['v']}", 'scheme', f'{cid} pair')
+                                lifted(f"{shown} {r['v']}", 'scheme', f'{cid} pair')
                         else:
                             answers.append(v)
                     row = {'id': rid, 'kind': 'point', 'verbatim': verbatim, 'marks': r['m']}
                     if r.get('note'):
                         lifted(r['note'], 'paper', f'{cid} row note')
                         row['contextNote'] = r['note']
+                    if r.get('schemeNote'):
+                        # The scheme's own line under an answer (2023 Q11(d) "[Award 1 mark for a full sentence or
+                        # part thereof]"), lifted and shown under the row, never a mark to claim.
+                        row['contextNote'] = '; '.join(lifted(x, 'scheme', f'{cid} scheme note') for x in r['schemeNote'])
                     rows.append(row)
                 elif r['t'] == 'anyN':
                     opts = [lifted(o, 'scheme', f'{cid} option') for o in r['options']]
@@ -244,6 +268,8 @@ def build(year):
             card['kind'] = 'question'
             if choices:
                 card['questionChoices'] = choices
+            if part_choices:
+                card['partChoices'] = part_choices
             card.update(totalMarks=total, tariffModel={'kind': 'fixed'}, rows=rows,
                         schemePages=[c['schemePage']],
                         qa={'gates': gates, 'humanReviewedBy': 'agent-verified', 'humanReviewedAt': REVIEWED_AT})
