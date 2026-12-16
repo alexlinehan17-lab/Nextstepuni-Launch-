@@ -9,55 +9,58 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "2",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "3",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "4",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "5",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "6",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "7",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-4-0"
    },
    {
     "n": "8",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "9",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "10",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "11",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-3-0"
    },
    {
     "n": "12",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-4-0"
    },
    {
     "n": "13",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-4-0"
    }
   ]
  },
@@ -71,55 +74,57 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "2",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "3",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "4",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-4-0"
    },
    {
     "n": "5",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-4-0"
    },
    {
     "n": "6",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "7",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "8",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "9",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "10",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "11",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "12",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-4-0"
    },
    {
     "n": "13",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-4-0"
    }
   ]
  },
@@ -133,55 +138,57 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "2",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "3",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "4",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-4-0"
    },
    {
     "n": "5",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-4-0"
    },
    {
     "n": "6",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "7",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "8",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "9",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "10",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "11",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "12",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-4-0"
    },
    {
     "n": "13",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-4-0"
    }
   ]
  },
@@ -195,55 +202,58 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "2",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "3",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "4",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "5",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "6",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "7",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "8",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "9",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "10",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-4-0"
    },
    {
     "n": "11",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-4-0"
    },
    {
     "n": "12",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-3-0"
    },
    {
     "n": "13",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-3-0"
    }
   ]
  },
@@ -257,55 +267,58 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "2",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "3",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "4",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "5",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "6",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "7",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "8",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "9",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "10",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-4-0"
    },
    {
     "n": "11",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-4-0"
    },
    {
     "n": "12",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-3-0"
    },
    {
     "n": "13",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-3-0"
    }
   ]
  },
@@ -319,55 +332,58 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "2",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "3",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "4",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "5",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "6",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "7",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "8",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-4-0"
    },
    {
     "n": "9",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "10",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "11",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-3-0"
    },
    {
     "n": "12",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-3-0",
+    "secondary": "jc-home-economics-2-0"
    },
    {
     "n": "13",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-4-0"
    }
   ]
  },
@@ -381,55 +397,58 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "2",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "3",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "4",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "5",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "6",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "7",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "8",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-4-0"
    },
    {
     "n": "9",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-3-0"
    },
    {
     "n": "10",
-    "primary": "jc-home-economics-0-0"
+    "primary": "jc-home-economics-2-0"
    },
    {
     "n": "11",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-3-0"
    },
    {
     "n": "12",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-3-0",
+    "secondary": "jc-home-economics-2-0"
    },
    {
     "n": "13",
-    "primary": "jc-home-economics-1-0"
+    "primary": "jc-home-economics-2-0",
+    "secondary": "jc-home-economics-4-0"
    }
   ]
  }

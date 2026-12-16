@@ -13309,22 +13309,32 @@ export const CURRICULUM: CurriculumSubject[] = [
     ],
     "strands": [
       {
-        "id": "jc-home-economics-0",
-        "name": "Section A — Short Questions",
+        "id": "jc-home-economics-2",
+        "name": "Food, health and culinary skills",
         "subtopics": [
           {
-            "id": "jc-home-economics-0-0",
-            "name": "Short questions (food, health, home & consumer)"
+            "id": "jc-home-economics-2-0",
+            "name": "Food, health and culinary skills"
           }
         ]
       },
       {
-        "id": "jc-home-economics-1",
-        "name": "Section B — Structured Questions",
+        "id": "jc-home-economics-3",
+        "name": "Responsible family living",
         "subtopics": [
           {
-            "id": "jc-home-economics-1-0",
-            "name": "Structured questions (applied food, family & resource tasks)"
+            "id": "jc-home-economics-3-0",
+            "name": "Responsible family living"
+          }
+        ]
+      },
+      {
+        "id": "jc-home-economics-4",
+        "name": "Textiles and craft",
+        "subtopics": [
+          {
+            "id": "jc-home-economics-4-0",
+            "name": "Textiles and craft"
           }
         ]
       }
