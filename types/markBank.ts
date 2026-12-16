@@ -540,6 +540,9 @@ export interface SecCardBase extends CardBase {
   // of the paper. So the section is the printed question — the unit a student
   // navigates by, and the unit each of the syllabus's task types belongs to.
   | 'Q1' | 'Q2' | 'Q3' | 'Q4' | 'Q5'
+  // Junior Cycle Business Studies prints eighteen QUESTIONS (2026: Section A
+  // Questions 1-15, Section B 16-18) and files each under its question.
+  | 'Q9' | 'Q10' | 'Q11' | 'Q12' | 'Q13' | 'Q14' | 'Q15' | 'Q16' | 'Q17' | 'Q18'
   // Lithuanian, Latvian and Czech print no lettered section a card could be
   // filed under either: "Dalis A" and "Dalis B" divide reading from writing
   // and nothing else, while the unit a student navigates by is the TASK —

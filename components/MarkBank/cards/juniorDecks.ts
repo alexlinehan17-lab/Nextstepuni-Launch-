@@ -15,6 +15,9 @@ type JuniorLevel = 'higher' | 'ordinary' | 'common';
 type DeckLoader = () => Promise<{ CARDS: SecCard[] }>;
 
 export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader>>> = {
+  'jc-business-studies': {
+    common: () => import('./jc-business-studies/common'),
+  },
   'jc-english': {
     higher: () => import('./jc-english/higher'),
     ordinary: () => import('./jc-english/ordinary'),

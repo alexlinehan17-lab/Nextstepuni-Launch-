@@ -201,6 +201,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-history',
     blocked: new Set(),
   },
+  'jc-business-studies': {
+    title: 'Junior Cycle Business Studies',
+    specVersion: 'jc-business-studies-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Business Studies specification.\n * One Common Level paper a sitting.',
+    figureDir: 'public/exam-figures/jc-business-studies',
+    blocked: new Set(),
+  },
   chemistry: {
     title: 'Chemistry',
     /* The syllabus examined before the 2027 redevelopment. Named by what it is

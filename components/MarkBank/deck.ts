@@ -1825,6 +1825,7 @@ export const JUNIOR_SUBJECTS = [
   { id: 'jc-english', title: 'English', strands: legacyCatalogueStrands('jc-english'), spec: 'Junior Cycle English specification' },
   { id: 'jc-irish', title: 'Irish', strands: legacyCatalogueStrands('jc-irish'), spec: 'Junior Cycle Irish specification' },
   { id: 'jc-history', title: 'History', strands: legacyCatalogueStrands('jc-history'), spec: 'Junior Cycle History specification' },
+  { id: 'jc-business-studies', title: 'Business Studies', strands: legacyCatalogueStrands('jc-business-studies'), spec: 'Junior Cycle Business Studies specification' },
 ] as const;
 
 /** The one released list lives in ./juniorRelease (the landing page reads it without this module). */

@@ -531,6 +531,10 @@ JUNIOR_SUBJECTS = {
     # reader (jc_history_paper.py) because the merged walker misses a head set
     # with a non-breaking space ("Question\u00a02", 2026 page 7).
     'jc-history': {'mode': 'merged', 'walker': 'jch'},
+    # One Common Level paper: Section A Questions 1-15 (some with (i)/(ii)),
+    # Section B Questions 16-18 with (a)-(c) and (i)-(iv), numbered straight
+    # through; the merged walker reads every part (2026: 42 printed parts).
+    'jc-business-studies': {'mode': 'merged'},
 }
 
 
