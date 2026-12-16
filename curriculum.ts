@@ -13277,6 +13277,36 @@ export const CURRICULUM: CurriculumSubject[] = [
             "name": "Structured questions (wood science, processes & design)"
           }
         ]
+      },
+      {
+        "id": "jc-wood-technology-1",
+        "name": "Principles and practices",
+        "subtopics": [
+          {
+            "id": "jc-wood-technology-1-0",
+            "name": "Principles and practices"
+          }
+        ]
+      },
+      {
+        "id": "jc-wood-technology-2",
+        "name": "Design thinking",
+        "subtopics": [
+          {
+            "id": "jc-wood-technology-2-0",
+            "name": "Design thinking"
+          }
+        ]
+      },
+      {
+        "id": "jc-wood-technology-3",
+        "name": "Wood science and materials",
+        "subtopics": [
+          {
+            "id": "jc-wood-technology-3-0",
+            "name": "Wood science and materials"
+          }
+        ]
       }
     ]
   },
