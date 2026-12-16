@@ -206,5 +206,57 @@
     "primary": "jc-engineering-0-0"
    }
   ]
+ },
+ {
+  "subjectId": "jc-engineering",
+  "level": "common",
+  "lang": "ev",
+  "year": 2026,
+  "fileid": "JC027CLP000EV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-engineering-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-engineering-0-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-engineering-0-0"
+   },
+   {
+    "n": "4",
+    "primary": "jc-engineering-0-0"
+   }
+  ]
+ },
+ {
+  "subjectId": "jc-engineering",
+  "level": "common",
+  "lang": "iv",
+  "year": 2026,
+  "fileid": "JC027CLP000IV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-engineering-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-engineering-0-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-engineering-0-0"
+   },
+   {
+    "n": "4",
+    "primary": "jc-engineering-0-0"
+   }
+  ]
  }
 ]

@@ -18,6 +18,9 @@ export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader
   'jc-business-studies': {
     common: () => import('./jc-business-studies/common'),
   },
+  'jc-engineering': {
+    common: () => import('./jc-engineering/common'),
+  },
   'jc-english': {
     higher: () => import('./jc-english/higher'),
     ordinary: () => import('./jc-english/ordinary'),

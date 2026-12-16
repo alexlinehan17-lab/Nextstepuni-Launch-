@@ -1,0 +1,3982 @@
+[
+ {
+  "id": "jc-engineering-2026-cl-q1-a-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-solar-panel-advantages",
+  "questionText": "Explain two advantages of installing solar panels on a house.",
+  "stem": "Solar panels are commonly installed on modern houses.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "House with solar panels installed",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.541,
+      0.1235,
+      0.9106,
+      0.342
+     ],
+     "h": [
+      [
+       0.541,
+       0.1188,
+       0.6922,
+       0.13
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantages-installing-solar-panels",
+    "kind": "anyN",
+    "verbatim": "Advantages of installing solar panels on a house",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Solar panels harness energy from the sun which is a source of renewable energy.",
+      "Using solar panels can significantly reduce your energy costs thus reducing energy bills."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q1-a-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-solar-panel-uses",
+  "questionText": "State one other example of where solar panels may be installed.",
+  "stem": "Solar panels are commonly installed on modern houses.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "House with solar panels installed",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.541,
+      0.1235,
+      0.9106,
+      0.342
+     ],
+     "h": [
+      [
+       0.541,
+       0.1188,
+       0.6922,
+       0.13
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "example-where-solar-panels",
+    "kind": "anyN",
+    "verbatim": "Example of where solar panels may be installed",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Solar panels can be used to power road traffic signs."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q1-b-i-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(b)(i)–(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-wristband-material",
+  "questionText": "(b) (i) Circle the most suitable material for the manufacture of the wristbands shown.\nSilicone\nAcrylic\nBakelite\n(ii) Name one property of the selected wristband material.",
+  "partChoices": [
+   {
+    "part": "b-i",
+    "options": [
+     "Silicone",
+     "Acrylic",
+     "Bakelite"
+    ]
+   },
+   {
+    "part": "b-ii",
+    "options": []
+   }
+  ],
+  "stem": "Wristbands are wearable fashion accessories.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Wearable wristbands",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.5998,
+      0.4929,
+      0.8971,
+      0.6639
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "silicone",
+    "kind": "criterion",
+    "verbatim": "Silicone",
+    "marks": 2
+   },
+   {
+    "id": "property-selected-wristband-material",
+    "kind": "anyN",
+    "verbatim": "Property of the selected wristband material",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Silicone is a soft material which makes the wristbands comfortable to ware."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q1-b-iii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(b)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-disposing-of-waste-plastic",
+  "questionText": "Describe one environmentally friendly method for the disposal of waste plastic.",
+  "stem": "Wristbands are wearable fashion accessories.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A wristband being worn",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.567,
+      0.707,
+      0.8824,
+      0.8671
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "environmentally-friendly-method-disposal",
+    "kind": "anyN",
+    "verbatim": "Environmentally friendly method for the disposal of waste plastic",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Recycling is considered a very environmentally friendly method for disposal of waste plastic materials and products."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q1-c-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-aluminium-properties",
+  "questionText": "Explain why aluminium is a suitable material for the manufacture of the scooter frame.",
+  "stem": "The frame of the electric scooter shown is manufactured from anodised aluminium.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Electric scooter",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.6468,
+      0.1283,
+      0.9207,
+      0.4181
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "why-aluminium-suitable-material",
+    "kind": "anyN",
+    "verbatim": "Why aluminium is a suitable material for the manufacture of the scooter frame",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Aluminium is a lightweight material Which makes it easier to move and control the electric scooter."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q1-c-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-anodising-aluminium",
+  "questionText": "State one reason for anodising aluminium.",
+  "stem": "The frame of the electric scooter shown is manufactured from anodised aluminium.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Electric scooter",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.6468,
+      0.1283,
+      0.9207,
+      0.4181
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reason-anodising-aluminium",
+    "kind": "anyN",
+    "verbatim": "Reason for anodising aluminium",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Anodising provides a vibrant protective finish to aluminium which makes it particularly suitable for use in the scooter frame."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q1-c-iii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-allen-key",
+  "questionText": "Name the tool shown, used to adjust the electric scooter handlebars.",
+  "stem": "The handlebars on the electric scooter can be adjusted.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Adjustment of handlebars on electric scooter",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.6166,
+      0.5582,
+      0.8871,
+      0.8789
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "allen-key",
+    "kind": "criterion",
+    "verbatim": "Allen Key",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q1-c-iv",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-allen-key-benefit",
+  "questionText": "Explain one benefit of using this tool to tighten or loosen bolts.",
+  "stem": "The handlebars on the electric scooter can be adjusted.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Adjustment of handlebars on electric scooter",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.6166,
+      0.5582,
+      0.8871,
+      0.8789
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "benefit-using-tool-tighten",
+    "kind": "anyN",
+    "verbatim": "Benefit of using this tool to tighten or loosen bolts",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "The design of an allen key makes it suitable for use in tight spaces while providing sufficient leverage to tighten the screws on the handlebars assembly."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q1-d-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(d)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-smart-technology",
+  "questionText": "Explain the meaning of the term ‘Smart Technology’.",
+  "stem": "Smart technology mouthguards have been introduced in rugby to help detect concussion injuries.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Smart mouthguard",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.6015,
+      0.1437,
+      0.8736,
+      0.424
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "meaning-term-smart-technology",
+    "kind": "anyN",
+    "verbatim": "The meaning of the term ‘Smart Technology’",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Smart technology refers to devices and systems designed to operate in a more intelligent, efficient and interconnected manner."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q1-d-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(d)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-smart-technology-applications",
+  "questionText": "Give two other applications of smart technology.",
+  "stem": "Smart technology mouthguards have been introduced in rugby to help detect concussion injuries.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Smart mouthguard",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.6015,
+      0.1437,
+      0.8736,
+      0.424
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-applications-smart-technology",
+    "kind": "anyN",
+    "verbatim": "Other applications of smart technology",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "A smart watch uses smart technology.",
+      "Smart technology is used in entertainment systems such as Alexa."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q1-e-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(e)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-tapping-drill-size",
+  "questionText": "Circle the most suitable drill size for tapping the M5 hole on the drilled metal plate shown.\n2.0 mm\n5.0 mm\n6.5 mm\n4.2 mm",
+  "questionChoices": [
+   "2.0 mm",
+   "5.0 mm",
+   "6.5 mm",
+   "4.2 mm"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drilled metal plate",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.588,
+      0.6116,
+      0.9089,
+      0.7862
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "4-2-mm",
+    "kind": "criterion",
+    "verbatim": "4.2 mm",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q1-e-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(e)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-countersunk-hole",
+  "questionText": "Name the type of hole marked X.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drilled metal plate",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.588,
+      0.6116,
+      0.9089,
+      0.7862
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "countersunk-hole",
+    "kind": "criterion",
+    "verbatim": "Countersunk hole",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q1-e-iii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(e)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-drilling-safety",
+  "questionText": "Identify one safety precaution to be observed when drilling a metal plate.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drilled metal plate",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.588,
+      0.6116,
+      0.9089,
+      0.7862
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "safety-precaution-be-observed",
+    "kind": "anyN",
+    "verbatim": "Safety precaution to be observed when drilling a metal plate",
+    "marks": 5,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "Eye protection such as safety goggles must be worn when drilling a metal plate."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-a-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(a)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-robotics-applications",
+  "questionText": "State two applications of robotic technology.",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A robot",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.6317,
+      0.0736,
+      0.8921,
+      0.1888
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Robotic arm",
+    "pages": [
+     6
+    ],
+    "regions": [
+     {
+      "p": 6,
+      "r": [
+       0.6186,
+       0.2785,
+       0.8936,
+       0.4876
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "applications-robotic-technology",
+    "kind": "anyN",
+    "verbatim": "Applications of robotic technology",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Robotic technology is used in the manufacturing of products such as cars on an assembly line.",
+      "Robotic technology is increasingly used in the medical sector to assist with complex surgical operations."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-a-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(a)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-robotics-disadvantages",
+  "questionText": "Outline one disadvantage of robotic technology.",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A robot",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.6317,
+      0.0736,
+      0.8921,
+      0.1888
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Robotic arm",
+    "pages": [
+     6
+    ],
+    "regions": [
+     {
+      "p": 6,
+      "r": [
+       0.6186,
+       0.2785,
+       0.8936,
+       0.4876
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "disadvantage-robotic-technology",
+    "kind": "anyN",
+    "verbatim": "Disadvantage of robotic technology",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "Robotic technology can be very costly to set up and install and requires significant investment for companies who wish embrace robotic technology."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-b",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(b)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-servo-motors",
+  "questionText": "Explain why servo motors are suitable for use in robotic technology.",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Servo motor",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.6384,
+      0.6458,
+      0.8814,
+      0.8203
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "why-servo-motors-suitable",
+    "kind": "anyN",
+    "verbatim": "Why servo motors are suitable for use in robotic technology",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Servo motors are highly reliable and efficient. These motors provide high torque and are capable of very precise control which make them suitable for use in robotic technology."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-c-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(c)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-potentiometer",
+  "questionText": "Name component X shown on the drive module controller.",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.\n\nDrive module controller units can be used to control servo motors.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drive module controller",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.5964,
+      0.2067,
+      0.9055,
+      0.3967
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "potentiometer-variable-resistor",
+    "kind": "criterion",
+    "verbatim": "Potentiometer (Variable resistor)",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-c-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(c)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-potentiometer-uses",
+  "questionText": "Give one other application of component X.",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.\n\nDrive module controller units can be used to control servo motors.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drive module controller",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.5964,
+      0.2067,
+      0.9055,
+      0.3967
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-application-component-x",
+    "kind": "anyN",
+    "verbatim": "Other application of component X",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "A potentiometer can be used in an electronic circuit to speed up or slow down the rotational speed of a motor."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-c-iii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(c)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-potentiometer-symbol",
+  "questionText": "Draw the electronic symbol used to represent component X.",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.\n\nDrive module controller units can be used to control servo motors.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drive module controller",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.5964,
+      0.2067,
+      0.9055,
+      0.3967
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "draw-electronic-symbol-used",
+    "kind": "criterion",
+    "verbatim": "Draw the electronic symbol used to represent component X.",
+    "marks": 2,
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "figureKey": "jc-engineering-2026-CL-scheme-q2-c-iii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-d-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(d)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-ai-applications",
+  "questionText": "State one other application of Artificial Intelligence (AI).",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.\n\nArtificial Intelligence (AI) is enhancing the capabilities of robots, making them more efficient and versatile.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "AI robotics",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.6623,
+      0.5885,
+      0.8824,
+      0.8354
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-application-artificial-intelligence",
+    "kind": "anyN",
+    "verbatim": "Other application of Artificial Intelligence (AI)",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Artificial Intelligence is widely used in social media to create marketing and promotional content."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-d-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(d)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-ai-risks",
+  "questionText": "Outline two risks or disadvantages associated with the use of Artificial Intelligence (AI).",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.\n\nArtificial Intelligence (AI) is enhancing the capabilities of robots, making them more efficient and versatile.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "AI robotics",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.6623,
+      0.5885,
+      0.8824,
+      0.8354
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "risks-disadvantages-associated-use",
+    "kind": "anyN",
+    "verbatim": "Risks or disadvantages associated with the use of Artificial Intelligence (AI)",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "May cause job losses due to AI automation.",
+      "May create false or misleading content or information."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-e-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(e)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-nylock-nut",
+  "questionText": "Name the type of nut shown, used in the assembly of the robotic gripper.",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Robotic gripper",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.5117,
+      0.0622,
+      0.9099,
+      0.3433
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "nylock-nut",
+    "kind": "criterion",
+    "verbatim": "Nylock nut",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-e-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(e)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-nylock-nut-use",
+  "questionText": "Explain why this nut is suitable for the assembly of a robotic gripper.",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Robotic gripper",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.5117,
+      0.0622,
+      0.9099,
+      0.3433
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "why-nut-suitable-assembly",
+    "kind": "anyN",
+    "verbatim": "Why this nut is suitable for the assembly of a robotic gripper",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "A nylock is a nut with a nylon insert which will prevent the nut from becoming loose due to motion or vibration."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-e-iii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(e)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-cad",
+  "questionText": "Explain the meaning of the term CAD.",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.\n\nThe drawing of the robotic gripper arm shown below was produced using CAD.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "CAD drawing of a robotic gripper arm",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.5863,
+      0.4489,
+      0.9207,
+      0.5867
+     ],
+     "h": [
+      [
+       0.5863,
+       0.5107,
+       0.6099,
+       0.5867
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "computer-aided-design",
+    "kind": "criterion",
+    "verbatim": "Computer Aided Design",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-e-iv",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(e)(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-cam-processes",
+  "questionText": "Name two suitable computer aided manufacturing (CAM) processes to manufacture the gripper arm shown.",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "CAD drawing of a robotic gripper arm",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.5863,
+      0.4489,
+      0.9207,
+      0.5867
+     ],
+     "h": [
+      [
+       0.5863,
+       0.5107,
+       0.6099,
+       0.5867
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "computer-aided-manufacturing-cam",
+    "kind": "anyN",
+    "verbatim": "Computer aided manufacturing (CAM) processes to manufacture the gripper arm",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Laser cutting",
+      "3D printing"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-e-v",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(e)(v)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-rendered-sketch-gripper",
+  "questionText": "In the space provided, draw a rendered sketch of the robotic gripper arm.",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Robotic gripper",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.5117,
+      0.0622,
+      0.9099,
+      0.3433
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "CAD drawing of a robotic gripper arm",
+    "pages": [
+     8
+    ],
+    "regions": [
+     {
+      "p": 8,
+      "r": [
+       0.5863,
+       0.4489,
+       0.9207,
+       0.5867
+      ],
+      "h": [
+       [
+        0.5863,
+        0.5107,
+        0.6099,
+        0.5867
+       ]
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "draw-rendered-sketch-robotic",
+    "kind": "criterion",
+    "verbatim": "Draw a rendered sketch of the robotic gripper arm",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "figureKey": "jc-engineering-2026-CL-scheme-q2-e-v",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-f-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(f)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-simple-gear-train",
+  "questionText": "Select the name of the drive mechanism shown.\nBevel Gears\nSimple Gear Train\nCompound Gear Train",
+  "questionChoices": [
+   "Bevel Gears",
+   "Simple Gear Train",
+   "Compound Gear Train"
+  ],
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drive mechanism",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.5964,
+      0.0713,
+      0.9207,
+      0.5095
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "simple-gear-train",
+    "kind": "criterion",
+    "verbatim": "Simple Gear Train",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-f-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(f)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-idler-gear",
+  "questionText": "Explain the function of gear B in the drive mechanism.",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drive mechanism",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.5964,
+      0.0713,
+      0.9207,
+      0.5095
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "function-gear-b-drive",
+    "kind": "anyN",
+    "verbatim": "Function of gear B in the drive mechanism",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Gear B is an idler gear which ensures that the driven gear will rotate in the same direction as the drive gear."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-f-iii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(f)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-gear-direction",
+  "questionText": "If gear A rotates clockwise, in which direction does gear C rotate?",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drive mechanism",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.5964,
+      0.0713,
+      0.9207,
+      0.5095
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "clockwise",
+    "kind": "criterion",
+    "verbatim": "Clockwise",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-f-iv",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(f)(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-gear-speed",
+  "questionText": "If gear A rotates at a speed of 100 RPM, select the correct speed of gear C.\n1000 RPM\n10 RPM\n100 RPM",
+  "questionChoices": [
+   "1000 RPM",
+   "10 RPM",
+   "100 RPM"
+  ],
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drive mechanism",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.5964,
+      0.0713,
+      0.9207,
+      0.5095
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "100-rpm",
+    "kind": "criterion",
+    "verbatim": "100 RPM",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q2-f-v",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(f)(v)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-keyway",
+  "questionText": "Explain the purpose of the keyway on the gear shown.",
+  "stem": "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Keyway",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.6771,
+      0.6983,
+      0.9022,
+      0.8836
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "purpose-keyway-gear",
+    "kind": "anyN",
+    "verbatim": "Purpose of the keyway on the gear",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "A keyway is used to eliminate the risk of slippage when a gear is assembled onto a shaft in an engineering mechanism."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q3-a",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(a)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-security-system-components",
+  "questionText": "A device that detects and responds to some type of input from the physical environment.\nLED\nSensor\nVisual Display Unit\nSD Card\nA removable memory device used to store and transfer digital data.\nLED\nSensor\nVisual Display Unit\nSD Card\nA semiconductor device that emits light when current flows through it.\nLED\nSensor\nVisual Display Unit\nSD Card\nA device with a screen that displays and represents information in visual form.\nLED\nSensor\nVisual Display Unit\nSD Card",
+  "stem": "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems.\n\nThe following four terms are associated with security and safety systems:\nLED\nSensor\nVisual Display Unit\nSD Card\nComplete the table below by inserting the most suitable term, from the list above, next to the description of the term.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "LED",
+     "Sensor",
+     "Visual Display Unit",
+     "SD Card"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "LED",
+     "Sensor",
+     "Visual Display Unit",
+     "SD Card"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "LED",
+     "Sensor",
+     "Visual Display Unit",
+     "SD Card"
+    ]
+   },
+   {
+    "part": "4",
+    "options": [
+     "LED",
+     "Sensor",
+     "Visual Display Unit",
+     "SD Card"
+    ]
+   }
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Security and safety",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.6401,
+      0.076,
+      0.9072,
+      0.1853
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "device-detects-responds-some",
+    "kind": "criterion",
+    "verbatim": "A device that detects and responds to some type of input from the physical environment.",
+    "marks": 2,
+    "ask": true
+   },
+   {
+    "id": "removable-memory-device-used",
+    "kind": "criterion",
+    "verbatim": "A removable memory device used to store and transfer digital data.",
+    "marks": 2,
+    "ask": true
+   },
+   {
+    "id": "semiconductor-device-emits-light",
+    "kind": "criterion",
+    "verbatim": "A semiconductor device that emits light when current flows through it.",
+    "marks": 2,
+    "ask": true
+   },
+   {
+    "id": "device-screen-displays-represents",
+    "kind": "criterion",
+    "verbatim": "A device with a screen that displays and represents information in visual form.",
+    "marks": 2,
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "figureKey": "jc-engineering-2026-CL-scheme-q3-a",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q3-b-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(b)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-cutting-a-slot",
+  "questionText": "Outline three steps required to manufacture slot A in this bracket.",
+  "stem": "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems.\n\nA steel bracket to mount a security camera is shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Steel bracket",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.6216,
+      0.5629,
+      0.9089,
+      0.8812
+     ],
+     "h": [
+      [
+       0.6216,
+       0.5629,
+       0.6401,
+       0.5903
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "steps-required-manufacture-slot",
+    "kind": "anyN",
+    "verbatim": "Steps required to manufacture slot A",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 1,
+     "options": [
+      "Drill the two slot end holes to the required dimension.",
+      "Cut the internal sides of the slot between the two holes.",
+      "File finish the sides of the slot and remove unsafe edges."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q3-b-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(b)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-bending-steel",
+  "questionText": "Describe how the steel bracket is bent to shape.",
+  "stem": "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems.\n\nA steel bracket to mount a security camera is shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Steel bracket",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.6216,
+      0.5629,
+      0.9089,
+      0.8812
+     ],
+     "h": [
+      [
+       0.6216,
+       0.5629,
+       0.6401,
+       0.5903
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "steel-bracket-bent-shape",
+    "kind": "anyN",
+    "verbatim": "How the steel bracket is bent to shape",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "The steel bracket is held in a vice along the bend line with a 90 degree wooden former. Using a hammer and another block of wood as protection the steel bracket is struck repeatedly until it forms a right angle. The process is repeated on the other bend line to complete the final shape of the bracket."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q3-b-iii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(b)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-finishing-steel",
+  "questionText": "State a suitable finish for the steel bracket.",
+  "stem": "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems.\n\nA steel bracket to mount a security camera is shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Steel bracket",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.6216,
+      0.5629,
+      0.9089,
+      0.8812
+     ],
+     "h": [
+      [
+       0.6216,
+       0.5629,
+       0.6401,
+       0.5903
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "suitable-finish-steel-bracket",
+    "kind": "anyN",
+    "verbatim": "Suitable finish for the steel bracket",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "A black spray paint finish is suitable for the steel bracket."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q3-c-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(c)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-curved-slot-purpose",
+  "questionText": "Explain the purpose of the slot B shown above.",
+  "stem": "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems.\n\nA wall mounted security camera unit is shown below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Wall mounted security camera unit",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.1814,
+      0.4074,
+      0.8971,
+      0.8409
+     ],
+     "h": [
+      [
+       0.168,
+       0.5903,
+       0.7023,
+       0.8432
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "purpose-slot-b",
+    "kind": "anyN",
+    "verbatim": "Purpose of the slot B",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "The curved slot allows for a camera fixed to the mounting unit to be rotated therefore ensuring that the Camera can be tilted to different angles."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q3-c-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(c)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-serrated-base",
+  "questionText": "Describe the function of the serrated/grooved base on the security camera unit.",
+  "stem": "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems.\n\nA wall mounted security camera unit is shown below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Wall mounted security camera unit",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.1814,
+      0.4074,
+      0.8971,
+      0.8409
+     ],
+     "h": [
+      [
+       0.168,
+       0.5903,
+       0.7023,
+       0.8432
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "function-serrated-grooved-base",
+    "kind": "anyN",
+    "verbatim": "Function of the serrated/grooved base",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "The serrated base allows for 360° rotation and locking of the camera in the desired position as required by the user."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q3-d-i-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(d)(i)–(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-and-gate",
+  "questionText": "(i) Name the logic gate used to open the safe shown above.\n(ii) Draw the logic symbol for the named logic gate.",
+  "stem": "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems.\n\nThe security safe shown is opened using biometric authentication to activate a digital logic gate.\nThe safe door will only open when both facial and fingerprint recognition technology can identify the safe user.\nThe following information is relevant to open the safe.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The security safe",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.604,
+      0.0665,
+      0.9123,
+      0.3563
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Inputs to the logic gate that opens the safe",
+    "pages": [
+     12
+    ],
+    "regions": [
+     {
+      "p": 12,
+      "r": [
+       0.1428,
+       0.1936,
+       0.6048,
+       0.4074
+      ],
+      "h": [
+       [
+        0.5914,
+        0.1936,
+        0.6065,
+        0.2352
+       ]
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "gate",
+    "kind": "criterion",
+    "verbatim": "And Gate",
+    "marks": 1
+   },
+   {
+    "id": "draw-logic-symbol-named",
+    "kind": "criterion",
+    "verbatim": "Draw the logic symbol for the named logic gate.",
+    "marks": 1,
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "figureKey": "jc-engineering-2026-CL-scheme-q3-d-i-d-ii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q3-e-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(e)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-biometric-advantages",
+  "questionText": "State one advantage of using biometric authentication in home security systems.",
+  "stem": "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Biometric authentication",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.668,
+      0.5683,
+      0.8852,
+      0.6833
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantage-using-biometric-authentication",
+    "kind": "anyN",
+    "verbatim": "Advantage of using biometric authentication in home security systems",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Biometrics provides a highly fraud resistant level of security."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q3-e-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(e)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-biometric-types",
+  "questionText": "Name one other type of biometric authentication.",
+  "stem": "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Biometric authentication",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.668,
+      0.5683,
+      0.8852,
+      0.6833
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-type-biometric-authentication",
+    "kind": "anyN",
+    "verbatim": "Other type of biometric authentication",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Iris recognition"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q3-e-iii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(e)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-biometric-passports",
+  "questionText": "Explain why biometric technology is used in travel passports.",
+  "stem": "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Biometric passport",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.6206,
+      0.6981,
+      0.8955,
+      0.8796
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "why-biometric-technology-used",
+    "kind": "anyN",
+    "verbatim": "Why biometric technology is used in travel passports",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "The use of biometric technology helps to match the person with the passport and this reduces the possibility of impersonation."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q3-f",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(f)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-electronic-symbols",
+  "questionText": "A simple security alarm circuit is shown. Four electronic components used to build the circuit are identified by number.\nMatch each of the numbered electronic components to the correct electronic symbol shown below.",
+  "stem": "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Alarm circuit",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.1764,
+      0.0855,
+      0.7006,
+      0.3397
+     ],
+     "h": [
+      [
+       0.1747,
+       0.0831,
+       0.4872,
+       0.1069
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Electronic symbols to match",
+    "pages": [
+     13
+    ],
+    "regions": [
+     {
+      "p": 13,
+      "r": [
+       0.1018,
+       0.3973,
+       0.8983,
+       0.4588
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "match-each-numbered-electronic",
+    "kind": "criterion",
+    "verbatim": "Match each of the numbered electronic components to the correct electronic symbol shown below.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "figureKey": "jc-engineering-2026-CL-scheme-q3-f",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q3-g-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(g)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-online-security-risks",
+  "questionText": "Outline one security risk to personal information or personal data associated with online activity.",
+  "stem": "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "security-risk-personal-information",
+    "kind": "anyN",
+    "verbatim": "Security risk to personal information or personal data associated with online activity",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Personal banking information can be compromised by online activity if correct precautions are not taken."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q3-g-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(g)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-protecting-data-online",
+  "questionText": "Explain two steps that can be taken to protect personal information and personal data online.",
+  "stem": "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "steps-can-be-taken",
+    "kind": "anyN",
+    "verbatim": "Steps that can be taken to protect personal information and personal data online",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Use of a Personal Identification Number (PIN) on online devices helps to protect from online risks.",
+      "Using a password with online accounts helps reduce risk. Passwords should be changed regularly."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q4-a-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-atv-safety-features",
+  "questionText": "Identify two safety features incorporated in the design of ATVs.",
+  "stem": "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "An All Terrain Vehicle (ATV)",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.6241,
+      0.0704,
+      0.8916,
+      0.191
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "safety-features-incorporated-design",
+    "kind": "anyN",
+    "verbatim": "Safety features incorporated in the design of ATVs",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Indicator and warning lights",
+      "Breaking system."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q4-a-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-design-process-stages",
+  "questionText": "The design process involves a number of different stages to create a vehicle such as an ATV.\nMatch the stages of the design process with the appropriate image below.\nThe first match is completed for you.",
+  "stem": "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Stages of the design process and four images",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.0907,
+      0.4157,
+      0.9072,
+      0.6318
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "match-stages-design-process",
+    "kind": "criterion",
+    "verbatim": "Match the stages of the design process with the appropriate image below.",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "figureKey": "jc-engineering-2026-CL-scheme-q4-a-ii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q4-a-iii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-testing-in-design",
+  "questionText": "Explain the purpose of ‘testing’ in the design process.",
+  "stem": "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Testing an ATV",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.6322,
+      0.6992,
+      0.897,
+      0.8588
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "purpose-testing-design-process",
+    "kind": "anyN",
+    "verbatim": "Purpose of ‘testing’ in the design process",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Testing is used to evaluate and modify the Prototype during the early stages of design. Testing is also undertaken to ensure products will perform as expected and are safe to use."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q4-b-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-joining-tubular-steel",
+  "questionText": "Name a suitable method used to join tubular steel.",
+  "stem": "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories.\n\nMany ATVs have storage racks, made from tubular steel, fitted at the rear of the vehicle.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Storage rack",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.6191,
+      0.0736,
+      0.8955,
+      0.2114
+     ],
+     "h": [
+      [
+       0.6191,
+       0.0736,
+       0.6653,
+       0.0891
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "method-used-join-tubular",
+    "kind": "anyN",
+    "verbatim": "Method used to join tubular steel",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Welding the tubular steel."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q4-b-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-lathe-processes",
+  "questionText": "The metal bushing shown, used in attaching the storage rack to an ATV, is machined on a centre lathe.\nList three lathe processes used to make the metal bushing shown.",
+  "stem": "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories.\n\nMany ATVs have storage racks, made from tubular steel, fitted at the rear of the vehicle.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Metal bushing",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.7285,
+      0.3048,
+      0.8768,
+      0.4242
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "lathe-processes-used-make",
+    "kind": "anyN",
+    "verbatim": "Lathe processes used to make the metal bushing",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 1,
+     "options": [
+      "Facing.",
+      "Parallel turning.",
+      "Drilling."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q4-b-iii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-input-and-output-devices",
+  "questionText": "Front headlight\nInput\nOutput\nPush-button ignition\nInput\nOutput\nAnti-theft alarm\nInput\nOutput",
+  "stem": "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories.\n\nOperating features of ATVs may be classified as input or output devices.\nUse a circle to classify as input or output each of the ATV operating features.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Input",
+     "Output"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Input",
+     "Output"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Input",
+     "Output"
+    ]
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "front-headlight",
+    "kind": "criterion",
+    "verbatim": "Front headlight",
+    "marks": 1,
+    "ask": true
+   },
+   {
+    "id": "push-button-ignition",
+    "kind": "criterion",
+    "verbatim": "Push-button ignition",
+    "marks": 1,
+    "ask": true
+   },
+   {
+    "id": "anti-theft-alarm",
+    "kind": "criterion",
+    "verbatim": "Anti-theft alarm",
+    "marks": 1,
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "figureKey": "jc-engineering-2026-CL-scheme-q4-b-iii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q4-c-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(c)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-chain-and-sprocket",
+  "questionText": "Name the drive mechanism shown opposite which is used in an ATV.",
+  "stem": "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drive mechanism",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.6702,
+      0.6752,
+      0.9338,
+      0.8542
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "chain-sprocket",
+    "kind": "criterion",
+    "verbatim": "Chain and sprocket",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q4-c-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(c)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-lubricating-a-chain",
+  "questionText": "State two methods of lubricating the drive mechanism.",
+  "stem": "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drive mechanism",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.6702,
+      0.6752,
+      0.9338,
+      0.8542
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "methods-lubricating-drive-mechanism",
+    "kind": "anyN",
+    "verbatim": "Methods of lubricating the drive mechanism",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Apply lubricating oil.",
+      "Apply a coating of grease."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q4-c-iii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(c)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-disposing-of-lubricants",
+  "questionText": "Identify two environmental impacts caused by the incorrect disposal of lubricants.",
+  "stem": "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "environmental-impacts-caused-incorrect",
+    "kind": "anyN",
+    "verbatim": "Environmental impacts caused by the incorrect disposal of lubricants",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Contamination of land.",
+      "Contamination of waterways (rivers)."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q4-d-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(d)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-reading-a-working-drawing",
+  "questionText": "Insert, in the table below, the correct measurement for dimension A, dimension B, and dimension C shown above.",
+  "stem": "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories.\n\nA crossbar can be used to strengthen the handlebars of an ATV.\nA dimensioned working drawing for an ATV crossbar, to be manufactured from mild steel, is shown below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Crossbar",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.5527,
+      0.2114,
+      0.9072,
+      0.3278
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Dimensioned working drawing of the crossbar",
+    "pages": [
+     16
+    ],
+    "regions": [
+     {
+      "p": 16,
+      "r": [
+       0.1411,
+       0.342,
+       0.882,
+       0.4964
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "dimension-100mm",
+    "kind": "criterion",
+    "verbatim": "Dimension A 100mm",
+    "marks": 1
+   },
+   {
+    "id": "dimension-b-220mm",
+    "kind": "criterion",
+    "verbatim": "Dimension B 220mm",
+    "marks": 1
+   },
+   {
+    "id": "dimension-c-20mm",
+    "kind": "criterion",
+    "verbatim": "Dimension C 20mm",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q4-d-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(d)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-making-a-crossbar",
+  "questionText": "List three steps used to make the crossbar shown above in the engineering room.",
+  "stem": "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories.\n\nA crossbar can be used to strengthen the handlebars of an ATV.\nA dimensioned working drawing for an ATV crossbar, to be manufactured from mild steel, is shown below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Crossbar",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.5527,
+      0.2114,
+      0.9072,
+      0.3278
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Dimensioned working drawing of the crossbar",
+    "pages": [
+     16
+    ],
+    "regions": [
+     {
+      "p": 16,
+      "r": [
+       0.1411,
+       0.342,
+       0.882,
+       0.4964
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "steps-used-make-crossbar",
+    "kind": "anyN",
+    "verbatim": "Steps used to make the crossbar",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 1,
+     "options": [
+      "Cutting",
+      "Filing",
+      "Drilling"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q4-e-i",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(e)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-rendered-sketch-storage-unit",
+  "questionText": "Design, using a rendered sketch, a storage unit for ATV personal safety equipment.\nThe storage unit should include:\n• A method to hang a helmet\n• An area to hold goggles and gloves.",
+  "stem": "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories.\n\nPersonal safety equipment such as a helmet, gloves, and eye goggles are vital for rider safety when operating an All Terrain Vehicle.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "ATV personal safety equipment",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.6283,
+      0.0733,
+      0.8926,
+      0.2777
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "design-using-rendered-sketch",
+    "kind": "criterion",
+    "verbatim": "Design, using a rendered sketch, a storage unit for ATV personal safety equipment.",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "figureKey": "jc-engineering-2026-CL-scheme-q4-e-i",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2026-cl-q4-e-ii",
+  "subjectId": "jc-engineering",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(e)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-ergonomics",
+  "questionText": "Ergonomics is an important consideration in the design process.\nExplain the meaning of the term ‘ergonomics’.",
+  "stem": "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories.",
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "meaning-term-ergonomics",
+    "kind": "anyN",
+    "verbatim": "The meaning of the term ‘ergonomics’",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Ergonomics is the study of people in their working environment. This influences design to ensure that there is a perfect fit between a product, its purpose and the person using the product."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ }
+]

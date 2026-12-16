@@ -1,0 +1,110 @@
+"""Junior Cycle Engineering: the census walker in paper_census.py and the cards script's refusals."""
+import copy
+import json
+import os
+import tempfile
+import unittest
+
+import jc_engineering_cards as C
+from paper_census import census_jc_engineering
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+
+
+def build_tampered(year, tamper):
+    sit = json.load(open(os.path.join(C.SITTINGS, f'{year}.json')))
+    bad = copy.deepcopy(sit)
+    tamper(bad)
+    with tempfile.TemporaryDirectory() as tmp:
+        with open(os.path.join(tmp, f'{year}.json'), 'w') as f:
+            json.dump(bad, f)
+        saved, C.SITTINGS = C.SITTINGS, tmp
+        try:
+            return C.build(year)[2]
+        finally:
+            C.SITTINGS = saved
+
+
+def card(sit, q, parts):
+    return next(c for c in sit['cards'] if c['q'] == q and c['parts'] == parts)
+
+
+class JcEngineeringCensusTest(unittest.TestCase):
+    def test_2026_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_engineering('jc-engineering', 2026, 'common')
+        self.assertEqual(total, 120)
+        self.assertEqual(len(keys), 59)
+        self.assertEqual(sorted({q for q, _, _ in keys}), [1, 2, 3, 4])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (2, 'e')), ['i', 'ii', 'iii', 'iv', 'v'])
+        self.assertEqual(sorted(r or '' for q, l, r in keys if (q, l) == (3, 'f')), [''])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2026-cl-paper.pdf'))
+
+    def test_2026_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2026)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 57)
+        self.assertEqual(sum(c['totalMarks'] for c in cards), 120)
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-engineering.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2026], sorted(cards, key=lambda c: c['id']))
+
+    # 2026 Q1(b)(i) and Q1(e)(i): the options print in one row and the scheme rings one of them.
+    def test_a_ring_the_scheme_does_not_print_is_refused(self):
+        def says(sit):
+            card(sit, 1, ['b-i', 'b-ii'])['tick']['says'] = ['Acrylic']
+        def answer(sit):
+            card(sit, 1, ['e-i'])['rows'][0]['verbatim'] = '5.0 mm'
+        for tamper in (says, answer):
+            self.assertTrue(build_tampered(2026, tamper), tamper.__name__)
+
+    # 2026 Q2(f)(i) and (iv): two ticked boxes on one scheme page, read as two grids.
+    def test_two_ticked_boxes_on_one_page_are_read_apart(self):
+        def swapped(sit):
+            card(sit, 2, ['f-i'])['tick']['grid'] = '11b'
+        self.assertTrue(build_tampered(2026, swapped))
+
+    def test_a_table_is_its_printed_rows_and_heads(self):
+        def row_moved(sit):
+            text = card(sit, 4, ['b-iii'])['text']
+            text.insert(1, text.pop())
+        def head(sit):  # the grid, the rings and the picture's description agree on a head the paper never prints
+            g = sit['tickGrids']['17']
+            g['cols'] = {'Outlet' if k == 'Output' else k: v for k, v in g['cols'].items()}
+            c = card(sit, 4, ['b-iii'])
+            c['tick']['says'] = ['Outlet' if s == 'Output' else s for s in c['tick']['says']]
+            c['answerPicture']['alt'] = c['answerPicture']['alt'].replace(': Output.', ': Outlet.')
+        def alt(sit):
+            c = card(sit, 4, ['b-iii'])
+            c['answerPicture']['alt'] = c['answerPicture']['alt'].replace('headlight: Output.', 'headlight: Input.')
+        self.assertEqual([r.split(': ', 1)[1] for r in build_tampered(2026, row_moved)],
+                         ["a tick table's rows must be the question's last lines, one ask row each"])
+        self.assertIn('column head not in the paper: Outlet', [r.split(': ', 1)[1] for r in build_tampered(2026, head)])
+        self.assertTrue(build_tampered(2026, alt))
+        _, cards, _ = C.build(2026)
+        table = next(c for c in cards if c['id'].endswith('q4-b-iii'))
+        self.assertEqual(table['partChoices'], [{'part': str(i), 'options': ['Input', 'Output']} for i in (1, 2, 3)])
+        self.assertEqual(table['questionText'].split('\n')[:3], ['Front headlight', 'Input', 'Output'])
+        terms = next(c for c in cards if c['id'].endswith('q3-a'))
+        self.assertEqual([p['options'] for p in terms['partChoices']], [['LED', 'Sensor', 'Visual Display Unit', 'SD Card']] * 4)
+
+    # 2026 Q3(a): the scheme writes a term against each description; the words are read from its table.
+    def test_a_word_the_scheme_does_not_write_is_refused(self):
+        def says(sit):
+            card(sit, 3, ['a'])['tick']['says'] = ['Sensor', 'LED', 'SD Card', 'Visual Display Unit']
+        self.assertTrue(build_tampered(2026, says))
+
+    def test_a_mark_a_word_or_a_part_not_printed_is_refused(self):
+        def marks(sit):
+            card(sit, 2, ['e-v'])['rows'][0]['marks'] += 1
+        def words(sit):
+            card(sit, 2, ['e-v'])['text'][0] += ' Draw it twice.'
+        def part(sit):
+            card(sit, 3, ['f'])['parts'] = ['f-i']
+        def dropped(sit):
+            sit['cards'] = [c for c in sit['cards'] if c['parts'] != ['g-ii'] or c['q'] != 3]
+        for tamper in (marks, words, part, dropped):
+            self.assertTrue(build_tampered(2026, tamper), tamper.__name__)
+
+
+if __name__ == '__main__':
+    unittest.main()
