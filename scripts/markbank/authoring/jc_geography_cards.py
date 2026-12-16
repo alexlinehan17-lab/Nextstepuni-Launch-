@@ -57,8 +57,9 @@ SHEET_NOTE = {
     'Map': 'The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.',
     'Source Paper': 'The official legend supplied with the examination, as printed.',
 }
-# The scheme's marks column: a price at the end of a line (schemeText.mjs MARKS_COLUMN).
-MARKS_COLUMN = re.compile(r'(?<=\S)[ \t]+\d{1,3}[ \t]*$', re.M)
+# The scheme's marks column: a price at the end of a line (schemeText.mjs MARKS_COLUMN), or a graded one ("4/2/0",
+# 2025 Q3(a)(v)), whose answer wraps round it.
+MARKS_COLUMN = re.compile(r'(?<=\S)[ \t]+\d{1,3}(?:/\d{1,3})*[ \t]*$', re.M)
 TICK = ''            # the scheme's tick mark (Wingdings 2)
 
 

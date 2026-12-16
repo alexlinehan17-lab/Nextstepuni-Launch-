@@ -127,6 +127,12 @@ def summary(year, level=LEVEL):
             continue
         m = LABEL.match(text)
         if bold and q and x < LABEL_X and m and not m.group(3):
+            if m.group(1) and current and current['roman'] and x > current['x'] + 5:
+                # A lettered sentence set right of the open roman is an item of that ask, not a new part (2025
+                # Q4(a)(iv): "(a)" to "(e)" at x = 99 under "(iv)" at x = 85, five sentences to complete from one box).
+                current['text'].append(text)
+                current['last'] = y
+                continue
             if m.group(1):
                 letter = m.group(1)
                 current = {'q': q, 'letter': letter, 'roman': None, 'page': pno, 'x': x, 'y': y, 'last': y, 'text': []}

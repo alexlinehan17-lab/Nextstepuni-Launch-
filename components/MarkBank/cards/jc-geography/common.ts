@@ -2338,4 +2338,1961 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q1-a-i", topicId: "jc-geography-2-3", conceptId: "jc-geography-post-many-square-kilometres-forest-have",
+    section: "Q1", questionRef: "2025 CL Q1(a)(i)",
+    stem: "Greta Thunberg is an environmental activist. Read her tweet below on deforestation.",
+    questionText: "According to the above post, how many square kilometres of forest have been destroyed?\nTick (✓) the correct box.\n1,482 km²\n2,548 km²\n3,974 km²",
+    questionChoices: ["1,482 km²","2,548 km²","3,974 km²"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "2-548-km2", kind: "point", verbatim: "2,548 km²", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TWEET",
+          "title": "Greta Thunberg’s tweet on deforestation",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.139,
+                            0.126,
+                            0.86,
+                            0.452
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q1-a-ii", topicId: "jc-geography-2-3", conceptId: "jc-geography-percentage-did-deforestation-amazon-increase-compared",
+    section: "Q1", questionRef: "2025 CL Q1(a)(ii)",
+    stem: "Greta Thunberg is an environmental activist. Read her tweet below on deforestation.",
+    questionText: "By what percentage did deforestation in the Amazon increase compared to May 2020?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "67", kind: "point", verbatim: "67%", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "TWEET",
+          "title": "Greta Thunberg’s tweet on deforestation",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.139,
+                            0.126,
+                            0.86,
+                            0.452
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q1-a-iii", topicId: "jc-geography-2-3", conceptId: "jc-geography-reason-deforestation-still-happening-many-places",
+    section: "Q1", questionRef: "2025 CL Q1(a)(iii)",
+    questionText: "Briefly explain one reason why deforestation is still happening in many places, including in the Amazon Rainforest.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "n3-vp3", kind: "anyN", verbatim: "N3 + VP3", marks: 6, contextNote: "Clearing land for agriculture, cash crops, palm oil", openList: true, group: {"claimMax":2,"perOption":3,"perOptionSteps":[3,3],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q1-b-i", topicId: "jc-geography-2-3", additionalTopicIds: ["jc-geography-0-4"], conceptId: "jc-geography-fishing-port-recorded-heaviest-weight-fish",
+    section: "Q1", questionRef: "2025 CL Q1(b)(i)",
+    stem: "Examine the table below showing the weight of fish landed (in tonnes) at selected Irish ports in 2019, 2020 and 2021 and answer the questions which follow.",
+    questionText: "Which fishing port recorded the heaviest weight of fish landed in all three years?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "killybegs", kind: "point", verbatim: "Killybegs", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "TABLE",
+          "title": "Weight of Fish Landed (in tonnes) at Selected Irish Ports in 2019, 2020 and 2021",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.202,
+                            0.114,
+                            0.798,
+                            0.273
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q1-b-ii", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-2-3"], conceptId: "jc-geography-calculate-total-weight-fish-landed-at",
+    section: "Q1", questionRef: "2025 CL Q1(b)(ii)",
+    stem: "Examine the table below showing the weight of fish landed (in tonnes) at selected Irish ports in 2019, 2020 and 2021 and answer the questions which follow.",
+    questionText: "Calculate the total weight of fish landed at Dingle Port for the years 2019, 2020 and 2021.\nUse the correct unit of measurement in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "27-780-tonnes", kind: "point", verbatim: "27, 780 tonnes", marks: 4, contextNote: "4 marks for calculation" },
+    { id: "1-mark-unit", kind: "criterion", verbatim: "1 mark for unit", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "TABLE",
+          "title": "Weight of Fish Landed (in tonnes) at Selected Irish Ports in 2019, 2020 and 2021",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.202,
+                            0.114,
+                            0.798,
+                            0.273
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q1-b-iii", topicId: "jc-geography-2-3", conceptId: "jc-geography-sentences-best-describes-overfishing",
+    section: "Q1", questionRef: "2025 CL Q1(b)(iii)",
+    questionText: "Which of the following sentences best describes overfishing?\nTick (✓) the correct box.\nOverfishing occurs when fish are taken from the water faster than they can reproduce.\nOverfishing occurs when trawlers only take enough fish so they are not at risk of becoming extinct in an area.",
+    questionChoices: ["Overfishing occurs when fish are taken from the water faster than they can reproduce.","Overfishing occurs when trawlers only take enough fish so they are not at risk of becoming extinct in an area."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "overfishing-occurs-when-fish", kind: "point", verbatim: "Overfishing occurs when fish are taken from the water faster than they can reproduce.", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q1-b-iv", topicId: "jc-geography-2-3", conceptId: "jc-geography-ways-governments-could-reduce-overfishing",
+    section: "Q1", questionRef: "2025 CL Q1(b)(iv)",
+    questionText: "Explain two ways governments could reduce overfishing.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "n3-vp2-n3-vp2", kind: "anyN", verbatim: "(N3 + VP2) + (N3 + VP2)", marks: 10, contextNote: "Quotas, limit the amount of fish caught\nExclusion Zones, allow fish to reproduce", openList: true, group: {"claimMax":4,"perOption":3,"perOptionSteps":[3,2,3,2],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q2-a", topicId: "jc-geography-1-4", conceptId: "jc-geography-match-each-letters-b-c-d",
+    section: "Q2", questionRef: "2025 CL Q2(a)",
+    questionText: "Match each of the letters A, B, C and D on the water cycle diagram with the correct term in the table.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "evaporation", kind: "point", verbatim: "Evaporation — D", marks: 2 },
+    { id: "runoff", kind: "point", verbatim: "Runoff — B", marks: 2 },
+    { id: "precipitation", kind: "point", verbatim: "Precipitation — C", marks: 2 },
+    { id: "condensation", kind: "point", verbatim: "Condensation — A", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "DIAGRAM",
+          "title": "The water cycle",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.124,
+                            0.601,
+                            0.912,
+                            0.818
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q2-b-i", topicId: "jc-geography-0-3", additionalTopicIds: ["jc-geography-1-6"], conceptId: "jc-geography-locations-aerial-photograph-can-lake-be",
+    section: "Q2", questionRef: "2025 CL Q2(b)(i)",
+    stem: "The aerial photograph below shows the Cathaleen’s Fall Generating Station (Hydro Electric Power HEP) that can be found on the 1:50 000 Ordnance Survey map supplied with this paper.\nExamine both the photograph and map and tick (✓) the correct box for each of the following questions.",
+    questionText: "In which of the following locations of the aerial photograph above can the lake be found?\nLeft foreground\nRight foreground\nLeft background",
+    questionChoices: ["Left foreground","Right foreground","Left background"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "left-background", kind: "point", verbatim: "Left background", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "AERIAL PHOTOGRAPH",
+          "title": "Cathaleen’s Fall Generating Station",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.188,
+                            0.146,
+                            0.835,
+                            0.452
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q2-b-ii", topicId: "jc-geography-0-0", additionalTopicIds: ["jc-geography-1-6"], conceptId: "jc-geography-figure-grid-reference-cathaleens-fall-generating",
+    section: "Q2", questionRef: "2025 CL Q2(b)(ii)",
+    stem: "The aerial photograph below shows the Cathaleen’s Fall Generating Station (Hydro Electric Power HEP) that can be found on the 1:50 000 Ordnance Survey map supplied with this paper.\nExamine both the photograph and map and tick (✓) the correct box for each of the following questions.",
+    questionText: "Which of the following is the correct six-figure grid reference for Cathaleen’s Fall Generating Station?\nG 898 634\nG 888 613\nG 834 593",
+    questionChoices: ["G 898 634","G 888 613","G 834 593"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "g-888-613", kind: "point", verbatim: "G 888 613", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OS MAP",
+          "title": "Ordnance Survey map, supplied separately to this paper: Ballyshannon town and Cathaleen’s Fall",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.4035,
+                            0.4432,
+                            0.8969,
+                            1
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV"
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Ordnance Survey legend, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q2-b-iii", topicId: "jc-geography-1-6", additionalTopicIds: ["jc-geography-1-4"], conceptId: "jc-geography-assaroe-lake-example-manmade-lake-formed",
+    section: "Q2", questionRef: "2025 CL Q2(b)(iii)",
+    stem: "The aerial photograph below shows the Cathaleen’s Fall Generating Station (Hydro Electric Power HEP) that can be found on the 1:50 000 Ordnance Survey map supplied with this paper.\nExamine both the photograph and map and tick (✓) the correct box for each of the following questions.",
+    questionText: "Assaroe Lake is an example of a manmade lake formed behind the Hydroelectric Generating Station.\nWhich of the following is the correct name for this type of lake?\nReservoir\nRibbon\nCorrie",
+    questionChoices: ["Reservoir","Ribbon","Corrie"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "reservoir", kind: "point", verbatim: "Reservoir", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "AERIAL PHOTOGRAPH",
+          "title": "Cathaleen’s Fall Generating Station",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.188,
+                            0.146,
+                            0.835,
+                            0.452
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q2-b-iv", topicId: "jc-geography-1-6", conceptId: "jc-geography-type-energy-hydroelectric-power-hep",
+    section: "Q2", questionRef: "2025 CL Q2(b)(iv)",
+    questionText: "Which type of energy is hydroelectric power (HEP)?\nRenewable\nNon-Renewable",
+    questionChoices: ["Renewable","Non-Renewable"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "renewable", kind: "point", verbatim: "Renewable", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q2-b-v", topicId: "jc-geography-1-6", conceptId: "jc-geography-solar-energy-type-renewable-energy",
+    section: "Q2", questionRef: "2025 CL Q2(b)(v)",
+    questionText: "Solar energy is a type of renewable energy.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "true", kind: "point", verbatim: "True", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q2-c", topicId: "jc-geography-2-1", additionalTopicIds: ["jc-geography-1-6"], conceptId: "jc-geography-building-dam-river-can-have-positive",
+    section: "Q2", questionRef: "2025 CL Q2(c)",
+    questionText: "The building of a dam on a river can have positive and negative impacts on the area around it.\nDiscuss two impacts of building of a new dam and HEP station.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "n2-vp2-vp2-n2", kind: "anyN", verbatim: "(N2 + VP2 + VP2) + (N2 + VP2 + VP2)", marks: 12, contextNote: "Can be positive or negative impact.\nRecreational area, boating activities, tourism, floods land, people lose their homes, forced to migrate.", openList: true, group: {"claimMax":6,"perOption":2,"perOptionSteps":[2,2,2,2,2,2],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q2-d", topicId: "jc-geography-0-2", conceptId: "jc-geography-examine-1-50-000-ordnance-survey",
+    section: "Q2", questionRef: "2025 CL Q2(d)",
+    questionText: "Examine the 1:50 000 Ordnance Survey map and legend supplied with this paper.\nIn the space provided below complete the sketch map of the Ballyshannon area by showing and naming each of the following:\nAssaroe Lake\nThe N15 north of the River Erne\nCathaleen’s Fall Generating Station\nBelalt Strand",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "show-1m", kind: "criterion", verbatim: "Show = 1m", marks: 4, contextNote: "For each of the four items:", permittedMarks: [0,1,2,3,4], parts: [{"id":"assaroe-lake","verbatim":"Assaroe Lake","marks":1,"permittedMarks":[0,1]},{"id":"n15-north-river-erne","verbatim":"The N15 north of the River Erne","marks":1,"permittedMarks":[0,1]},{"id":"cathaleens-fall-generating-station","verbatim":"Cathaleen’s Fall Generating Station","marks":1,"permittedMarks":[0,1]},{"id":"belalt-strand","verbatim":"Belalt Strand","marks":1,"permittedMarks":[0,1]}] },
+    { id: "label-1m", kind: "criterion", verbatim: "Label = 1m", marks: 4, permittedMarks: [0,1,2,3,4], parts: [{"id":"assaroe-lake","verbatim":"Assaroe Lake","marks":1,"permittedMarks":[0,1]},{"id":"n15-north-river-erne","verbatim":"The N15 north of the River Erne","marks":1,"permittedMarks":[0,1]},{"id":"cathaleens-fall-generating-station","verbatim":"Cathaleen’s Fall Generating Station","marks":1,"permittedMarks":[0,1]},{"id":"belalt-strand","verbatim":"Belalt Strand","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OS MAP",
+          "title": "Ordnance Survey map, supplied separately to this paper: Ballyshannon",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0009,
+                            0,
+                            0.8969,
+                            1
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV"
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "SKETCH MAP",
+                "title": "Sketch Map of Ballyshannon",
+                "pages": [
+                      8
+                ],
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.094,
+                                  0.249,
+                                  0.912,
+                                  0.88
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          },
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Ordnance Survey legend, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q3-a-i", topicId: "jc-geography-1-0", conceptId: "jc-geography-match-each-features-labelled-b-c",
+    section: "Q3", questionRef: "2025 CL Q3(a)(i)",
+    stem: "Examine the diagram below, which shows a cross-section of an earthquake and answer each of the following questions.",
+    questionText: "Match each of the features labelled A, B, C and D on the diagram with the correct feature in the table.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "epicentre", kind: "point", verbatim: "Epicentre — D", marks: 2 },
+    { id: "fault-line", kind: "point", verbatim: "Fault line — B", marks: 2 },
+    { id: "focus", kind: "point", verbatim: "Focus — C", marks: 2 },
+    { id: "shock-waves", kind: "point", verbatim: "Shock waves — A", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "DIAGRAM",
+          "title": "A cross-section of an earthquake",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.138,
+                            0.179,
+                            0.912,
+                            0.435
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q3-a-ii", topicId: "jc-geography-1-0", conceptId: "jc-geography-types-movement-can-be-seen-at",
+    section: "Q3", questionRef: "2025 CL Q3(a)(ii)",
+    stem: "Examine the diagram below, which shows a cross-section of an earthquake and answer each of the following questions.",
+    questionText: "Which of the following types of movement can be seen at the plate boundary in the diagram?\nTick (✓) the correct box.\nSliding\nSeparating\nColliding",
+    questionChoices: ["Sliding","Separating","Colliding"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "sliding", kind: "point", verbatim: "Sliding", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "DIAGRAM",
+          "title": "A cross-section of an earthquake",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.138,
+                            0.179,
+                            0.912,
+                            0.435
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q3-a-iii", topicId: "jc-geography-1-0", conceptId: "jc-geography-scale-used-measure-earthquakes",
+    section: "Q3", questionRef: "2025 CL Q3(a)(iii)",
+    questionText: "Name one scale used to measure earthquakes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "richter-mercalli-modified-mercalli", kind: "anyN", verbatim: "Richter/ Mercalli / Modified Mercalli / Moment Magnitude Scale (MMS)", marks: 3, group: {"claimMax":1,"perOption":3,"options":["Richter","Mercalli","Modified Mercalli","Moment Magnitude Scale (MMS)"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q3-a-iv", topicId: "jc-geography-1-0", conceptId: "jc-geography-given-small-tremors-follow-main-earthquake",
+    section: "Q3", questionRef: "2025 CL Q3(a)(iv)",
+    questionText: "What is the name given to the small tremors that follow the main earthquake?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "aftershocks", kind: "point", verbatim: "Aftershocks", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q3-a-v", topicId: "jc-geography-1-0", conceptId: "jc-geography-term-epicentre",
+    section: "Q3", questionRef: "2025 CL Q3(a)(v)",
+    questionText: "Briefly explain the term epicentre.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "point-surface-earth-directly", kind: "criterion", verbatim: "The point on the surface of the earth, directly above the focus", marks: 4, permittedMarks: [0,2,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q3-b", topicId: "jc-geography-2-0", conceptId: "jc-geography-examine-photographs-different-ways-people-have",
+    section: "Q3", questionRef: "2025 CL Q3(b)",
+    questionText: "Examine the photographs below of different ways that people have responded to earthquakes and answer the question below.\nMatch each of the photographs A, B, C and D with the response that best matches it in the table below. One has been completed for you.\nEarthquake Drills\nSearch and Rescue Crews\nEmergency Shelter\nTsunami Walls",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "earthquake-drills", kind: "point", verbatim: "Earthquake Drills — B", marks: 2 },
+    { id: "search-rescue-crews", kind: "point", verbatim: "Search and Rescue Crews — C", marks: 2 },
+    { id: "emergency-shelter", kind: "point", verbatim: "Emergency Shelter — A", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PHOTOGRAPHS",
+          "title": "Photographs A, B, C and D: responses to earthquakes",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.144,
+                            0.106,
+                            0.84,
+                            0.391
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q3-c-i", topicId: "jc-geography-2-0", conceptId: "jc-geography-location-have-studied-where-earthquake-volcanic",
+    section: "Q3", questionRef: "2025 CL Q3(c)(i)",
+    questionText: "Name a location that you have studied where an earthquake or volcanic eruption has occurred.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "named-location", kind: "anyN", verbatim: "Named location", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q3-c-ii", topicId: "jc-geography-2-0", conceptId: "jc-geography-economic-social-impact-volcanoes-earthquakes",
+    section: "Q3", questionRef: "2025 CL Q3(c)(ii)",
+    questionText: "Name and explain one economic and one social impact of volcanoes and/or earthquakes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "n2-vp2-vp2-n2", kind: "anyN", verbatim: "(N2 + VP2 + VP2) + (N2 + VP2 + VP2)", marks: 12, contextNote: "Economic – Damage to businesses, loss of employment, loss of income\nSocial – homes destroyed, forced migration, people live in refugee camps", openList: true, group: {"claimMax":6,"perOption":2,"perOptionSteps":[2,2,2,2,2,2],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q3-c-iii", topicId: "jc-geography-1-2", additionalTopicIds: ["jc-geography-2-0"], conceptId: "jc-geography-earthquakes-volcanic-activity-can-cause-mass",
+    section: "Q3", questionRef: "2025 CL Q3(c)(iii)",
+    questionText: "Briefly explain how earthquakes or volcanic activity can cause mass movement.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "vp2-vp2", kind: "anyN", verbatim: "VP2 + VP2", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q4-a-i", topicId: "jc-geography-3-6", conceptId: "jc-geography-report-country-did-donncha-ocallaghan-visit",
+    section: "Q4", questionRef: "2025 CL Q4(a)(i)",
+    stem: "Examine the report below from when Donncha O’Callaghan visited a refugee camp in Syria with the charity UNICEF.",
+    questionText: "According to the report, what country did Donncha O’Callaghan visit?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "syria", kind: "point", verbatim: "Syria", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "REPORT",
+          "title": "Donncha O’Callaghan’s visit to a refugee camp with UNICEF",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.092,
+                            0.132,
+                            0.932,
+                            0.327
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q4-a-ii", topicId: "jc-geography-3-1", conceptId: "jc-geography-list-push-factors-stated-article",
+    section: "Q4", questionRef: "2025 CL Q4(a)(ii)",
+    stem: "Examine the report below from when Donncha O’Callaghan visited a refugee camp in Syria with the charity UNICEF.",
+    questionText: "List the two push factors stated in the article.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "natural-disasters", kind: "point", verbatim: "Natural Disasters", marks: 3 },
+    { id: "war", kind: "point", verbatim: "War", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "REPORT",
+          "title": "Donncha O’Callaghan’s visit to a refugee camp with UNICEF",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.092,
+                            0.132,
+                            0.932,
+                            0.327
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q4-a-iii", topicId: "jc-geography-3-6", conceptId: "jc-geography-type-aid-offered-people-immediately-natural",
+    section: "Q4", questionRef: "2025 CL Q4(a)(iii)",
+    questionText: "Name the type of aid offered to people immediately following a natural disaster or war.\nTick (✓) the correct box.\nDevelopment aid\nEmergency aid",
+    questionChoices: ["Development aid","Emergency aid"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "emergency-aid", kind: "point", verbatim: "Emergency aid", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q4-a-iv", topicId: "jc-geography-3-1", additionalTopicIds: ["jc-geography-3-6"], conceptId: "jc-geography-choose-term-complete-each-sentences-has",
+    section: "Q4", questionRef: "2025 CL Q4(a)(iv)",
+    questionText: "Choose the correct term from the box below to complete each of the following sentences. One has been completed for you.\nwork\nasylum seeker\nemigration\nmultilateral\nbarrier\n(a) Leaving a country to live in another country is known as __________________.\n(b) Moving to a new location in search of ___________________ is an economic factor.\n(c) A person who has been forced to leave their home in search of safety or security is known as an asylum seeker.\n(d) Something that prevents or discourages a person from migrating is known as a ___________________ to migration.\n(e) UNICEF is an example of a ____________________ aid agency.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "leaving-country-live-another", kind: "point", verbatim: "Leaving a country to live in another country is known as __________________. — Emigration", marks: 3 },
+    { id: "moving-new-location-search", kind: "point", verbatim: "Moving to a new location in search of ___________________ is an economic factor. — Work", marks: 3 },
+    { id: "something-prevents-discourages-person", kind: "point", verbatim: "Something that prevents or discourages a person from migrating is known as a ___________________ to migration. — Barrier", marks: 3 },
+    { id: "unicef-example-aid-agency", kind: "point", verbatim: "UNICEF is an example of a ____________________ aid agency. — Multilateral", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q4-b", topicId: "jc-geography-3-5", additionalTopicIds: ["jc-geography-3-4"], conceptId: "jc-geography-donncha-ocallaghan-states-article-these-children",
+    section: "Q4", questionRef: "2025 CL Q4(b)",
+    questionText: "Donncha O’Callaghan states in the article that “These children badly need our help.”\nExplain how improving access to healthcare can benefit young people in the developing world.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "vp3-vp3-vp2", kind: "anyN", verbatim: "VP3 + VP3 + VP2", marks: 8, contextNote: "Increase life expectancy, vaccinations, TB", openList: true, group: {"claimMax":3,"perOption":3,"perOptionSteps":[3,3,2],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q4-c-i", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-4"], conceptId: "jc-geography-sector-lowest-percentage-employment-economic-activities",
+    section: "Q4", questionRef: "2025 CL Q4(c)(i)",
+    stem: "Examine the pie charts below which show the percentage of people employed in different economic activities in Country A and Country B and answer each of the following questions.",
+    questionText: "Name the sector with the lowest percentage (%) employment in economic activities in Country B?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "secondary", kind: "point", verbatim: "Secondary", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PIE CHARTS",
+          "title": "Percentage of people employed in economic activities: Country A and Country B",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.139,
+                            0.429,
+                            0.917,
+                            0.665
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q4-c-ii", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-4"], conceptId: "jc-geography-calculate-x-percentage-people-employed-primary",
+    section: "Q4", questionRef: "2025 CL Q4(c)(ii)",
+    stem: "Examine the pie charts below which show the percentage of people employed in different economic activities in Country A and Country B and answer each of the following questions.",
+    questionText: "Calculate X the percentage of people employed in primary economic activities in Country A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "4", kind: "point", verbatim: "4%", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PIE CHARTS",
+          "title": "Percentage of people employed in economic activities: Country A and Country B",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.139,
+                            0.429,
+                            0.917,
+                            0.665
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q4-c-iii", topicId: "jc-geography-3-4", additionalTopicIds: ["jc-geography-0-4"], conceptId: "jc-geography-countries-pie-charts-previous-page-more",
+    section: "Q4", questionRef: "2025 CL Q4(c)(iii)",
+    stem: "Examine the pie charts below which show the percentage of people employed in different economic activities in Country A and Country B and answer each of the following questions.",
+    questionText: "Which of the two countries in the pie charts on the previous page is more economically developed?\nTick (✓) the correct box.\nCountry A\nCountry B\nExplain one reason for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "country", kind: "point", verbatim: "Country A", marks: 2 },
+    { id: "vp2-vp2-vp2", kind: "anyN", verbatim: "VP2 + VP2 + VP2", marks: 6, contextNote: "More employed in tertiary, higher-level education", openList: true, group: {"claimMax":3,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PIE CHARTS",
+          "title": "Percentage of people employed in economic activities: Country A and Country B",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.139,
+                            0.429,
+                            0.917,
+                            0.665
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q5-a", topicId: "jc-geography-1-4", conceptId: "jc-geography-complete-grid-matching-letter-glacial-feature",
+    section: "Q5", questionRef: "2025 CL Q5(a)",
+    questionText: "Complete the grid below matching the letter with the glacial feature named in the table. One has been completed for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "esker", kind: "point", verbatim: "Esker — D", marks: 2 },
+    { id: "drumlin", kind: "point", verbatim: "Drumlin — A", marks: 2 },
+    { id: "moraine", kind: "point", verbatim: "Moraine — B", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "DIAGRAM AND TABLE",
+          "title": "Glacial features A, B, C and D",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.222,
+                            0.463,
+                            0.733,
+                            0.882
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q5-b", topicId: "jc-geography-1-4", conceptId: "jc-geography-feature-glacial-erosion-aid-labelled-diagram",
+    section: "Q5", questionRef: "2025 CL Q5(b)",
+    questionText: "Name one feature of glacial erosion and explain, with the aid of a labelled diagram, how it was formed.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "n3-vp3-vp2-vp2", kind: "anyN", verbatim: "N3 + VP3 + VP2 + VP2 + Dg2", marks: 12, contextNote: "Accept valid features of erosion only.\nOne VP reserved for a named process of glacial erosion. [Plucking, Abrasion, Freeze-thaw action]", openList: true, group: {"claimMax":5,"perOption":3,"perOptionSteps":[3,3,2,2,2],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q5-c", topicId: "jc-geography-2-5", additionalTopicIds: ["jc-geography-1-4"], conceptId: "jc-geography-discuss-reason-glaciers-melting-at-worrying",
+    section: "Q5", questionRef: "2025 CL Q5(c)",
+    stem: "Glaciers are melting at a rapid rate around the world with studies suggesting that in some mountain ranges glaciers could virtually disappear before the end of the century.",
+    questionText: "Discuss one reason why glaciers are melting at a worrying speed.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "n2-vp2-vp2-vp2", kind: "anyN", verbatim: "N2 + VP2 + VP2 + VP2", marks: 8, contextNote: "Increase in temperature, human activity, etc.", openList: true, group: {"claimMax":4,"perOption":2,"perOptionSteps":[2,2,2,2],"options":[],"responseSlotsOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PHOTOGRAPHS",
+          "title": "Melting glaciers",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.118,
+                            0.11,
+                            0.884,
+                            0.314
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q6-a-i", topicId: "jc-geography-1-3", conceptId: "jc-geography-match-each-figures-1-4-stage",
+    section: "Q6", questionRef: "2025 CL Q6(a)(i)",
+    stem: "Examine Figures 1 to 4 below which show the formation of a developed soil profile.",
+    questionText: "Match each of the Figures 1 to 4 above with the stage of formation in the table below that best matches it. One has been completed for you.\nHorizons begin to form\nBedrock begins to break down\nDefined horizons in a developed soil\nOrganic matter starts to decay",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "bedrock-begins-break-down", kind: "point", verbatim: "Bedrock begins to break down — 1", marks: 2 },
+    { id: "defined-horizons-developed-soil", kind: "point", verbatim: "Defined horizons in a developed soil — 4", marks: 2 },
+    { id: "organic-matter-starts-decay", kind: "point", verbatim: "Organic matter starts to decay — 2", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "FIGURES",
+          "title": "Figures 1 to 4: the formation of a developed soil profile",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.156,
+                            0.115,
+                            0.879,
+                            0.352
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q6-a-ii", topicId: "jc-geography-1-3", additionalTopicIds: ["jc-geography-1-2"], conceptId: "jc-geography-type-weathering-can-have-influence-soil",
+    section: "Q6", questionRef: "2025 CL Q6(a)(ii)",
+    questionText: "Name a type of weathering that can have an influence on soil formation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "named-type-weathering-physical", kind: "anyN", verbatim: "Named type of weathering: Physical, Chemical, Biological", marks: 3, group: {"claimMax":1,"perOption":3,"options":["Physical","Chemical","Biological"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q6-b", topicId: "jc-geography-1-3", conceptId: "jc-geography-factors-influences-soil-formation",
+    section: "Q6", questionRef: "2025 CL Q6(b)",
+    questionText: "Explain how one of the following factors influences soil formation.\nClimate\nVegetation\nParent material",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "vp2-vp2-vp2", kind: "anyN", verbatim: "VP2 + VP2 + VP2", marks: 6, contextNote: "Climate: rate of weathering depends on temperature and precipitation\nVegetation: creates plant litter which breaks down to form humus\nParent Material: weathered rock provides minerals and nutrients", openList: true, group: {"claimMax":3,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q6-c-i", topicId: "jc-geography-2-3", additionalTopicIds: ["jc-geography-1-3"], conceptId: "jc-geography-much-worlds-soil-moderately-highly-degraded",
+    section: "Q6", questionRef: "2025 CL Q6(c)(i)",
+    stem: "Read the article below and answer each of the following questions.",
+    questionText: "How much of the world’s soil is moderately or highly degraded?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "third", kind: "point", verbatim: "A third", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "ARTICLE",
+          "title": "The world needs topsoil to grow 95% of its food",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.091,
+                            0.089,
+                            0.909,
+                            0.28
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q6-c-ii", topicId: "jc-geography-2-3", additionalTopicIds: ["jc-geography-1-3"], conceptId: "jc-geography-list-causes-soil-erosion-mentioned-article",
+    section: "Q6", questionRef: "2025 CL Q6(c)(ii)",
+    stem: "Read the article below and answer each of the following questions.",
+    questionText: "List two causes of soil erosion mentioned in the article.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "intensive-agriculture", kind: "point", verbatim: "Intensive agriculture", marks: 2 },
+    { id: "industrial-activity", kind: "point", verbatim: "Industrial activity", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "ARTICLE",
+          "title": "The world needs topsoil to grow 95% of its food",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.091,
+                            0.089,
+                            0.909,
+                            0.28
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q6-c-iii", topicId: "jc-geography-2-3", additionalTopicIds: ["jc-geography-1-3"], conceptId: "jc-geography-impact-soil-erosion",
+    section: "Q6", questionRef: "2025 CL Q6(c)(iii)",
+    questionText: "Describe one impact of soil erosion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "n3-vp3-vp2", kind: "anyN", verbatim: "N3 + VP3 + VP2", marks: 8, contextNote: "Soil is no longer fertile, crop failure, famine", openList: true, group: {"claimMax":3,"perOption":3,"perOptionSteps":[3,3,2],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q7-a-i", topicId: "jc-geography-1-5", conceptId: "jc-geography-match-each-diagrams-labelled-d-factor",
+    section: "Q7", questionRef: "2025 CL Q7(a)(i)",
+    stem: "Examine the diagrams below which show different factors that influence climate.",
+    questionText: "Match each of the diagrams labelled A to D to the factor affecting climate that best matches it by writing the correct letter in the table below.\nAspect\nLatitude\nPrevailing Winds\nAltitude",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "aspect", kind: "point", verbatim: "Aspect — D", marks: 2 },
+    { id: "latitude", kind: "point", verbatim: "Latitude — A", marks: 2 },
+    { id: "prevailing-winds", kind: "point", verbatim: "Prevailing Winds — B", marks: 2 },
+    { id: "altitude", kind: "point", verbatim: "Altitude — C", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "DIAGRAMS",
+          "title": "Diagrams A, B, C and D: factors that influence climate",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.084,
+                            0.113,
+                            0.914,
+                            0.258
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q7-a-ii", topicId: "jc-geography-1-5", conceptId: "jc-geography-irelands-climate",
+    section: "Q7", questionRef: "2025 CL Q7(a)(ii)",
+    questionText: "Name Ireland’s climate.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "cool-temperate-oceanic", kind: "point", verbatim: "Cool Temperate Oceanic", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q7-a-iii", topicId: "jc-geography-1-5", conceptId: "jc-geography-factor-listed-table-part-i-has",
+    section: "Q7", questionRef: "2025 CL Q7(a)(iii)",
+    stem: "Examine the diagrams below which show different factors that influence climate.",
+    questionText: "Which factor listed in the table in part (i) has the biggest impact on Ireland’s climate? Justify your answer.\nAspect\nLatitude\nPrevailing Winds\nAltitude",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "vp2-vp2-vp2", kind: "anyN", verbatim: "VP2 + VP2 + VP2", marks: 6, contextNote: "Aspect: south facing slopes are warmer for crops to grow\nLatitude: summer tilted towards the sun and warmer temperatures\nPrevailing wind: south westerly warm moist air from the Atlantic Ocean\nAltitude: western mountains cause relief rainfall", openList: true, group: {"claimMax":3,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "DIAGRAMS",
+          "title": "Diagrams A, B, C and D: factors that influence climate",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.084,
+                            0.113,
+                            0.914,
+                            0.258
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q7-b-i", topicId: "jc-geography-1-5", additionalTopicIds: ["jc-geography-0-4"], conceptId: "jc-geography-ireland-under-influence",
+    section: "Q7", questionRef: "2025 CL Q7(b)(i)",
+    stem: "Examine the Met Éireann weather chart below and tick (✓) the correct box for each of the following questions.",
+    questionText: "Which of the following is Ireland under the influence of?\nHigh Pressure\nLow Pressure",
+    questionChoices: ["High Pressure","Low Pressure"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "high-pressure", kind: "point", verbatim: "High Pressure", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "WEATHER CHART",
+          "title": "Met Éireann weather chart",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.143,
+                            0.112,
+                            0.895,
+                            0.365
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q7-b-ii", topicId: "jc-geography-1-5", additionalTopicIds: ["jc-geography-0-4"], conceptId: "jc-geography-atmospheric-pressure-over-area-marked-x",
+    section: "Q7", questionRef: "2025 CL Q7(b)(ii)",
+    stem: "Examine the Met Éireann weather chart below and tick (✓) the correct box for each of the following questions.",
+    questionText: "What is the atmospheric pressure over the area marked X?\n1028 mb\n1024 mb\n1032 mb",
+    questionChoices: ["1028 mb","1024 mb","1032 mb"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "1032-mb", kind: "point", verbatim: "1032 mb", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "WEATHER CHART",
+          "title": "Met Éireann weather chart",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.143,
+                            0.112,
+                            0.895,
+                            0.365
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q7-b-iii", topicId: "jc-geography-1-5", conceptId: "jc-geography-chart-area-pressure-will-there-be",
+    section: "Q7", questionRef: "2025 CL Q7(b)(iii)",
+    stem: "Examine the Met Éireann weather chart below and tick (✓) the correct box for each of the following questions.",
+    questionText: "On the chart above, in which area of pressure will there be higher precipitation?\nHigh Pressure\nLow Pressure",
+    questionChoices: ["High Pressure","Low Pressure"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "low-pressure", kind: "point", verbatim: "Low Pressure", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "WEATHER CHART",
+          "title": "Met Éireann weather chart",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.143,
+                            0.112,
+                            0.895,
+                            0.365
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q7-b-iv", topicId: "jc-geography-1-5", additionalTopicIds: ["jc-geography-0-4"], conceptId: "jc-geography-levels-precipitation-forecast-fall-area-marked",
+    section: "Q7", questionRef: "2025 CL Q7(b)(iv)",
+    stem: "Examine the Met Éireann weather chart below and tick (✓) the correct box for each of the following questions.",
+    questionText: "Which of the following levels of precipitation is forecast to fall in the area marked Y?\n0.3 mm – 0.5 mm\n3 mm – 6 mm\n12 mm – 20 mm",
+    questionChoices: ["0.3 mm – 0.5 mm","3 mm – 6 mm","12 mm – 20 mm"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "3-6-mm", kind: "point", verbatim: "3-6 mm", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "WEATHER CHART",
+          "title": "Met Éireann weather chart",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.143,
+                            0.112,
+                            0.895,
+                            0.365
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q7-b-v", topicId: "jc-geography-1-5", conceptId: "jc-geography-unit-measurement-precipitation",
+    section: "Q7", questionRef: "2025 CL Q7(b)(v)",
+    questionText: "Which of the following is the unit of measurement for precipitation?\nMillimetres (mm)\nMillibars (mb)",
+    questionChoices: ["Millimetres (mm)","Millibars (mb)"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "millimetres-mm", kind: "point", verbatim: "Millimetres (mm)", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q7-b-vi", topicId: "jc-geography-1-5", conceptId: "jc-geography-instrument-used-measure-precipitation",
+    section: "Q7", questionRef: "2025 CL Q7(b)(vi)",
+    questionText: "Which of the following is the instrument used to measure precipitation?\nBarometer\nRain gauge\nAnemometer",
+    questionChoices: ["Barometer","Rain gauge","Anemometer"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "rain-gauge", kind: "point", verbatim: "Rain gauge", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q7-c-i-ii-iii", topicId: "jc-geography-1-5", conceptId: "jc-geography-i-example-significant-weather-event-have",
+    section: "Q7", questionRef: "2025 CL Q7(c)(i)–(iii)",
+    questionText: "(i) Name one example of a significant weather event that you have studied.\n(ii) Name a location that was affected by the weather event named in part (i).\n(iii) Explain how the weather event named in part (i) was formed. Use at least one diagram in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "accurate-named-significant-weather", kind: "criterion", verbatim: "Accurate named significant weather event", marks: 2 },
+    { id: "accurate-named-location", kind: "criterion", verbatim: "Accurate named location", marks: 2 },
+    { id: "vp3-vp3-vp2-dg2", kind: "anyN", verbatim: "VP3 + VP3 + VP2 + Dg2", marks: 10, openList: true, group: {"claimMax":4,"perOption":3,"perOptionSteps":[3,3,2,2],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q8-a-i", topicId: "jc-geography-3-2", conceptId: "jc-geography-match-each-terms-table-settlement-pattern",
+    section: "Q8", questionRef: "2025 CL Q8(a)(i)",
+    questionText: "Match each of the terms in the table below with the settlement pattern in the diagram that best matches it. One has been completed for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "linear", kind: "point", verbatim: "Linear", marks: 3 },
+    { id: "dispersed", kind: "point", verbatim: "Dispersed", marks: 3 },
+    { id: "clustered-nucleated", kind: "point", verbatim: "Clustered/Nucleated", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "DIAGRAM",
+          "title": "Settlement patterns",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.134,
+                            0.137,
+                            0.906,
+                            0.518
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q8-a-ii", topicId: "jc-geography-0-0", additionalTopicIds: ["jc-geography-3-2"], conceptId: "jc-geography-examine-1-50-000-ordnance-survey",
+    section: "Q8", questionRef: "2025 CL Q8(a)(ii)",
+    questionText: "Examine the 1:50 000 Ordnance Survey map of Ballyshannon supplied with this paper.\nGive a four-figure grid reference for an example of a linear settlement pattern that can be seen on the map.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "accurate-grid-reference", kind: "criterion", verbatim: "Accurate Grid Reference", marks: 5, contextNote: "Includes subzone letter and coordinates in easting and northing order" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OS MAP",
+          "title": "Ordnance Survey map, supplied separately to this paper: Ballyshannon",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0009,
+                            0,
+                            0.8969,
+                            1
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV"
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Ordnance Survey legend, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q8-a-iii", topicId: "jc-geography-3-2", conceptId: "jc-geography-linear-settlement-patterns-develop",
+    section: "Q8", questionRef: "2025 CL Q8(a)(iii)",
+    questionText: "Explain briefly why linear settlement patterns develop.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "vp2-vp2-vp2", kind: "anyN", verbatim: "VP2 + VP2 + VP2", marks: 6, contextNote: "Linear: in a line along a road, access to services such as electricity", openList: true, group: {"claimMax":3,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q8-b-i", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-3"], conceptId: "jc-geography-since-1960-more-people-have-been",
+    section: "Q8", questionRef: "2025 CL Q8(b)(i)",
+    stem: "Examine the graph below and indicate whether each of the following statements are true or false by ticking (✓) the correct box.",
+    questionText: "Since 1960 more people have been living in urban areas than rural areas.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "true", kind: "point", verbatim: "True", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "GRAPH",
+          "title": "Urban and Rural Population Change in Developed Regions",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.101,
+                            0.102,
+                            0.882,
+                            0.386
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q8-b-ii", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-3"], conceptId: "jc-geography-there-over-1-billion-people-living",
+    section: "Q8", questionRef: "2025 CL Q8(b)(ii)",
+    stem: "Examine the graph below and indicate whether each of the following statements are true or false by ticking (✓) the correct box.",
+    questionText: "There were over 1 billion people living in urban areas in developed regions in 2010.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "false", kind: "point", verbatim: "False", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "GRAPH",
+          "title": "Urban and Rural Population Change in Developed Regions",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.101,
+                            0.102,
+                            0.882,
+                            0.386
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q8-b-iii", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-3"], conceptId: "jc-geography-rural-population-set-decrease-between-2010",
+    section: "Q8", questionRef: "2025 CL Q8(b)(iii)",
+    stem: "Examine the graph below and indicate whether each of the following statements are true or false by ticking (✓) the correct box.",
+    questionText: "Rural population is set to decrease between 2010 and 2040.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "true", kind: "point", verbatim: "True", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "GRAPH",
+          "title": "Urban and Rural Population Change in Developed Regions",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.101,
+                            0.102,
+                            0.882,
+                            0.386
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q8-b-iv", topicId: "jc-geography-0-4", additionalTopicIds: ["jc-geography-3-3"], conceptId: "jc-geography-1950-2000-overall-trends-showed-decline",
+    section: "Q8", questionRef: "2025 CL Q8(b)(iv)",
+    stem: "Examine the graph below and indicate whether each of the following statements are true or false by ticking (✓) the correct box.",
+    questionText: "From 1950 to 2000 the overall trends showed a decline in the number of people living in rural areas and a rise in people living in urban areas.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "false", kind: "point", verbatim: "False", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "GRAPH",
+          "title": "Urban and Rural Population Change in Developed Regions",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.101,
+                            0.102,
+                            0.882,
+                            0.386
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The chart, graph or table this question asks about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q8-c", topicId: "jc-geography-3-3", conceptId: "jc-geography-reasons-more-people-living-urban-areas",
+    section: "Q8", questionRef: "2025 CL Q8(c)",
+    questionText: "Explain two reasons why more people are living in urban areas than rural areas.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "n3-vp3-n3-vp3", kind: "anyN", verbatim: "(N3 + VP3) + (N3 + VP3)", marks: 12, openList: true, group: {"claimMax":4,"perOption":3,"perOptionSteps":[3,3,3,3],"options":[],"responseSlotsOnly":true} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q9-a", topicId: "jc-geography-2-2", additionalTopicIds: ["jc-geography-2-4","jc-geography-2-7"], conceptId: "jc-geography-examine-images-different-economic-activities-table",
+    section: "Q9", questionRef: "2025 CL Q9(a)",
+    questionText: "Examine the images below of different economic activities. State in the table below whether each image shows an example of a primary, secondary or tertiary economic activity.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "secondary", kind: "point", verbatim: "A Secondary", marks: 3 },
+    { id: "b-primary", kind: "point", verbatim: "B Primary", marks: 3 },
+    { id: "c-tertiary", kind: "point", verbatim: "C Tertiary", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "IMAGES",
+          "title": "Images A, B and C: economic activities",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.126,
+                            0.144,
+                            0.936,
+                            0.251
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q9-b-i", topicId: "jc-geography-0-2", additionalTopicIds: ["jc-geography-2-7"], conceptId: "jc-geography-tourist-information-office-ballyshannon-has-regular",
+    section: "Q9", questionRef: "2025 CL Q9(b)(i)",
+    stem: "Examine the 1:50 000 Ordnance Survey map extract and legend which accompany this paper and answer each of the following questions.",
+    questionText: "The Tourist Information Office in Ballyshannon has regular opening times.\nTick (✓) the correct box.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "false", kind: "point", verbatim: "False", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OS MAP",
+          "title": "Ordnance Survey map, supplied separately to this paper: Ballyshannon town and Cathaleen’s Fall",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.4035,
+                            0.4432,
+                            0.8969,
+                            1
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV"
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Ordnance Survey legend, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q9-b-ii", topicId: "jc-geography-0-0", conceptId: "jc-geography-figure-grid-reference-tourist-information-office",
+    section: "Q9", questionRef: "2025 CL Q9(b)(ii)",
+    stem: "Examine the 1:50 000 Ordnance Survey map extract and legend which accompany this paper and answer each of the following questions.",
+    questionText: "Give a six-figure grid reference for the Tourist Information Office in Ballyshannon.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "g-878-614", kind: "point", verbatim: "G 878 614", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OS MAP",
+          "title": "Ordnance Survey map, supplied separately to this paper: Ballyshannon town and Cathaleen’s Fall",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.4035,
+                            0.4432,
+                            0.8969,
+                            1
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV"
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Ordnance Survey legend, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q9-b-iii", topicId: "jc-geography-0-2", additionalTopicIds: ["jc-geography-2-7"], conceptId: "jc-geography-type-road-r231",
+    section: "Q9", questionRef: "2025 CL Q9(b)(iii)",
+    stem: "Examine the 1:50 000 Ordnance Survey map extract and legend which accompany this paper and answer each of the following questions.",
+    questionText: "What type of road is the R231?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "regional", kind: "point", verbatim: "Regional", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OS MAP",
+          "title": "Ordnance Survey map, supplied separately to this paper: Ballyshannon",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0009,
+                            0,
+                            0.8969,
+                            1
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV"
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Ordnance Survey legend, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q9-b-iv", topicId: "jc-geography-0-0", conceptId: "jc-geography-calculate-area-km2-map",
+    section: "Q9", questionRef: "2025 CL Q9(b)(iv)",
+    stem: "Examine the 1:50 000 Ordnance Survey map extract and legend which accompany this paper and answer each of the following questions.",
+    questionText: "Calculate the area, in km², shown on the map.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "108-km2", kind: "point", verbatim: "108 km²", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OS MAP",
+          "title": "Ordnance Survey map, supplied separately to this paper: Ballyshannon",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0009,
+                            0,
+                            0.8969,
+                            1
+                      ]
+                }
+          ],
+          "measurementRequired": true,
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV"
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "SCALE",
+                "title": "The scale bar printed on the Ordnance Survey legend",
+                "pages": [
+                      1
+                ],
+                "regions": [
+                      {
+                            "p": 1,
+                            "r": [
+                                  0.0831,
+                                  0.9112,
+                                  0.917,
+                                  0.9775
+                            ]
+                      }
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          },
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Ordnance Survey legend, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q9-b-v", topicId: "jc-geography-2-7", additionalTopicIds: ["jc-geography-0-1"], conceptId: "jc-geography-way-physical-geography-ballyshannon-area-influenced",
+    section: "Q9", questionRef: "2025 CL Q9(b)(v)",
+    stem: "Examine the 1:50 000 Ordnance Survey map extract and legend which accompany this paper and answer each of the following questions.",
+    questionText: "Explain one way that the physical geography of the Ballyshannon area influenced the route of the N15 national primary road. Use map evidence to support your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "n3-ev2-vp3", kind: "anyN", verbatim: "N3 + Ev2 + VP3", marks: 8, contextNote: "Low lying area", openList: true, group: {"claimMax":3,"perOption":3,"perOptionSteps":[3,2,3],"options":[],"responseSlotsOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "OS MAP",
+          "title": "Ordnance Survey map, supplied separately to this paper: Ballyshannon",
+          "pages": [
+                1
+          ],
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0009,
+                            0,
+                            0.8969,
+                            1
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV"
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Ordnance Survey legend, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC005CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Geography 2025 Common Level — © State Examinations Commission.",
+    id: "jc-geography-2025-cl-q9-c", topicId: "jc-geography-2-7", conceptId: "jc-geography-discuss-physical-geography-area-helps-attract",
+    section: "Q9", questionRef: "2025 CL Q9(c)",
+    questionText: "Discuss how the physical geography of an area helps to attract tourists.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "vp2-vp2-vp2-vp2", kind: "anyN", verbatim: "VP2 + VP2 + VP2 + VP2", marks: 8, contextNote: "Reference to climate, geomorphology, terrain etc.", openList: true, group: {"claimMax":4,"perOption":2,"options":[],"unlistedAnswersOnly":true} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PHOTOGRAPHS",
+          "title": "Three tourist landscapes",
+          "pages": [
+                25
+          ],
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0.185,
+                            0.399,
+                            0.842,
+                            0.494
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Geography 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
 ];

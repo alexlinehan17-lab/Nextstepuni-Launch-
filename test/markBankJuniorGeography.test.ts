@@ -31,6 +31,7 @@ const sourcesOf = (card: Authored) => [card.sourceMaterial, ...(card.additionalS
 // The scheme's total for each question, as it prints them (the paper prints none of its own).
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2026: { cards: 79, questions: [35, 38, 39, 47, 42, 32, 42, 26, 28, 31] },
+  2025: { cards: 66, questions: [33, 45, 45, 48, 26, 30, 49, 44, 40] },
 };
 
 describe('Junior Cycle Geography deck', () => {
@@ -65,7 +66,7 @@ describe('Junior Cycle Geography deck', () => {
   });
 
   // A part that measures on the map carries the ruler and the printed scale bar beside the cut of the map.
-  for (const id of ['jc-geography-2026-cl-q2-c-iii']) {
+  for (const id of ['jc-geography-2026-cl-q2-c-iii', 'jc-geography-2025-cl-q9-b-iv']) {
     it(`the map measuring card ${id} carries the ruler, the scale bar and the legend`, () => {
       const card = authored.find(c => c.id === id)!;
       expect(card.sourceMaterial).toMatchObject({ sourceLabel: 'Map', measurementRequired: true });
@@ -104,7 +105,7 @@ describe('Junior Cycle Geography deck', () => {
   // last lines), true/false included, whether the tick instruction is printed with the part or in the question's
   // introduction. The scheme's answer is one of them, or the option it names in other words (WORDED). A table of
   // several ticks keeps its rows.
-  const WORDED: Record<string, string> = {};
+  const WORDED: Record<string, string> = { 'jc-geography-2025-cl-q7-b-iv': '3 mm – 6 mm' };
   it('a part with one box to tick shows its options as buttons', async () => {
     const built = await loadCards('jc-geography', 'common');
     const ticks = built.filter(card => card.rows.length === 1 && /tick(?:ing)? \(✓\)/i.test(`${card.questionText}\n${card.stem ?? ''}`));
