@@ -55,8 +55,10 @@ def edge_ink(page, r):
     return count_edges(page.get_pixmap(matrix=fitz.Matrix(WIDTH / w, WIDTH / w), clip=clip, colorspace=fitz.csGRAY))
 
 
-def fills_by_key():
-    """Sources marked `fills` (a photograph that fills its crop, looked at) in the sitting files."""
+def fills_by_key(flag='fills'):
+    """Sources marked `fills` (a photograph that fills its crop, looked at) in the sitting files, or with
+    flag='rowEnd', a table's head and printed example row shown above the rows the card types (2026 Q16(c)(i)):
+    it ends on the example's own ruled line by design, the line whole, and was looked at."""
     out = set()
     for name in sorted(os.listdir(SITTINGS)):
         if not name[:4].isdigit() or not name.endswith('.json'):
@@ -64,7 +66,7 @@ def fills_by_key():
         sitting = json.load(open(os.path.join(SITTINGS, name)))
         for q in sitting['questions'].values():
             for src in (q.get('sources') or {}).values():
-                if src.get('fills'):
+                if src.get(flag):
                     x0, y0, x1, y1 = src['box']
                     r = [round(x0 / 595.22, 3), round(y0 / 842.0, 3), round(x1 / 595.22, 3), round(y1 / 842.0, 3)]
                     out.add(key(int(name[:4]), {'p': src['p'], 'r': r}))
@@ -74,7 +76,7 @@ def fills_by_key():
 def main():
     deck = json.load(open(DECK))
     figures = json.load(open(FIGURES)) if os.path.exists(FIGURES) else {}
-    fills = fills_by_key()
+    fills, row_ends = fills_by_key(), fills_by_key('rowEnd')
     receipt, papers = {}, {}
     for card in deck:
         materials = [card.get('sourceMaterial')] + list(card.get('additionalSourceMaterials') or [])
@@ -88,6 +90,8 @@ def main():
                                         else os.path.join(PAPERS, f"{card['year']}-cl-paper.pdf"))
             ink = edge_ink(papers[doc][region['p'] - 1], region['r'])
             receipt[k] = {'edges': {side: n for side, n in ink.items() if n}, 'fills': k in fills}
+            if k in row_ends:
+                receipt[k]['rowEnd'] = True
         for fig in (card.get('figureKey'), card.get('questionFigureKey')):
             if not fig or fig in receipt:
                 continue
@@ -97,9 +101,11 @@ def main():
     with open(RECEIPT, 'w') as f:
         json.dump(receipt, f, indent=1, ensure_ascii=False)
         f.write('\n')
-    faults = [(k, v) for k, v in receipt.items() if v['edges'] and not v['fills']]
+    faults = [(k, v) for k, v in receipt.items() if v['edges'] and not v['fills'] and not v.get('rowEnd')]
     looked = [k for k, v in receipt.items() if v['edges'] and v['fills']]
-    print(f'{len(receipt)} regions; {len(faults)} with print on an edge; {len(looked)} photographs that fill their crop')
+    rows = [k for k, v in receipt.items() if v['edges'] and v.get('rowEnd')]
+    print(f'{len(receipt)} regions; {len(faults)} with print on an edge; {len(looked)} photographs that fill their crop; '
+          f'{len(rows)} table heads ending on their example row')
     for k, v in faults:
         print('  EDGE', k, v['edges'])
     return 1 if faults else 0

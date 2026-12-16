@@ -1123,12 +1123,42 @@
   "questionRef": "2026 CL Q16(c)(i)",
   "topicId": "jc-business-studies-2-3",
   "conceptId": "jc-business-studies-government-must-have-sources-revenue-pay",
-  "questionText": "The Government must have sources of revenue to pay for the expenses involved in running the country.\nIndicate whether each of the following is an example of current revenue, capital revenue, current expenditure or capital expenditure by placing a tick (✓) in the relevant box. One has been completed for you.",
+  "questionText": "Teacher wages\nCurrent Revenue\nCapital Revenue\nCurrent Expenditure\nCapital Expenditure\nBuilding of new hospital\nCurrent Revenue\nCapital Revenue\nCurrent Expenditure\nCapital Expenditure\nPrivatisation of State-sponsored body\nCurrent Revenue\nCapital Revenue\nCurrent Expenditure\nCapital Expenditure",
+  "stem": "The Government must have sources of revenue to pay for the expenses involved in running the country.\nIndicate whether each of the following is an example of current revenue, capital revenue, current expenditure or capital expenditure by placing a tick (✓) in the relevant box. One has been completed for you.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Current Revenue",
+     "Capital Revenue",
+     "Current Expenditure",
+     "Capital Expenditure"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Current Revenue",
+     "Capital Revenue",
+     "Current Expenditure",
+     "Capital Expenditure"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Current Revenue",
+     "Capital Revenue",
+     "Current Expenditure",
+     "Capital Expenditure"
+    ]
+   }
+  ],
   "sourceMaterial": {
    "kind": "source-text",
    "displayInline": true,
    "label": "Table",
-   "title": "Question 16(c): the table to tick",
+   "title": "Question 16(c)(i): the example the paper completes",
    "pages": [
     15
    ],
@@ -1139,7 +1169,7 @@
       0.157,
       0.201,
       0.913,
-      0.42
+      0.288
      ]
     }
    ],
@@ -1873,7 +1903,8 @@
      7,
      8,
      9
-    ]
+    ],
+    "contextNote": "Cost Depr. N.B.V."
    },
    {
     "id": "current-assets",
@@ -2690,30 +2721,31 @@
   "questionRef": "2026 CL Q18(c)(ii)",
   "topicId": "jc-business-studies-0-9",
   "conceptId": "jc-business-studies-as-responsible-consumers-ian-paula-try",
-  "questionText": "As responsible consumers, Ian and Paula try to make purchases from businesses that behave in an ethical manner.\nIndicate by placing a tick (✓) in the relevant box whether the following business practices are ethical or unethical.",
-  "stem": "Ian and Paula Dolan live in Sligo and pay € 1,200 to rent their house. They have two children. Ian is a plumber and Paula works in childcare. They prepare their household budget on a regular basis.",
-  "sourceMaterial": {
-   "kind": "source-text",
-   "displayInline": true,
-   "label": "Table",
-   "title": "Question 18(c)(ii): the business practices to tick",
-   "pages": [
-    23
-   ],
-   "regions": [
-    {
-     "p": 23,
-     "r": [
-      0.087,
-      0.497,
-      0.913,
-      0.687
-     ]
-    }
-   ],
-   "attribution": "As printed in the SEC Junior Cycle Business Studies 2026 Common Level paper — © State Examinations Commission.",
-   "presentationNote": "The table this question works on, exactly as the examination printed it."
-  },
+  "questionText": "Paying fair wages to employees\nEthical\nUnethical\nHaving unsafe working conditions\nEthical\nUnethical\nPolluting local lakes and rivers\nEthical\nUnethical",
+  "stem": "Ian and Paula Dolan live in Sligo and pay € 1,200 to rent their house. They have two children. Ian is a plumber and Paula works in childcare. They prepare their household budget on a regular basis.\nAs responsible consumers, Ian and Paula try to make purchases from businesses that behave in an ethical manner.\nIndicate by placing a tick (✓) in the relevant box whether the following business practices are ethical or unethical.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Ethical",
+     "Unethical"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Ethical",
+     "Unethical"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Ethical",
+     "Unethical"
+    ]
+   }
+  ],
   "kind": "question",
   "totalMarks": 9,
   "tariffModel": {
@@ -2860,29 +2892,31 @@
   "questionRef": "2026 CL Q3",
   "topicId": "jc-business-studies-1-7",
   "conceptId": "jc-business-studies-read-statements-below-indicate-whether-they",
-  "questionText": "Read the statements below and indicate whether they are true or false by placing a tick (✓) in the relevant box.",
-  "sourceMaterial": {
-   "kind": "source-text",
-   "displayInline": true,
-   "label": "Table",
-   "title": "Question 3: the statements to mark true or false",
-   "pages": [
-    4
-   ],
-   "regions": [
-    {
-     "p": 4,
-     "r": [
-      0.087,
-      0.493,
-      0.914,
-      0.721
-     ]
-    }
-   ],
-   "attribution": "As printed in the SEC Junior Cycle Business Studies 2026 Common Level paper — © State Examinations Commission.",
-   "presentationNote": "The table this question works on, exactly as the examination printed it."
-  },
+  "questionText": "Target market refers to the group of potential customers that are likely to buy a product or service.\nTrue\nFalse\nMarket research involves buying goods on the spur of the moment without thinking of the consequences.\nTrue\nFalse\nBrainstorming involves group discussion to find ideas or solve problems.\nTrue\nFalse",
+  "stem": "Read the statements below and indicate whether they are true or false by placing a tick (✓) in the relevant box.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "True",
+     "False"
+    ]
+   }
+  ],
   "kind": "question",
   "totalMarks": 6,
   "tariffModel": {
@@ -3138,7 +3172,34 @@
   "questionRef": "2026 CL Q7",
   "topicId": "jc-business-studies-1-0",
   "conceptId": "jc-business-studies-match-each-logo-most-suitable-type",
-  "questionText": "Match each logo with the most suitable type of enterprise by placing a tick (✓) in the relevant box.",
+  "questionText": "Financial Enterprise\nSocial Enterprise\nCultural Enterprise\nFinancial Enterprise\nSocial Enterprise\nCultural Enterprise\nFinancial Enterprise\nSocial Enterprise\nCultural Enterprise",
+  "stem": "Match each logo with the most suitable type of enterprise by placing a tick (✓) in the relevant box.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Financial Enterprise",
+     "Social Enterprise",
+     "Cultural Enterprise"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Financial Enterprise",
+     "Social Enterprise",
+     "Cultural Enterprise"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Financial Enterprise",
+     "Social Enterprise",
+     "Cultural Enterprise"
+    ]
+   }
+  ],
   "practiceNotes": [
    "The scheme's answer is the ticked table shown under the question."
   ],

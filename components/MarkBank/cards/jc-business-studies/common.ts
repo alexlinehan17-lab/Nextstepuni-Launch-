@@ -72,6 +72,7 @@ export const CARDS: SecCard[] = [
     id: "jc-business-studies-2026-cl-q10", topicId: "jc-business-studies-1-12", conceptId: "jc-business-studies-balance-bank-account-bring-down-balance",
     section: "Q10", questionRef: "2026 CL Q10",
     questionText: "Balance the following bank account and bring down the balance at the end of the month.",
+    practiceNotes: ["Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."],
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "may-31-balance-c", kind: "criterion", verbatim: "May 31 Balance c/d 650 O.F", marks: 2, permittedMarks: [0,1,2], parts: [{"id":"may-31","verbatim":"May 31","marks":1,"permittedMarks":[0,1]},{"id":"balance-c-d-650","verbatim":"Balance c/d 650 O.F","marks":1,"permittedMarks":[0,1]}] },
@@ -457,6 +458,7 @@ export const CARDS: SecCard[] = [
     id: "jc-business-studies-2026-cl-q16-b-iii-b-iv", topicId: "jc-business-studies-2-2", conceptId: "jc-business-studies-iii-demand-supply-curves-electric-cars",
     section: "Q16", questionRef: "2026 CL Q16(b)(iii)–(iv)",
     questionText: "(iii) The demand and supply curves for electric cars are shown in the diagram below.\nAs a result of the subsidy, car manufacturers are willing to increase supply by 2,000 units at each price. The new supply schedule is as follows:\nOn the graph above, draw the new supply curve to represent this information. Label it S2.\n(iv) Identify the equilibrium price and quantity resulting from this increase in supply.\nWrite your answers in the table below:",
+    practiceNotes: ["(b)(iii): the scheme's answer is the graph shown under the question.","(b)(iv): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."],
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
     { id: "graph-above-draw-new", kind: "criterion", verbatim: "On the graph above, draw the new supply curve to represent this information. Label it S2.", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8], ask: true },
@@ -547,7 +549,9 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2026 Common Level — © State Examinations Commission.",
     id: "jc-business-studies-2026-cl-q16-c-i", topicId: "jc-business-studies-2-3", conceptId: "jc-business-studies-government-must-have-sources-revenue-pay",
     section: "Q16", questionRef: "2026 CL Q16(c)(i)",
-    questionText: "The Government must have sources of revenue to pay for the expenses involved in running the country.\nIndicate whether each of the following is an example of current revenue, capital revenue, current expenditure or capital expenditure by placing a tick (✓) in the relevant box. One has been completed for you.",
+    stem: "The Government must have sources of revenue to pay for the expenses involved in running the country.\nIndicate whether each of the following is an example of current revenue, capital revenue, current expenditure or capital expenditure by placing a tick (✓) in the relevant box. One has been completed for you.",
+    questionText: "Teacher wages\nCurrent Revenue\nCapital Revenue\nCurrent Expenditure\nCapital Expenditure\nBuilding of new hospital\nCurrent Revenue\nCapital Revenue\nCurrent Expenditure\nCapital Expenditure\nPrivatisation of State-sponsored body\nCurrent Revenue\nCapital Revenue\nCurrent Expenditure\nCapital Expenditure",
+    partChoices: [{"part":"1","options":["Current Revenue","Capital Revenue","Current Expenditure","Capital Expenditure"]},{"part":"2","options":["Current Revenue","Capital Revenue","Current Expenditure","Capital Expenditure"]},{"part":"3","options":["Current Revenue","Capital Revenue","Current Expenditure","Capital Expenditure"]}],
     tariffModel: {"kind":"questionTotal"}, totalMarks: 9,
     rows: [
     { id: "teacher-wages", kind: "point", verbatim: "Teacher wages — Current Expenditure", marks: null },
@@ -558,7 +562,7 @@ export const CARDS: SecCard[] = [
           "kind": "source-text",
           "displayInline": true,
           "label": "Table",
-          "title": "Question 16(c): the table to tick",
+          "title": "Question 16(c)(i): the example the paper completes",
           "pages": [
                 15
           ],
@@ -569,7 +573,7 @@ export const CARDS: SecCard[] = [
                             0.157,
                             0.201,
                             0.913,
-                            0.42
+                            0.288
                       ]
                 }
           ],
@@ -658,11 +662,12 @@ export const CARDS: SecCard[] = [
     section: "Q17", questionRef: "2026 CL Q17(b)(i)–(ii)",
     stem: "Tony Donnelly, an entrepreneur, spotted a gap in his local area for a hardware outlet to provide premium quality supplies to local building contractors and members of the public. In 2023 he set up his own company called Donnelly Ltd.\nThe following trial balance was taken from the books of Donnelly Ltd on 31/12/2025, the end of its financial year. The authorised share capital is 550,000 €1 ordinary shares.\nThe following information is also provided:\nStock 31/12/2025 € 23,500\nDepreciation: Buildings € 5,200\nMotor Vehicles 20%",
     questionText: "(i) Complete the Income Statement for Donnelly Ltd for the year ended 31/12/2025.\n(ii) Prepare the Statement of Financial Position for Donnelly Ltd as at 31/12/2025.",
+    practiceNotes: ["(b)(i)–(ii): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."],
     tariffModel: {"kind":"fixed"}, totalMarks: 42,
     rows: [
     { id: "income-statement-donnelly-ltd", kind: "criterion", verbatim: "Income Statement of Donnelly Ltd for the year ended 31/12/2025", marks: 17, contextNote: "Motor Vehicles 110,000 @ 20% = 22,000", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17], parts: [{"id":"sales-275-000","verbatim":"Sales 275,000","marks":1,"permittedMarks":[0,1]},{"id":"stock-01-01-2025","verbatim":"Stock 01/01/2025 14,200","marks":1,"permittedMarks":[0,1]},{"id":"purchases-130-500","verbatim":"Purchases 130,500","marks":1,"permittedMarks":[0,1]},{"id":"import-duty-8-400","verbatim":"Import Duty 8,400","marks":1,"permittedMarks":[0,1]},{"id":"less-stock-31-12","verbatim":"Less: Stock 31/12/2025 23,500","marks":1,"permittedMarks":[0,1]},{"id":"cost-sales-129-600","verbatim":"Cost of Sales 129,600","marks":1,"permittedMarks":[0,1]},{"id":"gross-profit-145-400","verbatim":"Gross Profit 145,400 O.F","marks":1,"permittedMarks":[0,1]},{"id":"insurance-7-200","verbatim":"Insurance 7,200","marks":1,"permittedMarks":[0,1]},{"id":"advertising-13-400","verbatim":"Advertising 13,400","marks":1,"permittedMarks":[0,1]},{"id":"salaries-wages-52-000","verbatim":"Salaries & Wages 52,000","marks":1,"permittedMarks":[0,1]},{"id":"light-heat-15-100","verbatim":"Light & Heat 15,100","marks":1,"permittedMarks":[0,1]},{"id":"depreciation-buildings-5-200","verbatim":"Depreciation on Buildings 5,200","marks":1,"permittedMarks":[0,1]},{"id":"depreciation-motor-vehicles-22","verbatim":"Depreciation on Motor Vehicles 22,000 O.F","marks":3,"permittedMarks":[0,1,2,3]},{"id":"27-200-o-f","verbatim":"27,200 O.F","marks":1,"permittedMarks":[0,1]},{"id":"net-profit-30-500","verbatim":"Net Profit 30,500 O.F","marks":1,"permittedMarks":[0,1]}] },
     { id: "less-appropriations", kind: "criterion", verbatim: "Less Appropriations:", marks: 3, permittedMarks: [0,1,2,3], parts: [{"id":"dividends-paid-12-000","verbatim":"Dividends paid 12,000","marks":1,"permittedMarks":[0,1]},{"id":"profit-loss-balance-1","verbatim":"Profit & Loss Balance 1/1/2025 45,000","marks":1,"permittedMarks":[0,1]},{"id":"profit-loss-balance-31","verbatim":"Profit & Loss Balance 31/12/2025 63,500 O.F","marks":1,"permittedMarks":[0,1]}] },
-    { id: "fixed-assets", kind: "criterion", verbatim: "Fixed Assets:", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"buildings-260-000-5","verbatim":"Buildings 260,000 5,200 254,800 O.F","marks":3,"permittedMarks":[0,1,2,3]},{"id":"motor-vehicles-110-000","verbatim":"Motor Vehicles 110,000 22,000 O.F 88,000 O.F","marks":3,"permittedMarks":[0,1,2,3]},{"id":"370-000-o-f","verbatim":"370,000 O.F 27,200 O.F 342,800 O.F","marks":3,"permittedMarks":[0,1,2,3]}] },
+    { id: "fixed-assets", kind: "criterion", verbatim: "Fixed Assets:", marks: 9, contextNote: "Cost Depr. N.B.V.", permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"buildings-260-000-5","verbatim":"Buildings 260,000 5,200 254,800 O.F","marks":3,"permittedMarks":[0,1,2,3]},{"id":"motor-vehicles-110-000","verbatim":"Motor Vehicles 110,000 22,000 O.F 88,000 O.F","marks":3,"permittedMarks":[0,1,2,3]},{"id":"370-000-o-f","verbatim":"370,000 O.F 27,200 O.F 342,800 O.F","marks":3,"permittedMarks":[0,1,2,3]}] },
     { id: "current-assets", kind: "criterion", verbatim: "Current Assets:", marks: 3, permittedMarks: [0,1,2,3], parts: [{"id":"closing-stock-31-12","verbatim":"Closing Stock 31/12/2025 23,500","marks":1,"permittedMarks":[0,1]},{"id":"debtors-18-300","verbatim":"Debtors 18,300","marks":1,"permittedMarks":[0,1]},{"id":"cash-21-500","verbatim":"Cash 21,500","marks":1,"permittedMarks":[0,1]}] },
     { id: "current-liabilities-creditors-amounts", kind: "criterion", verbatim: "Current Liabilities/ Creditors amounts falling due within 1 year:", marks: 5, permittedMarks: [0,1,2,3,4,5], parts: [{"id":"creditors-13-000","verbatim":"Creditors 13,000","marks":1,"permittedMarks":[0,1]},{"id":"bank-overdraft-9-600","verbatim":"Bank overdraft 9,600","marks":1,"permittedMarks":[0,1]},{"id":"working-capital-40-700","verbatim":"Working Capital 40,700 O.F","marks":1,"permittedMarks":[0,1]},{"id":"total-net-assets-383","verbatim":"Total Net Assets 383,500 O.F","marks":2,"permittedMarks":[0,1,2]}] },
     { id: "financed", kind: "criterion", verbatim: "Financed by:", marks: 5, permittedMarks: [0,1,2,3,4,5], parts: [{"id":"ordinary-shares-550-000","verbatim":"Ordinary shares 550,000","marks":1,"permittedMarks":[0,1]},{"id":"320-000","verbatim":"320,000","marks":1,"permittedMarks":[0,1]},{"id":"profit-loss-balance-31","verbatim":"Profit & Loss Balance 31/12/2025 63,500 O.F","marks":1,"permittedMarks":[0,1]},{"id":"capital-employed-383-500","verbatim":"Capital Employed 383,500 O.F","marks":2,"permittedMarks":[0,1,2]}] },
@@ -817,6 +822,7 @@ export const CARDS: SecCard[] = [
     section: "Q18", questionRef: "2026 CL Q18(a)(i)",
     stem: "Ian and Paula Dolan live in Sligo and pay € 1,200 to rent their house. They have two children. Ian is a plumber and Paula works in childcare. They prepare their household budget on a regular basis.",
     questionText: "After completing their analysed cash book for the month of May, the Dolan family had the following actual income and actual expenditure:\nActual Income:\nWages € 3,700\nChild benefit € 280\nActual Expenditure:\nHousehold Bills € 1,000\nRent € 1,200\nGroceries € 650\nOther € 400\nUsing this information, complete the Budget Comparison Statement below, by entering the figures into the Actual column.\nComplete the Difference column by calculating the difference between the Actual and Budgeted figures.\nNote: Use a plus sign (+) if actual is GREATER than the budgeted figure.\nUse a minus sign (-) if actual is LESS than the budgeted figure.\nWAGES has already been done for you.",
+    practiceNotes: ["(a)(i): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."],
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
     { id: "income", kind: "criterion", verbatim: "Income", marks: 4, permittedMarks: [0,1,2,3,4], parts: [{"id":"child-benefit-250-280","verbatim":"Child Benefit 250 280 +30 O.F","marks":2,"permittedMarks":[0,1,2]},{"id":"total-income-3-750","verbatim":"Total Income (A) 3,750 3,980 O.F +230 O.F","marks":2,"permittedMarks":[0,1,2]}] },
@@ -895,6 +901,7 @@ export const CARDS: SecCard[] = [
     section: "Q18", questionRef: "2026 CL Q18(b)(i)",
     stem: "Ian and Paula Dolan live in Sligo and pay € 1,200 to rent their house. They have two children. Ian is a plumber and Paula works in childcare. They prepare their household budget on a regular basis.",
     questionText: "Paula works in a local crèche. The details of her weekly earnings and deductions are as follows:\nBasic working week 38 hours\nTotal hours worked 40 hours\nHourly rate of pay € 15\nOvertime rate of pay Double time\nDEDUCTIONS:\nPAYE 20%\nWeekly tax credit € 35\nPRSI € 25.20\nUSC € 9.00\nTrade Union € 5.50\nUsing the above information complete Paula’s wage slip below.",
+    practiceNotes: ["(b)(i): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."],
     tariffModel: {"kind":"fixed"}, totalMarks: 11,
     rows: [
     { id: "basic-570-00", kind: "point", verbatim: "Basic € 570.00", marks: 1, contextNote: "Basic: 38 hrs x €15 = 570" },
@@ -1036,36 +1043,15 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2026 Common Level — © State Examinations Commission.",
     id: "jc-business-studies-2026-cl-q18-c-ii", topicId: "jc-business-studies-0-9", conceptId: "jc-business-studies-as-responsible-consumers-ian-paula-try",
     section: "Q18", questionRef: "2026 CL Q18(c)(ii)",
-    stem: "Ian and Paula Dolan live in Sligo and pay € 1,200 to rent their house. They have two children. Ian is a plumber and Paula works in childcare. They prepare their household budget on a regular basis.",
-    questionText: "As responsible consumers, Ian and Paula try to make purchases from businesses that behave in an ethical manner.\nIndicate by placing a tick (✓) in the relevant box whether the following business practices are ethical or unethical.",
+    stem: "Ian and Paula Dolan live in Sligo and pay € 1,200 to rent their house. They have two children. Ian is a plumber and Paula works in childcare. They prepare their household budget on a regular basis.\nAs responsible consumers, Ian and Paula try to make purchases from businesses that behave in an ethical manner.\nIndicate by placing a tick (✓) in the relevant box whether the following business practices are ethical or unethical.",
+    questionText: "Paying fair wages to employees\nEthical\nUnethical\nHaving unsafe working conditions\nEthical\nUnethical\nPolluting local lakes and rivers\nEthical\nUnethical",
+    partChoices: [{"part":"1","options":["Ethical","Unethical"]},{"part":"2","options":["Ethical","Unethical"]},{"part":"3","options":["Ethical","Unethical"]}],
     tariffModel: {"kind":"questionTotal"}, totalMarks: 9,
     rows: [
     { id: "paying-fair-wages-employees", kind: "point", verbatim: "Paying fair wages to employees — Ethical", marks: null },
     { id: "having-unsafe-working-conditions", kind: "point", verbatim: "Having unsafe working conditions — Unethical", marks: null },
     { id: "polluting-local-lakes-rivers", kind: "point", verbatim: "Polluting local lakes and rivers — Unethical", marks: null },
     ],
-    sourceMaterial: {
-          "kind": "source-text",
-          "displayInline": true,
-          "label": "Table",
-          "title": "Question 18(c)(ii): the business practices to tick",
-          "pages": [
-                23
-          ],
-          "regions": [
-                {
-                      "p": 23,
-                      "r": [
-                            0.087,
-                            0.497,
-                            0.913,
-                            0.687
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Business Studies 2026 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The table this question works on, exactly as the examination printed it."
-    },
   } as SecCard,
   {
     ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
@@ -1075,6 +1061,7 @@ export const CARDS: SecCard[] = [
     id: "jc-business-studies-2026-cl-q2", topicId: "jc-business-studies-1-10", conceptId: "jc-business-studies-complete-balance-extract-statement-account-sent",
     section: "Q2", questionRef: "2026 CL Q2",
     questionText: "Complete and balance the following extract from a statement of account sent by Erivo Ltd to Grande Ltd.",
+    practiceNotes: ["Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."],
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "10-05-2025-credit", kind: "point", verbatim: "10/05/2025 Credit note No. 15 230 5,340", marks: 2 },
@@ -1137,35 +1124,15 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2026 Common Level — © State Examinations Commission.",
     id: "jc-business-studies-2026-cl-q3", topicId: "jc-business-studies-1-7", conceptId: "jc-business-studies-read-statements-below-indicate-whether-they",
     section: "Q3", questionRef: "2026 CL Q3",
-    questionText: "Read the statements below and indicate whether they are true or false by placing a tick (✓) in the relevant box.",
+    stem: "Read the statements below and indicate whether they are true or false by placing a tick (✓) in the relevant box.",
+    questionText: "Target market refers to the group of potential customers that are likely to buy a product or service.\nTrue\nFalse\nMarket research involves buying goods on the spur of the moment without thinking of the consequences.\nTrue\nFalse\nBrainstorming involves group discussion to find ideas or solve problems.\nTrue\nFalse",
+    partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]}],
     tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
     rows: [
     { id: "target-market-refers-group", kind: "point", verbatim: "Target market refers to the group of potential customers that are likely to buy a product or service. — True", marks: null },
     { id: "market-research-involves-buying", kind: "point", verbatim: "Market research involves buying goods on the spur of the moment without thinking of the consequences. — False", marks: null },
     { id: "brainstorming-involves-group-discussion", kind: "point", verbatim: "Brainstorming involves group discussion to find ideas or solve problems. — True", marks: null },
     ],
-    sourceMaterial: {
-          "kind": "source-text",
-          "displayInline": true,
-          "label": "Table",
-          "title": "Question 3: the statements to mark true or false",
-          "pages": [
-                4
-          ],
-          "regions": [
-                {
-                      "p": 4,
-                      "r": [
-                            0.087,
-                            0.493,
-                            0.914,
-                            0.721
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Business Studies 2026 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The table this question works on, exactly as the examination printed it."
-    },
   } as SecCard,
   {
     ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
@@ -1230,7 +1197,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2026 Common Level — © State Examinations Commission.",
     id: "jc-business-studies-2026-cl-q7", topicId: "jc-business-studies-1-0", conceptId: "jc-business-studies-match-each-logo-most-suitable-type",
     section: "Q7", questionRef: "2026 CL Q7",
-    questionText: "Match each logo with the most suitable type of enterprise by placing a tick (✓) in the relevant box.",
+    stem: "Match each logo with the most suitable type of enterprise by placing a tick (✓) in the relevant box.",
+    questionText: "Financial Enterprise\nSocial Enterprise\nCultural Enterprise\nFinancial Enterprise\nSocial Enterprise\nCultural Enterprise\nFinancial Enterprise\nSocial Enterprise\nCultural Enterprise",
+    partChoices: [{"part":"1","options":["Financial Enterprise","Social Enterprise","Cultural Enterprise"]},{"part":"2","options":["Financial Enterprise","Social Enterprise","Cultural Enterprise"]},{"part":"3","options":["Financial Enterprise","Social Enterprise","Cultural Enterprise"]}],
+    practiceNotes: ["The scheme's answer is the ticked table shown under the question."],
     tariffModel: {"kind":"questionTotal"}, totalMarks: 6,
     rows: [
     { id: "match-each-logo-most", kind: "point", verbatim: "Match each logo with the most suitable type of enterprise by placing a tick (✓) in the relevant box.", marks: null, ask: true },

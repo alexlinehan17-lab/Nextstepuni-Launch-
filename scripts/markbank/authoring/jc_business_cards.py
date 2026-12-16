@@ -385,7 +385,7 @@ def build(year):
         for r in spec['rows']:
             row = make_row(r, ids, priced)
             if r.get('ask'):
-                if norm(r['verbatim']) not in norm(qtext) or not spec.get('solution'):
+                if norm(r['verbatim']) not in norm('\n'.join([qtext] + stem)) or not spec.get('solution'):
                     refusals.append(f'{cid}: an ask row must restate the card\'s question and carry the scheme\'s drawing')
                 rows.append(row)
                 continue

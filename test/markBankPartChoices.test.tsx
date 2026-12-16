@@ -54,11 +54,31 @@ describe('tick-box parts that share one mark', () => {
     expect(screen.getAllByRole('group')).toHaveLength(3);
   });
 
+  it('gives each row of a printed tick table its own options, and names a picture row by its place', () => {
+    const table = 'Target market is a group of customers.\nTrue\nFalse\nMarket research is buying on impulse.\nTrue\nFalse';
+    const rows = [{ part: '1', options: ['True', 'False'] }, { part: '2', options: ['True', 'False'] }];
+    const split = splitPartChoices(table, rows);
+    expect(split.map(row => row.text)).toEqual(['Target market is a group of customers.', 'Market research is buying on impulse.']);
+    expect(split.flatMap(row => [row.text, ...row.options]).join('\n')).toBe(table);
+    render(<PartQuestionChoices text={table} parts={rows} renderText={value => <p>{value}</p>} />);
+    fireEvent.click(within(screen.getByRole('group', { name: 'Row 2: select one answer' })).getByRole('radio', { name: 'False' }));
+    expect(within(screen.getByRole('group', { name: 'Row 2: select one answer' })).getByRole('radio', { name: 'False' })).toBeChecked();
+    expect(within(screen.getByRole('group', { name: 'Row 1: select one answer' })).getByRole('radio', { name: 'False' })).not.toBeChecked();
+    cleanup();
+    const logos = 'Social\nCultural\nSocial\nCultural';
+    const logoRows = [{ part: '1', options: ['Social', 'Cultural'] }, { part: '2', options: ['Social', 'Cultural'] }];
+    expect(splitPartChoices(logos, logoRows).map(row => row.text)).toEqual(['', '']);
+    render(<PartQuestionChoices text={logos} parts={logoRows} renderText={value => <p>{value}</p>} />);
+    expect(screen.getByText('Row 1')).toBeInTheDocument();
+    expect(screen.getAllByRole('group')).toHaveLength(2);
+  });
+
   it('every card that carries part choices prints exactly those lines', async () => {
     for (const { subjectId, level } of builtDecks().filter(deck => isJuniorDeck(deck.subjectId))) {
       for (const card of await loadCards(subjectId, level)) {
         if (!card.partChoices) continue;
-        expect(splitPartChoices(card.questionText, card.partChoices).flatMap(part => [part.text, ...part.options]).join('\n'), card.id).toBe(card.questionText);
+        // A picture row (Business Studies' logos) prints no words of its own: its text is empty.
+        expect(splitPartChoices(card.questionText, card.partChoices).flatMap(part => [part.text, ...part.options]).filter(Boolean).join('\n'), card.id).toBe(card.questionText);
       }
     }
   });

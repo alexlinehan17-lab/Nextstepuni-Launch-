@@ -640,7 +640,9 @@ export interface SecCardBase extends CardBase {
   questionChoices?: string[];
   /** The printed options of each part, for one question whose tick-box parts share one mark
    *  (Junior Cycle English 2024 Ordinary Q1). In paper order; no answer key is included here.
-   *  Each part's options are also the last lines of that part in `questionText`. */
+   *  Each part's options are also the last lines of that part in `questionText`. A printed tick
+   *  table with no part letters (Business Studies' true-or-false tables) names its rows "1", "2", ...:
+   *  each row is its own words, then the table's column heads (components/MarkBank/partChoices.ts). */
   partChoices?: { part: string; options: string[] }[];
   /** NextStepUni's own notes on using a question card, never SEC text: shown apart from the scheme under
    *  an explicit app label, as a grid card's are (FrenchRubric.practiceNotes). For a part the scheme answers

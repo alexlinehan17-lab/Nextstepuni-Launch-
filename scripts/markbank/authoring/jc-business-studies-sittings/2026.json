@@ -332,15 +332,16 @@
     "c": {
      "kind": "source-text",
      "label": "Table",
-     "title": "Question 16(c): the table to tick",
+     "title": "Question 16(c)(i): the example the paper completes",
      "p": 15,
      "box": [
       93.5,
       169.6,
       543.6,
-      353.7
+      242.3
      ],
-     "note": "table"
+     "note": "table",
+     "rowEnd": true
     }
    }
   },
@@ -586,7 +587,15 @@
    ],
    "topic": "jc-business-studies-1-7",
    "text": [
-    "Read the statements below and indicate whether they are true or false by placing a tick (✓) in the relevant box."
+    "Target market refers to the group of potential customers that are likely to buy a product or service.",
+    "True",
+    "False",
+    "Market research involves buying goods on the spur of the moment without thinking of the consequences.",
+    "True",
+    "False",
+    "Brainstorming involves group discussion to find ideas or solve problems.",
+    "True",
+    "False"
    ],
    "rows": [
     {
@@ -602,9 +611,7 @@
      "verbatim": "Brainstorming involves group discussion to find ideas or solve problems. — True"
     }
    ],
-   "sources": [
-    "t"
-   ],
+   "sources": [],
    "ticks": {
     "page": 4,
     "columns": [
@@ -612,7 +619,34 @@
      "False"
     ]
    },
-   "total": 6
+   "total": 6,
+   "stem": [
+    "Read the statements below and indicate whether they are true or false by placing a tick (✓) in the relevant box."
+   ],
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "part": "3",
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "concept": "jc-business-studies-read-statements-below-indicate-whether-they"
   },
   {
    "q": 4,
@@ -763,7 +797,15 @@
    ],
    "topic": "jc-business-studies-1-0",
    "text": [
-    "Match each logo with the most suitable type of enterprise by placing a tick (✓) in the relevant box."
+    "Financial Enterprise",
+    "Social Enterprise",
+    "Cultural Enterprise",
+    "Financial Enterprise",
+    "Social Enterprise",
+    "Cultural Enterprise",
+    "Financial Enterprise",
+    "Social Enterprise",
+    "Cultural Enterprise"
    ],
    "rows": [
     {
@@ -788,7 +830,37 @@
    },
    "practiceNotes": [
     "The scheme's answer is the ticked table shown under the question."
-   ]
+   ],
+   "stem": [
+    "Match each logo with the most suitable type of enterprise by placing a tick (✓) in the relevant box."
+   ],
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "Financial Enterprise",
+      "Social Enterprise",
+      "Cultural Enterprise"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "Financial Enterprise",
+      "Social Enterprise",
+      "Cultural Enterprise"
+     ]
+    },
+    {
+     "part": "3",
+     "options": [
+      "Financial Enterprise",
+      "Social Enterprise",
+      "Cultural Enterprise"
+     ]
+    }
+   ],
+   "concept": "jc-business-studies-match-each-logo-most-suitable-type"
   },
   {
    "q": 8,
@@ -1388,8 +1460,21 @@
    ],
    "topic": "jc-business-studies-2-3",
    "text": [
-    "The Government must have sources of revenue to pay for the expenses involved in running the country.",
-    "Indicate whether each of the following is an example of current revenue, capital revenue, current expenditure or capital expenditure by placing a tick (✓) in the relevant box. One has been completed for you."
+    "Teacher wages",
+    "Current Revenue",
+    "Capital Revenue",
+    "Current Expenditure",
+    "Capital Expenditure",
+    "Building of new hospital",
+    "Current Revenue",
+    "Capital Revenue",
+    "Current Expenditure",
+    "Capital Expenditure",
+    "Privatisation of State-sponsored body",
+    "Current Revenue",
+    "Capital Revenue",
+    "Current Expenditure",
+    "Capital Expenditure"
    ],
    "rows": [
     {
@@ -1417,7 +1502,41 @@
      "Capital Expenditure"
     ]
    },
-   "total": 9
+   "total": 9,
+   "stem": [
+    "The Government must have sources of revenue to pay for the expenses involved in running the country.",
+    "Indicate whether each of the following is an example of current revenue, capital revenue, current expenditure or capital expenditure by placing a tick (✓) in the relevant box. One has been completed for you."
+   ],
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "Current Revenue",
+      "Capital Revenue",
+      "Current Expenditure",
+      "Capital Expenditure"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "Current Revenue",
+      "Capital Revenue",
+      "Current Expenditure",
+      "Capital Expenditure"
+     ]
+    },
+    {
+     "part": "3",
+     "options": [
+      "Current Revenue",
+      "Capital Revenue",
+      "Current Expenditure",
+      "Capital Expenditure"
+     ]
+    }
+   ],
+   "concept": "jc-business-studies-government-must-have-sources-revenue-pay"
   },
   {
    "q": 16,
@@ -1707,6 +1826,9 @@
        "verbatim": "370,000 O.F 27,200 O.F 342,800 O.F",
        "marks": 3
       }
+     ],
+     "contextNote": [
+      "Cost Depr. N.B.V."
      ]
     },
     {
@@ -2145,8 +2267,15 @@
    ],
    "topic": "jc-business-studies-0-9",
    "text": [
-    "As responsible consumers, Ian and Paula try to make purchases from businesses that behave in an ethical manner.",
-    "Indicate by placing a tick (✓) in the relevant box whether the following business practices are ethical or unethical."
+    "Paying fair wages to employees",
+    "Ethical",
+    "Unethical",
+    "Having unsafe working conditions",
+    "Ethical",
+    "Unethical",
+    "Polluting local lakes and rivers",
+    "Ethical",
+    "Unethical"
    ],
    "rows": [
     {
@@ -2162,9 +2291,7 @@
      "verbatim": "Polluting local lakes and rivers — Unethical"
     }
    ],
-   "sources": [
-    "tick"
-   ],
+   "sources": [],
    "ticks": {
     "page": 24,
     "columns": [
@@ -2172,7 +2299,36 @@
      "Unethical"
     ]
    },
-   "total": 9
+   "total": 9,
+   "stem": [
+    "Ian and Paula Dolan live in Sligo and pay € 1,200 to rent their house. They have two children. Ian is a plumber and Paula works in childcare. They prepare their household budget on a regular basis.",
+    "As responsible consumers, Ian and Paula try to make purchases from businesses that behave in an ethical manner.",
+    "Indicate by placing a tick (✓) in the relevant box whether the following business practices are ethical or unethical."
+   ],
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "Ethical",
+      "Unethical"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "Ethical",
+      "Unethical"
+     ]
+    },
+    {
+     "part": "3",
+     "options": [
+      "Ethical",
+      "Unethical"
+     ]
+    }
+   ],
+   "concept": "jc-business-studies-as-responsible-consumers-ian-paula-try"
   }
  ]
 }

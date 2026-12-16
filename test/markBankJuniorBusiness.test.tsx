@@ -16,6 +16,8 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
+import { splitPartChoices } from '../components/MarkBank/partChoices';
+import { stemKeepsPrintedBreaks } from '../components/MarkBank/stemText';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
 afterEach(cleanup);
@@ -31,7 +33,7 @@ type Authored = {
 };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-business-studies.json'), 'utf8'));
 const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-business-studies.json'), 'utf8'));
-const edges: Record<string, { edges: Record<string, number>; fills: boolean }> = JSON.parse(
+const edges: Record<string, { edges: Record<string, number>; fills: boolean; rowEnd?: boolean }> = JSON.parse(
   readFileSync(resolve(ROOT, 'scripts/markbank/authoring/jc-business-studies-sittings/edges.json'), 'utf8'));
 
 // The scheme's total for each question, as it prints them.
@@ -82,6 +84,34 @@ describe('Junior Cycle Business Studies deck', () => {
       'Current Liabilities/ Creditors amounts falling due within 1 year:', 'Financed by:']);
   });
 
+  // Tick tables are buttons (desk, 16 Dec 2026): each printed row is its own words and the table's column heads to
+  // tick, rows named 1, 2, 3 because the paper prints no letters; the instruction is the stem, kept as printed.
+  it('every tick table gives each row its own buttons, and loses no printed row', () => {
+    const tables = authored.filter(card => card.partChoices);
+    for (const card of tables) {
+      const split = splitPartChoices(card.questionText, card.partChoices!);
+      expect(split.flatMap(row => [row.text, ...row.options]).filter(Boolean).join('\n'), card.id).toBe(card.questionText);
+      expect(card.partChoices!.map(row => row.part), card.id).toEqual(card.partChoices!.map((_, i) => String(i + 1)));
+      // A row the scheme answers by a column names that column among its options.
+      for (const row of card.rows) {
+        const answer = String(row.verbatim).split(' — ')[1];
+        if (answer) expect(card.partChoices!.some(choice => choice.options.includes(answer)), `${card.id} ${answer}`).toBe(true);
+      }
+    }
+    expect(tables.map(card => card.id).filter(id => id.includes('-2026-')).sort()).toEqual(['jc-business-studies-2026-cl-q16-c-i',
+      'jc-business-studies-2026-cl-q18-c-ii', 'jc-business-studies-2026-cl-q3', 'jc-business-studies-2026-cl-q7']);
+  });
+
+  it('keeps the paper\'s line breaks in an introduction, and names the columns of a three-figure balance sheet row', () => {
+    expect(stemKeepsPrintedBreaks('jc-business-studies')).toBe(true);
+    const accounts = authored.find(c => c.id === 'jc-business-studies-2026-cl-q17-b-i-b-ii')!;
+    expect(accounts.stem?.split('\n').slice(-3)).toEqual(['Stock 31/12/2025 € 23,500', 'Depreciation: Buildings € 5,200', 'Motor Vehicles 20%']);
+    // A balance sheet's fixed assets print three figures a line: the form's column heads say which is which.
+    const fixed = authored.flatMap(card => card.rows.filter(row => /^Fixed Assets/.test(String(row.verbatim))).map(row => [card.id, row] as const));
+    expect(fixed.length).toBeGreaterThan(0);
+    for (const [id, row] of fixed) expect(row.contextNote, id).toBe('Cost Depr. N.B.V.');
+  });
+
   // A card's introduction never sends the student to a picture the card does not show (desk, 15 Dec 2026).
   const POINTS_AT = /\b(?:the )?(?:diagrams?|graphs?|tables?|charts?|pictures?|photographs?|images?|drawings?|infographic)\b(?: below| above| shows?\b)/i;
   it('a card with no picture has no sentence in its introduction that points at one', () => {
@@ -105,7 +135,7 @@ describe('Junior Cycle Business Studies deck', () => {
       }
       for (const figure of [card.figureKey, card.questionFigureKey]) if (figure) expect(edges[figure], figure).toBeDefined();
     }
-    const cut = Object.entries(edges).filter(([, v]) => Object.keys(v.edges).length && !v.fills).map(([k]) => k);
+    const cut = Object.entries(edges).filter(([, v]) => Object.keys(v.edges).length && !v.fills && !v.rowEnd).map(([k]) => k);
     expect(cut).toEqual([]);
   });
 
@@ -125,9 +155,9 @@ describe('Junior Cycle Business Studies deck', () => {
       const card = built.find(c => c.id === id)!;
       expect((card as { figure?: { solution?: boolean } }).figure?.solution, id).toBe(true);
     }
-    // The notes are authored; the deck shows them once build-deck carries a question card's practice notes (asked
-    // of the desk 16 Dec: the change is Science's, not yet on this branch).
-    const notes = (id: string) => (authored.find(c => c.id === id) as { practiceNotes?: string[] } | undefined)?.practiceNotes;
+    // The built deck carries the notes (Science's build-deck change, taken 16 Dec), as authored.
+    const notes = (id: string) => (built.find(c => c.id === id) as { practiceNotes?: string[] } | undefined)?.practiceNotes;
+    for (const card of authored) expect(notes(card.id), card.id).toEqual((card as { practiceNotes?: string[] }).practiceNotes);
     expect(notes('jc-business-studies-2026-cl-q7')).toEqual(["The scheme's answer is the ticked table shown under the question."]);
     expect(notes('jc-business-studies-2026-cl-q16-b-iii-b-iv')?.[0]).toBe("(b)(iii): the scheme's answer is the graph shown under the question.");
   });
