@@ -57,6 +57,9 @@ SUP = str.maketrans('⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉',
 TICK = ('', '✓')
 
 
+RAW = '\x00raw:'  # marks the scheme form kept as printed, for symbol-only lines; norm() can never produce it
+
+
 def norm(text):
     """schemeText.mjs normalise(): the same characters survive on both sides, raised and lowered digits as digits."""
     text = text.replace('', '✓').translate(SUP).lower()
@@ -95,12 +98,17 @@ def scheme_forms(year):
     md = re.sub(r'^## Page \d+\s*$', '', md, flags=re.M)
     stripped = MARKS_COLUMN.sub('', md)
     no_lone = '\n'.join(l for l in stripped.split('\n') if not re.fullmatch(r'\s*\d{1,3}\s*', l))
-    return [norm(md), norm(stripped), norm(no_lone), norm(TARIFF.sub('', no_lone))]
+    return [norm(md), norm(stripped), norm(no_lone), norm(TARIFF.sub('', no_lone)), RAW + md]
 
 
 def found(text, forms):
+    """A line is found when its normalised text is in one of the forms; a line that is only a symbol norm()
+    drops (a unit mark printed as "Ω" alone) is found when the raw forms carry it, word-bounded, as printed."""
     n = norm(text)
-    return bool(n) and any(n in f for f in forms)
+    if n:
+        return any(n in f for f in forms)
+    t = text.strip()
+    return bool(t) and any(re.search(r'(?<!\w)' + re.escape(t) + r'(?!\w)', f) for f in forms if f.startswith(RAW))
 
 
 def cover_total(year):
@@ -139,6 +147,8 @@ def question_ref(year, q, parts):
             groups.setdefault(part.split('-')[0], []).append(part)
         return f'{year} CL Q{q}' + ', '.join(
             frag(g[0]) + (f"–({g[-1].split('-')[1]})" if len(g) > 1 else '') for g in groups.values())
+    if all(len(p) == 1 for p in parts) and any(ord(b) - ord(a) != 1 for a, b in zip(parts, parts[1:])):
+        return f'{year} CL Q{q}' + ', '.join(frag(p) for p in parts)   # parts joined across a gap: Q13(a), (e)
     ref = f'{year} CL Q{q}{frag(first)}'
     if len(parts) > 1:
         ref += '–' + (f'({b[1]})' if len(a) == 2 and len(b) == 2 and a[0] == b[0] else frag(last))
@@ -167,7 +177,8 @@ def tick_answer(year, spec, statement):
             if col not in heads and ' ' in col and text == norm(col):
                 heads[col] = (min(w[0] for w in lines[key]) + max(w[2] for w in lines[key])) / 2
     target = norm(statement)
-    hit = [key for key, text in texts.items() if len(text) >= 5 and text in target]
+    # a short statement ("Oil") is matched only by a whole printed line, so it cannot hit a longer row's text
+    hit = [key for key, text in texts.items() if (len(text) >= 5 and text in target) or (text and text == target)]
     # a statement's lines share one block: a short wrapped line ("Mercury.") must not pull in another row
     block = max(hit, key=lambda key: len(texts[key]))[0] if hit else None
     ys = []
@@ -178,6 +189,35 @@ def tick_answer(year, spec, statement):
         return None
     hits = [min(heads, key=lambda c: abs(heads[c] - x)) for x, y in marks if min(ys) - 4 <= y <= max(ys) + 4]
     return hits[0] if len(hits) == 1 else None
+
+
+def across_answer(pdf, page, heading, row, cell):
+    """The entry under one cell of a sideways table (headings down the left, one column per item): the cell word
+    sits on its heading's printed line, and the answer is the word on the `row` heading's line nearest it across.
+    Used where the scheme's text runs a table line by line ("Arrow 1 2 3 Force Tension Friction Weight"), so its
+    order cannot pair an item with its entry. With `row` None it only finds the cell, for the paper's own table."""
+    with fitz.open(pdf) as doc:
+        words = doc[page - 1].get_text('words')
+
+    def line_of(head):
+        # a table prints each cell as its own text line: the heading's row is the print level with it on its right
+        starts = [w for w in words if norm(w[4]) == norm(head)]
+        if len(starts) != 1:
+            return None
+        h = starts[0]
+        mid = (h[1] + h[3]) / 2
+        return [w for w in words if w[0] > h[2] and abs((w[1] + w[3]) / 2 - mid) < 3]
+    heads = line_of(heading)
+    xs = [(w[0] + w[2]) / 2 for w in heads or [] if norm(w[4]) == norm(cell)]
+    if len(xs) != 1:
+        return None
+    if row is None:
+        return cell
+    entries = line_of(row)
+    if not entries:
+        return None
+    near = min(entries, key=lambda w: abs((w[0] + w[2]) / 2 - xs[0]))
+    return near[4] if abs((near[0] + near[2]) / 2 - xs[0]) < 30 else None
 
 
 def blank_answer(year, spec, statement):
@@ -266,6 +306,10 @@ def make_row(spec, ids):
         rid, n = f'{base}-{n}', n + 1
     ids.add(rid)
     row = {'id': rid, 'kind': kind, 'verbatim': spec['verbatim']}
+    if spec.get('route'):
+        # One side of the scheme's "or" (2023 Q6(a): circle the pooter, the net OR the pitfall trap): the student takes
+        # one route and is paid for it alone. The deck labels each route with the heading before " — ".
+        row['route'] = spec['route']
     if spec.get('ask'):
         # The scheme answers with a drawing and prints no words to claim: the row restates the part's own ask
         # and the answer is the scheme's print, the card's solution figure.
@@ -293,6 +337,19 @@ def make_row(spec, ids):
         # A row the scheme marks in steps is claimed as a mark, not a tick: the deck's criterion kind.
         row['kind'] = 'criterion'
     return row
+
+
+def card_total(rows):
+    """The card's marks: rows on no route, plus ONE route, since a student takes one side of the scheme's "or".
+    Every route must reach the same total (the deck's tariffFault drops a card whose routes differ)."""
+    common = sum(r['marks'] for r in rows if not r.get('route'))
+    by_route = {}
+    for r in rows:
+        if r.get('route'):
+            by_route[r['route']] = by_route.get(r['route'], 0) + r['marks']
+    if by_route and len(set(by_route.values())) != 1:
+        raise ValueError(f'routes pay different totals: {by_route}')
+    return common + (next(iter(by_route.values())) if by_route else 0)
 
 
 def build(year):
@@ -329,12 +386,27 @@ def build(year):
                 rows.append(row)
                 continue
             claims = [r['verbatim']] if r['kind'] != 'anyN' else list(r['group']['options'])
+            if r.get('route') and SEP in r['verbatim']:
+                # A route's heading is the scheme's own ("Pooter", "Line graph"), printed above its points rather than
+                # beside each one, so heading and point are each found in the scheme, not as one run.
+                heading, point = r['verbatim'].split(SEP, 1)
+                claims = [heading, point]
             matched = [c for c in claims if SEP in c]
             claims = [c for c in claims if SEP not in c]
             for c in matched:
                 # A matching row: the statement is the paper's and its answer the scheme's, read either from the
                 # scheme's own line ("Small intestine E") or from the column its tick sits in.
                 statement, answer = c.rsplit(SEP, 1)
+                across = spec.get('across')
+                if across:
+                    # "Arrow 1": the heading and its cell, which the paper's own table must print on one line
+                    head, _, cell = statement.partition(' ')
+                    if head != across['heading'] or across_answer(paper_path(year), across['paper'], head, None, cell) is None:
+                        refusals.append(f'{cid}: the paper\'s table prints no {statement!r}')
+                    word = across_answer(scheme_pdf(year), across['page'], head, across['row'], cell)
+                    if word is None or norm(word) != norm(answer):
+                        refusals.append(f'{cid}: the scheme puts {word!r} under {statement!r}, the card says {answer!r}')
+                    continue
                 if not found(re.sub(r'^\((?:[a-z]|[ivx]+)\)\s*', '', statement), pforms):
                     refusals.append(f'{cid}: statement not in the paper: {statement[:80]}')
                 if spec.get('blanks'):
@@ -355,7 +427,7 @@ def build(year):
                 if not found(c, sforms):
                     refusals.append(f'{cid}: not in the scheme: {c[:90]}')
             rows.append(row)
-        total = sum(r['marks'] for r in rows)
+        total = card_total(rows)
         per_q[q] = per_q.get(q, 0) + total
         for t in [spec['topic']] + spec.get('also', []):
             if t not in known:

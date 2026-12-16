@@ -579,9 +579,9 @@ export interface SecCardBase extends CardBase {
   // Junior Cycle History prints eight QUESTIONS and no lettered section, so,
   // as for Latin, the section is the printed question: 'Q1' to 'Q8'.
   | 'Q6' | 'Q7' | 'Q8'
-  // Junior Cycle Science prints sixteen QUESTIONS (2026) and no lettered
-  // section, so it files the same way, 'Q1' to 'Q16'.
-  | 'Q9' | 'Q10' | 'Q11' | 'Q12' | 'Q13' | 'Q14' | 'Q15' | 'Q16'
+  // Junior Cycle Science prints sixteen QUESTIONS (2026) or seventeen (2024)
+  // and no lettered section, so it files the same way, 'Q1' to 'Q17'.
+  | 'Q9' | 'Q10' | 'Q11' | 'Q12' | 'Q13' | 'Q14' | 'Q15' | 'Q16' | 'Q17'
   | `Topic ${number}(${'i' | 'ii' | 'iii' | 'iv' | 'v'})`;
   /** Real paper numbering, e.g. "2025 HL Q6(a)–(b)". */
   questionRef: string;

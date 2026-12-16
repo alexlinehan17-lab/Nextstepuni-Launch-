@@ -1,4 +1,78 @@
 {
+ "jc-science-2024-CL-paper-q1-c": {
+  "src": "/exam-figures/jc-science/markbank/jc-science-2024-CL-paper-q1-c.png",
+  "md5": "380da76fabe2063fc5a2d9548837f661",
+  "alt": "The grassland food chain drawn as a column: the Sun at the top, then grass, snail, blackbird and fox below it, joined by black arrows; the arrow from the Sun to the grass is labelled X, and the arrows leading out from the chain are labelled Y.",
+  "lettersVisible": [
+   "X"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q1(c)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Science 2024 Common Level examination paper — © State Examinations Commission"
+ },
+ "jc-science-2024-CL-paper-q1-d": {
+  "src": "/exam-figures/jc-science/markbank/jc-science-2024-CL-paper-q1-d.png",
+  "md5": "380da76fabe2063fc5a2d9548837f661",
+  "alt": "The grassland food chain drawn as a column: the Sun at the top, then grass, snail, blackbird and fox below it, joined by black arrows; the arrow from the Sun to the grass is labelled X, and the arrows leading out from the chain are labelled Y.",
+  "lettersVisible": [
+   "Y"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q1(d)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Science 2024 Common Level examination paper — © State Examinations Commission"
+ },
+ "jc-science-2024-CL-scheme-q12-d-e-f": {
+  "src": "/exam-figures/jc-science/markbank/jc-science-2024-CL-scheme-q12-d-e-f.png",
+  "md5": "a062c859d276146050221d76c637cd79",
+  "alt": "The marking scheme's own print of its answer to 2024 CL Q12(d)–(f), as the State Examinations Commission set it: a line graph of mass of CO₂ (g) against time (min), its eleven points joined by a solid line that rises from 0 g at 0 minutes to 3.0 g at 8 minutes and stays at 3.0 g to 10 minutes, with a red dashed line that rises more steeply and levels off at 3.0 g before 8 minutes.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q12(d)–(f)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Science 2024 Common Level — © State Examinations Commission"
+ },
+ "jc-science-2024-CL-scheme-q14-b": {
+  "src": "/exam-figures/jc-science/markbank/jc-science-2024-CL-scheme-q14-b.png",
+  "md5": "9de00d303201685d26ea18ea0011a3a5",
+  "alt": "The marking scheme's own print of its answer to 2024 CL Q14(b), as the State Examinations Commission set it: the Moon drawn as a circle with its left half unshaded and its right half shaded dark.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q14(a)–(d)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Science 2024 Common Level — © State Examinations Commission"
+ },
+ "jc-science-2024-CL-scheme-q16-f": {
+  "src": "/exam-figures/jc-science/markbank/jc-science-2024-CL-scheme-q16-f.png",
+  "md5": "3c02eaaecfa01d904b4b9a7a372a4b94",
+  "alt": "The marking scheme's own print of its answer to 2024 CL Q16(f), as the State Examinations Commission set it: an energy profile with Energy labelled up the vertical axis and Reaction along the horizontal axis; the line starts level, rises to a peak and falls to a level higher than where it started.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q16(f)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Science 2024 Common Level — © State Examinations Commission"
+ },
+ "jc-science-2024-CL-scheme-q9-d": {
+  "src": "/exam-figures/jc-science/markbank/jc-science-2024-CL-scheme-q9-d.png",
+  "md5": "d9257497d109541b0b04f09c68ba3a48",
+  "alt": "The marking scheme's own print of its answer to 2024 CL Q9(d), as the State Examinations Commission set it: the Sankey diagram for the kettle, with Electrical energy entering on the left, Heat on the wide arrow that carries most of the energy, and Sound/Light on each of the two narrow arrows that branch downwards (3 marks for each label placed).",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2024 CL Q9(d)",
+  "year": 2024,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Science 2024 Common Level — © State Examinations Commission"
+ },
  "jc-science-2025-CL-scheme-q13-d": {
   "src": "/exam-figures/jc-science/markbank/jc-science-2025-CL-scheme-q13-d.png",
   "md5": "c065d99a12806f1d7c9d6c031b441538",

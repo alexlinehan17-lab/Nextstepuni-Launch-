@@ -7343,5 +7343,4435 @@
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-16"
   }
+ },
+ {
+  "id": "jc-science-2024-cl-q1-a",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(a)",
+  "topicId": "jc-science-3-6",
+  "conceptId": "jc-science-producer-organism-makes-own-food-food",
+  "questionText": "Identify the producer (organism that makes its own food) in the food chain.\nGrass\nSnail\nBlackbird\nFox",
+  "stem": "The diagram shows a grassland food chain. The black arrows indicate the movement of energy through the food chain.",
+  "questionChoices": [
+   "Grass",
+   "Snail",
+   "Blackbird",
+   "Fox"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 1: the grassland food chain",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.711,
+      0.143,
+      0.924,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "grass",
+    "kind": "point",
+    "verbatim": "Grass",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q1-b",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(b)",
+  "topicId": "jc-science-3-6",
+  "conceptId": "jc-science-secondary-consumer-food-chain",
+  "questionText": "Identify the secondary consumer in the food chain.\nGrass\nSnail\nBlackbird\nFox",
+  "stem": "The diagram shows a grassland food chain. The black arrows indicate the movement of energy through the food chain.",
+  "questionChoices": [
+   "Grass",
+   "Snail",
+   "Blackbird",
+   "Fox"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 1: the grassland food chain",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.711,
+      0.143,
+      0.924,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "blackbird",
+    "kind": "point",
+    "verbatim": "Blackbird",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q1-c",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(c)",
+  "topicId": "jc-science-3-6",
+  "conceptId": "jc-science-energy-converted-form-another-at-arrow",
+  "questionText": "Energy is converted from one form to another at arrow X.\nIdentify this energy conversion.\nHeat energy to kinetic energy\nChemical energy to kinetic energy\nSolar energy to chemical energy\nSound energy to chemical energy",
+  "stem": "The diagram shows a grassland food chain. The black arrows indicate the movement of energy through the food chain.",
+  "questionChoices": [
+   "Heat energy to kinetic energy",
+   "Chemical energy to kinetic energy",
+   "Solar energy to chemical energy",
+   "Sound energy to chemical energy"
+  ],
+  "questionFigureKey": "jc-science-2024-CL-paper-q1-c",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "X",
+    "meaning": "Solar energy to chemical energy",
+    "askedInThisQuestion": true
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "solar-energy-chemical-energy",
+    "kind": "point",
+    "verbatim": "Solar energy to chemical energy",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-science-1-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q1-d",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(d)",
+  "topicId": "jc-science-3-6",
+  "conceptId": "jc-science-organisms-release-energy-their-environment",
+  "questionText": "Organisms release energy to their environment.\nWhat form of energy is released to the environment at arrow Y?\nSolar\nHeat\nNuclear",
+  "stem": "The diagram shows a grassland food chain. The black arrows indicate the movement of energy through the food chain.",
+  "questionChoices": [
+   "Solar",
+   "Heat",
+   "Nuclear"
+  ],
+  "questionFigureKey": "jc-science-2024-CL-paper-q1-d",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "Y",
+    "meaning": "Heat",
+    "askedInThisQuestion": true
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "heat",
+    "kind": "point",
+    "verbatim": "Heat",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-science-1-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q1-e",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(e)",
+  "topicId": "jc-science-3-6",
+  "conceptId": "jc-science-suggest-reason-food-chains-rarely-have",
+  "questionText": "Suggest a reason why food chains rarely have more than four trophic (feeding) levels.",
+  "stem": "The diagram shows a grassland food chain. The black arrows indicate the movement of energy through the food chain.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 1: the grassland food chain",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.711,
+      0.143,
+      0.924,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "large-amount-energy-lost",
+    "kind": "point",
+    "verbatim": "(Large amount of) energy lost (at each trophic level) / low transfer of energy (from one trophic level to the next) / little energy remains (after four trophic levels)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q10-a",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2024 CL Q10(a)",
+  "topicId": "jc-science-2-8",
+  "conceptId": "jc-science-region-regions-had-highest-rate-e",
+  "questionText": "Name the region (or regions) that had the highest rate of e-waste collection in 2019.",
+  "stem": "When electronic equipment is discarded, it is called ‘e-waste’. This waste contains both valuable and hazardous materials. Not all countries process e-waste correctly. The majority of the world’s electronic waste is not being managed safely.\nThe chart below shows the e-waste collection rates for different regions in 2019.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Chart",
+   "title": "Question 10: e-waste collection rates by region, 2019",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.101,
+      0.184,
+      0.919,
+      0.439
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "europe-north-america",
+    "kind": "point",
+    "verbatim": "Europe and North America",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q10-b",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2024 CL Q10(b)",
+  "topicId": "jc-science-2-8",
+  "conceptId": "jc-science-e-waste-collection-rate-world-2019",
+  "questionText": "What was the e-waste collection rate for the world in 2019?",
+  "stem": "When electronic equipment is discarded, it is called ‘e-waste’. This waste contains both valuable and hazardous materials. Not all countries process e-waste correctly. The majority of the world’s electronic waste is not being managed safely.\nThe chart below shows the e-waste collection rates for different regions in 2019.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Chart",
+   "title": "Question 10: e-waste collection rates by region, 2019",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.101,
+      0.184,
+      0.919,
+      0.439
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "22-8",
+    "kind": "point",
+    "verbatim": "22.8(%)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q10-c",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2024 CL Q10(c)",
+  "topicId": "jc-science-2-8",
+  "conceptId": "jc-science-suggest-way-country-could-improve-e",
+  "questionText": "Suggest one way a country could improve e-waste collection rates.",
+  "stem": "When electronic equipment is discarded, it is called ‘e-waste’. This waste contains both valuable and hazardous materials. Not all countries process e-waste correctly. The majority of the world’s electronic waste is not being managed safely.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-valid-suggestion",
+    "kind": "point",
+    "verbatim": "Any valid suggestion",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q10-d",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2024 CL Q10(d)",
+  "topicId": "jc-science-0-6",
+  "conceptId": "jc-science-would-consider-above-data-reliable-source",
+  "questionText": "Would you consider the above data a reliable source of information regarding e-waste disposal? Justify your answer.",
+  "stem": "When electronic equipment is discarded, it is called ‘e-waste’. This waste contains both valuable and hazardous materials. Not all countries process e-waste correctly. The majority of the world’s electronic waste is not being managed safely.\nThe chart below shows the e-waste collection rates for different regions in 2019.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Chart",
+   "title": "Question 10: e-waste collection rates by region, 2019",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.101,
+      0.184,
+      0.919,
+      0.439
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "yes-no-valid-justification",
+    "kind": "criterion",
+    "verbatim": "Yes / No + valid justification",
+    "marks": 6,
+    "contextNote": "(Accept Yes / No without justification for 2m)\n(Accept valid justification without Yes / No for 4m)",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-science-2-8"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q11-a",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2024 CL Q11(a)",
+  "topicId": "jc-science-1-1",
+  "conceptId": "jc-science-car-stationary-not-moving-at-point",
+  "questionText": "The car is stationary (not moving) at point A. It takes 10 seconds for the car to reach point B. As the car passes point B it is travelling at a speed of 2.5 m/s.\nCalculate the acceleration of the car between points A and B. Include the unit for your answer.",
+  "stem": "The diagram shows a rollercoaster car at the start of its track. The letters A to G indicate the position of the car at certain stages during its journey along the track.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 11: the rollercoaster track",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.437,
+      0.152,
+      0.917,
+      0.261
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "0-25",
+    "kind": "criterion",
+    "verbatim": "0.25",
+    "marks": 6,
+    "contextNote": "(Award 3m for incomplete processing)",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "m-s-m-s",
+    "kind": "point",
+    "verbatim": "m/s² or m/s/s or ms⁻²",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q11-b",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2024 CL Q11(b)",
+  "topicId": "jc-science-1-2",
+  "conceptId": "jc-science-match-each-words-list-correct-force",
+  "questionText": "Match each of the words from the following list with the correct force.\nWeight\nFriction\nTension",
+  "stem": "After the car passes point B, it is pulled upwards by a cable towards point C as shown in the diagram.\nThe blue arrows indicate three forces (1, 2 and 3) acting on the car as it is being pulled upwards.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 11: the car pulled up by the cable",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.756,
+      0.412,
+      0.917,
+      0.588
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 11: the table to complete",
+    "pages": [
+     13
+    ],
+    "regions": [
+     {
+      "p": 13,
+      "r": [
+       0.134,
+       0.538,
+       0.748,
+       0.608
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "arrow-1",
+    "kind": "point",
+    "verbatim": "Arrow 1 — Tension",
+    "marks": 4
+   },
+   {
+    "id": "arrow-2",
+    "kind": "point",
+    "verbatim": "Arrow 2 — Friction",
+    "marks": 4
+   },
+   {
+    "id": "arrow-3",
+    "kind": "point",
+    "verbatim": "Arrow 3 — Weight",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q11-c",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2024 CL Q11(c)",
+  "topicId": "jc-science-1-5",
+  "conceptId": "jc-science-letter-represents-point-track-when-car",
+  "questionText": "Which letter represents the point on the track when the car has the most potential energy?\nJustify your answer.",
+  "stem": "The diagram shows a rollercoaster car at the start of its track. The letters A to G indicate the position of the car at certain stages during its journey along the track.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 11: the rollercoaster track",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.437,
+      0.152,
+      0.917,
+      0.261
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "c",
+    "kind": "point",
+    "verbatim": "C",
+    "marks": 3
+   },
+   {
+    "id": "it-highest-point-track",
+    "kind": "point",
+    "verbatim": "It is the highest point on track",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q11-d",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2024 CL Q11(d)",
+  "topicId": "jc-science-1-5",
+  "conceptId": "jc-science-rollercoaster-drawn-above-hills-decrease-height",
+  "questionText": "On the rollercoaster drawn above, the hills decrease in height from the start of the track to the finish point. Suggest a reason why.",
+  "stem": "The diagram shows a rollercoaster car at the start of its track. The letters A to G indicate the position of the car at certain stages during its journey along the track.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 11: the rollercoaster track",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.437,
+      0.152,
+      0.917,
+      0.261
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-reason",
+    "kind": "point",
+    "verbatim": "Valid reason",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q12-a",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2024 CL Q12(a)",
+  "topicId": "jc-science-0-2",
+  "conceptId": "jc-science-student-collected-data-precise-but-not",
+  "questionText": "Which student collected data that were precise but not accurate?\nStudent 1\nStudent 2\nStudent 3",
+  "stem": "Carbon dioxide gas can be produced in the laboratory by reacting hydrochloric acid with marble chips (calcium carbonate).\nThree students were asked to measure the total volume of carbon dioxide gas produced when an excess of marble chips was reacted with 100 cm³ of dilute hydrochloric acid. Each student set up the apparatus shown in the diagram. They each repeated the investigation three times. Their results are shown in the table below.\nThe correct total volume of gas that should have been collected was 240 cm³.",
+  "questionChoices": [
+   "Student 1",
+   "Student 2",
+   "Student 3"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 12: the apparatus",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.193,
+      0.214,
+      0.781,
+      0.392
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 12: the three students' results",
+    "pages": [
+     14
+    ],
+    "regions": [
+     {
+      "p": 14,
+      "r": [
+       0.134,
+       0.398,
+       0.857,
+       0.534
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "student-3",
+    "kind": "point",
+    "verbatim": "Student 3",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q12-b",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2024 CL Q12(b)",
+  "topicId": "jc-science-0-2",
+  "conceptId": "jc-science-student-collected-data-neither-accurate-nor",
+  "questionText": "Which student collected data that were neither accurate nor precise?\nStudent 1\nStudent 2\nStudent 3",
+  "stem": "Carbon dioxide gas can be produced in the laboratory by reacting hydrochloric acid with marble chips (calcium carbonate).\nThree students were asked to measure the total volume of carbon dioxide gas produced when an excess of marble chips was reacted with 100 cm³ of dilute hydrochloric acid. Each student set up the apparatus shown in the diagram. They each repeated the investigation three times. Their results are shown in the table below.\nThe correct total volume of gas that should have been collected was 240 cm³.",
+  "questionChoices": [
+   "Student 1",
+   "Student 2",
+   "Student 3"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 12: the apparatus",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.193,
+      0.214,
+      0.781,
+      0.392
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 12: the three students' results",
+    "pages": [
+     14
+    ],
+    "regions": [
+     {
+      "p": 14,
+      "r": [
+       0.134,
+       0.398,
+       0.857,
+       0.534
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "student-1",
+    "kind": "point",
+    "verbatim": "Student 1",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q12-c",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2024 CL Q12(c)",
+  "topicId": "jc-science-0-2",
+  "conceptId": "jc-science-student-collected-data-both-accurate-precise",
+  "questionText": "Which student collected data that were both accurate and precise?\nStudent 1\nStudent 2\nStudent 3",
+  "stem": "Carbon dioxide gas can be produced in the laboratory by reacting hydrochloric acid with marble chips (calcium carbonate).\nThree students were asked to measure the total volume of carbon dioxide gas produced when an excess of marble chips was reacted with 100 cm³ of dilute hydrochloric acid. Each student set up the apparatus shown in the diagram. They each repeated the investigation three times. Their results are shown in the table below.\nThe correct total volume of gas that should have been collected was 240 cm³.",
+  "questionChoices": [
+   "Student 1",
+   "Student 2",
+   "Student 3"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 12: the apparatus",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.193,
+      0.214,
+      0.781,
+      0.392
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 12: the three students' results",
+    "pages": [
+     14
+    ],
+    "regions": [
+     {
+      "p": 14,
+      "r": [
+       0.134,
+       0.398,
+       0.857,
+       0.534
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "student-2",
+    "kind": "point",
+    "verbatim": "Student 2",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q12-d-e-f",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2024 CL Q12(d)–(f)",
+  "topicId": "jc-science-2-5",
+  "conceptId": "jc-science-d-space-below-draw-line-graph",
+  "questionText": "(d) In the space below, draw a line graph of the students’ results.\n(e) At what time was the reaction complete?\n(f) On your graph above, draw a dashed line (- - - - - -) to show the result you would expect if the above investigation was repeated exactly as before, but using smaller marble chips of the same total mass.",
+  "stem": "The students carried out a second investigation.\nThis time they measured the mass of carbon dioxide produced at regular intervals using the apparatus on the right.\nThe data collected by the students are shown below.",
+  "practiceNotes": [
+   "(d): the scheme's graph is shown under the question, with its (f) dashed line drawn on it."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 12: the second investigation's apparatus",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.563,
+      0.059,
+      0.917,
+      0.214
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 12: the second investigation's data",
+    "pages": [
+     15
+    ],
+    "regions": [
+     {
+      "p": 15,
+      "r": [
+       0.087,
+       0.22,
+       0.917,
+       0.297
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   },
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Graph grid",
+    "title": "Question 12: the grid for the line graph",
+    "pages": [
+     15
+    ],
+    "regions": [
+     {
+      "p": 15,
+      "r": [
+       0.21,
+       0.327,
+       0.823,
+       0.653
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 21,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "graph-11-points-plotted",
+    "kind": "criterion",
+    "verbatim": "Graph: 11 points plotted correctly",
+    "marks": 11,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "id": "all-11-points-connected",
+    "kind": "point",
+    "verbatim": "All 11 points connected",
+    "marks": 1
+   },
+   {
+    "id": "8-mins",
+    "kind": "point",
+    "verbatim": "8 (mins)",
+    "marks": 3
+   },
+   {
+    "id": "steeper",
+    "kind": "point",
+    "verbatim": "Steeper",
+    "marks": 3
+   },
+   {
+    "id": "levels-off-at-3",
+    "kind": "point",
+    "verbatim": "Levels off at 3.0 g before 8 min",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-4"
+  ],
+  "figureKey": "jc-science-2024-CL-scheme-q12-d-e-f",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q13-a-e",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2024 CL Q13(a), (e)",
+  "topicId": "jc-science-0-1",
+  "conceptId": "jc-science-write-suitable-hypothesis-investigation",
+  "questionText": "(a) Write a suitable hypothesis for this investigation.\nThe growth of the seedlings was monitored over a number of days. The table below shows the results for the investigation on days 6 and 16 after the experiment was set up.\n(e) Do the results support your hypothesis you wrote in part (a)? Justify your answer.",
+  "stem": "A group of scientists carried out an investigation to see if cress seeds would grow at the same rate in lunar soil (soil from the Moon) compared to Earth soil.\nFive cress seeds were planted in lunar soil and five cress seeds were planted in Earth soil.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 13: a cress seedling",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.232,
+      0.163,
+      0.832,
+      0.406
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 13: the seedlings on days 6 and 16",
+    "pages": [
+     17
+    ],
+    "regions": [
+     {
+      "p": 17,
+      "r": [
+       0.134,
+       0.103,
+       0.916,
+       0.384
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-hypothesis",
+    "kind": "criterion",
+    "verbatim": "Valid hypothesis",
+    "marks": 3,
+    "contextNote": "(Award 2 m where only one variable is mentioned)",
+    "permittedMarks": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "yes-no-based-valid",
+    "kind": "criterion",
+    "verbatim": "Yes / No based on valid hypothesis in (a) with justification",
+    "marks": 6,
+    "contextNote": "(Accept Yes / No based on valid hypothesis in (a) without justification for 2m)\n(Accept a justification based on valid hypothesis in (a) without Yes / No for 4m)",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q13-b",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2024 CL Q13(b)",
+  "topicId": "jc-science-0-2",
+  "conceptId": "jc-science-variable-changed-scientists-during-investigation",
+  "questionText": "Identify the variable changed by the scientists during the investigation.",
+  "stem": "A group of scientists carried out an investigation to see if cress seeds would grow at the same rate in lunar soil (soil from the Moon) compared to Earth soil.\nFive cress seeds were planted in lunar soil and five cress seeds were planted in Earth soil.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "type-soil",
+    "kind": "point",
+    "verbatim": "(Type of) soil",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q13-c",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2024 CL Q13(c)",
+  "topicId": "jc-science-0-2",
+  "conceptId": "jc-science-variable-scientists-should-have-kept-constant",
+  "questionText": "Name one variable the scientists should have kept constant during the investigation.",
+  "stem": "A group of scientists carried out an investigation to see if cress seeds would grow at the same rate in lunar soil (soil from the Moon) compared to Earth soil.\nFive cress seeds were planted in lunar soil and five cress seeds were planted in Earth soil.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "mass-soil-seed-type",
+    "kind": "point",
+    "verbatim": "Mass of soil / seed type / number of seeds / volume of water / temperature / light intensity / size of container / oxygen concentration / other correct",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q13-d",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2024 CL Q13(d)",
+  "topicId": "jc-science-0-2",
+  "conceptId": "jc-science-five-cress-seeds-used-instead-just",
+  "questionText": "Explain why five cress seeds were used instead of just one.",
+  "stem": "A group of scientists carried out an investigation to see if cress seeds would grow at the same rate in lunar soil (soil from the Moon) compared to Earth soil.\nFive cress seeds were planted in lunar soil and five cress seeds were planted in Earth soil.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "more-reliable-data",
+    "kind": "point",
+    "verbatim": "More reliable data",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q13-f-i",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2024 CL Q13(f)(i)",
+  "topicId": "jc-science-3-4",
+  "conceptId": "jc-science-i-given-relationship-between-organisms-where",
+  "questionText": "(i) What name is given to the relationship between organisms where they rely on each other for survival? Put a tick (✓) in the correct box.\nCompetition\nAdaptation\nInterdependence",
+  "stem": "In 2019, a robotic spacecraft landed on the Moon carrying an experiment using cress. The cress was placed in a tin with silkworms, soil and water. The organisms in the tin had access to sunlight through a tube. The cress produced oxygen for the silkworms and the silkworms produced carbon dioxide for the cress.",
+  "questionChoices": [
+   "Competition",
+   "Adaptation",
+   "Interdependence"
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "interdependence",
+    "kind": "point",
+    "verbatim": "Interdependence",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q13-f-ii-f-iii",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2024 CL Q13(f)(ii)–(iii)",
+  "topicId": "jc-science-3-6",
+  "conceptId": "jc-science-ii-biological-process-carried-out-cress",
+  "questionText": "(ii) Name the biological process carried out by the cress that produced oxygen for the silkworms.\n(iii) Name two factors that could have affected the rate of this biological process in the above experiment.",
+  "stem": "In 2019, a robotic spacecraft landed on the Moon carrying an experiment using cress. The cress was placed in a tin with silkworms, soil and water. The organisms in the tin had access to sunlight through a tube. The cress produced oxygen for the silkworms and the silkworms produced carbon dioxide for the cress.",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "photosynthesis",
+    "kind": "point",
+    "verbatim": "Photosynthesis",
+    "marks": 3
+   },
+   {
+    "id": "temperature-carbon-dioxide-co",
+    "kind": "anyN",
+    "verbatim": "Temperature / carbon dioxide (CO₂) / water (H₂O) / light / radiation",
+    "marks": 6,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Temperature",
+      "carbon dioxide (CO₂)",
+      "water (H₂O)",
+      "light",
+      "radiation"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q14-a-b-c-d",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2024 CL Q14(a)–(d)",
+  "topicId": "jc-science-4-2",
+  "conceptId": "jc-science-phases-moon-waxing-when-portion-moon",
+  "questionText": "(a) The phases of the Moon are ‘waxing’ when the portion of the Moon visible from Earth increases over time.\nWhich line (red or blue) represents the phases of the Moon that are waxing?\n(b) In the circle on the right, shade in the part of the Moon that would appear dark when seen from Ireland during phase 7.\n(c) Which of the Moon phases from 1 to 8 represents the phase of the Moon when a total solar eclipse (an eclipse of the Sun) might occur on Earth?\n(d) Explain why total solar eclipses only occur when the Earth and the Sun are on opposite sides of the Moon.",
+  "stem": "As the Moon orbits the Earth, the percentage of the Moon’s surface visible from Earth changes. These changes are called the phases of the Moon.\nThe graph below shows the percentage (%) of the surface of the Moon visible from Ireland during eight consecutive phases of the Moon.\nThe image below represents the appearance of the Moon as seen from Ireland during phase 3.\nExamine the graph and the image and answer the questions that follow.",
+  "partChoices": [
+   {
+    "part": "a",
+    "options": []
+   },
+   {
+    "part": "b",
+    "options": []
+   },
+   {
+    "part": "c",
+    "options": []
+   },
+   {
+    "part": "d",
+    "options": []
+   }
+  ],
+  "practiceNotes": [
+   "(b): the scheme's answer is the drawing shown under the question."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 14: the phases of the Moon",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.21,
+      0.238,
+      0.512,
+      0.469
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Photograph",
+    "title": "Question 14: the Moon as seen during phase 3",
+    "pages": [
+     18
+    ],
+    "regions": [
+     {
+      "p": 18,
+      "r": [
+       0.521,
+       0.238,
+       0.832,
+       0.469
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   },
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Diagram",
+    "title": "Question 14: the circle to shade",
+    "pages": [
+     18
+    ],
+    "regions": [
+     {
+      "p": 18,
+      "r": [
+       0.795,
+       0.582,
+       0.916,
+       0.666
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "4-4-4-3",
+    "kind": "anyN",
+    "verbatim": "4 + 4 + 4 + 3",
+    "marks": 15,
+    "group": {
+     "claimMax": 4,
+     "perOption": 4,
+     "perOptionSteps": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "options": [
+      "(a) Red",
+      "(b)",
+      "(c) 1",
+      "(d) Moon blocks light (from the Sun reaching the Earth) or implied"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "figureKey": "jc-science-2024-CL-scheme-q14-b",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q14-e",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2024 CL Q14(e)",
+  "topicId": "jc-science-4-2",
+  "conceptId": "jc-science-total-lunar-eclipse-eclipse-moon-occurred",
+  "questionText": "A total lunar eclipse (an eclipse of the Moon) occurred during this month.\nOn which date did it occur?",
+  "stem": "The table below shows the distance of the Moon from Earth on different days during a month of the year. The percentage (%) of the Moon visible from Earth is also shown.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 14: the Moon's distance from Earth",
+   "pages": [
+    19
+   ],
+   "regions": [
+    {
+     "p": 19,
+     "r": [
+      0.218,
+      0.107,
+      0.785,
+      0.362
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "20",
+    "kind": "point",
+    "verbatim": "20",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q14-f",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2024 CL Q14(f)",
+  "topicId": "jc-science-4-2",
+  "conceptId": "jc-science-when-moon-visible-it-because-light",
+  "questionText": "When the Moon is visible, it is because light from the Sun reflects off its surface towards Earth. On which date did it take the least amount of time for the light to reach Earth from the Moon? Justify your answer.",
+  "stem": "The table below shows the distance of the Moon from Earth on different days during a month of the year. The percentage (%) of the Moon visible from Earth is also shown.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 14: the Moon's distance from Earth",
+   "pages": [
+    19
+   ],
+   "regions": [
+    {
+     "p": 19,
+     "r": [
+      0.218,
+      0.107,
+      0.785,
+      0.362
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "24",
+    "kind": "point",
+    "verbatim": "24",
+    "marks": 3
+   },
+   {
+    "id": "moon-closest-earth-shortest",
+    "kind": "point",
+    "verbatim": "(Moon was) closest to Earth / shortest distance",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q14-g",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2024 CL Q14(g)",
+  "topicId": "jc-science-4-2",
+  "conceptId": "jc-science-does-data-table-suggest-moon-travels",
+  "questionText": "Does the data in the table suggest that the Moon travels in a regular circular path around the Earth? Justify your answer.",
+  "stem": "The table below shows the distance of the Moon from Earth on different days during a month of the year. The percentage (%) of the Moon visible from Earth is also shown.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 14: the Moon's distance from Earth",
+   "pages": [
+    19
+   ],
+   "regions": [
+    {
+     "p": 19,
+     "r": [
+      0.218,
+      0.107,
+      0.785,
+      0.362
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "no-implied",
+    "kind": "point",
+    "verbatim": "No or implied",
+    "marks": 3
+   },
+   {
+    "id": "distance-moon-earth-not",
+    "kind": "point",
+    "verbatim": "Distance (from Moon to Earth) is not constant or explained",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q15-a",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2024 CL Q15(a)",
+  "topicId": "jc-science-3-4",
+  "conceptId": "jc-science-could-students-have-identified-any-unknown",
+  "questionText": "How could the students have identified any unknown plants?",
+  "stem": "Two groups of students carried out a quadrat survey of a field. They identified five different plants.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 15: a quadrat",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.726,
+      0.094,
+      0.916,
+      0.2
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "identification-key",
+    "kind": "point",
+    "verbatim": "(Identification) key",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q15-b",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2024 CL Q15(b)",
+  "topicId": "jc-science-3-4",
+  "conceptId": "jc-science-group-b-carried-out-better-survey",
+  "questionText": "Which group, A or B, carried out a better survey? Justify your answer.",
+  "stem": "Two groups of students carried out a quadrat survey of a field. They identified five different plants. The groups also calculated the percentage (%) frequency of each of these plants. Group A took one quadrat sample. Group B took five quadrat samples. The results for both groups are shown below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 15: group A's results",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.134,
+      0.195,
+      0.916,
+      0.324
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 15: group B's results",
+    "pages": [
+     20
+    ],
+    "regions": [
+     {
+      "p": 20,
+      "r": [
+       0.134,
+       0.322,
+       0.916,
+       0.576
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "group-b",
+    "kind": "point",
+    "verbatim": "(Group) B",
+    "marks": 3
+   },
+   {
+    "id": "valid-justification",
+    "kind": "point",
+    "verbatim": "Valid justification",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q15-c",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2024 CL Q15(c)",
+  "topicId": "jc-science-3-4",
+  "conceptId": "jc-science-calculate-percentage-frequency-dandelion-results-obtained",
+  "questionText": "Calculate the percentage (%) frequency of dandelion for the results obtained by group B.",
+  "stem": "Two groups of students carried out a quadrat survey of a field. They identified five different plants. The groups also calculated the percentage (%) frequency of each of these plants. Group A took one quadrat sample. Group B took five quadrat samples.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 15: group B's results",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.134,
+      0.322,
+      0.916,
+      0.576
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "40",
+    "kind": "criterion",
+    "verbatim": "40 (%)",
+    "marks": 3,
+    "contextNote": "(Award 2m for incomplete processing)",
+    "permittedMarks": [
+     0,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q15-d",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2024 CL Q15(d)",
+  "topicId": "jc-science-0-4",
+  "conceptId": "jc-science-percentage-frequency-example-qualitative-quantitative-data",
+  "questionText": "Is percentage (%) frequency an example of qualitative or quantitative data?\nExplain your answer.",
+  "stem": "Two groups of students carried out a quadrat survey of a field. They identified five different plants.",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "quantitative",
+    "kind": "point",
+    "verbatim": "Quantitative",
+    "marks": 6
+   },
+   {
+    "id": "based-numbers",
+    "kind": "point",
+    "verbatim": "(Based on) numbers",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q15-e-f",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2024 CL Q15(e)–(f)",
+  "topicId": "jc-science-1-0",
+  "conceptId": "jc-science-e-calculate-area-quadrat-m",
+  "questionText": "(e) Calculate the area of the quadrat in m².\n(f) On further investigation of the field, group B identified a plant called ‘ragwort’. On average there were two ragwort plants in every quadrat they surveyed. If the area of the field was 3500 m², calculate the total number of ragwort plants in the field.",
+  "stem": "Two groups of students carried out a quadrat survey of a field. They identified five different plants.\nThe size of the quadrat used by the students was 0.5 m × 0.5 m.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 15: the quadrat's size",
+   "pages": [
+    21
+   ],
+   "regions": [
+    {
+     "p": 21,
+     "r": [
+      0.655,
+      0.229,
+      0.917,
+      0.401
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "0-25-m",
+    "kind": "criterion",
+    "verbatim": "0.25 (m²)",
+    "marks": 6,
+    "contextNote": "(Award 3m for incomplete processing)",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
+   },
+   {
+    "id": "28-000",
+    "kind": "criterion",
+    "verbatim": "28 000",
+    "marks": 3,
+    "contextNote": "(Award 2m for incomplete processing)",
+    "permittedMarks": [
+     0,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "additionalTopicIds": [
+   "jc-science-3-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q16-a",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2024 CL Q16(a)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-does-substance-x-have-highest-temperature",
+  "questionText": "In which state does substance X have the highest temperature?\nSolid\nLiquid\nGas",
+  "stem": "Matter exists as solids, liquids and gases. Substance X is a solid at –50 °C. A sample of substance X was heated at a constant rate. The time taken for substance X to change from a solid to a liquid to a gas was measured.\nThe graph below shows the results obtained.\nExamine the graph and answer the questions that follow.",
+  "questionChoices": [
+   "Solid",
+   "Liquid",
+   "Gas"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 16: heating substance X",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.134,
+      0.223,
+      0.916,
+      0.614
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "gas",
+    "kind": "point",
+    "verbatim": "Gas",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q16-b",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2024 CL Q16(b)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-does-substance-x-have-fixed-volume",
+  "questionText": "In which state does substance X have a fixed volume and shape?\nSolid\nLiquid\nGas",
+  "stem": "Matter exists as solids, liquids and gases. Substance X is a solid at –50 °C. A sample of substance X was heated at a constant rate. The time taken for substance X to change from a solid to a liquid to a gas was measured.\nThe graph below shows the results obtained.\nExamine the graph and answer the questions that follow.",
+  "questionChoices": [
+   "Solid",
+   "Liquid",
+   "Gas"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 16: heating substance X",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.134,
+      0.223,
+      0.916,
+      0.614
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "solid",
+    "kind": "point",
+    "verbatim": "Solid",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q16-c",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2024 CL Q16(c)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-does-substance-x-have-fixed-volume",
+  "questionText": "In which state does substance X have a fixed volume but variable shape?\nSolid\nLiquid\nGas",
+  "stem": "Matter exists as solids, liquids and gases. Substance X is a solid at –50 °C. A sample of substance X was heated at a constant rate. The time taken for substance X to change from a solid to a liquid to a gas was measured.\nThe graph below shows the results obtained.\nExamine the graph and answer the questions that follow.",
+  "questionChoices": [
+   "Solid",
+   "Liquid",
+   "Gas"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 16: heating substance X",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.134,
+      0.223,
+      0.916,
+      0.614
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "liquid",
+    "kind": "point",
+    "verbatim": "Liquid",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q16-d",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2024 CL Q16(d)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-at-temperature-does-substance-x-change",
+  "questionText": "At what temperature does substance X change from a solid to a liquid?",
+  "stem": "Matter exists as solids, liquids and gases. Substance X is a solid at –50 °C. A sample of substance X was heated at a constant rate. The time taken for substance X to change from a solid to a liquid to a gas was measured.\nThe graph below shows the results obtained.\nExamine the graph and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 16: heating substance X",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.134,
+      0.223,
+      0.916,
+      0.614
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "50-c",
+    "kind": "point",
+    "verbatim": "50 (°C)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q16-e",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2024 CL Q16(e)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-long-did-it-take-substance-x",
+  "questionText": "How long did it take substance X to completely evaporate (change from a liquid to a gas) after it reached its boiling point?",
+  "stem": "Matter exists as solids, liquids and gases. Substance X is a solid at –50 °C. A sample of substance X was heated at a constant rate. The time taken for substance X to change from a solid to a liquid to a gas was measured.\nThe graph below shows the results obtained.\nExamine the graph and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 16: heating substance X",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.134,
+      0.223,
+      0.916,
+      0.614
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "6-min",
+    "kind": "point",
+    "verbatim": "6 (min)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q16-f",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2024 CL Q16(f)",
+  "topicId": "jc-science-2-7",
+  "conceptId": "jc-science-melting-boiling-examples-endothermic-processes",
+  "questionText": "Melting and boiling are examples of endothermic processes.\nIn the space below, draw an energy profile diagram for an endothermic process.\nLabel both axes.",
+  "practiceNotes": [
+   "(f): the scheme's drawing of a correct profile is shown under the question."
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "x-axis-reaction-progress",
+    "kind": "point",
+    "verbatim": "X-axis: Reaction (progress)",
+    "marks": 3
+   },
+   {
+    "id": "y-axis-energy",
+    "kind": "point",
+    "verbatim": "Y-axis: Energy",
+    "marks": 3
+   },
+   {
+    "id": "correct-profile-drawn",
+    "kind": "point",
+    "verbatim": "Correct profile drawn",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "figureKey": "jc-science-2024-CL-scheme-q16-f",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q16-g",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2024 CL Q16(g)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-statements-correctly-describes-happens-particles-substance",
+  "questionText": "Which one of the following statements correctly describes what happens to the particles in substance X as the temperature increases? Put a tick (✓) in the correct box.\nThe energy of the particles increases and they move closer together.\nThe energy of the particles decreases and they move closer together.\nThe energy of the particles increases and they move further apart.\nThe energy of the particles decreases and they move further apart.",
+  "stem": "Matter exists as solids, liquids and gases. Substance X is a solid at –50 °C. A sample of substance X was heated at a constant rate. The time taken for substance X to change from a solid to a liquid to a gas was measured.",
+  "questionChoices": [
+   "The energy of the particles increases and they move closer together.",
+   "The energy of the particles decreases and they move closer together.",
+   "The energy of the particles increases and they move further apart.",
+   "The energy of the particles decreases and they move further apart."
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "energy-particles-increases-they",
+    "kind": "point",
+    "verbatim": "The energy of the particles increases and they move further apart",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q16-h",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2024 CL Q16(h)",
+  "topicId": "jc-science-2-0",
+  "conceptId": "jc-science-way-converting-substance-x-gas-back",
+  "questionText": "State one way of converting substance X from a gas back to a liquid.",
+  "stem": "Matter exists as solids, liquids and gases. Substance X is a solid at –50 °C. A sample of substance X was heated at a constant rate. The time taken for substance X to change from a solid to a liquid to a gas was measured.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "cool-condense-increase-pressure",
+    "kind": "point",
+    "verbatim": "Cool / condense / increase pressure",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q17-a-i",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2024 CL Q17(a)(i)",
+  "topicId": "jc-science-4-3",
+  "conceptId": "jc-science-i-carbon-backbone-life-earth",
+  "questionText": "(i) Explain why carbon is ‘the backbone of life on Earth’.",
+  "stem": "Read the following passage, taken from a NASA website, and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Passage",
+   "title": "Question 17: the passage from NASA",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.087,
+      0.109,
+      0.912,
+      0.338
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "we-made-carbon-we",
+    "kind": "point",
+    "verbatim": "We are made of carbon / we eat carbon / our economies (homes) (means of transport) are built on carbon",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q17-a-ii",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2024 CL Q17(a)(ii)",
+  "topicId": "jc-science-4-3",
+  "conceptId": "jc-science-ii-where-most-earths-carbon-stored",
+  "questionText": "(ii) Where is most of Earth’s carbon stored?",
+  "stem": "Read the following passage, taken from a NASA website, and answer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Passage",
+   "title": "Question 17: the passage from NASA",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.087,
+      0.109,
+      0.912,
+      0.338
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "rocks",
+    "kind": "point",
+    "verbatim": "Rocks",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q17-b-i",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2024 CL Q17(b)(i)",
+  "topicId": "jc-science-4-3",
+  "conceptId": "jc-science-i-table-below-refers-carbon-transfer",
+  "questionText": "(i) The table below refers to carbon transfer processes. In each case, carbon is transferred from reservoir A to reservoir B. Use the words in the list above to identify the carbon transfer process in each case. (The first one is completed for you.)",
+  "stem": "Several processes are involved in the transfer of carbon from one reservoir to another.\nSome of these carbon transfer processes are listed below.\nCombustion\nDissolving\nWeathering\nDecomposition",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 17: the carbon transfer table",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.181,
+      0.629,
+      0.916,
+      0.796
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "fossil-fuel-atmosphere",
+    "kind": "point",
+    "verbatim": "Fossil fuel Atmosphere — Combustion",
+    "marks": 3
+   },
+   {
+    "id": "land-plants-soil",
+    "kind": "point",
+    "verbatim": "Land plants Soil — Decomposition",
+    "marks": 3
+   },
+   {
+    "id": "limestone-ocean-fresh-water",
+    "kind": "point",
+    "verbatim": "Limestone Ocean or fresh water — Weathering/Dissolving",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q17-b-ii",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2024 CL Q17(b)(ii)",
+  "topicId": "jc-science-4-3",
+  "conceptId": "jc-science-ii-biological-process-other-than-decomposition",
+  "questionText": "(ii) Name a biological process, other than decomposition, which adds carbon dioxide to the atmosphere.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "respiration",
+    "kind": "point",
+    "verbatim": "Respiration",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "additionalTopicIds": [
+   "jc-science-3-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q17-c-i",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2024 CL Q17(c)(i)",
+  "topicId": "jc-science-4-1",
+  "conceptId": "jc-science-i-venus-often-called-earths-planetary",
+  "questionText": "(i) Venus is often called ‘Earth’s planetary twin’.\nState two pieces of evidence from the table to support this.",
+  "stem": "Read the following passage, taken from a NASA website, and answer the questions that follow.\nThe passage refers to the planet Venus.\nThe table below compares Earth and Venus.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Passage",
+   "title": "Question 17: the passage from NASA",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.087,
+      0.109,
+      0.912,
+      0.338
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 17: Earth and Venus compared",
+    "pages": [
+     25
+    ],
+    "regions": [
+     {
+      "p": 25,
+      "r": [
+       0.134,
+       0.107,
+       0.916,
+       0.422
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "similar-diameter-similar-mass",
+    "kind": "anyN",
+    "verbatim": "Similar diameter / similar mass / similar density",
+    "marks": 6,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Similar diameter",
+      "similar mass",
+      "similar density"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q17-c-ii",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2024 CL Q17(c)(ii)",
+  "topicId": "jc-science-4-1",
+  "conceptId": "jc-science-ii-atmosphere-venus-has-very-high",
+  "questionText": "(ii) The atmosphere on Venus has a very high percentage of carbon dioxide compared to Earth.\nUsing the data in the table, suggest one reason why.",
+  "stem": "Read the following passage, taken from a NASA website, and answer the questions that follow.\nThe passage refers to the planet Venus.\nThe table below compares Earth and Venus.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Passage",
+   "title": "Question 17: the passage from NASA",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.087,
+      0.109,
+      0.912,
+      0.338
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 17: Earth and Venus compared",
+    "pages": [
+     25
+    ],
+    "regions": [
+     {
+      "p": 25,
+      "r": [
+       0.134,
+       0.107,
+       0.916,
+       0.422
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "no-liquid-water-dissolve",
+    "kind": "point",
+    "verbatim": "No (liquid) water (to dissolve carbon dioxide)",
+    "marks": 6
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "additionalTopicIds": [
+   "jc-science-4-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q2-a",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(a)",
+  "topicId": "jc-science-4-4",
+  "conceptId": "jc-science-classify-each-sources-as-renewable-non",
+  "questionText": "Classify each of the sources as renewable or non-renewable by putting a tick (✓) in the correct column.",
+  "stem": "The images below show sources used by humans to generate electricity.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photographs",
+   "title": "Question 2: the sources used to generate electricity",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.21,
+      0.12,
+      0.79,
+      0.442
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 2: the table to complete",
+    "pages": [
+     4
+    ],
+    "regions": [
+     {
+      "p": 4,
+      "r": [
+       0.134,
+       0.499,
+       0.916,
+       0.697
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "water",
+    "kind": "point",
+    "verbatim": "Water — Renewable",
+    "marks": 2
+   },
+   {
+    "id": "coal",
+    "kind": "point",
+    "verbatim": "Coal — Non-renewable",
+    "marks": 2
+   },
+   {
+    "id": "oil",
+    "kind": "point",
+    "verbatim": "Oil — Non-renewable",
+    "marks": 2
+   },
+   {
+    "id": "wind",
+    "kind": "point",
+    "verbatim": "Wind — Renewable",
+    "marks": 2
+   },
+   {
+    "id": "sun",
+    "kind": "point",
+    "verbatim": "Sun — Renewable",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q2-b",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(b)",
+  "topicId": "jc-science-1-7",
+  "conceptId": "jc-science-energy-producers-face-ethical-issues-way",
+  "questionText": "“Energy producers face ethical issues in the way energy is extracted and/or produced.”\nDo you agree with this statement? Justify your answer.",
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "yes-no-valid-justification",
+    "kind": "criterion",
+    "verbatim": "Yes / No + valid justification",
+    "marks": 5,
+    "contextNote": "(Accept Yes / No without justification for 2m)\n(Accept valid justification without Yes / No for 4m)",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     5
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-science-0-7"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q3-a",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(a)",
+  "topicId": "jc-science-1-0",
+  "conceptId": "jc-science-substance-oil-sand-more-dense-than",
+  "questionText": "Which substance, oil or sand, was more dense than water? Justify your answer.",
+  "stem": "A student set up the experiment shown below to compare the densities of oil and sand with the density of water. The contents of both beakers were stirred and left to stand for five minutes.\nThe diagram below shows the results of the investigation after five minutes had passed.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 3: the two beakers after five minutes",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.151,
+      0.166,
+      0.857,
+      0.309
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "sand",
+    "kind": "point",
+    "verbatim": "Sand",
+    "marks": 3
+   },
+   {
+    "id": "it-sank-did-not",
+    "kind": "point",
+    "verbatim": "It sank / did not float / at the bottom",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-science-2-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q3-b",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(b)",
+  "topicId": "jc-science-2-4",
+  "conceptId": "jc-science-oil-insoluble-water",
+  "questionText": "Oil is insoluble in water.\nWhat evidence is there in the diagram to support this statement?",
+  "stem": "A student set up the experiment shown below to compare the densities of oil and sand with the density of water. The contents of both beakers were stirred and left to stand for five minutes.\nThe diagram below shows the results of the investigation after five minutes had passed.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 3: the two beakers after five minutes",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.151,
+      0.166,
+      0.857,
+      0.309
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "oil-floats-top-did",
+    "kind": "point",
+    "verbatim": "Oil (floats) on top / did not dissolve / they separate into layers",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q3-c",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(c)",
+  "topicId": "jc-science-2-2",
+  "conceptId": "jc-science-space-below-draw-labelled-diagram-separation",
+  "questionText": "In the space below, draw a labelled diagram of a separation technique that could be used to separate the sand from the water.",
+  "stem": "A student set up the experiment shown below to compare the densities of oil and sand with the density of water. The contents of both beakers were stirred and left to stand for five minutes.\nThe diagram below shows the results of the investigation after five minutes had passed.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 3: the two beakers after five minutes",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.151,
+      0.166,
+      0.857,
+      0.309
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "diagram-valid-separation-technique",
+    "kind": "point",
+    "verbatim": "Diagram of valid separation technique",
+    "marks": 3
+   },
+   {
+    "id": "any-correct-label",
+    "kind": "point",
+    "verbatim": "Any one correct label",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q4",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4",
+  "topicId": "jc-science-1-1",
+  "conceptId": "jc-science-statements-below-motion-object-each-graphs",
+  "questionText": "Use the statements below to describe the motion of the object in each of the four graphs.\n(Note that one of the statements should be used twice.)\n1. The object did not move.\n2. The object moved with constant speed.\n3. The object accelerated.",
+  "stem": "The four graphs below (A, B, C and D) describe the motion of four different objects.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graphs",
+   "title": "Question 4: graphs A, B, C and D",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.193,
+      0.121,
+      0.823,
+      0.525
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 4: the table to complete",
+    "pages": [
+     6
+    ],
+    "regions": [
+     {
+      "p": 6,
+      "r": [
+       0.089,
+       0.663,
+       0.916,
+       0.825
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "3-4-4-4",
+    "kind": "anyN",
+    "verbatim": "3 + 4 + 4 + 4",
+    "marks": 15,
+    "group": {
+     "claimMax": 4,
+     "perOption": 4,
+     "perOptionSteps": [
+      3,
+      4,
+      4,
+      4
+     ],
+     "options": [
+      "A — The object moved with constant speed / 2",
+      "B — The object did not move / 1",
+      "C — The object accelerated / 3",
+      "D — The object moved with constant speed / 2"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q5-a-b-c-d",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2024 CL Q5(a)–(d)",
+  "topicId": "jc-science-1-4",
+  "conceptId": "jc-science-circuit-would-happen-if-bulb-1",
+  "questionText": "(a) In circuit A, what would happen if bulb 1 ‘blew’ or failed? Put a tick (✓) in the correct box.\nBulbs 2 and 3 would go out.\nBulbs 2 and 3 would shine with the same brightness as before.\nBulbs 2 and 3 would shine less brightly.\nBulbs 2 and 3 would shine more brightly.\n(b) In circuit B, what would happen if bulb 1 ‘blew’ or failed? Put a tick (✓) in the correct box.\nBulbs 2 and 3 would go out.\nBulbs 2 and 3 would shine with the same brightness as before.\nBulbs 2 and 3 would shine less brightly.\nBulbs 2 and 3 would shine more brightly.\n(c) In circuit A, a voltmeter was used to measure the potential difference (voltage) across bulb 1.\nWhat reading would you expect to see on the voltmeter? Put a tick (✓) in the correct box.\n0 volts\n3 volts\n4 volts\n12 volts\n(d) In circuit B, a voltmeter was used to measure the potential difference (voltage) across bulb 1.\nWhat reading would you expect to see on the voltmeter? Put a tick (✓) in the correct box.\n0 volts\n3 volts\n4 volts\n12 volts",
+  "stem": "Examine the circuit diagrams A and B below and answer the questions that follow.\nAll of the bulbs have the same resistance.",
+  "partChoices": [
+   {
+    "part": "a",
+    "options": [
+     "Bulbs 2 and 3 would go out.",
+     "Bulbs 2 and 3 would shine with the same brightness as before.",
+     "Bulbs 2 and 3 would shine less brightly.",
+     "Bulbs 2 and 3 would shine more brightly."
+    ]
+   },
+   {
+    "part": "b",
+    "options": [
+     "Bulbs 2 and 3 would go out.",
+     "Bulbs 2 and 3 would shine with the same brightness as before.",
+     "Bulbs 2 and 3 would shine less brightly.",
+     "Bulbs 2 and 3 would shine more brightly."
+    ]
+   },
+   {
+    "part": "c",
+    "options": [
+     "0 volts",
+     "3 volts",
+     "4 volts",
+     "12 volts"
+    ]
+   },
+   {
+    "part": "d",
+    "options": [
+     "0 volts",
+     "3 volts",
+     "4 volts",
+     "12 volts"
+    ]
+   }
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 5: circuits A and B",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.126,
+      0.122,
+      0.865,
+      0.362
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "6-5-3-1",
+    "kind": "anyN",
+    "verbatim": "6 + 5 + 3 + 1",
+    "marks": 15,
+    "group": {
+     "claimMax": 4,
+     "perOption": 6,
+     "perOptionSteps": [
+      6,
+      5,
+      3,
+      1
+     ],
+     "options": [
+      "(a) Bulbs 2 and 3 would go out",
+      "(b) Bulbs 2 and 3 would shine with the same brightness at before",
+      "(c) 4 volts",
+      "(d) 12 Volts"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-science-1-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q6-a",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2024 CL Q6(a)",
+  "topicId": "jc-science-3-1",
+  "conceptId": "jc-science-ratio-tall-plants-dwarf-plants-offspring",
+  "questionText": "What is the ratio of tall plants to dwarf plants in the offspring of this cross?\n1:3\n3:1\n1:1",
+  "stem": "Gregor Mendel is considered the father of genetics. He studied how characteristics are inherited by experimenting with pea plants.\nIn their cells, pea plants contain two versions (alleles) of the gene for height. The alleles can be represented by the letters T and t.\nThe possible pairs of alleles are TT (tall), Tt (tall) and tt (dwarf). These are called genotypes.\nThe table below illustrates a genetic cross between two tall pea plants. The table is incomplete.\nStudy the table and answer the questions that follow.",
+  "questionChoices": [
+   "1:3",
+   "3:1",
+   "1:1"
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 6: the genetic cross",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.134,
+      0.246,
+      0.916,
+      0.559
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "3-1",
+    "kind": "point",
+    "verbatim": "3:1",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q6-b",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2024 CL Q6(b)",
+  "topicId": "jc-science-3-1",
+  "conceptId": "jc-science-possible-genotypes-gametes-produced-parent-2",
+  "questionText": "Which of the following are the possible genotypes of the gametes produced by parent 2?\nT or T\nT or t\nt or t",
+  "stem": "Gregor Mendel is considered the father of genetics. He studied how characteristics are inherited by experimenting with pea plants.\nIn their cells, pea plants contain two versions (alleles) of the gene for height. The alleles can be represented by the letters T and t.\nThe possible pairs of alleles are TT (tall), Tt (tall) and tt (dwarf). These are called genotypes.\nThe table below illustrates a genetic cross between two tall pea plants. The table is incomplete.\nStudy the table and answer the questions that follow.",
+  "questionChoices": [
+   "T or T",
+   "T or t",
+   "t or t"
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 6: the genetic cross",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.134,
+      0.246,
+      0.916,
+      0.559
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "t-t",
+    "kind": "point",
+    "verbatim": "T or t",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q6-c",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2024 CL Q6(c)",
+  "topicId": "jc-science-3-1",
+  "conceptId": "jc-science-genotype-parent-2",
+  "questionText": "Which of the following is the genotype of parent 2?\nTT\nTt\ntt",
+  "stem": "Gregor Mendel is considered the father of genetics. He studied how characteristics are inherited by experimenting with pea plants.\nIn their cells, pea plants contain two versions (alleles) of the gene for height. The alleles can be represented by the letters T and t.\nThe possible pairs of alleles are TT (tall), Tt (tall) and tt (dwarf). These are called genotypes.\nThe table below illustrates a genetic cross between two tall pea plants. The table is incomplete.\nStudy the table and answer the questions that follow.",
+  "questionChoices": [
+   "TT",
+   "Tt",
+   "tt"
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 6: the genetic cross",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.134,
+      0.246,
+      0.916,
+      0.559
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "tt",
+    "kind": "point",
+    "verbatim": "Tt",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q6-d",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2024 CL Q6(d)",
+  "topicId": "jc-science-3-1",
+  "conceptId": "jc-science-version-allele-gene-height-dominant",
+  "questionText": "Which version (allele) of the gene for height is dominant?\nT\nt",
+  "stem": "Gregor Mendel is considered the father of genetics. He studied how characteristics are inherited by experimenting with pea plants.\nIn their cells, pea plants contain two versions (alleles) of the gene for height. The alleles can be represented by the letters T and t.\nThe possible pairs of alleles are TT (tall), Tt (tall) and tt (dwarf). These are called genotypes.\nThe table below illustrates a genetic cross between two tall pea plants. The table is incomplete.\nStudy the table and answer the questions that follow.",
+  "questionChoices": [
+   "T",
+   "t"
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 6: the genetic cross",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.134,
+      0.246,
+      0.916,
+      0.559
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "t",
+    "kind": "point",
+    "verbatim": "T",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q6-e",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2024 CL Q6(e)",
+  "topicId": "jc-science-3-1",
+  "conceptId": "jc-science-type-reproduction-illustrated-above",
+  "questionText": "Which type of reproduction is illustrated above?\nSexual\nAsexual",
+  "stem": "Gregor Mendel is considered the father of genetics. He studied how characteristics are inherited by experimenting with pea plants.\nIn their cells, pea plants contain two versions (alleles) of the gene for height. The alleles can be represented by the letters T and t.\nThe possible pairs of alleles are TT (tall), Tt (tall) and tt (dwarf). These are called genotypes.\nThe table below illustrates a genetic cross between two tall pea plants. The table is incomplete.\nStudy the table and answer the questions that follow.",
+  "questionChoices": [
+   "Sexual",
+   "Asexual"
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 6: the genetic cross",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.134,
+      0.246,
+      0.916,
+      0.559
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "sexual",
+    "kind": "point",
+    "verbatim": "Sexual",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q7",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2024 CL Q7",
+  "topicId": "jc-science-4-0",
+  "conceptId": "jc-science-write-word-comet-asteroid-both-table",
+  "questionText": "Write the word ‘comet’ or ‘asteroid’ or ‘both’ in the table next to each property.",
+  "stem": "Comets and asteroids are objects found in our solar system.\nSome of the properties of comets and asteroids are listed in the table below. Each property is true for either a comet, an asteroid, or both.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photographs",
+   "title": "Question 7: a comet and an asteroid",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.601,
+      0.084,
+      0.917,
+      0.194
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 7: the table to complete",
+    "pages": [
+     9
+    ],
+    "regions": [
+     {
+      "p": 9,
+      "r": [
+       0.087,
+       0.203,
+       0.916,
+       0.386
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "usually-contains-ice",
+    "kind": "point",
+    "verbatim": "Usually contains ice — Comet",
+    "marks": 3
+   },
+   {
+    "id": "mostly-located-belt-between",
+    "kind": "point",
+    "verbatim": "Mostly located in a belt between Mars and Jupiter — Asteroid",
+    "marks": 3
+   },
+   {
+    "id": "forms-tail-when-it",
+    "kind": "point",
+    "verbatim": "Forms a tail when it passes through the inner solar system — Comet",
+    "marks": 3
+   },
+   {
+    "id": "often-found-orbit-around",
+    "kind": "point",
+    "verbatim": "Often found in orbit around the Sun — Both",
+    "marks": 3
+   },
+   {
+    "id": "usually-located-outer-solar",
+    "kind": "point",
+    "verbatim": "Usually located in the outer solar system — Comet",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q8",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2024 CL Q8",
+  "topicId": "jc-science-3-7",
+  "conceptId": "jc-science-complete-table-matching-words-list-below",
+  "questionText": "Complete the table by matching the words in the list below to the letters in the diagram.\nUterus\nSperm duct\nOvary\nTestis\nFallopian tube",
+  "stem": "The diagrams below show the reproductive systems of a human female and a human male.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagrams",
+   "title": "Question 8: the female and male reproductive systems",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.092,
+      0.443,
+      0.89,
+      0.641
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 8: the table to complete",
+    "pages": [
+     9
+    ],
+    "regions": [
+     {
+      "p": 9,
+      "r": [
+       0.235,
+       0.685,
+       0.751,
+       0.873
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "point",
+    "kind": "point",
+    "verbatim": "A — Ovary",
+    "marks": 3
+   },
+   {
+    "id": "b",
+    "kind": "point",
+    "verbatim": "B — Fallopian Tube",
+    "marks": 3
+   },
+   {
+    "id": "c",
+    "kind": "point",
+    "verbatim": "C — Uterus",
+    "marks": 3
+   },
+   {
+    "id": "d",
+    "kind": "point",
+    "verbatim": "D — Testis",
+    "marks": 3
+   },
+   {
+    "id": "e",
+    "kind": "point",
+    "verbatim": "E — Sperm duct",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q9-a",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2024 CL Q9(a)",
+  "topicId": "jc-science-1-3",
+  "conceptId": "jc-science-sentences-describes-electrical-power",
+  "questionText": "Which of the following sentences describes electrical power?\nPut a tick (✓) in the correct box.\nA force that slows down the flow of current.\nThe rate at which electrical energy is used in an electric circuit.\nThe rate of movement of electrical charge through an electric circuit.",
+  "stem": "Electrical appliances use electrical energy to perform a specific function.\nThe electric kettle in the picture has an electrical power of 2300 W.",
+  "questionChoices": [
+   "A force that slows down the flow of current.",
+   "The rate at which electrical energy is used in an electric circuit.",
+   "The rate of movement of electrical charge through an electric circuit."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 9: the electric kettle",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.768,
+      0.091,
+      0.916,
+      0.2
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "rate-at-electrical-energy",
+    "kind": "point",
+    "verbatim": "The rate at which electrical energy is used in an electric circuit",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q9-b-c",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2024 CL Q9(b)–(c)",
+  "topicId": "jc-science-1-3",
+  "conceptId": "jc-science-b-potential-difference-voltage-across-kettle",
+  "questionText": "(b) The potential difference (voltage) across the kettle is 230 V.\nWhat is the current flowing through the kettle? Put a tick (✓) in the correct box.\n0.1 A\n10 A\n100 A\n(c) Calculate the resistance of the kettle. Include the unit for your answer.",
+  "stem": "Electrical appliances use electrical energy to perform a specific function.\nThe electric kettle in the picture has an electrical power of 2300 W.",
+  "partChoices": [
+   {
+    "part": "b",
+    "options": [
+     "0.1 A",
+     "10 A",
+     "100 A"
+    ]
+   },
+   {
+    "part": "c",
+    "options": []
+   }
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 9: the electric kettle",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.768,
+      0.091,
+      0.916,
+      0.2
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "10",
+    "kind": "point",
+    "verbatim": "10 A",
+    "marks": 2
+   },
+   {
+    "id": "23",
+    "kind": "point",
+    "verbatim": "23",
+    "marks": 1
+   },
+   {
+    "id": "point",
+    "kind": "point",
+    "verbatim": "Ω",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-science-2024-cl-q9-d",
+  "subjectId": "jc-science",
+  "year": 2024,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2024 CL Q9(d)",
+  "topicId": "jc-science-1-5",
+  "conceptId": "jc-science-forms-energy-listed-below",
+  "questionText": "Three forms of energy are listed below.\nUse these words to label the Sankey diagram for the kettle.\nHeat\nSound\nLight",
+  "stem": "Electrical energy is converted to other forms of energy when a kettle is in use.\nThe kettle in the image above is energy efficient.",
+  "practiceNotes": [
+   "(d): the scheme's answer is the drawing shown under the question."
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Photograph",
+   "title": "Question 9: the electric kettle",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.768,
+      0.091,
+      0.916,
+      0.2
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Diagram",
+    "title": "Question 9: the Sankey diagram to label",
+    "pages": [
+     10
+    ],
+    "regions": [
+     {
+      "p": 10,
+      "r": [
+       0.148,
+       0.622,
+       0.852,
+       0.885
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Science 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The diagram this question is about, as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "these-words-label-sankey",
+    "kind": "criterion",
+    "verbatim": "Use these words to label the Sankey diagram for the kettle.",
+    "ask": true,
+    "marks": 9,
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9
+    ]
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "figureKey": "jc-science-2024-CL-scheme-q9-d",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
  }
 ]
