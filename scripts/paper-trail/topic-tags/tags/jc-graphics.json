@@ -1,0 +1,36 @@
+[
+ {
+  "subjectId": "jc-graphics",
+  "level": "common",
+  "lang": "ev",
+  "year": 2026,
+  "fileid": "JC137CLP000EV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-graphics-1-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-graphics-1-0",
+    "secondary": "jc-graphics-2-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-graphics-2-0",
+    "secondary": "jc-graphics-1-0"
+   },
+   {
+    "n": "4",
+    "primary": "jc-graphics-1-0",
+    "secondary": "jc-graphics-3-0"
+   },
+   {
+    "n": "5",
+    "primary": "jc-graphics-1-0",
+    "secondary": "jc-graphics-2-0"
+   }
+  ]
+ }
+]

@@ -1,0 +1,120 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * Junior Cycle Graphics in Mark Bank (jc/terminals/graphics.md, 16 Dec 2026).
+ *
+ * One Common Level paper a sitting, 280 marks in five questions, and every question is a drawing. The cards are
+ * written by scripts/markbank/authoring/jc_graphics_cards.py, which refuses any card whose words are not the
+ * paper's or whose rows are not the scheme's; this pins what it wrote, so a sitting that loses a part or a mark,
+ * shows the scheme's drawing before the reveal, or cuts a picture through its own print fails here.
+ */
+import { describe, expect, it } from 'vitest';
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
+import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
+
+const ROOT = resolve(__dirname, '..');
+type Region = { p: number; r: number[] };
+type Authored = {
+  id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
+  additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string;
+  sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
+};
+type Figure = { src: string; solution?: boolean; questionRef: string; year: number };
+const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-graphics.json'), 'utf8'));
+const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-graphics.json'), 'utf8'));
+const figures: Record<string, Figure> = JSON.parse(readFileSync(resolve(ROOT, 'components/MarkBank/figures-jc-graphics.json'), 'utf8'));
+const edges: Record<string, { edges: Record<string, number>; fills: boolean }> = JSON.parse(
+  readFileSync(resolve(ROOT, 'scripts/markbank/authoring/jc-graphics-sittings/edges.json'), 'utf8'));
+
+// The scheme's total for each question, as it prints them.
+const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2026: { cards: 28, questions: [36, 26, 65, 97, 56] },
+};
+
+// Parts that cannot be answered without an earlier part share one card (the join rule of 15 Dec 2026).
+const JOINS: Record<string, string> = {
+  'jc-graphics-2026-cl-q3-e-i-ii-iii-iv': '2026 CL Q3(e)(i)–(iv)',
+  'jc-graphics-2026-cl-q4-d-i-ii': '2026 CL Q4(d)(i)–(ii)',
+  'jc-graphics-2026-cl-q5-b-i-ii': '2026 CL Q5(b)(i)–(ii)',
+};
+
+describe('Junior Cycle Graphics deck', () => {
+  it('is a Junior Cycle subject with one Common Level deck', () => {
+    expect(JUNIOR_SUBJECTS.some(subject => subject.id === 'jc-graphics')).toBe(true);
+    expect(Object.keys(JUNIOR_DECKS['jc-graphics'] ?? {})).toEqual(['common']);
+  });
+
+  for (const [year, sitting] of Object.entries(SITTINGS)) {
+    it(`${year}: every question carries the scheme's marks, 280 in all`, () => {
+      const cards = authored.filter(card => card.year === Number(year));
+      expect(cards).toHaveLength(sitting.cards);
+      const perQuestion = sitting.questions.map((_, i) => cards
+        .filter(card => card.section === `Q${i + 1}`)
+        .reduce((sum, card) => sum + card.totalMarks, 0));
+      expect(perQuestion).toEqual(sitting.questions);
+      expect(perQuestion.reduce((a, b) => a + b, 0)).toBe(280);
+    });
+  }
+
+  it('ids and citations name the printed part, and joined parts share one card', () => {
+    for (const card of authored) {
+      expect(card.id, card.id).toMatch(/^jc-graphics-\d{4}-cl-q[1-5](?:-[a-e](?:-[iv]+)*)?(?:-[iv]+)*$/);
+      expect(card.questionRef, card.id).toMatch(/^\d{4} CL Q[1-5](?:\([a-e]\))?(?:\([iv]+\)(?:–\([iv]+\))?)?$/);
+    }
+    for (const [id, ref] of Object.entries(JOINS)) {
+      expect(authored.find(card => card.id === id)?.questionRef, id).toBe(ref);
+    }
+  });
+
+  it('a printed choice is offered as printed', () => {
+    const choices = Object.fromEntries(authored.filter(card => card.questionChoices).map(card => [card.id, card.questionChoices]));
+    for (const part of ['i', 'ii', 'iii']) expect(choices[`jc-graphics-2026-cl-q1-c-${part}`]).toEqual(['True', 'False']);
+    for (const part of ['i', 'ii', 'iii', 'iv']) {
+      expect(choices[`jc-graphics-2026-cl-q4-a-${part}`]).toEqual(['Centres', 'Diameter', 'Circumference', 'Chord']);
+    }
+    expect(Object.keys(choices)).toHaveLength(7);
+  });
+
+  // The scheme's finished drawing is the answer: it is drawn only after the reveal.
+  it("the scheme's drawing is the answer, shown only after the reveal", () => {
+    const keyed = authored.filter(card => card.figureKey);
+    expect(keyed).toHaveLength(19);
+    for (const card of keyed) {
+      const figure = figures[card.figureKey!];
+      expect(figure, card.id).toBeDefined();
+      expect(figure.solution, card.id).toBe(true);
+      expect(figure.questionRef, card.id).toBe(card.questionRef);
+      expect(existsSync(resolve(ROOT, 'public', figure.src.replace(/^\//, ''))), figure.src).toBe(true);
+    }
+    expect(Object.keys(figures).sort()).toEqual(keyed.map(card => card.figureKey).sort());
+  });
+
+  // No picture is cut through its own print (desk, 16 Dec 2026): a drawing ends on white paper with its last line
+  // whole. jc_graphics_edges.py cuts every question region out of the paper page and measures every answer picture,
+  // and records what lies in its outermost pixels; print on an edge passes only for a picture that fills its crop,
+  // looked at.
+  it('no picture is cut through its own print', () => {
+    const shown = new Set(authored.flatMap(card => [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])]
+      .flatMap(source => source?.regions ?? [])
+      .map(region => `${card.year} p${region.p} ${region.r.map(v => v.toFixed(3)).join(',')}`)));
+    for (const card of authored) if (card.figureKey) shown.add(`answer ${card.figureKey}`);
+    expect(shown.size).toBeGreaterThan(19);
+    for (const key of shown) {
+      expect(edges[key], `${key}: run scripts/markbank/authoring/jc_graphics_edges.py`).toBeDefined();
+      expect(edges[key].fills || Object.keys(edges[key].edges).length === 0, `${key}: ${JSON.stringify(edges[key].edges)}`).toBe(true);
+    }
+  });
+
+  it('every built card is the authored card, filed under Graphics strands in the Topic Atlas', async () => {
+    const built = await loadCards('jc-graphics', 'common');
+    expect(built.map(card => card.id).sort()).toEqual(authored.map(card => card.id).sort());
+    for (const card of authored) {
+      const topics = [card.topicId, ...(card.additionalTopicIds ?? [])];
+      expect(topics.every(topic => /^jc-graphics-[1-3]-0$/.test(topic)), card.id).toBe(true);
+      expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
+    }
+  });
+});

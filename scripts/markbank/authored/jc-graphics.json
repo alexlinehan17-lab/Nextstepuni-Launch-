@@ -1,0 +1,2540 @@
+[
+ {
+  "id": "jc-graphics-2026-cl-q1-a",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-types-of-triangle",
+  "questionText": "Using the list given below, label each triangle in the space provided.\n• Scalene\n• Right angled\n• Equilateral\n• Isosceles",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The four triangles to label",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.042,
+      0.2209,
+      0.487,
+      0.3955
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "equilateral",
+    "kind": "point",
+    "verbatim": "Equilateral",
+    "marks": 3
+   },
+   {
+    "id": "scalene",
+    "kind": "point",
+    "verbatim": "Scalene",
+    "marks": 3
+   },
+   {
+    "id": "isosceles",
+    "kind": "point",
+    "verbatim": "Isosceles",
+    "marks": 3
+   },
+   {
+    "id": "right-angled",
+    "kind": "point",
+    "verbatim": "Right Angled",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q1-a",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q1-b",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(b)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-measuring-angle-length-radius",
+  "questionText": "The image on the right shows the design of a logo for a birdseed company.\nUse your drawing instruments to measure the following:\nAngle A =\nLength L =\nRadius R =",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The logo drawing to measure (angle A, length L, radius R)",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.1024,
+      0.6651,
+      0.351,
+      0.9216
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement.",
+   "measurementRequired": true
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Drawing",
+    "title": "The birdseed company logo",
+    "pages": [
+     3
+    ],
+    "regions": [
+     {
+      "p": 3,
+      "r": [
+       0.3224,
+       0.4561,
+       0.4601,
+       0.62
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "angle-a-47",
+    "kind": "point",
+    "verbatim": "Angle A = 47°",
+    "marks": 3
+   },
+   {
+    "id": "length-l-29mm",
+    "kind": "point",
+    "verbatim": "Length L = 29mm",
+    "marks": 3
+   },
+   {
+    "id": "radius-r-14mm",
+    "kind": "point",
+    "verbatim": "Radius R = 14mm",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q1-c-i",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(i)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-angles-of-a-triangle",
+  "questionText": "(i) The sum of A, B, and C equals 180°.\nTrue\nFalse",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "stem": "Shown on the right is a triangle inscribed in a semi-circle.\nUsing a ✔ indicate whether each of the following statements is true or false.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The triangle ABC inscribed in a semi-circle",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.8018,
+      0.0392,
+      0.9715,
+      0.1663
+     ],
+     "h": [
+      [
+       0.8018,
+       0.0689,
+       0.8144,
+       0.0891
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "true",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q1-c-ii",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(ii)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-angle-in-a-semicircle",
+  "questionText": "(ii) The angle at B equals 90°.\nTrue\nFalse",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "stem": "Shown on the right is a triangle inscribed in a semi-circle.\nUsing a ✔ indicate whether each of the following statements is true or false.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The triangle ABC inscribed in a semi-circle",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.8018,
+      0.0392,
+      0.9715,
+      0.1663
+     ],
+     "h": [
+      [
+       0.8018,
+       0.0689,
+       0.8144,
+       0.0891
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "true",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q1-c-iii",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(iii)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-area-of-a-triangle",
+  "questionText": "(iii) The area of a triangle is calculated by multiplying the length of the base by the perpendicular height.\nTrue\nFalse",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "stem": "Shown on the right is a triangle inscribed in a semi-circle.\nUsing a ✔ indicate whether each of the following statements is true or false.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The triangle ABC inscribed in a semi-circle",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.8018,
+      0.0392,
+      0.9715,
+      0.1663
+     ],
+     "h": [
+      [
+       0.8018,
+       0.0689,
+       0.8144,
+       0.0891
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "false",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q1-d",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(d)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-constructing-triangles-in-a-logo",
+  "questionText": "The image on the left below shows the birdseed company logo.\nThe design of the logo includes three triangles.\nAlso shown is an incomplete drawing of the logo.\nUsing the information provided in the image, complete the drawing of the logo.\nShow all constructions clearly.",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The logo and the incomplete drawing of it",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.492,
+      0.5368,
+      0.9572,
+      0.9264
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "triangle-outline",
+    "kind": "criterion",
+    "verbatim": "Triangle outline",
+    "marks": 3
+   },
+   {
+    "id": "angle-bisection",
+    "kind": "criterion",
+    "verbatim": "Angle bisection",
+    "marks": 2
+   },
+   {
+    "id": "bisect-line-ab",
+    "kind": "criterion",
+    "verbatim": "Bisect Line AB",
+    "marks": 1
+   },
+   {
+    "id": "semi-circle",
+    "kind": "criterion",
+    "verbatim": "Semi-Circle",
+    "marks": 1
+   },
+   {
+    "id": "right-angle-triangle",
+    "kind": "criterion",
+    "verbatim": "Right angle triangle",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q1-d",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q2-a",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(a)",
+  "topicId": "jc-graphics-3-0",
+  "conceptId": "jc-graphics-freehand-sketch-end-view",
+  "questionText": "Shown below is an arcade gaming machine.\nIn the space provided, draw a well proportioned freehand sketch of the end view of the gaming machine looking in the direction of arrow A.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The arcade gaming machine, with arrow A",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.0638,
+      0.1971,
+      0.2116,
+      0.4656
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "sketch",
+    "kind": "criterion",
+    "verbatim": "Sketch",
+    "marks": 6
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q2-a",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q2-b",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(b)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-fitting-shapes-tetris",
+  "questionText": "The image across shows an arrangement of blocks from the Tetris arcade game.\nShown below are three Tetris blocks.\nUsing a ✔ indicate which one of the blocks below would complete the puzzle.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The arrangement of Tetris blocks",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.356,
+      0.5903,
+      0.4819,
+      0.8337
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Drawing",
+    "title": "The three Tetris blocks to choose from",
+    "pages": [
+     4
+    ],
+    "regions": [
+     {
+      "p": 4,
+      "r": [
+       0.0453,
+       0.7553,
+       0.3543,
+       0.886
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "using-a-indicate-which",
+    "kind": "criterion",
+    "verbatim": "Using a ✔ indicate which one of the blocks below would complete the puzzle.",
+    "marks": 2,
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q2-b",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q2-c",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(c)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-similar-figures-enlargement",
+  "questionText": "The image across shows a Tetris block.\nShown below is the outline of a similar block.\nDraw a new block similar to the given block with height AB increased to AB₁.",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The Tetris block",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.8212,
+      0.0689,
+      0.9505,
+      0.196
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Drawing",
+    "title": "The outline of the similar block, with AB and AB₁",
+    "pages": [
+     4
+    ],
+    "regions": [
+     {
+      "p": 4,
+      "r": [
+       0.5827,
+       0.3207,
+       0.7053,
+       0.4608
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "construction",
+    "kind": "criterion",
+    "verbatim": "Construction",
+    "marks": 2
+   },
+   {
+    "id": "completion",
+    "kind": "criterion",
+    "verbatim": "Completion",
+    "marks": 6
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q2-c",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q2-d",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(d)",
+  "topicId": "jc-graphics-2-0",
+  "conceptId": "jc-graphics-perspective-drawing",
+  "questionText": "Shown below is an incomplete perspective drawing of the gaming machine.\nA 3D graphic is also shown.\nComplete the perspective drawing of the machine.",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The incomplete perspective drawing and the 3D graphic",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.5458,
+      0.5796,
+      0.9673,
+      0.9169
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "location-of-corner",
+    "kind": "criterion",
+    "verbatim": "Location of corner",
+    "marks": 2
+   },
+   {
+    "id": "8-lines-8-x",
+    "kind": "criterion",
+    "verbatim": "8 lines (8 x 1 mark)",
+    "marks": 8,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q2-d",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q3-a",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(a)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-shading-a-proportion",
+  "questionText": "The image on the left below shows the power display for the vacuum cleaner.\nShade the outline display on the right to show the power level at 75% charged.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The power display and the outline display to shade",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.0705,
+      0.3848,
+      0.492,
+      0.5344
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "shading",
+    "kind": "criterion",
+    "verbatim": "Shading",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q3-a",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q3-b",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(b)",
+  "topicId": "jc-graphics-2-0",
+  "conceptId": "jc-graphics-naming-truncated-solids",
+  "questionText": "Using the list given below, label each truncated solid in the space provided.\n• Triangular based prism\n• Square based pyramid\n• Hexagonal based prism\n• Cylinder",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The four truncated solids to label",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.047,
+      0.6781,
+      0.4895,
+      0.9252
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "hexagonal-based-prism",
+    "kind": "point",
+    "verbatim": "Hexagonal based prism",
+    "marks": 3
+   },
+   {
+    "id": "cylinder",
+    "kind": "point",
+    "verbatim": "Cylinder",
+    "marks": 3
+   },
+   {
+    "id": "triangular-based-prism",
+    "kind": "point",
+    "verbatim": "Triangular based prism",
+    "marks": 3
+   },
+   {
+    "id": "square-based-pyramid",
+    "kind": "point",
+    "verbatim": "Square based pyramid",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q3-b",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q3-c",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(c)",
+  "topicId": "jc-graphics-2-0",
+  "conceptId": "jc-graphics-surface-development-semi-cylinder",
+  "questionText": "The image on the right below shows the robot vacuum cleaner.\nThe front surface A is a semi-cylinder.\nShown below is the elevation, plan, and incomplete surface development of semi-cylinder A.\nComplete the development of surface A.",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The robot vacuum cleaner, and the elevation, plan and incomplete development of surface A",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.5189,
+      0.1591,
+      0.9169,
+      0.4656
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "divide-circle",
+    "kind": "criterion",
+    "verbatim": "Divide circle",
+    "marks": 1
+   },
+   {
+    "id": "step-out-increments",
+    "kind": "criterion",
+    "verbatim": "Step out increments",
+    "marks": 2
+   },
+   {
+    "id": "complete-3-lines",
+    "kind": "criterion",
+    "verbatim": "Complete – 3 lines",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q3-c",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q3-d",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(d)",
+  "topicId": "jc-graphics-2-0",
+  "conceptId": "jc-graphics-projecting-a-curve-into-elevation",
+  "questionText": "Shown on the right below is an image of the top portion of the docking station.\nAlso shown is a plan, end view, and incomplete elevation of the top of the docking station.\nComplete the elevation.",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The docking station top: image, plan, end view and incomplete elevation",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.5743,
+      0.5534,
+      0.9353,
+      0.9264
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 7,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "divide-circle",
+    "kind": "criterion",
+    "verbatim": "Divide circle",
+    "marks": 1
+   },
+   {
+    "id": "projection-and-locate-points",
+    "kind": "criterion",
+    "verbatim": "Projection and Locate points in elevation",
+    "marks": 3
+   },
+   {
+    "id": "complete-curve-in-elevation",
+    "kind": "criterion",
+    "verbatim": "Complete curve in elevation",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q3-d",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q3-e-i-ii-iii-iv",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(e)(i)–(iv)",
+  "topicId": "jc-graphics-2-0",
+  "conceptId": "jc-graphics-orthographic-views-and-true-shape",
+  "questionText": "(i) An elevation in the direction of arrow A.\n(ii) A plan projected from the elevation.\n(iii) An end view in the direction of arrow B.\n(iv) Determine the true shape of surface S.",
+  "stem": "The images below show the design of the docking station for a robot hoover.\nNote: The top truncated semi-cylinder has been omitted.\nDraw:\nAll measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The docking station, with arrows A and B and surface S",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.0336,
+      0.2637,
+      0.3207,
+      0.9204
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 36,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "5-horizontal-lines-5",
+    "kind": "criterion",
+    "verbatim": "Elevation — 5 horizontal lines (5 x 1 mark)",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "4-vertical-lines-4",
+    "kind": "criterion",
+    "verbatim": "Elevation — 4 vertical lines (4 x 1 mark)",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "2-sloping-lines-2",
+    "kind": "criterion",
+    "verbatim": "Elevation — 2 sloping lines (2 x 1 marks)",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "3-horizontal-lines-3",
+    "kind": "criterion",
+    "verbatim": "Plan — 3 horizontal lines (3 x 1 mark)",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "2-vertical-lines-2",
+    "kind": "criterion",
+    "verbatim": "Plan — 2 vertical lines (2 x 1 mark)",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "2-sloping-lines-2-2",
+    "kind": "criterion",
+    "verbatim": "Plan — 2 sloping lines (2 x 1 marks)",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "hidden-detail",
+    "kind": "criterion",
+    "verbatim": "Plan — Hidden detail",
+    "marks": 1
+   },
+   {
+    "id": "4-horizontal-lines-4",
+    "kind": "criterion",
+    "verbatim": "End View — 4 horizontal lines (4 x 1 mark)",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "3-vertical-lines-3",
+    "kind": "criterion",
+    "verbatim": "End View — 3 vertical lines (3 x 1 mark)",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "sloped-line",
+    "kind": "criterion",
+    "verbatim": "End View — Sloped line",
+    "marks": 2
+   },
+   {
+    "id": "hidden-detail-2-lines",
+    "kind": "criterion",
+    "verbatim": "End View — Hidden detail – 2 lines",
+    "marks": 1
+   },
+   {
+    "id": "true-shape",
+    "kind": "criterion",
+    "verbatim": "True shape",
+    "marks": 4
+   },
+   {
+    "id": "presentation",
+    "kind": "criterion",
+    "verbatim": "Presentation",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q3-e-i-e-ii-e-iii-e-iv",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q4-a-i",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)(i)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-circle-terms-diameter",
+  "questionText": "(i) The line which passes through the centre of the circle is called the _______________.\nCentres\nDiameter\nCircumference\nChord",
+  "questionChoices": [
+   "Centres",
+   "Diameter",
+   "Circumference",
+   "Chord"
+  ],
+  "stem": "Shown across is the design of a logo for an astronomy club.\nThe design is based on circles.\nUsing the following circle terms, complete the sentences below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The astronomy club logo",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.4005,
+      0.0594,
+      0.4861,
+      0.1971
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "diameter",
+    "kind": "point",
+    "verbatim": "Diameter",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q4-a-ii",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)(ii)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-circle-terms-sector",
+  "questionText": "(ii) A sector is the area enclosed by two radial lines and the _______________.\nCentres\nDiameter\nCircumference\nChord",
+  "questionChoices": [
+   "Centres",
+   "Diameter",
+   "Circumference",
+   "Chord"
+  ],
+  "stem": "Shown across is the design of a logo for an astronomy club.\nThe design is based on circles.\nUsing the following circle terms, complete the sentences below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The astronomy club logo",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.4005,
+      0.0594,
+      0.4861,
+      0.1971
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "circumference",
+    "kind": "point",
+    "verbatim": "Circumference",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q4-a-iii",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)(iii)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-circle-terms-chord-bisector",
+  "questionText": "(iii) The bisector of any _______________ will pass through the centre of the circle.\nCentres\nDiameter\nCircumference\nChord",
+  "questionChoices": [
+   "Centres",
+   "Diameter",
+   "Circumference",
+   "Chord"
+  ],
+  "stem": "Shown across is the design of a logo for an astronomy club.\nThe design is based on circles.\nUsing the following circle terms, complete the sentences below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The astronomy club logo",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.4005,
+      0.0594,
+      0.4861,
+      0.1971
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "chord",
+    "kind": "point",
+    "verbatim": "Chord",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q4-a-iv",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)(iv)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-circle-terms-touching-circles",
+  "questionText": "(iv) When two circles are touching externally you add their radii to find the distance between their _______________.\nCentres\nDiameter\nCircumference\nChord",
+  "questionChoices": [
+   "Centres",
+   "Diameter",
+   "Circumference",
+   "Chord"
+  ],
+  "stem": "Shown across is the design of a logo for an astronomy club.\nThe design is based on circles.\nUsing the following circle terms, complete the sentences below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The astronomy club logo",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.4005,
+      0.0594,
+      0.4861,
+      0.1971
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "centres",
+    "kind": "point",
+    "verbatim": "Centres",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q4-b",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)",
+  "topicId": "jc-graphics-3-0",
+  "conceptId": "jc-graphics-freehand-pictorial-sketch",
+  "questionText": "The image shows a design for an alien spaceship.\nThe elevation and end view of the steps for the spaceship are shown below.\nIn the space provided, draw a freehand pictorial sketch of the steps.\nColour or shade the sketch.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The alien spaceship",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.3862,
+      0.4822,
+      0.5088,
+      0.6485
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Drawing",
+    "title": "The elevation and end view of the steps",
+    "pages": [
+     7
+    ],
+    "regions": [
+     {
+      "p": 7,
+      "r": [
+       0.0437,
+       0.6888,
+       0.262,
+       0.8195
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "sketch",
+    "kind": "criterion",
+    "verbatim": "Sketch",
+    "marks": 6
+   },
+   {
+    "id": "colour-or-shade",
+    "kind": "criterion",
+    "verbatim": "Colour or shade",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q4-b",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q4-c",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(c)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-tangents-and-points-of-contact",
+  "questionText": "The image on the right shows an alien character.\nShown below is an incomplete drawing of the alien.\nUsing the information provided in the image, complete the drawing of the alien.\nShow all construction lines, tangents, and points of contact.",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The alien character, dimensioned",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.7935,
+      0.0534,
+      0.9614,
+      0.323
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Drawing",
+    "title": "The incomplete drawing of the alien",
+    "pages": [
+     7
+    ],
+    "regions": [
+     {
+      "p": 7,
+      "r": [
+       0.6213,
+       0.2257,
+       0.8774,
+       0.9204
+      ],
+      "h": [
+       [
+        0.8018,
+        0.2233,
+        0.8783,
+        0.329
+       ]
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 26,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "r20-arcs-2-x",
+    "kind": "criterion",
+    "verbatim": "R20 arcs (2 x 2 marks)",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "semi-circle",
+    "kind": "criterion",
+    "verbatim": "Semi-circle",
+    "marks": 3
+   },
+   {
+    "id": "r100-arc",
+    "kind": "criterion",
+    "verbatim": "R100 arc",
+    "marks": 2
+   },
+   {
+    "id": "r22-r12-circles-r35",
+    "kind": "criterion",
+    "verbatim": "R22 & R12 circles & R35 arc (3 x 2 marks)",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "tangent-construction",
+    "kind": "criterion",
+    "verbatim": "Tangent construction",
+    "marks": 5
+   },
+   {
+    "id": "tangents-2-x-2",
+    "kind": "criterion",
+    "verbatim": "Tangents (2 x 2 marks)",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "completion-lines-points-of",
+    "kind": "criterion",
+    "verbatim": "Completion lines & Points of contact",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q4-c",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q4-d-i-ii",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(d)(i)–(ii)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-ellipse-parabola-normal",
+  "questionText": "(i) The length of the major axis AC, the focal points F₁ and F₂ and position of the minor axis are given across. Find the length of half the minor axis and draw the semi-ellipse.\n(ii) Using the dimensions given, complete the drawing.",
+  "stem": "Shown below is a dimensioned drawing of the spaceship and an alien.\nThe curve ABC is a semi-ellipse. AC is the major axis and OB is half the minor axis of the ellipse.\nF₁ and F₂ are focal points of the ellipse. Point P is a point on the ellipse.\nPT is a normal to the ellipse at point P.\nThe curve F₁DE is a parabola with vertex at D.\nAll measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The dimensioned drawing of the spaceship and the alien",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.0605,
+      0.3492,
+      0.3661,
+      0.7316
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Drawing",
+    "title": "The incomplete drawing: AC, F₁, F₂, D, E and O",
+    "pages": [
+     8
+    ],
+    "regions": [
+     {
+      "p": 8,
+      "r": [
+       0.492,
+       0.1971,
+       0.927,
+       0.7648
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 51,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "draw-major-circle",
+    "kind": "criterion",
+    "verbatim": "Ellipse — Draw major circle",
+    "marks": 2
+   },
+   {
+    "id": "establish-length-of-minor",
+    "kind": "criterion",
+    "verbatim": "Ellipse — Establish length of minor axis",
+    "marks": 2
+   },
+   {
+    "id": "draw-minor-circle",
+    "kind": "criterion",
+    "verbatim": "Ellipse — draw minor circle",
+    "marks": 2
+   },
+   {
+    "id": "locating-additional-points-on",
+    "kind": "criterion",
+    "verbatim": "Ellipse — Locating additional points on the curve (2, 2, 2)",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "id": "draw-curve",
+    "kind": "criterion",
+    "verbatim": "Ellipse — Draw Curve",
+    "marks": 4
+   },
+   {
+    "id": "draw-ac",
+    "kind": "criterion",
+    "verbatim": "Ellipse — Draw AC",
+    "marks": 1
+   },
+   {
+    "id": "head",
+    "kind": "criterion",
+    "verbatim": "Head — Head",
+    "marks": 3
+   },
+   {
+    "id": "eyes-r12-2-x",
+    "kind": "criterion",
+    "verbatim": "Head — Eyes R12 (2 x 2marks)",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "parabola-construction-2-1",
+    "kind": "criterion",
+    "verbatim": "Parabola — Parabola construction (2,1,1,2,2)",
+    "marks": 8,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "id": "draw-curve-2",
+    "kind": "criterion",
+    "verbatim": "Parabola — Draw curve",
+    "marks": 3
+   },
+   {
+    "id": "r12-circle",
+    "kind": "criterion",
+    "verbatim": "Parabola — R12 circle",
+    "marks": 2
+   },
+   {
+    "id": "normal-construction-1-1",
+    "kind": "criterion",
+    "verbatim": "Normals — Normal construction (1,1,3)",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "draw-normals-2-x",
+    "kind": "criterion",
+    "verbatim": "Normals — Draw normals (2 x 1 mark)",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "feet-2-x-2marks",
+    "kind": "criterion",
+    "verbatim": "Normals — Feet (2 x 2marks)",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "presentation",
+    "kind": "criterion",
+    "verbatim": "Presentation",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q4-d-i-d-ii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q5-a",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(a)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-axial-symmetry",
+  "questionText": "Shown below is an outline drawing of a pair of safety glasses.\nAlso shown is an incomplete drawing of a similar pair of safety glasses.\nComplete the glasses by constructing an axial symmetry in the line A-A₁.",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The safety glasses and the incomplete drawing, with A and A₁",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.0487,
+      0.2375,
+      0.3107,
+      0.4656
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "location-of-key-points",
+    "kind": "criterion",
+    "verbatim": "Location of key points (2 x 2 marks)",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "4-lines-4-x",
+    "kind": "criterion",
+    "verbatim": "4 lines (4 x 1 mark)",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "arc",
+    "kind": "criterion",
+    "verbatim": "Arc",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q5-a",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q5-b-i-ii",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(b)(i)–(ii)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-dividing-a-line-into-equal-parts",
+  "questionText": "(i) Divide the line AB into 5 equal parts to complete the measuring scale on the beaker.\n(ii) Draw a horizontal line to indicate a level of 400 ml of liquid in the beaker. Colour or shade the liquid.\nShow all constructions clearly.",
+  "stem": "Shown opposite is a drawing of a science beaker.\nThe outline of a similar beaker is shown below.\nAll measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The science beaker",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.3753,
+      0.4679,
+      0.4752,
+      0.6556
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Drawing",
+    "title": "The outline of the similar beaker, with line AB",
+    "pages": [
+     9
+    ],
+    "regions": [
+     {
+      "p": 9,
+      "r": [
+       0.1914,
+       0.6651,
+       0.3258,
+       0.9074
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "division-of-line",
+    "kind": "criterion",
+    "verbatim": "Division of line",
+    "marks": 3
+   },
+   {
+    "id": "completion-4-lines-4",
+    "kind": "criterion",
+    "verbatim": "Completion – 4 lines (4 x 1 mark)",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "horizontal-line",
+    "kind": "criterion",
+    "verbatim": "Horizontal line",
+    "marks": 1
+   },
+   {
+    "id": "colour-or-shade",
+    "kind": "criterion",
+    "verbatim": "Colour or shade",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q5-b-i-b-ii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q5-c-i",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(c)(i)",
+  "topicId": "jc-graphics-2-0",
+  "conceptId": "jc-graphics-indexing-plan-from-elevation",
+  "questionText": "(i) Complete the indexing of the plan from the given elevation.",
+  "stem": "The image below shows a tripod stand.\nShown across is the elevation and plan of a similar tripod stand.\nThe tripod is based on a truncated triangular based pyramid.\nAll measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The elevation and plan of the tripod stand",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.7708,
+      0.0546,
+      0.9614,
+      0.4299
+     ],
+     "h": [
+      [
+       0.7708,
+       0.0784,
+       0.78,
+       0.0974
+      ],
+      [
+       0.7708,
+       0.1271,
+       0.7842,
+       0.1461
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Drawing",
+    "title": "The tripod stand",
+    "pages": [
+     9
+    ],
+    "regions": [
+     {
+      "p": 9,
+      "r": [
+       0.6272,
+       0.2981,
+       0.7103,
+       0.4382
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "correct-indexing-6-x",
+    "kind": "criterion",
+    "verbatim": "Correct indexing (6 x 1 mark)",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q5-c-i",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q5-c-ii",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(c)(ii)",
+  "topicId": "jc-graphics-2-0",
+  "conceptId": "jc-graphics-true-length-in-elevation",
+  "questionText": "(ii) In elevation, which leg of the tripod stand is seen as a true length?\nLeg =",
+  "stem": "The image below shows a tripod stand.\nShown across is the elevation and plan of a similar tripod stand.\nThe tripod is based on a truncated triangular based pyramid.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The elevation and plan of the tripod stand",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.7708,
+      0.0546,
+      0.9614,
+      0.4299
+     ],
+     "h": [
+      [
+       0.7708,
+       0.0784,
+       0.78,
+       0.0974
+      ],
+      [
+       0.7708,
+       0.1271,
+       0.7842,
+       0.1461
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Drawing",
+    "title": "The tripod stand",
+    "pages": [
+     9
+    ],
+    "regions": [
+     {
+      "p": 9,
+      "r": [
+       0.6272,
+       0.2981,
+       0.7103,
+       0.4382
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "leg-f-c",
+    "kind": "point",
+    "verbatim": "Leg = f,c",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q5-d",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(d)",
+  "topicId": "jc-graphics-1-0",
+  "conceptId": "jc-graphics-translation-and-rotation",
+  "questionText": "Shown below is a drawing of a retort stand, round bottomed flask, and a hot plate.\nThe arm A moves down along the stand S until point P on the flask B reaches the top of the hot plate, and touches line LL₁.\nRedraw the arm A, and flask B, in their new positions.",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The retort stand, flask B, arm A and the hot plate, with line LL₁",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.5995,
+      0.5439,
+      0.8984,
+      0.9192
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "establish-translation-distance",
+    "kind": "criterion",
+    "verbatim": "Establish translation distance",
+    "marks": 1
+   },
+   {
+    "id": "draw-arc",
+    "kind": "criterion",
+    "verbatim": "Draw arc",
+    "marks": 2
+   },
+   {
+    "id": "completion-of-flask-b",
+    "kind": "criterion",
+    "verbatim": "Completion of flask B",
+    "marks": 2
+   },
+   {
+    "id": "completion-of-arm-a",
+    "kind": "criterion",
+    "verbatim": "Completion of arm A",
+    "marks": 5
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q5-d",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-graphics-2026-cl-q5-e",
+  "subjectId": "jc-graphics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(e)",
+  "topicId": "jc-graphics-2-0",
+  "conceptId": "jc-graphics-axonometric-projection",
+  "questionText": "The axonometric axes required for the isometric projection of the science laboratory hotplate are shown.\nThe elevation, plan, and incomplete axonometric projection of the hotplate are given.\nA 3D graphic of the hotplate is also shown.\nComplete the axonometric projection of the hotplate.",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Drawing",
+   "title": "The axonometric axes, the elevation and plan, and the incomplete projection of the hotplate",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.3401,
+      0.0784,
+      0.7775,
+      0.8884
+     ],
+     "h": [
+      [
+       0.3401,
+       0.0689,
+       0.4316,
+       0.1259
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Drawing",
+    "title": "The 3D graphic of the hotplate",
+    "pages": [
+     10
+    ],
+    "regions": [
+     {
+      "p": 10,
+      "r": [
+       0.1125,
+       0.6615,
+       0.283,
+       0.8492
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Graphics 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1-vertical-line",
+    "kind": "criterion",
+    "verbatim": "Outline — 1 vertical line",
+    "marks": 1
+   },
+   {
+    "id": "complete-top-surface-4",
+    "kind": "criterion",
+    "verbatim": "Outline — Complete top surface (4 x 1 mark)",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "sloped-line",
+    "kind": "criterion",
+    "verbatim": "Outline — Sloped line",
+    "marks": 1
+   },
+   {
+    "id": "screen-2-1-1",
+    "kind": "criterion",
+    "verbatim": "Screen — Screen (2, 1, 1)",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "additional-points-in-plan",
+    "kind": "criterion",
+    "verbatim": "Hotplate — Additional points in plan",
+    "marks": 1
+   },
+   {
+    "id": "project-points-to-axonometric",
+    "kind": "criterion",
+    "verbatim": "Hotplate — Project points to axonometric",
+    "marks": 1
+   },
+   {
+    "id": "locate-points-for-curve",
+    "kind": "criterion",
+    "verbatim": "Hotplate — Locate points for curve in axonometric",
+    "marks": 1
+   },
+   {
+    "id": "draw-curve",
+    "kind": "criterion",
+    "verbatim": "Hotplate — Draw curve",
+    "marks": 2
+   },
+   {
+    "id": "presentation",
+    "kind": "criterion",
+    "verbatim": "Presentation",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "figureKey": "jc-graphics-2026-CL-scheme-q5-e",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ }
+]

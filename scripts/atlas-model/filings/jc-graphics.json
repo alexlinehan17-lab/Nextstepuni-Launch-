@@ -1,0 +1,187 @@
+{
+ "v": 1,
+ "subject": "jc-graphics",
+ "headingSource": "curriculum.ts jc-graphics outline (Junior Cycle Graphics: strands of the specification)",
+ "groups": [
+  {
+   "id": "jc-graphics-common",
+   "level": "common",
+   "label": "Common Level",
+   "topics": [
+    "jc-graphics-1-0",
+    "jc-graphics-2-0",
+    "jc-graphics-3-0"
+   ]
+  }
+ ],
+ "asks": {
+  "jc-graphics-2026-cl-q1-a": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q1-b": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q1-c-i": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q1-c-ii": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q1-c-iii": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q1-d": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q2-a": [
+   [
+    "jc-graphics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q2-b": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q2-c": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q2-d": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q3-a": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q3-b": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q3-c": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q3-d": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q3-e-i-ii-iii-iv": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q4-a-i": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q4-a-ii": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q4-a-iii": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q4-a-iv": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q4-b": [
+   [
+    "jc-graphics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q4-c": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q4-d-i-ii": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q5-a": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q5-b-i-ii": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q5-c-i": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q5-c-ii": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q5-d": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2026-cl-q5-e": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+"""Junior Cycle Graphics: the census walker in paper_census.py and the cards script's refusals."""
+import copy
+import json
+import os
+import tempfile
+import unittest
+
+import jc_graphics_cards as C
+from paper_census import census_jc_graphics
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+
+
+class JcGraphicsCensusTest(unittest.TestCase):
+    def test_2026_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_graphics('jc-graphics', 2026, 'common')
+        self.assertEqual(total, 280)
+        self.assertEqual(len(keys), 33)
+        self.assertEqual(sorted({q for q, _, _ in keys}), [1, 2, 3, 4, 5])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (3, 'e')), ['i', 'ii', 'iii', 'iv'])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2026-cl-paper.pdf'))
+
+    def test_2026_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2026)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 28)
+        self.assertEqual(sum(c['totalMarks'] for c in cards), 280)
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-graphics.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2026], sorted(cards, key=lambda c: c['id']))
+
+    def test_a_mark_or_a_word_not_printed_is_refused(self):
+        sit = json.load(open(os.path.join(C.SITTINGS, '2026.json')))
+        for tamper in ('marks', 'words'):
+            bad = copy.deepcopy(sit)
+            card = next(c for c in bad['cards'] if c['q'] == 2 and c['parts'] == ['c'])
+            if tamper == 'marks':
+                card['rows'][0]['marks'] += 1
+            else:
+                card['text'][0] += ' Draw it twice.'
+            with tempfile.TemporaryDirectory() as tmp:
+                with open(os.path.join(tmp, '2026.json'), 'w') as f:
+                    json.dump(bad, f)
+                saved, C.SITTINGS = C.SITTINGS, tmp
+                try:
+                    _, _, refusals = C.build(2026)
+                finally:
+                    C.SITTINGS = saved
+            self.assertTrue(refusals, tamper)
+
+
+if __name__ == '__main__':
+    unittest.main()
