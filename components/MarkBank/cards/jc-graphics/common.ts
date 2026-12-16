@@ -5647,4 +5647,1460 @@ export const CARDS: SecCard[] = [
           "lettersVisible": []
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q1-a", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-circle-terms",
+    section: "Q1", questionRef: "2022 CL Q1(a)",
+    questionText: "Fill in the label for each part of the circle shown below by selecting from the given list.\n• Semicircle\n• Diameter\n• Chord\n• Segment\n• Sector\n• Circumference",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "fill-in-the-label", kind: "criterion", verbatim: "Fill in the label for each part of the circle shown below by selecting from the given list.", marks: 12, permittedMarks: [0,2,4,6,8,10,12], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The circle with its six parts to label",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.042,
+                            0.285,
+                            0.5458,
+                            0.5463
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q1-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q1-a.png",
+          "srcHash": "60104447e0c81368106e8ae5095c7cd6",
+          "alt": "The scheme's circle with each part labelled: sector, segment, diameter, chord, semicircle and circumference.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q1-b-i", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-bisecting-an-angle",
+    section: "Q1", questionRef: "2022 CL Q1(b)(i)",
+    stem: "Shown on the right below is a portion of a pizza aob.\nThe portion aob is to be divided into two equal slices.",
+    questionText: "(i) On the image below, draw a line from point o that will divide the portion aob into two equal slices.\nShow all construction clearly.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "bisecting-angle-6-marks", kind: "criterion", verbatim: "Bisecting angle (6 marks)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The pizza",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0823,
+                            0.7957,
+                            0.2099,
+                            0.8931
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The portion of pizza aob",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.3233,
+                                  0.6354,
+                                  0.5919,
+                                  0.9145
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q1-b-i",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q1-b-i.png",
+          "srcHash": "027185c14fafb154257e5c2d9e232cab",
+          "alt": "The scheme's portion aob with the angle at o bisected.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q1-b-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-degrees-in-a-circle",
+    section: "Q1", questionRef: "2022 CL Q1(b)(ii)",
+    stem: "Shown on the right below is a portion of a pizza aob.\nThe portion aob is to be divided into two equal slices.",
+    questionText: "(ii) If the measure of angle aob is 60°, how many of these portions would form a full circular pizza?\nNumber of portions:____________",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "6", kind: "point", verbatim: "6", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The portion of pizza aob",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.3233,
+                            0.6354,
+                            0.5919,
+                            0.9145
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q1-c-i-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-centre-of-a-circle-and-arcs",
+    section: "Q1", questionRef: "2022 CL Q1(c)(i)–(ii)",
+    stem: "The image on the right shows a design for a sweet jar.\nComplete the drawing of the sweet jar design below by:",
+    questionText: "(i) Locating the centre of the large circle.\n(ii) Completing the drawing as shown in the image on the right.\nShow all constructions clearly.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 11,
+    rows: [
+    { id: "correct-centre-point-4", kind: "criterion", verbatim: "Correct centre-point (4 marks)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "4-lines-4-x", kind: "criterion", verbatim: "4 lines (4 x 1 mark)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "circle-3-marks", kind: "criterion", verbatim: "Circle (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The design for the sweet jar",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.7968,
+                            0.0416,
+                            0.9736,
+                            0.3563
+                      ],
+                      "h": [
+                            [
+                                  0.7968,
+                                  0.095,
+                                  0.8044,
+                                  0.1176
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The incomplete sweet jar drawing",
+                "pages": [
+                      3
+                ],
+                "regions": [
+                      {
+                            "p": 3,
+                            "r": [
+                                  0.6129,
+                                  0.4157,
+                                  0.911,
+                                  0.8967
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q1-c-i-c-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q1-c-i-c-ii.png",
+          "srcHash": "ba5aa26f9f90cc03320b3793b18a62d9",
+          "alt": "The scheme's completed sweet jar drawing, with the centre of the large circle located.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q2-a-i", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-naming-solids",
+    section: "Q2", questionRef: "2022 CL Q2(a)(i)",
+    stem: "The table below shows a number of solids.",
+    questionText: "(i) Using a ✔ indicate the correct name for each solid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "using-a-indicate-the", kind: "criterion", verbatim: "Using a ✔ indicate the correct name for each solid.", marks: 8, permittedMarks: [0,2,4,6,8], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The four solids, each with its two names to tick",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.1318,
+                            0.1366,
+                            0.3955,
+                            0.6615
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q2-a-i",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q2-a-i.png",
+          "srcHash": "6dc084b3c6c4ca9b5f07b67d08822d4a",
+          "alt": "The scheme's table, with the correct name ticked for each solid: Cylinder, Cone, Pyramid and Hemisphere.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q2-b-i", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-elevation-of-a-sphere",
+    section: "Q2", questionRef: "2022 CL Q2(b)(i)",
+    stem: "Shown on the right is a sphere.\nUsing a ✔ indicate whether each of these statements is true or false.",
+    questionText: "(i) In elevation, a sphere appears as a circle.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "i-in-elevation-a", kind: "criterion", verbatim: "(i) In elevation, a sphere appears as a circle.", marks: 2, ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The sphere",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.3795,
+                            0.734,
+                            0.492,
+                            0.9121
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q2-b-i",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q2-b-i.png",
+          "srcHash": "4e82f5c3e982817f2f71b02b00ffa3f9",
+          "alt": "The scheme's tick for statement (i): True.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q2-b-ii", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-plan-of-a-sphere",
+    section: "Q2", questionRef: "2022 CL Q2(b)(ii)",
+    stem: "Shown on the right is a sphere.\nUsing a ✔ indicate whether each of these statements is true or false.",
+    questionText: "(ii) In plan, a sphere appears as a circle.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "ii-in-plan-a", kind: "criterion", verbatim: "(ii) In plan, a sphere appears as a circle.", marks: 2, ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The sphere",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.3795,
+                            0.734,
+                            0.492,
+                            0.9121
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q2-b-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q2-b-ii.png",
+          "srcHash": "56e94a8c50295d000036b91cda0ac6a3",
+          "alt": "The scheme's tick for statement (ii): True.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q2-b-iii", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-isometric-view-of-a-sphere",
+    section: "Q2", questionRef: "2022 CL Q2(b)(iii)",
+    stem: "Shown on the right is a sphere.\nUsing a ✔ indicate whether each of these statements is true or false.",
+    questionText: "(iii) In an isometric view, a sphere appears as an ellipse.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "iii-in-an-isometric", kind: "criterion", verbatim: "(iii) In an isometric view, a sphere appears as an ellipse.", marks: 2, ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The sphere",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.3795,
+                            0.734,
+                            0.492,
+                            0.9121
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q2-b-iii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q2-b-iii.png",
+          "srcHash": "d1ba5e3cdc5bd187d030c7ae447ff585",
+          "alt": "The scheme's tick for statement (iii): False.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q2-c-i-ii", topicId: "jc-graphics-3-0", conceptId: "jc-graphics-freehand-sketch-of-a-solid-of-revolution",
+    section: "Q2", questionRef: "2022 CL Q2(c)(i)–(ii)",
+    stem: "Shown on the right is a cylinder which has been created by revolving a rectangle about an axis.",
+    questionText: "(i) Complete a freehand sketch of a 3-dimensional solid created when each shape below is revolved about its given axis.\n(ii) Apply appropriate shading or rendering to each sketch to achieve a 3D effect.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "8-marks-each-6", kind: "criterion", verbatim: "(8 marks each) 6 marks for sketch, 2 marks for appropriate rendering", marks: 16, permittedMarks: [0,2,4,6,8,10,12,14,16] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The cylinder made by revolving a rectangle about an axis",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.8732,
+                            0.0594,
+                            0.9572,
+                            0.2672
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The two shapes, each with its axis, and the spaces for the sketches",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.5432,
+                                  0.2827,
+                                  0.9362,
+                                  0.9181
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q2-c-i-c-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q2-c-i-c-ii.png",
+          "srcHash": "4dc0ff34adb31be89bc5a6210c873597",
+          "alt": "The scheme's two rendered sketches of the solids made by revolving each shape.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q3-a", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-shading-a-proportion",
+    section: "Q3", questionRef: "2022 CL Q3(a)",
+    stem: "Shown below is a 3D model of an action camera.\nAlso shown is a drawing of the LCD panel on the back surface of the camera which displays the power level, Bluetooth, and WiFi connection.",
+    questionText: "The outline of the power display is shown below.\nShade the display to show the power level at 80%.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "shade-the-display-to", kind: "criterion", verbatim: "Shade the display to show the power level at 80%.", marks: 4, ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The 3D model of the action camera and its LCD panel",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.0714,
+                            0.1306,
+                            0.466,
+                            0.3777
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The outline of the power display",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.1679,
+                                  0.4454,
+                                  0.2939,
+                                  0.5344
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q3-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q3-a.png",
+          "srcHash": "fb3ae27230b4b44b63961e18ac4b6918",
+          "alt": "The scheme's power display shaded to 80%.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q3-b", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-dividing-a-line-into-equal-parts",
+    section: "Q3", questionRef: "2022 CL Q3(b)",
+    stem: "Shown below is a 3D model of an action camera.\nAlso shown is a drawing of the LCD panel on the back surface of the camera which displays the power level, Bluetooth, and WiFi connection.",
+    questionText: "The camera has WiFi connectivity for uploading videos.\nThe drawing across shows a logo for a wireless connection.\nDivide the line AB into 5 equal parts and complete the drawing of the wireless logo below.\nShow all constructions clearly.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "division-of-line-3", kind: "criterion", verbatim: "Division of line (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "arcs-4-marks", kind: "criterion", verbatim: "Arcs (4 marks)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The logo for a wireless connection",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.3484,
+                            0.5938,
+                            0.4828,
+                            0.7482
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The incomplete wireless logo, with the line AB",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.1259,
+                                  0.671,
+                                  0.3442,
+                                  0.9264
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q3-b",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q3-b.png",
+          "srcHash": "b9a2eb89d2e4cb857c5c29f05445cada",
+          "alt": "The scheme's completed wireless logo, with the line AB divided into five equal parts.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q3-c", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-logo-on-a-regular-hexagon",
+    section: "Q3", questionRef: "2022 CL Q3(c)",
+    stem: "Shown below is a 3D model of an action camera.\nAlso shown is a drawing of the LCD panel on the back surface of the camera which displays the power level, Bluetooth, and WiFi connection.",
+    questionText: "The camera has Bluetooth connectivity to enable it to connect to other devices.\nShown on the right is the outline drawing of the Bluetooth symbol, based on a regular hexagon.\nComplete the drawing of the Bluetooth symbol below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "correct-construction-3-marks", kind: "criterion", verbatim: "Correct construction (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "completion-of-logo-4marks", kind: "criterion", verbatim: "Completion of logo (4marks) – 1 mark per line", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The Bluetooth symbol on its regular hexagon",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.8736,
+                            0.0594,
+                            0.9656,
+                            0.2755
+                      ],
+                      "h": [
+                            [
+                                  0.8732,
+                                  0.0653,
+                                  0.8766,
+                                  0.1188
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The line PQ to draw the symbol on",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.7011,
+                                  0.3682,
+                                  0.7893,
+                                  0.4454
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q3-c",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q3-c.png",
+          "srcHash": "616abdfca063d89f08a8dae2b30a3538",
+          "alt": "The scheme's completed Bluetooth symbol on its regular hexagon.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q3-d-i-ii", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-indexing-and-true-length",
+    section: "Q3", questionRef: "2022 CL Q3(d)(i)–(ii)",
+    stem: "Shown below is a 3D model of an action camera.\nAlso shown is a drawing of the LCD panel on the back surface of the camera which displays the power level, Bluetooth, and WiFi connection.\n\nShown on the right is the action camera mounted on a tripod.\nThe tripod is based on a triangular-based pyramid.\nShown below is the outline elevation and plan of a similar tripod.",
+    questionText: "(i) Complete the indexing of the elevation from the plan.\n(ii) Find the true length of the leg oa.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "correct-indexing-4-marks", kind: "criterion", verbatim: "Correct indexing (4 marks) – 1 mark each", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "true-length-of-line", kind: "criterion", verbatim: "True length of line (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The action camera on its tripod",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.827,
+                            0.4513,
+                            0.9706,
+                            0.709
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The outline elevation and plan of the tripod",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.6507,
+                                  0.5938,
+                                  0.8346,
+                                  0.9204
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q3-d-i-d-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q3-d-i-d-ii.png",
+          "srcHash": "43676867182a2be4421a29d6cfca1622",
+          "alt": "The scheme's elevation and plan of the tripod, indexed, with the true length of the leg oa found.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q3-e-i-ii-iii-iv", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-orthographic-views-and-true-shape",
+    section: "Q3", questionRef: "2022 CL Q3(e)(i)–(iv)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nShown below is a 3D model of an action camera.\nAlso shown is a drawing of the LCD panel on the back surface of the camera which displays the power level, Bluetooth, and WiFi connection.\n\nThe image below shows the design of a similar action camera.\nDraw:",
+    questionText: "(i) An elevation in the direction of arrow A.\n(ii) A plan projected from the elevation.\n(iii) An end view in the direction of arrow B.\n(iv) Determine the true shape of surface S.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 53,
+    rows: [
+    { id: "camera-outline-6-lines", kind: "criterion", verbatim: "Elevation — Camera outline – 6 lines (6 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "button-outline-2-lines", kind: "criterion", verbatim: "Elevation — Button outline – 2 lines (2 x 1 mark)", marks: 2, permittedMarks: [0,1,2] },
+    { id: "lens-outline-4marks-1", kind: "criterion", verbatim: "Elevation — Lens outline – (4marks) 1 for each location, 1 for each circle", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "hidden-detail-1-line", kind: "criterion", verbatim: "Elevation — Hidden Detail – 1 line (1 mark)", marks: 1 },
+    { id: "camera-outline-7-lines", kind: "criterion", verbatim: "Plan — Camera outline – 7 lines (7 x 1 mark)", marks: 7, permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "button-outline-2-lines-2", kind: "criterion", verbatim: "Plan — Button outline – 2 lines (2 x 1 mark)", marks: 2, permittedMarks: [0,1,2] },
+    { id: "lens-outline-6-lines", kind: "criterion", verbatim: "Plan — Lens outline – 6 lines (6 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "camera-outline-7-lines-2", kind: "criterion", verbatim: "End View — Camera outline – 7 lines (7 x 1 mark)", marks: 7, permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "button-outline-2-lines-3", kind: "criterion", verbatim: "End View — Button outline – 2 lines (2 x 1 mark)", marks: 2, permittedMarks: [0,1,2] },
+    { id: "lens-outline-6-lines-2", kind: "criterion", verbatim: "End View — Lens outline – 6 lines (6 x 1 mark)", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "hidden-detail-1-line-2", kind: "criterion", verbatim: "End View — Hidden Detail – 1 line (1 mark)", marks: 1 },
+    { id: "establish-width-2-establish", kind: "criterion", verbatim: "True Shape — Establish width (2), Establish height (2), Completion (2)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The design of the action camera, with arrows A and B and surface S",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0294,
+                            0.2732,
+                            0.3401,
+                            0.6865
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q3-e-i-e-ii-e-iii-e-iv",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q3-e-i-e-ii-e-iii-e-iv.png",
+          "srcHash": "5e4873c4478a8858065f1e30d5acdc98",
+          "alt": "The scheme's elevation, plan and end view of the action camera, drawn together.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q4-a", topicId: "jc-graphics-3-0", conceptId: "jc-graphics-freehand-pictorial-sketch-and-render",
+    section: "Q4", questionRef: "2022 CL Q4(a)",
+    questionText: "The elevation and plan of a table lamp are shown below.\nThe design of the lamp includes a truncated cone.\nIn the space provided, draw a freehand pictorial sketch of the lamp.\nColour or shade the sketch.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "4-marks-for-sketch", kind: "criterion", verbatim: "4 marks for sketch", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "2-marks-for-appropriate", kind: "criterion", verbatim: "2 marks for appropriate rendering", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The elevation and plan of the table lamp",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0504,
+                            0.2138,
+                            0.2183,
+                            0.5819
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q4-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q4-a.png",
+          "srcHash": "6722a01030a01e9e010692108a5fda4a",
+          "alt": "The scheme's freehand pictorial sketch of the table lamp, rendered.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q4-b", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-parts-of-a-cone",
+    section: "Q4", questionRef: "2022 CL Q4(b)",
+    questionText: "Fill in the label for each part of the cone shown by selecting from the given list.\n• Apex\n• Generator\n• Base",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "fill-in-the-label", kind: "criterion", verbatim: "Fill in the label for each part of the cone shown by selecting from the given list.", marks: 6, permittedMarks: [0,2,4,6], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The cone with its parts to label",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.1839,
+                            0.6568,
+                            0.4937,
+                            0.9287
+                      ],
+                      "h": [
+                            [
+                                  0.1839,
+                                  0.6568,
+                                  0.2687,
+                                  0.7031
+                            ],
+                            [
+                                  0.1839,
+                                  0.7553,
+                                  0.1906,
+                                  0.7791
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q4-b",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q4-b.png",
+          "srcHash": "9aaba83a19d024d4107b5fdcebe5e892",
+          "alt": "The scheme's cone with its apex, a generator and its base labelled.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q4-c", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-tangents-and-points-of-contact",
+    section: "Q4", questionRef: "2022 CL Q4(c)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "Shown across is an outline drawing of a bulb to be used in the lamp.\nUsing the dimensions given, redraw the bulb on the given centreline.\nShow all construction lines, tangents and points of contact.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "7-lines-7-x", kind: "criterion", verbatim: "7 lines (7 x 1 mark)", marks: 7, permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "3-arcs-2-marks", kind: "criterion", verbatim: "3 arcs (2 marks each)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "points-of-contact-2", kind: "criterion", verbatim: "Points of contact (2 marks)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The outline drawing of the bulb, with its dimensions",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.8136,
+                            0.0404,
+                            0.9715,
+                            0.3705
+                      ],
+                      "h": [
+                            [
+                                  0.8136,
+                                  0.1639,
+                                  0.8161,
+                                  0.1876
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The given centreline",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.7221,
+                                  0.3563,
+                                  0.7893,
+                                  0.867
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q4-c",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q4-c.png",
+          "srcHash": "6c4f415a2dcbd356a3592c845a615426",
+          "alt": "The scheme's bulb redrawn on the centreline, with its construction and points of contact.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q5-a", topicId: "jc-graphics-3-0", conceptId: "jc-graphics-freehand-sketch-end-view",
+    section: "Q5", questionRef: "2022 CL Q5(a)",
+    questionText: "Shown below is a hand-sanitiser dispenser.\nIn the space provided, draw a well proportioned freehand sketch of the end view of the dispenser looking in the direction of arrow A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "in-the-space-provided", kind: "criterion", verbatim: "In the space provided, draw a well proportioned freehand sketch of the end view of the dispenser looking in the direction of arrow A.", marks: 6, permittedMarks: [0,1,2,3,4,5,6], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The hand-sanitiser dispenser, with arrow A",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0588,
+                            0.1722,
+                            0.2225,
+                            0.5344
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q5-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q5-a.png",
+          "srcHash": "e6fd80328a7f157adec2683ccbf5b9a5",
+          "alt": "The scheme's freehand sketch of the end view of the dispenser.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q5-b", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-oblique-drawing",
+    section: "Q5", questionRef: "2022 CL Q5(b)",
+    questionText: "Shown below is the incomplete oblique drawing of the dispenser body without the logo.\nA 3D graphic is also shown.\nComplete the oblique drawing of the dispenser.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "5-lines-5-x", kind: "criterion", verbatim: "5 lines (5 x 2 marks)", marks: 10, permittedMarks: [0,2,4,6,8,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The incomplete oblique drawing and the 3D graphic of the dispenser",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0672,
+                            0.671,
+                            0.403,
+                            0.9264
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q5-b",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q5-b.png",
+          "srcHash": "aa1fa1e84e9ce2cb4bdd70e2fbbf4b19",
+          "alt": "The scheme's completed oblique drawing of the dispenser body.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q5-c-i-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-parabola-in-a-rectangle",
+    section: "Q5", questionRef: "2022 CL Q5(c)(i)–(ii)",
+    stem: "The logo for the hand sanitiser dispenser is shown across.\nIt is based on a parabola doc with vertex at o.",
+    questionText: "(i) Redraw the parabola in the given rectangle abcd.\n(ii) Complete the logo by constructing tangents from point P to the circle K.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "parabola-construction-1-1", kind: "criterion", verbatim: "Parabola construction (1,1,1,1)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "draw-curve-2-marks", kind: "criterion", verbatim: "draw curve (2 marks)", marks: 2 },
+    { id: "tangent-construction-4-marks", kind: "criterion", verbatim: "Tangent construction (4 marks)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "draw-tangents-1-mark", kind: "criterion", verbatim: "Draw tangents (1 mark each)", marks: 2, permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The logo, based on the parabola doc",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.8119,
+                            0.0594,
+                            0.9572,
+                            0.3325
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The rectangle abcd with the circle K and point P",
+                "pages": [
+                      8
+                ],
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.6339,
+                                  0.3979,
+                                  0.8833,
+                                  0.8622
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q5-c-i-c-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q5-c-i-c-ii.png",
+          "srcHash": "f0f04da56c53b5fe1804f45ad3b94ab6",
+          "alt": "The scheme's parabola in the rectangle abcd, with the tangents from P to the circle K.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q5-d", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-axonometric-projection",
+    section: "Q5", questionRef: "2022 CL Q5(d)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale",
+    questionText: "The axonometric axes required for the isometric projection of the hand sanitiser dispenser are shown.\nThe elevation, end view, and incomplete axonometric projection of the dispenser are given.\nA 3D graphic of the dispenser is also shown.\nComplete the axonometric projection of the dispenser.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 27,
+    rows: [
+    { id: "3-vertical-lines-2", kind: "criterion", verbatim: "3 vertical lines (2 marks each)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "3-horizontal-lines-2", kind: "criterion", verbatim: "3 horizontal lines (2 marks each)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "2-sloped-lines-2", kind: "criterion", verbatim: "2 sloped lines (2 marks each)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "additional-points-on-curve", kind: "criterion", verbatim: "Additional points on curve in end view (2 marks)", marks: 2 },
+    { id: "identify-points-on-curve", kind: "criterion", verbatim: "Identify points on curve in elevation (2 marks)", marks: 2 },
+    { id: "find-points-on-curve", kind: "criterion", verbatim: "Find points on curve in axonometric (2 marks)", marks: 2 },
+    { id: "draw-curve-2-marks", kind: "criterion", verbatim: "Draw curve (2 marks)", marks: 2 },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The axonometric axes, the elevation and end view, the incomplete projection and the 3D graphic of the dispenser",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.0672,
+                            0.1675,
+                            0.9278,
+                            0.9086
+                      ],
+                      "h": [
+                            [
+                                  0.0672,
+                                  0.1675,
+                                  0.3359,
+                                  0.1734
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q5-d",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q5-d.png",
+          "srcHash": "e918de0b1886889c56f59567aa67272e",
+          "alt": "The scheme's completed axonometric projection of the dispenser, with the curve plotted.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q6-a", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-matching-orthographic-views-to-a-pictorial",
+    section: "Q6", questionRef: "2022 CL Q6(a)",
+    questionText: "The image below shows the design of a toy rocket. The body of the rocket is based on an ellipse.\nMatch the correct letter with the appropriate orthographic view shown in the table.\nOne view has been completed for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "match-the-correct-letter", kind: "criterion", verbatim: "Match the correct letter with the appropriate orthographic view shown in the table.", marks: 6, permittedMarks: [0,2,4,6], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The toy rocket, with its arrows lettered",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.042,
+                            0.1675,
+                            0.3233,
+                            0.4572
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The table of orthographic views, one completed",
+                "pages": [
+                      10
+                ],
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.3543,
+                                  0.0891,
+                                  0.5181,
+                                  0.4691
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q6-a",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q6-a.png",
+          "srcHash": "ff7c4ba2dec4a38117801ba8c3ea3820",
+          "alt": "The scheme's table, with the letter for each view, top to bottom: C, D, A, and the given B.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q6-b", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-parts-of-an-ellipse",
+    section: "Q6", questionRef: "2022 CL Q6(b)",
+    questionText: "Label the parts of the drawing below by selecting from the given list.\n• Normal\n• Tangent\n• Minor axis\n• Minor circle",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "label-the-parts-of", kind: "criterion", verbatim: "Label the parts of the drawing below by selecting from the given list.", marks: 8, permittedMarks: [0,2,4,6,8], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The ellipse drawing with its parts to label",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.0378,
+                            0.5582,
+                            0.529,
+                            0.9287
+                      ],
+                      "h": [
+                            [
+                                  0.0672,
+                                  0.5582,
+                                  0.1469,
+                                  0.5855
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q6-b",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q6-b.png",
+          "srcHash": "13f455389bb7cdc73bc273c70860c61c",
+          "alt": "The scheme's drawing with the normal, the tangent, the minor circle and the minor axis labelled.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q6-c", topicId: "jc-graphics-2-0", conceptId: "jc-graphics-surface-development-of-a-cylinder",
+    section: "Q6", questionRef: "2022 CL Q6(c)",
+    questionText: "The image on the right shows the tail of the rocket.\nThe design of the tail is based on a cone A and a cylinder B.\nShown below is the elevation, end view, and incomplete surface development of the tail of the rocket.\nComplete the development of the cylindrical surface B.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "divide-circle-2-marks", kind: "criterion", verbatim: "Divide circle (2 marks)", marks: 2 },
+    { id: "step-out-correct-increment", kind: "criterion", verbatim: "Step out correct increment (4 marks)", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "complete-3-lines-1", kind: "criterion", verbatim: "Complete – 3 lines (1 mark each)", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The tail of the rocket",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.838,
+                            0.0475,
+                            0.958,
+                            0.209
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The elevation, end view and incomplete surface development of the tail",
+                "pages": [
+                      10
+                ],
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.6255,
+                                  0.2019,
+                                  0.8942,
+                                  0.6948
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q6-c",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q6-c.png",
+          "srcHash": "1f540e44213460db0e922260f131e977",
+          "alt": "The scheme's completed development of the cylindrical surface B.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC137CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
+    id: "jc-graphics-2022-cl-q6-d-i-ii", topicId: "jc-graphics-1-0", conceptId: "jc-graphics-tangent-to-an-ellipse",
+    section: "Q6", questionRef: "2022 CL Q6(d)(i)–(ii)",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nShown on the right is a dimensioned drawing of the toy rocket.\nThe curve ABCD is an ellipse. AC is the major axis and BD is the minor axis of the ellipse.\nThe line PQ is tangent to the ellipse at point P on the curve.",
+    questionText: "(i) Given the lengths of the major axis AC and the minor axis BD below, draw the ellipse.\n(ii) Using the dimensions given, complete the drawing of the toy rocket.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 36,
+    rows: [
+    { id: "draw-major-circle-draw", kind: "criterion", verbatim: "Ellipse — Draw major circle, Draw minor circle (2, 2)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "locating-additional-points-on", kind: "criterion", verbatim: "Ellipse — Locating additional points on the curve (2, 2, 2)", marks: 6, permittedMarks: [0,2,4,6] },
+    { id: "draw-curve", kind: "criterion", verbatim: "Ellipse — Draw Curve", marks: 4, permittedMarks: [0,1,2,3,4] },
+    { id: "correct-location-of-f", kind: "criterion", verbatim: "Tangent & Completion — Correct location of F₁ and F₂ (2 x 2 mark)", marks: 4, permittedMarks: [0,2,4] },
+    { id: "construction-for-tangent-3", kind: "criterion", verbatim: "Tangent & Completion — Construction for tangent (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "vertical-line-from-f", kind: "criterion", verbatim: "Tangent & Completion — Vertical line from F₂ line, Tangent line (1,1)", marks: 2, permittedMarks: [0,1,2] },
+    { id: "circle-2-marks", kind: "criterion", verbatim: "Tangent & Completion — Circle (2 marks)", marks: 2 },
+    { id: "8-lines-1-mark", kind: "criterion", verbatim: "Tangent & Completion — 8 lines (1 mark each)", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "presentation-3-marks", kind: "criterion", verbatim: "Presentation (3 marks)", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Drawing",
+          "title": "The dimensioned drawing of the toy rocket",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.6297,
+                            0.0356,
+                            0.9614,
+                            0.3979
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Drawing",
+                "title": "The major axis AC and the minor axis BD",
+                "pages": [
+                      11
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.2099,
+                                  0.4632,
+                                  0.6045,
+                                  0.8017
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Graphics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The drawing as the examination printed it, with every given line, letter and measurement."
+          }
+    ],
+    figure: {
+          "candId": "jc-graphics-2022-CL-scheme-q6-d-i-d-ii",
+          "src": "/exam-figures/jc-graphics/markbank/jc-graphics-2022-CL-scheme-q6-d-i-d-ii.png",
+          "srcHash": "532950a9a30ffb1cf6621d0053c41348",
+          "alt": "The scheme's completed toy rocket, with the ellipse and the construction for the tangent at P.",
+          "attribution": "SEC Junior Cycle Graphics 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
 ];

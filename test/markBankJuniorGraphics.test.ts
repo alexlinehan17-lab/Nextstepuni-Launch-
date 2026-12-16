@@ -4,7 +4,7 @@
  *
  * Junior Cycle Graphics in Mark Bank (jc/terminals/graphics.md, 16 Dec 2026).
  *
- * One Common Level paper a sitting, 280 marks in five questions, and every question is a drawing. The cards are
+ * One Common Level paper a sitting, 280 marks in five or six questions, and every question is a drawing. The cards are
  * written by scripts/markbank/authoring/jc_graphics_cards.py, which refuses any card whose words are not the
  * paper's or whose rows are not the scheme's; this pins what it wrote, so a sitting that loses a part or a mark,
  * shows the scheme's drawing before the reveal, or cuts a picture through its own print fails here.
@@ -21,7 +21,7 @@ type Region = { p: number; r: number[] };
 type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
   additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string; stem?: string;
-  rows: { verbatim: string; marks: number; permittedMarks?: number[] }[];
+  rows: { verbatim: string; marks: number; permittedMarks?: number[]; ask?: boolean }[];
   sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
 };
 type Figure = { src: string; solution?: boolean; questionRef: string; year: number; alt?: string };
@@ -33,6 +33,7 @@ const edges: Record<string, { edges: Record<string, number>; fills: boolean }> =
 
 // The scheme's total for each question, as it prints them.
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2022: { cards: 25, questions: [31, 30, 78, 27, 55, 59] },
   2023: { cards: 22, questions: [41, 24, 76, 62, 77] },
   2024: { cards: 26, questions: [26, 34, 81, 82, 57] },
   2025: { cards: 26, questions: [29, 32, 84, 43, 92] },
@@ -41,6 +42,12 @@ const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
 
 // Parts that cannot be answered without an earlier part share one card (the join rule of 15 Dec 2026).
 const JOINS: Record<string, string> = {
+  'jc-graphics-2022-cl-q1-c-i-ii': '2022 CL Q1(c)(i)–(ii)',
+  'jc-graphics-2022-cl-q2-c-i-ii': '2022 CL Q2(c)(i)–(ii)',
+  'jc-graphics-2022-cl-q3-d-i-ii': '2022 CL Q3(d)(i)–(ii)',
+  'jc-graphics-2022-cl-q3-e-i-ii-iii-iv': '2022 CL Q3(e)(i)–(iv)',
+  'jc-graphics-2022-cl-q5-c-i-ii': '2022 CL Q5(c)(i)–(ii)',
+  'jc-graphics-2022-cl-q6-d-i-ii': '2022 CL Q6(d)(i)–(ii)',
   'jc-graphics-2023-cl-q1-c-i-ii': '2023 CL Q1(c)(i)–(ii)',
   'jc-graphics-2023-cl-q3-d-i-ii-iii-iv': '2023 CL Q3(d)(i)–(iv)',
   'jc-graphics-2023-cl-q4-d-i-ii': '2023 CL Q4(d)(i)–(ii)',
@@ -58,6 +65,8 @@ const JOINS: Record<string, string> = {
   'jc-graphics-2026-cl-q4-d-i-ii': '2026 CL Q4(d)(i)–(ii)',
   'jc-graphics-2026-cl-q5-b-i-ii': '2026 CL Q5(b)(i)–(ii)',
 };
+
+const PIECES = /\d+ ?x ?\d+ ?marks?|marks? each|\(\d+(, ?\d+)+\)|\(\d+ marks?\).*\(\d+ marks?\)|\(\d+\).*\(\d+\)/;
 
 describe('Junior Cycle Graphics deck', () => {
   it('is a Junior Cycle subject with one Common Level deck', () => {
@@ -79,8 +88,8 @@ describe('Junior Cycle Graphics deck', () => {
 
   it('ids and citations name the printed part, and joined parts share one card', () => {
     for (const card of authored) {
-      expect(card.id, card.id).toMatch(/^jc-graphics-\d{4}-cl-q[1-5](?:-[a-f](?:-[iv]+)*)?(?:-[iv]+)*$/);
-      expect(card.questionRef, card.id).toMatch(/^\d{4} CL Q[1-5](?:\([a-f]\))?(?:\([iv]+\)(?:–\([iv]+\))?)?$/);
+      expect(card.id, card.id).toMatch(/^jc-graphics-\d{4}-cl-q[1-6](?:-[a-f](?:-[iv]+)*)?(?:-[iv]+)*$/);
+      expect(card.questionRef, card.id).toMatch(/^\d{4} CL Q[1-6](?:\([a-f]\))?(?:\([iv]+\)(?:–\([iv]+\))?)?$/);
     }
     for (const [id, ref] of Object.entries(JOINS)) {
       expect(authored.find(card => card.id === id)?.questionRef, id).toBe(ref);
@@ -109,7 +118,8 @@ describe('Junior Cycle Graphics deck', () => {
     for (const part of ['i', 'ii', 'iii']) expect(choices[`jc-graphics-2024-cl-q1-b-${part}`]).toEqual(['True', 'False']);
     expect(choices['jc-graphics-2024-cl-q4-d-i']).toEqual(['Half the major axis', 'Half the minor axis', 'The major axis']);
     for (const part of ['i', 'ii', 'iii']) expect(choices[`jc-graphics-2025-cl-q1-b-${part}`]).toEqual(['True', 'False']);
-    expect(Object.keys(choices)).toHaveLength(14);
+    for (const part of ['i', 'ii', 'iii']) expect(choices[`jc-graphics-2022-cl-q2-b-${part}`]).toEqual(['True', 'False']);
+    expect(Object.keys(choices)).toHaveLength(17);
   });
 
   // A printed count equal to its marks ("8 lines (8 marks)") is a mark a line, as "(8 x 1 mark)" is (desk, 16 Dec).
@@ -120,8 +130,8 @@ describe('Junior Cycle Graphics deck', () => {
     for (const row of counted) {
       expect(row.permitted, `${row.id}: ${row.verbatim}`).toEqual(Array.from({ length: row.marks + 1 }, (_, i) => i));
     }
-    // The two the scheme prints without "(N x 1 mark)": the count alone says a mark a line.
-    expect(counted.filter(row => !/\(\d+ x \d+ marks?\)/.test(row.verbatim)).map(row => [row.id, row.verbatim])).toEqual([
+    // The two the scheme prints without "(N x 1 mark)" or "(1 mark each)" (2022): the count alone says a mark a line.
+    expect(counted.filter(row => !/\(\d+ x \d+ marks?\)|\(1 mark each\)/.test(row.verbatim)).map(row => [row.id, row.verbatim])).toEqual([
       ['jc-graphics-2026-cl-q3-c', 'Complete – 3 lines'],
       ['jc-graphics-2024-cl-q3-b', '8 lines (8 marks)'],
     ]);
@@ -140,15 +150,18 @@ describe('Junior Cycle Graphics deck', () => {
         }
         expect(row.permittedMarks[0], `${card.id}: ${row.verbatim}`).toBe(0);
         expect(row.permittedMarks.at(-1), `${card.id}: ${row.verbatim}`).toBe(row.marks);
-        if (!/\(\d+ x \d+ marks?\)|\(\d+(, \d+)+\)/.test(row.verbatim)) {
+        // A row may step in printed pieces only where the pieces are printed: in the row ("(2 x 2marks)", "(2 marks
+        // each)", "centre (3 marks), arc (1 mark)") or, for an ask row, in the part's own instruction on the paper.
+        if (!row.ask && !PIECES.test(row.verbatim)) {
           expect(row.permittedMarks, `${card.id}: ${row.verbatim}`).toEqual(Array.from({ length: row.marks + 1 }, (_, i) => i));
         }
       }
     }
     expect(Object.fromEntries(Object.entries(singles).map(([year, rows]) => [year, rows.length]))).toEqual({
-      2023: 11, 2025: 1, 2026: 15,
+      2022: 1, 2023: 11, 2025: 1, 2026: 15,
     });
     expect(singles[2025]).toEqual(['Identify required surface — Correct surface']);
+    expect(singles[2022]).toEqual(['Shade the display to show the power level at 80%.']);
   });
 
   // 2025 Q1(b): the scheme prints its ticks only in a picture, so the statement is the card's ask and the answer is
@@ -162,10 +175,20 @@ describe('Junior Cycle Graphics deck', () => {
     }
   });
 
+  // 2022 Q2(b): the same, but the scheme prints its ticks in black, not green; the builder's grid says "ink": "dark".
+  it('a true-or-false the scheme ticks in black is read the same way', () => {
+    const said = { i: 'True', ii: 'True', iii: 'False' };
+    for (const [part, tick] of Object.entries(said)) {
+      const card = authored.find(c => c.id === `jc-graphics-2022-cl-q2-b-${part}`)!;
+      expect(card.questionChoices, card.id).toEqual(['True', 'False']);
+      expect(figures[card.figureKey!]?.alt, card.id).toMatch(new RegExp(`\\(${part}\\): ${tick}\\.$`));
+    }
+  });
+
   // The scheme's finished drawing is the answer: it is drawn only after the reveal.
   it("the scheme's drawing is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
-    expect(keyed).toHaveLength(78);
+    expect(keyed).toHaveLength(102);
     for (const card of keyed) {
       const figure = figures[card.figureKey!];
       expect(figure, card.id).toBeDefined();

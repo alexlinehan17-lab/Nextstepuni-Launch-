@@ -15,6 +15,156 @@
   }
  ],
  "asks": {
+  "jc-graphics-2022-cl-q1-a": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q1-b-i": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q1-b-ii": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q1-c-i-ii": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q2-a-i": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q2-b-i": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q2-b-ii": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q2-b-iii": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q2-c-i-ii": [
+   [
+    "jc-graphics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q3-a": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q3-b": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q3-c": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q3-d-i-ii": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q3-e-i-ii-iii-iv": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q4-a": [
+   [
+    "jc-graphics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q4-b": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q4-c": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q5-a": [
+   [
+    "jc-graphics-3-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q5-b": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q5-c-i-ii": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q5-d": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q6-a": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q6-b": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q6-c": [
+   [
+    "jc-graphics-2-0"
+   ],
+   "r1"
+  ],
+  "jc-graphics-2022-cl-q6-d-i-ii": [
+   [
+    "jc-graphics-1-0"
+   ],
+   "r1"
+  ],
   "jc-graphics-2023-cl-q1-a": [
    [
     "jc-graphics-1-0"

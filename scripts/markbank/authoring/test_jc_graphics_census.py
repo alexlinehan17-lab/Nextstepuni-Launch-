@@ -68,6 +68,24 @@ class JcGraphicsCensusTest(unittest.TestCase):
         deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-graphics.json')))
         self.assertEqual([c for c in deck if c['year'] == 2024], sorted(cards, key=lambda c: c['id']))
 
+    def test_2022_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_graphics('jc-graphics', 2022, 'common')
+        self.assertEqual(total, 280)
+        self.assertEqual(len(keys), 33)
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (2, 'b')), ['i', 'ii', 'iii'])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (3, 'e')), ['i', 'ii', 'iii', 'iv'])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (6, 'd')), ['i', 'ii'])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2022-cl-paper.pdf'))
+
+    def test_2022_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2022)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 25)
+        self.assertEqual(sum(c['totalMarks'] for c in cards), 280)
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-graphics.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2022], sorted(cards, key=lambda c: c['id']))
+
     def test_2023_census_is_the_paper_checked_by_eye(self):
         keys, texts, papers, total = census_jc_graphics('jc-graphics', 2023, 'common')
         self.assertEqual(total, 280)

@@ -44,6 +44,8 @@ ATTRIBUTION = 'As printed in the SEC Junior Cycle Graphics {year} Common Level p
 NOTE = 'The drawing as the examination printed it, with every given line, letter and measurement.'
 DPI = 200          # an answer drawing's resolution: the scheme draws in fine lines
 GREEN = 60         # a tick pixel: green above red and blue by this much
+DARK = 100         # a black tick pixel (tickGrids "ink": "dark"): every channel below this
+INSET = 1.5        # points a black tick's box is drawn in by, to leave its outline out of the count
 COUNT = re.compile(r'(?<![\w.=])(\d+) (?!marks?\b)[a-z]+', re.I)   # a printed count of things: "8 lines"
 
 
@@ -145,10 +147,12 @@ def make_row(spec, ids):
     elif (m := COUNT.search(verbatim)) and int(m.group(1)) == spec['marks'] > 1:
         # "8 lines (8 marks)": a printed count equal to its marks is a mark a line, as "(8 x 1 mark)" is (desk, 16 Dec).
         row['permittedMarks'] = list(range(0, spec['marks'] + 1))
-    elif spec['marks'] >= 3 and not spec.get('single') and not spec.get('ask'):
+    elif spec['marks'] >= 3 and not spec.get('single'):
         # One sum for a drawing judged as a whole ("Sketch (6 marks)", "Presentation (3 marks)"): every whole mark up
         # to it, so a half-right drawing is not nothing or everything (desk rule, 16 Dec). A single right answer (a
         # name, a number, a letter, a tick) is marked single in the sitting file and stays one tick, as do 1 and 2.
+        # An ask row is judged the same way: 2022 Q5(a) prints only "(6 marks)" for a sketch, so its step is the
+        # part's own instruction, and a sketch is still a drawing judged as a whole.
         row['permittedMarks'] = list(range(0, spec['marks'] + 1))
     if spec.get('ask'):
         row['ask'] = True
@@ -179,7 +183,9 @@ def scheme_ticks(year, page, grid=None):
     """The scheme's true-or-false answers, top to bottom: each row's drawn boxes under the True and False headers,
     and which of them holds the green tick (the ticks are pictures, so they are counted by their colour). When the
     scheme prints the whole block as a picture (2025), there are no words or boxes to find: the sitting file's
-    tickGrids gives the True and False columns and the rows, in the page's points, and the same count is made there."""
+    tickGrids gives the True and False columns and the rows, in the page's points, and the same count is made there.
+    A grid with "ink": "dark" (2022, whose ticks are printed in black) counts dark pixels instead, inside each box
+    drawn in by INSET points so its own outline is not counted."""
     doc = fitz.open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl.pdf'))
     pg = doc[page - 1]
     boxes = []
@@ -200,12 +206,16 @@ def scheme_ticks(year, page, grid=None):
     pix = pg.get_pixmap(dpi=300)
     k = 300 / 72
 
+    dark = bool(grid) and grid.get('ink') == 'dark'
+
     def green(r):
+        if dark:
+            r = fitz.Rect(r.x0 + INSET, r.y0 + INSET, r.x1 - INSET, r.y1 - INSET)
         n = 0
         for y in range(int(r.y0 * k), int(r.y1 * k)):
             for x in range(int(r.x0 * k), int(r.x1 * k)):
                 cr, cg, cb = pix.pixel(x, y)[:3]
-                n += cg > cr + GREEN and cg > cb + GREEN
+                n += (max(cr, cg, cb) < DARK) if dark else (cg > cr + GREEN and cg > cb + GREEN)
         return n
     rows = {}
     for y, name, r in boxes:
