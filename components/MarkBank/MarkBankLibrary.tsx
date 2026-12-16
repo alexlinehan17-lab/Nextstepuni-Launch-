@@ -43,6 +43,7 @@ import { useToolBar } from '../launchpad/toolBar';
 import { getSubjectStarCrew } from '../../data/subjectStarCrew';
 import { markBankCurriculumMenu, menuTopicIds } from './curriculumMenu';
 import { JUNIOR_SUBJECTS, SUBJECTS, LEVEL_LABEL, levelsFor, type Level, type MarkBankSubject } from './deck';
+import { JUNIOR_LISTENING_TO_COME } from './juniorRelease';
 import { completeListeningExercises, resolveSessionQueue, sessionExerciseCount } from './sessionPlanning';
 import { planSession } from './scheduler';
 import type { DeckState } from './store';
@@ -306,6 +307,9 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
       {listeningCount > 0 && <p className="t-meta mb-note" data-testid="mark-bank-listening-moved">
         {listeningCount} listening {listeningCount === 1 ? 'question' : 'questions'} for {base.title} {listeningCount === 1 ? 'is' : 'are'} sat with the recording in Listening Studio.
         {onOpenListeningStudio && <>{' '}<TextButton arrow="forward" onClick={onOpenListeningStudio}>Open Listening Studio</TextButton></>}
+      </p>}
+      {JUNIOR_LISTENING_TO_COME[subjectId] !== undefined && <p className="t-meta mb-note" data-testid="mark-bank-listening-to-come">
+        The listening questions for {base.title} are still to come. They will be added with their recordings.
       </p>}
     </section>
   );

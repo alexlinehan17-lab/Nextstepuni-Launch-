@@ -13,10 +13,20 @@
  * Listening Studio read it through components/MarkBank/deck.ts). A Junior
  * Cycle subject is shown to students, and counted on the landing page, only
  * once it is here, and it goes here only when every paper it has is carded and
- * the desk has reviewed it. Mathematics (2022 to 2026), English (2017 to 2026)
- * and History (2022 to 2026).
+ * the desk has reviewed it. Mathematics (2022 to 2026), English (2017 to 2026),
+ * History (2022 to 2026) and Irish (2022 to 2026, its listening still to come).
  */
-export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history'];
+export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish'];
+
+/**
+ * Released subjects whose listening questions are still to come, with how many
+ * printed parts that is. They wait for their recordings; the subject opens
+ * without them and its Mark Bank page says so (Alex, 16 Dec 2026). The number
+ * is the subject's whole open count in scripts/markbank/coverage-baseline.json
+ * (test/markBankJuniorDecks.test.ts), so nothing else can be missing. Take a
+ * subject out when its listening cards are in.
+ */
+export const JUNIOR_LISTENING_TO_COME: Readonly<Record<string, number>> = { 'jc-irish': 122 };
 
 /**
  * Junior Cycle subjects whose decks carry listening cards (cards with

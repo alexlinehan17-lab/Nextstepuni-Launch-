@@ -17,7 +17,7 @@ import {
   type Level,
 } from '../components/MarkBank/deck';
 import { archiveCycle } from '../components/PaperTrail/atlasModel';
-import { JUNIOR_LISTENING_SUBJECT_IDS } from '../components/MarkBank/juniorRelease';
+import { JUNIOR_LISTENING_SUBJECT_IDS, JUNIOR_LISTENING_TO_COME } from '../components/MarkBank/juniorRelease';
 import { LISTENING_SUBJECT_IDS } from '../components/ListeningStudio/model';
 import { juniorDeckRegistrySource } from '../scripts/markbank/juniorDecks.mjs';
 import { MARKING_FAMILY, isJuniorDeck, markingFamily } from '../utils/markBankSubjectFamily.mjs';
@@ -77,9 +77,15 @@ describe('Junior Cycle decks', () => {
     for (const id of JUNIOR_RELEASED_SUBJECT_IDS) {
       expect(JUNIOR_SUBJECTS.some(subject => subject.id === id), id).toBe(true);
       expect(registered.some(deck => deck.subjectId === id), `${id} has a deck`).toBe(true);
-      // Every printed part carded (reconcile.py <id> --baseline write records the ledger).
+      // Every printed part carded (reconcile.py <id> --baseline write records the ledger), but for
+      // listening parts that wait for their recordings, counted one by one in JUNIOR_LISTENING_TO_COME.
       expect(ledger[id], `${id} coverage baseline`).toBeDefined();
-      expect([ledger[id].open, ledger[id].orphans, ledger[id].excluded ?? 0], id).toEqual([0, 0, 0]);
+      expect([ledger[id].open, ledger[id].orphans, ledger[id].excluded ?? 0], id)
+        .toEqual([JUNIOR_LISTENING_TO_COME[id] ?? 0, 0, 0]);
+    }
+    for (const id of Object.keys(JUNIOR_LISTENING_TO_COME)) {
+      expect(JUNIOR_RELEASED_SUBJECT_IDS.includes(id), `${id} is released`).toBe(true);
+      expect(JUNIOR_LISTENING_SUBJECT_IDS.includes(id), `${id} has no listening cards yet`).toBe(false);
     }
   });
 
