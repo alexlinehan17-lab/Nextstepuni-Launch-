@@ -25,6 +25,12 @@ function dayName(day: string, today: string): string {
   return new Date(`${day}T12:00:00Z`).toLocaleDateString('en-IE', { weekday: 'long', day: 'numeric', month: 'long' });
 }
 
+/** Whether the server keeps this student's points (never the sample account or staff), and the shields they hold. */
+export function usePointsRecord(): { kept: boolean; shields: number } {
+  const progress = useOptionalProgress();
+  return { kept: Boolean(progress?.sendJourneyEvent && progress.progressDataUid && progress.journeyView), shields: progress?.journeyView?.shields ?? 0 };
+}
+
 export default function PointsHistory() {
   const progress = useOptionalProgress();
   const uid = progress?.progressDataUid ?? null;

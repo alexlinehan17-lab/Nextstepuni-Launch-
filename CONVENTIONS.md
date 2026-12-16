@@ -256,6 +256,14 @@ EmptyState / LoadingShape / ErrorState. A hand-made one in screen code is a defe
 (`test/sharedParts.guard.test.ts`); positioning against the raw screen edge instead of the frame is caught
 by `test/frameEdges.guard.test.ts`. Both baselines only go down (`*_UPDATE=1`). Targets are at least 44 x 44.
 
+**A long screen on a phone** (Your setup, My Direction, Topic Atlas, Planner, Milestones; Alex, 15 Dec 2026) is a short
+page whose parts open on their own page or in a sheet. The screen keeps its data and its saving; when `usePhone()` is
+true it returns a presentational `Phone*.tsx` with its own CSS, so an iPad and a laptop keep theirs untouched. Shared
+pieces: `components/ui/PhonePage.tsx` (`PhonePage` with its own Back, `PhoneHead`, `PartBox` for a part that opens,
+`RowWords`, `useInnerPage`) and `components/ui/Drawing.tsx` (`Drawing` and `SubjectDrawing`, sized by the ink itself
+from `data/drawingEdges.ts`, so drawings line up whatever space their file has round them; `StepMarks`). A new drawing:
+run `scripts/measure-drawing-edges.py`. Tests: `test/phoneScreens.test.tsx`. Names wrap; they are never cut short.
+
 **Tailwind is a PostCSS build** (`postcss.config.js` + `tailwind.config.ts`; **no CDN** in `index.html`). JIT
 class-literal constraint: never build `bg-${color}-500` in component code. `moduleThemes.ts` *can* construct theme class
 strings dynamically **only** because `tailwind.config.ts` exhaustively **safelists** every shade it emits. For any value

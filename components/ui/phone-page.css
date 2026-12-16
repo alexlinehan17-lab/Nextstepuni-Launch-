@@ -1,0 +1,32 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * A page on a phone (PhonePage.tsx), as agreed on 15 Dec 2026 at 390 x 844. Only screens that ask usePhone() use it,
+ * so no width rule here.
+ */
+.ph { background: var(--surface-canvas); color: var(--ink-primary); font-family: var(--font-ui); outline: none; }
+.ph :is(h2, h3, p) { margin: 0; }
+.ph-bar { position: sticky; top: 0; z-index: var(--z-sticky); background: var(--surface-canvas); }
+.ph-body { padding: 0 var(--space-6) calc(var(--space-8) + var(--edge-bottom)); }
+.ph-body[data-loading] { opacity: .7; }
+.ph-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; padding: 22px 0 var(--space-5); }
+.ph-head-words { min-width: 0; }
+.ph-label { color: var(--ink-muted); }
+.ph-head-words > .t-name { overflow-wrap: anywhere; text-wrap: balance; }
+@media (max-width: 339px) { .ph-head-words br { display: none; } }
+.ph-label + .t-name { margin-top: var(--space-2); }
+.ph-chev { flex: none; color: var(--ink-muted); }
+.ph-row-words { color: var(--ink-secondary); font-family: var(--font-ui); font-size: 16px; font-variant-numeric: normal; line-height: 21px; letter-spacing: -0.015em; word-spacing: 0; }
+.ph .ui-list--boxed > li > .ui-row { padding-right: var(--space-3); }
+
+/* One part of the page: a box you press. */
+.ph-part.ui-press { display: block; width: 100%; padding: 14px var(--space-3) 14px var(--space-4); }
+.ph-part-top { display: flex; align-items: center; gap: var(--space-2); }
+.ph-part-words { display: flex; flex: 1; min-width: 0; flex-direction: column; }
+.ph-part-words > .t-meta { color: var(--ink-secondary); }
+.ph-part-title { font-size: 20px; line-height: 25px; letter-spacing: -0.03em; }
+
+/* The same page inside a Launchpad tool: the Launchpad draws the bar and its column stands 16px in with room under
+   the bar, so this brings the page to its own 24px margin and starting line. */
+.ph-tool { margin: -18px var(--space-2) 0; outline: none; }

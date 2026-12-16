@@ -100,7 +100,10 @@ export function browseTopicIdsForQuestion(
 }
 
 const questionHasTopic = (paper: PaperTopicTags, question: QuestionTopicTag, topicId: string): boolean => {
-  if (examTopicDefinition(topicId)) return browseTopicIdsForQuestion(paper, question).includes(topicId);
+  // A heading in the subject's own list holds the questions that list counts, so a topic never opens on a different number.
+  if (examTopicDefinition(topicId) || atlasHeadings(paper.subjectId)?.some(topic => topic.id === topicId)) {
+    return browseTopicIdsForQuestion(paper, question).includes(topicId);
+  }
   return question.primary === topicId || question.secondary === topicId;
 };
 

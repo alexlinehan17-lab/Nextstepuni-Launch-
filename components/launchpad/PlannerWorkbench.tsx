@@ -4,11 +4,14 @@ import { ChevronDown, ChevronLeft, ChevronRight, Clock3, RotateCcw, SkipForward,
 import { Artwork } from '../learning/shared';
 import { SessionTodos } from '../study/SessionTodos';
 import { StudySubjectArtwork } from '../study/StudySubjectPicker';
-import { DAYS_OF_WEEK as days, getBlockId, toDateKey, type StudyBlock, type WeeklyTimetable } from '../subjectData';
+import { DAYS_OF_WEEK as days, toDateKey, type StudyBlock, type WeeklyTimetable } from '../subjectData';
 import type { SchoolEvent } from '../gc/GCKeyEvents';
 import type { PlanCue, PlanCues } from '../../hooks/usePlanCues';
 import { useMobileAppDesign } from '../../hooks/useMobileAppDesign';
 import { PLAN_TRIGGERS, PLAN_WHY, defaultThen } from '../../planIntentionData';
+import { usePhone } from '../../hooks/useNativePhone';
+import { PLAN_METHOD, planTime, plannerEntries, type PlannerEntry } from './plannerWeek';
+import { PhonePlanner } from './PhonePlanner';
 import { readPlannerTodos, savePlannerTodos } from './plannerTodos';
 import { Button, Glyph, IconButton, TextButton } from '../ui/Button';
 import { AnswerTick, ChoiceTile, SelectionBar } from '../ui/Choice';
@@ -20,19 +23,12 @@ import { pickRestDays } from '../../functions/src/journeyRules';
 
 /** A to-do of the next small step (the shape the Kobra PlanCard used: a label, done or not). */
 export interface PlanStep { label: string; done?: boolean }
-export interface PlannerEntry { block: StudyBlock; day: number; index: number; id: string; dateKey: string; key: string; }
-export function plannerEntries(timetable: WeeklyTimetable, weekStart: Date): PlannerEntry[] {
-  return timetable.flatMap((day, dayIndex) => day.blocks.map((block, index) => {
-    const date = new Date(weekStart); date.setDate(date.getDate() + dayIndex);
-    const dateKey = toDateKey(date); const id = getBlockId(block, index);
-    return { block, day: dayIndex, index, id, dateKey, key: `${dateKey}|${id}` };
-  }));
-}
+export { plannerEntries, type PlannerEntry };
 export function workloadLedger(timetable: WeeklyTimetable, subjects: string[]) {
   return subjects.map(subject => ({ subject, minutes: timetable.flatMap(day => day.blocks).filter(block => block.subjectName === subject).reduce((sum, block) => sum + block.durationMinutes, 0) }));
 }
-const method = { 'new-learning': 'New learning', practice: 'Practice', revision: 'Revision' };
-const time = (minutes: number) => minutes < 60 ? `${minutes}m` : `${Math.floor(minutes / 60)}h${minutes % 60 ? ` ${minutes % 60}m` : ''}`;
+const method = PLAN_METHOD;
+const time = planTime;
 const dateLabel = (date: Date) => date.toLocaleDateString('en-IE', { day: 'numeric', month: 'short' });
 const defaultSteps = (block: StudyBlock): PlanStep[] => block.sessionType === 'practice' ? [
   { label: block.suggestedTopics?.[0] ? `Practise ${block.suggestedTopics[0]}` : 'Choose one question to work through' },
@@ -89,7 +85,8 @@ export default function PlannerWorkbench({ uid, timetable, subjects, weekStart, 
 }) {
   const entries = plannerEntries(timetable, weekStart);
   const today = toDateKey(new Date());
-  const beside = useBeside();
+  const phone = usePhone();
+  const beside = useBeside() && !phone;
   const [selectedKey, setSelectedKey] = useState<string>();
   const selected = entries.find(entry => entry.key === selectedKey) ?? entries.find(entry => entry.dateKey === today && !isComplete(entry) && !isSkipped(entry)) ?? entries.find(entry => !isComplete(entry) && !isSkipped(entry)) ?? entries[0];
   const [view, setView] = useState('Week');
@@ -167,6 +164,27 @@ export default function PlannerWorkbench({ uid, timetable, subjects, weekStart, 
     </motion.div></AnimatePresence>
   </aside> : <p className="t-sub pl7-rest">There’s room to rest. Your next blocks will appear here.</p>;
 
+  // What opens over the week: the block's next small step, the plan's settings, the to-dos.
+  const over = <>
+    {!beside && selected ? <Sheet open={stepOpen} onClose={() => setStepOpen(false)} title={`${days[selected.day]} · Your next small step`} titleSize="small" className="pl7-step-sheet"
+      footer={<Button kind="main" size="lg" block arrow="forward" aria-label="Study this block" unavailable={onStudy && isSkipped(selected) ? 'You skipped this block. Undo to study it.' : undefined} onClick={study}>Study this block</Button>}>
+      {step}
+    </Sheet> : null}
+    <Sheet open={settings} onClose={() => setSettings(false)} title="Make room for your week." titleSize="small" save={{ label: 'Save', onPress: () => { onPlanSettingsChange(draftRest, draftDuration); setSettings(false); } }} className="pl7-settings">
+      <p className="t-sub">Choose the days that work for you and a manageable block length.</p>
+      <fieldset className="pl7-rest"><legend className="t-label">Rest days</legend>
+        <div className="pl7-rest-days">{days.map(day => <ChoiceTile key={day} kind="several" compact chosen={draftRest.includes(day)} label={day} onClick={() => setDraftRest(previous => previous.includes(day) ? previous.filter(item => item !== day) : [...previous, day])} />)}</div>
+        <p className="t-meta">{streakRestLine(draftRest)}</p>
+      </fieldset>
+      <label className="pl7-duration"><span className="t-body">Minutes per block</span><select className="ui-field-input pl7-select" value={draftDuration} onChange={event => setDraftDuration(Number(event.target.value))}>{[...new Set([25, 30, 45, 60, 90, duration])].sort((a, b) => a - b).map(minutes => <option key={minutes} value={minutes}>{minutes} minutes</option>)}</select></label>
+      <TextButton arrow="forward" onClick={() => { setSettings(false); onSettings(); }}>Edit subjects and grades</TextButton>
+    </Sheet>
+    {editing && selected && <SessionTodos key={selected.key} steps={steps} onClose={() => setEditing(false)} onSave={next => { setTodos(previous => ({ ...previous, [selected.key]: next })); const ok = savePlannerTodos(uid, selected.dateKey, selected.id, next); setSaveError(ok ? '' : 'Your to-dos are available for this visit, but could not be saved on this device.'); setEditing(false); }} />}
+    {saveError && <p role="alert" className="t-sub">{saveError}</p>}
+  </>;
+  if (phone) return <><PhonePlanner entries={entries} dates={days.map((_, index) => ({ date: dateFor(index), key: toDateKey(dateFor(index)) }))} today={today} weekOffset={weekOffset} onWeekChange={onWeekChange}
+    restDays={restDays} schoolEvents={schoolEvents} ledger={ledger} isComplete={isComplete} isSkipped={isSkipped} onOpenBlock={chooseBlock} onStudy={onStudy} onSettings={openSettings} explanation={explanation} />{over}</>;
+
   return <div className="pl7-planner"><div className="pl7-main">
     <div className="pl7-cols">
       <div className="pl7-week-col">
@@ -213,20 +231,6 @@ export default function PlannerWorkbench({ uid, timetable, subjects, weekStart, 
       <TextButton className="pl7-explain-toggle" aria-expanded={explain} onClick={() => setExplain(value => !value)}><span className="pl7-inline">Behind your plan<ChevronDown className="ui-icon pl7-chev" data-open={explain || undefined} width={16} height={16} strokeWidth={2} aria-hidden="true" /></span></TextButton>
       {explain && <div className="pl7-explanation">{explanation}</div>}
     </section>
-    {!beside && selected ? <Sheet open={stepOpen} onClose={() => setStepOpen(false)} title={`${days[selected.day]} · Your next small step`} titleSize="small" className="pl7-step-sheet"
-      footer={<Button kind="main" size="lg" block arrow="forward" aria-label="Study this block" unavailable={onStudy && isSkipped(selected) ? 'You skipped this block. Undo to study it.' : undefined} onClick={study}>Study this block</Button>}>
-      {step}
-    </Sheet> : null}
-    <Sheet open={settings} onClose={() => setSettings(false)} title="Make room for your week." titleSize="small" save={{ label: 'Save', onPress: () => { onPlanSettingsChange(draftRest, draftDuration); setSettings(false); } }} className="pl7-settings">
-      <p className="t-sub">Choose the days that work for you and a manageable block length.</p>
-      <fieldset className="pl7-rest"><legend className="t-label">Rest days</legend>
-        <div className="pl7-rest-days">{days.map(day => <ChoiceTile key={day} kind="several" compact chosen={draftRest.includes(day)} label={day} onClick={() => setDraftRest(previous => previous.includes(day) ? previous.filter(item => item !== day) : [...previous, day])} />)}</div>
-        <p className="t-meta">{streakRestLine(draftRest)}</p>
-      </fieldset>
-      <label className="pl7-duration"><span className="t-body">Minutes per block</span><select className="ui-field-input pl7-select" value={draftDuration} onChange={event => setDraftDuration(Number(event.target.value))}>{[...new Set([25, 30, 45, 60, 90, duration])].sort((a, b) => a - b).map(minutes => <option key={minutes} value={minutes}>{minutes} minutes</option>)}</select></label>
-      <TextButton arrow="forward" onClick={() => { setSettings(false); onSettings(); }}>Edit subjects and grades</TextButton>
-    </Sheet>
-    {editing && selected && <SessionTodos key={selected.key} steps={steps} onClose={() => setEditing(false)} onSave={next => { setTodos(previous => ({ ...previous, [selected.key]: next })); const ok = savePlannerTodos(uid, selected.dateKey, selected.id, next); setSaveError(ok ? '' : 'Your to-dos are available for this visit, but could not be saved on this device.'); setEditing(false); }} />}
-    {saveError && <p role="alert" className="t-sub">{saveError}</p>}
+    {over}
   </div></div>;
 }

@@ -18,12 +18,13 @@ import { APP_URL } from '../theme';
 import { GlassStage, type GlassLocks, type GlassProps } from './GlassStage';
 import { DEMO_ATLAS_SUBJECTS, DEMO_SUBJECT_NAMES, isFree } from './demoProfile';
 
+/** Biology's own topics, by the ids the Atlas files questions under. test/landingAtlas.test.ts fails if one stops holding any. */
 export const ATLAS_TOPICS_LIVE: { id: string; label: string }[] = [
-  { id: 'biology-higher-old-course-genetics-dna-evolution', label: 'Genetics & DNA' },
-  { id: 'biology-higher-old-course-ecology', label: 'Ecology' },
-  { id: 'biology-higher-old-course-cell-metabolism-enzymes', label: 'Enzymes' },
-  { id: 'biology-higher-old-course-food-food-tests', label: 'Food tests' },
-  { id: 'biology-higher-new-course-31-ecology-ecosystems-and-biodiversity', label: '3.1 Ecosystems (new spec)' },
+  { id: 'biology-higher-new-course-31-ecology-ecosystems-and-biodiversity', label: 'Ecology' },
+  { id: 'biology-higher-new-course-14-information-of-life-genetic-inheritance', label: 'Genetics' },
+  { id: 'biology-higher-new-course-12-dna-rna-and-the-genetic-code', label: 'DNA & RNA' },
+  { id: 'biology-higher-new-course-21-enzymes', label: 'Enzymes' },
+  { id: 'biology-higher-new-course-12-chemicals-of-life-biomolecules', label: 'Biomolecules' },
 ];
 
 const SUBJECTS = DEMO_ATLAS_SUBJECTS;
@@ -40,7 +41,8 @@ const LOCKS: GlassLocks = {
   nameOf: el => el.getAttribute('aria-label')?.split(' — ')[0]?.trim() || undefined,
   test: (name, el) => {
     if (name === 'All subjects') return !!el.closest('[aria-label="Subject scope"]');
-    if (name === 'Full paper') return true; // opens the app's viewer, which needs an account
+    // Both open the app's viewer, which needs an account. The second is the scheme button of a paper whose scheme cannot show in place.
+    if (name === 'Full paper' || name === 'Open beside its marking scheme') return true;
     return LOCKED_NAMES.has(name) && el.matches('button[aria-label]');
   },
 };
