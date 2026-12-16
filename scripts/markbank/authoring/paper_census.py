@@ -542,6 +542,11 @@ JUNIOR_SUBJECTS = {
     # Section B Questions 16-18 with (a)-(c) and (i)-(iv), numbered straight
     # through; the merged walker reads every part (2026: 42 printed parts).
     'jc-business-studies': {'mode': 'merged'},
+    # One Common Level paper: Section A listening, B reading, C writing,
+    # Questions 1-18 numbered straight through; read by the Spanish lane's own
+    # walker (census_jc_spanish), which skips white text the page does not
+    # show (a white "(e)" sits under Questions 12 and 13 on the 2026 paper).
+    'jc-spanish': {'mode': 'merged', 'walker': 'jes'},
 }
 
 
@@ -4368,6 +4373,23 @@ def census_jc_home_economics(subject, year, level):
     return set(texts), texts, [paper_path(year)], s['total']
 
 
+def census_jc_spanish(subject, year, level):
+    """Junior Cycle Spanish: the Spanish lane's reader, jc_spanish_paper.py.
+
+    One Common Level paper a sitting. The reader keys each printed ask by its
+    question and part letter, (n, letter, None), or (n, None, None) for a
+    question that prints no lettered part -- 2026: 18 questions, 80 asks,
+    checked by eye against the paper -- and the checksum is the total the
+    paper prints on its own cover (360). Section A's asks are answered from a
+    recording and stay open until recordings are hosted.
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from jc_spanish_paper import paper_path, summary             # noqa: E402
+    s = summary(year)
+    texts = {(leaf['q'], leaf['label'], None): leaf['text'] for leaf in s['leaves']}
+    return set(texts), texts, [paper_path(year)], s['total']
+
+
 def census_history(subject, year, level, field):
     """History: its own reader, for the reasons hist_paper.py gives.
 
@@ -4993,6 +5015,9 @@ def _census_subject(subject):
                 elif cfg.get('walker') == 'jch':
                     parts, texts, files, jce_total = census_jc_history(
                         subject, year, level)
+                elif cfg.get('walker') == 'jes':
+                    parts, texts, files, jce_total = census_jc_spanish(
+                        subject, year, level)
                 elif cfg.get('walker') == 'jhe':
                     parts, texts, files, jce_total = census_jc_home_economics(
                         subject, year, level)
@@ -5195,7 +5220,7 @@ def _census_subject(subject):
             elif cfg.get('walker') == 're':
                 total = re_cover_marks(files[0])
                 marks = {(None, 0): total} if total else {}
-            elif cfg.get('walker') in ('jce', 'jci', 'jch', 'jhe'):
+            elif cfg.get('walker') in ('jce', 'jci', 'jch', 'jhe', 'jes'):
                 marks = {(None, 0): jce_total}
             elif subject == 'physics' and year == 2022:
                 # Both official 2022 papers print Section B as 224 marks and

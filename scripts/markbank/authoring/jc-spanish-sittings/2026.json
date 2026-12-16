@@ -1,0 +1,1598 @@
+{
+ "year": 2026,
+ "sources": {
+  "q9": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 9: the words, the pictures and the grid",
+   "ownTitle": true,
+   "p": 9,
+   "box": [
+    50,
+    136,
+    528,
+    732
+   ]
+  },
+  "q10": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 10: the pictures and the phrases",
+   "ownTitle": true,
+   "p": 10,
+   "box": [
+    52,
+    113,
+    543,
+    688
+   ]
+  },
+  "q11": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Las Fiestas de San Fermín en Pamplona",
+   "p": 11,
+   "box": [
+    66,
+    120,
+    545,
+    395
+   ]
+  },
+  "q12": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 12: the text about ALE‐HOP",
+   "ownTitle": true,
+   "p": 12,
+   "box": [
+    50,
+    100,
+    545,
+    362
+   ]
+  },
+  "q13": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 13: the dialogue between Nuria and Felipe",
+   "ownTitle": true,
+   "p": 13,
+   "box": [
+    73,
+    109,
+    545,
+    350
+   ]
+  },
+  "q14": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Lamine Yamal",
+   "p": 14,
+   "box": [
+    50,
+    101,
+    546,
+    754
+   ]
+  },
+  "q15": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Panamá",
+   "p": 16,
+   "box": [
+    51,
+    98,
+    545,
+    322
+   ]
+  },
+  "q16": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Question 16: the example and the words to choose from",
+   "ownTitle": true,
+   "p": 17,
+   "box": [
+    50,
+    168,
+    545,
+    336
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 9,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Match the following words and images by filling in the grid."
+   ],
+   "source": "q9",
+   "topic": "0-6",
+   "marks": 9,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "match",
+     "key": "A",
+     "s": "Los calcetines",
+     "v": "5",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "B",
+     "s": "El abrigo",
+     "v": "4",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "C",
+     "s": "Los vaqueros",
+     "v": "9",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "D",
+     "s": "Los guantes",
+     "v": "7",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "E",
+     "s": "La falda",
+     "v": "1",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "F",
+     "s": "Las sandalias",
+     "v": "8",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "G",
+     "s": "El reloj",
+     "v": "2",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "H",
+     "s": "La gorra",
+     "v": "3",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "I",
+     "s": "El cinturón",
+     "v": "6",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "kind": "question",
+   "question": [
+    "Look at the images below and match the correct number with the SPANISH phrase."
+   ],
+   "source": "q10",
+   "topic": "0-6",
+   "marks": 12,
+   "schemePage": 7,
+   "pairs": true,
+   "joinReason": "One matching question: the six lettered phrases are matched against the same six pictures.",
+   "rows": [
+    {
+     "t": "match",
+     "s": "Jugar a los videojuegos",
+     "v": "3",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Patinar sobre hielo",
+     "v": "5",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Limpiar la cocina",
+     "v": "6",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Tocar la flauta",
+     "v": "2",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Salir a correr",
+     "v": "1",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Pasar tiempo en la naturaleza",
+     "v": "4",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿Dónde está Pamplona?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 5,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of:",
+     "claim": 1,
+     "per": 5,
+     "options": [
+      "(en) Navarra",
+      "(en el) norte (de) España"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿Cuáles son las fechas de las fiestas?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 5,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "step",
+     "v": "(del) seis al catorce (de) julio",
+     "m": 5,
+     "steps": [
+      0,
+      1,
+      5
+     ],
+     "schemeNote": [
+      "[julio = 1m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿A qué hora empieza cada día?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 5,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "step",
+     "v": "a las ocho de la mañana",
+     "m": 5,
+     "steps": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "schemeNote": [
+      "[ocho de la mañana= 3m]",
+      "[a las ocho = 3m]",
+      "[ocho/8 = 1m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿Qué ropa se recomienda llevar?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 10,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Two of:",
+     "claim": 2,
+     "per": 5,
+     "options": [
+      "camiseta",
+      "pantalón blanco",
+      "pañuelo rojo"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in ENGLISH.",
+   "question": [
+    "Where in Spain did ALE‐HOP originate?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Alicante",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "east",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "coast",
+     "m": 2
+    }
+   ],
+   "extra": [
+    "2-0"
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in ENGLISH.",
+   "question": [
+    "What is said about the most important member of the ALE‐HOP team?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Four of:",
+     "claim": 4,
+     "per": 1,
+     "options": [
+      "big",
+      "black",
+      "white",
+      "cow",
+      "bell (rings)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in ENGLISH.",
+   "question": [
+    "What products does ALE‐HOP sell?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 3,
+     "per": 2,
+     "steps": [
+      2,
+      1,
+      1
+     ],
+     "options": [
+      "pencil cases",
+      "mirrors",
+      "umbrellas"
+     ],
+     "schemeNote": [
+      "[First correct answer = 2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in ENGLISH.",
+   "question": [
+    "To which countries does ALE‐HOP export?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Three of:",
+     "claim": 3,
+     "per": 2,
+     "options": [
+      "France",
+      "Belgium",
+      "England",
+      "Germany"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the dialogue below and answer the questions in ENGLISH.",
+   "question": [
+    "What animal have they just adopted?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "cat",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the dialogue below and answer the questions in ENGLISH.",
+   "question": [
+    "How does Nuria describe Simba?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "step",
+     "v": "quite old",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "[old = 1m]"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "very nice",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "[nice/pretty/beautiful/lovely = 1m]"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "brown",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the dialogue below and answer the questions in ENGLISH.",
+   "question": [
+    "When did Nuria decide to adopt an animal?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "last",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "Saturday",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the dialogue below and answer the questions in ENGLISH.",
+   "question": [
+    "Who went with Nuria to Valdetorres?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "mother",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "aunt",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the dialogue below and answer the questions in ENGLISH.",
+   "question": [
+    "What did they donate to AAA?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "food",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "toys/games",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "blankets",
+     "m": 1,
+     "schemeNote": [
+      "[beds/mats = 0m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Read the dialogue below and answer the questions in ENGLISH.",
+   "question": [
+    "When will Felipe see Simba?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "tomorrow",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "afternoon/evening",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read about Lamine Yamal and answer the questions in ENGLISH.",
+   "question": [
+    "Why did Lamine Yamal become famous at age sixteen?",
+    "(paragraph 1)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Youngest player in history/ever, (to play for) Spanish national team",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read about Lamine Yamal and answer the questions in ENGLISH.",
+   "question": [
+    "Lamine’s mother is from Equatorial Guinea. Tick (✓) one box only:",
+    "(paragraph 2)"
+   ],
+   "choices": [
+    "true",
+    "false"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "extra": [
+    "0-7",
+    "2-0"
+   ],
+   "marks": 3,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "true",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read about Lamine Yamal and answer the questions in ENGLISH.",
+   "question": [
+    "What is his favourite dish?",
+    "(paragraph 2)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 4,
+     "per": 3,
+     "steps": [
+      3,
+      1,
+      1,
+      1
+     ],
+     "options": [
+      "rice",
+      "meat",
+      "vegetables",
+      "tomato sauce"
+     ],
+     "schemeNote": [
+      "[First correct answer = 3m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read about Lamine Yamal and answer the questions in ENGLISH.",
+   "question": [
+    "What does Lamine say about their neighbourhood in Mataró?",
+    "(paragraph 3)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "best in the world",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "people are nice",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read about Lamine Yamal and answer the questions in ENGLISH.",
+   "question": [
+    "What did Lamine decide to do with his money?",
+    "(paragraph 3)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "buy a house (for his) grandmother",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "v": "right beside (his) family",
+     "m": 3,
+     "schemeNote": [
+      "[near/close to = 0m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Read about Lamine Yamal and answer the questions in ENGLISH.",
+   "question": [
+    "What do we learn about his name, Lamine Yamal?",
+    "(paragraph 4)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Arabic",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "(means) honest",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "(and) beauty",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "g"
+   ],
+   "kind": "question",
+   "stem": "Read about Lamine Yamal and answer the questions in ENGLISH.",
+   "question": [
+    "What did Mounir say to reporters about Lamine before the final?",
+    "(paragraph 5)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(he) always knew",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "(that Lamine was going to be a) star",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in ENGLISH.",
+   "question": [
+    "Where is Panama situated?"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 5,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "between North (and) South America",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in ENGLISH.",
+   "question": [
+    "Why is Panama a popular tourist destination?"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 6,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "step",
+     "v": "beautiful beaches",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "[beaches = 1m]"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "natural parks",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "[parks = 1m]"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "historic sites",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "[sites = 1m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in ENGLISH.",
+   "question": [
+    "Panama is a mixture of which cultures?"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 6,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 4,
+     "per": 3,
+     "steps": [
+      3,
+      1,
+      1,
+      1
+     ],
+     "options": [
+      "African",
+      "European",
+      "American",
+      "Indigenous"
+     ],
+     "schemeNote": [
+      "[First correct answer = 3m]",
+      "[South/Central American = 0m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in ENGLISH.",
+   "question": [
+    "What sports are popular?"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 6,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "v": "golf",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "horse riding/ equestrian",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "(hill) walking/hiking/trekking",
+     "m": 2,
+     "schemeNote": [
+      "[mountain climbing = 0m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
+   "question": [
+    "En casa siempre tengo que sacar la _____________________________ antes de acostarme."
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 1,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "basura",
+     "m": 1,
+     "schemeNote": [
+      "[Spelling must be accurate for full marks]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
+   "question": [
+    "Este verano mi hermano _____________________ a viajar por Latinoamérica con su novia."
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 1,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "va",
+     "m": 1,
+     "schemeNote": [
+      "[Spelling must be accurate for full marks]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
+   "question": [
+    "Cuando mi padre era pequeño iba al colegio a _____________________________________."
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 1,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "pie",
+     "m": 1,
+     "schemeNote": [
+      "[Spelling must be accurate for full marks]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
+   "question": [
+    "Ayer Felipe ____________________________________________ café con leche y tostadas."
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 1,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "desayunó",
+     "m": 1,
+     "schemeNote": [
+      "[Spelling must be accurate for full marks]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
+   "question": [
+    "Hoy no me __________________________________________________ bien, tengo fiebre."
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 1,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "encuentro",
+     "m": 1,
+     "schemeNote": [
+      "[Spelling must be accurate for full marks]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
+   "question": [
+    "La semana pasada ____________________________________ un regalo para mi profesora."
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 1,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "compré",
+     "m": 1,
+     "schemeNote": [
+      "[Spelling must be accurate for full marks]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "g"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
+   "question": [
+    "Ahora mis tíos _____________________________________________ de viaje en Andalucía."
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 1,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "están",
+     "m": 1,
+     "schemeNote": [
+      "[Spelling must be accurate for full marks]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "h"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
+   "question": [
+    "Durante el año de transición quiero aprender un _____________________________ nuevo."
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 1,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "idioma",
+     "m": 1,
+     "schemeNote": [
+      "[Spelling must be accurate for full marks]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "i"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
+   "question": [
+    "Tengo mucha ______________________________ porque no he bebido nada esta mañana."
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 1,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "sed",
+     "m": 1,
+     "schemeNote": [
+      "[Spelling must be accurate for full marks]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "j"
+   ],
+   "kind": "question",
+   "stem": "Complete the following sentences by inserting the correct Spanish word into the space below:",
+   "question": [
+    "Mi hermano quiere ser ______________________________ después del Leaving Certificate."
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 1,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "electricista",
+     "m": 1,
+     "schemeNote": [
+      "[Spelling must be accurate for full marks]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "kind": "rubric",
+   "question": [
+    "You are staying with the Sánchez family in Huelva.",
+    "Write an email in SPANISH giving answers to the following:",
+    "(a) ¿Cómo es la familia Sánchez?",
+    "(b) Describe la casa.",
+    "(c) ¿Qué hay en Huelva?",
+    "(d) Describe un día típico.",
+    "(e) ¿Qué te gustaría visitar el fin de semana que viene?"
+   ],
+   "topic": "0-10",
+   "marks": 30,
+   "schemePage": 11,
+   "joinReason": "One email, marked as one: the scheme gives a content mark for each of the five points and one expression mark for the whole.",
+   "notes": [
+    "Candidates are expected to answer all points.",
+    "Content 10 marks + Expression 20 marks = 30 marks",
+    "CONTENT 5 points x 2m = 10 marks",
+    "Mark each point individually using the criteria below:",
+    "Top • Content mostly clear and relevant 2m",
+    "• Point developed",
+    "Bottom • Content partially clear and relevant 1m",
+    "• Point not developed",
+    "• Content unclear/irrelevant 0m",
+    "Award marks for the overall expression the candidate demonstrates across all points answered.",
+    "In order to award marks in the Top category all 5 points must be answered – proceed to Table B.",
+    "If less than 5 points are answered, please refer to Table A and then proceed to Table B to mark.",
+    "Table A",
+    "Points answered: 1 2 3 4",
+    "Maximum marks awarded: 4m 8m 12m 16m"
+   ],
+   "practice": [
+    "One card for the whole email: give each of the five points its content mark first (2 marks each), then place the whole email in one expression category.",
+    "Answered fewer than five points? The scheme caps the expression mark (Table A): one point answered, at most 4 marks; two, 8; three, 12; four, 16. Only an email that answers all five can reach the Top category."
+   ],
+   "criteria": [
+    {
+     "id": "a",
+     "label": "¿Cómo es la familia Sánchez?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "b",
+     "label": "Describe la casa.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "c",
+     "label": "¿Qué hay en Huelva?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "d",
+     "label": "Describe un día típico.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "e",
+     "label": "¿Qué te gustaría visitar el fin de semana que viene?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 20,
+     "bands": [
+      {
+       "label": "Top",
+       "range": "17 – 20m",
+       "guidance": [
+        "Vocabulary – possibly rich and idiomatic",
+        "Verbs tenses – correct"
+       ]
+      },
+      {
+       "label": "Middle",
+       "range": "10 – 16m",
+       "guidance": [
+        "Vocabulary – very good",
+        "Verbs and tenses – mostly correct"
+       ]
+      },
+      {
+       "label": "Lower",
+       "range": "5 – 9m",
+       "guidance": [
+        "Vocabulary – reasonably good",
+        "Verbs and tenses – mostly incorrect"
+       ]
+      },
+      {
+       "label": "Bottom",
+       "range": "1 – 4m",
+       "guidance": [
+        "Vocabulary – limited",
+        "Verbs and tenses – limited"
+       ]
+      },
+      {
+       "label": "Incomprehensible / irrelevant",
+       "range": "0m"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [],
+   "kind": "rubric",
+   "question": [
+    "Write to your new friend in SPANISH giving answers to the following:",
+    "(Write approximately 200 words)",
+    "Describe tu colegio.",
+    "Describe a tu mejor amigo/a.",
+    "¿Cómo es tu barrio?",
+    "¿Qué pasatiempos tienes?",
+    "¿Qué tiempo hace en Irlanda?",
+    "¿Cómo es un fin de semana típico para ti?",
+    "¿Qué hiciste el verano pasado?",
+    "¿Qué vas a hacer durante las próximas vacaciones?"
+   ],
+   "topic": "0-10",
+   "marks": 40,
+   "schemePage": 12,
+   "notes": [
+    "Candidates are expected to answer all points.",
+    "Content 16 marks + Expression 24 marks = 40 marks",
+    "CONTENT 8 points x 2m = 16 marks",
+    "Mark each point individually using the criteria below:",
+    "Top • Content mostly clear and relevant 2m",
+    "• Point developed",
+    "Bottom • Content partially clear and relevant 1m",
+    "• Point not developed",
+    "• Content unclear/irrelevant 0",
+    "Award marks for the overall expression the candidate demonstrates across all points answered.",
+    "In order to award marks in the Top category all 8 points must be answered – proceed to Table B.",
+    "If less than 8 points are answered, please refer to Table A and then proceed to Table B to mark.",
+    "Table A",
+    "Points answered: 1 2 3 4 5 6 7",
+    "Maximum marks awarded: 6m 7m 9m 11m 13m 15m 18m"
+   ],
+   "practice": [
+    "One card for the whole letter: give each of the eight points its content mark first (2 marks each), then place the whole letter in one expression category.",
+    "Answered fewer than eight points? The scheme caps the expression mark (Table A): one point answered, at most 6 marks; two, 7; three, 9; four, 11; five, 13; six, 15; seven, 18. Only a letter that answers all eight can reach the Top category."
+   ],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "Describe tu colegio.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p2",
+     "label": "Describe a tu mejor amigo/a.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p3",
+     "label": "¿Cómo es tu barrio?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p4",
+     "label": "¿Qué pasatiempos tienes?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p5",
+     "label": "¿Qué tiempo hace en Irlanda?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p6",
+     "label": "¿Cómo es un fin de semana típico para ti?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p7",
+     "label": "¿Qué hiciste el verano pasado?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p8",
+     "label": "¿Qué vas a hacer durante las próximas vacaciones?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 24,
+     "bands": [
+      {
+       "label": "Top",
+       "range": "19 – 24m",
+       "guidance": [
+        "Vocabulary – possibly rich and idiomatic",
+        "Verbs and tenses – correct"
+       ]
+      },
+      {
+       "label": "Middle",
+       "range": "13 – 18m",
+       "guidance": [
+        "Vocabulary – very good",
+        "Verbs and tenses – mostly correct"
+       ]
+      },
+      {
+       "label": "Lower",
+       "range": "7 – 12m",
+       "guidance": [
+        "Vocabulary – reasonably good",
+        "Verbs and tenses – mostly incorrect"
+       ]
+      },
+      {
+       "label": "Bottom",
+       "range": "1 – 6m",
+       "guidance": [
+        "Vocabulary – limited",
+        "Verbs and tenses – limited"
+       ]
+      },
+      {
+       "label": "Incomprehensible / irrelevant",
+       "range": "0m"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

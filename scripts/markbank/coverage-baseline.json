@@ -602,6 +602,21 @@
     },
     "refsHash": "30dd8250bd57560c"
   },
+  "jc-spanish": {
+    "cards": 39,
+    "contentHash": "c62e2a4f78cab012",
+    "coveragePct": 60.0,
+    "covered": 48,
+    "excluded": 0,
+    "leaves": 80,
+    "open": 32,
+    "orphans": 0,
+    "papers": {
+      "count": 1,
+      "hash": "682477385152cc97"
+    },
+    "refsHash": "c2a1d7546e98c048"
+  },
   "latin": {
     "cards": 231,
     "contentHash": "1824b58aa2fa3d6a",

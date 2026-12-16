@@ -1,0 +1,176 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * Junior Cycle Spanish in Mark Bank (jc/terminals/spanish.md, 16 Dec 2026).
+ *
+ * One Common Level paper a sitting, 360 marks: Section A Listening 140, Section B Reading 140, Section C Writing 80.
+ * Listening waits for its recordings, so a sitting's cards carry Reading and Writing, 220 marks. The cards are
+ * written by scripts/markbank/authoring/jc_spanish_cards.py, which refuses any card whose words are not the paper's
+ * or whose rows are not the scheme's; this pins what it wrote, so a sitting that loses a part or a mark fails here.
+ */
+import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
+import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
+
+const ROOT = resolve(__dirname, '..');
+type Region = { p: number; r: number[] };
+type Authored = {
+  id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
+  additionalTopicIds?: string[]; stem?: string; questionText: string; questionChoices?: string[];
+  rows?: { kind: string; verbatim: string; marks: number | null; permittedMarks?: number[]; contextNote?: string;
+    group?: { claimMax: number; perOption: number; perOptionSteps?: number[] } }[];
+  rubric?: { criteria: { id: string; maxMarks: number; bands?: unknown[] }[]; markingGuideNote?: string };
+  sourceMaterial?: { regions?: Region[]; displayInline?: boolean }; additionalSourceMaterials?: { regions?: Region[] }[];
+};
+const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-spanish.json'), 'utf8'));
+const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-spanish.json'), 'utf8'));
+const card = (id: string) => authored.find(c => c.id === `jc-spanish-${id}`)!;
+
+// The marks the scheme prints for each question, and the cards each sitting makes. Listening (Section A, 140) has no card.
+const SITTINGS: Record<number, { cards: number; B: number; C: number; questions: Record<string, number> }> = {
+  2026: {
+    cards: 39, B: 140, C: 80,
+    questions: { Q9: 9, Q10: 12, Q11: 25, Q12: 20, Q13: 23, Q14: 28, Q15: 23, Q16: 10, Q17: 30, Q18: 40 },
+  },
+};
+
+describe('Junior Cycle Spanish deck', () => {
+  it('is a Junior Cycle subject with one Common Level deck', () => {
+    expect(JUNIOR_SUBJECTS.some(subject => subject.id === 'jc-spanish')).toBe(true);
+    expect(Object.keys(JUNIOR_DECKS['jc-spanish'] ?? {})).toEqual(['common']);
+  });
+
+  for (const [year, sitting] of Object.entries(SITTINGS)) {
+    it(`${year}: Reading and Writing carry the paper's marks, 220 in all; Listening has no card`, () => {
+      const cards = authored.filter(c => c.year === Number(year));
+      expect(cards).toHaveLength(sitting.cards);
+      expect(cards.filter(c => c.section === 'A')).toEqual([]);
+      const sum = (section: string) => cards.filter(c => c.section === section).reduce((s, c) => s + c.totalMarks, 0);
+      expect([sum('B'), sum('C')]).toEqual([sitting.B, sitting.C]);
+      const perQuestion: Record<string, number> = {};
+      for (const c of cards) {
+        const q = c.questionRef.match(/ (Q\d+)/)![1];
+        perQuestion[q] = (perQuestion[q] ?? 0) + c.totalMarks;
+      }
+      expect(perQuestion).toEqual(sitting.questions);
+      expect(sum('B') + sum('C')).toBe(220);
+    });
+  }
+
+  // The language to answer in is part of the question (spanish.md): Q11 prints SPANISH, Q12-Q15 ENGLISH, each above
+  // its text, so every part carries its own instruction.
+  it('2026: every reading part keeps the printed language to answer in', () => {
+    const parts = (q: string) => authored.filter(c => c.year === 2026 && c.questionRef.startsWith(`2026 CL ${q}`));
+    expect(parts('Q11')).toHaveLength(4);
+    for (const c of parts('Q11')) {
+      expect(c.stem, c.id).toMatch(/answer the questions in SPANISH\.$/);
+      expect(c.questionText, c.id).toMatch(/^¿.+\?$/);
+    }
+    const english = ['Q12', 'Q13', 'Q14', 'Q15'].flatMap(parts);
+    expect(english).toHaveLength(21);
+    for (const c of english) expect(c.stem, c.id).toMatch(/answer the questions in ENGLISH\.$/);
+  });
+
+  it('2026: a reading text is on the card, drawn whole', () => {
+    for (const c of authored.filter(c => c.year === 2026 && c.section === 'B')) {
+      expect(c.sourceMaterial?.displayInline, c.id).toBe(true);
+    }
+  });
+
+  it('2026: each matching question is one card, a row per printed word or phrase with the scheme\'s number', () => {
+    expect(card('2026-cl-q9').rows!.map(row => row.verbatim)).toEqual([
+      'Los calcetines — 5', 'El abrigo — 4', 'Los vaqueros — 9', 'Los guantes — 7', 'La falda — 1', 'Las sandalias — 8',
+      'El reloj — 2', 'La gorra — 3', 'El cinturón — 6']);
+    expect(card('2026-cl-q10-abcdef').rows!.map(row => [row.verbatim.split(' — ')[1], row.marks]))
+      .toEqual([['3', 2], ['5', 2], ['6', 2], ['2', 2], ['1', 2], ['4', 2]]);
+  });
+
+  it('2026: the one true-or-false statement offers the two printed boxes', () => {
+    expect(card('2026-cl-q14-b').questionChoices).toEqual(['true', 'false']);
+    expect(card('2026-cl-q14-b').rows!.map(row => [row.verbatim, row.marks])).toEqual([['true', 3]]);
+  });
+
+  it('2026: "N of" answers are one row at the scheme\'s tariff; "First correct answer" is the uneven scale', () => {
+    const groups = (id: string) => card(id).rows!.filter(row => row.kind === 'anyN')
+      .map(row => [row.group!.claimMax, row.group!.perOption, row.group!.perOptionSteps ?? null]);
+    expect(groups('2026-cl-q11-a')).toEqual([[1, 5, null]]);
+    expect(groups('2026-cl-q11-d')).toEqual([[2, 5, null]]);
+    expect(groups('2026-cl-q12-b')).toEqual([[4, 1, null]]);
+    expect(groups('2026-cl-q12-c')).toEqual([[3, 2, [2, 1, 1]]]);
+    expect(groups('2026-cl-q12-d')).toEqual([[3, 2, null]]);
+    expect(groups('2026-cl-q14-c')).toEqual([[4, 3, [3, 1, 1, 1]]]);
+    expect(groups('2026-cl-q15-c')).toEqual([[4, 3, [3, 1, 1, 1]]]);
+  });
+
+  it('2026: a partial mark the scheme prints is a step with the scheme\'s own note', () => {
+    const steps = (id: string) => card(id).rows!.filter(row => row.permittedMarks).map(row => [row.permittedMarks, row.contextNote]);
+    expect(steps('2026-cl-q11-b')).toEqual([[[0, 1, 5], '[julio = 1m]']]);
+    expect(steps('2026-cl-q11-c')).toEqual([[[0, 1, 3, 5], '[ocho de la mañana= 3m]; [a las ocho = 3m]; [ocho/8 = 1m]']]);
+    expect(steps('2026-cl-q13-b').map(s => s[0])).toEqual([[0, 1, 2], [0, 1, 2]]);
+    expect(steps('2026-cl-q15-b').map(s => s[0])).toEqual([[0, 1, 2], [0, 1, 2], [0, 1, 2]]);
+  });
+
+  it('2026: each missing word is a card of 1 mark, with the scheme\'s spelling rule', () => {
+    const words = authored.filter(c => c.year === 2026 && c.questionRef.startsWith('2026 CL Q16'));
+    expect(words.map(c => c.rows!.map(row => row.verbatim)).flat()).toEqual(
+      ['basura', 'va', 'pie', 'desayunó', 'encuentro', 'compré', 'están', 'idioma', 'sed', 'electricista']);
+    for (const c of words) {
+      expect([c.totalMarks, c.rows!.length, c.rows![0].contextNote], c.id).toEqual([1, 1, '[Spelling must be accurate for full marks]']);
+    }
+  });
+
+  // Content is marked point by point (0, 1 or 2) and expression once for the whole piece, on the scheme's Table B;
+  // the scheme's Table A (the most an expression mark may be when points are missing) is printed in the marking note.
+  it('2026: each writing question is one card, content point by point and one expression mark', () => {
+    const grid = (id: string) => card(id).rubric!.criteria.map(c => [c.id, c.maxMarks, (c.bands ?? []).length]);
+    expect(grid('2026-cl-q17-abcde')).toEqual([
+      ['a', 2, 0], ['b', 2, 0], ['c', 2, 0], ['d', 2, 0], ['e', 2, 0], ['expression', 20, 5]]);
+    expect(grid('2026-cl-q18')).toEqual([
+      ['p1', 2, 0], ['p2', 2, 0], ['p3', 2, 0], ['p4', 2, 0], ['p5', 2, 0], ['p6', 2, 0], ['p7', 2, 0], ['p8', 2, 0], ['expression', 24, 5]]);
+    expect(card('2026-cl-q17-abcde').rubric!.markingGuideNote).toContain('Points answered: 1 2 3 4\nMaximum marks awarded: 4m 8m 12m 16m');
+    expect(card('2026-cl-q18').rubric!.markingGuideNote).toContain('Points answered: 1 2 3 4 5 6 7\nMaximum marks awarded: 6m 7m 9m 11m 13m 15m 18m');
+  });
+
+  // A card's introduction never sends the student to a source the card does not show (desk, 15 Dec 2026).
+  const SOURCE = '(?:article|account|sources?|extracts?|photographs?|posters?|documents?|pictures?|images?|illustrations?|diary(?: entry)?|letters?|email|blog|table|text|box|advertisements?|listings?|comments)';
+  const POINTS_AT = new RegExp(`\\bfollowing (?:(?:two|three|four|\\d+) )?${SOURCE}\\b|\\b${SOURCE} (?:below|above|on the (?:previous|next|opposite) page)\\b`, 'i');
+  it('a card with no source attached has no sentence in its introduction that points at one', () => {
+    const pointing = authored
+      .filter(c => !c.sourceMaterial)
+      .filter(c => [c.stem ?? '', c.questionText].join('\n').split(/(?<=[.?!])\s+|\n/).some(sentence => POINTS_AT.test(sentence)))
+      .map(c => c.id);
+    expect(pointing).toEqual([]);
+  });
+
+  // No source picture is cut through its own print (desk, 16 Dec 2026): jc_spanish_edges.py cuts every region out of
+  // the paper page and records what lies in its outermost pixels; a region with print on an edge passes only as a
+  // photograph that fills its crop, looked at.
+  it('no source picture is cut through its own print', () => {
+    const edges: Record<string, { edges: Record<string, number>; fills: boolean }> = JSON.parse(
+      readFileSync(resolve(ROOT, 'scripts/markbank/authoring/jc-spanish-sittings/edges.json'), 'utf8'));
+    const shown = new Set(authored.flatMap(c => [c.sourceMaterial, ...(c.additionalSourceMaterials ?? [])]
+      .flatMap(source => source?.regions ?? [])
+      .map(region => `${c.year} p${region.p} ${region.r.map(v => v.toFixed(3)).join(',')}`)));
+    expect(shown.size).toBeGreaterThan(0);
+    for (const key of shown) {
+      expect(edges[key], `${key}: run scripts/markbank/authoring/jc_spanish_edges.py`).toBeDefined();
+      expect(edges[key].fills || Object.keys(edges[key].edges).length === 0, `${key}: ${JSON.stringify(edges[key].edges)}`).toBe(true);
+    }
+  });
+
+  it('every built card is the authored card, filed under Spanish topics in the Topic Atlas, never a listening or spoken one', async () => {
+    const built = await loadCards('jc-spanish', 'common');
+    expect(built.map(c => c.id).sort()).toEqual(authored.map(c => c.id).sort());
+    for (const c of authored) {
+      const topics = [c.topicId, ...(c.additionalTopicIds ?? [])];
+      expect(topics.every(topic => /^jc-spanish-\d+-\d+$/.test(topic)), c.id).toBe(true);
+      for (const listeningOrSpoken of ['jc-spanish-0-0', 'jc-spanish-0-1', 'jc-spanish-0-2', 'jc-spanish-0-3', 'jc-spanish-0-12']) {
+        expect(topics, c.id).not.toContain(listeningOrSpoken);
+      }
+      expect(filings.asks[c.id]?.[0], c.id).toEqual(topics);
+    }
+  });
+});
