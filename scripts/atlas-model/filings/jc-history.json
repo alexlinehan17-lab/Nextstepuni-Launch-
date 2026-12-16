@@ -51,6 +51,289 @@
   }
  ],
  "asks": {
+  "jc-history-2023-cl-q1-a": [
+   [
+    "jc-history-0-8",
+    "jc-history-0-2"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q1-b": [
+   [
+    "jc-history-0-8"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q1-c": [
+   [
+    "jc-history-0-8"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q1-d": [
+   [
+    "jc-history-0-8"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q1-e-f": [
+   [
+    "jc-history-2-0",
+    "jc-history-0-6"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q2-a": [
+   [
+    "jc-history-2-3",
+    "jc-history-0-2"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q2-b": [
+   [
+    "jc-history-2-3"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q2-c": [
+   [
+    "jc-history-2-3"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q3-a": [
+   [
+    "jc-history-1-2"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q3-b": [
+   [
+    "jc-history-1-2",
+    "jc-history-0-2"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q3-c": [
+   [
+    "jc-history-1-2",
+    "jc-history-0-2"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q3-d": [
+   [
+    "jc-history-1-2",
+    "jc-history-0-2"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q3-e": [
+   [
+    "jc-history-0-2",
+    "jc-history-1-2"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q3-f": [
+   [
+    "jc-history-1-2",
+    "jc-history-0-4"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q4-a": [
+   [
+    "jc-history-1-5"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q4-b": [
+   [
+    "jc-history-1-5"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q4-c": [
+   [
+    "jc-history-0-0",
+    "jc-history-1-5"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q4-d": [
+   [
+    "jc-history-0-0",
+    "jc-history-1-5",
+    "jc-history-0-2"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q4-e": [
+   [
+    "jc-history-0-2",
+    "jc-history-1-5"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q4-f": [
+   [
+    "jc-history-1-5"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q4-g": [
+   [
+    "jc-history-1-5",
+    "jc-history-0-4"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q5-a": [
+   [
+    "jc-history-2-7",
+    "jc-history-0-4"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q5-b": [
+   [
+    "jc-history-2-7",
+    "jc-history-0-3"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q5-c": [
+   [
+    "jc-history-2-7",
+    "jc-history-2-6"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q5-d": [
+   [
+    "jc-history-2-7"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q6-a": [
+   [
+    "jc-history-2-9"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q6-b": [
+   [
+    "jc-history-2-9"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q6-c": [
+   [
+    "jc-history-2-9"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q6-d": [
+   [
+    "jc-history-0-0",
+    "jc-history-2-9"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q6-e": [
+   [
+    "jc-history-2-9",
+    "jc-history-0-6"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q6-f": [
+   [
+    "jc-history-2-9"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q6-g": [
+   [
+    "jc-history-2-9",
+    "jc-history-2-8"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q7-a": [
+   [
+    "jc-history-1-9"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q7-b": [
+   [
+    "jc-history-0-9",
+    "jc-history-1-9"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q7-c": [
+   [
+    "jc-history-1-9",
+    "jc-history-0-2"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q7-d": [
+   [
+    "jc-history-1-9",
+    "jc-history-0-2"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q7-e": [
+   [
+    "jc-history-1-9",
+    "jc-history-0-4"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q8-a": [
+   [
+    "jc-history-0-3",
+    "jc-history-1-8"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q8-b": [
+   [
+    "jc-history-0-5",
+    "jc-history-1-8",
+    "jc-history-0-2"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q8-c": [
+   [
+    "jc-history-0-5",
+    "jc-history-1-8",
+    "jc-history-0-2"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q8-d": [
+   [
+    "jc-history-0-3",
+    "jc-history-1-8"
+   ],
+   "r1"
+  ],
+  "jc-history-2023-cl-q8-e-f-g": [
+   [
+    "jc-history-1-8",
+    "jc-history-0-6",
+    "jc-history-0-0"
+   ],
+   "r1"
+  ],
   "jc-history-2024-cl-q1-a": [
    [
     "jc-history-0-3",
