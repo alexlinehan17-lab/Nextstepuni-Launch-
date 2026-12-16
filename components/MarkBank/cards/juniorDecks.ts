@@ -15,6 +15,9 @@ type JuniorLevel = 'higher' | 'ordinary' | 'common';
 type DeckLoader = () => Promise<{ CARDS: SecCard[] }>;
 
 export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader>>> = {
+  'jc-business-studies': {
+    common: () => import('./jc-business-studies/common'),
+  },
   'jc-english': {
     higher: () => import('./jc-english/higher'),
     ordinary: () => import('./jc-english/ordinary'),
@@ -25,6 +28,9 @@ export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader
   'jc-history': {
     common: () => import('./jc-history/common'),
   },
+  'jc-home-economics': {
+    common: () => import('./jc-home-economics/common'),
+  },
   'jc-irish': {
     higher: () => import('./jc-irish/higher'),
     ordinary: () => import('./jc-irish/ordinary'),
@@ -32,5 +38,8 @@ export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader
   'jc-mathematics': {
     higher: () => import('./jc-mathematics/higher'),
     ordinary: () => import('./jc-mathematics/ordinary'),
+  },
+  'jc-science': {
+    common: () => import('./jc-science/common'),
   },
 };

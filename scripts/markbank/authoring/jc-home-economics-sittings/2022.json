@@ -1,0 +1,1479 @@
+{
+ "year": 2022,
+ "stems": {
+  "safety": [
+   "Safety in the home is essential in order to prevent injury."
+  ],
+  "teeth": [
+   "Healthy teeth start with a healthy diet."
+  ],
+  "john": [
+   "John has been told by his doctor that his cholesterol level is high."
+  ],
+  "leftovers": [
+   "Family meals can be low‐cost and sustainable when using leftover foods."
+  ],
+  "leftovers+ii": [
+   "Family meals can be low‐cost and sustainable when using leftover foods.",
+   "When leftover foods are re‐heated they can lose water‐soluble vitamins."
+  ],
+  "colm": [
+   "Colm is a physically active, Junior Cycle student. He follows a healthy, balanced diet and drinks two litres of water every day."
+  ],
+  "colm+b": [
+   "Colm is a physically active, Junior Cycle student. He follows a healthy, balanced diet and drinks two litres of water every day.",
+   "Colm eats a cereal bar as a snack. Below are food labels for two cereal bars."
+  ],
+  "colm+e": [
+   "Colm is a physically active, Junior Cycle student. He follows a healthy, balanced diet and drinks two litres of water every day.",
+   "Colm has a new sports kit."
+  ],
+  "cycling": [
+   "‘Cycling has become a popular family holiday activity.’",
+   "(The Irish Times, August 2020)"
+  ],
+  "sun": [
+   "Sunny weather is expected for the holiday. Sunshine is a source of vitamin D."
+  ]
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 8,
+   "sources": {
+    "bottle": {
+     "kind": "source-illustration",
+     "label": "Bottle",
+     "title": "Bottle: the bottle and its symbol printed with part (b)",
+     "p": 3,
+     "box": [
+      476,
+      384,
+      535,
+      506
+     ],
+     "inline": true
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 8,
+   "sources": {}
+  },
+  "3": {
+   "schemeTotal": 8,
+   "sources": {}
+  },
+  "4": {
+   "schemeTotal": 8,
+   "sources": {
+    "t": {
+     "kind": "source-illustration",
+     "label": "Cooking",
+     "title": "Cooking: the table printed with Question 4",
+     "p": 4,
+     "box": [
+      80,
+      616,
+      534,
+      729
+     ],
+     "inline": true
+    }
+   }
+  },
+  "5": {
+   "schemeTotal": 8,
+   "sources": {}
+  },
+  "6": {
+   "schemeTotal": 8,
+   "sources": {}
+  },
+  "7": {
+   "schemeTotal": 8,
+   "sources": {}
+  },
+  "8": {
+   "schemeTotal": 8,
+   "sources": {
+    "room": {
+     "kind": "source-illustration",
+     "label": "Room",
+     "title": "Room: the room pictured with Question 8",
+     "p": 6,
+     "box": [
+      165,
+      386,
+      420,
+      536
+     ],
+     "inline": true
+    }
+   }
+  },
+  "9": {
+   "schemeTotal": 8,
+   "sources": {}
+  },
+  "10": {
+   "schemeTotal": 8,
+   "sources": {}
+  },
+  "11": {
+   "schemeTotal": 80,
+   "sources": {
+    "appliances": {
+     "kind": "source-illustration",
+     "label": "Appliances",
+     "title": "Appliances: the food processor and the microwave pictured with part (c)",
+     "p": 9,
+     "box": [
+      140,
+      274,
+      440,
+      372
+     ],
+     "inline": true
+    }
+   }
+  },
+  "12": {
+   "schemeTotal": 80,
+   "sources": {
+    "labels": {
+     "kind": "source-illustration",
+     "label": "Food labels",
+     "title": "Food labels: the table of two cereal bars printed with part (b)",
+     "p": 13,
+     "box": [
+      80,
+      70,
+      544,
+      282
+     ],
+     "inline": true
+    },
+    "symbol": {
+     "kind": "source-illustration",
+     "label": "Symbol",
+     "title": "Symbol: the symbol printed with part (c)",
+     "p": 13,
+     "box": [
+      476,
+      678,
+      541,
+      743
+     ],
+     "inline": true
+    }
+   }
+  },
+  "13": {
+   "schemeTotal": 80,
+   "sources": {
+    "care": {
+     "kind": "source-illustration",
+     "label": "Care symbols",
+     "title": "Care symbols: the two symbols printed with part (e)",
+     "p": 17,
+     "box": [
+      80,
+      210,
+      161,
+      391
+     ],
+     "inline": true
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-home-economics-3-4",
+   "stem": "safety",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two safety rules to follow when storing cleaning agents in the home",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "partLabel": "Rule",
+     "contextNote": [
+      "store out of reach of children or locked in a press; store in a cool dry place; store in original container; if unable to use original container store in a clear glass/plastic container clearly labelled; use containers with child proof locks; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "bottle"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-home-economics-3-4",
+   "also": [
+    "jc-home-economics-3-10"
+   ],
+   "stem": "safety",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "this is a hazard symbol; it means that a product is toxic.",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [],
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-home-economics-2-5",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Cross contamination: transfer of bacteria from raw food to cooked food.",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Prevent cross contamination: store food correctly in the fridge e.g. store raw meat and poultry at the bottom of the fridge below ready to eat foods.; never wash raw meat or poultry as this could spread bacteria onto surfaces; wash hands thoroughly after handling raw meat or poultry; wash chopping boards and equipment; use colour coded chopping boards when preparing raw meat, raw fish, cooked meat, vegetables and fruit; wash all surfaces and utensils in hot soapy water or in a dishwasher so cleanse; wash dishcloths and tea towels daily; clean and disinfect surfaces regularly; etc.",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-home-economics-2-9",
+   "stem": "teeth",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two ways in which a person’s diet can affect their teeth",
+     "marks": 4,
+     "slide": [
+      2,
+      2
+     ],
+     "steps": [
+      0,
+      2
+     ],
+     "partLabel": "Way",
+     "contextNote": [
+      "Foods rich in calcium, phosphorous and vitamin D such as milk or cheese help to strengthen the teeth; crunchy foods such as raw carrots can help to clean the teeth; too much sugary foods and drinks can cause tooth decay; acid foods; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-home-economics-2-8",
+   "stem": "teeth",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two guidelines to follow when caring for the teeth",
+     "marks": 4,
+     "slide": [
+      2,
+      2
+     ],
+     "steps": [
+      0,
+      2
+     ],
+     "partLabel": "Guideline",
+     "contextNote": [
+      "brush twice a day using fluoride toothpaste; replace toothbrush when necessary; use dental floss; use mouthwash; visit dentist twice a year; do not use teeth to open bottles; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [],
+   "concept": "heat-transfer-statements-true-or-false",
+   "sources": [
+    "t"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-home-economics-2-3",
+   "ticks": 5,
+   "text": [
+    "Indicate with a tick (✓) whether each of the following statements is true or false."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Correctly identified statement",
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "perOptionSteps": [
+       3,
+       3,
+       2
+      ],
+      "options": [
+       "Conduction is the method of heat transfer used when frying food — True",
+       "Radiation is the method of heat transfer used when boiling food — False",
+       "Convection is the method of heat transfer used when baking — True"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-home-economics-2-13",
+   "stem": "john",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name one health problem associated with high cholesterol",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ],
+     "contextNote": [
+      "coronary heart disease; heart attack; high blood pressure; stroke; diabetes; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-home-economics-2-13",
+   "stem": "john",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two meal planning guidelines to follow when planning meals for a person with high cholesterol",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "partLabel": "Guideline",
+     "contextNote": [
+      "follow the food pyramid; reduce consumption of foods high in saturated fats; cut down on salt and salty foods; use lean meat and poultry; meat free days; include a wide variety of fresh fruit and vegetables into the diet; include food high in omega 3; use healthy cooking methods; cut down on take away meals and processed foods; consume high fibre diet; etc"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [],
+   "concept": "digestion-words-to-complete-sentences",
+   "sources": [],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-home-economics-2-11",
+   "text": [
+    "Identify the correct word from the following list to complete each of the following sentences.",
+    "Amylase    Pepsin    Peristalsis    Bile",
+    "1. __________ helps to break down starch in the mouth.",
+    "2. __________ is the muscular movement in the digestive tract.",
+    "3. __________ begins the breakdown of protein in the stomach.",
+    "4. __________ breaks fats into droplets in the stomach."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "1. Amylase helps to break down starch in the mouth.",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "2. Peristalsis is the muscular movement in the digestive tract.",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "3. Pepsin begins the breakdown of protein in the stomach.",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "4. Bile breaks fats into droplets in the stomach.",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ],
+     "contextNote": [
+      "All candidates who attempted Q.6 part 4 were awarded 2 marks for that question due to a technical issue with the phrasing of the question."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [],
+   "sources": [],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-home-economics-4-8",
+   "text": [
+    "Explain how the following factors can influence a person’s choice of clothing:",
+    "1. Where clothes are made",
+    "2. Other people"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Where clothes are made: made locally/support Irish business; transport costs and effects; avoid countries with poor worker rights/working conditions etc.",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Other people: family and friends; famous people; fashion designers; social media influencers; sporting people; etc.",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [],
+   "sources": [
+    "room"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-home-economics-3-6",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of feature",
+     "marks": 4,
+     "steps": [
+      0,
+      4
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "How emphasis is achieved",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "contextNote": [
+      "drawing attention to a feature in the room; use of colour, lighting, shape or pattern."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [],
+   "sources": [],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-home-economics-3-8",
+   "text": [
+    "Water is one of Ireland’s most valuable resources.",
+    "Describe how water usage in the home could be reduced in each of the following areas:",
+    "1. Kitchen",
+    "2. Bathroom",
+    "3. Garden"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "how water usage in the home could be reduced in each of the following areas",
+     "marks": 8,
+     "slide": [
+      3,
+      3,
+      2
+     ],
+     "steps": [
+      [
+       0,
+       2,
+       3
+      ],
+      [
+       0,
+       2,
+       3
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "partLabel": "Answer",
+     "contextNote": [
+      "Kitchen: Don’t wash items under running water; fix faulty dripping taps; use economy wash cycles; Keep a jug of water in the fridge instead of running the tap; use the plug when washing dishes; don’t overfill the kettle; re-use water for watering plants; etc",
+      "Bathroom: Have a short shower instead of a bath; do not leave the tap running when washing teeth; use an eco-shower head; use correct toilet flush; etc.",
+      "Garden: Install a rain barrel to collect rainwater; use a watering can and not a hose to water plants; choose drought tolerant plants; water plants in the evening to prevent evaporation; fix any leaking hoses; etc"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-home-economics-2-16",
+   "also": [
+    "jc-home-economics-3-8"
+   ],
+   "text": [
+    "‘One third of the food we buy ends up in the bin.’",
+    "(www.stopfoodwaste.ie)",
+    "Explain how food waste can be reduced when selecting, preparing and storing food."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "how food waste can be reduced when selecting, preparing and storing food",
+     "marks": 8,
+     "slide": [
+      3,
+      3,
+      2
+     ],
+     "steps": [
+      [
+       0,
+       2,
+       3
+      ],
+      [
+       0,
+       2,
+       3
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "partLabel": "Answer",
+     "contextNote": [
+      "Selecting food: Plan meals and make a list before shopping; avoid special offers if they are not planned for; check best before date; buy the amount you need; buy loose foods; check the quality of the food; etc.",
+      "Preparing food: Prepare correct quantities; avoid peeling where possible; follow the use by dates and best before dates; freeze foods that are not going to be used; etc",
+      "Storing food: Store the oldest to the front of the fridge; use a stock rotation plan; keep perishable foods correctly stored in the fridge; cover foods in the fridge; follow storage instructions on the package; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-home-economics-3-3",
+   "also": [
+    "jc-home-economics-3-2"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two benefits of sharing family meals together",
+     "marks": 12,
+     "slide": [
+      6,
+      6
+     ],
+     "steps": [
+      0,
+      3,
+      6
+     ],
+     "partLabel": "Benefit",
+     "contextNote": [
+      "connect with one another; improves relationships; allows for conversations; improves communication; improves wellbeing; share stories/traditions; improves social skills; gives children a sense of security and stability; share responsibilities; establish good eating habits; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b-i"
+   ],
+   "sources": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-home-economics-2-5",
+   "stem": "leftovers",
+   "text": [
+    "Identify two food safety guidelines to follow when re‐using leftover foods."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two food safety points to follow when re-using leftover foods",
+     "marks": 8,
+     "slide": [
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "cool quickly and place into fridge within two hours; store covered in the fridge; use within two days; store left over foods in the freezer for no more than two months; thaw frozen leftovers in fridge; should be cooked until piping hot; do not reheat twice; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b-ii"
+   ],
+   "sources": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-home-economics-2-10",
+   "also": [
+    "jc-home-economics-2-2"
+   ],
+   "stem": "leftovers+ii",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "how to increase the vitamin content of meals when using leftover foods",
+     "marks": 6,
+     "steps": [
+      0,
+      3,
+      6
+     ],
+     "contextNote": [
+      "serve with fresh vegetables/side salads; serve with sauces/drinks; e.g. Shepherd’s Pie with side salad; fish cakes with a salsa; quiche and smoothie; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "appliances"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-home-economics-2-7",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of appliance",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "how it helps preparing food",
+     "marks": 10,
+     "slide": [
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "partLabel": "Way",
+     "contextNote": [
+      "Food Processor – dicing vegetable for soup; blending soup; grating cheese for pizza; making base for pizza; chopping nuts for cakes; making breadcrumbs for fish cakes; etc.",
+      "Microwave – melting butter/chocolate for baking; defrosting food; cooking vegetables; cooking rice/pasta/potatoes; combination microwave can brown food/grill; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "d-i"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-home-economics-2-7",
+   "also": [
+    "jc-home-economics-3-9"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two ways the family could use the internet when planning family meals",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      3
+     ],
+     "partLabel": "Way",
+     "contextNote": [
+      "finding recipes; making shopping list; online shopping; learning a new dish/skill; setting reminders; calculating costs; checking allergy information, YouTube videos; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "d-ii"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-home-economics-3-4",
+   "also": [
+    "jc-home-economics-3-9"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "three guidelines parents should follow to protect their children when they are using the internet",
+     "marks": 12,
+     "slide": [
+      4,
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Guideline",
+     "contextNote": [
+      "Set parental controls on all devices search engines platforms; password protect devices; check and research apps before children use them; install antivirus on all devices; check social media; ensure location and tracking is turned off; have regular discussions with children on the safe use of apps and the internet; limit the time on devices at an age-appropriate level; follow children on social media; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-home-economics-3-9",
+   "also": [
+    "jc-home-economics-2-8"
+   ],
+   "text": [
+    "The World Health Organisation (WHO) recommend one‐hour maximum screen time per day for children under five.",
+    "Justify three reasons for this recommendation."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "three reasons for this recommendation",
+     "marks": 12,
+     "slide": [
+      4,
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Reason",
+     "contextNote": [
+      "encourages inactivity; may lead to overweight/obesity; affects sleep; less time spent outside/playing; eye strain; poor social skills; poor gross motor skills; behaviour problems; exposed to advertising; brain overactive; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-home-economics-3-12",
+   "text": [
+    "‘Online shopping continues to grow.’ RTÉ April 2019",
+    "Name one law that protects the consumer when shopping online. Describe how the law you have named protects the consumer."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of Law",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "contextNote": [
+      "Sale of Goods and Supply of Services Act, 1980; Consumer protection Act, 2007; Electronic Commerce Act, 2000; The Consumer Rights Directive, 2014; etc."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Describe how it protects the consumer",
+     "marks": 10,
+     "slide": [
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      2,
+      5
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "Sale of Goods and Supply of Services Act 1980 - good and services are of merchantable quality; fit for purpose; as described, same as sample shown; redress; etc.",
+      "Consumer protection Act 2007 - Protects the consumer against false or misleading claims about goods, services or prices. Forbids false or misleading information about the price, previous price or recommended retail price; etc.",
+      "Electronic Commerce Act 2000; all electronic signatures/contract/doc have same recognition as written contract; etc.",
+      "The Consumer Rights Directive 2014 – clear info before you buy; refund if undelivered; return If changed your mind/faulty; cancel a service; cancel digital purchases; cooling off period; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a-i",
+    "a-ii"
+   ],
+   "sources": [],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-home-economics-2-2",
+   "also": [
+    "jc-home-economics-2-12"
+   ],
+   "stem": "colm",
+   "join": "Part (ii) asks for the guidelines followed when planning Colm’s breakfast menu of part (i), so it cannot be answered or marked apart from it.",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "3 courses",
+     "marks": 12,
+     "slide": [
+      4,
+      4,
+      4
+     ],
+     "partLabel": "Course",
+     "contextNote": [
+      "(unhealthy -1m, no drink -1m)"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Balanced",
+     "marks": 3,
+     "steps": [
+      0,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Correct format",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "three meal planning guidelines you followed when planning this breakfast menu",
+     "marks": 12,
+     "slide": [
+      4,
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Guideline",
+     "contextNote": [
+      "balanced meal (3 out of 4 food groups); follow the healthy eating guidelines -give a description; accept name of nutrient/ food / function; follow the food pyramid; quick to make; variety of colour/texture/flavours; liked by a teenager; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b-i",
+    "b-ii"
+   ],
+   "sources": [
+    "labels"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-home-economics-2-19",
+   "also": [
+    "jc-home-economics-2-10"
+   ],
+   "stem": "colm+b",
+   "join": "Part (ii) asks for the reasons for the cereal bar chosen in part (i), so it cannot be answered or marked apart from it.",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Honey and oat bar; Apple and raisin bar",
+     "marks": 1,
+     "steps": [
+      0,
+      1
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Justify three reasons for your choice",
+     "marks": 21,
+     "slide": [
+      7,
+      7,
+      7
+     ],
+     "steps": [
+      0,
+      3,
+      7
+     ],
+     "partLabel": "Reason",
+     "contextNote": [
+      "Honey and Oat bar - higher energy count which is good for Colm who is very active; higher in protein good for growth for Colm who is a growing teenager; Lower in sugar extra sugar leads to tooth decay; etc.",
+      "Apple and raisin bar - lower amount of saturated fat; higher amount of carbohydrates for heat and energy; Colm might be a vegan so it could be suitable for him as well; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "symbol"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-home-economics-2-19",
+   "also": [
+    "jc-home-economics-2-14"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "V label - international vegan and vegetarian label; suitable for a vegan; no animal products; eat plant foods; etc.",
+     "marks": 6,
+     "steps": [
+      0,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-home-economics-2-10",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two benefits of including water in the diet",
+     "marks": 8,
+     "slide": [
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Benefit",
+     "contextNote": [
+      "prevents dehydration; helps the digestive system; helps remove waste from the body; quenches thirst; essential for all body fluids; transports nutrients etc around the body; regulates body temperature; hard water a source of minerals such as calcium or magnesium and vitamins; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "e-i"
+   ],
+   "sources": [],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-home-economics-4-7",
+   "stem": "colm+e",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two guidelines Colm should follow before he washes his sports kit",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      3
+     ],
+     "partLabel": "Guideline",
+     "contextNote": [
+      "check care label; remove stains; close all zips/tie drawstrings; empty pockets; sort colours; check for rips; turn inside out; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "e-ii"
+   ],
+   "sources": [],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-home-economics-4-7",
+   "also": [
+    "jc-home-economics-3-8"
+   ],
+   "stem": "colm+e",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two ways Colm can be environmentally friendly when washing clothes",
+     "marks": 8,
+     "slide": [
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Way",
+     "contextNote": [
+      "use an eco-friendly detergent/make your own; use correct amount of detergent; use lower temp; wash in a full load; use special washing bags for fleece; line dry/clothes horse; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-home-economics-2-8",
+   "stem": "cycling",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "three benefits of including a cycling activity during a family holiday",
+     "marks": 15,
+     "slide": [
+      5,
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "partLabel": "Benefit",
+     "contextNote": [
+      "sustainable activity; form of exercise; good bonding with the family; reduces stress; safe pathways; out in the fresh air; suitable for all the family/family bikes; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b-i"
+   ],
+   "sources": [],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-home-economics-2-10",
+   "stem": "sun",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two food sources of vitamin D",
+     "marks": 4,
+     "contextNote": [
+      "dairy products; cod liver oil; oily fish; eggs; tinned fish; margarine; fortified breakfast cereals/spreads; mushrooms; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b-ii"
+   ],
+   "sources": [],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-home-economics-2-10",
+   "stem": "sun",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Function: strong teeth and bones; etc.",
+     "marks": 4,
+     "steps": [
+      0,
+      4
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Deficiency: dental disease; rickets; osteomalacia; osteoporosis/brittle bones; etc.",
+     "marks": 4,
+     "steps": [
+      0,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-home-economics-2-8",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "three ways that families could protect themselves from the sun",
+     "marks": 9,
+     "slide": [
+      3,
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      3
+     ],
+     "partLabel": "Way",
+     "contextNote": [
+      "wear a high SPF sun cream; wear long sleeve tops; wear a hat; wear sunglasses; stay in the shade between 11am-3pm; reapply sun cream after swimming/sweating a lot; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d-i",
+    "d-ii"
+   ],
+   "sources": [],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-home-economics-4-6",
+   "also": [
+    "jc-home-economics-4-4",
+    "jc-home-economics-4-1"
+   ],
+   "join": "Part (ii) asks for the sewing equipment you used to upcycle the t-shirt of part (i), so it cannot be answered apart from it.",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sketch",
+     "marks": 6,
+     "steps": [
+      0,
+      3,
+      6
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Any labels",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      3
+     ],
+     "partLabel": "Label"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Description",
+     "marks": 6,
+     "steps": [
+      0,
+      3,
+      6
+     ],
+     "contextNote": [
+      "ref to colour and stitches"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "three pieces of sewing equipment you used to upcycle the t-shirt",
+     "marks": 6,
+     "slide": [
+      2,
+      2,
+      2
+     ],
+     "steps": [
+      0,
+      2
+     ],
+     "partLabel": "Piece",
+     "contextNote": [
+      "needles; pins; ripper; scissors; iron; thimble; measuring tape; embroidery thread; etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "care"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-home-economics-4-9",
+   "text": [
+    "The fabric care label on the t‐shirt contains two symbols shown below.",
+    "What information does each symbol give to the consumer?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Do not bleach",
+     "marks": 4,
+     "steps": [
+      0,
+      4
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Tumble dry",
+     "marks": 4,
+     "steps": [
+      0,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-home-economics-3-13",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "four different ways the family could make regular savings in order pay for a family holiday",
+     "marks": 12,
+     "slide": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "partLabel": "Way",
+     "contextNote": [
+      "bring your own packed lunch; cut down on take away coffees/take-away; walk/cycle instead of taking the car/bus; cancel subscriptions/ membership to unused gym or tv providers; collect lose change; shop around/ use comparison sites; etc"
+     ]
+    }
+   ]
+  }
+ ]
+}

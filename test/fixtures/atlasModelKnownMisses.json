@@ -34,11 +34,14 @@
   "irish": [],
   "italian": [],
   "japanese": [],
+  "jc-business-studies": [],
   "jc-english": [],
   "jc-german": [],
   "jc-history": [],
+  "jc-home-economics": [],
   "jc-irish": [],
   "jc-mathematics": [],
+  "jc-science": [],
   "latin": [],
   "latvian": [],
   "lcvp": [],
@@ -579,6 +582,7 @@
   "irish": [],
   "italian": [],
   "japanese": [],
+  "jc-business-studies": [],
   "jc-english": [],
   "jc-german": [
    "2022|common|JC011CLP000EV.pdf|1",
@@ -643,8 +647,10 @@
    "2024|common|JC011CLP000EV.pdf|9"
   ],
   "jc-history": [],
+  "jc-home-economics": [],
   "jc-irish": [],
   "jc-mathematics": [],
+  "jc-science": [],
   "latin": [
    "2010|higher|LC006ALP000EV.pdf|1",
    "2010|higher|LC006ALP000EV.pdf|2",

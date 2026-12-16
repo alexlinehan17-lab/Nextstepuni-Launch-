@@ -39,8 +39,8 @@ const STRIP_MAX = 16;
  *  alone, without a trailing " mark". The scheme does not always print the full stop
  *  ("Mark by impression Ex 16 marks") or the word marks ("Mark by impression Ex 10"), and a
  *  card whose scheme prints no instruction is labelled plain "Mark": any label that opens
- *  with the word Mark is one of these. */
-const isSentence = (label: string) => /^Mark\b|(?:\.|\bEx \d+ marks?)$/.test(label.trim());
+ *  with the word Mark is one of these. So is a printed question ("Qu’est-ce que tu aimes manger ?"). */
+const isSentence = (label: string) => /^Mark\b|(?:[.?]|\bEx \d+ marks?)$/.test(label.trim());
 const markName = (label: string) => isSentence(label) ? label : `${label} mark`;
 
 const answerCaption = (allocation: FrenchAllocation): string => {
