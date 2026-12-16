@@ -3510,7 +3510,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               </>
             ) : assessmentCard.partChoices ? (
               <>
-                {sourceNamesTheChoices && onCardSourceReaders}
+                {sourceNamesTheChoices && <div style={{ marginBottom: 20 }}>{onCardSourceReaders}</div>}
                 <PartQuestionChoices key={assessmentCard.id} text={assessmentCard.questionText} parts={assessmentCard.partChoices}
                   renderText={text => <QuestionText text={text} />} />
               </>
