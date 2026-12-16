@@ -177,6 +177,18 @@ def scheme_ticks(year, page, grid):
     return said
 
 
+def scheme_letters(year, picture, text, key):
+    """The letters the scheme prints in its picture of the question's list (2025 Q1(b)), top to bottom, against
+    the list's printed lines in the paper's order: the scheme copies the paper's list and writes a letter by each."""
+    meanings = {k['meaning'] for k in key}
+    listed = [line for line in text if line in meanings]
+    with fitz.open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl.pdf')) as doc:
+        words = [w for w in doc[picture['p'] - 1].get_text('words')
+                 if fitz.Rect(w[:4]) in fitz.Rect(picture['box']) and re.fullmatch(r'[A-Z]', w[4])]
+    letters = [w[4] for w in sorted(words, key=lambda w: (round(w[1]), w[0]))]
+    return dict(zip(letters, listed)) if len(letters) == len(listed) else {}
+
+
 def build(year):
     sit = json.load(open(os.path.join(SITTINGS, f'{year}.json')))
     leaves = P.summary(year)['leaves']
@@ -220,8 +232,9 @@ def build(year):
             opts = spec['choices']
             if spec['text'][-len(opts):] != opts:
                 refusals.append(f'{cid}: the options are not the last lines of the question')
-            if len(rows) != 1 or rows[0]['verbatim'] not in opts:
+            if len(rows) != 1 or (rows[0]['verbatim'] not in opts and not rows[0].get('ask')):
                 refusals.append(f'{cid}: the answer {rows[0]["verbatim"]} is not one of the options')
+        read = {}  # letter -> meaning, read from the scheme's own picture where it prints no words for it
         if spec.get('tick'):
             t = spec['tick']
             if t['p'] not in ticks:
@@ -232,7 +245,16 @@ def build(year):
             elif spec.get('choices'):
                 # A tick against one of the printed options: the ticked line is the card's answer.
                 marked = [i for i, s in enumerate(said) if s]
-                if len(marked) != 1 or spec['choices'][marked[0]] != rows[0]['verbatim']:
+                alt = (spec.get('answerPicture') or {}).get('alt', '')
+                if rows[0].get('ask'):
+                    # The scheme ticks its answer inside its picture and prints no words for it (2025 Q2(a)): the
+                    # ask row is answered by that picture, whose description names the ticked line.
+                    ok = len(marked) == 1 and f'ticks {spec["choices"][marked[0]]}.' in alt
+                    if ok and len((spec.get('labels') or {}).get('labelKey', [])) == 1:
+                        read[spec['labels']['labelKey'][0]['letter']] = spec['choices'][marked[0]]
+                else:
+                    ok = len(marked) == 1 and spec['choices'][marked[0]] == rows[0]['verbatim']
+                if not ok:
                     refusals.append(f'{cid}: the scheme ticks line {marked}, the card answers {rows[0]["verbatim"]}')
             else:
                 # One ask row a printed line: the picture's description gives each line's ticked column.
@@ -258,8 +280,16 @@ def build(year):
                          'labelKey': labels['labelKey']})
             if labels['source'] not in spec['sources']:
                 refusals.append(f'{cid}: the lettered picture {labels["source"]} is not one of the card\'s sources')
+            alt = (spec.get('answerPicture') or {}).get('alt', '')
+            if not read and spec.get('answerPicture'):
+                read = scheme_letters(year, spec['answerPicture'], spec['text'], labels['labelKey'])
             for k in labels['labelKey']:
-                if not found(k['meaning'], sforms):
+                # A meaning the scheme gives only in its picture (letters against a printed list, a ticked box) is
+                # one of the question's printed lines, the scheme's picture puts that letter against it, and the
+                # description of that picture names it.
+                printed = (k['meaning'] in spec['text'] and read.get(k['letter']) == k['meaning']
+                           and f'{k["letter"]}: {k["meaning"]}.' in alt)
+                if not printed and not found(k['meaning'], sforms):
                     refusals.append(f'{cid}: label meaning not in the scheme: {k["meaning"]}')
         srcs = [source_material(year, qs['sources'][s], paper) for s in spec['sources']
                 if not labels or s != labels['source']]

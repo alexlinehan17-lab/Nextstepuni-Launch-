@@ -1563,4 +1563,1362 @@ export const CARDS: SecCard[] = [
           "lettersVisible": []
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q1-a-i", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-why-use-softwoods",
+    section: "Q1", questionRef: "2025 CL Q1(a)(i)",
+    stem: "The image shows a toy boat which is made from scots pine.",
+    questionText: "Scots pine is a softwood. Give two reasons why more softwoods should be used instead of hardwoods in the Wood Technology classroom.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "reasons-why-more-softwoods", kind: "anyN", verbatim: "Reasons why more softwoods should be used", marks: 3, openList: true, group: {"claimMax":2,"perOption":2,"options":["Softwood trees grow much quicker than hardwoods (quicker to replace)","Irelands climate is more suitable for softwood tree growth","Easier to work with (less waste)","Better for the environment","Reduce the use of hardwoods."],"perOptionSteps":[2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A toy boat made from scots pine",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.3898,
+                            0.0653,
+                            0.9089,
+                            0.2268
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q1-a-ii", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-softwoods-true-or-false",
+    section: "Q1", questionRef: "2025 CL Q1(a)(ii)",
+    questionText: "Indicate with a tick (✓) whether each of the following statements is true or false.\nSoftwoods are normally obtained from coniferous trees\nSitka spruce is a softwood\nSoftwoods are slow growing\nSoftwoods are normally more expensive than hardwoods",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "softwoods-normally-obtained-coniferous", kind: "criterion", verbatim: "Softwoods are normally obtained from coniferous trees", marks: 1, ask: true },
+    { id: "sitka-spruce-softwood", kind: "criterion", verbatim: "Sitka spruce is a softwood", marks: 1, ask: true },
+    { id: "softwoods-slow-growing", kind: "criterion", verbatim: "Softwoods are slow growing", marks: 1, ask: true },
+    { id: "softwoods-normally-more-expensive", kind: "criterion", verbatim: "Softwoods are normally more expensive than hardwoods", marks: 1, ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The table of statements about softwoods",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.1327,
+                            0.6295,
+                            0.9072,
+                            0.7886
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-wood-technology-2025-CL-scheme-q1-a-ii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q1-a-ii.png",
+          "srcHash": "4b993ea0be10d4632796357165b1516e",
+          "alt": "The scheme’s ticked table. Softwoods are normally obtained from coniferous trees: True. Sitka spruce is a softwood: True. Softwoods are slow growing: False. Softwoods are normally more expensive than hardwoods: False.",
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "diagram",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q1-b", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-seed-germination",
+    section: "Q1", questionRef: "2025 CL Q1(b)",
+    stem: "Scots pine seeds are planted in forests throughout Ireland every year.\nThe image shows the germination of a seed.",
+    questionText: "From the list below, identify the parts labelled A, B, and C.\nPlumule\nRadicle\nSeed",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "identify-parts-labelled-b", kind: "criterion", verbatim: "identify the parts labelled A, B, and C", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    questionFigure: {
+          "candId": "jc-wood-technology-2025-CL-paper-q1-b",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-paper-q1-b.png",
+          "srcHash": "3194544e89c5416e7c328fb9c940b3d4",
+          "alt": "A germinating seed with three parts labelled A, B and C.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+    figure: {
+          "candId": "jc-wood-technology-2025-CL-scheme-q1-b",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q1-b.png",
+          "srcHash": "e72a0895a52b67c50ee56a46ed36fa96",
+          "alt": "The scheme’s list with the letter of each part. A: Seed. B: Radicle. C: Plumule.",
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": [
+                "A",
+                "B",
+                "C"
+          ]
+    },
+    labelKey: [{"letter":"A","meaning":"Seed","askedInThisQuestion":true},{"letter":"B","meaning":"Radicle","askedInThisQuestion":true},{"letter":"C","meaning":"Plumule","askedInThisQuestion":true}],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q1-c", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-photosynthesis",
+    section: "Q1", questionRef: "2025 CL Q1(c)",
+    questionText: "Food for a scots pine tree is produced in its leaves by a process called photosynthesis.\nUsing notes and a neat freehand sketch, briefly describe the process of photosynthesis.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "process-photosynthesis", kind: "anyN", verbatim: "The process of photosynthesis", marks: 6, openList: true, group: {"claimMax":2,"perOption":3,"options":["Roots absorb water and minerals from the soil below","The absorbed water and minerals are transported up to the leaves","Leaves take in carbon dioxide from the air","The leaves trap energy from sunlight","A chemical reaction (photosynthesis) takes place in the leaves producing glucose and oxygen","The leaves release oxygen into the air","The glucose is used by the tree for growth."]} },
+    ],
+    figure: {
+          "candId": "jc-wood-technology-2025-CL-scheme-q1-c",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q1-c.png",
+          "srcHash": "ba8afe455e41d18a4b162f04d5f4f048",
+          "alt": "The scheme’s sketch of photosynthesis: the sun’s rays falling on the leaves, an arrow into the plant and an arrow out of it, and the roots in the soil.",
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q1-d-i", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-pillar-drill-advantage",
+    section: "Q1", questionRef: "2025 CL Q1(d)(i)",
+    stem: "The image shows a toy boat which is made from scots pine.\n\nThe toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.",
+    questionText: "Give one advantage of using the pillar drill to drill the holes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "advantage-using-pillar-drill", kind: "anyN", verbatim: "Advantage of using the pillar drill", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Easy to use","Workpiece can be held safely","Very accurate","Holes will be drilled at right angles (90°)","The depth can be set to ensure all holes are the same depth","Can drill different size holes.","Quicker safer."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The toy boat with its two drilled holes",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.541,
+                            0.0677,
+                            0.9089,
+                            0.1865
+                      ],
+                      "h": [
+                            [
+                                  0.5376,
+                                  0.0665,
+                                  0.5511,
+                                  0.0855
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q1-d-ii", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-parts-of-a-pillar-drill",
+    section: "Q1", questionRef: "2025 CL Q1(d)(ii)",
+    stem: "The toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.",
+    questionText: "Name the parts of the pillar drill labelled A, B, and C.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "off-switch-emergency-stop", kind: "point", verbatim: "A - On/off switch, emergency stop button", marks: 1 },
+    { id: "b-chuck-safety-guard", kind: "point", verbatim: "B – Chuck, safety guard", marks: 1 },
+    { id: "c-table", kind: "point", verbatim: "C – Table.", marks: 1 },
+    ],
+    questionFigure: {
+          "candId": "jc-wood-technology-2025-CL-paper-q1-d-ii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-paper-q1-d-ii.png",
+          "srcHash": "d3c4cb7f31edf0a93099d3b4f60c8545",
+          "alt": "A pillar drill with three parts labelled A, B and C.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q1-d-iii", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-pillar-drill-chuck",
+    section: "Q1", questionRef: "2025 CL Q1(d)(iii)",
+    stem: "The toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.",
+    questionText: "State the function of the part labelled B on the pillar drill.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "function-part-labelled-b", kind: "anyN", verbatim: "Function of the part labelled B", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["To hold the drill bit in the pillar drill","Transfer turning force to drill bit when drilling.","Prevent material flying."]} },
+    ],
+    questionFigure: {
+          "candId": "jc-wood-technology-2025-CL-paper-q1-d-iii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-paper-q1-d-iii.png",
+          "srcHash": "d3c4cb7f31edf0a93099d3b4f60c8545",
+          "alt": "A pillar drill with three parts labelled A, B and C.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q1-e", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-pillar-drill-safety",
+    section: "Q1", questionRef: "2025 CL Q1(e)",
+    questionText: "In the space below, design a poster to explain any two of the specific safety precautions that should be observed when using the pillar drill to drill the holes in the boat.\nOn your poster include notes on each precaution.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "notes-safety-precautions", kind: "anyN", verbatim: "Notes on safety precautions", marks: 8, contextNote: "Sketch of safety precautions using pillar drill", openList: true, group: {"claimMax":2,"perOption":4,"options":["Wear correct eye protection","Ensure that the chuck guard is in position","Avoid wearing loose clothing or jewellery","Tie back long hair","Ensure the pillar drill is running at the correct speed","Ensure workpiece is clamped or held in position while drilling","Keep fingers and hands away from drill bit."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The toy boat with its two drilled holes",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.5628,
+                            0.0641,
+                            0.9089,
+                            0.1781
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "diagram",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q2-a", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-wood-defects",
+    section: "Q2", questionRef: "2025 CL Q2(a)",
+    stem: "The image on the right shows a mantel clock which is made from solid wood as shown.",
+    questionText: "Identify the wood defect, labelled A, on the base of the clock as shown.\nWaney edge\nBroken edge",
+    questionChoices: ["Waney edge","Broken edge"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "identify-wood-defect-labelled", kind: "criterion", verbatim: "Identify the wood defect, labelled A, on the base of the clock as shown.", marks: 1, ask: true },
+    ],
+    questionFigure: {
+          "candId": "jc-wood-technology-2025-CL-paper-q2-a",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-paper-q2-a.png",
+          "srcHash": "cb7f2000d656e577fc2c9af7ba8885af",
+          "alt": "A mantel clock with a defect on its base labelled A.",
+          "lettersVisible": [],
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+    figure: {
+          "candId": "jc-wood-technology-2025-CL-scheme-q2-a",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q2-a.png",
+          "srcHash": "ffdce575799dfd8e65f760dfc753530e",
+          "alt": "The scheme ticks Waney edge. A: Waney edge.",
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": [
+                "A"
+          ]
+    },
+    labelKey: [{"letter":"A","meaning":"Waney edge","askedInThisQuestion":true}],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q2-b", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-shaping-a-circular-piece",
+    section: "Q2", questionRef: "2025 CL Q2(b)",
+    questionText: "The image shows the circular face of the clock marked-out on a piece of wood.\nDescribe, using notes and sketches, how you would shape the circular face of the clock.\nName any tools and machines used.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "using-notes-sketches-you", kind: "criterion", verbatim: "Describe, using notes and sketches, how you would shape the circular face of the clock", marks: 7, contextNote: "Cut out the circular face of the clock using a scroll saw (coping saw)\nSand the circle smooth to the circular outline using disk sander (sanding block and sand paper).\nAny other appropriate step.\nTool and machine used:\nCoping saw, scroll saw, band saw, sanding block, disk sander……" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The circular face of the clock marked out on a piece of wood",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.6737,
+                            0.3112,
+                            0.8871,
+                            0.4869
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-wood-technology-2025-CL-scheme-q2-b",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q2-b.png",
+          "srcHash": "345697aaabec2a47d07e26b3dc4870c6",
+          "alt": "The scheme’s sketches: a saw blade cutting along the marked circle, then the circle sanded to the line on a disc sander.",
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q2-c", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-why-laminate",
+    section: "Q2", questionRef: "2025 CL Q2(c)",
+    questionText: "The top frame of the mantle clock is laminated from thin pieces of wood as shown.\nGive two reasons for laminating the top frame instead of cutting it from a piece of solid wood.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "reasons-laminating-top-frame", kind: "anyN", verbatim: "Reasons for laminating the top frame", marks: 3, openList: true, group: {"claimMax":2,"perOption":2,"options":["A laminated frame is stronger than one cut from a solid piece of wood","No short grain","Less waste material produced","Grain direction on the laminates will be uniform","Easier to finish the laminate."],"perOptionSteps":[2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The laminated top frame of the clock",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.6535,
+                            0.0653,
+                            0.9055,
+                            0.3242
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q2-d-i", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-router",
+    section: "Q2", questionRef: "2025 CL Q2(d)(i)",
+    stem: "The image on the right shows the former used to shape the laminate.\nThe battery powered tool below was used to shape this former.",
+    questionText: "Name the tool shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "router", kind: "point", verbatim: "Router", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The former used to shape the laminate",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.5813,
+                            0.424,
+                            0.9072,
+                            0.557
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "The battery powered tool used to shape the former",
+                "pages": [
+                      8
+                ],
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.6821,
+                                  0.5784,
+                                  0.8837,
+                                  0.8504
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q2-d-ii", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-battery-powered-tools",
+    section: "Q2", questionRef: "2025 CL Q2(d)(ii)",
+    stem: "The image on the right shows the former used to shape the laminate.\nThe battery powered tool below was used to shape this former.",
+    questionText: "Give one advantage of using battery powered tools.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "advantage-using-battery-powered", kind: "anyN", verbatim: "Advantage of using battery powered tools", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Very portable and mobile to use","Do not require a power source when in use","No risk of cutting power cords","Safer to use.","Easier to use."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The battery powered tool used to shape the former",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.6821,
+                            0.5784,
+                            0.8837,
+                            0.8504
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q2-e", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-laminating-steps",
+    section: "Q2", questionRef: "2025 CL Q2(e)",
+    questionText: "The images on the left below show some of the steps used to make the laminated frame for the mantel clock. Shown on the right is the description of each step.\nMatch each of the steps shown on the left with the correct description on the right.\nThe first step is completed for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "match-each-steps-shown", kind: "criterion", verbatim: "Match each of the steps shown on the left with the correct description on the right.", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The steps used to make the laminated frame, with their descriptions",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.0907,
+                            0.1473,
+                            0.9072,
+                            0.7078
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-wood-technology-2025-CL-scheme-q2-e",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q2-e.png",
+          "srcHash": "eaafeb58517d3099a732cc180b1d8d9f",
+          "alt": "The scheme’s matched steps. The first picture, the former, is matched for you to: Cut and prepare a former to the required shape for the laminated frame. The glue bottle on the laminates: Apply adhesive between the laminates. The thin strips of wood: Cut thin strips of wood (laminates) to the required thickness and length. The laminates clamped in the former: Place the laminates into the former and clamp securely to form the curved shape.",
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q2-f", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-sash-clamp",
+    section: "Q2", questionRef: "2025 CL Q2(f)",
+    questionText: "Name the tool shown, used to clamp the laminates in the former.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "sash-bar-framing-clamp", kind: "point", verbatim: "(Sash/Bar/Framing) Clamp", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The tool used to clamp the laminates in the former",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.3831,
+                            0.734,
+                            0.9072,
+                            0.8789
+                      ],
+                      "h": [
+                            [
+                                  0.3797,
+                                  0.8242,
+                                  0.5544,
+                                  0.8622
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q2-g-i", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-parts-of-a-screw",
+    section: "Q2", questionRef: "2025 CL Q2(g)(i)",
+    stem: "The image on the right shows the assembly of the laminated frame to the base using screws.",
+    questionText: "The image below shows a pozidriv screw which is used in the assembly of the clock.\nFrom the following list, identify each part of the screw.\nThread, Head, Tip",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "identify-each-part-screw", kind: "criterion", verbatim: "identify each part of the screw", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The laminated frame screwed to the base",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.5225,
+                            0.0665,
+                            0.9089,
+                            0.2375
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "A pozidriv screw with three parts to name",
+                "pages": [
+                      10
+                ],
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.3327,
+                                  0.3112,
+                                  0.751,
+                                  0.4869
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-wood-technology-2025-CL-scheme-q2-g-i",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q2-g-i.png",
+          "srcHash": "1ef6be4b713f3dd51d1742d03a833d04",
+          "alt": "The scheme’s labelled screw. The top part: Head. The middle part: Thread. The bottom part: Tip.",
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q2-g-ii", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-pozidriv-screws",
+    section: "Q2", questionRef: "2025 CL Q2(g)(ii)",
+    stem: "The image on the right shows the assembly of the laminated frame to the base using screws.",
+    questionText: "Give one advantage of using a pozidriv screw to assemble the clock.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "advantage-using-pozidriv-screw", kind: "anyN", verbatim: "Advantage of using a pozidriv screw", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Better grip with screwdriver","Reduced slippage when inserting or removing a screw","Greater torque possible."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A pozidriv screw with three parts to name",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.3327,
+                            0.3112,
+                            0.751,
+                            0.4869
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q2-h", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-why-apply-a-surface-finish",
+    section: "Q2", questionRef: "2025 CL Q2(h)",
+    stem: "The image on the right shows a mantel clock which is made from solid wood as shown.",
+    questionText: "Give two reasons why it is necessary to apply a surface finish to the clock.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "reasons-applying-surface-finish", kind: "anyN", verbatim: "Reasons for applying a surface finish", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["To improve the appearance","Protect the surface of the wood","Prevent the decay of the wood","Resist mositure damage to the wood."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A mantel clock made from solid wood, with a defect labelled A on the base",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.6015,
+                            0.0653,
+                            0.9072,
+                            0.3076
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q3-a-i", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-relief-carving",
+    section: "Q3", questionRef: "2025 CL Q3(a)(i)",
+    stem: "The image shows a napkin holder which is made from a native Irish hardwood.\nThe front includes an owl logo which has been carved into the wood.",
+    questionText: "Name this method of carving.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "relief-carving", kind: "point", verbatim: "Relief carving", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A napkin holder with a carved owl logo",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.5359,
+                            0.0641,
+                            0.9089,
+                            0.2565
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q3-a-ii", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-carving-methods",
+    section: "Q3", questionRef: "2025 CL Q3(a)(ii)",
+    questionText: "Name one other method of carving.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "other-method-carving", kind: "anyN", verbatim: "One other method of carving", marks: 1, group: {"claimMax":1,"perOption":1,"options":["Incised carving","Chip carving","Sculpture, 3D carving, carving in the round","Whittling."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q3-b", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-native-irish-hardwoods",
+    section: "Q3", questionRef: "2025 CL Q3(b)",
+    stem: "The image shows a napkin holder which is made from a native Irish hardwood.\nThe front includes an owl logo which has been carved into the wood.",
+    questionText: "Suggest a suitable native Irish hardwood for the napkin holder.\nGive one reason for your choice of hardwood.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "suitable-native-hardwood", kind: "anyN", verbatim: "Suitable Native Hardwood", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Lime","oak","ash","beech","sycamore","cherry"]} },
+    { id: "reason-any-suitable-reason", kind: "criterion", verbatim: "Reason: Any suitable reason related to chosen wood.", marks: 1 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q3-c", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-mallet",
+    section: "Q3", questionRef: "2025 CL Q3(c)",
+    questionText: "Name the tool shown, used when carving the owl.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "mallet", kind: "point", verbatim: "Mallet", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The tool used when carving the owl",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.5964,
+                            0.6971,
+                            0.9072,
+                            0.8765
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q3-d-i", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-timber-conversion",
+    section: "Q3", questionRef: "2025 CL Q3(d)(i)",
+    stem: "The wood used to make the napkin holder came from a plank of wood converted from a log of timber.\n\nThe image on the right shows a method of timber conversion.",
+    questionText: "Name this method.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "radial-sawing-quarter-sawing", kind: "point", verbatim: "Radial sawing, quarter sawing, rift.", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A method of timber conversion",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.6216,
+                            0.0641,
+                            0.9089,
+                            0.2838
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q3-d-ii", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-quarter-sawing-pros-cons",
+    section: "Q3", questionRef: "2025 CL Q3(d)(ii)",
+    stem: "The wood used to make the napkin holder came from a plank of wood converted from a log of timber.\n\nThe image on the right shows a method of timber conversion.",
+    questionText: "Give one advantage and one disadvantage of this method of conversion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "advantage", kind: "anyN", verbatim: "Advantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Produces very stable boards","less shrinkage of boards","produces attractive silver grain pattern","boards produced wear more evenly"]} },
+    { id: "disadvantage", kind: "anyN", verbatim: "Disadvantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["More waste produced","more handling of the log required when cutting the boards","more labour involved","expensive method of conversion","narrow boards produced","heart and sapwood mixed"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A method of timber conversion",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.6216,
+                            0.0641,
+                            0.9089,
+                            0.2838
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q3-d-iii", topicId: "jc-wood-technology-3-0", conceptId: "jc-wood-technology-timber-conversion-methods",
+    section: "Q3", questionRef: "2025 CL Q3(d)(iii)",
+    stem: "The wood used to make the napkin holder came from a plank of wood converted from a log of timber.",
+    questionText: "Name and sketch one other timber conversion method.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "other-timber-conversion-method", kind: "anyN", verbatim: "Name of one other timber conversion method", marks: 1, group: {"claimMax":1,"perOption":1,"options":["Through and through sawing","Tangental sawing."]} },
+    { id: "sketch-other-timber-conversion", kind: "criterion", verbatim: "sketch one other timber conversion method", marks: 4, ask: true },
+    ],
+    figure: {
+          "candId": "jc-wood-technology-2025-CL-scheme-q3-d-iii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q3-d-iii.png",
+          "srcHash": "f4ecb3214d7c7811c88296232771ba85",
+          "alt": "The scheme’s sketch of through and through sawing: parallel cuts straight across the log.",
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q3-e", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-transferring-a-design",
+    section: "Q3", questionRef: "2025 CL Q3(e)",
+    questionText: "The image shows a piece of wood for the front of the holder and a sheet of paper with the owl design.\nDescribe, using notes and neat freehand sketches, two of the steps required to transfer the owl outline from the sheet of paper to the piece of wood.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "steps-required-transfer-owl", kind: "anyN", verbatim: "Two of the steps required to transfer the owl outline from the sheet of paper to the piece of wood", marks: 8, route: "a", group: {"claimMax":2,"perOption":4,"options":["Tape the drawing to one edge of the wood","Insert a sheet of carbon paper underneath the drawing","Trace over the design","Check all lines are visible on the wood before removing sheets."]} },
+    { id: "steps-required-transfer-owl-2", kind: "anyN", verbatim: "Two of the steps required to transfer the owl outline from the sheet of paper to the piece of wood", marks: 8, route: "b", group: {"claimMax":2,"perOption":4,"options":["Cut around drawing","Tape this template to the wood","Trace around the template with a pencil","Sketch in missing parts as accurately as possible."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A piece of wood for the front of the holder and the sheet of paper with the owl design",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.4066,
+                            0.0677,
+                            0.9089,
+                            0.2197
+                      ],
+                      "h": [
+                            [
+                                  0.4066,
+                                  0.0677,
+                                  0.4486,
+                                  0.0855
+                            ],
+                            [
+                                  0.4066,
+                                  0.0867,
+                                  0.4301,
+                                  0.1033
+                            ],
+                            [
+                                  0.4066,
+                                  0.1627,
+                                  0.4217,
+                                  0.1793
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-wood-technology-2025-CL-scheme-q3-e",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q3-e.png",
+          "srcHash": "084aad46ba8e52f5a3cf34ceb67a44c8",
+          "alt": "The scheme’s sketches of the two ways: tracing over carbon paper, and tracing around a cut-out template.",
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q4-a-i", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-edge-mouldings",
+    section: "Q4", questionRef: "2025 CL Q4(a)(i)",
+    stem: "The image on the right shows a tablet stand which is made from solid wood.\n\nThe front edge of the stand is finished with an edge moulding, labelled A, as shown.",
+    questionText: "Name the edge moulding.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "chamfer", kind: "point", verbatim: "Chamfer", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A tablet stand made from solid wood, with its front edge moulding shown close up and labelled A",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.5376,
+                            0.0653,
+                            0.9089,
+                            0.3872
+                      ],
+                      "h": [
+                            [
+                                  0.5343,
+                                  0.2803,
+                                  0.5779,
+                                  0.3171
+                            ],
+                            [
+                                  0.5343,
+                                  0.3646,
+                                  0.6099,
+                                  0.3836
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q4-a-ii", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-why-add-a-moulding",
+    section: "Q4", questionRef: "2025 CL Q4(a)(ii)",
+    stem: "The front edge of the stand is finished with an edge moulding, labelled A, as shown.",
+    questionText: "Give one reason to add this moulding to the stand.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason-add-moulding", kind: "anyN", verbatim: "Reason to add this moulding", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["To enhance the appearance of the stand","Remove sharp edges."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A tablet stand made from solid wood, with its front edge moulding shown close up and labelled A",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.5376,
+                            0.0653,
+                            0.9089,
+                            0.3872
+                      ],
+                      "h": [
+                            [
+                                  0.5343,
+                                  0.2803,
+                                  0.5779,
+                                  0.3171
+                            ],
+                            [
+                                  0.5343,
+                                  0.3646,
+                                  0.6099,
+                                  0.3836
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q4-b", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-shaping-a-chamfer",
+    section: "Q4", questionRef: "2025 CL Q4(b)",
+    stem: "A tool must be selected to make the edge moulding above.",
+    questionText: "State the correct name for each of the tools below and give one advantage of using each tool to make the edge moulding.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "smoothing-plane", kind: "criterion", verbatim: "(Smoothing) Plane", marks: 3, contextNote: "Advantage: Easy to use, two handles make it safe to use, creates a very accurate chamfer, depth of the cut can be adjusted.…" },
+    { id: "bevel-edge-chisel", kind: "criterion", verbatim: "(Bevel edge) chisel", marks: 3, contextNote: "Advantage: Easily accessible, does not require any setup to use, less expensive to purchase…." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Two tools for making the edge moulding",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.5779,
+                            0.5523,
+                            0.9089,
+                            0.8646
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q4-c-i", topicId: "jc-wood-technology-2-0", conceptId: "jc-wood-technology-sketching-a-plan",
+    section: "Q4", questionRef: "2025 CL Q4(c)(i)",
+    stem: "The image shows a dimensioned drawing of the tablet stand.",
+    questionText: "In the space below, draw a neat freehand sketch of the plan of the stand.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "draw-neat-freehand-sketch", kind: "criterion", verbatim: "draw a neat freehand sketch of the plan of the stand", marks: 4, ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A dimensioned drawing of the tablet stand",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.5141,
+                            0.0653,
+                            0.8686,
+                            0.2827
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-wood-technology-2025-CL-scheme-q4-c-i",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q4-c-i.png",
+          "srcHash": "8e74786833cb391a7657438f34c8ff75",
+          "alt": "The scheme’s sketch of the plan of the stand: the two bases, the tablet support in the middle and the two dowels.",
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q4-c-ii", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-cutting-list",
+    section: "Q4", questionRef: "2025 CL Q4(c)(ii)",
+    stem: "The image shows a dimensioned drawing of the tablet stand.",
+    questionText: "Complete the cutting list for the given tablet stand in the table below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "complete-cutting-given-tablet", kind: "criterion", verbatim: "Complete the cutting list for the given tablet stand in the table below.", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A dimensioned drawing of the tablet stand",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.5141,
+                            0.0653,
+                            0.8686,
+                            0.2827
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "The cutting list for the tablet stand",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.1361,
+                                  0.7078,
+                                  0.9106,
+                                  0.8741
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-wood-technology-2025-CL-scheme-q4-c-ii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q4-c-ii.png",
+          "srcHash": "ffca6221a71ee4fc1394f10c7bf50862",
+          "alt": "The scheme’s completed cutting list. Vertical base length 184. Horizontal base length 158. Dowels quantity 2.",
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q4-d-i", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-halving-joint",
+    section: "Q4", questionRef: "2025 CL Q4(d)(i)",
+    stem: "The image on the right shows a woodwork joint being considered to join the base of the stand.",
+    questionText: "Name the joint shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "t-halving-lap-halving", kind: "point", verbatim: "T-halving, lap halving joint", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A woodwork joint being considered to join the base",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.5779,
+                            0.0665,
+                            0.9089,
+                            0.2684
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q4-d-ii", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-halving-joint-pros-cons",
+    section: "Q4", questionRef: "2025 CL Q4(d)(ii)",
+    stem: "The image on the right shows a woodwork joint being considered to join the base of the stand.",
+    questionText: "Give one advantage and one disadvantage of using the joint, shown above.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "advantage", kind: "anyN", verbatim: "Advantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Very easy to make","large gluing area","easy to process using hand tools","easy to assemble","quick"]} },
+    { id: "disadvantage", kind: "anyN", verbatim: "Disadvantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Not a strong joint","usually require glue/screws","requires a lot of accuracy to make","slow"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A woodwork joint being considered to join the base",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.5779,
+                            0.0665,
+                            0.9089,
+                            0.2684
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q4-d-iii", topicId: "jc-wood-technology-1-0", conceptId: "jc-wood-technology-frame-joints",
+    section: "Q4", questionRef: "2025 CL Q4(d)(iii)",
+    stem: "The image on the right shows a woodwork joint being considered to join the base of the stand.",
+    questionText: "Name and sketch one other possible joint that could be used to join the base.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "other-possible-joint", kind: "anyN", verbatim: "Name of one other possible joint", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Bridle joint","mortise and tenon joint","dovetail joint","dowel joint","biscuit","domino","slot/capped/countersunk screws"]} },
+    { id: "sketch-other-possible-joint", kind: "criterion", verbatim: "sketch one other possible joint that could be used to join the base", marks: 4, ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A woodwork joint being considered to join the base",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.5779,
+                            0.0665,
+                            0.9089,
+                            0.2684
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-wood-technology-2025-CL-scheme-q4-d-iii",
+          "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q4-d-iii.png",
+          "srcHash": "e853e5ab525c2582bdbc343a381bd737",
+          "alt": "The scheme’s sketch of another joint for the base.",
+          "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC126CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-wood-technology-2025-cl-q4-e", topicId: "jc-wood-technology-2-0", conceptId: "jc-wood-technology-designing-an-adjustable-stand",
+    section: "Q4", questionRef: "2025 CL Q4(e)",
+    questionText: "This tablet stand does not allow the angle of the tablet to be adjusted when in use.\nUsing a neat freehand sketch with annotations to communicate your idea, design a tablet stand that will allow the viewing angle of the computer tablet to be adjusted when in use.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "presentation-design-solution", kind: "criterion", verbatim: "Presentation of design solution", marks: 8, contextNote: "1. Basic unit/box without any consideration for allowing the viewing angle of the computer tablet be adjusted - sketch only (2 marks)\n2. Fair attempt to hold the computer tablet and include a facility to adjust the viewing angle, suitable stand/unit - to include annotations (4 marks)\n3. Good well sketched design, showing some innovation and creativity which includes a facility to adjust the viewing angle of the computer tablet when in use – to include annotations (6 marks)\n4. An Exceptional quality design sketch of the tablet stand, showing original innovation and creativity which includes a facility to adjust the viewing angle of the computer tablet when in use. The sketch must be rendered or shaded and include annotations (8 marks)", permittedMarks: [0,2,4,6,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A computer tablet and the tablet stand",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.4637,
+                            0.0665,
+                            0.9089,
+                            0.2221
+                      ],
+                      "h": [
+                            [
+                                  0.4603,
+                                  0.0665,
+                                  0.4872,
+                                  0.0855
+                            ],
+                            [
+                                  0.4603,
+                                  0.0867,
+                                  0.4788,
+                                  0.1033
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
 ];

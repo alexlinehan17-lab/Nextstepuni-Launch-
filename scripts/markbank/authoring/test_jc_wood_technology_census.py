@@ -47,6 +47,38 @@ class JcWoodTechnologyCensusTest(unittest.TestCase):
         deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-wood-technology.json')))
         self.assertEqual([c for c in deck if c['year'] == 2026], sorted(cards, key=lambda c: c['id']))
 
+    def test_2025_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_wood_technology('jc-wood-technology', 2025, 'common')
+        self.assertEqual(total, 120)
+        self.assertEqual(len(keys), 35)
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (4, 'd')), ['i', 'ii', 'iii'])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2025-cl-paper.pdf'))
+
+    def test_2025_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2025)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 35)
+        self.assertEqual(sum(c['totalMarks'] for c in cards), 120)
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-wood-technology.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2025], sorted(cards, key=lambda c: c['id']))
+
+    # 2025 Q2(a) and Q1(b): the scheme answers only in its picture, a tick in a box and letters against a list.
+    def test_an_answer_the_scheme_gives_only_in_its_picture_is_read_from_it(self):
+        def ticked(sit):
+            card(sit, 2, ['a'])['answerPicture']['alt'] = 'The scheme ticks Broken edge. A: Waney edge.'
+        def tick_label(sit):
+            c = card(sit, 2, ['a'])
+            c['answerPicture']['alt'] = 'The scheme ticks Waney edge. A: Broken edge.'
+            c['labels']['labelKey'][0]['meaning'] = 'Broken edge'
+        def letters(sit):
+            c = card(sit, 1, ['b'])
+            c['answerPicture']['alt'] = c['answerPicture']['alt'].replace('A: Seed. B: Radicle.', 'A: Radicle. B: Seed.')
+            for k in c['labels']['labelKey']:
+                k['meaning'] = {'A': 'Radicle', 'B': 'Seed'}.get(k['letter'], k['meaning'])
+        for tamper in (ticked, tick_label, letters):
+            self.assertTrue(build_tampered(2025, tamper), tamper.__name__)
+
     def test_a_tick_the_scheme_does_not_print_is_refused(self):
         def says(sit):
             card(sit, 2, ['d-i'])['tick']['says'][0] = 'True'

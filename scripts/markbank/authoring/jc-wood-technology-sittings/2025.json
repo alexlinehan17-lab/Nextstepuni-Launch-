@@ -1,0 +1,1946 @@
+{
+ "year": 2025,
+ "_note": "How each printed part of the 2025 Common Level paper is carded. Boxes are page points; answer pictures are the scheme’s own, shown after the reveal.",
+ "stems": {
+  "q1": [
+   "The image shows a toy boat which is made from scots pine."
+  ],
+  "q1b": [
+   "Scots pine seeds are planted in forests throughout Ireland every year.",
+   "The image shows the germination of a seed."
+  ],
+  "q1d": [
+   "The toy boat has two holes drilled in it, as shown.",
+   "A pillar drill is to be used to drill these holes."
+  ],
+  "q2": [
+   "The image on the right shows a mantel clock which is made from solid wood as shown."
+  ],
+  "q2d": [
+   "The image on the right shows the former used to shape the laminate.",
+   "The battery powered tool below was used to shape this former."
+  ],
+  "q2g": [
+   "The image on the right shows the assembly of the laminated frame to the base using screws."
+  ],
+  "q3": [
+   "The image shows a napkin holder which is made from a native Irish hardwood.",
+   "The front includes an owl logo which has been carved into the wood."
+  ],
+  "q3d": [
+   "The wood used to make the napkin holder came from a plank of wood converted from a log of timber."
+  ],
+  "q3di": [
+   "The image on the right shows a method of timber conversion."
+  ],
+  "q4": [
+   "The image on the right shows a tablet stand which is made from solid wood."
+  ],
+  "q4a": [
+   "The front edge of the stand is finished with an edge moulding, labelled A, as shown."
+  ],
+  "q4b": [
+   "A tool must be selected to make the edge moulding above."
+  ],
+  "q4c": [
+   "The image shows a dimensioned drawing of the tablet stand."
+  ],
+  "q4d": [
+   "The image on the right shows a woodwork joint being considered to join the base of the stand."
+  ]
+ },
+ "tickGrids": {
+  "5": {
+   "rows": [
+    [
+     315,
+     335
+    ],
+    [
+     337,
+     356
+    ],
+    [
+     359,
+     378
+    ],
+    [
+     380,
+     400
+    ]
+   ],
+   "cols": {
+    "True": [
+     398,
+     434
+    ],
+    "False": [
+     446,
+     478
+    ]
+   }
+  },
+  "7": {
+   "rows": [
+    [
+     157,
+     171
+    ],
+    [
+     185,
+     200
+    ]
+   ],
+   "cols": {
+    "tick": [
+     215,
+     232
+    ]
+   }
+  }
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 31,
+   "sources": {
+    "1": {
+     "p": 3,
+     "box": [
+      232,
+      55,
+      541,
+      191
+     ],
+     "title": "A toy boat made from scots pine"
+    },
+    "1a-ii": {
+     "p": 3,
+     "box": [
+      79,
+      530,
+      540,
+      664
+     ],
+     "title": "The table of statements about softwoods"
+    },
+    "1b": {
+     "p": 4,
+     "box": [
+      376,
+      55,
+      533,
+      230
+     ],
+     "title": "The germination of a seed, with three parts labelled A, B and C"
+    },
+    "1d": {
+     "p": 5,
+     "box": [
+      322,
+      57,
+      541,
+      157
+     ],
+     "title": "The toy boat with its two drilled holes",
+     "h": [
+      [
+       320,
+       56,
+       328,
+       72
+      ]
+     ]
+    },
+    "1d-drill": {
+     "p": 5,
+     "box": [
+      394,
+      284,
+      541,
+      547
+     ],
+     "title": "A pillar drill with three parts labelled A, B and C"
+    },
+    "1e": {
+     "p": 6,
+     "box": [
+      335,
+      54,
+      541,
+      150
+     ],
+     "title": "The toy boat with its two drilled holes"
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 26,
+   "sources": {
+    "2": {
+     "p": 7,
+     "box": [
+      358,
+      55,
+      540,
+      259
+     ],
+     "title": "A mantel clock made from solid wood, with a defect labelled A on the base"
+    },
+    "2b": {
+     "p": 7,
+     "box": [
+      401,
+      262,
+      528,
+      410
+     ],
+     "title": "The circular face of the clock marked out on a piece of wood"
+    },
+    "2c": {
+     "p": 8,
+     "box": [
+      389,
+      55,
+      539,
+      273
+     ],
+     "title": "The laminated top frame of the clock"
+    },
+    "2d": {
+     "p": 8,
+     "box": [
+      346,
+      357,
+      540,
+      469
+     ],
+     "title": "The former used to shape the laminate"
+    },
+    "2d-tool": {
+     "p": 8,
+     "box": [
+      406,
+      487,
+      526,
+      716
+     ],
+     "title": "The battery powered tool used to shape the former"
+    },
+    "2e": {
+     "p": 9,
+     "box": [
+      54,
+      124,
+      540,
+      596
+     ],
+     "title": "The steps used to make the laminated frame, with their descriptions"
+    },
+    "2f": {
+     "p": 9,
+     "box": [
+      228,
+      618,
+      540,
+      740
+     ],
+     "title": "The tool used to clamp the laminates in the former",
+     "h": [
+      [
+       226,
+       694,
+       330,
+       726
+      ]
+     ]
+    },
+    "2g": {
+     "p": 10,
+     "box": [
+      311,
+      56,
+      541,
+      200
+     ],
+     "title": "The laminated frame screwed to the base"
+    },
+    "2g-screw": {
+     "p": 10,
+     "box": [
+      198,
+      262,
+      447,
+      410
+     ],
+     "title": "A pozidriv screw with three parts to name"
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 27,
+   "sources": {
+    "3": {
+     "p": 11,
+     "box": [
+      319,
+      54,
+      541,
+      216
+     ],
+     "title": "A napkin holder with a carved owl logo"
+    },
+    "3c": {
+     "p": 11,
+     "box": [
+      355,
+      587,
+      540,
+      738
+     ],
+     "title": "The tool used when carving the owl"
+    },
+    "3d": {
+     "p": 12,
+     "box": [
+      370,
+      54,
+      541,
+      239
+     ],
+     "title": "A method of timber conversion"
+    },
+    "3e": {
+     "p": 13,
+     "box": [
+      242,
+      57,
+      541,
+      185
+     ],
+     "title": "A piece of wood for the front of the holder and the sheet of paper with the owl design",
+     "h": [
+      [
+       242,
+       57,
+       267,
+       72
+      ],
+      [
+       242,
+       73,
+       256,
+       87
+      ],
+      [
+       242,
+       137,
+       251,
+       151
+      ]
+     ]
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 36,
+   "sources": {
+    "4": {
+     "p": 14,
+     "box": [
+      320,
+      55,
+      541,
+      326
+     ],
+     "title": "A tablet stand made from solid wood, with its front edge moulding shown close up and labelled A",
+     "h": [
+      [
+       318,
+       236,
+       344,
+       267
+      ],
+      [
+       318,
+       307,
+       363,
+       323
+      ]
+     ]
+    },
+    "4b": {
+     "p": 14,
+     "box": [
+      344,
+      465,
+      541,
+      728
+     ],
+     "title": "Two tools for making the edge moulding"
+    },
+    "4c": {
+     "p": 15,
+     "box": [
+      306,
+      55,
+      517,
+      238
+     ],
+     "title": "A dimensioned drawing of the tablet stand"
+    },
+    "4c-list": {
+     "p": 15,
+     "box": [
+      81,
+      596,
+      542,
+      736
+     ],
+     "title": "The cutting list for the tablet stand"
+    },
+    "4d": {
+     "p": 16,
+     "box": [
+      344,
+      56,
+      541,
+      226
+     ],
+     "title": "A woodwork joint being considered to join the base"
+    },
+    "4e": {
+     "p": 17,
+     "box": [
+      276,
+      56,
+      541,
+      187
+     ],
+     "title": "A computer tablet and the tablet stand",
+     "h": [
+      [
+       274,
+       56,
+       290,
+       72
+      ],
+      [
+       274,
+       73,
+       285,
+       87
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-wood-technology-3-0",
+   "concept": "why-use-softwoods",
+   "about": "Why softwoods suit the classroom better than hardwoods.",
+   "stem": [
+    "q1"
+   ],
+   "text": [
+    "Scots pine is a softwood. Give two reasons why more softwoods should be used instead of hardwoods in the Wood Technology classroom."
+   ],
+   "sources": [
+    "1"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reasons why more softwoods should be used",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Softwood trees grow much quicker than hardwoods (quicker to replace)",
+       "Irelands climate is more suitable for softwood tree growth",
+       "Easier to work with (less waste)",
+       "Better for the environment",
+       "Reduce the use of hardwoods."
+      ],
+      "perOptionSteps": [
+       2,
+       1
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-wood-technology-3-0",
+   "concept": "softwoods-true-or-false",
+   "about": "True or false statements about softwoods.",
+   "text": [
+    "Indicate with a tick (✓) whether each of the following statements is true or false.",
+    "Softwoods are normally obtained from coniferous trees",
+    "Sitka spruce is a softwood",
+    "Softwoods are slow growing",
+    "Softwoods are normally more expensive than hardwoods"
+   ],
+   "sources": [
+    "1a-ii"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Softwoods are normally obtained from coniferous trees",
+     "marks": 1,
+     "ask": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sitka spruce is a softwood",
+     "marks": 1,
+     "ask": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Softwoods are slow growing",
+     "marks": 1,
+     "ask": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Softwoods are normally more expensive than hardwoods",
+     "marks": 1,
+     "ask": true
+    }
+   ],
+   "tick": {
+    "p": 5,
+    "says": [
+     "True",
+     "True",
+     "False",
+     "False"
+    ]
+   },
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     83,
+     286,
+     485,
+     405
+    ],
+    "alt": "The scheme’s ticked table. Softwoods are normally obtained from coniferous trees: True. Sitka spruce is a softwood: True. Softwoods are slow growing: False. Softwoods are normally more expensive than hardwoods: False."
+   },
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-wood-technology-3-0",
+   "concept": "seed-germination",
+   "about": "The parts of a germinating seed.",
+   "stem": [
+    "q1b"
+   ],
+   "text": [
+    "From the list below, identify the parts labelled A, B, and C.",
+    "Plumule",
+    "Radicle",
+    "Seed"
+   ],
+   "sources": [
+    "1b"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "identify the parts labelled A, B, and C",
+     "marks": 3,
+     "each": 1,
+     "ask": true
+    }
+   ],
+   "labels": {
+    "source": "1b",
+    "alt": "A germinating seed with three parts labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Seed",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "B",
+      "meaning": "Radicle",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "C",
+      "meaning": "Plumule",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     142,
+     440,
+     240,
+     549
+    ],
+    "alt": "The scheme’s list with the letter of each part. A: Seed. B: Radicle. C: Plumule."
+   },
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "topic": "jc-wood-technology-3-0",
+   "concept": "photosynthesis",
+   "about": "How a tree makes its food.",
+   "text": [
+    "Food for a scots pine tree is produced in its leaves by a process called photosynthesis.",
+    "Using notes and a neat freehand sketch, briefly describe the process of photosynthesis."
+   ],
+   "sources": [],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "The process of photosynthesis",
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "Roots absorb water and minerals from the soil below",
+       "The absorbed water and minerals are transported up to the leaves",
+       "Leaves take in carbon dioxide from the air",
+       "The leaves trap energy from sunlight",
+       "A chemical reaction (photosynthesis) takes place in the leaves producing glucose and oxygen",
+       "The leaves release oxygen into the air",
+       "The glucose is used by the tree for growth."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     321,
+     571,
+     473,
+     763
+    ],
+    "alt": "The scheme’s sketch of photosynthesis: the sun’s rays falling on the leaves, an arrow into the plant and an arrow out of it, and the roots in the soil."
+   },
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-i"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "pillar-drill-advantage",
+   "about": "Why use a pillar drill.",
+   "stem": [
+    "q1",
+    "q1d"
+   ],
+   "text": [
+    "Give one advantage of using the pillar drill to drill the holes."
+   ],
+   "sources": [
+    "1d"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage of using the pillar drill",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Easy to use",
+       "Workpiece can be held safely",
+       "Very accurate",
+       "Holes will be drilled at right angles (90°)",
+       "The depth can be set to ensure all holes are the same depth",
+       "Can drill different size holes.",
+       "Quicker safer."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-ii"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "parts-of-a-pillar-drill",
+   "about": "Naming the parts of a pillar drill.",
+   "stem": [
+    "q1d"
+   ],
+   "text": [
+    "Name the parts of the pillar drill labelled A, B, and C."
+   ],
+   "sources": [
+    "1d-drill"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A - On/off switch, emergency stop button",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "B – Chuck, safety guard",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "C – Table.",
+     "marks": 1
+    }
+   ],
+   "labels": {
+    "source": "1d-drill",
+    "alt": "A pillar drill with three parts labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "On/off switch, emergency stop button",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "B",
+      "meaning": "Chuck, safety guard",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "C",
+      "meaning": "Table",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-iii"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "pillar-drill-chuck",
+   "about": "What the chuck of a pillar drill does.",
+   "stem": [
+    "q1d"
+   ],
+   "text": [
+    "State the function of the part labelled B on the pillar drill."
+   ],
+   "sources": [
+    "1d-drill"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Function of the part labelled B",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "To hold the drill bit in the pillar drill",
+       "Transfer turning force to drill bit when drilling.",
+       "Prevent material flying."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "labels": {
+    "source": "1d-drill",
+    "alt": "A pillar drill with three parts labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "On/off switch, emergency stop button",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "B",
+      "meaning": "Chuck, safety guard",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "C",
+      "meaning": "Table",
+      "askedInThisQuestion": false
+     }
+    ]
+   },
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "e"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "pillar-drill-safety",
+   "about": "A safety poster for the pillar drill.",
+   "text": [
+    "In the space below, design a poster to explain any two of the specific safety precautions that should be observed when using the pillar drill to drill the holes in the boat.",
+    "On your poster include notes on each precaution."
+   ],
+   "sources": [
+    "1e"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Notes on safety precautions",
+     "group": {
+      "claimMax": 2,
+      "perOption": 4,
+      "options": [
+       "Wear correct eye protection",
+       "Ensure that the chuck guard is in position",
+       "Avoid wearing loose clothing or jewellery",
+       "Tie back long hair",
+       "Ensure the pillar drill is running at the correct speed",
+       "Ensure workpiece is clamped or held in position while drilling",
+       "Keep fingers and hands away from drill bit."
+      ]
+     },
+     "openList": true,
+     "contextNote": [
+      "Sketch of safety precautions using pillar drill"
+     ]
+    }
+   ],
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-wood-technology-3-0",
+   "concept": "wood-defects",
+   "about": "Recognising a waney edge.",
+   "stem": [
+    "q2"
+   ],
+   "text": [
+    "Identify the wood defect, labelled A, on the base of the clock as shown.",
+    "Waney edge",
+    "Broken edge"
+   ],
+   "sources": [
+    "2"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Identify the wood defect, labelled A, on the base of the clock as shown.",
+     "marks": 1,
+     "ask": true
+    }
+   ],
+   "choices": [
+    "Waney edge",
+    "Broken edge"
+   ],
+   "tick": {
+    "p": 7,
+    "says": [
+     "tick",
+     null
+    ]
+   },
+   "answerPicture": {
+    "p": 7,
+    "box": [
+     132,
+     142,
+     243,
+     210
+    ],
+    "alt": "The scheme ticks Waney edge. A: Waney edge."
+   },
+   "labels": {
+    "source": "2",
+    "alt": "A mantel clock with a defect on its base labelled A.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Waney edge",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "shaping-a-circular-piece",
+   "about": "Cutting and sanding a circle.",
+   "text": [
+    "The image shows the circular face of the clock marked-out on a piece of wood.",
+    "Describe, using notes and sketches, how you would shape the circular face of the clock.",
+    "Name any tools and machines used."
+   ],
+   "sources": [
+    "2b"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Describe, using notes and sketches, how you would shape the circular face of the clock",
+     "marks": 7,
+     "contextNote": [
+      "Cut out the circular face of the clock using a scroll saw (coping saw)",
+      "Sand the circle smooth to the circular outline using disk sander (sanding block and sand paper).",
+      "Any other appropriate step.",
+      "Tool and machine used:",
+      "Coping saw, scroll saw, band saw, sanding block, disk sander……"
+     ]
+    }
+   ],
+   "answerPicture": {
+    "p": 7,
+    "box": [
+     310,
+     267,
+     490,
+     454
+    ],
+    "alt": "The scheme’s sketches: a saw blade cutting along the marked circle, then the circle sanded to the line on a disc sander."
+   },
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "why-laminate",
+   "about": "Why laminate instead of cutting from solid wood.",
+   "text": [
+    "The top frame of the mantle clock is laminated from thin pieces of wood as shown.",
+    "Give two reasons for laminating the top frame instead of cutting it from a piece of solid wood."
+   ],
+   "sources": [
+    "2c"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reasons for laminating the top frame",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "A laminated frame is stronger than one cut from a solid piece of wood",
+       "No short grain",
+       "Less waste material produced",
+       "Grain direction on the laminates will be uniform",
+       "Easier to finish the laminate."
+      ],
+      "perOptionSteps": [
+       2,
+       1
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d-i"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "router",
+   "about": "Recognising a router.",
+   "stem": [
+    "q2d"
+   ],
+   "text": [
+    "Name the tool shown."
+   ],
+   "sources": [
+    "2d",
+    "2d-tool"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Router",
+     "marks": 1
+    }
+   ],
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d-ii"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "battery-powered-tools",
+   "about": "Why use battery powered tools.",
+   "stem": [
+    "q2d"
+   ],
+   "text": [
+    "Give one advantage of using battery powered tools."
+   ],
+   "sources": [
+    "2d-tool"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage of using battery powered tools",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Very portable and mobile to use",
+       "Do not require a power source when in use",
+       "No risk of cutting power cords",
+       "Safer to use.",
+       "Easier to use."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "e"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "laminating-steps",
+   "about": "The steps in laminating a curved frame.",
+   "text": [
+    "The images on the left below show some of the steps used to make the laminated frame for the mantel clock. Shown on the right is the description of each step.",
+    "Match each of the steps shown on the left with the correct description on the right.",
+    "The first step is completed for you."
+   ],
+   "sources": [
+    "2e"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Match each of the steps shown on the left with the correct description on the right.",
+     "marks": 3,
+     "each": 1,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     83,
+     107,
+     475,
+     485
+    ],
+    "alt": "The scheme’s matched steps. The first picture, the former, is matched for you to: Cut and prepare a former to the required shape for the laminated frame. The glue bottle on the laminates: Apply adhesive between the laminates. The thin strips of wood: Cut thin strips of wood (laminates) to the required thickness and length. The laminates clamped in the former: Place the laminates into the former and clamp securely to form the curved shape."
+   },
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "f"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "sash-clamp",
+   "about": "Recognising a sash clamp.",
+   "text": [
+    "Name the tool shown, used to clamp the laminates in the former."
+   ],
+   "sources": [
+    "2f"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "(Sash/Bar/Framing) Clamp",
+     "marks": 1
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "g-i"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "parts-of-a-screw",
+   "about": "Naming the parts of a screw.",
+   "stem": [
+    "q2g"
+   ],
+   "text": [
+    "The image below shows a pozidriv screw which is used in the assembly of the clock.",
+    "From the following list, identify each part of the screw.",
+    "Thread, Head, Tip"
+   ],
+   "sources": [
+    "2g",
+    "2g-screw"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "identify each part of the screw",
+     "marks": 3,
+     "each": 1,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     164,
+     613,
+     422,
+     763
+    ],
+    "alt": "The scheme’s labelled screw. The top part: Head. The middle part: Thread. The bottom part: Tip."
+   },
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "g-ii"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "pozidriv-screws",
+   "about": "Why use a pozidriv screw.",
+   "stem": [
+    "q2g"
+   ],
+   "text": [
+    "Give one advantage of using a pozidriv screw to assemble the clock."
+   ],
+   "sources": [
+    "2g-screw"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage of using a pozidriv screw",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Better grip with screwdriver",
+       "Reduced slippage when inserting or removing a screw",
+       "Greater torque possible."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "h"
+   ],
+   "topic": "jc-wood-technology-3-0",
+   "concept": "why-apply-a-surface-finish",
+   "about": "Why wood needs a surface finish.",
+   "stem": [
+    "q2"
+   ],
+   "text": [
+    "Give two reasons why it is necessary to apply a surface finish to the clock."
+   ],
+   "sources": [
+    "2"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reasons for applying a surface finish",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "To improve the appearance",
+       "Protect the surface of the wood",
+       "Prevent the decay of the wood",
+       "Resist mositure damage to the wood."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "relief-carving",
+   "about": "Recognising relief carving.",
+   "stem": [
+    "q3"
+   ],
+   "text": [
+    "Name this method of carving."
+   ],
+   "sources": [
+    "3"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Relief carving",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "carving-methods",
+   "about": "Other methods of carving.",
+   "text": [
+    "Name one other method of carving."
+   ],
+   "sources": [],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "One other method of carving",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Incised carving",
+       "Chip carving",
+       "Sculpture, 3D carving, carving in the round",
+       "Whittling."
+      ]
+     }
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-wood-technology-3-0",
+   "concept": "native-irish-hardwoods",
+   "about": "Choosing a native Irish hardwood.",
+   "stem": [
+    "q3"
+   ],
+   "text": [
+    "Suggest a suitable native Irish hardwood for the napkin holder.",
+    "Give one reason for your choice of hardwood."
+   ],
+   "sources": [],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Suitable Native Hardwood",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Lime",
+       "oak",
+       "ash",
+       "beech",
+       "sycamore",
+       "cherry"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Reason: Any suitable reason related to chosen wood.",
+     "marks": 1
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "mallet",
+   "about": "Recognising a carver’s mallet.",
+   "text": [
+    "Name the tool shown, used when carving the owl."
+   ],
+   "sources": [
+    "3c"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Mallet",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d-i"
+   ],
+   "topic": "jc-wood-technology-3-0",
+   "concept": "timber-conversion",
+   "about": "Recognising quarter sawing.",
+   "stem": [
+    "q3d",
+    "q3di"
+   ],
+   "text": [
+    "Name this method."
+   ],
+   "sources": [
+    "3d"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Radial sawing, quarter sawing, rift.",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d-ii"
+   ],
+   "topic": "jc-wood-technology-3-0",
+   "concept": "quarter-sawing-pros-cons",
+   "about": "For and against quarter sawing.",
+   "stem": [
+    "q3d",
+    "q3di"
+   ],
+   "text": [
+    "Give one advantage and one disadvantage of this method of conversion."
+   ],
+   "sources": [
+    "3d"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Produces very stable boards",
+       "less shrinkage of boards",
+       "produces attractive silver grain pattern",
+       "boards produced wear more evenly"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Disadvantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "More waste produced",
+       "more handling of the log required when cutting the boards",
+       "more labour involved",
+       "expensive method of conversion",
+       "narrow boards produced",
+       "heart and sapwood mixed"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d-iii"
+   ],
+   "topic": "jc-wood-technology-3-0",
+   "concept": "timber-conversion-methods",
+   "about": "Another way to convert a log.",
+   "stem": [
+    "q3d"
+   ],
+   "text": [
+    "Name and sketch one other timber conversion method."
+   ],
+   "sources": [],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name of one other timber conversion method",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Through and through sawing",
+       "Tangental sawing."
+      ]
+     }
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "sketch one other timber conversion method",
+     "marks": 4,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 11,
+    "box": [
+     327,
+     107,
+     467,
+     254
+    ],
+    "alt": "The scheme’s sketch of through and through sawing: parallel cuts straight across the log."
+   },
+   "schemePages": [
+    11
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "e"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "transferring-a-design",
+   "about": "Transferring a design onto wood.",
+   "text": [
+    "The image shows a piece of wood for the front of the holder and a sheet of paper with the owl design.",
+    "Describe, using notes and neat freehand sketches, two of the steps required to transfer the owl outline from the sheet of paper to the piece of wood."
+   ],
+   "sources": [
+    "3e"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Two of the steps required to transfer the owl outline from the sheet of paper to the piece of wood",
+     "group": {
+      "claimMax": 2,
+      "perOption": 4,
+      "options": [
+       "Tape the drawing to one edge of the wood",
+       "Insert a sheet of carbon paper underneath the drawing",
+       "Trace over the design",
+       "Check all lines are visible on the wood before removing sheets."
+      ]
+     },
+     "route": "a"
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Two of the steps required to transfer the owl outline from the sheet of paper to the piece of wood",
+     "group": {
+      "claimMax": 2,
+      "perOption": 4,
+      "options": [
+       "Cut around drawing",
+       "Tape this template to the wood",
+       "Trace around the template with a pencil",
+       "Sketch in missing parts as accurately as possible."
+      ]
+     },
+     "route": "b"
+    }
+   ],
+   "answerPicture": {
+    "p": 11,
+    "box": [
+     316,
+     281,
+     483,
+     548
+    ],
+    "alt": "The scheme’s sketches of the two ways: tracing over carbon paper, and tracing around a cut-out template."
+   },
+   "schemePages": [
+    11
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "edge-mouldings",
+   "about": "Recognising a chamfer.",
+   "stem": [
+    "q4",
+    "q4a"
+   ],
+   "text": [
+    "Name the edge moulding."
+   ],
+   "sources": [
+    "4"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Chamfer",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    12
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "why-add-a-moulding",
+   "about": "Why add an edge moulding.",
+   "stem": [
+    "q4a"
+   ],
+   "text": [
+    "Give one reason to add this moulding to the stand."
+   ],
+   "sources": [
+    "4"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reason to add this moulding",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "To enhance the appearance of the stand",
+       "Remove sharp edges."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    12
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "shaping-a-chamfer",
+   "about": "Tools for shaping a chamfer.",
+   "stem": [
+    "q4b"
+   ],
+   "text": [
+    "State the correct name for each of the tools below and give one advantage of using each tool to make the edge moulding."
+   ],
+   "sources": [
+    "4b"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "(Smoothing) Plane",
+     "marks": 3,
+     "contextNote": [
+      "Advantage: Easy to use, two handles make it safe to use, creates a very accurate chamfer, depth of the cut can be adjusted.…"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "(Bevel edge) chisel",
+     "marks": 3,
+     "contextNote": [
+      "Advantage: Easily accessible, does not require any setup to use, less expensive to purchase…."
+     ]
+    }
+   ],
+   "schemePages": [
+    12
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-wood-technology-2-0",
+   "concept": "sketching-a-plan",
+   "about": "Sketching the plan of a stand.",
+   "stem": [
+    "q4c"
+   ],
+   "text": [
+    "In the space below, draw a neat freehand sketch of the plan of the stand."
+   ],
+   "sources": [
+    "4c"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "draw a neat freehand sketch of the plan of the stand",
+     "marks": 4,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 12,
+    "box": [
+     328,
+     449,
+     470,
+     612
+    ],
+    "alt": "The scheme’s sketch of the plan of the stand: the two bases, the tablet support in the middle and the two dowels."
+   },
+   "schemePages": [
+    12
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "cutting-list",
+   "about": "Completing a cutting list.",
+   "stem": [
+    "q4c"
+   ],
+   "text": [
+    "Complete the cutting list for the given tablet stand in the table below."
+   ],
+   "sources": [
+    "4c",
+    "4c-list"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Complete the cutting list for the given tablet stand in the table below.",
+     "marks": 3,
+     "each": 1,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 12,
+    "box": [
+     88,
+     632,
+     482,
+     762
+    ],
+    "alt": "The scheme’s completed cutting list. Vertical base length 184. Horizontal base length 158. Dowels quantity 2."
+   },
+   "schemePages": [
+    12
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d-i"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "halving-joint",
+   "about": "Recognising a halving joint.",
+   "stem": [
+    "q4d"
+   ],
+   "text": [
+    "Name the joint shown."
+   ],
+   "sources": [
+    "4d"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "T-halving, lap halving joint",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    13
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d-ii"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "halving-joint-pros-cons",
+   "about": "For and against a halving joint.",
+   "stem": [
+    "q4d"
+   ],
+   "text": [
+    "Give one advantage and one disadvantage of using the joint, shown above."
+   ],
+   "sources": [
+    "4d"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Very easy to make",
+       "large gluing area",
+       "easy to process using hand tools",
+       "easy to assemble",
+       "quick"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Disadvantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Not a strong joint",
+       "usually require glue/screws",
+       "requires a lot of accuracy to make",
+       "slow"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    13
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d-iii"
+   ],
+   "topic": "jc-wood-technology-1-0",
+   "concept": "frame-joints",
+   "about": "Another joint for the base.",
+   "stem": [
+    "q4d"
+   ],
+   "text": [
+    "Name and sketch one other possible joint that could be used to join the base."
+   ],
+   "sources": [
+    "4d"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name of one other possible joint",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Bridle joint",
+       "mortise and tenon joint",
+       "dovetail joint",
+       "dowel joint",
+       "biscuit",
+       "domino",
+       "slot/capped/countersunk screws"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "sketch one other possible joint that could be used to join the base",
+     "marks": 4,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 13,
+    "box": [
+     307,
+     341,
+     489,
+     497
+    ],
+    "alt": "The scheme’s sketch of another joint for the base."
+   },
+   "schemePages": [
+    13
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e"
+   ],
+   "topic": "jc-wood-technology-2-0",
+   "concept": "designing-an-adjustable-stand",
+   "about": "Designing a stand with an adjustable angle.",
+   "text": [
+    "This tablet stand does not allow the angle of the tablet to be adjusted when in use.",
+    "Using a neat freehand sketch with annotations to communicate your idea, design a tablet stand that will allow the viewing angle of the computer tablet to be adjusted when in use."
+   ],
+   "sources": [
+    "4e"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation of design solution",
+     "marks": 8,
+     "steps": [
+      0,
+      2,
+      4,
+      6,
+      8
+     ],
+     "contextNote": [
+      "1. Basic unit/box without any consideration for allowing the viewing angle of the computer tablet be adjusted - sketch only (2 marks)",
+      "2. Fair attempt to hold the computer tablet and include a facility to adjust the viewing angle, suitable stand/unit - to include annotations (4 marks)",
+      "3. Good well sketched design, showing some innovation and creativity which includes a facility to adjust the viewing angle of the computer tablet when in use – to include annotations (6 marks)",
+      "4. An Exceptional quality design sketch of the tablet stand, showing original innovation and creativity which includes a facility to adjust the viewing angle of the computer tablet when in use. The sketch must be rendered or shaded and include annotations (8 marks)"
+     ]
+    }
+   ],
+   "schemePages": [
+    13
+   ]
+  }
+ ]
+}

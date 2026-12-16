@@ -33,6 +33,7 @@ const edges: Record<string, { edges: Record<string, number>; fills: boolean }> =
 
 // The scheme's total for each question, as it prints them ("Question 1 Total 34 marks").
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2025: { cards: 35, questions: [31, 26, 27, 36] },
   2026: { cards: 36, questions: [34, 31, 33, 22] },
 };
 
@@ -54,23 +55,35 @@ describe('Junior Cycle Wood Technology deck', () => {
     });
   }
 
-  // 2026 has no joined parts: every later part leans only on printed pictures and lead-ins, which its card carries.
+  // 2025 and 2026 have no joined parts: every later part leans only on printed pictures and lead-ins, which its card
+  // carries.
   it('ids and citations name one printed part each', () => {
     for (const card of authored) {
-      expect(card.id, card.id).toMatch(/^jc-wood-technology-\d{4}-cl-q[1-4](?:-[a-f])?(?:-[iv]+)?$/);
-      expect(card.questionRef, card.id).toMatch(/^\d{4} CL Q[1-4](?:\([a-f]\))?(?:\([iv]+\))?$/);
+      expect(card.id, card.id).toMatch(/^jc-wood-technology-\d{4}-cl-q[1-4](?:-[a-h])?(?:-[iv]+)?$/);
+      expect(card.questionRef, card.id).toMatch(/^\d{4} CL Q[1-4](?:\([a-h]\))?(?:\([iv]+\))?$/);
     }
   });
 
   it('a printed choice is offered as printed', () => {
     const choices = Object.fromEntries(authored.filter(card => card.questionChoices).map(card => [card.id, card.questionChoices]));
-    expect(choices).toEqual({ 'jc-wood-technology-2026-cl-q4-a': ['Intarsia', 'Laminating'] });
+    expect(choices).toEqual({
+      'jc-wood-technology-2025-cl-q2-a': ['Waney edge', 'Broken edge'],
+      'jc-wood-technology-2026-cl-q4-a': ['Intarsia', 'Laminating'],
+    });
+  });
+
+  // 2025 Q2(a): the scheme ticks its answer inside its picture and prints no words for it, so the choices are the
+  // paper's buttons and the answer is the scheme's ticked box, whose description names the ticked line.
+  it('a choice the scheme ticks in a picture is answered by that picture', () => {
+    const card = authored.find(c => c.id === 'jc-wood-technology-2025-cl-q2-a')!;
+    expect(figures[card.figureKey!]?.alt).toMatch(/ticks Waney edge\./);
   });
 
   // The scheme prints its ticks only in a picture, so the table is the card's ask and the answer is the scheme's own
   // ticked table, after the reveal; the builder reads each tick and the picture's description names it.
   it('a tick table the scheme ticks in a picture is answered by that picture', () => {
     const said: Record<string, RegExp> = {
+      'jc-wood-technology-2025-cl-q1-a-ii': /trees: True\..*softwood: True\..*growing: False\..*hardwoods: False\.$/,
       'jc-wood-technology-2026-cl-q1-a-i': /: Hardwoods\..*: Hardwoods\..*: Softwoods\.$/,
       'jc-wood-technology-2026-cl-q2-d-i': /plastic: False\..*reshaped: True\..*environment: True\.$/,
     };
@@ -84,7 +97,7 @@ describe('Junior Cycle Wood Technology deck', () => {
   // The scheme's own sketch or table is the answer: it is drawn only after the reveal.
   it("the scheme's picture is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
-    expect(keyed).toHaveLength(9);
+    expect(keyed).toHaveLength(21);
     for (const card of keyed) {
       const figure = figures[card.figureKey!];
       expect(figure, card.id).toBeDefined();
@@ -98,7 +111,10 @@ describe('Junior Cycle Wood Technology deck', () => {
   // letter's meaning is the scheme's.
   it('a lettered picture is the paper\'s, with every letter it shows', () => {
     const lettered = authored.filter(card => card.questionFigureKey);
-    expect(lettered.map(card => card.id.replace(`${SUBJECT}-2026-cl-`, ''))).toEqual(['q1-b-i', 'q1-b-ii', 'q1-d-i', 'q2-b-ii', 'q4-d-iv']);
+    expect(lettered.map(card => card.id.replace(`${SUBJECT}-`, '')).sort()).toEqual([
+      '2025-cl-q1-b', '2025-cl-q1-d-ii', '2025-cl-q1-d-iii', '2025-cl-q2-a',
+      '2026-cl-q1-b-i', '2026-cl-q1-b-ii', '2026-cl-q1-d-i', '2026-cl-q2-b-ii', '2026-cl-q4-d-iv',
+    ]);
     for (const card of lettered) {
       const figure = figures[card.questionFigureKey!];
       expect(figure, card.id).toBeDefined();

@@ -1,4 +1,218 @@
 {
+ "jc-wood-technology-2025-CL-paper-q1-b": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-paper-q1-b.png",
+  "md5": "3194544e89c5416e7c328fb9c940b3d4",
+  "alt": "A germinating seed with three parts labelled A, B and C.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q1(b)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level examination paper — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-paper-q1-d-ii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-paper-q1-d-ii.png",
+  "md5": "d3c4cb7f31edf0a93099d3b4f60c8545",
+  "alt": "A pillar drill with three parts labelled A, B and C.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q1(d)(ii)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level examination paper — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-paper-q1-d-iii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-paper-q1-d-iii.png",
+  "md5": "d3c4cb7f31edf0a93099d3b4f60c8545",
+  "alt": "A pillar drill with three parts labelled A, B and C.",
+  "lettersVisible": [
+   "A",
+   "B",
+   "C"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q1(d)(iii)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level examination paper — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-paper-q2-a": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-paper-q2-a.png",
+  "md5": "cb7f2000d656e577fc2c9af7ba8885af",
+  "alt": "A mantel clock with a defect on its base labelled A.",
+  "lettersVisible": [
+   "A"
+  ],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q2(a)",
+  "year": 2025,
+  "level": "common",
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level examination paper — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-scheme-q1-a-ii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q1-a-ii.png",
+  "md5": "4b993ea0be10d4632796357165b1516e",
+  "alt": "The scheme’s ticked table. Softwoods are normally obtained from coniferous trees: True. Sitka spruce is a softwood: True. Softwoods are slow growing: False. Softwoods are normally more expensive than hardwoods: False.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q1(a)(ii)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 5,
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-scheme-q1-b": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q1-b.png",
+  "md5": "e72a0895a52b67c50ee56a46ed36fa96",
+  "alt": "The scheme’s list with the letter of each part. A: Seed. B: Radicle. C: Plumule.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q1(b)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 5,
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-scheme-q1-c": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q1-c.png",
+  "md5": "ba8afe455e41d18a4b162f04d5f4f048",
+  "alt": "The scheme’s sketch of photosynthesis: the sun’s rays falling on the leaves, an arrow into the plant and an arrow out of it, and the roots in the soil.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q1(c)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 5,
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-scheme-q2-a": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q2-a.png",
+  "md5": "ffdce575799dfd8e65f760dfc753530e",
+  "alt": "The scheme ticks Waney edge. A: Waney edge.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q2(a)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 7,
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-scheme-q2-b": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q2-b.png",
+  "md5": "345697aaabec2a47d07e26b3dc4870c6",
+  "alt": "The scheme’s sketches: a saw blade cutting along the marked circle, then the circle sanded to the line on a disc sander.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q2(b)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 7,
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-scheme-q2-e": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q2-e.png",
+  "md5": "eaafeb58517d3099a732cc180b1d8d9f",
+  "alt": "The scheme’s matched steps. The first picture, the former, is matched for you to: Cut and prepare a former to the required shape for the laminated frame. The glue bottle on the laminates: Apply adhesive between the laminates. The thin strips of wood: Cut thin strips of wood (laminates) to the required thickness and length. The laminates clamped in the former: Place the laminates into the former and clamp securely to form the curved shape.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q2(e)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 8,
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-scheme-q2-g-i": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q2-g-i.png",
+  "md5": "1ef6be4b713f3dd51d1742d03a833d04",
+  "alt": "The scheme’s labelled screw. The top part: Head. The middle part: Thread. The bottom part: Tip.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q2(g)(i)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 8,
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-scheme-q3-d-iii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q3-d-iii.png",
+  "md5": "f4ecb3214d7c7811c88296232771ba85",
+  "alt": "The scheme’s sketch of through and through sawing: parallel cuts straight across the log.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q3(d)(iii)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 11,
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-scheme-q3-e": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q3-e.png",
+  "md5": "084aad46ba8e52f5a3cf34ceb67a44c8",
+  "alt": "The scheme’s sketches of the two ways: tracing over carbon paper, and tracing around a cut-out template.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q3(e)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 11,
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-scheme-q4-c-i": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q4-c-i.png",
+  "md5": "8e74786833cb391a7657438f34c8ff75",
+  "alt": "The scheme’s sketch of the plan of the stand: the two bases, the tablet support in the middle and the two dowels.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q4(c)(i)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 12,
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-scheme-q4-c-ii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q4-c-ii.png",
+  "md5": "ffca6221a71ee4fc1394f10c7bf50862",
+  "alt": "The scheme’s completed cutting list. Vertical base length 184. Horizontal base length 158. Dowels quantity 2.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q4(c)(ii)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 12,
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-wood-technology-2025-CL-scheme-q4-d-iii": {
+  "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q4-d-iii.png",
+  "md5": "e853e5ab525c2582bdbc343a381bd737",
+  "alt": "The scheme’s sketch of another joint for the base.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q4(d)(iii)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 13,
+  "attribution": "SEC Junior Cycle Wood Technology 2025 Common Level marking scheme — © State Examinations Commission"
+ },
  "jc-wood-technology-2026-CL-paper-q1-b-i": {
   "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2026-CL-paper-q1-b-i.png",
   "md5": "21bd870952192d779ca830685f2c1aaf",
