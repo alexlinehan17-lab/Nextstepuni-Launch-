@@ -20,6 +20,7 @@ A part is named by its letter and numeral ("b-i"); a Section A question has
 neither (""). A true-or-false table is checked against the ticks the scheme
 prints (read off the scheme's page by position, never typed).
 """
+import hashlib
 import json
 import os
 import re
@@ -35,6 +36,7 @@ DECK = os.path.join(ROOT, 'scripts/markbank/authored/jc-home-economics.json')
 FILINGS = os.path.join(ROOT, 'scripts/atlas-model/filings/jc-home-economics.json')
 TAGS = os.path.join(ROOT, 'scripts/paper-trail/topic-tags/tags/jc-home-economics.json')
 BUILT = os.path.join(ROOT, 'components/MarkBank/cards/jc-home-economics/common.ts')
+FIGURES = os.path.join(ROOT, 'components/MarkBank/figures-jc-home-economics.json')
 SITTINGS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'jc-home-economics-sittings')
 PAGE_W, PAGE_H = 595.28, 841.89
 SEP = ' — '
@@ -133,7 +135,13 @@ def make_row(spec, ids):
     # such a row takes no `steps` (desk, 16 Dec 2026).
     steps = spec.get('steps')
     if spec.get('slide'):
-        each = [steps if steps else list(range(m + 1)) for m in spec['slide']]
+        # One list of steps for every point, or one list a point where the scheme grades them apart
+        # ("2 @ 3 marks graded (3:1:0), 1 @ 2 marks graded (2:1:0)": 2023 Q2 and Q7).
+        if steps and isinstance(steps[0], list):
+            assert len(steps) == len(spec['slide']), spec['verbatim']
+            each = [list(s) for s in steps]
+        else:
+            each = [steps if steps else list(range(m + 1)) for m in spec['slide']]
         sums = {0}
         for marks in each:
             sums = {s + m for s in sums for m in marks}
@@ -238,8 +246,14 @@ def build(year):
         if given and spec.get('ticks'):
             heads, ticks, srows = scheme_ticks(year, spec['ticks'])
             for statement, answer in given:
-                key = norm(' '.join(statement.split()[:4]))
-                ys = [y for t, y in srows if key in t]
+                # The statement's longest opening (three words at least) that one scheme line carries: the
+                # scheme may reword the paper's statement after it (2023 Q9: "helps us absorb" for "helps to absorb").
+                words, ys = statement.split(), []
+                for n in range(len(words), 2, -1):
+                    key = norm(' '.join(words[:n]))
+                    ys = [y for t, y in srows if key in t]
+                    if len(ys) == 1:
+                        break
                 near = [x for x, y in ticks if ys and abs(y - ys[0]) <= 10]
                 said = min(heads, key=lambda h: abs(heads[h] - near[0])) if len(ys) == 1 and len(near) == 1 else None
                 if said != answer:
@@ -280,6 +294,10 @@ def build(year):
                      'schemePages': spec['schemePages']})
         if spec.get('also'):
             card['additionalTopicIds'] = spec['also']
+        if spec.get('answerPicture'):
+            # The scheme's answer is a drawing (2023 Q8: the words placed on the digestive system): its own
+            # print, shown after the reveal (components/MarkBank/figures-jc-home-economics.json).
+            card['figureKey'] = answer_key(year, q, parts)
         gates = ['paper-text-lift', 'scheme-text-lift', 'printed-tariff']
         if len(parts) > 1:
             gates += ['wording-join', 'parts-joined']
@@ -342,6 +360,31 @@ def update_filings(year, cards):
     return fil
 
 
+def answer_key(year, q, parts):
+    return f'{SUBJECT}-{year}-CL-scheme-q{q}' + (f'-{"-".join(parts)}' if parts else '')
+
+
+def answer_pictures(year, sit):
+    """Crop each answer picture from the scheme page and record it in the subject's figure manifest."""
+    manifest = json.load(open(FIGURES)) if os.path.exists(FIGURES) else {}
+    manifest = {k: v for k, v in manifest.items() if v.get('year') != year}
+    with fitz.open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl.pdf')) as doc:
+        for spec in sit['cards']:
+            pic = spec.get('answerPicture')
+            if not pic:
+                continue
+            key = answer_key(year, spec['q'], spec['parts'])
+            rel = f'exam-figures/{SUBJECT}/markbank/{key}.png'
+            os.makedirs(os.path.join(ROOT, 'public', os.path.dirname(rel)), exist_ok=True)
+            doc[pic['p'] - 1].get_pixmap(dpi=144, clip=fitz.Rect(*pic['box'])).save(os.path.join(ROOT, 'public', rel))
+            md5 = hashlib.md5(open(os.path.join(ROOT, 'public', rel), 'rb').read()).hexdigest()
+            manifest[key] = {'src': '/' + rel, 'md5': md5, 'alt': pic['alt'], 'solution': True, 'lettersVisible': [],
+                             'labelMeanings': [], 'questionRef': card_ref(year, spec['q'], spec['parts']), 'year': year,
+                             'level': 'common', 'schemePage': pic['p'],
+                             'attribution': f'SEC Junior Cycle Home Economics {year} Common Level marking scheme — © State Examinations Commission'}
+    return dict(sorted(manifest.items()))
+
+
 def dump(obj):
     return json.dumps(obj, ensure_ascii=False, indent=1) + '\n'
 
@@ -357,7 +400,10 @@ def main():
     old = json.load(open(DECK)) if os.path.exists(DECK) else []
     deck = sorted([c for c in old if c['year'] != year] + cards, key=lambda c: (-c['year'], c['id']))
     filings, tags = update_filings(year, cards), update_tags(year, cards)
-    for path, obj in ((DECK, deck), (FILINGS, filings), (TAGS, tags)):
+    writes = [(DECK, deck), (FILINGS, filings), (TAGS, tags)]
+    if any(spec.get('answerPicture') for spec in sit['cards']) or os.path.exists(FIGURES):
+        writes.append((FIGURES, answer_pictures(year, sit)))
+    for path, obj in writes:
         with open(path, 'w') as f:
             f.write(dump(obj) if path != TAGS else dump(obj).rstrip('\n'))
     print('wrote', os.path.relpath(DECK, ROOT), os.path.relpath(FILINGS, ROOT), os.path.relpath(TAGS, ROOT))

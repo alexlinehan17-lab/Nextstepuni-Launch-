@@ -11,6 +11,7 @@
  * pins what it wrote, so a sitting that loses a part or a mark fails here.
  */
 import { describe, expect, it } from 'vitest';
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
@@ -26,6 +27,7 @@ const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filin
 
 // The scheme's total for each question, as it prints them.
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2023: { cards: 30, questions: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 80, 80, 80] },
   2024: { cards: 35, questions: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 80, 80, 80] },
   2025: { cards: 32, questions: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 80, 80, 80] },
   2026: { cards: 32, questions: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 80, 80, 80] },
@@ -92,6 +94,22 @@ describe('Junior Cycle Home Economics deck', () => {
     for (const key of shown) {
       expect(edges[key], `${key}: run scripts/markbank/authoring/jc_home_economics_edges.py`).toBeDefined();
       expect(edges[key].fills || Object.keys(edges[key].edges).length === 0, `${key}: ${JSON.stringify(edges[key].edges)}`).toBe(true);
+    }
+  });
+
+  // 2023 Q8 is answered by writing four words into a drawing's boxes; the scheme answers with the filled drawing,
+  // which the card shows only once the answer is revealed (jc_home_economics_cards.py answer_pictures).
+  it("a scheme's answer picture is the file its manifest names, held back until the answer is shown", async () => {
+    const built = await loadCards('jc-home-economics', 'common');
+    const figures: Record<string, { src: string; md5: string; solution?: boolean }> = JSON.parse(
+      readFileSync(resolve(ROOT, 'components/MarkBank/figures-jc-home-economics.json'), 'utf8'));
+    const withFigure = built.filter(card => 'figure' in card && card.figure);
+    expect(withFigure.map(card => card.id)).toEqual(['jc-home-economics-2023-cl-q8']);
+    expect(Object.keys(figures)).toEqual(['jc-home-economics-2023-CL-scheme-q8']);
+    for (const [key, figure] of Object.entries(figures)) {
+      expect(figure.solution, key).toBe(true);
+      const bytes = readFileSync(resolve(ROOT, 'public', figure.src.replace(/^\//, '')));
+      expect(createHash('md5').update(bytes).digest('hex'), key).toBe(figure.md5);
     }
   });
 

@@ -37,7 +37,11 @@ ROMAN = re.compile(r'^\((i|ii|iii|iv|v|vi)\)\s*(.*)$')
 COVER_TOTAL = re.compile(r'\b(\d{3}) marks\b')
 SECTION = re.compile(r'^(Section [AB]|\d{2,3} marks|Answer all questions\.)$')
 LEFT = 70             # heads and part letters sit at x 50-64
-ROMAN_X = (76, 92)    # romans sit at x = 85 (78 for a lone "(i)" in 2025)
+ROMAN_X = (76, 92)
+# 2023 Q12(d) sets its letter and first roman on one line ("(d) (i)", bold, at x 85) and its
+# second roman further in, under the first one's ask (x 113). Read only under a letter set that way.
+LETTER_ROMAN = re.compile(r'^\(([a-h])\)\s*\((i|ii|iii|iv|v|vi)\)\s*(.*)$')
+SET_IN_ROMAN_X = (108, 118)    # romans sit at x = 85 (78 for a lone "(i)" in 2025)
 LABEL_X = (88, 100)   # answer-space labels and table rows
 ASK_MAX_X = 145       # an introduction beside a head starts at x 135-142
 FOOTER_Y = 775
@@ -96,6 +100,7 @@ def summary(year, level=LEVEL):
     """{'questions': [{'n', 'page'}], 'leaves': [{'q', 'label', 'roman', 'page', 'text', 'stem'}], 'total'}."""
     nodes, order = {}, []
     q = letter = roman = None
+    set_in = False
     questions = []
 
     def node(key, pno):
@@ -111,23 +116,31 @@ def summary(year, level=LEVEL):
             n = int(HEAD.match(text).group(1))
             if n != (q or 0) + 1:
                 raise AssertionError(f'{SUBJECT} {year}: Question {n} follows Question {q}')
-            q, letter, roman = n, None, None
+            q, letter, roman, set_in = n, None, None, False
             questions.append({'n': n, 'page': pno})
             node((q, None, None), pno)
             continue
         if q is None:
             continue
+        m = LETTER_ROMAN.match(text)
+        if bold and ROMAN_X[0] <= x <= ROMAN_X[1] and m:
+            letter, roman, set_in = m.group(1), m.group(2), True
+            node((q, letter, None), pno)
+            node((q, letter, roman), pno)
+            if m.group(3):
+                nodes[(q, letter, roman)]['text'].append(m.group(3))
+            continue
         m = LETTER.match(text)
         if bold and x < LEFT and m:
             if m.group(1) != letter:
-                letter, roman = m.group(1), None
+                letter, roman, set_in = m.group(1), None, False
                 node((q, letter, None), pno)
             rest = m.group(2)
             if rest:
                 nodes[(q, letter, roman)]['text'].append(rest)
             continue
         m = ROMAN.match(text)
-        if bold and ROMAN_X[0] <= x <= ROMAN_X[1] and m:   # under a letter, or straight under the question (2024 Q9)
+        if bold and m and (ROMAN_X[0] <= x <= ROMAN_X[1] or set_in and SET_IN_ROMAN_X[0] <= x <= SET_IN_ROMAN_X[1]):   # under a letter, or straight under the question (2024 Q9)
             roman = m.group(1)
             node((q, letter, roman), pno)
             if m.group(2):

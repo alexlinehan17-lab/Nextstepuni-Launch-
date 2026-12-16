@@ -1844,4 +1844,688 @@ export const CARDS: SecCard[] = [
     { id: "3-correct-sources", kind: "criterion", verbatim: "3 correct sources", marks: 3, contextNote: "Red meat, eggs, whole cereals, green vegetables, iron fortified breakfast cereals, etc.", permittedMarks: [0,1,2,3], parts: [{"id":"source-1","verbatim":"Source 1","marks":1,"permittedMarks":[0,1]},{"id":"source-2","verbatim":"Source 2","marks":1,"permittedMarks":[0,1]},{"id":"source-3","verbatim":"Source 3","marks":1,"permittedMarks":[0,1]}] },
     ],
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q1", topicId: "jc-home-economics-2-4", conceptId: "jc-home-economics-identify-different-way-garnishing-decorating-each",
+    section: "Q1", questionRef: "2023 CL Q1",
+    questionText: "Identify a different way of garnishing or decorating each of the dishes listed below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "fruit-smoothie", kind: "criterion", verbatim: "Fruit smoothie — mint leaf, prepared fruit garnish, umbrella, etc.", marks: 2, permittedMarks: [0,1,2] },
+    { id: "vegetable-soup", kind: "criterion", verbatim: "Vegetable soup — croutons, chopped herbs, vegetables julienne, swirl of cream, grated cheese, etc.", marks: 2, permittedMarks: [0,1,2] },
+    { id: "fish-pie", kind: "criterion", verbatim: "Fish pie — lemon wedge, sliced tomato/cucumber, basil leaf, sprig of parsley, chopped herbs, etc.", marks: 2, permittedMarks: [0,1,2] },
+    { id: "chocolate-brownies", kind: "criterion", verbatim: "Chocolate brownies — sieved icing sugar/cocoa powder, prepared fruit garnish, piped cream/butter icing, drizzle glacé icing, sugar-based decoration, moulded almond/fondant icing, doyley, fringed paper cases, etc.", marks: 2, permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Dishes",
+          "title": "Dishes: the table printed with Question 1",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.134,
+                            0.196,
+                            0.909,
+                            0.359
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q10", topicId: "jc-home-economics-3-2", conceptId: "jc-home-economics-responsibility-each-family-members",
+    section: "Q10", questionRef: "2023 CL Q10",
+    questionText: "Describe one responsibility of each of the following family members.\nResponsibility of a parent\nResponsibility of a teenager",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "responsibility-parent", kind: "criterion", verbatim: "Responsibility of a parent", marks: 4, contextNote: "to ensure that the physical needs of children are met/children have adequate clothing/healthy diets etc.\nto pay bills/rent/mortgage/provide financially/meet the economic needs of children,\nto pass on norms/values /language/traditions/meet the socialisation needs of children,\nto love/support/encourage/meet the emotional need of children,\nto provide a stimulating environment/encourage learning/primary educators/provide books/place to study/meet the intellectual needs of children,\nset a good example in the community /volunteer in sports clubs/tidy towns/community groups, be environmentally responsible/recycle/use energy efficiently, etc.", permittedMarks: [0,2,4] },
+    { id: "responsibility-teenager", kind: "criterion", verbatim: "Responsibility of a teenager", marks: 4, contextNote: "help out at home/do chores, work well in school/do homework responsibly, interact with and look after siblings, maintain/take care of own possessions, be kind to grandparents, be responsible with money/own earnings, follow the rules/avoid risk taking behaviour, be environmentally responsible/recycle/use energy efficiently, etc. show respect to parents/teachers/those in authority, etc.", permittedMarks: [0,2,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q11-a", topicId: "jc-home-economics-3-6", conceptId: "jc-home-economics-room-planning-guidelines-miller-family-should",
+    section: "Q11", questionRef: "2023 CL Q11(a)",
+    stem: "The Miller family are redesigning their kitchen.",
+    questionText: "Describe four room‐planning guidelines the Miller family should consider when planning the kitchen.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "room-planning-guidelines-miller", kind: "criterion", verbatim: "four room-planning guidelines the Miller family should consider when planning the kitchen", marks: 20, contextNote: "Expect one point on work triangle/work sequence\nconsider work triangle/work sequence, cost/money available, size and shape of the room, safety and hygiene, adequate functional storage space, aspect/levels of daylight etc, heating- existing system -energy efficiency, lighting- sufficient task/feature/general lighting, ventilation/cooker hood/extractor, position of doors -traffic flow, function of room/dining/workspace/play space/homework space, existing furniture, existing features/sockets/plumbing/fixtures/fittings/door position/window position, personal/family likes and dislikes décor, colour, pattern, texture, etc.", permittedMarks: [0,3,5,6,8,9,10,11,12,13,14,15,16,18,20], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-3","verbatim":"Guideline 3","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-4","verbatim":"Guideline 4","marks":5,"permittedMarks":[0,3,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q11-b-i", topicId: "jc-home-economics-3-11", conceptId: "jc-home-economics-discuss-rights-consumers-have-when-shopping",
+    section: "Q11", questionRef: "2023 CL Q11(b)(i)",
+    stem: "The Miller family are redesigning their kitchen.",
+    questionText: "Discuss two rights consumers have when shopping for electrical appliances for the home.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "rights-consumers-have-when", kind: "criterion", verbatim: "two rights consumers have when shopping for electrical appliances for the home", marks: 10, contextNote: "right to choose- having a wide variety of goods from which to choose means the consumer can shop around for better quality items at the lowest prices.\nright to quality and value for money- items must be of merchantable quality.\nright to accurate information-information given about goods or services must be true.\nright to safety- goods or services must not be harmful or unsafe.\nright to redress- the right to complain if goods or services are unsatisfactory and receive a repair/refund/replacement/credit note/gift voucher,\naccept rights related to online shopping- right to cancel within 14 days, etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"right-1","verbatim":"Right 1","marks":5,"permittedMarks":[0,3,5]},{"id":"right-2","verbatim":"Right 2","marks":5,"permittedMarks":[0,3,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q11-b-ii-iii", topicId: "jc-home-economics-3-10", additionalTopicIds: ["jc-home-economics-3-8"], conceptId: "jc-home-economics-using-information-provided-labels-shown-above",
+    section: "Q11", questionRef: "2023 CL Q11(b)(ii)–(iii)",
+    stem: "The Miller family are redesigning their kitchen.\nThe Miller family have asked for your help in choosing a suitable refrigerator.",
+    questionText: "Using the information provided on the labels shown above:\n(ii) Recommend one of the refrigerators to the Miller family.\n(iii) Justify two reasons for your choice.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "1-identified-fridge-b", kind: "criterion", verbatim: "1 identified fridge A or B", marks: 2, permittedMarks: [0,2] },
+    { id: "reasons-choice", kind: "criterion", verbatim: "two reasons for your choice", marks: 8, contextNote: "Reasons must relate to the label information\nreference to running costs, lower energy usage is better for the environment, can be longer lasting if more efficient, size depending on family size/requirements, noise levels, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,2,4]},{"id":"reason-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,2,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Energy labels",
+          "title": "Energy labels: the two refrigerator labels printed with part (b)",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.141,
+                            0.107,
+                            0.874,
+                            0.513
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q11-c", topicId: "jc-home-economics-3-8", conceptId: "jc-home-economics-energy-saving-guidelines-follow-when-using",
+    section: "Q11", questionRef: "2023 CL Q11(c)",
+    stem: "The Miller family are redesigning their kitchen.",
+    questionText: "Describe three energy saving guidelines to follow when using the refrigerator.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "energy-saving-guidelines-follow", kind: "criterion", verbatim: "three energy saving guidelines to follow when using the refrigerator", marks: 15, contextNote: "do not open door unnecessarily/do not leave door open unnecessarily, do not position near heat source/cooker/oven/radiator, turn off when on holidays/use holiday mode, do not place warm items in the fridge, avoid overfilling/underfilling the fridge- ¾ s full is the optimum, check the door seals and replace as necessary, leave space around and behind the fridge to allow air to circulate, etc.", permittedMarks: [0,3,5,6,8,9,10,11,13,15], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-3","verbatim":"Guideline 3","marks":5,"permittedMarks":[0,3,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q11-d-i-ii", topicId: "jc-home-economics-3-13", additionalTopicIds: ["jc-home-economics-3-10"], conceptId: "jc-home-economics-method-payment-when-purchasing-electrical-appliances",
+    section: "Q11", questionRef: "2023 CL Q11(d)(i)–(ii)",
+    stem: "The Miller family are redesigning their kitchen.",
+    questionText: "(i) Name one method of payment when purchasing electrical appliances.\n(ii) Identify one advantage and one disadvantage of the method of payment named.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "1-payment-method", kind: "anyN", verbatim: "1 name of payment method", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["cash","debit card","credit card","cheque","hire purchase","credit plan/ agreement","paypal, klarna, revolut","banking app"]} },
+    { id: "1-identified-advantage", kind: "criterion", verbatim: "1 identified advantage", marks: 4, contextNote: "cash: quick and easy, etc.\ndebit card: quick, can get cash back, in the event of faulty goods/ non-delivery customers can apply to their bank for chargeback, etc.\ncredit card: can be safer, useful for online shopping, in the event of faulty goods/ non-delivery customers can apply to their bank for chargeback, etc.\ncheque: safe/ if cheque book is kept safe, useful for post, etc.", permittedMarks: [0,4] },
+    { id: "1-identified-disadvantage", kind: "criterion", verbatim: "1 identified disadvantage", marks: 4, contextNote: "cash: can be stolen, might not have enough, etc.\ndebit card: need current account, may be open to fraud, etc.\ncredit card: high interest, easy to overspend, may be open to fraud, etc.\ncheque: must have money in account, etc.", permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q11-e-i", topicId: "jc-home-economics-3-1", conceptId: "jc-home-economics-term-extended-family",
+    section: "Q11", questionRef: "2023 CL Q11(e)(i)",
+    stem: "The Miller family are redesigning their kitchen.\nThe Millers invite their extended family for a meal in the new kitchen.",
+    questionText: "Explain the term ‘extended family’.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "extended-family-family-consisting", kind: "criterion", verbatim: "An extended family is a family consisting of aunts, uncles, grandparents, and cousins, the family extends beyond the nuclear family of children and parents, provides support in crisis, also called the traditional family, in some societies/cultures and traditionally - extended families live together, etc.", marks: 5, permittedMarks: [0,3,5] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q11-e-ii", topicId: "jc-home-economics-3-3", conceptId: "jc-home-economics-assess-benefits-effective-communication-between-family",
+    section: "Q11", questionRef: "2023 CL Q11(e)(ii)",
+    stem: "The Miller family are redesigning their kitchen.\nThe Millers invite their extended family for a meal in the new kitchen.",
+    questionText: "Assess two benefits of effective communication between family members.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "benefits-effective-communication-between", kind: "criterion", verbatim: "two benefits of effective communication between family members", marks: 10, contextNote: "builds family bonds/ strengthens relationships, reduces feelings of isolation/ loneliness, reduces misunderstandings/ conflicts, shares concerns and worries/ builds better supports, socialisation/ pass on social norms/ value, etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":5,"permittedMarks":[0,3,5]},{"id":"benefit-2","verbatim":"Benefit 2","marks":5,"permittedMarks":[0,3,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q12-a-i", topicId: "jc-home-economics-2-19", conceptId: "jc-home-economics-label-terms-allergens-net-weight",
+    section: "Q12", questionRef: "2023 CL Q12(a)(i)",
+    stem: "The school canteen serves crackers. The food label for the crackers is shown below.",
+    questionText: "Explain the following terms found on the label shown above:\nAllergens\nNet weight",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "allergens-substances-ingredients-causes", kind: "criterion", verbatim: "Allergens: Substances/ingredients that causes an allergic reaction, common allergens are nuts, dairy, celery, shellfish, listing allergens on food packaging/menus warns the consumer so as to avoid sickness or anaphylactic shock, etc.", marks: 5, permittedMarks: [0,3,5] },
+    { id: "net-weight-weight-food", kind: "criterion", verbatim: "Net weight: the weight of the food/product/item excluding the weight of the packaging material.", marks: 5, permittedMarks: [0,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Label",
+          "title": "Label: the cracker label printed with Question 12",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.136,
+                            0.11,
+                            0.914,
+                            0.562
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q12-a-ii", topicId: "jc-home-economics-2-19", additionalTopicIds: ["jc-home-economics-2-10"], conceptId: "jc-home-economics-using-information-label-evaluate-nutritional-value",
+    section: "Q12", questionRef: "2023 CL Q12(a)(ii)",
+    stem: "The school canteen serves crackers. The food label for the crackers is shown below.",
+    questionText: "Using the information on the label evaluate the nutritional value of the crackers. Include four points of information in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 28,
+    rows: [
+    { id: "evaluate-nutritional-value-crackers", kind: "criterion", verbatim: "evaluate the nutritional value of the crackers", marks: 28, contextNote: "name of nutrient @ 1 mark\nquantity or comment on quantity @ 1 mark\nfunction @ 5 marks", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28], parts: [{"id":"point-1","verbatim":"Point 1","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"point-2","verbatim":"Point 2","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"point-3","verbatim":"Point 3","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"point-4","verbatim":"Point 4","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Label",
+          "title": "Label: the cracker label printed with Question 12",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.136,
+                            0.11,
+                            0.914,
+                            0.562
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q12-b", topicId: "jc-home-economics-4-9", conceptId: "jc-home-economics-school-canteen-staff-wear-aprons-as",
+    section: "Q12", questionRef: "2023 CL Q12(b)",
+    questionText: "The school canteen staff wear aprons as part of their uniform.\nIdentify what information the following textile care symbols convey to the consumer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "warm-iron-medium-iron", kind: "criterion", verbatim: "Warm iron/Medium iron", marks: 2, permittedMarks: [0,1,2] },
+    { id: "machine-maximum-wash-at", kind: "criterion", verbatim: "Machine/maximum wash at 60 degrees", marks: 2, permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Care symbols",
+          "title": "Care symbols: the table printed with part (b)",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.134,
+                            0.106,
+                            0.914,
+                            0.278
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q12-c-i", topicId: "jc-home-economics-2-5", additionalTopicIds: ["jc-home-economics-3-4"], conceptId: "jc-home-economics-safety-guidelines-follow-when-using-electrical",
+    section: "Q12", questionRef: "2023 CL Q12(c)(i)",
+    stem: "The safe use of equipment is essential in the home.",
+    questionText: "Describe two safety guidelines to follow when using electrical appliances preparing food.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "safety-guidelines-follow-when", kind: "criterion", verbatim: "two safety guidelines to follow when using electrical appliances preparing food", marks: 10, contextNote: "Follow manufacturers guidelines, do not use with wet hands, avoid trailing flexes, take care with sharp or moving parts, do not leave food preparation appliances unattended, do not use if faulty or broken, take care when using/changing/fitting blades, follow food safety guidelines re thorough washing/hygienic storing of food processor/food blender/food mixer. etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,3,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q12-c-ii", topicId: "jc-home-economics-2-7", conceptId: "jc-home-economics-evaluate-contribution-technology-has-made-planning",
+    section: "Q12", questionRef: "2023 CL Q12(c)(ii)",
+    stem: "The safe use of equipment is essential in the home.",
+    questionText: "Evaluate the contribution technology has made to planning and preparing food.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "contribution-technology-has-made", kind: "criterion", verbatim: "the contribution technology has made to planning and preparing food", marks: 12, contextNote: "Identify the technology and evaluate its contribution\ninternet/search tools make finding recipes/planning meals easier, shopping websites detail the special offers available so lower cost meals can be planned, using food prep. technology has saved time, food prep appliances mean less work/labour, newer appliances are energy saving- reducing costs to run, technology has made cooking more accessible for those with disabilities, technology makes preparing food easier for those with low skill, newer/smart materials are more durable/longer lasting, materials are easier to clean/non- stick coatings, cooking appliances with timers/automatic appliances reduce the risk of food burning, etc", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]},{"id":"point-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,2,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q12-d-i-ii", topicId: "jc-home-economics-2-6", additionalTopicIds: ["jc-home-economics-2-2"], conceptId: "jc-home-economics-modification-change-would-make-each-dish",
+    section: "Q12", questionRef: "2023 CL Q12(d)(i)–(ii)",
+    questionText: "(i) Describe one modification (change) you would make to each dish shown below to bring the dish in line with current healthy eating guidelines.\n(ii) Explain the reason for the modification you made.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "pancakes-chocolate-sauce", kind: "criterion", verbatim: "Pancakes with chocolate sauce — Remove the chocolate sauce, and add fruit slices,etc.", marks: 4, permittedMarks: [0,2,4] },
+    { id: "pancakes-chocolate-sauce-2", kind: "criterion", verbatim: "Pancakes with chocolate sauce — Accept a link to the food chosen and a nutritional/ dietetic point,etc.", marks: 4, permittedMarks: [0,2,4] },
+    { id: "sausage-rolls", kind: "criterion", verbatim: "Sausage rolls — Use wholmeal flour in place of white flour, etc.", marks: 4, permittedMarks: [0,2,4] },
+    { id: "sausage-rolls-2", kind: "criterion", verbatim: "Sausage rolls — Accept a link to the food chosen and a nutritional/ dietetic point,etc.", marks: 4, permittedMarks: [0,2,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Dishes",
+          "title": "Dishes: the table printed with part (d)",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.134,
+                            0.138,
+                            0.914,
+                            0.879
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q13-a-i", topicId: "jc-home-economics-2-8", conceptId: "jc-home-economics-discuss-health-benefits-regular-exercise-teenagers",
+    section: "Q13", questionRef: "2023 CL Q13(a)(i)",
+    stem: "You and your friends are going on a hill walk.",
+    questionText: "Discuss three health benefits of regular exercise for teenagers.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "health-benefits-regular-exercise", kind: "criterion", verbatim: "three health benefits of regular exercise for teenagers", marks: 9, contextNote: "Reduces stress/creates a ‘feel good’ factor/improves well-being, helps make new friends/socialising, helps maintain a healthy weight;\nimproves fitness levels/maintains aerobic fitness, helps prevent heart disease, maintains good muscle tone, maintains bone density, etc.", permittedMarks: [0,1,2,3,4,5,6,7,9], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":3,"permittedMarks":[0,1,3]},{"id":"benefit-2","verbatim":"Benefit 2","marks":3,"permittedMarks":[0,1,3]},{"id":"benefit-3","verbatim":"Benefit 3","marks":3,"permittedMarks":[0,1,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q13-a-ii", topicId: "jc-home-economics-3-10", additionalTopicIds: ["jc-home-economics-2-2"], conceptId: "jc-home-economics-outline-different-ways-save-money-when",
+    section: "Q13", questionRef: "2023 CL Q13(a)(ii)",
+    stem: "You and your friends are going on a hill walk.",
+    questionText: "Outline four different ways to save money when shopping for food to take on the hill walk.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "different-ways-save-money", kind: "criterion", verbatim: "four different ways to save money when shopping for food to take on the hill walk", marks: 12, contextNote: "shop around to find best value, use money off coupons, buy own brands, buy in lower cost supermarkets, buy foods in season, choose cheaper cuts of meat, avail of special offers- buy one get one free, bulk buy non-perishable foods if cheaper, avoid impulse buying- by making a list and sticking to it, avoiding shopping while hungry, if using immediately- purchase reduced foods close to sell by date, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,12], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,1,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,1,3]},{"id":"way-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,1,3]},{"id":"way-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,1,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q13-b-i-ii", topicId: "jc-home-economics-2-2", additionalTopicIds: ["jc-home-economics-2-12"], conceptId: "jc-home-economics-meal-planning-guidelines-followed-when-planning",
+    section: "Q13", questionRef: "2023 CL Q13(b)(i)–(ii)",
+    stem: "You and your friends are going on a hill walk.",
+    questionText: "(i) Plan a healthy packed lunch suitable for a teenager going on a hill walk.\n(ii) Describe three meal planning guidelines you followed when planning the packed lunch for the teenager.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 29,
+    rows: [
+    { id: "2-complete-courses", kind: "criterion", verbatim: "2 complete courses", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"course-1","verbatim":"Course 1","marks":4,"permittedMarks":[0,2,4]},{"id":"course-2","verbatim":"Course 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "balance-based-food-pyramid", kind: "criterion", verbatim: "Balance based on food pyramid: three of four food groups", marks: 3, permittedMarks: [0,3] },
+    { id: "healthy-drink", kind: "criterion", verbatim: "Healthy drink", marks: 3, permittedMarks: [0,3] },
+    { id: "meal-planning-guidelines-followed", kind: "criterion", verbatim: "three meal planning guidelines you followed when planning the packed lunch for the teenager", marks: 15, contextNote: "Foods selected are suitable for packing/foods that travel well, foods chosen are easy to eat when out and about, healthy snacks are chosen that are packed separately, foods selected have a variety of colours/textures, consider time available to prepare, consider skills, avoid high fat/ high salt/overly processed or convenience foods, consider sustainability- use foods in season, foods chosen provide-protein for growth, vitamin D/calcium for healthy bones & teeth, iron for adolescent females, carbohydrates for energy, etc.", permittedMarks: [0,2,4,5,6,7,9,10,12,15], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,2,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,2,5]},{"id":"guideline-3","verbatim":"Guideline 3","marks":5,"permittedMarks":[0,2,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q13-c", topicId: "jc-home-economics-3-11", conceptId: "jc-home-economics-strap-new-bag-broke-during-walk",
+    section: "Q13", questionRef: "2023 CL Q13(c)",
+    stem: "You and your friends are going on a hill walk.",
+    questionText: "The strap of your new bag broke during the walk. Discuss two forms of redress that you are entitled to when you return the bag to the shop where you bought it.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "forms-redress-entitled-when", kind: "criterion", verbatim: "two forms of redress that you are entitled to when you return the bag to the shop where you bought it", marks: 6, contextNote: "Repair, replacement, refund, credit note", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"form-1","verbatim":"Form 1","marks":3,"permittedMarks":[0,1,3]},{"id":"form-2","verbatim":"Form 2","marks":3,"permittedMarks":[0,1,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q13-d-i", topicId: "jc-home-economics-4-6", conceptId: "jc-home-economics-factors-consider-when-upcycling",
+    section: "Q13", questionRef: "2023 CL Q13(d)(i)",
+    stem: "You and your friends are going on a hill walk.\nYou have decided to upcycle a top to wear on the hill walk.",
+    questionText: "Explain three factors to consider when upcycling.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "factors-consider-when-upcycling", kind: "criterion", verbatim: "three factors to consider when upcycling", marks: 12, contextNote: "Resources/equipment, personal skills/expertise, function of the item -fabric suitability etc, laundering the item in the future, sustainability- ethical and ecological, quality of the finished design/aesthetic appeal, time available, fashion trends, cost, etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"factor-1","verbatim":"Factor 1","marks":4,"permittedMarks":[0,2,4]},{"id":"factor-2","verbatim":"Factor 2","marks":4,"permittedMarks":[0,2,4]},{"id":"factor-3","verbatim":"Factor 3","marks":4,"permittedMarks":[0,2,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q13-d-ii", topicId: "jc-home-economics-4-6", additionalTopicIds: ["jc-home-economics-4-2"], conceptId: "jc-home-economics-sketch-label-upcycled-top-include-reference",
+    section: "Q13", questionRef: "2023 CL Q13(d)(ii)",
+    stem: "You and your friends are going on a hill walk.\nYou have decided to upcycle a top to wear on the hill walk.",
+    questionText: "Sketch, label and describe your upcycled top. Include reference to the colour(s) and stitches in your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 2, permittedMarks: [0,1,2] },
+    { id: "5-points-expect-1", kind: "criterion", verbatim: "5 points-expect 1 label, ref to colour(s), 2 stitches", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"point-1","verbatim":"Point 1","marks":2,"permittedMarks":[0,1,2]},{"id":"point-2","verbatim":"Point 2","marks":2,"permittedMarks":[0,1,2]},{"id":"point-3","verbatim":"Point 3","marks":2,"permittedMarks":[0,1,2]},{"id":"point-4","verbatim":"Point 4","marks":2,"permittedMarks":[0,1,2]},{"id":"point-5","verbatim":"Point 5","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q2", topicId: "jc-home-economics-3-4", conceptId: "jc-home-economics-making-short-video-clip-called-top",
+    section: "Q2", questionRef: "2023 CL Q2",
+    questionText: "You are making a short video clip called ‘Top Tips for Fire Safety in the Home.’ Describe three fire safety guidelines you would include in the video.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "fire-safety-guidelines-would", kind: "criterion", verbatim: "three fire safety guidelines you would include in the video", marks: 8, contextNote: "Plug out/switch off electrics- including chargers when not in use/at night, purchase quality electrical appliances from a reputable supplier, do not leave saucepans/frying pans/deep fat fryers, etc., unattended, use a fire guard in front of open fires, don’t dry clothes in front of an open fire, have working fire safety equipment available -fire/smoke alarm, fire blanket/extinguisher never leave matches where children can reach, never leave candles unattended, never put hot ashes in a plastic bin, use appropriate safety precautions when smoking, avoid overloading sockets/extension leads, close internal doors at night, have an escape plan prepared, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,1,3]},{"id":"guideline-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,1,3]},{"id":"guideline-3","verbatim":"Guideline 3","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q3", topicId: "jc-home-economics-3-13", conceptId: "jc-home-economics-essential-expenditure-net-income",
+    section: "Q3", questionRef: "2023 CL Q3",
+    questionText: "Explain the following terms:\nEssential expenditure\nNet income",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "essential-expenditure-items-must", kind: "criterion", verbatim: "Essential expenditure: items that must be paid for (also referred to as needs) food, housing, clothing, utility bills, education costs, etc.", marks: 4, permittedMarks: [0,2,4] },
+    { id: "net-income-income-after", kind: "criterion", verbatim: "Net income: -income after deductions (also referred to as take home pay) e.gs. of deductions PAYE, PRSI, USC, etc.", marks: 4, permittedMarks: [0,2,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q4", topicId: "jc-home-economics-4-8", conceptId: "jc-home-economics-example-teenager-can-make-ethical-choice",
+    section: "Q4", questionRef: "2023 CL Q4",
+    questionText: "Describe one example of how a teenager can make an ethical choice when buying clothing.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "1-ethical-choice", kind: "criterion", verbatim: "1 ethical choice", marks: 4, contextNote: "Ethical choices may relate to – child labour, unfair pay, harsh working conditions, choice of fabrics – ecological/avoiding textiles produced from fossil fuel etc., cruelty free fabrics, avoiding leather/fur, fair trade cotton, local based clothing, vintage/second hand, upcycled items, etc.", permittedMarks: [0,4] },
+    { id: "description-ethical", kind: "criterion", verbatim: "Description of how this is ethical", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q5-i", topicId: "jc-home-economics-4-1", conceptId: "jc-home-economics-identify-stitch-shown",
+    section: "Q5", questionRef: "2023 CL Q5(i)",
+    stem: "Pockets can be stitched onto textile items using a sewing machine.",
+    questionText: "Identify the stitch shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "straight-stitch", kind: "criterion", verbatim: "Straight stitch", marks: 1, permittedMarks: [0,1] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Stitch",
+          "title": "Stitch: the stitched pocket printed with Question 5",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.581,
+                            0.069,
+                            0.912,
+                            0.297
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q5-ii", topicId: "jc-home-economics-4-1", conceptId: "jc-home-economics-another-stitch",
+    section: "Q5", questionRef: "2023 CL Q5(ii)",
+    stem: "Pockets can be stitched onto textile items using a sewing machine.",
+    questionText: "Describe another use for this stitch.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "1-description-another", kind: "criterion", verbatim: "1 description of another use", marks: 7, contextNote: "Used to hold pieces of fabric together/seams, seam finishes/edge machining, sewing hems, to decorate using free stitched embroidery, used for appliqued shapes, quilting, etc.", permittedMarks: [0,2,7] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Stitch",
+          "title": "Stitch: the stitched pocket printed with Question 5",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.581,
+                            0.069,
+                            0.912,
+                            0.297
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q6", topicId: "jc-home-economics-3-7", additionalTopicIds: ["jc-home-economics-3-10"], conceptId: "jc-home-economics-buying-products-carrying-symbol-helps-promote",
+    section: "Q6", questionRef: "2023 CL Q6",
+    questionText: "The Guaranteed Irish symbol shown is easy to recognise.\nExplain how buying products carrying this symbol helps to promote sustainability.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "identify-symbol-promotes-sustainability", kind: "criterion", verbatim: "Identify how the symbol promotes sustainability", marks: 2, contextNote: "Sustainability can relate to – economic, social and environmental", permittedMarks: [0,2] },
+    { id: "explanation-products-carrying-symbol", kind: "criterion", verbatim: "Explanation of how products carrying this symbol promote sustainability", marks: 6, contextNote: "Less waste if quality is high, Promotes shopping local which- creates employment for local farmers/ producers, avoids unnecessary transportation of products, local jobs mean less commuter miles-pollution-carbon emissions, etc.", permittedMarks: [0,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Symbol",
+          "title": "Symbol: the Guaranteed Irish symbol printed with Question 6",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.774,
+                            0.466,
+                            0.912,
+                            0.571
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q7", topicId: "jc-home-economics-2-13", conceptId: "jc-home-economics-80-all-heart-disease-preventable-layahealthcare",
+    section: "Q7", questionRef: "2023 CL Q7",
+    questionText: "‘80% of all heart disease is preventable.’ (layahealthcare.ie)\nRecommend three guidelines to follow to prevent coronary heart disease.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "guidelines-follow-prevent-coronary", kind: "criterion", verbatim: "three guidelines to follow to prevent coronary heart disease", marks: 8, contextNote: "Reduce saturated fat, avoid stress, avoid smoking, avoid alcohol, exercise regularly (cardio) increase fibre intake, decrease salt intake, use functional cholesterol lowering products in the diet, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,1,3]},{"id":"guideline-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,1,3]},{"id":"guideline-3","verbatim":"Guideline 3","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q8", topicId: "jc-home-economics-2-11", conceptId: "jc-home-economics-words-listed-below-label-parts-digestive",
+    section: "Q8", questionRef: "2023 CL Q8",
+    questionText: "Use the words listed below to label the parts of the digestive system shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "oesophagus", kind: "criterion", verbatim: "Oesophagus", marks: 2, permittedMarks: [0,2] },
+    { id: "small-intestine", kind: "criterion", verbatim: "Small intestine", marks: 2, permittedMarks: [0,2] },
+    { id: "large-intestine", kind: "criterion", verbatim: "Large intestine", marks: 2, permittedMarks: [0,2] },
+    { id: "stomach", kind: "criterion", verbatim: "Stomach", marks: 2, permittedMarks: [0,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Digestive system",
+          "title": "Digestive system: the words and the drawing printed with Question 8",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.134,
+                            0.508,
+                            0.909,
+                            0.835
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    figure: {
+          "candId": "jc-home-economics-2023-CL-scheme-q8",
+          "src": "/exam-figures/jc-home-economics/markbank/jc-home-economics-2023-CL-scheme-q8.png",
+          "srcHash": "b61459dae4dd033921dadd8b3580f0fe",
+          "alt": "The marking scheme's printed answer to 2023 Common Level Q8, as the State Examinations Commission set it: the drawing of the digestive system with the four words in its boxes. Oesophagus is in the top right box, Small intestine in the top left, Large intestine in the lower left and Stomach in the lower right.",
+          "attribution": "SEC Junior Cycle Home Economics 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC052CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Home Economics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-home-economics-2023-cl-q9", topicId: "jc-home-economics-2-10", conceptId: "jc-home-economics-nutrition-statements-true-or-false",
+    section: "Q9", questionRef: "2023 CL Q9",
+    questionText: "Indicate with a tick (✓) whether each statement is true or false.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "vitamin-d-helps-absorb", kind: "point", verbatim: "Vitamin D helps to absorb calcium — True", marks: 3 },
+    { id: "meat-good-dietary-fibre", kind: "point", verbatim: "Meat is a good source of dietary fibre — False", marks: 3 },
+    { id: "vitamin-c-helps-prevent", kind: "point", verbatim: "Vitamin C helps to prevent night blindness — False", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Nutrition",
+          "title": "Nutrition: the table printed with Question 9",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.134,
+                            0.129,
+                            0.914,
+                            0.261
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Home Economics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
 ];

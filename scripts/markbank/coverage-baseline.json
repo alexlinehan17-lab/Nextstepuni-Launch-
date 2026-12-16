@@ -543,19 +543,19 @@
     "refsHash": "b29fa6a60b76dde7"
   },
   "jc-home-economics": {
-    "cards": 99,
-    "contentHash": "d61e056a928a69f3",
-    "coveragePct": 60.1,
-    "covered": 101,
+    "cards": 129,
+    "contentHash": "903580db4a6495ae",
+    "coveragePct": 79.4,
+    "covered": 135,
     "excluded": 0,
-    "leaves": 168,
-    "open": 67,
+    "leaves": 170,
+    "open": 35,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "d868eaf0b85520e3"
     },
-    "refsHash": "b2ccbda617158644"
+    "refsHash": "7c7a954c17d10ef3"
   },
   "jc-mathematics": {
     "cards": 308,
